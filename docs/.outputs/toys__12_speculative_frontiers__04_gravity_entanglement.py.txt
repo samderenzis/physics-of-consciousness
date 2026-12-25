@@ -1,0 +1,26 @@
+Bose et al. 2017, their own parameters: d = 450 um, dx = 250 um, tau = 2.5 s
+  the paper quotes      dphi_LR ~ -0.20 rad, dphi_RL ~ +0.70 rad
+  its formula at m = 1e-14 kg gives dphi_LR = -0.126 rad, dphi_RL = +0.440 rad
+  ratio dphi_RL / -dphi_LR: geometry demands 3.50, this formula gives 3.50, the quoted pair gives 3.50
+  so the quoted pair uses this same geometry; the difference is in G m^2 tau / hbar.
+  the paper also says each sphere is diamond of radius ~1 um, which is 1.47e-14 kg, not 1e-14 kg
+  at 1.47e-14 kg the formula gives dphi_LR = -0.271, dphi_RL = +0.950 rad
+  the quoted pair is reproduced at m = 1.26e-14 kg, a diamond sphere of radius 0.95 um,
+  which lies between the paper's two statements (0.88 um and 1.00 um).
+
+Sensitivity, from the formula alone: dphi scales as m^2, so as r^6 for a sphere.
+  radius 0.90 um (-10 %): dphi_RL = 0.505 rad (-47 % of the 1 um value)
+  radius 0.95 um (-5 %): dphi_RL = 0.698 rad (-26 % of the 1 um value)
+  radius 1.00 um (+0 %): dphi_RL = 0.950 rad (+0 % of the 1 um value)
+  radius 1.05 um (+5 %): dphi_RL = 1.273 rad (+34 % of the 1 um value)
+  radius 1.10 um (+10 %): dphi_RL = 1.683 rad (+77 % of the 1 um value)
+  A 10 % error in radius is a 77 % error in phase, so the mass has to be
+  known to a few per cent before a measured phase can be read as gravity's.
+
+Concurrence of the paper's state, |sin((dphi_LR + dphi_RL)/2)|:
+  at m = 1e-14 kg, tau = 2.5 s: 0.156
+  at the quoted phases:        0.247
+  decoherence rate 0.01 /s: surviving concurrence ~ 0.152
+  decoherence rate 0.10 /s: surviving concurrence ~ 0.122
+  decoherence rate 0.50 /s: surviving concurrence ~ 0.045
+  decoherence rate 1.00 /s: surviving concurrence ~ 0.013

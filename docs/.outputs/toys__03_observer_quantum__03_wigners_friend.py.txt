@@ -1,0 +1,2 @@
+Wigner's '+' rate, friend unitary : 1.000 (theory 1.00)
+Wigner's '+' rate, friend collapses: 0.493 (theory 0.50)

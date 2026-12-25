@@ -1,0 +1,11 @@
+ n   R (M*=1 TeV)  first KK mass (eV)  alpha  excluded by 40 um test?  min M* from that test
+ 1       1.17e+12            1.69e-19   2.67                     True            3.08e+05 TeV
+ 2        0.00048            0.000411   5.33                     True                3.47 TeV
+ 3       3.57e-09                55.3   8.00                    False             0.00372 TeV
+ 4       9.74e-12            2.03e+04  10.67                    False             3.9e-05 TeV
+ 5       2.82e-13               7e+05  13.33                    False             1.5e-06 TeV
+ 6       2.65e-14            7.43e+06  16.00                    False            1.31e-07 TeV
+
+k_B T at 310 K = 26.7 meV; KK modes are thermally reachable if R > 7.4 um
+Gravity's coupling against electromagnetism for two protons: G m_p^2 / (e^2 / 4 pi eps0) = 8.09e-37
+Extra pull at distance r for n = 2 with R = 40 um (alpha = 16/3): r=1 um: 5.20e+00, r=10 um: 4.15e+00, r=100 um: 4.38e-01, r=1000 um: 7.41e-11

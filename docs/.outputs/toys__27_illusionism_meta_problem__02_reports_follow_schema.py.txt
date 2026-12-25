@@ -1,0 +1,6 @@
+attending      & reports aware     :  34.3 % of probes
+attending      & reports not aware :  14.9 % of probes
+not attending  & reports aware     :   9.2 % of probes
+not attending  & reports not aware :  41.5 % of probes
+reports agree with the true state on 75.9 % of probes; with the schema on 100 % (by construction)
+median schema error 0.51 units; 95th percentile 2.06

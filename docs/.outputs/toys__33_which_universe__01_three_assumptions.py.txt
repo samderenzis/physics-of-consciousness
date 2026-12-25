@@ -1,0 +1,65 @@
+What the three assumptions demand, and why two of them are one
+
+What each assumption demands of a universe
+                                         record  no fall-off     an order   addressing
+  A  real-time telepathy                      -          yes          yes          yes
+  B  thoughts known as true                 yes          yes          yes          yes
+  C  witnessing past and present            yes          yes          yes          yes
+
+  B demands 4 of the 4, A demands 3, C demands 4
+  A's demands are inside B's: True
+  B and C demand the same set:  True
+
+Physics as a surface layer: what every case of that has looked like
+the effective theory, and its parent               the number that hid it                      value  what turned up
+Galilean kinematics inside special relativity      v^2/c^2 at the Earth's orbit             9.87e-09  Mercury's perihelion, 43 arcsec a century
+Newtonian gravity inside general relativity        GM/rc^2 at the Earth's surface           6.96e-10  light bent 1.75 arcsec at the Sun's limb
+Fermi's weak theory inside the electroweak theory  E^2/M_W^2 at muon decay                  1.73e-06  the W and Z themselves, at 80 and 91 GeV
+continuum elasticity on top of atoms               a/L for a centimetre of metal               3e-08  X-ray diffraction, and the low-temperature specific heat
+thermodynamics on top of statistical mechanics     1/sqrt(N) for a mole                     1.29e-12  Brownian motion, measured by Perrin
+chemistry on top of quantum mechanics              (m_e/M_p)^(1/4), Born and Oppenheimer       0.153  isotope effects on reaction rates
+
+The numbers span 1.19e+11, from 1.29e-12 to 0.15, and in every case the parent was
+found by making the number big rather than by looking harder at the same regime. So a
+deeper layer under physics is not an odd idea; it is what has happened every time. The
+question it forces is the useful one: which dimensionless number is small everywhere
+physics has been measured, and large in a brain?
+
+Where a brain sits on the axes physics has been tested along
+axis                     the brain                       tested from           to   orders  brain inside?
+temperature              310 K                                 1e-09        2e+12     21.3            yes
+energy per particle      0.027 eV of thermal motion            1e-06        3e+20     26.5            yes
+mass                     1.4 kg                                1e-30        1e+45     75.0            yes
+length                   1 nm to 0.2 m                      1.52e-20      4.4e+26     46.5            yes
+magnetic field (T)       1e-13 T outside the skull             1e-15        1e+11     26.0            yes
+power density (W/kg)     14 W/kg                               1e-12        1e+09     21.0            yes
+
+The six axes together span 216 orders of magnitude, and a brain sits inside
+every one of them, mostly near the middle and never at an edge. Its temperature is the
+most measured point in all of physics. So a brain is not in an untested corner of any
+quantity a known law refers to, and no small parameter of the usual kind is waiting to
+be made large there. That is the real force of the question: if something deeper reaches
+through at a brain and nowhere else, the quantity it responds to cannot be any of these.
+It would have to be the arrangement itself, and no tested law has a term for arrangement.
+
+Why B and C are one assumption
+  B needs the truth of a belief. Truth is a relation between the belief
+  and the world, and only one end of it is in the head, so a channel that
+  delivers B must reach the world. Reaching the world is C.
+  C delivers B in turn, by comparing the belief with what is there.
+  So the package is a mind-channel plus a world-channel, and nothing else.
+
+What the mind-channel still adds once the world-channel is granted
+  a person reports at             10.00 bits/s
+  speech alone carries            39.15 bits/s
+  so a channel that can hear already covers report 3.92 times over
+  the residue is only what is never expressed: the unspoken interior,
+  which is the one reading section 13 prices as needing a receiving
+  aperture a third of a light year across.
+
+What checking one belief costs
+  the belief end:      10.00 bits per belief at 1 belief/s
+  the world end:   1.000e+06 bits for the scene it is about
+  so the world end is 1.000e+05 times the mind end, 5.00 orders
+  which is why a truth-tracking channel is a world-channel with a
+  mind-channel attached, and not the other way round.

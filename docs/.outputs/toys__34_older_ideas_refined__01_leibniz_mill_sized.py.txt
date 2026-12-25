@@ -1,0 +1,27 @@
+Leibniz's mill, built to scale, and what the walker could see
+synaptic events a second to reproduce: 6.00e+14  (1.5e+14 synapses at 4 Hz)
+
+build                           parts  volume (m^3)  cube side (m)  walk across
+brass linkage, 1 cm cube     6.00e+12      6.00e+06          181.7       130 s
+fast linkage, 1 mm cube      6.00e+12      6.00e+03          18.17        13 s
+slow linkage, 1 cm cube      6.00e+13      6.00e+07          391.5       280 s
+relay, 1 kHz, 1 cm cube      6.00e+11      6.00e+05          84.34        60 s
+the mill is a building, not a planet: at a centimetre a part and a hundred working
+strokes a second it is a cube under 200 m on a side, and a walk across takes minutes
+
+what the walker could see
+  the mill's state, at one bit a part: 6.00e+12 bits
+  a visitor gets 10 bits a second out, so one snapshot takes 6.000e+11 s = 1.901e+04 years
+  the mill turns its state over every 25 ms, so the visitor
+  is behind by a factor of 2.400e+13
+  put the other way: in one gamma cycle the visitor reads 0.25 bits of 6.0e+12
+so the walker sees parts. That is what a 13-order reading gap looks like from inside,
+and it would look the same in a mill that did nothing at all, which is why the
+observation settles nothing about whether the mechanism is the perception
+
+what it would take to see the state whole, once a cycle: 2.40e+14 bits a second
+  that is 2.4e+13 times human report, and 2.40e+05 Gbit/s, which is engineering rather than metaphysics
+  the refined claim is therefore a prediction, not an intuition: a visitor given that
+  bandwidth either reports the perception or does not, and nobody has said which
+  Leibniz's own answer is that no bandwidth helps, and that is what makes his version
+  of the argument unfalsifiable rather than wrong

@@ -1,0 +1,21 @@
+Whether the measured correlates show a step or a ramp
+Why a perfect separation is not evidence for a step
+  step at 0.5    sampled only at the ends: AUC 1.000
+  steep ramp     sampled only at the ends: AUC 1.000
+  with 150 people split between the ends and noise 0.12 of the swing,
+  both models separate the ends perfectly, so the published 100 %
+  tells us the ends differ and nothing about the shape between them
+  at the published cutoff PCI* = 0.31, which is where the ends were split and not
+  a value the middle was ever tested against
+
+How many observations across the middle would settle it
+  signal/noise   observations for 80 % power   fitted 48/d^2   a 5 % test, 94/d^2
+           0.5                            192             192                 376
+           1.0                             48              48                  94
+           2.0                             16              12                  24
+           4.0                              8               3                   6
+
+  the gap between the two curves is fixed at rms 0.2887 of the
+  swing, so the count falls as the inverse square of the signal/noise:
+  192 at d = 0.5 and 48 at d = 1 both give 48/d^2, and the two clean
+  rows sit on the floor a three-parameter fit needs, not on the noise

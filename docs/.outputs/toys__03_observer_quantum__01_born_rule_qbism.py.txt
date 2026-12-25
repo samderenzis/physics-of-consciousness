@@ -1,0 +1,7 @@
+N =     10: frequency of 0 = 0.9000  (Born rule 0.7268)
+N =    100: frequency of 0 = 0.6400  (Born rule 0.7268)
+N =   1000: frequency of 0 = 0.7220  (Born rule 0.7268)
+N =  10000: frequency of 0 = 0.7316  (Born rule 0.7268)
+N = 100000: frequency of 0 = 0.7259  (Born rule 0.7268)
+P(D_0): Born rule 0.163122   urgleichung 0.163122
+P(D_1): Born rule 0.836878   urgleichung 0.836878

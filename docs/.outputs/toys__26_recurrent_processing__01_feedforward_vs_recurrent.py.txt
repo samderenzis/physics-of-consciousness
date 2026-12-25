@@ -1,0 +1,2 @@
+g = 0.0: V1 response onset 41.0 ms; no figure-ground modulation (feedforward only)
+g = 0.6: V1 response onset 42.5 ms; figure-ground modulation onset 78.0 ms (35.5 ms later); modulation 84 % at 300 ms

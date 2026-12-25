@@ -1,0 +1,27 @@
+n          feed-forward chain             copy ring              XOR ring   all-to-all majority
+3                       0.000                 0.919                 0.919                 0.738
+4                       0.000                 0.919                 1.838                 1.107
+5                       0.000                 0.919                 1.838                 1.403
+6                       0.000                 0.919                 1.838                 1.759
+
+what it costs to compute Phi exactly (DERIVED HERE):
+   n  cuts (this toy)  (subset, bipartition) pairs    closed form
+   2                2                            1            1.0
+   3                6                            6            6.0
+   4               14                           25           25.0
+   5               30                           90           90.0
+   6               62                          301          301.0
+   7              126                          966          966.0
+   8              254                         3025         3025.0
+   9              510                         9330         9330.0
+  10             1022                        28501        28501.0
+  11             2046                        86526        86526.0
+  12             4094                       261625       261625.0
+the closed form matches the term-by-term count at every n, so the search grows as 3^n
+Lloyd's bound on the observable universe is 1e+120 elementary operations;
+  at one operation per partition that pays for a network of 252 nodes,
+  and counting a repertoire over 2^n states for each partition, 151 nodes
+  against 8.6e+10 neurons in a brain, short by a factor of 5.7e+08
+  this toy took 0.011 s over four 6-node networks, which is 1.19e-07 s per cut-state evaluation
+  at that rate an hour on this machine reaches n = 15 (the toy's own search grows as 4^n)
+  at that rate a year on this machine reaches n = 21 (the toy's own search grows as 4^n)

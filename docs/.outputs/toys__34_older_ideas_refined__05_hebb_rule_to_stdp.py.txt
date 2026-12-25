@@ -1,0 +1,37 @@
+Hebb's rule, refined by the window that was measured fifty years later
+the same spike trains under both rules, 200 s at 10 Hz
+ input locked to post   as Hebb wrote it   as measured
+           0 per cent              12.81         0.084
+           5 per cent              12.80         0.111
+          10 per cent              12.85         0.160
+          20 per cent              12.82         0.205
+          40 per cent              12.89         0.378
+          80 per cent              12.82         0.665
+  Hebb's rule as written grows even at nothing locked, because an unordered
+  coincidence counts as much as an ordered one and nothing pulls back: it reaches 12.81
+  the measured rule falls from its starting weight of 0.35 to 0.084 when nothing
+  is locked, and climbs with the locked fraction to 0.665, and it cannot pass 1
+
+the same test run for twice as long, 200 s against 400 s, at nothing locked
+    200 s   as written    12.81   as measured 0.084
+    400 s   as written    25.24   as measured 0.083
+  the written rule's gain doubles with the time, a factor of 2.00, so it has
+  no fixed point: run it for an hour and it is in the hundreds, for a day in the
+  thousands, and every synapse in the network ends up at the ceiling together
+  the measured rule does not grow with the time at all: a factor of 0.99 against
+  the written rule's 2.00, so it has a fixed point and the written rule has none.
+  Its two halves nearly cancel on uncorrelated spikes, and that cancellation
+  is the stability Hebb's version lacked
+
+what the 20 ms window is worth as a distance
+                 fibre     speed      reach   of a brain
+      slowest measured  1.31 m/s     2.6 cm          15 %
+      fastest measured 12.92 m/s    25.8 cm         152 %
+  so on the slowest fibres a Hebbian pair has to sit within 2.6 cm of each other,
+  and on the fastest it can span 1.5 brain lengths
+  that is a prediction, not an assumption: which pairs of regions can learn by
+  timing at all is set by how fast the axon between them conducts, and the two
+  measured extremes differ by a factor of ten in reach
+  it also says what long-range association needs. A connection longer than the
+  reach of its own fibre cannot be learned this way, so either the fibre is fast
+  and myelinated or the learning is not Hebbian, and which it is can be looked at

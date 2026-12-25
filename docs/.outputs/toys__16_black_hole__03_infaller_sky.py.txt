@@ -1,0 +1,39 @@
+hovering observer (sky = disc of half-angle theta_edge around straight up):
+  r = 1.5     sky edge  90.00 deg   blueshift of overhead light x1.7
+  r = 1.1     sky edge  45.41 deg   blueshift of overhead light x3.3
+  r = 1.01    sky edge  14.83 deg   blueshift of overhead light x10.0
+  r = 1.0001  sky edge   1.49 deg   blueshift of overhead light x100.0
+free-falling observer:
+  r = 1.5    sky edge at  144.7 deg (shift x      3); image with b = b_c/2 at   80.3 deg
+  r = 1.0    sky edge at  137.9 deg (shift x   3.88); image with b = b_c/2 at  104.8 deg
+  r = 0.5    sky edge at  126.7 deg (shift x   6.48); image with b = b_c/2 at  117.8 deg
+  r = 0.1    sky edge at  107.7 deg (shift x   27.3); image with b = b_c/2 at  107.0 deg
+  r = 0.01   sky edge at   95.7 deg (shift x    261); image with b = b_c/2 at   95.7 deg
+  r = 0.001  sky edge at   91.8 deg (shift x2.6e+03); image with b = b_c/2 at   91.8 deg
+  check: max |sin^2 + cos^2 - 1| = 4.4e-16
+hovering near the horizon gives a tunnel with a bright light overhead; falling freely does not.
+
+The price of hovering (proper acceleration to hold station)
+  r = 1.5      sky  90.0 deg   10 Msun needs   1.19e+11 g   within 46 g only if M >=  2.597e+10 Msun
+  r = 1.1      sky  45.4 deg   10 Msun needs   4.25e+11 g   within 46 g only if M >=  9.246e+10 Msun
+  r = 1.01     sky  14.8 deg   10 Msun needs   1.53e+12 g   within 46 g only if M >=  3.323e+11 Msun
+  r = 1.0001   sky   1.5 deg   10 Msun needs   1.55e+13 g   within 46 g only if M >=  3.373e+12 Msun
+  A 14.8 deg disc overhead, the view that looks like the reported tunnel, needs
+  3.32e+11 Msun before a body could be held there. M87*, whose mass is measured
+  and not inferred from line widths, is 6.5e9 Msun: short by a factor of 51.
+  The largest masses claimed for any hole are of order 1e11 Msun, still short by
+  about 3. So no hole known is big enough for a person to hover where the
+  tunnel appears, and the shortfall is in mass, not in engineering.
+
+How close a body can get before the vacuum itself is hot (mass cancels)
+  rho = hbar c / (2 pi kB T) and a = c^2 / rho, the same above every horizon,
+  because near-horizon physics is Rindler and the mass has dropped out.
+  body heat, 310 K     rho  1.176e-06 m   pull    7.8e+21 g   crossed in free fall in  3.92e-15 s
+  one electronvolt     rho  3.141e-08 m   pull   2.92e+23 g   crossed in free fall in  1.05e-16 s
+  A neuron's cell body is 10 to 25 um, so the layer where the vacuum is as warm as
+  the body is a tenth of one cell thick, and the layer that breaks a bond is 31 nm,
+  about a synaptic cleft. A free-faller crosses the first in 3.9 fs. Whether the
+  horizon is smooth or a firewall therefore cannot change an experience: a synaptic
+  delay of 1.5 ms is 3.8e+11 crossings of the body-heat layer and
+  1.4e+13 of the bond-breaking one. The difference is real, and it is
+  in the information, not in anything anyone could feel.

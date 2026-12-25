@@ -1,0 +1,8 @@
+traversable wormhole         bright region    9.5 ->   90.0 deg (grows, ln ratio +2.25); table score 2: consistent
+cortical log-polar map       bright region    4.5 ->   90.0 deg (grows, ln ratio +3.00); table score 2: consistent
+BH, hovering                 bright region   90.0 ->    4.7 deg (shrinks, ln ratio -2.95); table score 0: consistent
+aberration at high speed     bright region  180.0 ->    2.5 deg (shrinks, ln ratio -4.28); table score 0: consistent
+peripheral failure (G-LOC)   bright region   90.0 ->    4.5 deg (shrinks, ln ratio -3.00); table score 0: consistent
+5 of 5 curves agree with the table
+only a throat approached from outside and a spreading cortical front make the light grow;
+every gravitational or kinematic tunnel (hovering, speed) narrows as it strengthens.

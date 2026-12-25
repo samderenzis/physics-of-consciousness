@@ -1,0 +1,34 @@
+The cosmic clock: the earliest and the last date for any mind
+The temperature floor
+  H0                      2.1843e-18 /s, Hubble time 14.51 Gyr
+  asymptotic H            1.8078e-18 /s, H0 sqrt(Omega_Lambda)
+  T_dS now                2.6554e-30 K
+  T_dS asymptotic         2.1977e-30 K
+  microwave background    2.72548 K, above the floor by 30.1 orders
+
+  Landauer cost of one bit
+    body, 310 K            2.9667e-21 J
+    background, 2.73 K     2.6083e-23 J
+    floor                  2.1032e-53 J
+  so the floor makes a bit cheaper than a warm brain does by 1.411e+32
+
+What the whole horizon's matter buys, against what the horizon can hold
+  horizon radius          1.3725e+26 m
+  holographic capacity    3.2683e+122 bits = 10^122.51
+  matter inside it        2.9109e+52 kg
+  bits that buys at T_dS  1.0295e+122 bits = 10^122.01
+  ratio                   0.315000, against Omega_m = 0.315
+
+  the same ratio at other Hubble rates and matter fractions
+    H = 2.184e-18 /s   0.315000   0.300000   0.250000
+    H = 1.092e-18 /s   0.315000   0.300000   0.250000
+    H = 4.369e-18 /s   0.315000   0.300000   0.250000
+  the Hubble rate cancels, so the budget is a fixed fraction of the
+  memory in every epoch, and a colder universe buys no more of it
+
+The window for any arrangement at all
+  no carbon before the first stars, near 0.18 Gyr
+  now                     13.787 Gyr, 77 times that
+  stars stop forming near 10^14 yr, 7253 times the present age
+  so the window is open now and has been for most of its length,
+  which is the one cosmological fact every origin story must fit

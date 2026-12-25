@@ -1,0 +1,4 @@
+state: 256 numbers; schema: 3 numbers
+variance of the full state rebuilt from the schema: 51 %
+information (Gaussian estimate, 1 % resolution): state about 1821 bits, schema about 26 bits
+The schema has no variables for features, neurons or gains: a self-description built from it can say 'there is something, there, this strong' and nothing about what it is made of.

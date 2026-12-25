@@ -1,0 +1,11 @@
+Upward: a brain's moving blood as a gravitational source (dM = 1 g over 5 cm)
+  field change at   0.1 m: 3.34e-12 m/s^2 (3.3e-01 of a gravimeter's noise)
+  field change at   1.0 m: 3.34e-15 m/s^2 (3.3e-04 of a gravimeter's noise)
+  field change at  10.0 m: 3.34e-18 m/s^2 (3.3e-07 of a gravimeter's noise)
+  radiated at   0.1 Hz: 2.12e-66 W = 7.1e-46 bits/s = 3.1e-28 bits per age of universe
+  radiated at  10.0 Hz: 2.12e-54 W = 7.1e-34 bits/s = 3.1e-16 bits per age of universe
+  radiated at  40.0 Hz: 8.68e-51 W = 2.9e-30 bits/s = 1.3e-12 bits per age of universe
+
+Downward: gravity versus the membrane field on a sodium ion
+  resting membrane, 70 mV across 5 nm (1.4e+07 V/m): electric force 2.24e-12 N, Earth's gravity 3.75e-25 N, ratio 6.0e+12; an Earth mass would have to sit 2.6 m from the ion to match it
+  small field, 1 mV across 10 nm (1.0e+05 V/m): electric force 1.60e-14 N, Earth's gravity 3.75e-25 N, ratio 4.3e+10; an Earth mass would have to sit 30.8 m from the ion to match it

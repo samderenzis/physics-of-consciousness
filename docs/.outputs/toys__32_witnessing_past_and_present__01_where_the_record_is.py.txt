@@ -1,0 +1,55 @@
+Where the record is, target by target
+  target                                      distance      age        case               margin
+  a sealed room next door, 10 years ago              10 m 10.00 years  light gone        10.00 years
+  a battle 2000 years ago, 1000 km away           1e+06 m 2000.00 years  light gone        2000.00 years
+  the far side of the Earth, 1 second ago      1.27e+07 m     1.00 s  light gone          957.6 ms
+  the Moon, 1 second ago                       3.84e+08 m     1.00 s  outside the cone    282.2 ms
+  Mars at its mean distance, now               2.24e+11 m        now  outside the cone    12.5 min
+  Proxima Centauri b, 2 years ago                4.246 ly 730.50 days  outside the cone  820.35 days
+  Proxima Centauri b, 10 years ago               4.246 ly 10.00 years  light gone        5.75 years
+
+4 of these have had their light sweep past, 3 are still outside the past light cone.
+Note the Moon row: an event there one second ago is not in our past at all yet.
+The light cone cares about distance, not about whether the target is 'now'.
+
+If the escaped light could be reached, what would be there to collect
+  age of the scene        shell radius        photons into a 7 mm pupil      one photon every
+  43 ms (Earth's own light horizon)     1.36e-09 ly           5.75             173.9 ms
+  1 second                              3.17e-08 ly         0.0106              1.6 min
+  1 day                                  0.00274 ly       1.42e-12       2.22e+04 years
+  1 year                                       1 ly       1.07e-17       2.97e+09 years
+  100 years                                  100 ly       1.07e-21       2.97e+13 years
+  2000 years                               2e+03 ly       2.67e-24       1.19e+16 years
+
+The flux falls as the square of the age: a century-old scene is 10000 times
+fainter than a year-old one, which is the factor 100^2 exactly.
+
+For a 100 W scene one year old the pupil collects 1.1e-17 photons per second,
+which agrees with toy 18.1. The waiting time for a single photon is the
+reciprocal: 2.97e+09 years for the one-year-old scene, and
+2.97e+13 years for the century-old one.
+So the escaped light is not a record anyone could read, even standing on it.
+
+What intercepting the escaped light would actually take
+age of the scene       shell radius   area for 1 photon/s   baseline for 1 cm  in Earth-Moon
+1 second                0.002004 AU          3.619e-09 km2        2.267e+04 m      5.898e-05
+1 hour                     7.214 AU             0.0469 km2        8.162e+07 m         0.2123
+1 day                      173.1 AU              27.02 km2        1.959e+09 m          5.096
+1 year                 6.324e+04 AU          3.604e+06 km2        7.155e+11 m           1861
+
+The numbers are large, and they are not the reason this route fails. The shell recedes
+at exactly c, so nothing can overtake it: a detector has to be standing at the radius when
+the shell goes by. Where it has to stand is fixed by which past moment is wanted, so the
+route needs a detector pre-positioned by someone who already knew which moment would be
+asked for. That is the wall. The area and the baseline above are what would be left to pay
+after it had been climbed, and they grow as the square and the first power of the age.
+
+What this settles. Reading a past event from its own light is ruled out by a
+principle after all, and the arithmetic is the lesser half of it: the shell recedes
+at c and cannot be overtaken, so interception needs a detector already standing
+where the light will pass, placed by someone who knew in advance which moment
+would be wanted. An earlier draft of this toy called the route an arithmetic
+problem rather than a principled one, which understated it. Reading
+it from a local trace is ordinary physics, and toy 32.2 asks how long such a
+trace lasts. Reading an event outside the past light cone is the case that
+needs new physics, and it is the same wall as section 22's.

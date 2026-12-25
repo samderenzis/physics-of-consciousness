@@ -1,0 +1,2 @@
+aligned   : |E| at 1 cm = 3.280e+05, at 1 m = 3.591e-01 (ratio 9.1e+05)
+disordered: |E| at 1 cm = 3.143e+04, at 1 m = 5.434e-02 (ratio 5.8e+05)

@@ -1,0 +1,11 @@
+A 4-ball of radius 1 crossing our space at speed 0.5: radius of what we see
+  t:       -3.0  -2.5  -2.0  -1.5  -1.0  -0.5   0.0   0.5   1.0   1.5   2.0   2.5   3.0
+  radius:  0.00  0.00  0.00  0.66  0.87  0.97  1.00  0.97  0.87  0.66  0.00  0.00  0.00
+
+Horseshoe in 2-D: 1 connected piece
+  line at height 0.2: 2 separate piece(s)
+  line at height 0.5: 2 separate piece(s)
+  line at height 0.7: 2 separate piece(s)
+
+Random 16^3 object (15 % filled): 2498 bits; its shadow carries at most 98 bits (3.9 %)
+  objects sharing this one shadow: 2^3696

@@ -1,0 +1,8 @@
+read-out delay 0 steps, noise sd 0.5: tracking error without schema 0.99, with schema 1.04
+read-out delay 0 steps, noise sd 2.0: tracking error without schema 1.51, with schema 1.41
+read-out delay 1 steps, noise sd 0.5: tracking error without schema 1.22, with schema 1.21
+read-out delay 1 steps, noise sd 2.0: tracking error without schema 1.97, with schema 1.54
+read-out delay 2 steps, noise sd 0.5: tracking error without schema 2.14, with schema 1.35
+read-out delay 2 steps, noise sd 2.0: tracking error without schema 3.43, with schema 1.65
+read-out delay 3 steps, noise sd 0.5: tracking error without schema unstable, with schema 1.48
+read-out delay 3 steps, noise sd 2.0: tracking error without schema unstable, with schema 1.76

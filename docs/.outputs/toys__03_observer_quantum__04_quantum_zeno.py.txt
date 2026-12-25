@@ -1,0 +1,5 @@
+N =     1 measurements: survival 0.0000
+N =     8 measurements: survival 0.7331
+N =    35 measurements: survival 0.9319
+N =   148 measurements: survival 0.9835
+N =   621 measurements: survival 0.9960

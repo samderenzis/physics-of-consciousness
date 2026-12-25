@@ -1,0 +1,18 @@
+tau (N=1e6 Na+ ions, 310 K) = 5.2e-20 s
+neural dynamics: 1e-3 to 1e-1 s -> decoherence is ~2e+16 times faster
+
+how steeply a coherence time answers to temperature
+  Coulomb scattering (Tegmark's own channel): d ln tau / d ln T = +1.500
+  thermal occupation of a 1 GHz mode:         d ln tau / d ln T = -1.000
+  37 C -> 17.8 C: Coulomb tau falls to 0.909 of its value (9 % change)
+              an occupation-limited tau rises by 7 %
+
+how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
+  Q10 = 2.23 (37 to 27 C, awake range): Ea = 0.66 eV, d ln rate / d ln T = 25.3 at 32.0 C
+  Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.16 eV, d ln rate / d ln T = 45.9 at 20.5 C
+  Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.56 eV, d ln rate / d ln T = 23.0 at 10.0 C
+  so function's slope is 15 to 31 times the steepest decoherence slope
+  37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
+  against a factor of 1.10 in either coherence time
+  kT itself is 0.027 eV, so every decoherence slope here
+  is the slope of an energy of order kT, and function's is not.

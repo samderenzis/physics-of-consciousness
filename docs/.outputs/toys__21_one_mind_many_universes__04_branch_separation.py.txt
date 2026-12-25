@@ -1,0 +1,4 @@
+decoherence time                      one gamma moment, 25 ms      conscious access, 0.3 s
+1e-20 s (ions)                      log10 overlap = -1.09e+18     log10 overlap = -1.3e+19
+1e-13 s (microtubule, Tegmark)      log10 overlap = -1.09e+11     log10 overlap = -1.3e+12
+1e-4 s (Hagan et al. upper)              log10 overlap = -109     log10 overlap = -1.3e+03

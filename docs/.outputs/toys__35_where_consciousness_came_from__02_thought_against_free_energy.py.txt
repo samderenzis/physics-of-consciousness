@@ -1,0 +1,34 @@
+What one conscious moment costs, against what the universe has
+What one reported bit costs now
+  report rate             10 bits/s
+  brain power             20 W
+  so per reported bit     2.000 J
+  Landauer at 310 K       2.9667e-21 J
+  the brain is over it by 6.742e+20
+  one ignition window     6.00 J, carrying 3 reported bits
+
+The same bit at colder floors
+  body, 310 K            2.9667e-21 J, below the brain by 6.742e+20
+  background, 2.73 K     2.6083e-23 J, below the brain by 7.668e+22
+  de Sitter floor        2.1032e-53 J, below the brain by 9.509e+52
+
+  one human life reports  2.5246e+10 bits over 80 years
+  and spends              5.0492e+10 J doing it
+  that energy at the floor buys 2.4008e+63 bits, 9.509e+52 times the stream
+
+What a bound structure's matter would buy at the floor
+  Local Group baryons    2.6807e+58 J -> 1.2746e+111 bits
+                         or 5.049e+100 life-length streams of report,
+                         or 5.309e+47 lives at the brain's own 20 W
+  Milky Way stars        8.9357e+57 J -> 4.2487e+110 bits
+                         or 1.683e+100 life-length streams of report,
+                         or 1.770e+47 lives at the brain's own 20 W
+
+  so the bill is not what closes the window, and a theory that ends
+  consciousness with the stars needs a reason other than energy
+  Krauss and Starkman 2000: the horizon's own radiation cannot be
+  extracted for work without tapping the vacuum, so the cheap bits
+  are unreachable rather than dear, and by Dyson's T^2 scaling a mind
+  that cools to keep thinking runs out of states to distinguish
+  toy 35.1, this study: the whole matter budget of any epoch buys
+  only Omega_m of that epoch's memory, so no era is compute-rich

@@ -1,0 +1,21 @@
+An abandoned apparatus whose sensitivity was never the limit
+  Wackermann et al. (2003) recorded six EEG channels from pairs of subjects in
+  two shielded rooms and found departures in most non-stimulated subjects. Their
+  own abstract says no biophysical mechanism is known, and the journal printed
+  two comments with replies. The hardware was ordinary then and is cheap now.
+
+  design                                      places    threshold z    subjects for d = 0.3
+  as published: 6 channels, one latency            6        2.638        78
+  same rig, every latency sample                1500        4.149       192
+  a 256-channel cap, one latency                 256        3.725       155
+  a 256-channel cap, every latency sample      64000        4.940       272
+
+  Going from the published rig to a modern cap multiplies the places a departure
+  could be found by 10,667, lifts the threshold it must clear from 2.638 to 4.940,
+  and raises the subjects needed to hold a 0.3 effect from 78 to 272, a factor of 3.5.
+  So the better instrument costs about three times the subjects, unless the
+  channel and latency are fixed in advance. And if they are fixed in advance,
+  the extra channels were not what the experiment needed.
+
+expected fringe shift for v = 30 km/s: 0.441 fringe
+observed < ~0.02 fringe -> aether wind v < 6.4 km/s

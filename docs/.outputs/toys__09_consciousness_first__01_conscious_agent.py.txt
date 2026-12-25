@@ -1,0 +1,5 @@
+experience kernel E = D A P:
+ [[0.655 0.345]
+ [0.445 0.555]]
+stationary experience distribution: [0.563 0.437]; simulated: [0.565 0.435]
+entropy rate of the experience stream: 0.956 bits per cycle

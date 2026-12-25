@@ -1,0 +1,61 @@
+What "less detailed here" would have to mean, and what it predicts
+
+What arrives: 1e+07 bits a second. What gets out: 50.
+The narrowing is 5.30 orders of magnitude, and it is not in dispute.
+
+If a filter is what does the narrowing, loosening it is a measurable change
+in the rate, and the cost of seeing each size of loosening is this:
+
+  loosening   reportable rate becomes   trials to detect it
+      10 %                    55 bit/s            73
+      50 %                    75 bit/s             3
+     100 %                   100 bit/s             1
+    1000 %                   550 bit/s             1
+   10000 %                  5050 bit/s             1
+
+  A tenth more is cheap, 73 trials, and nobody has run it in
+  any altered state. That is the test the hypothesis is owed.
+
+Now the part that goes against it.
+
+  An experience described as taking in everything at once would need the
+  rate to rise by a factor of about 200,000 to match what arrives, which
+  is four and a half orders beyond anything measured in any state. No study
+  of psychedelics, hypoxia or recovered cardiac arrest reports a faster rate
+  of report. They report richer content, which is a different quantity.
+
+  So the hypothesis has two versions. The one about rate is cheap to test and
+  so far unsupported. The one about richness keeps the reports but gives up
+  the measured number, and then owes a new one: what richness is, in units
+  that two laboratories would read the same way. Until it has that, the
+  richness version predicts the reports it was built from and nothing else.
+
+So the measured narrowing is 5.30 orders and the reports would need
+a factor of 200,000 more, which is where the two versions part.
+
+(c) six pictures beside the filter, and what each adds:
+    slice        loosening the angle of the cut turns, so some content is lost as other content arrives
+                   -> a trade-off instead of a rise
+    tuning       loosening neighbouring modes bleed in
+                   -> content belonging to other people or other times
+    hologram     loosening the same whole at higher resolution
+                   -> no new regions, only sharper ones (no method for this yet)
+    decoder      loosening the unpacking improves
+                   -> errors with the structure of a wrong codebook, not absence
+    participant  loosening the part acts on the whole
+                   -> traffic running outward, which would leave a trace behind (no method for this yet)
+    window       loosening the moving now widens
+                   -> past and future content, scaling together
+    all 6 predict something the filter does not, and 4 of them are reachable with methods that exist.
+(d) the cheapest of those tests, because it needs no new instrument:
+    the filter says every dimension of an altered state rises together,
+    the slice says some fall as others rise, so the sign of the
+    correlation between two dimensions across a dose range decides it.
+    at |r| = 0.3: 125 subjects against a null of no relation, and only 34 to tell a trade-off from a rise
+    at |r| = 0.2: 288 subjects against a null of no relation, and only 75 to tell a trade-off from a rise
+    at |r| = 0.1: 1,164 subjects against a null of no relation, and only 294 to tell a trade-off from a rise
+    Published phenomenology datasets are already larger than that, so this
+    is a question for existing data rather than a new study.
+
+[figure] all 6 pictures beside the filter predict something it does not, 4 of them measurably,
+         and 34 subjects would tell a trade-off from a rise

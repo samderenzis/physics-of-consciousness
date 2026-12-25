@@ -1,0 +1,2 @@
+total-variation distance between trajectory endpoints and |psi|^2: 0.038
+fraction of trajectories that cross the symmetry axis: 0.000

@@ -1,0 +1,9 @@
+across the room, 3 m                                   9.42e+13 photons/s into one pupil (max 9.42e+13 bits/s)
+next town, 30 km (line of sight)                       9.42e+05 photons/s into one pupil (max 9.42e+05 bits/s)
+Moon distance                                           0.00575 photons/s into one pupil (max 0.00575 bits/s)
+1 light-year (where light from a scene 1 yr ago is)    9.47e-18 photons/s into one pupil (max 9.47e-18 bits/s)
+light leaves Earth's diameter in 43 ms; after that no light from a past scene is on Earth
+behind a wall or across the planet (no line of sight): 0 photons; past events: 0 photons on Earth
+event         1 s ago: its light is now a shell     3e+08 m out; a 1 m^2 detector on that shell catches 245 photons/s
+event  3.16e+07 s ago: its light is now a shell  9.46e+15 m out; a 1 m^2 detector on that shell catches 2.46e-13 photons/s
+event  3.16e+08 s ago: its light is now a shell  9.46e+16 m out; a 1 m^2 detector on that shell catches 2.46e-15 photons/s

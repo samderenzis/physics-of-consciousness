@@ -1,0 +1,15 @@
+pi_u/pi_p =    0.010: sensory weight exact 0.010, descent 0.010
+pi_u/pi_p =    0.022: sensory weight exact 0.021, descent 0.021
+pi_u/pi_p =    0.046: sensory weight exact 0.044, descent 0.044
+pi_u/pi_p =    0.100: sensory weight exact 0.091, descent 0.091
+pi_u/pi_p =    0.215: sensory weight exact 0.177, descent 0.177
+pi_u/pi_p =    0.464: sensory weight exact 0.317, descent 0.317
+pi_u/pi_p =    1.000: sensory weight exact 0.500, descent 0.500
+pi_u/pi_p =    2.154: sensory weight exact 0.683, descent 0.683
+pi_u/pi_p =    4.642: sensory weight exact 0.823, descent 0.823
+pi_u/pi_p =   10.000: sensory weight exact 0.909, descent 0.909
+pi_u/pi_p =   21.544: sensory weight exact 0.956, descent 0.956
+pi_u/pi_p =   46.416: sensory weight exact 0.979, descent 0.979
+pi_u/pi_p =  100.000: sensory weight exact 0.990, descent 0.990
+weak sensory precision (prior dominates)  : mean percept 0.09, spread 0.05
+strong sensory precision                  : mean percept 0.91, spread 0.45

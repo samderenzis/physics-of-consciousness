@@ -1,0 +1,62 @@
+The receiving side: whose limit is it, the instrument's or the body's?
+  best magnetometer reported   160 aT/rtHz at 40 Hz, in 0.45 cm^3
+  thermal noise of body tissue 100 aT/rtHz, the review's own ultimate limit
+  the device sits at           1.60 times that floor
+  So the magnetic route is no longer instrument limited. What stands in the way
+  is the subject being warm, and no better magnetometer removes that.
+
+  How far a brain's own field can be followed, in one second:
+  signal                        at the scalp      floor used     range
+  alpha rhythm                    1.50 pT      body         0.74 m
+  alpha rhythm                    1.50 pT      device       0.63 m
+  evoked field                    0.10 pT      body         0.30 m
+  evoked field                    0.10 pT      device       0.26 m
+  The furthest of those is 0.74 m. Not kilometres: less than arm's length.
+
+  At the antipodal baseline of 12,742 km the same field is 1.96e-38 T,
+  short of the floor by 5.11e+21. Averaging buys 1/sqrt(t), so closing it
+  takes 2.61e+43 s, which is 6e+25 times the age of the universe.
+  Range grows as the sixth root of time, so doubling it costs 64 times as long.
+
+Check the law against the published standard
+  threshold field            8.14 mT at 20 Hz
+  in-situ field for it       53 mV/m (C95.6, as Hirata et al. report it)
+  loop radius that gives it  10.4 cm, from r = E / (pi f B)
+  checking forwards          pi f r B = 53 mV/m, as required
+  Hirata et al. report that anatomically detailed models put the brain field 10% to 70%
+  above the standard's value, so a single loop radius is a simplification of their result.
+
+The same law at other fields, with the same 10.4 cm loop:
+  case                                           f (Hz)      B (T)     E (V/m)   vs threshold
+  magnetophosphene threshold                     20.00    8.1e-03       0.053    1.00e+00
+  power line at 1 m, 60 Hz                       60.00    1.0e-06    1.95e-05    3.69e-04
+  Schumann fundamental, section 13                7.83    1.0e-12    2.55e-12    4.81e-11
+  Schumann 2nd mode                              14.30    1.0e-12    4.66e-12    8.78e-11
+  brain's own field at the scalp (MEG)           10.00    1.0e-13    3.26e-13    6.14e-12
+  hypothetical 40 Hz field at MEG strength       40.00    1.0e-13     1.3e-12    2.46e-11
+
+The Schumann fundamental falls short of the measured threshold by a factor of 2.08e+10.
+To close that gap by frequency alone, since E is linear in f, the field would
+have to oscillate at about 4.16e+11 Hz, which is far outside any
+rhythm a brain produces and far above where tissue stops following a field at all.
+So the shortfall cannot be argued away by picking a different brain rhythm.
+
+What this does and does not show. It does not show that a weak field has no
+effect: the phosphene threshold is a threshold for one coarse conscious report,
+not for every physical consequence. It shows that any theory invoking an external
+field at picotesla strength must say what couples to it, because induction at that
+strength delivers a field roughly ten orders of magnitude below the weakest effect
+on experience anyone has measured.
+
+It also does not touch the brain's own electric field inside the skull, and that
+distinction matters for section 4. The rows above start from a magnetic flux density
+measured outside the head and induce a field from it. The brain's endogenous local
+field potentials are electric fields in tissue, of order volts per metre, which is
+already above the 53 mV/m threshold rather than below it. So a theory built on the
+brain's own field in situ is not constrained by this calculation at all; a theory
+built on an external magnetic field at picotesla strength is. The MEG rows above are
+the field that leaks out, not the field the tissue sits in.
+
+Falsifier: a replicated perceptual or behavioural effect of an applied field at
+picotesla strength, with a sham-exposure control and the exposure measured at the
+head, would show that the induced-field route is not the binding constraint.

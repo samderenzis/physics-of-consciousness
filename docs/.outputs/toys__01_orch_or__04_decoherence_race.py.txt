@@ -1,0 +1,5 @@
+tau_D =   1e-13 s: P(OR first) = 0.000e+00 (Monte Carlo 0.000e+00)
+tau_D =   1e-04 s: P(OR first) = 2.669e-109 (Monte Carlo 0.000e+00)
+tau_D =   1e-02 s: P(OR first) = 8.208e-02 (Monte Carlo 7.770e-02)
+tau_D =   1e+00 s: P(OR first) = 9.753e-01 (Monte Carlo 9.769e-01)
+Even at Hagan et al.'s 1e-4 s, P(OR first) = exp(-250): an isolated 25 ms OR needs protection mechanisms the toy does not have, or many parallel attempts.

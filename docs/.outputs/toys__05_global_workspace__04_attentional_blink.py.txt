@@ -1,0 +1,26 @@
+lag  100 ms: P(T2 seen) = 0.40
+lag  175 ms: P(T2 seen) = 0.39
+lag  250 ms: P(T2 seen) = 0.53
+lag  325 ms: P(T2 seen) = 0.63
+lag  400 ms: P(T2 seen) = 0.72
+lag  475 ms: P(T2 seen) = 0.84
+lag  550 ms: P(T2 seen) = 0.92
+lag  625 ms: P(T2 seen) = 0.95
+lag  700 ms: P(T2 seen) = 0.98
+lag  775 ms: P(T2 seen) = 0.98
+lag  850 ms: P(T2 seen) = 0.99
+lag  925 ms: P(T2 seen) = 1.00
+lag 1000 ms: P(T2 seen) = 1.00
+median T1 episode = 331 ms; the blink recovers around that lag, which is circular: that lag was put in as a parameter.
+T2's drive is 0.35; the fold is 0.22494, so inhibition above 0.1251 already keeps an ignited T1 from letting T2 through. This toy uses 0.6, which is 4.8 times that.
+  inhibition 0.050: P(T2 seen) at a 200 ms lag = 0.76
+  inhibition 0.100: P(T2 seen) at a 200 ms lag = 0.44
+  inhibition 0.125: P(T2 seen) at a 200 ms lag = 0.44
+  inhibition 0.200: P(T2 seen) at a 200 ms lag = 0.43
+  inhibition 0.600: P(T2 seen) at a 200 ms lag = 0.46
+From a 400 ms lag on, P(T2 seen) matches P(release < 100 + lag) to within 0.07: the recovery limb is the release-time distribution this toy was given, not a result.
+  dynamical noise 0.05: blink floor at a 175 ms lag = 0.22
+  dynamical noise 0.10: blink floor at a 175 ms lag = 0.37
+  dynamical noise 0.20: blink floor at a 175 ms lag = 0.44
+  dynamical noise 0.30: blink floor at a 175 ms lag = 0.45
+So the floor is set by the noise and the recovery by the release time, both chosen, and the inhibition that is supposed to do the explaining is saturated. The serial-workspace claim is testable all the same, and this is the test it needs: the recovery limb should be the distribution of T1's own processing time, measurable as T1's reaction times in the same subjects.

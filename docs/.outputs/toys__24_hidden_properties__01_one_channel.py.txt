@@ -1,0 +1,5 @@
+Visible matter alone gives 80 km/s at 40 kpc; observed 140 km/s
+Hidden mass needed inside 40 kpc: 1.22e+11 solar masses (2.0 times the visible)
+Cored isothermal halo fits with rms error 0.0 % (core 4.0 kpc)
+NFW halo, a different shape, fits with rms error 0.9 % (scale 24.7 kpc)
+Yet their hidden density at 1 kpc differs by a factor 2.5

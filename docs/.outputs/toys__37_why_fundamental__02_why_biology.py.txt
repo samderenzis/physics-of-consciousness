@@ -1,0 +1,60 @@
+Why living matter and not a rock
+
+1. Far from equilibrium: dissipation per kilogram
+
+   human brain                        14.3 W/kg              1 x a brain
+   human body at rest                 1.43 W/kg            0.1 x a brain
+   bacterial culture                     1 W/kg           0.07 x a brain
+   the Sun, mass averaged         0.000192 W/kg       1.35e-05 x a brain
+   granite in a warm room            1e-12 W/kg          7e-14 x a brain
+
+   brain against granite: a factor of 1.43e+13, about 13 orders of magnitude
+   This is the only candidate that separates living from dead by
+   anything like the margin the question needs. It also makes the Sun
+   less of a candidate than a bacterium, which is the right answer.
+
+2. Near criticality: the gain in susceptibility
+
+   mean field    10% off:     10.0  3% off:     33.3  1% off:    100.0
+   3D Ising      10% off:     17.3  3% off:     76.5  1% off:    297.9
+   2D Ising      10% off:     56.2  3% off:    462.4  1% off:   3162.3
+
+   the largest gain on offer is 3162, or 3.5 orders of magnitude
+   Criticality is often given as the answer to this question, and it
+   is not large enough to be one on its own. It sharpens a coupling
+   that already exists; it does not create a difference in kind.
+
+3. The other three, and what each can and cannot deliver
+
+   Integration and recurrence
+     Selectivity: unbounded in principle, since a rock's recurrence is
+     nil, but the measure itself is disputed and uncomputable at scale,
+     so no number can be put here honestly. That is its weakness.
+
+   Quantum-sensitive chemistry, the radical pair being the clear case
+     Zeeman energy in Earth's field: 9.27e-28 J = 2.17e-07 kT
+     That is 4615061 times UNDER the thermal quantum, so the
+     effect cannot work by energy. It works because spin coherence
+     outlasts the reaction, which is a timing argument, not a size one.
+     Selectivity: real but narrow, since it needs the specific chemistry.
+
+   Selected for by evolution
+     Selectivity: whatever it was when selection began, which this
+     answer does not supply. It explains why a coupling would be kept,
+     never why there was one to keep. On its own it is not an answer.
+
+Where that leaves the question
+
+   dissipation           13.2 orders, and it is measurable today
+   criticality            3.5 orders, and it needs a coupling already there
+   integration            n/a  unbounded in words, uncomputable in practice
+   radical pairs          n/a  works by coherence time, not by coupling size
+   evolution              n/a  explains keeping a coupling, not having one
+
+   Only one of the five answers the question as asked. That is worth
+   saying plainly, because the other four are quoted as though they do.
+   It also gives the idea its sharpest test: a coupling that tracks
+   dissipation should show in a cell culture as readily as in a brain,
+   and a culture can be anaesthetised, starved and warmed on a bench.
+
+[figure] dissipation beats the best criticality gain by a factor of 4.52e+09, or 3.8 times as many orders

@@ -1,0 +1,11 @@
+global state invariant under (clock tick x U): overlap 1.000000
+sharp conditioning reproduces Schrodinger evolution: max error 9.5e-16
+reference width    0 ticks (period 32): fidelity with the true moment 1.000
+reference width    1 ticks (period 32): fidelity with the true moment 0.990
+reference width    2 ticks (period 32): fidelity with the true moment 0.963
+reference width    4 ticks (period 32): fidelity with the true moment 0.867
+reference width    8 ticks (period 32): fidelity with the true moment 0.646
+reference width   16 ticks (period 32): fidelity with the true moment 0.504
+reference width   32 ticks (period 32): fidelity with the true moment 0.500
+a sharp reference gives one located moment; a vague one gives a blur that tends to 0.5, the
+average over all moments: nothing perspectival survives without a reference.

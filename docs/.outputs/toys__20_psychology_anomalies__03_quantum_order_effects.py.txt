@@ -1,0 +1,8 @@
+QQ equality, quantum models (random states and projectors):
+  dimension 2: max |QQ deviation| 6.7e-16; mean |order effect| 0.135
+  dimension 3: max |QQ deviation| 6.7e-16; mean |order effect| 0.090
+  dimension 5: max |QQ deviation| 6.7e-16; mean |order effect| 0.060
+classical consistency-shift model: mean |QQ deviation| 0.049, mean |order effect| 0.039
+conjunction fallacy: P(feminist) = 0.500, P(bank teller) = 0.030, P(feminist, then bank teller) = 0.164
+the sequential judgement exceeds the single one, as people's answers do; classical
+probability forbids it (P(A and B) <= P(B))

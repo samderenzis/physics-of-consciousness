@@ -1,0 +1,64 @@
+Piecing a whole together from fragments, honestly
+
+Why a composite built by pooling gets worse, not better
+
+  from   5 accounts, a union collects 4/4 real themes and 3/40 rare ones
+  from  20 accounts, a union collects 4/4 real themes and 17/40 rare ones
+  from 100 accounts, a union collects 4/4 real themes and 38/40 rare ones
+  from 465 accounts, a union collects 4/4 real themes and 40/40 rare ones
+
+  A union takes every feature any account mentions, so it collects
+  more of the rare ones as the pool grows. At 465 accounts it has
+  nearly all of them, and the composite describes a person who
+  reported everything, which is nobody. The method that looks most
+  generous to the reports is the one that distorts them most.
+
+What a frequency threshold does instead
+
+     threshold    real themes kept    rare ones kept
+           5%                   4                 0
+          10%                   4                 0
+          20%                   4                 0
+          30%                   3                 0
+          50%                   1                 0
+
+  Any threshold above the rare rate of 3 per cent removes all forty
+  rare features at once, and a threshold of 30 per cent costs one real
+  theme. So the method is: report each feature with the fraction of
+  accounts that gave it, set the threshold above the noise floor, and
+  say what the threshold was. The threshold is the whole of the method,
+  and a composite published without one cannot be read.
+
+Where the accounts conflict
+
+  "the return was chosen"
+    against "the return was imposed"
+    both are reported; the census and the review each record both
+  "the being was identified by the person's own religion"
+    against "the being was unidentified"
+    identification tracks the culture, the encounter does not
+  "the message came in words"
+    against "the message came as direct knowing"
+    nobody has published the split, so neither side has a number
+
+  A composite that smooths these picks one side silently. Shown side
+  by side they are data: the first pair says the return is not one
+  thing, the second separates the encounter from its identification,
+  and the third is the gap that one interview question would close.
+
+What a composite can and cannot be
+
+  It can be: a table of features, each with how many accounts gave it,
+  a stated threshold, and conflicting pairs shown as pairs.
+
+  It cannot be: a narrative. The moment the features are written as
+  one person's story, the story has a shape no account reported, and
+  a reader cannot tell which parts came from 70 per cent of accounts
+  and which from 3 per cent. The 2023 systematic review's own
+  conclusion points the same way: it found the content similar across
+  cultures and religions and the differences sitting in the
+  explanation and the interpretation. A composite of content is
+  defensible. A composite of interpretation is an invention.
+
+[figure] a union over 465 accounts collects 40 of 40 rare features;
+         a threshold of 5% keeps every real theme and none of them, and 3 conflicting pairs stay as pairs

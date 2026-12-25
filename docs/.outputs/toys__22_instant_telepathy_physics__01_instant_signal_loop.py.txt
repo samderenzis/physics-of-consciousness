@@ -1,0 +1,33 @@
+
+how fast a link has to be before the order reverses in a frame we already move in
+frame                                            beta   reverses above   across the Earth
+solar system through the microwave background  1.234e-03           811 c            52.4 us
+Earth around the Sun                        1.001e-04          9993 c             4.3 us
+projected on the equatorial plane that last figure is 52.0 us, which is toy 22.2's
+daily swing across the Earth, as it has to be: the swing and the reversal are the same quantity
+the published bounds on a nonlocal influence, above 1e4 c, are already past the 811 c the
+microwave-background frame reverses, so any speed those experiments still allow is backwards
+in time in the one frame cosmology singles out (toy 22.2 for the bounds)
+distance                  v     answer arrives (Alice frame)
+Earth-Moon            0.001                     +0.999     s
+Earth-Moon            0.100                     +0.877     s
+Earth-Moon            0.500                     +0.514     s
+Earth-Mars (mean)     0.001                     +0.249     s
+Earth-Mars (mean)     0.100                        -74     s
+Earth-Mars (mean)     0.500                       -374     s
+1 light-year          0.001                  -3.16e+04     s
+1 light-year          0.100                      -36.5  days
+1 light-year          0.500                       -183  days
+Alpha Centauri        0.001                      -1.55  days
+Alpha Centauri        0.100                       -155  days
+Alpha Centauri        0.500                       -774  days
+
+the same frame at 369.82 km/s, and the swing against two clocks
+    the window itself                         52.43 us
+    a 300 ms conscious moment holds           5722 of them
+    the window holds, in 10 ns clock ticks      5243
+    So the ordering is unmeasurable inside one conscious moment and far above
+    what the clocks can resolve: the timing is not what stands in the way.
+
+[figure] the frame moves at 369.82 km/s, the window is 52.43 us,
+         which is 5722 windows to a conscious moment and 5243 clock ticks wide

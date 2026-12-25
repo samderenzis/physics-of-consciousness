@@ -1,0 +1,7 @@
+   eps  residual corr  n for 80% power   simulated power at that n
+  0.50         0.2000              194                        0.80
+  0.30         0.0826             1150                        0.80
+  0.20         0.0385             5304                        0.80
+  0.10         0.0099            80065                        0.80
+eps = 0 (hidden property with no effect): false-alarm rate 0.046 at n = 2000; no sample size ever finds it
+Detecting eps = 0.05 would need about 1,262,106 paired measurements

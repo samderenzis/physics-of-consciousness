@@ -1,0 +1,27 @@
+Reported (Cogitate Consortium 2025):
+  GNW: onset responses in PFC, but no offset ignition in any of 655 PFC electrodes,
+       from 31 patients, with BF01 > 3 at every prefrontal electrode.
+  IIT: no sustained content-specific synchronisation in posterior cortex;
+       the effects were brief (under 0.75 s) and low-frequency (2 to 25 Hz),
+       with BF01 = 1.15 to 4.9, and gamma connectivity was found but not sustained;
+       some posterior activity did track stimulus duration.
+
+What the two nulls exclude (derived here)
+  the offset null, by the electrode:
+    0 of 655 -> at most 0.456 % of sites, 1 in 219, or 2.99 electrodes
+    1 of 655 (exploratory pass) -> at most 0.722 %, 1 in 138; the one electrode loosens it by 1.58
+  the offset null, by the patient (ignition is predicted of a brain):
+    0 of 31 -> at most 9.21 %, 1 in 10.9
+    the two bounds differ by 20.2, and only the theory says which unit is right
+    to bound the share at 1 % by the patient takes 299 patients with no offset ignition,
+    which is 9.6 times this test's iEEG sample of 31
+  evidential weight, from even odds:
+    offset, BF01 > 3 at every electrode -> null at 75.0 % or better
+    synchrony, BF01 = 1.15 to 4.9 -> null at 53.5 % to 83.1 %
+    so the offset null carries at least 2.61 times the weakest synchrony null
+  the synchrony found lasted up to 0.75 s:
+    0.5 s stimulus: covers the whole trial, so the prediction was met
+    1.0 s stimulus: covers 75 %, short by 0.25 s
+    1.5 s stimulus: covers 50 %, short by 0.75 s
+    2 of the 3 durations can bear on "as long as the experience"
+  for scale, the whole test included 237 participants across all three methods.

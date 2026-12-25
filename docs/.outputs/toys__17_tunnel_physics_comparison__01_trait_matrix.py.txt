@@ -1,0 +1,15 @@
+ranking by total score (max 18):
+  BH, hovering                 10   full matches: tunnel shape, dark, light at end, speed or pull, time distortion, point of no return
+  inner (Cauchy) horizon        9   full matches: time distortion, point of no return
+  cortical log-polar map        9   full matches: tunnel shape, dark, light at end, light grows on approach, speed or pull
+  traversable wormhole          8   full matches: tunnel shape, light grows on approach, place beyond
+  aberration at high speed      8   full matches: tunnel shape, dark, light at end, speed or pull, time distortion
+  Einstein-Rosen bridge         6   full matches: point of no return
+  peripheral failure (G-LOC)    6   full matches: tunnel shape
+  BH, free fall                 5   full matches: point of no return
+  lensing and photon rings      4   full matches: 
+traits no structure reproduces fully: sounds, life review
+traits only spacetime structures reproduce: time distortion, point of no return, place beyond
+traits only neural structures reproduce: 
+robustness: 17 of 104 one-point changes unseat or tie the top structure (BH, hovering)
+best pair taken together: inner (Cauchy) horizon + cortical log-polar map, combined 15 of 18

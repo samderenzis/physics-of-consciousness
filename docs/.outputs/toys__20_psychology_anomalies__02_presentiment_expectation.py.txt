@@ -1,0 +1,11 @@
+10000 simulated participants, 30 trials each, one third arousing; no foresight anywhere
+design                                beta  per-person d      z  pooled d      z
+each picture drawn independently       0.0         0.016    1.6     0.005    1.2
+each picture drawn independently       0.1         0.061    6.1    -0.003   -0.8
+each picture drawn independently       0.3         0.183   18.3    -0.001   -0.2
+fixed 10 of 30, shuffled               0.0         0.004    0.4     0.001    0.4
+fixed 10 of 30, shuffled               0.1         0.068    6.8     0.026    6.7
+fixed 10 of 30, shuffled               0.3         0.169   16.9     0.063   16.2
+independent draws + pooled analysis: no effect, as it should be. Fixed counts: an effect under
+either analysis. Per-person averaging: an effect even with independent draws (finite-sequence
+bias). Neither needs foresight; both are removed by independent draws and a pooled or modelled analysis.

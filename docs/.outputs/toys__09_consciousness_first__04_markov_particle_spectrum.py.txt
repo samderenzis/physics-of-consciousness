@@ -1,0 +1,11 @@
+period d =  2: slowest oscillation frequency 0.5000 (1/d = 0.5000), damping 0.2231
+period d =  3: slowest oscillation frequency 0.3172 (1/d = 0.3333), damping 0.1574
+period d =  4: slowest oscillation frequency 0.2324 (1/d = 0.2500), damping 0.0992
+period d =  5: slowest oscillation frequency 0.1838 (1/d = 0.2000), damping 0.0664
+period d =  6: slowest oscillation frequency 0.1522 (1/d = 0.1667), damping 0.0472
+period d =  7: slowest oscillation frequency 0.1300 (1/d = 0.1429), damping 0.0351
+period d =  8: slowest oscillation frequency 0.1134 (1/d = 0.1250), damping 0.0271
+period d =  9: slowest oscillation frequency 0.1007 (1/d = 0.1111), damping 0.0215
+period d = 10: slowest oscillation frequency 0.0905 (1/d = 0.1000), damping 0.0175
+period d = 11: slowest oscillation frequency 0.0822 (1/d = 0.0909), damping 0.0145
+period d = 12: slowest oscillation frequency 0.0753 (1/d = 0.0833), damping 0.0122

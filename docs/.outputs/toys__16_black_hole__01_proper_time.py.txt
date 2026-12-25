@@ -1,0 +1,63 @@
+black hole                    r_s     tau_in    tau_max   moments fade e-fold
+stellar (10 Msun)        2.95e+04    65.7 us     155 us  0.000516      197 us
+Sgr A* (4.3e6 Msun)      1.27e+10     28.2 s   1.11 min       222    1.41 min
+M87* (6.5e9 Msun)        1.92e+13     11.9 h     1.16 d  3.35e+05      1.48 d
+TON 618 (4e10 Msun)      1.18e+14     3.04 d     7.16 d  2.06e+06      9.12 d
+fading of a collapsing body's total light, from the circular photon orbit:
+  instability rate lambda = 0.192450 c^3/(G M), e-folding time 5.1962 G M/c^3
+  the closed form 3 sqrt(3) G M/c^3 = 5.1962, agreeing to 1.0e-08
+  over 12 r_s/c (= 24 G M/c^3) the light falls by a factor 101.4, so about 100 times
+  stellar (10 Msun)      e-folding time 256 us
+  Sgr A* (4.3e6 Msun)    e-folding time 1.83 min
+  M87* (6.5e9 Msun)      e-folding time 1.93 d
+  TON 618 (4e10 Msun)    e-folding time 11.8 d
+
+How long the horizon takes to cross you, in your own time
+  one cortical column        0.0005 m   1.668e-12 s
+  a head, front to back         0.2 m   6.671e-10 s
+  a whole body                  1.8 m   6.004e-09 s
+  a null surface sweeps past at c in every frame, so this is the same for a
+  stellar hole and for TON 618: the crossing has no mass in it at all
+
+  against the fastest things a brain does:
+    a synaptic delay          0.001 s =  1.499e+06 head crossings
+    one gamma cycle           0.025 s =  3.747e+07 head crossings
+    workspace ignition          0.3 s =  4.497e+08 head crossings
+  So no theory of consciousness that runs on neural dynamics can register the
+  crossing as an event: the fastest of them is over a million crossings long.
+  Whatever a horizon does to a mind, it does not do it at the horizon.
+
+What a sender's report rate does, seen from far away
+  hovering at 1.01 r_s       factor 9.9504e-02 -> 10 bits/s arrives as 9.9504e-01 bits/s
+  hovering at 1.001 r_s      factor 3.1607e-02 -> 10 bits/s arrives as 3.1607e-01 bits/s
+  hovering at 1 + 1e-6 r_s   factor 1.0000e-03 -> 10 bits/s arrives as 1.0000e-02 bits/s
+  Earth's surface against a GPS orbit     factor 0.999999999471 -> a difference of 5.29e-09 bits/s
+  Anything carried through spacetime slows with the sender's depth in the well.
+  A channel with no fall-off has no reason to, so a rate that does not redshift
+  would tell the two apart. The Earth-scale version is 5e-9 bits/s, which is why
+  the test is decisive only beside a compact object and is an argument here
+  rather than an experiment.
+rotating holes, fall along the spin axis: proper time from outer to inner horizon
+black hole                  a=0.0      a=0.5      a=0.9    a=0.998
+stellar (10 Msun)         65.7 us    70.4 us    41.5 us    6.22 us
+Sgr A* (4.3e6 Msun)        28.2 s     30.3 s     17.8 s     2.68 s
+M87* (6.5e9 Msun)          11.9 h     12.7 h     7.49 h     1.12 h
+TON 618 (4e10 Msun)        3.04 d     3.26 d     1.92 d     6.91 h
+relative to a=0 the trusted interior time is 1.073 at a=0.5, 0.632 at a=0.9, 0.095 at a=0.998: modest spin lengthens it slightly, near-maximal spin cuts it about tenfold
+redshift factor 1e+02 reached at r = 1 + 2.0e-02 r_s, after 20.39 r_s/c of proper time but 44.4 r_s/c of far-observer time
+redshift factor 1e+04 reached at r = 1 + 2.0e-04 r_s, after 20.41 r_s/c of proper time but 53.7 r_s/c of far-observer time
+redshift factor 1e+06 reached at r = 1 + 2.0e-06 r_s, after 20.42 r_s/c of proper time but 62.9 r_s/c of far-observer time
+the infaller reaches the horizon after 20.42 r_s/c of proper time; the far observer never sees it arrive
+hovering clocks: one hovering second in distant seconds
+  r = 2.0 r_s: 1.41, r = 1.1 r_s: 3.32, r = 1.01 r_s: 10, r = 1.0001 r_s: 100
+outside history an infaller still receives after crossing: Delta v = 0.2804 r_s/c (numerical 0.2804), during 0.667 r_s/c of its own remaining life
+  stellar (10 Msun)      last   27.6 us of outside events seen from inside; inside life 65.7 us; nothing sent from inside ever arrives
+  Sgr A* (4.3e6 Msun)    last    11.9 s of outside events seen from inside; inside life 28.2 s; nothing sent from inside ever arrives
+  M87* (6.5e9 Msun)      last    4.99 h of outside events seen from inside; inside life 11.9 h; nothing sent from inside ever arrives
+  TON 618 (4e10 Msun)    last    1.28 d of outside events seen from inside; inside life 3.04 d; nothing sent from inside ever arrives
+'now' at the crossing, Schwarzschild time versus the infaller's own (Painleve-Gullstrand) time:
+  r = 1 + 1e-02: Schwarzschild t =     3.31, proper time = -0.677 (r_s/c, arbitrary zero)
+  r = 1 + 1e-04: Schwarzschild t =     7.93, proper time = -0.667 (r_s/c, arbitrary zero)
+  r = 1 + 1e-08: Schwarzschild t =    17.14, proper time = -0.667 (r_s/c, arbitrary zero)
+  r = 1 + 1e-12: Schwarzschild t =    26.35, proper time = -0.667 (r_s/c, arbitrary zero)
+Schwarzschild 'now' never reaches the crossing; the infaller's own 'now' does. A link tied to the first freezes like the image; a link tied to the second carries news out of the hole.

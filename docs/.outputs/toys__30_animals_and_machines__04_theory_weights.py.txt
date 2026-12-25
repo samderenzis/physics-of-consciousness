@@ -1,0 +1,6 @@
+adult human                       : weighted score 5-95 % range 1.00 to 1.00 (median 1.00); with all weight on one theory it could be anywhere from 1.00 to 1.00
+octopus                           : weighted score 5-95 % range 0.63 to 0.89 (median 0.77); with all weight on one theory it could be anywhere from 0.50 to 1.00
+honeybee                          : weighted score 5-95 % range 0.43 to 0.77 (median 0.61); with all weight on one theory it could be anywhere from 0.00 to 1.00
+feed-forward image classifier     : weighted score 5-95 % range 0.01 to 0.10 (median 0.04); with all weight on one theory it could be anywhere from 0.00 to 0.25
+recurrent embodied RL agent       : weighted score 5-95 % range 0.29 to 0.63 (median 0.45); with all weight on one theory it could be anywhere from 0.00 to 1.00
+transformer-style language model  : weighted score 5-95 % range 0.08 to 0.32 (median 0.18); with all weight on one theory it could be anywhere from 0.00 to 0.50

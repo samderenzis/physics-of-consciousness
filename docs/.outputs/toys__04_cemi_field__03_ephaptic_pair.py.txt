@@ -1,0 +1,79 @@
+kappa =   0.0 mV: spikes  35/ 40, mean spike offset  13.62 ms
+kappa =   2.0 mV: spikes  38/ 42, mean spike offset   9.03 ms
+kappa =   4.0 mV: spikes  42/ 43, mean spike offset   3.40 ms
+kappa =   6.0 mV: spikes  44/ 44, mean spike offset   1.90 ms
+kappa =   8.0 mV: spikes  46/ 46, mean spike offset   1.40 ms
+kappa =  10.0 mV: spikes  49/ 49, mean spike offset   1.10 ms
+kappa =  12.0 mV: spikes  53/ 53, mean spike offset   0.90 ms
+kappa =  14.0 mV: spikes  57/ 57, mean spike offset   0.80 ms
+kappa =  16.0 mV: spikes  64/ 64, mean spike offset   0.80 ms
+
+what the applied-field test of a field theory has to deliver
+  80 % of scalp current is lost before the cortex (80 +- 5 % measured)
+  so 1 mV/mm in a human brain needs 4 to 6 mA at the scalp
+  a conventional 1 mA protocol reaches 0.17 to 0.25 mV/mm, that is 17 to 25 % of the threshold
+  a conventional 2 mA protocol reaches 0.33 to 0.50 mV/mm, that is 33 to 50 % of the threshold
+  the shortfall is a factor of 2 to 6
+  and the one human reading that did move needed above 4.5 mA
+  so a null result below 4 mA tests the protocol, not the theory
+  A second intracranial measurement puts it lower: 0.8 V/m at 2 mA peak over
+  cortex, so 1.00 mV/mm would need 2.5 mA, which is 1.6 to 2.4 times less than
+  the figure above. The likely reason is peak against target: a peak somewhere in
+  cortex is easier to reach than a given field at a chosen place. Both are
+  reported, because the conclusion survives either: a conventional 2 mA
+  protocol still falls short of 1.00 mV/mm on both readings.
+  The same numbers cut the other way. At a dose that does arrive, the field
+  is changing spike timing directly, and every theory that cares about
+  spiking predicts that too, so one intervention cannot tell them apart.
+  The falsifier asks for field coupling to be disrupted without disrupting
+  synapses, and a field above 1.00 mV/mm does exactly that, but it also does
+  the thing the rival theories need, so a positive result is ambiguous.
+  What separates them is the shape of the dose response: this theory says
+  awareness tracks the field's own coupling, so holding the spiking change
+  fixed while varying the field's geometry should still move awareness.
+  That experiment has not been run, and the falsifier does not ask for it.
+
+the floor the field has to clear: a neuron's own noise
+  Johnson noise across 100 Mohm in 100 Hz at 310 K is 13.1 uV
+  across a 10 um soma that is a gradient of 1.31 mV/mm
+  over the textbook spread of resistance, bandwidth and size: 0.17 to 3.93 mV/mm
+  measured threshold for changing spiking: 1.00 mV/mm
+  so the measured threshold sits inside the thermal range, near its middle
+  (geometric mean of the range 0.81 mV/mm)
+  and thermal is the floor only in principle: channel noise, the real
+  dominant source, is reported 1e+03 above it, so the true floor is higher
+  no later stage recovers a signal below it, by the data-processing inequality
+
+what a dedicated organ buys, and what cortex lacks
+  cortex responds at 1.00 mV/mm; a shark responds at 5.0e-07 mV/mm
+  the shark's organ is 2.0e+06 times more sensitive to a gradient
+  how: a 10 cm canal turns that gradient into 50 nV
+  which is still 262 times under one cell's 13.1 uV of thermal noise
+  so it needs 6.85e+04 independent samples; at 100 Hz for 1 s that is 1e+02
+  leaving about 7e+02 receptor cells to average over, which an ampulla has
+  a detector needs a long conductive antenna and independent averaging
+  cortex has a 10 um scale and noise that is correlated, not independent
+  which is why biology built a separate organ rather than using the brain
+
+the single-photon case, priced against thermal energy
+    one 500 nm photon carries           3.973e-19 J
+    kT at body temperature is          4.280e-21 J
+    so the photon carries              92.8 times kT
+    That settles what the single-photon result does and does not show. It is
+    not an example of detecting something below the thermal noise floor: the
+    quantum sits about two orders of magnitude above kT, so the difficulty is
+    isolating one absorption in space and time, not pulling a signal out from
+    under the noise. The retina solves an isolation problem with a dedicated
+    amplifying cascade whose gain is tuned by recent light, across about nine
+    orders of dynamic range.
+    A nudge at a neuron's threshold is the opposite case in the one respect
+    that matters. It is offered as a sub-thermal influence, far below kT, and
+    no amount of amplification helps there, because an amplifier multiplies
+    its noise along with its signal. So the single-photon result cannot be
+    borrowed as evidence that faint influences are detectable in tissue. It
+    shows the reverse: biology reaches its limit exactly where the quantum is
+    already well above thermal energy, and it needs purpose-built structure
+    even there.
+
+[figure] one 500 nm photon carries 92.8 times kT at body temperature, so biology's one quantum-limited detector
+         works above the noise floor rather than below it, and still needs a dedicated amplifying cascade

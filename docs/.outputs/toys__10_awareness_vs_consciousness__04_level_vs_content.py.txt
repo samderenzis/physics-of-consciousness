@@ -1,0 +1,39 @@
+awake       : level 0.44, content in global layer 1.00, in sensory layer 1.00
+dreaming    : level 0.63, content in global layer 0.56, in sensory layer 1.00
+deep sleep  : level 0.01, content in global layer 0.61, in sensory layer 1.00
+anaesthesia : level 0.01, content in global layer 0.51, in sensory layer 1.00
+MPE         : level 0.95, content in global layer 0.51, in sensory layer 1.00
+blindsight  : level 0.85, content in global layer 0.48, in sensory layer 1.00
+
+the author's claim that one component never changes, priced as a test
+    across the six simulated states the level axis spans 0.01 to 0.95 and the content axis 0.48 to 1.00,
+    so in this model both axes move and neither is the invariant one
+    showing a second component flat needs an equivalence margin, since failing
+    to find a difference shows nothing; in standard deviations of that measure:
+        agreeing within 1.70 SD: 6 subjects an arm
+        agreeing within 0.85 SD: 22 subjects an arm
+        agreeing within 0.43 SD: 85 subjects an arm
+        agreeing within 0.28 SD: 200 subjects an arm
+    the margin must be smaller than the separation the measure already achieves,
+    and the published within-group spread was not verified at source here, so the
+    cost is given per standard deviation rather than in the measure's own units
+
+the complexity index by condition, from the paper's own Table 1:
+  waking     median 0.53, range 0.39 to 0.70, n = 102, spread about 0.062  [conscious side of 0.31]
+  dreaming   median 0.48, range 0.36 to 0.56, n =   8, spread about 0.079  [conscious side of 0.31]
+  ketamine   median 0.43, range 0.36 to 0.52, n =   6, spread about 0.063  [conscious side of 0.31]
+  midazolam  median 0.30, range 0.23 to 0.31, n =   6, spread about 0.032  [unconscious side of 0.31]
+  propofol   median 0.26, range 0.23 to 0.31, n =   6, spread about 0.032  [unconscious side of 0.31]
+  NREM       median 0.25, range 0.15 to 0.31, n =  18, spread about 0.048  [unconscious side of 0.31]
+  xenon      median 0.23, range 0.11 to 0.31, n =   6, spread about 0.079  [unconscious side of 0.31]
+
+waking to non-REM sleep moves the index by 0.28
+dreaming to non-REM sleep, both behaviourally unresponsive, moves it by 0.23,
+so the measure follows reported experience rather than responsiveness
+pooled spread of the two arms is about 0.055 index units
+  agreeing within half of that movement (0.140) costs 3 subjects an arm
+  agreeing within a quarter of that movement (0.070) costs 10 subjects an arm
+  agreeing within a tenth of that movement (0.028) costs 61 subjects an arm
+
+so the test needs 61 subjects an arm priced from the measured distributions, against 22 priced per standard deviation
+    so the usable margin, within 0.85 SD, costs 22 subjects an arm

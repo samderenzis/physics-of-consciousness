@@ -1,0 +1,126 @@
+The thrown cup, and what it would cost
+
+What a thrown cup costs
+
+  100 g at 1 m/s: 0.050 J of kinetic energy
+  lifting it 1 m:          0.981 J
+  both together:           1.031 J
+
+  In thermal units that is 2.489e+20 kT, so the throw is
+  twenty orders of magnitude above anything this section's model
+  calls a nudge. Stating that plainly is the point: the model does
+  not reach this, and pretending otherwise would be the easy move.
+
+Borrowing it from the room: what information would buy
+
+  one bit of selection buys 2.871e-21 J at 300 K
+  so 1.031 J needs 3.591e+20 bits
+
+  That is Szilard's price, and it is not a loophole: the second law is
+  satisfied because the cost is paid in information rather than heat.
+  But the number is the objection. A human brain is often put at
+  something like 1e15 operations a second, so even if every one were
+  a perfect act of selection it would take 359111 s of the whole brain
+  to throw one cup, and nothing like that is observed.
+
+  Where the energy would come from, and what it would do to the room:
+    taking it from    1 m3 of air cools that air by 8.55e-04 K
+    taking it from   30 m3 of air cools that air by 2.85e-05 K
+    taking it from   60 m3 of air cools that air by 1.42e-05 K
+
+  And here the arithmetic cuts against the reports rather than for
+  them. A cold spot of one kelvin in a cubic metre is 1206 J,
+  which is 1170 times MORE energy than the throw needs.
+  So a reported cold spot is not evidence for a throw: it is three
+  orders of magnitude too large to be the throw's bill, and if both
+  happen they are not the same transaction.
+
+Borrowing it from static: what dry air stores
+
+  a body charged to   1.0 kV holds    0.050 mJ   (  0.005 % of the throw)
+  a body charged to  10.0 kV holds    5.000 mJ   (  0.485 % of the throw)
+  a body charged to  30.0 kV holds   45.000 mJ   (  4.365 % of the throw)
+
+  Dry air and a carpet get a person to 30 kV, holding 45 mJ,
+  which is 23 times short of the throw. Static can
+  tip a balanced object, raise hair, click a radio and sting a hand.
+  It cannot throw a cup across a room, and it is the best-stocked
+  store that an ordinary room actually has.
+
+Which of the three survive
+
+  biasing the air's own collisions
+    precedent: a ratchet drawing on room heat
+    cost:      needs one bit of selection per kT ln 2 of work, which is priced below
+  steering the person's own muscles
+    precedent: ideomotor action, as on a Ouija board
+    cost:      needs no new energy at all: the muscles already have it
+  releasing stored static charge
+    precedent: a discharge in dry air
+    cost:      a few millijoules, priced below, which moves a small thing and throws nothing
+
+  Two of the three fail on a number: the demon route needs 3.6e+20 bits,
+  and static's best store of 45 mJ is 23 times short of the throw.
+
+  One survives, and it is the unglamorous one. Steering the focus
+  person's own muscles needs no new energy, because the energy is
+  already in the muscles, and ideomotor action is a documented effect
+  with a documented mechanism. It also predicts exactly what the
+  sceptical literature reports: that cases centre on one person, and
+  that the events stop when that person is watched closely.
+
+  The awkward part, stated rather than buried: that prediction is also
+  what fraud predicts. Ideomotor action and deliberate throwing differ
+  in awareness and not in physics, so no measurement of the cup can
+  separate them. Only the person's own account can, and that is the
+  weakest evidence there is. This section records that as a limit on
+  what any poltergeist study could establish, not as a verdict.
+
+  The word 'energy', as used around these cases, is doing no work.
+  The conserved quantity has a number, 1.031 J, and three
+  candidate sources, two of which fail on that number alone.
+
+[figure] static reaches 4.4 g, so a paperclip and not
+         a cup; the demon's bill is 3.6e+20 bits, and a one-kelvin
+         cold spot is 1170 times the throw's whole energy
+
+Can one coupling do both? What section 33 settled on, against this section
+
+  Section 33 concluded the coupling must read matter without moving it,
+  because anything that moved matter would have been measured. Steering
+  looks like the way out, since it supplies direction and borrows the
+  energy. It is not, and the reason is the reading rather than the energy.
+    to steer a 1.031 J throw it must read 3.59e+20 bits of the
+    room's molecular state, and to close a torch contact 8.71e+11
+  Reading the molecular state IS a coupling to matter, so a coupling that
+  reads enough to steer is not weakly coupled at all. The way out closes.
+
+  Set that reading beside the only channel capacity this study has measured,
+  0.0178 bits a forced-choice trial:
+    the throw needs 2.02e+22 trials' worth of it, 6.39e+14 years at one a second
+    the torch contact needs 4.89e+13 trials' worth
+  So the two couplings can coexist only if the one that moves matter is
+  2e+22 times the bandwidth of the one that carries
+  thoughts. That inverts the usual picture, in which hauntings are the faint
+  thing and telepathy the strong one, and it is the opposite of what every
+  version of 'barely coupled' in this study says.
+
+  Three ways out, and what each costs:
+    two couplings: doubles the ontology, and the matter-moving one still has
+      to explain why no experiment ever met it, which was section 33's reason
+      for read-only in the first place, so nothing has been gained
+    different phenomena: the reports that move matter stop bearing on
+      consciousness at all, and this section stops informing the study
+    the reports are wrong about moving matter: the felt touches and the
+      voices survive, since those need no work, and only the throws go
+  The third is the cheapest and the evidence already leans that way, since
+  the throws are the part of the record most often shown to be fraud.
+
+  What would decide it: the profile page's knife-edge detector. A coupling
+  that moves matter shows there, because that is what a balanced contact is
+  for. A read-only coupling never shows on any instrument, and then the only
+  evidence that could ever exist is testimony, which the study should say
+  out loud rather than keep looking for an experiment.
+
+[figure] steering the throw means reading 3.59e+20 bits of the room, which is
+         2.0e+22 trials' worth of the only channel capacity this study has measured

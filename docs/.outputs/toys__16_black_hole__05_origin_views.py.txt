@@ -1,0 +1,11 @@
+Bekenstein bound for a brain: 3.6e+42 bits (actual stored content is far less)
+hole      smooth: inside  firewall   S (bits)   Page time   scramble  field gone
+10 Msun              0 s       0 s    1.5e+79  6.2e+69 yr   0.0358 s    0.0247 s
+Sgr A*            28.2 s       0 s    2.8e+90    5e+86 yr 1.76e+04 s  1.06e+04 s
+M87*          4.27e+04 s       0 s    6.4e+96  1.7e+96 yr 2.85e+07 s  1.61e+07 s
+TON 618       2.63e+05 s       0 s    2.4e+98    4e+98 yr 1.78e+08 s   9.9e+07 s
+smooth horizon: a stellar-mass hole kills before the horizon (0 s inside); supermassive ones
+allow seconds to hours of ordinary experience inside, ending in a ~0.3 s tidal finale.
+IIT toy Phi, brain-like (recurrent majority)    1.477 bits
+IIT toy Phi, scrambler (parity of others)       1.838 bits
+IIT toy Phi, frozen (each node copies itself)   0.000 bits

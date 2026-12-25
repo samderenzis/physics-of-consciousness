@@ -1,0 +1,4 @@
+heartbeat-measure reliability 0.9: participants needed for true r 0.2, 0.3, 0.4 = 271, 119, 66 (emotion-measure reliability 0.8)
+heartbeat-measure reliability 0.7: participants needed for true r 0.2, 0.3, 0.4 = 349, 154, 86 (emotion-measure reliability 0.8)
+heartbeat-measure reliability 0.5: participants needed for true r 0.2, 0.3, 0.4 = 489, 216, 121 (emotion-measure reliability 0.8)
+check by simulation at true r 0.3, reliabilities 0.5 and 0.8, n = 216: power 0.82

@@ -1,0 +1,56 @@
+A field, a force, a property-giver, a medium, or a structure
+
+What each candidate would have to carry
+
+                                 carries energy            pushes on matter          has its own quanta        fixed by the whole system 
+   force-carrying field          yes                       yes                       yes                       no                        
+   Higgs-like property-giver     yes                       no                        yes                       no                        
+   medium or ground state        yes                       no                        yes                       no                        
+   pilot wave, guidance without forceno                        no                        no                        yes                       
+   information or relational structureno                        no                        no                        yes                       
+
+What the measurements rule out
+
+   no anomalous force on a neuron, within its power budget
+     bears on: pushes on matter
+     rules out: force-carrying field
+   torsion balances see no new force above 38.6 um
+     bears on: pushes on matter
+     rules out: force-carrying field
+   optical clocks agree to parts in 1e18
+     bears on: carries energy
+     would bear on force-carrying field, Higgs-like property-giver, medium or ground state, but only at the strength and range it was measured at, which does not reach here
+   no particle beyond the Standard Model at collider energies
+     bears on: has its own quanta
+     would bear on force-carrying field, Higgs-like property-giver, medium or ground state, but only at the strength and range it was measured at, which does not reach here
+
+   Eliminated: 1 of 5. Still standing: 4.
+   The no-extra-force evidence is the whole of the case, and it
+   touches exactly one column. A reader who has been told that
+   physics rules this out has been told about one candidate.
+
+What each would predict, and so how to tell them apart
+
+   [ruled out] force-carrying field
+             precedent:  electromagnetism, the weak force
+             prediction: an anomalous force on charge or mass, at some range and strength
+   [standing ] Higgs-like property-giver
+             precedent:  the Higgs field giving mass without pushing
+             prediction: a threshold: things that couple have it, things that do not, do not
+   [standing ] medium or ground state
+             precedent:  the vacuum, with Casimir-type edge effects
+             prediction: an effect at a boundary, where the medium is cut
+   [standing ] pilot wave, guidance without force
+             precedent:  Bohmian mechanics, which Bohm called active information
+             prediction: the statistics stay exactly standard, so no signal, only correlation
+   [standing ] information or relational structure
+             precedent:  holography, where the bulk is fixed by its boundary
+             prediction: no new quantity at all, only a new reading of the ones there
+
+   Two of the four survivors predict nothing new to measure, by
+   construction, and say so honestly: guidance and structure both
+   leave every statistic exactly where standard physics puts it.
+   The other two do predict something, a threshold and a boundary
+   effect, and neither has been looked for in living tissue.
+
+[figure] 1 of 5 candidates ruled out, 2 of the survivors predict nothing new by construction

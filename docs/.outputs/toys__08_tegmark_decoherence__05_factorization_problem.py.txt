@@ -1,0 +1,2 @@
+interaction share in the natural split: 0.051
+random re-splits: median 0.781, min 0.269, fraction below 0.1: 0.0000

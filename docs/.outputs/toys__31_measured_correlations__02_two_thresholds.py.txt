@@ -1,0 +1,29 @@
+Two thresholds, two physical quantities, two papers
+  energy:    42% of normal cortical glucose metabolism
+             accounted for awareness in 94% of 131 patients (Stender 2016)
+  structure: PCI* = 0.31
+             separated the 150-person benchmark with AUC 100 % (Casarotto 2016)
+             sensitivity in the minimally conscious state: 36/38 = 94.7%
+
+If the two were applied to the same patient, with their overlap unknown:
+  both must clear the cutoff: between 89% and 94% correct
+  either one suffices:        between 95% and 100% correct
+  The lower bounds assume the two measures fail on different patients as far as
+  arithmetic allows. Nothing here shows they are independent, and they are not:
+  a cortex below 42 % of normal metabolism is unlikely to mount a complex response.
+
+The published vegetative-state cohort, split by PCI band (Casarotto 2016):
+  band                       n   emerged to MCS by 6 months
+  no response (PCI = 0)      13   none
+  low (0 < PCI <= 0.31)      21   5/21 = 24%
+  high (PCI > 0.31)           9   6/9 = 67%
+
+  Patients above the cutoff emerged at 2.8 times the rate of those below it (67% against 24%).
+  Those 9 are the interesting cases: judged vegetative at the bedside, above the
+  cutoff on the physics, and two thirds of them later met the behavioural criteria
+  for the minimally conscious state. The measure led the diagnosis.
+
+What would break the pairing: a patient series in which the two cutoffs disagree
+more often than either errs alone. That is arithmetically possible and would mean
+the quantities track different things. No published series has tested them together
+on one cohort, which is why the comparison above is labelled a conjecture.

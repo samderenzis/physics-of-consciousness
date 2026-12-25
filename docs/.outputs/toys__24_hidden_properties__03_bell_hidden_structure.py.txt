@@ -1,0 +1,5 @@
+Local strategies: best deterministic S = 2; best of 2000 random mixtures S = 1.402
+Entangled spins at the best angles: S = 2.8284 (2 sqrt 2 = 2.8284)
+     100 pairs: S = 2.840 +/- 0.294; runs above 2: 100 %
+    1000 pairs: S = 2.833 +/- 0.084; runs above 2: 100 %
+   10000 pairs: S = 2.827 +/- 0.028; runs above 2: 100 %

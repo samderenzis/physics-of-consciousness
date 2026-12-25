@@ -1,0 +1,3 @@
+glider displacement after 8 steps: [2. 2.] (expected [2, 2])
+weakly emergent world : 0 micro-rule violations in 600 steps
+strongly emergent world: 33 micro-rule violations in 600 steps (6% of steps)

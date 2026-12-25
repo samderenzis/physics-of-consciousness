@@ -1,0 +1,8 @@
+no mask: recurrent loop peak 0.88, visibility 1.00
+SOA  20 ms: feedforward peak 0.659, visibility 0.03
+SOA  40 ms: feedforward peak 0.659, visibility 0.03
+SOA  60 ms: feedforward peak 0.659, visibility 0.06
+SOA  80 ms: feedforward peak 0.659, visibility 0.15
+SOA 100 ms: feedforward peak 0.659, visibility 0.34
+SOA 140 ms: feedforward peak 0.659, visibility 0.83
+visibility crosses 50 % at SOA = 115 ms; the feedforward peak varies by 0.0 % over the whole range

@@ -1,0 +1,3 @@
+brightness     : fitted exponent 0.34 (true 0.33); variance explained Stevens 0.987, Fechner 0.904
+loudness       : fitted exponent 0.68 (true 0.67); variance explained Stevens 0.996, Fechner 0.722
+electric shock : fitted exponent 3.50 (true 3.5); variance explained Stevens 0.977, Fechner 0.817

@@ -1,0 +1,28 @@
+Whether there is a fact about which thought came first
+
+How wide the ordering window is
+  a walking pace                             room 1.558e-16 s  continent 6.231e-11 s  antipodal 1.985e-10 s
+  the Earth's rotation                       room 5.174e-14 s  continent 2.070e-08 s  antipodal 6.592e-08 s
+  the Earth's orbit                          room 3.316e-12 s  continent 1.326e-06 s  antipodal 4.225e-06 s
+  the Sun through the microwave background   room 4.115e-11 s  continent 1.646e-05 s  antipodal 5.243e-05 s
+
+What could see a 5.243e-05 s ambiguity, antipodally
+  a readiness potential's lead       5.000e-01 s   9.536e+03 times coarser, so it cannot see it
+  a conscious moment                 3.000e-01 s   5.722e+03 times coarser, so it cannot see it
+  the urge reported before a move    2.000e-01 s   3.815e+03 times coarser, so it cannot see it
+  a gamma cycle                      2.500e-02 s   4.768e+02 times coarser, so it cannot see it
+  a GPS-disciplined clock            1.000e-08 s   5.243e+03 times finer, so it can
+
+Whether a frame choice could explain the before-the-thought case
+  the precedence to explain  5.000e-01 s (section 20's readiness potential)
+  the widest frame window    5.243e-05 s
+  short by a factor of       9.536e+03, which is 4.0 orders
+  so the precedence has to be in the physics, not in the frame.
+
+How many histories a universe without a global now allows
+   2 events inside the window -> 2 orderings, none of them the true one
+   3 events inside the window -> 6 orderings, none of them the true one
+   5 events inside the window -> 120 orderings, none of them the true one
+  10 events inside the window -> 3,628,800 orderings, none of them the true one
+  A model that wants one true order has to serialise, and serialising
+  is a preferred frame, whose signature toy 22.2 already prices.

@@ -1,0 +1,6 @@
+noise level x 0.5: bright disc reaches half brightness at  23.5 deg
+noise level x 1.0: bright disc reaches half brightness at  31.5 deg
+noise level x 2.0: bright disc reaches half brightness at  45.5 deg
+noise level x 4.0: bright disc reaches half brightness at  62.5 deg
+noise level x 8.0: bright disc reaches half brightness at  90.0 deg
+noise level x16.0: bright disc reaches half brightness at  90.0 deg

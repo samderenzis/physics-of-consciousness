@@ -1,0 +1,4 @@
+visible : discrimination accuracy 0.835, reports awareness of target on 79.9% of trials
+masked  : discrimination accuracy 0.806, reports awareness of target on  0.0% of trials
+lesion  : discrimination accuracy 0.805, reports awareness of target on  0.0% of trials
+no attention benefit at all would give accuracy 0.750

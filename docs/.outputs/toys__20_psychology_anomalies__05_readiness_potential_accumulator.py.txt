@@ -1,0 +1,6 @@
+single accumulator: 287 movements, median wait 4.6 s
+back-averaged trace rises from baseline 0.062 to threshold 0.235; it reaches 10 % of the rise 1775 ms before movement
+the slow ramp is produced by back-averaging noise to a threshold; no earlier decision is in the model
+two-choice version, predicting the choice from which accumulator is ahead:
+  2.00 s before: 57%, 1.00 s before: 60%, 0.50 s before: 69%, 0.20 s before: 87%, 0.05 s before: 99%
+prediction well above chance seconds ahead, from noise alone; Soon et al. reported about 60 %

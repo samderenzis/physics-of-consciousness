@@ -1,0 +1,4 @@
+prior precision 8.000: prior after the 40-trial session 0.61, halfway after more than 80 trials, 40 trials after precision is restored 1.10
+prior precision 2.000: prior after the 40-trial session 1.51, halfway after 40 trials, 40 trials after precision is restored 1.82
+prior precision 0.500: prior after the 40-trial session 2.32, halfway after 22 trials, 40 trials after precision is restored 2.46
+prior precision 0.125: prior after the 40-trial session 2.63, halfway after 18 trials, 40 trials after precision is restored 2.71

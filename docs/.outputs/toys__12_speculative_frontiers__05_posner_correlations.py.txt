@@ -1,0 +1,6 @@
+T2 =    0.001 s: correlation after 1 s = 0.00e+00; trials for 3 sigma ~ never
+T2 =    0.100 s: correlation after 1 s = 1.36e-05; trials for 3 sigma ~ 4.9e+10
+T2 =    1.000 s: correlation after 1 s = 1.10e-01; trials for 3 sigma ~ 7.4e+02
+T2 =   10.000 s: correlation after 1 s = 2.71e-01; trials for 3 sigma ~ 1.2e+02
+T2 = 3600.000 s: correlation after 1 s = 3.00e-01; trials for 3 sigma ~ 1.0e+02
+simulated with T2 = 10 s and n = 122: mean z = 2.96 (target 3)

@@ -1,0 +1,7 @@
+check: simulated gain 0.3583, formula 0.3583 (Q 0.2, R 1)
+interoceptive volatility Q = 0.01: gain on body 0.10, on world 0.36, share of updating on the body 21%
+interoceptive volatility Q = 0.05: gain on body 0.20, on world 0.36, share of updating on the body 36%
+interoceptive volatility Q = 0.20: gain on body 0.36, on world 0.36, share of updating on the body 50%
+interoceptive volatility Q = 0.50: gain on body 0.50, on world 0.36, share of updating on the body 58%
+interoceptive volatility Q = 1.00: gain on body 0.62, on world 0.36, share of updating on the body 63%
+interoceptive volatility Q = 2.00: gain on body 0.73, on world 0.36, share of updating on the body 67%

@@ -1,0 +1,80 @@
+
+what each reading costs as the separation grows, taking the trial count at 1 m as 1
+separation           no fall-off   excess ~ 1/r   excess ~ 1/r^2
+10 m                           1            100            1e+04
+1 km                           1          1e+06            1e+12
+100 km                         1          1e+10            1e+20
+Earth antipodes                1       1.62e+14         2.64e+28
+trials go as 1 / excess^2, so an excess falling as 1/r^n costs r^(2n) times as many trials.
+The hypothesis predicts the same count at every separation, and every fall-off reading predicts
+a count that explodes, so the distance arm is cheap to run and decisive either way: a flat
+series supports it, and a series that dies at 10 m has already killed the carrier readings
+
+resolving the preferred-frame swing: trials needed against each channel's own jitter
+the offset's amplitude is 52.4 microseconds across the Earth and 74.1 ns on an 18 km baseline, at 369.82 km/s (toy 22.2)
+channel                    jitter   trials, Earth   at 1 per 10 s   trials, 18 km
+human button press      30.000 ms        4.83e+06          1.5 yr        2.42e+12
+human EEG marker         5.000 ms        1.34e+05         15.53 d        6.73e+10
+video frame             16.700 ms         1.5e+06        173.29 d         7.5e+11
+audio hardware           1.000 ms        5.37e+03          0.62 d        2.69e+09
+photon detector          0.000 ms        5.37e-09          0.00 d         0.00269
+
+the EEG arm if pairs record in parallel, at one trial per 10 s
+  1 pair(s):       134212 trials each,    15.53 days of recording each
+ 10 pair(s):        13421 trials each,     1.55 days of recording each
+ 50 pair(s):         2684 trials each,     0.31 days of recording each
+so the arm is reachable only by pooling across pairs, and pooling assumes every pair shows the
+same effect, which the tuning reading in the table above denies. A pooled null would then be
+ambiguous between no effect and an effect that varies by pair, so the arm cannot be rescued
+this way without first settling whether tuning matters, which the match factor above tests
+the jitter that counts is the whole chain's, and in any protocol where a person reports, the
+person is the slowest element, so 30 ms governs it however good the apparatus. That puts the
+swing at millions of trials for a behavioural design and one trial for a detector, which is why
+the bounds in toy 22.2 come from quantum optics. A millisecond-grade channel with no person in
+it would need only thousands, so the timing arm is worth building only without a human in the
+loop, and a behavioural experiment should test the distance and shielding arms instead
+
+what each arm asks of its clock, and what a clock gives
+a GPS receiver's broadcast is held to 40 ns and measured at 2.198 ns; a fast LAN runs at 300 us
+arm                                   needs   GPS clears by   fast LAN by  what sets it
+A, separation and shielding               1         2.5e+07      3.33e+03  the target draw must follow the response lock, so the unit is the trial
+C, ordering across the Earth         0.1575       3.937e+06           525  the lead less the Earth's own crossing time
+32's moment arm                         600         1.5e+10         2e+06  one bin of the viewing window
+B, the sidereal swing             5.243e-06           131.1 short by 57.2  ten samples across the swing
+
+so three of the four arms need nothing better than an ordinary network clock, and the one
+that does, the timing arm, is still cleared by a GPS-held clock 131 times over.
+The clock is therefore never the limiting element in any arm of this experiment. What makes
+the timing arm cost 1.34e+05 trials is the person's own 5 ms jitter, and no clock fixes that.
+Two cautions the published figures carry on their face. Both GPS numbers are the broadcast's
+offset from UTC and not a receiver's end-to-end error, which a laboratory has to measure for
+itself; and the network time specification quotes no accuracy at all for the public Internet,
+only for a fast LAN, so the far condition cannot cite it and needs a receiver at each end
+predicted hit rate per cell
+cell                                               null       ordinary carrier   shared mode (tuning) preferred-frame signal
+near / open / matched                             0.250                  0.320                  0.320                  0.320
+near / open / unmatched                           0.250                  0.320                  0.264                  0.320
+near / shielded / matched                         0.250                  0.254                  0.320                  0.320
+near / shielded / unmatched                       0.250                  0.254                  0.264                  0.320
+far / open / matched                              0.250                  0.250                  0.320                  0.320
+far / open / unmatched                            0.250                  0.250                  0.264                  0.320
+far / shielded / matched                          0.250                  0.250                  0.320                  0.320
+far / shielded / unmatched                        0.250                  0.250                  0.264                  0.320
+
+trials per cell to separate two models (largest single-cell contrast)
+null                     vs ordinary carrier        :     1106
+null                     vs shared mode (tuning)    :     1106
+null                     vs preferred-frame signal  :     1106
+ordinary carrier         vs shared mode (tuning)    :     1106
+ordinary carrier         vs preferred-frame signal  :     1106
+shared mode (tuning)     vs preferred-frame signal  :     1754
+
+timing arm: instant vs light speed at antipodes (42.5 ms), jitter 30 ms: about 14 correct trials per arm
+
+remote viewing the Sun: light delay 8.32 min, flare-state correlation time 9.0 min (placeholder durations); state 8.32 min apart correlates 0.40
+  response-state correlation 0.05: about   19576 sessions to tell 'now' from 'as the light left'
+  response-state correlation 0.10: about    4894 sessions to tell 'now' from 'as the light left'
+  response-state correlation 0.20: about    1224 sessions to tell 'now' from 'as the light left'
+  response-state correlation 0.30: about     544 sessions to tell 'now' from 'as the light left'
+  simulation check at correlation 0.20 with 1224 sessions: power 0.80 (target 0.80)
+  a feedback-bound link instead matches the state shown in the feedback, at whatever lag that image has

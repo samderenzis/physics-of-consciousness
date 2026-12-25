@@ -1,0 +1,32 @@
+Who supplies the address, and whether a search could ever find it
+
+How many bits name the target
+  one of four pictures                 4.000e+00 ->    2.0 bits
+  a person alive now                   8.100e+09 ->   32.9 bits
+  a square metre of Earth's surface    5.100e+14 ->   48.9 bits
+  a second in Earth's history          1.433e+17 ->   57.0 bits
+  a place and a second on Earth        7.307e+31 ->  105.8 bits
+  any event, anywhere, ever (section 32)                 357.0 bits
+
+Whether a search could supply it
+  brute force over 2^357 is 10^107.5 tries
+  a square-root search leaves 2^178.5 = 5.418e+53 tries
+  check: the bound for one joule is 3.018e+33 operations per second, against the paper's 3e33
+  the Margolus-Levitin bound for 1.4 kg  3.798e+50/s -> 6.836e+53 tries, enough, 1.26 times over
+  synaptic operations                    1.000e+16/s -> 1.800e+19 tries, short by 10^34.5
+  neural spikes                          1.000e+11/s -> 1.800e+14 tries, short by 10^39.5
+  conscious moments                      3.333e+00/s -> 6.000e+03 tries, short by 10^50.0
+
+Who supplies the address, by model
+  a global now                 pointed at   needs a pointer from outside
+  information-first            indexed      assumes the lookup
+  panpsychist coupling         pointed at   needs a pointer from outside
+  a complete record            indexed      assumes the lookup
+  nonlocal hidden variables    pointed at   needs a pointer from outside
+  retrocausal                  pointed at   needs a pointer from outside
+  a computed universe          indexed      assumes the lookup
+  a world-state coupling       indexed      assumes the lookup
+
+  4 of 8 models answer addressing by assuming an index,
+  and the other half need something outside the channel to point.
+  No model in the catalogue derives an address from its own physics.

@@ -1,0 +1,47 @@
+The case for and against a fundamental consciousness
+
+The one objection that can be priced
+
+  gating a channel outright        1.35e-19 J  =    31.4 kT
+  shifting it by one per cent     8.56e-23 J  =   0.020 kT
+  shifting it by ten per cent     8.59e-22 J  =   0.201 kT
+  shifting it by fifty per cent    4.7e-21 J  =   1.099 kT
+
+  nudging EVERY channel in the brain, every time it gates:
+    1e+14 channels x 1e+03 Hz x 8.56e-23 J = 8.56e-06 W
+  the brain spends 20 W over 1.4 kg (14.3 W/kg), so that is 0.000043 % of its budget
+  a careful metabolic measurement hides 1.0 W, which is 1.17e+05 times more
+
+  So the causal-closure objection does not bite on energy. Whatever
+  rules this idea out, a power budget is not it, and a paper that
+  leans on 'no unaccounted energy' is leaning on nothing.
+
+Each argument, and what would move it
+
+  [for    ] [argument  ] The hard problem: structure and function leave the felt quality out
+                         moved by: An account that derives a quality from a mechanism, accepted by both camps
+  [for    ] [argument  ] Physics gives relations, so something must carry the intrinsic nature
+                         moved by: A physics whose terms are not relational, or a reason none is needed
+  [for    ] [argument  ] Awareness is reported as always present, with no off state from inside
+                         moved by: A report of its absence from inside, which is a contradiction in terms
+  [for    ] [argument  ] Strong emergence has no accepted example anywhere else in nature
+                         moved by: One uncontested case of a genuinely new power emerging from arrangement
+  [against] [experiment] Anaesthesia, lesions and drugs change experience by changing tissue
+                         moved by: An experience that survives the tissue it depends on, measured not reported
+  [against] [argument  ] The combination problem: many small subjects make no large one
+                         moved by: A rule that says when subjects combine, with a case that obeys it
+  [against] [experiment] Causal closure: no unaccounted force has been measured on a neuron
+                         moved by: An energy or force budget that fails to close in living tissue
+  [against] [argument  ] Parsimony: a new fundamental is a large price for one puzzle
+                         moved by: The puzzle solved without it, or the price paid and something bought
+  [against] [experiment] Illusionism explains why it would seem fundamental either way
+                         moved by: An introspective report that illusionism cannot model
+
+  4 arguments for, 5 against, and not one of the 9 is settled by a measurement anyone has made.
+  6 of the 9 would be moved by an argument rather than an experiment,
+  and only 3 by something a laboratory could do, which is why the dispute has lasted.
+
+[figure] even at the top of the sweep, nudging every channel by 98 % costs 0.00197 W,
+         still 508 times under what a metabolic measurement hides,
+         so the curve never crosses either line and no shift large
+         enough to matter would show up in a power budget at all.

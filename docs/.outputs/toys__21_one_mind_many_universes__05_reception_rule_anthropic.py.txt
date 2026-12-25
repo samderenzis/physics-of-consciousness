@@ -1,0 +1,4 @@
+calibrated nu1 = 0.630 (placeholder model)
+A  per receiver (anthropic)              P(Lambda <= observed) = 1.00e-01
+B  once per universe with a receiver     P(Lambda <= observed) = 3.07e-04
+C  square root of receivers              P(Lambda <= observed) = 3.26e-02

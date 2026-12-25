@@ -1,0 +1,8 @@
+317 nodes per set; linking length 0.0702 box = 1.25 mean spacings
+set                                  <k>  sd(k)      C   path  reach P(k) slope
+cosmic web (Zel'dovich peaks)       6.40   2.84  0.572   9.54  86.2%      -0.16
+neural slice (somata, columns)      6.43   3.40  0.500   8.64  71.0%      -0.42
+spatial null (Poisson points)       4.93   2.31  0.577  12.40  91.7%      -0.07
+Erdos-Renyi, same n and <k>         5.92   2.43  0.019   (C = <k>/n)
+all three spatial sets sit far above Erdos-Renyi in clustering; the cosmic and neural sets
+differ from the Poisson null mainly through how clumped their points are, which many processes produce

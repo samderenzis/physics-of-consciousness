@@ -1,0 +1,211 @@
+carrier           wavelength  P_rad/noise  Cu skin depth  max bit/s           delay 10 m delay Earth antipodes           delay Mars
+alpha 10 Hz            3e+07     1.03e-09         0.0209         10             3.34e-08               0.0425                  751
+gamma 40 Hz         7.49e+06     4.10e-09         0.0104         40             3.34e-08               0.0425                  751
+radio 1 MHz              300     1.03e-04       6.61e-05      1e+06             3.34e-08               0.0425                  751
+microwave 1 GHz          0.3     1.03e-01       2.09e-06      1e+09             3.34e-08               0.0425                  751
+light 500 THz          6e-07     5.13e+04       2.96e-09      5e+14             3.34e-08               0.0425                  751
+Can any local field be distance independent? Ratio of the static potential at 12742 km to its value at 1 m:
+  massless (infinite range)      7.848e-08   (intensity ratio 6.159e-15)
+  Compton wavelength 1e9 m       7.749e-08   (intensity ratio 6.004e-15)
+  Compton wavelength 1e7 m       2.195e-08   (intensity ratio 4.817e-16)
+  Compton wavelength 1e3 m       0.000e+00   (intensity ratio 0.000e+00)
+The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no local field in 3+1 dimensions is distance independent.
+To hold the received intensity fixed from 1 m out to 12742 km, the emitted power has to rise by 1.62e+14. From a 20 W brain that is 3.25e+15 W, so energy conservation alone (F3) excludes a carrier at that range before shielding or noise is considered.
+Only a mechanism in which nothing propagates through space is left, which is what makes separation the sharpest experimental handle on the hypothesis: a field mediator predicts 2e+14 times less signal power across the Earth than across a room, and a shared mode predicts exactly none.
+
+what the known forces could reach, from their carriers' masses alone
+carrier                           rest energy          range
+photon (electromagnetism)           0.0000 GeV      unlimited
+W boson (weak)                     80.3692 GeV     2.46e-18 m
+Z boson (weak)                     91.1880 GeV     2.16e-18 m
+pion (residual strong)              0.1396 GeV     1.41e-15 m
+only electromagnetism and gravity reach past a nucleus at all, and both fall off
+shifting 1 g of fluid inside a head changes the gravitational pull at 1 m by 6.674e-14 m/s^2,
+which is 6.806e-15 of the receiver's own weight
+shifting 1 g of fluid inside a head changes the gravitational pull at Earth antipodes by 4.111e-28 m/s^2,
+which is 4.192e-29 of the receiver's own weight
+gravity is the only force besides electromagnetism that reaches, and a receiver would have to
+resolve that fraction of its own weight to read it, which no tissue does
+
+extra dimensions make the fall-off steeper, not flatter
+extra dimensions        short-range potential    ratio, 1 m to 12,742 km
+                0                    1/r^1                  7.848e-08
+                1                    1/r^2                  6.159e-15
+                2                    1/r^3                  4.834e-22
+                3                    1/r^4                  3.794e-29
+so a force leaking into a bulk is worse for distance independence than one that does not
+(section 23 for the dimensions themselves)
+
+erasing one bit at body temperature costs 2.967e-21 J, so a 20 W brain could in principle
+clear 6.742e+21 bits per second, against the 0.0178 bits per trial section 13 reports.
+energy is not what rules the hypothesis out; the fall-off and the causal structure are
+
+If something travels, what could it be
+  The blocks above take the carrier to be electromagnetic, because that is
+  what 'a frequency' means. Three other carriers exist in known physics. Each
+  fails, and the interesting part is that each fails for a different reason.
+
+  1. The static gravitational field of one brain
+     at       1 m   9.344e-11 m/s2         93.4 times a gravimeter's resolution
+     at      1 km   9.344e-17 m/s2     9.34e-05 times a gravimeter's resolution
+     at antipodes   5.755e-25 m/s2     5.76e-13 times a gravimeter's resolution
+     Gravity is the one carrier nothing shields, which is why it is the most
+     interesting candidate here, and at a metre a brain's pull is about ninety
+     times what the best instrument built can resolve. It fails on two other
+     counts. It falls as 1/r^2, so the antipodal field is 14 orders down. And
+     the mass of a brain does not move while it thinks, so there is nothing to
+     modulate: the one unshieldable carrier is the one that carries no signal.
+
+  2. Gravitational radiation from a brain
+     whole mass moved 10 cm at 40 Hz radiates   1.361e-42 W
+     seconds to radiate one bit's worth of energy   2.179e+21
+     which is 6.905e+13 years, and with a head at 1 m taking
+     1.592e-03 of it, 4.339e+16 years for one bit,
+     before the receiver's absorption, which for a gravitational wave is
+     smaller again by many orders. This one fails on power alone.
+
+  3. Neutrinos
+     a 70 kg body emits about 4400 a second, from potassium-40 decay
+     chance that one crossing a head interacts   9.00e-20
+     neutrinos needed for a single interaction   1.11e+19
+     at that emission rate, undiluted            8.00e+07 years
+     with the 1/4 pi r^2 dilution at 1 m         5.03e+10 years
+     And the rate is set by radioactive decay, not by thought, so a brain has
+     no way to modulate it. This one fails twice over, on cross-section and on
+     having nothing to vary.
+
+  For comparison, if the whole brain's 20 W went into some new carrier and
+  spread isotropically, a head would receive
+     at       1 m   3.183e-02 W
+     at      1 km   3.183e-08 W
+     at antipodes   1.961e-16 W
+
+  Granted all of that, the other end still has to detect it. Taking the whole
+  20 W as radiation is nine orders more generous than the dipole figure above,
+  so what follows is a ceiling and not a claim that any such field is there.
+     a plane-wave reading only holds past 1.19e+06 m at 40 Hz,
+     so of the three ranges only the antipodes at 1.27e+07 m qualifies
+     density there 9.803e-15 W/m2, which is a field of 2.718e-06 mV/mm
+     cortex responds at 1.00 mV/mm, so that is 3.68e+05 times too small
+     a shark's organ responds at 5.0e-07 mV/mm, which this field clears 5.4 times over
+  So at planetary range the binding bound is the receiver, not the transmitter.
+  The most generous transmitter anyone could ask for still leaves a field that
+  a shark's ampullae would register and that cortex is five orders short of
+  resolving. What the carrier readings are missing is an organ, and anatomy
+  can check that in a way no physics argument can.
+  so even a perfect carrier of the brain's entire power budget delivers less
+  than a femtowatt across the Earth. Nothing here forbids a mechanism. What
+  these numbers say is that it cannot be any carrier now known, which is why
+  the section's candidates are all shared modes and shortcuts rather than
+  things that travel.
+
+what a shield actually removes, band by band
+  (amplitude loss in dB; a conducting layer, so skin effect governs)
+  band               f (Hz)    0.5 mm Cu    100 m sea
+  alpha 10 Hz            10        0.2 dB      11.3 dB
+  gamma 40 Hz            40        0.4 dB      22.6 dB
+  radio 1 MHz         1e+06       65.7 dB    3575.1 dB
+  microwave 1 GHz      1e+09     2078.2 dB  113056.0 dB
+  light 500 THz       5e+14  1469494.5 dB 79942674.9 dB
+
+  to reach    3 dB the copper sheet needs f >  2.08e+03 Hz, the water f >   0.704 Hz (ratio   2960)
+  to reach   20 dB the copper sheet needs f >  9.26e+04 Hz, the water f >    31.3 Hz (ratio   2960)
+  to reach   60 dB the copper sheet needs f >  8.34e+05 Hz, the water f >     282 Hz (ratio   2960)
+
+  so the water is the better test by a wide margin, and it is the only
+  one of the two that reaches the brain's own rhythms at all.
+  (the conduction form holds while sigma >> omega epsilon: below about
+   1 GHz in water, so the last row is indicative only.)
+  (the ratio is the same at every target: 2960)
+
+what the torsion-balance bound leaves of a bulk shortcut
+  light across the Earth:                       42.50 ms
+  largest extra dimension still allowed:         30.0 um
+  longest gravitational Yukawa still allowed:    38.6 um
+  most such a bulk could shorten the path:   2.35e-12 of it (1e-13 s)
+  to shorten it outright the dimension would have to be 4.2e+11 times larger,
+  which is 1.27e+07 m, or wider than the Earth it was meant to cross.
+  separation at which such a bulk could matter: about 30 um
+  lightest mode such a dimension could carry:    6.578 meV (1.590e+12 Hz)
+  which is the bound read as a mass rather than a length, and it sits
+  far above any rhythm a brain runs, so nothing in a head can excite it.
+  (a flat compact bulk gives no shortcut at all: the brane path is already
+   the straight line, so a shortcut needs warping, and the warped case has
+   the same single length in it, bounded by the same experiment.)
+
+  the same bound read as a mass gap, not a length
+    first bulk mode at radius 30 um:  0.006578 eV  (1.590e+12 Hz)
+    its reduced Compton wavelength:   3.000e-05 m, which is the radius itself
+    a 40 Hz brain rhythm sits 3.976e+10 below that gap, so it excites no
+    travelling bulk mode and decays as exp(-z/R) instead:
+      across a head, 0.2 m   exponent 6.667e+03  (e-foldings)
+      a room, 10 m           exponent 3.333e+05  (e-foldings)
+      the Earth, 12,742 km   exponent 4.247e+11  (e-foldings)
+    so for any compact bulk at this bound the shortcut carries nothing at
+    brain frequencies, whatever its geometry, which is a stronger statement
+    than the path-length one above and does not assume a flat brane.
+    The escape is the zero mode, which is the ordinary four-dimensional
+    field and takes no shortcut, or an infinite warped bulk, which has no
+    gap and pays instead in coupling; this toy does not price that case.
+
+the rate ladder, as sections 13 and 32 state it
+  the published effect    9.913e-06 bits/s
+  a shared thought        1.000e+01 bits/s
+  one distant channel     1.329e+03 bits/s
+  the published effect is 0.0178 bits in a trial once a half hour
+
+what the strongest published bound leaves each framework, as a rate
+  signalling quantum mechanics: a non-linear term below 2.4e-26 eV is
+    5.80 pHz, so at most 5.803e-12 bits/s, one state every 5,460 years
+  any arriving carrier: the antipodal ceiling field 2.718e-06 mV/mm carries
+    1.066e-09 bits/s in a 100 Hz band, one bit every 29.7 years
+
+against the ladder, as a shortfall
+  rate wanted             signalling QM    any carrier
+  the published effect         1.71e+06       9.30e+03
+  a shared thought             1.72e+12       9.38e+09
+  one distant channel          2.29e+14       1.25e+12
+  so the smallest effect anyone has published is already over the non-linear
+  bound by 1.71e+06, and over the carrier ceiling by 9.30e+03
+
+  the carrier column is the fall-off result squared: the published effect needs
+  2.621e-04 mV/mm, which is 96.45 times the antipodal ceiling,
+  and 96.45 squared is 9.3034e+03 against the 9.3035e+03 above,
+  because at low signal capacity follows power and power follows the square
+
+  three of the eight frameworks carry no bound at all (hidden variables,
+  retrocausality, emergent spacetime), and three carry a bound on something
+  that is not a capacity: the torsion balance bounds a length for the bulk and
+  the leakage rows, and the two-photon experiments bound a speed for the frame,
+  so for six of the eight a rate cannot yet be asked for.
+  The bulk row is the exception among those six: read as a mass gap rather
+  than a length, the same bound puts the first travelling bulk mode at
+  1.590e+12 Hz, so a brain rhythm excites nothing that travels there and the
+  row is excluded outright rather than merely unbounded (see the bulk block).
+
+what the non-equilibrium route costs, priced from the claimed effects
+    ganzfeld, newest meta-analysis                6.80 points above 0.25 ->  9.07 % of maximal signalling
+    ganzfeld, as the positive reviews state it    7.00 points above 0.25 ->  9.33 % of maximal signalling
+    forced-choice precognition, Bem's meta-analysis  3.07 points above 0.50 ->  6.14 % of maximal signalling
+    the largest preregistered test                0.07 points above 0.50 ->  0.14 % of maximal signalling
+    Valentini's signal fraction runs from 0 to 100 per cent of outcomes as the
+    distribution leaves the Born rule, so these are the departures the matter
+    has to be carrying, up to 9.3 per cent for the strongest claim.
+    Two things follow, and they pull against each other.
+    First, in this route's favour: a few per cent is not an absurd number. The
+    route does not ask for a new force or a new dimension, and it is the only
+    published modification of physics that permits a usable signal at all.
+    Second, against it: non-equilibrium is a property of the particles, not of
+    their arrangement. The same carbon, oxygen and nitrogen is used in every
+    laboratory, so matter a few per cent out of equilibrium would show a few
+    per cent of departure from the Born rule in any experiment that used it,
+    and no experiment shows one. That is the same objection the configuration
+    argument meets elsewhere in this study, now with a number on it: the route
+    needs a property of brain matter that brain matter cannot have privately.
+    And the literature's own account of where non-equilibrium survives is
+    relics that decoupled in the early universe, not tissue built from matter
+    that equilibrated long before the Earth formed.
+
+[figure] the non-equilibrium route asks brain matter to sit up to 9.3 per cent out of quantum equilibrium,
+         a property of the particles rather than their arrangement, so the same matter would show it in any laboratory
+Same dipole at 40 Hz radiates 7.02e-28 W; thermal noise in 40 Hz is 1.71e-19 W

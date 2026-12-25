@@ -1,0 +1,17 @@
+K = 0.200: |m| = 0.032, susceptibility =    0.96, Phi(4-spin ring) = 0.054
+K = 0.233: |m| = 0.038, susceptibility =    1.34, Phi(4-spin ring) = 0.073
+K = 0.267: |m| = 0.045, susceptibility =    1.93, Phi(4-spin ring) = 0.093
+K = 0.300: |m| = 0.056, susceptibility =    2.86, Phi(4-spin ring) = 0.114
+K = 0.333: |m| = 0.071, susceptibility =    4.48, Phi(4-spin ring) = 0.137
+K = 0.367: |m| = 0.108, susceptibility =    9.87, Phi(4-spin ring) = 0.161
+K = 0.400: |m| = 0.146, susceptibility =   17.77, Phi(4-spin ring) = 0.185
+K = 0.433: |m| = 0.425, susceptibility =   94.79, Phi(4-spin ring) = 0.209
+K = 0.467: |m| = 0.846, susceptibility =    2.28, Phi(4-spin ring) = 0.234
+K = 0.500: |m| = 0.910, susceptibility =    0.72, Phi(4-spin ring) = 0.258
+K = 0.533: |m| = 0.944, susceptibility =    0.32, Phi(4-spin ring) = 0.282
+K = 0.567: |m| = 0.962, susceptibility =    0.14, Phi(4-spin ring) = 0.306
+K = 0.600: |m| = 0.974, susceptibility =    0.10, Phi(4-spin ring) = 0.328
+K = 0.633: |m| = 0.981, susceptibility =    0.06, Phi(4-spin ring) = 0.350
+K = 0.667: |m| = 0.987, susceptibility =    0.04, Phi(4-spin ring) = 0.371
+K = 0.700: |m| = 0.990, susceptibility =    0.03, Phi(4-spin ring) = 0.391
+susceptibility peaks at K = 0.433 (Onsager K_c = 0.4407)

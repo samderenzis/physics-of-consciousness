@@ -1,0 +1,6 @@
+fixed n = 100     : false-positive rate 4.4% (nominal 5%)
+optional stopping : false-positive rate 18.5% (nominal 5%)
+publish   0% of null results:  3705 studies published, pooled hit rate 38.9%
+publish  10% of null results:  5374 studies published, pooled hit rate 30.2%
+publish  30% of null results:  8636 studies published, pooled hit rate 26.9%
+publish 100% of null results: 20000 studies published, pooled hit rate 25.0%

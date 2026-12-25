@@ -1,0 +1,8 @@
+coupling c = 0.00: integration I(A;B) = 0.000 bits, autonomy = 1.00
+coupling c = 0.06: integration I(A;B) = 0.005 bits, autonomy = 0.98
+coupling c = 0.13: integration I(A;B) = 0.021 bits, autonomy = 0.94
+coupling c = 0.19: integration I(A;B) = 0.052 bits, autonomy = 0.88
+coupling c = 0.25: integration I(A;B) = 0.104 bits, autonomy = 0.83
+coupling c = 0.31: integration I(A;B) = 0.191 bits, autonomy = 0.80
+coupling c = 0.38: integration I(A;B) = 0.350 bits, autonomy = 0.79
+coupling c = 0.44: integration I(A;B) = 0.706 bits, autonomy = 0.81

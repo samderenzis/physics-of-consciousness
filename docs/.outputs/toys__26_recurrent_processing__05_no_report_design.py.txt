@@ -1,0 +1,5 @@
+d_trial 0.05: 100 trials -> 57 participants, 200 trials -> 32 participants, 400 trials -> 20 participants
+d_trial 0.1: 100 trials -> 20 participants, 200 trials -> 14 participants, 400 trials -> 11 participants
+d_trial 0.2: 100 trials -> 11 participants, 200 trials -> 9 participants, 400 trials -> 8 participants
+Monte Carlo, d_trial 0.1, 200 trials, 14 participants: power 0.80
+Heterogeneity sets a floor: with a relative sd of 1, even infinite trials need 8 participants.

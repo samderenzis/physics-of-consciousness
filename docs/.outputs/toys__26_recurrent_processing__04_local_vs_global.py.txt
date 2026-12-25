@@ -1,0 +1,3 @@
+local loop gain 1/(1 - w_l) = 2.5
+RPT verdict 'conscious' from s = 0.205; GNW ignition from s = 0.300
+the theories disagree for 0.205 <= s <= 0.295, 8 % of the stimulus range shown

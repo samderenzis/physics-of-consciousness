@@ -1,0 +1,29 @@
+PCI_max by condition against the published cutoff PCI* = 0.31
+  condition               n   median   range        where it sits
+  NREM sleep              18   0.25   0.15-0.31    all at or below
+  midazolam                6   0.30   0.23-0.31    all at or below
+  xenon                    6   0.23   0.11-0.31    all at or below
+  propofol                 6   0.26   0.23-0.31    all at or below
+  REM sleep (dreaming)     8   0.48   0.36-0.56    all above
+  ketamine                 6   0.43   0.36-0.52    all above
+  wakefulness            102   0.53   0.39-0.70    all above
+  locked-in syndrome       5   0.47   0.44-0.60    all above
+  subcortical stroke      16   0.52   0.36-0.61    all above
+  cortical stroke         18   0.46   0.34-0.57    all above
+  emergence from MCS       9   0.52   0.39-0.61    all above
+
+against reported experience: PCI_max > PCI* and reported experience present: 164; above without it: 0; at or below with it: 0; neither: 36
+  the cutoff agrees with reported experience for 200 of 200 subjects (100%)
+
+against behavioural responsiveness: PCI_max > PCI* and behavioural responsiveness present: 150; above without it: 14; at or below with it: 0; neither: 36
+  the cutoff agrees with behavioural responsiveness for 186 of 200 subjects (93%)
+
+The 14 people the cutoff puts above PCI* while they were unresponsive are the
+REM-sleep and ketamine conditions: unresponsive at the time, reporting vivid
+experience on waking. So the index tracks reportable experience, not responsiveness.
+A measure built on responsiveness would have placed those two conditions with the
+anaesthetics, below the cutoff, and the index does not.
+
+No condition in the table falls the other way: there is no group at or below the
+cutoff that reported experience. That asymmetry is what the cutoff is for, and it is
+also why a low PCI on its own is weaker evidence than a high one.

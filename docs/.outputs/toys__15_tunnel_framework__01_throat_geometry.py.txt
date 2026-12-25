@@ -1,0 +1,6 @@
+rho = 0.0: circumference   6.28 (flat plane at same radius would be   0.00), embedding height 0.000
+rho = 0.5: circumference   7.02 (flat plane at same radius would be   3.14), embedding height 0.481
+rho = 1.0: circumference   8.89 (flat plane at same radius would be   6.28), embedding height 0.881
+rho = 2.0: circumference  14.05 (flat plane at same radius would be  12.57), embedding height 1.444
+rho = 5.0: circumference  32.04 (flat plane at same radius would be  31.42), embedding height 2.312
+conformal factor check |dz|^2 / (|z|^2 |dw|^2) = 1.000001 (exactly 1 for the log map)

@@ -1,0 +1,35 @@
+target  10 ms: P(seen) workspace = 0.00   linear detector = 0.09
+target  15 ms: P(seen) workspace = 0.00   linear detector = 0.14
+target  20 ms: P(seen) workspace = 0.00   linear detector = 0.21
+target  25 ms: P(seen) workspace = 0.00   linear detector = 0.30
+target  30 ms: P(seen) workspace = 0.00   linear detector = 0.39
+target  35 ms: P(seen) workspace = 0.05   linear detector = 0.49
+target  40 ms: P(seen) workspace = 0.19   linear detector = 0.58
+target  45 ms: P(seen) workspace = 0.42   linear detector = 0.66
+target  50 ms: P(seen) workspace = 0.62   linear detector = 0.73
+target  55 ms: P(seen) workspace = 0.79   linear detector = 0.79
+target  60 ms: P(seen) workspace = 0.88   linear detector = 0.84
+target  65 ms: P(seen) workspace = 0.93   linear detector = 0.88
+target  70 ms: P(seen) workspace = 0.96   linear detector = 0.91
+target  75 ms: P(seen) workspace = 0.99   linear detector = 0.94
+target  80 ms: P(seen) workspace = 0.99   linear detector = 0.95
+target  85 ms: P(seen) workspace = 0.99   linear detector = 0.97
+target  90 ms: P(seen) workspace = 1.00   linear detector = 0.97
+target  95 ms: P(seen) workspace = 1.00   linear detector = 0.98
+target 100 ms: P(seen) workspace = 1.00   linear detector = 0.99
+target 105 ms: P(seen) workspace = 1.00   linear detector = 0.99
+target 110 ms: P(seen) workspace = 1.00   linear detector = 0.99
+target 115 ms: P(seen) workspace = 1.00   linear detector = 0.99
+target 120 ms: P(seen) workspace = 1.00   linear detector = 1.00
+target 125 ms: P(seen) workspace = 1.00   linear detector = 1.00
+10-90 % range: workspace 25 ms, linear 57 ms
+Linear detector: closed-form 10-90 width 54.9 ms at a readout noise of 0.15, against 57 ms measured here.
+A readout noise of 0.068 instead would make it exactly as steep as the workspace (25 ms), and anything smaller would make it steeper. The width is proportional to the noise, so this comparison was never a test.
+  workspace at dynamical noise 0.15: 10-90 width  15.3 ms (101.8 ms per unit noise)
+  workspace at dynamical noise 0.20: 10-90 width  20.7 ms (103.4 ms per unit noise)
+  workspace at dynamical noise 0.25: 10-90 width  25.7 ms (102.6 ms per unit noise)
+  workspace at dynamical noise 0.35: 10-90 width  33.7 ms ( 96.2 ms per unit noise)
+  workspace at dynamical noise 0.50: 10-90 width  48.2 ms ( 96.4 ms per unit noise)
+Width per unit noise varies by 7 % across a 3.3-fold range of noise, so both mechanisms have a width set by their own noise and neither slope is a signature of anything.
+At the 47 ms half-way point, with both matched to a 25 ms width: 0.00 % of workspace trials end at intermediate activity (0.2 to 0.8) against 99.42 % of linear-detector trials.
+So a continuous visibility rating separates these mechanisms and a psychometric slope does not, which is what the all-or-none rating studies in this section actually test.

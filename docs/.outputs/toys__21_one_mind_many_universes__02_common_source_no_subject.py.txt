@@ -1,0 +1,8 @@
+no leak: I(receiver A; receiver B) = 0.545 bits; Phi(A) = 0.266, Phi(B) = 0.266, Phi(A and B) = 0.000
+leak w = 0.00: Phi(A and B) = 0.000, best single universe = 0.266
+leak w = 0.20: Phi(A and B) = 0.087, best single universe = 0.266
+leak w = 0.40: Phi(A and B) = 0.207, best single universe = 0.266
+leak w = 0.60: Phi(A and B) = 0.360, best single universe = 0.114
+leak w = 0.80: Phi(A and B) = 0.532, best single universe = 0.028
+leak w = 1.00: Phi(A and B) = 0.532, best single universe = 0.000
+one subject across both universes from w ~ 0.45

@@ -1,0 +1,10 @@
+posterior mode (grid)              = 1.567
+gradient-descent estimate          = 1.567
+prediction-error network estimate  = 1.567
+
+what a measured drop in prediction error costs the model's precision
+  baseline: estimate 1.567, sensory error unit 0.4570
+  MMN to pitch     measured drop   27 % -> sensory variance x3.71, estimate moves 1.567 -> 1.799
+  MMN to duration  measured drop   21 % -> sensory variance x2.87, estimate moves 1.567 -> 1.742
+  so in this model the larger drop is equivalent to a sensory precision
+  73 % lower than baseline, and the estimate slides toward the prior.

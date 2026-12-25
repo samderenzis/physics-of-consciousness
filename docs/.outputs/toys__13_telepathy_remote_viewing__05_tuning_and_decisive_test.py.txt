@@ -1,0 +1,40 @@
+eta = 0.1: perfect tuning hit rate 0.33, information 0.020 bits/trial
+eta = 0.3: perfect tuning hit rate 0.47, information 0.170 bits/trial
+eta = 1.0: perfect tuning hit rate 1.00, information 2.000 bits/trial
+meta-analytic 32% corresponds to 0.0178 bits per trial
+SPRT with true h = 0.25: median 322 trials (95th pct 829), accepts 'psi' 0.9% of the time
+SPRT with true h = 0.32: median 298 trials (95th pct 827), accepts 'psi' 99.2% of the time
+
+the protocols' own choices, priced as what they cap the data at
+    a pool of  2 targets caps a ranked trial at 1.00 bits
+    a pool of  4 targets caps a ranked trial at 2.00 bits
+    a pool of  6 targets caps a ranked trial at 2.58 bits
+    a pool of 10 targets caps a ranked trial at 3.32 bits
+    a pool of 20 targets caps a ranked trial at 4.32 bits
+    at the positive reviews' rate the four-choice pool yields 0.0178 bits a trial, which is 0.89 per cent of what the pool allows
+    scoring the transcript instead of ranking it lifts the ceiling:
+        10 content features scored blind: up to 10 bits a trial, 5 times a four-choice rank
+        20 content features scored blind: up to 20 bits a trial, 10 times a four-choice rank
+        40 content features scored blind: up to 40 bits a trial, 20 times a four-choice rank
+    to accumulate 20 bits of evidence on one question:
+        at 0.0178 bits a trial (as measured): 1,124 trials
+        at 0.1780 bits a trial (10 times that): 112 trials
+        at 0.3560 bits a trial (20 times that): 56 trials
+    so the largest single gain available is in the scoring, not the sample size
+
+which conclusions survive an unknown physics, as the author asked
+    holding whatever the mechanism (6):
+        the pool size caps the bits a ranked trial can carry
+        rank scoring discards what the transcript says beyond the ranking
+        a measured rate fixes how many trials an answer costs
+        an untracked trial order leaves a priming confound in the record
+        an unvaried feedback schedule leaves the feedback claim untested
+        no instrument at the target site leaves the distance and shielding arms as reports
+    holding only if known physics applies (4):
+        a field falling as one over distance cubed reaches the thermal floor at 0.74 m
+        a light-speed carrier cannot meet a 42.5 ms latency across the Earth
+        an extra dimension under 30 micrometres puts its first mode far above any brain rhythm
+        the Landauer cost of reading molecular state prices a matter-moving coupling
+    so 60% of these conclusions are about the data rather than the carrier,
+    and those are the ones an unknown physics cannot touch
+    so 60% of them stand whatever the mechanism turns out to be

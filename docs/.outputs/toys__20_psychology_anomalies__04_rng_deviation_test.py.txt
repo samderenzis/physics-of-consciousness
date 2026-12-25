@@ -1,0 +1,28 @@
+(a) bits needed for z = 3 at 80 % power:
+    eps = 1e-03: 3.69e+06 bits
+    eps = 1e-04: 3.69e+08 bits
+    eps = 1e-05: 3.69e+10 bits
+    simulated 3.69e+06 bits with eps = 1e-3: z = 5.48
+(b) interleaved design, constant bias 1e-4 plus a drift of 1e-3, high minus low: z = -0.58
+(b) blocked     design, constant bias 1e-4 plus a drift of 1e-3, high minus low: z = +4.14
+    interleaving cancels both; blocks turn the drift into an apparent effect of intention
+(c) 500 null events, Stouffer z (mean over 100 runs): every analysis fixed in advance +0.07; best of 4 choices in 30 % of events +4.20
+
+(d) whitening, which every careful generator does, against a steady nudge:
+    a steady bias of 1e-03 becomes 2.0e-06 after one exclusive-or of two bits, cut by 500 times,
+    so the bits needed for z = 3 go from 3.69e+06 to 9.22e+11, a factor of 2.50e+05
+    a steady bias of 1e-04 becomes 2.0e-08 after one exclusive-or of two bits, cut by 5,000 times,
+    so the bits needed for z = 3 go from 3.69e+08 to 9.22e+15, a factor of 2.50e+07
+    and exclusive-or against a regular template cancels a steady bias exactly,
+    because it lands as +eps on half the samples and -eps on the other half.
+    Whitening removes device drift. A steady nudge looks exactly like device
+    drift, so the same step removes that too, and the record cannot say which.
+(e) if the effect arrives in bursts filling a fraction of the recording:
+    a duty of 0.1    the matched window beats the blind average 3.2 times over, so blind needs 10 times the recording
+    a duty of 0.01   the matched window beats the blind average 10.0 times over, so blind needs 100 times the recording
+    a duty of 0.001  the matched window beats the blind average 31.6 times over, so blind needs 1,000 times the recording
+    The remedy is free: log raw samples with timestamps and let the condition
+    pick the window, rather than averaging the whole run into one number.
+
+[figure] one exclusive-or raises the bits a 1e-3 nudge needs by 2.50e+05 times and a 1e-4 nudge by 2.50e+07;
+         and at a duty of 0.001 a matched window is worth 32 blind ones

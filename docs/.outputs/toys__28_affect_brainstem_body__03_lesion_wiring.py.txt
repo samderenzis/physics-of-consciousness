@@ -1,0 +1,4 @@
+intact                  : hub (arousal) 0.86, mean cortex 0.74, orienting response to the stimulus 0.26
+cortex removed          : hub (arousal) 0.81, mean cortex 0.00, orienting response to the stimulus 0.28
+upper brainstem removed : hub (arousal) 0.00, mean cortex 0.02, orienting response to the stimulus 0.00
+these numbers follow from the wiring assumed above; they restate the theory, they do not test it

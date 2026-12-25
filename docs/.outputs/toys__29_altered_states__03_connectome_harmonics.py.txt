@@ -1,0 +1,3 @@
+graph: 100 nodes, 300 edges; Laplacian eigenvalues from 0.00 to 10.54; smallest is zero (one connected component): True
+placebo     (lambda_0 1.5): energy above the median eigenvalue 3.2%, mode-power entropy 4.77 bits (maximum 6.64)
+psychedelic (lambda_0 4.0): energy above the median eigenvalue 24.7%, mode-power entropy 6.29 bits (maximum 6.64)

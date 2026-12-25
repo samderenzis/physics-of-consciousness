@@ -1,0 +1,10 @@
+theory K_c = 1.596
+K =  0.00: coherence r = 0.023
+K =  0.60: coherence r = 0.032
+K =  1.20: coherence r = 0.054
+K =  1.80: coherence r = 0.549
+K =  2.39: coherence r = 0.850
+K =  2.99: coherence r = 0.923
+K =  3.59: coherence r = 0.953
+K =  4.19: coherence r = 0.968
+K =  4.79: coherence r = 0.976

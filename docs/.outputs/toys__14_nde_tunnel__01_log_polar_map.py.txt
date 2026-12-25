@@ -1,0 +1,4 @@
+cortical stripes along y -> rings (tunnel): sign changes along a radius 7, around a circle 0
+stripes along x -> rays: sign changes along a radius 0, around a circle 16
+oblique stripes -> spirals: sign changes along a radius 6, around a circle 8
+rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r -> 0

@@ -1,0 +1,4 @@
+surprise -ln p(o)        = 1.2208
+min F over random beliefs = 1.2208  (never below surprise: True)
+F at exact posterior      = 1.2208
+posterior p(s|o)          = 0.610, 0.305, 0.085

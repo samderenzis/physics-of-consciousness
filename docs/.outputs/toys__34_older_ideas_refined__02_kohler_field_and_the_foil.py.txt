@@ -1,0 +1,36 @@
+Koehler's cortical field, and what the 1951 gold foil actually did
+gold 4.52e+07 S/m against grey matter 0.1 to 0.3 S/m: a ratio of 1.51e+08 to 4.52e+08
+so the foil is an equipotential to better than a part in a hundred million, and the
+question is not whether it is a good conductor but how far its influence reaches
+
+field left under the foil, as a percentage of the no-foil value
+  source at 1.25 mm, read 0.5 mm to the side
+ depth (mm)   tangential     normal
+       0.02         7.9 %     195.1 %
+       0.05        18.7 %     188.1 %
+       0.10        33.9 %     177.6 %
+       0.16        48.5 %     166.6 %
+       0.25        64.6 %     153.0 %
+       0.50        87.9 %     128.3 %
+       1.00        98.6 %     112.8 %
+       1.50        99.2 %      91.2 %
+       2.00        97.9 %      91.1 %
+       2.50        95.5 %      86.5 %
+
+the tangential field is back to half at 167 micrometres, which is 6.7 % of cortical thickness
+  at 1.00 mm, the depth of layer 5 somata, the tangential field is 99 % of its no-foil value and the normal field 113 %
+  the normal component is not removed at all: right under the foil it is nearly
+  doubled, because field lines have to enter a conductor at a right angle, and that
+  is the component running along pyramidal apical dendrites
+
+what the 1951 result can and cannot support
+  it removed the tangential field in the top 7 % of the cortical sheet
+  and left it standing, within a few per cent, in the other 93 %
+  a field account that puts the work at any depth below 0.17 mm predicts exactly what was seen
+  so the experiment refuted the surface version and was read as refuting all of them
+  the refined claim states a depth and a component, which makes it testable: a
+  conductor spanning the full 2.5 mm, not a foil on the pia, is the
+  experiment the theory has still not had, and it is the same shielding logic
+  section 22 applies to a telepathic carrier
+  the threshold the shunt has to cross is section 4's 1 mV/mm, which is
+  a property of tissue, so a weaker field is not rescued by a better conductor

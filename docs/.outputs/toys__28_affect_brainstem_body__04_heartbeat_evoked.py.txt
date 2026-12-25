@@ -1,0 +1,3 @@
+HER larger by 20% on hit trials: about 17128 trials in one person for 80 % power; simulated power 0.81
+HER larger by 50% on hit trials: about 2741 trials in one person for 80 % power; simulated power 0.76
+HER larger by 100% on hit trials: about 686 trials in one person for 80 % power; simulated power 0.78

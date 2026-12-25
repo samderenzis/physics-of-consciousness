@@ -1,0 +1,7 @@
+all four tests, data from the cortical model: mean ln BF(cortical:throat) after 300 reports per test = 411
+all four tests, data from the throat model: mean ln BF(cortical:throat) after 300 reports per test = -485
+reports needed per test on its own (strong evidence, cortical model true):
+  T1 blind       : placeholder gap    12; quarter-size gap   115
+  T2 drugs       : placeholder gap     9; quarter-size gap   275
+  T3 targets     : placeholder gap    53; quarter-size gap   754
+  T4 log spacing : placeholder gap     4; quarter-size gap    37

@@ -1,0 +1,7 @@
+t =  0.0 s (rho = -10.00): exit radius   5.7 deg, growing    0.6 deg/s
+t =  5.0 s (rho =  -5.00): exit radius  11.3 deg, growing    2.2 deg/s
+t =  8.0 s (rho =  -2.00): exit radius  26.6 deg, growing   11.5 deg/s
+t =  9.0 s (rho =  -1.00): exit radius  45.0 deg, growing   28.7 deg/s
+t =  9.9 s (rho =  -0.10): exit radius  84.3 deg, growing   56.7 deg/s
+at the throat the 'light' fills a hemisphere (alpha = 90 deg)
+looming rate is capped at v / b = 57.3 deg/s at the throat; the cortical-wave account has no cap (exponential growth), a difference reports of speed could test

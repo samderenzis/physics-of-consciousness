@@ -1,0 +1,33 @@
+DERIVED HERE - the 'felt' threshold
+  1 g across a 1.8 m body is k = 5.45 s^-2.
+  The pull at the waist is 161 N, 23 % of a 70 kg body's weight on Earth,
+  so this stage is a hard tug, not a subtle one. No injury paper is cited for it.
+  Time left to the singularity from here: 286 ms.
+
+FROM THE INJURY LITERATURE - brain tissue thresholds
+  E = 3 x shear modulus = 1.2 to 4.2 kPa (Budday et al. 2017), midpoint 2.70 kPa
+  threshold                                  k (s^-2)  stress (Pa)   time left
+  first impairment (eps 0.13)          120 ( 53 to  187)          351     60.9 ms
+  optimal impairment (eps 0.18)        166 ( 74 to  258)          486     51.7 ms
+  morphological damage (eps 0.34)      314 (139 to  488)          918     37.6 ms
+  The whole tidal finale, first impairment to morphological damage, lasts 23 ms,
+  against the ~300 ms that conscious access takes (section 5): a factor of 13 too short.
+  Earlier drafts put the finale at 290 ms, from an unsourced 1 g threshold;
+  the sourced thresholds make it shorter, which only strengthens the point.
+
+Smallest hole whose horizon is still below each threshold
+  felt (derived here)              M >  4.35e+04 Msun
+  first impairment (eps 0.13)      M >  9.27e+03 Msun
+  optimal impairment (eps 0.18)    M >  7.88e+03 Msun
+  morphological damage (eps 0.34)  M >  5.73e+03 Msun
+
+10 Msun  k(horizon) =  1.03e+08 s^-2
+         felt at 266 r_s (outside); first impairment at 95 r_s (outside); optimal impairment at 85.3 r_s (outside); morphological damage at 69 r_s (outside)
+Sgr A*   k(horizon) =  0.000557 s^-2
+         felt at 0.0468 r_s (inside); first impairment at 0.0167 r_s (inside); optimal impairment at 0.015 r_s (inside); morphological damage at 0.0121 r_s (inside)
+M87*     k(horizon) =  2.44e-10 s^-2
+         felt at 0.000355 r_s (inside); first impairment at 0.000127 r_s (inside); optimal impairment at 0.000114 r_s (inside); morphological damage at 9.19e-05 r_s (inside)
+
+A 10 Msun hole tears the brain apart about 85 r_s outside its horizon. Crossing
+with the brain working needs an intermediate-mass hole of a few thousand Msun,
+and crossing without feeling the tides at all needs some 4 x 10^4 Msun.

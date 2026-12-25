@@ -1,0 +1,7 @@
+n =  4: parity network Phi =  1.838   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000
+n =  5: parity network Phi =  1.838   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000
+n =  6: parity network Phi =  2.758   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000
+n =  7: parity network Phi =  2.758   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000
+n =  8: parity network Phi =  3.677   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000
+n =  9: parity network Phi =  3.677   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000
+n = 10: parity network Phi =  4.596   XOR ring Phi =  1.838   feed-forward XOR chain Phi =  0.000

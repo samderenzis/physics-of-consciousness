@@ -1,0 +1,4 @@
+electric/gravitational force ratio (p, e): 2.27e+39
+age of universe / (r_e / c):              4.63e+40
+Dirac's prediction G_dot/G = -7.2e-11 per year
+lunar laser ranging:        (4e-13 +/- 9e-13) per year -> Dirac excluded at 81 sigma

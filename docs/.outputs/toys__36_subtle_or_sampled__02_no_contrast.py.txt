@@ -1,0 +1,33 @@
+A quantity that never varies cancels in every difference, however strong
+
+A constant c, read two ways, over 20,000 trials with unit noise in each arm:
+
+  c                 differential estimate     absolute estimate
+  1e+00             0.005                     1.005
+  1e+06             0.005                     1e+06
+  1e+20             0.000                     1e+20
+
+  The differential estimate stays within 0.005 of zero across twenty
+  orders of magnitude in c, because c never enters it. An instrument built
+  on a difference cannot report the size of something both its arms share,
+  and reporting nothing is not evidence that there is nothing there.
+
+Four escapes, each of which broke the sameness rather than measuring through it:
+
+  excite it         a uniform field hides; its excitations do not
+                    worked for: the 125 GeV boson above the Higgs vacuum
+  unscreen it       find the regime where the cancellation fails
+                    worked for: atom interferometry in a vacuum chamber
+  go around a loop  a closed path can leave a phase no local reading shows
+                    worked for: the Aharonov-Bohm and Berry phases
+  add it up         a per-unit effect below noise is not below N times the noise
+                    worked for: rotation curves for dark matter
+
+  Read against an always-on awareness, the four become four questions.
+  What would an excitation of it be? Where does the alignment fail, if
+  anaesthesia and sleep do not count because nothing is reported from
+  inside them? What closed loop could leave a residue? And how many
+  observers would the fourth need, which toy 05 prices.
+
+Four escapes, 4 of them named above, and toy 05 prices which are
+available here.

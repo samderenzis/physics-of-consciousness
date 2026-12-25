@@ -1,0 +1,70 @@
+Why changing a room's electricity could interfere, and the test
+
+What each practice does to the free charge
+
+  ordinary indoor air      5.0e+08 ions/m3   conductivity    2.4e-14 S/m
+  after smoke              5.0e+07 ions/m3   conductivity    2.4e-15 S/m
+  inside seawater          6.0e+25 charges/m3   conductivity          5 S/m
+
+  Seawater holds 1.2e+17 times more free charge
+  per cubic metre than room air. Smoke moves the air's count the other
+  way by a factor of 10, because fine particles soak
+  small ions up rather than making them.
+
+  So on any mechanism that needs free charges, the two traditions are
+  not variations on a theme. They are opposites.
+
+Five ways it could work, and what each predicts
+
+  screening
+    needs:      a conductor many skin depths thick
+    salt: no (a film is 0.4 dB)
+    smoke: no (air stays 1e-14 S/m)
+    predicts:   both fail on arithmetic alone
+  loss of coherence
+    needs:      many free charges to scatter off
+    salt: yes, strongly
+    smoke: the WRONG WAY, it removes ions
+    predicts:   the two traditions predict opposite effects, which is the test
+  an energy sink
+    needs:      somewhere for energy to drain to
+    salt: yes, a grounded conductor
+    smoke: no
+    predicts:   predicts an effect that grows with how well the water is earthed
+  detuning
+    needs:      a shift in the room's own electrical resonance
+    salt: slightly
+    smoke: slightly
+    predicts:   predicts the effect depends on where in the room, not how much
+  the receiver
+    needs:      a change in the person, not the room
+    salt: no
+    smoke: yes, scent and air ions reach the person
+    predicts:   predicts it works on the witness and not on a recorder
+
+  One of the five is already dead on arithmetic. One predicts the two
+  traditions should disagree. One predicts an earthing dependence, one
+  a position dependence, and one that the effect is on the witness
+  rather than on the room. Those are four different experiments, and
+  each of them is an afternoon's work.
+
+The design that tells them apart
+
+  condition                mechanisms it allows     what it should give
+  salt water, earthed      coherence, sink          effect
+  salt water, insulated    coherence only           effect, weaker
+  fresh water, earthed     sink only                a tenth of the effect
+  kitchen foil, earthed    screening, sink          the strongest effect
+  sage smoke               receiver only            effect on people, none on recorders
+  unscented smoke          receiver, no scent       separates scent from smoke
+  scent, no smoke          expectation only         the control that matters
+
+  Seven arms, drawn at random, with the occupants and the person
+  scoring the reports blind to which arm is running. No arm needs
+  anything exotic. The result that would kill the whole family is
+  the one where every arm gives the same answer, because then the
+  room is not what is changing.
+
+[figure] the two traditions sit 1.2e+17 apart on the one axis that
+         a coherence mechanism cares about, and on opposite sides of
+         room air, so 7 arms would settle which of the 5 is right

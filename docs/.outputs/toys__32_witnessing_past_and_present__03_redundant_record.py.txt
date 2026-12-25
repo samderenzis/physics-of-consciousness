@@ -1,0 +1,41 @@
+How many copies of a coarse fact the room makes
+  light in the room                        100 W
+  face of the object                       0.01 m^2 at 1 m
+  photons leaving it each second           2.48e+17
+  observers it could independently reach   2.48e+15 per second
+  at 100 photons each, which is why the fact is public
+
+How long those copies last in a closed room
+  room                                     3 x 4 x 2.5 m, V = 30 m^3, S = 59 m^2
+  mean free path between surfaces  4V/S    2.03 m
+  time for one bounce                      6.8 ns
+  wall albedo                              0.50
+  time constant of the light field         9.8 ns
+    to 1/e                               10 ns
+    to a thousandth                      68 ns
+    to a millionth                       135 ns
+
+The three clocks of a record in a room, all within a factor of ten:
+  fine microstate scrambles (toy 32.2)     6.5 ns
+  light field falls to 1/e                 9.8 ns
+  light field falls to a millionth         135 ns
+  light of any Earth scene has left Earth  43 ms (section 18)
+
+So a closed room forgets optically and mechanically on the same nanosecond
+scale. After that the record is only what matter kept on purpose or by
+accident, and the amount it kept is the ceiling on what any channel reading
+the record can deliver.
+
+What this does and does not show. It does not show that records are poor:
+a photograph is a superb record, and so is a memory. It shows that the record
+is a sample, chosen by what absorbed the light, and not the scene. A claim to
+witness a past event therefore faces a fork, which is the section's point and
+toy 32.5's design: either the report stays inside what the surviving record
+holds, in which case no new physics is needed and none is shown, or it goes
+beyond it, in which case the channel reaches the fine record that these three
+clocks say is gone.
+
+Falsifier. If a sealed-record trial returns detail that is demonstrably absent
+from every surviving record, with the record inventory fixed in advance, the
+fork closes on the second branch and this arithmetic says what has to be
+explained: a channel that reads correlations among 10^26 molecules.

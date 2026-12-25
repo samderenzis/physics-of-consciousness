@@ -1,0 +1,18 @@
+ignites at I = +0.247 on the way up, extinguishes at I = -0.247 on the way down
+
+what anatomy gives for one recurrent loop (RECOMPUTED HERE):
+axon class                                 local hop         within a lobe   across a hemisphere   between hemispheres
+ipsilateral cortico-cortical          32.5 ms    9.2x        78.3 ms    3.8x       154.7 ms    1.9x       231.0 ms    1.3x
+callosal                              20.6 ms   14.6x        48.5 ms    6.2x        95.0 ms    3.2x       141.5 ms    2.1x
+layer-6 corticofugal                  17.8 ms   16.8x        41.5 ms    7.2x        81.1 ms    3.7x       120.6 ms    2.5x
+layer-5 corticofugal                   5.1 ms   58.9x         9.7 ms   30.8x        17.5 ms   17.2x        25.2 ms   11.9x
+each cell: loop time, then how many loops fit in GNW's 300 ms ignition
+the block above used tau = 20 ms; 7 of 16 pairs land in 15 to 50 ms:
+  ipsilateral cortico-cortical, local hop: 32.5 ms, 9.2 loops in 300 ms
+  callosal, local hop: 20.6 ms, 14.6 loops in 300 ms
+  callosal, within a lobe: 48.5 ms, 6.2 loops in 300 ms
+  layer-6 corticofugal, local hop: 17.8 ms, 16.8 loops in 300 ms
+  layer-6 corticofugal, within a lobe: 41.5 ms, 7.2 loops in 300 ms
+  layer-5 corticofugal, across a hemisphere: 17.5 ms, 17.2 loops in 300 ms
+  layer-5 corticofugal, between hemispheres: 25.2 ms, 11.9 loops in 300 ms
+the interhemispheric route costs 142 ms a loop, 7.1 times the tau used above, so it cannot be the loop that ignites

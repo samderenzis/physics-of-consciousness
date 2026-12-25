@@ -1,0 +1,3 @@
+## Part III: Constructions proposed in this study
+
+> **Speculation boundary.** Everything in Part III is model-building. Sections 15, 18, 19, 21, 23 and 24, and the mappings of the origin views in section 16, build constructions that are new in this study or new combinations of existing physics. Every construct has a stated falsifier, and none is a finding. The physics each one rests on is labelled **Established** where it is; the construction itself is **Proposed here** or **Speculative**, and nothing in this Part raises the status of anything it uses. The [speculation ledger](synthesis.md#speculation-ledger) in the synthesis lists every construct with the physics it rests on, its falsifier and its cheapest test.

@@ -1,0 +1,47 @@
+case                                    tau  alpha  gamma  (alpha-1)/(tau-1)
+m = 0.90 (sub-critical)                1.94   2.95   1.56               2.08
+m = 1.00 (critical)                    1.50   1.93   1.93               1.85
+m = 1.10 (super-critical, capped)      1.18   1.61   3.96               3.35
+mixture, m ~ U(0, 0.98)                2.12   2.99   1.82               1.78
+critical theory: tau = 1.50, alpha = 2.00, gamma = 2.00, and the relation holds;
+only m = 1 gives that set; the mixture has heavy tails and roughly obeys the relation, but with
+exponents of no critical class, and the super-critical case breaks the relation
+
+the same m = 1 process, seen through an array (RECOMPUTED HERE):
+seen fraction p  bin  avalanches    tau  alpha  gamma  (alpha-1)/(tau-1)
+           1.00    1       80000   1.49   1.72   1.76               1.47
+           0.10    1      107038   1.76   1.99   1.38               1.30
+           0.01    1      104085   1.86   2.11   1.30               1.29
+           1.00    4           1   a bin wider than the gaps merges the record into 1 avalanche(s)
+           0.10    4       28324   1.54   1.84   1.77               1.55
+           0.01    8       15384   1.64   1.91   1.59               1.42
+the process is critical in every row; seeing 1 % of it moves tau by 0.38 and alpha by 0.39
+so an exponent measured on an array is a property of the brain AND the array;
+the test that survives this is how the exponents move as p and the bin are varied
+
+what this section's own falsifier would do with these numbers
+    seeing 100.00 % :  80000 avalanches, tau = 1.49, its own error +-0.0017
+    seeing  10.00 % : 107038 avalanches, tau = 1.76, its own error +-0.0023
+    seeing   1.00 % : 104085 avalanches, tau = 1.86, its own error +-0.0027
+    The array alone moves tau by 0.38 on one and the same critical
+    process, which is 118 times the error the falsifier
+    compares against. So two electrodes on one critical brain would fail it.
+    Distances between the states the test is meant to tell apart:
+      critical to m = 0.90 (sub-critical)            0.43
+      critical to m = 1.10 (super-critical, capped)  0.32
+      critical to mixture, m ~ U(0, 0.98)            0.61
+    The array's own shift of 0.38 is as large as those distances, and the
+    1 % reading of 1.86 sits nearer the sub-critical value than the
+    critical one. An equivalence test would need a margin wider than the
+    array's effect, and that margin is wider than the gap between states:
+      margin 0.40:     10 avalanches an arm
+      margin 0.35:     12 avalanches an arm
+      margin 0.10:    146 avalanches an arm
+      margin 0.05:    584 avalanches an arm
+    Cheap in trials, useless in meaning. The falsifier cannot be rescued by
+    more data, because the nuisance it has to beat is the coverage of the
+    electrode and not the sampling error. Only the sweep this toy ends on,
+    how the exponents move as p and the bin vary, tests the system itself.
+
+[figure] the array moves tau by 0.38, which is 118 times the error this section's falsifier compares against,
+         and a margin wide enough to absorb it costs only 12 avalanches an arm while meaning nothing

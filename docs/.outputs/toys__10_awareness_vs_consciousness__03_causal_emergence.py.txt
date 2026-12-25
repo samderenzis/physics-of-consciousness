@@ -1,0 +1,7 @@
+leak to state 7 = 0.00: EI micro = 0.544 bits, EI macro = 1.000 bits, causal emergence = +0.456
+leak to state 7 = 0.08: EI micro = 0.360 bits, EI macro = 0.794 bits, causal emergence = +0.434
+leak to state 7 = 0.16: EI micro = 0.279 bits, EI macro = 0.664 bits, causal emergence = +0.385
+leak to state 7 = 0.24: EI micro = 0.224 bits, EI macro = 0.561 bits, causal emergence = +0.336
+leak to state 7 = 0.32: EI micro = 0.182 bits, EI macro = 0.473 bits, causal emergence = +0.290
+leak to state 7 = 0.40: EI micro = 0.149 bits, EI macro = 0.396 bits, causal emergence = +0.247
+leak to state 7 = 0.48: EI micro = 0.120 bits, EI macro = 0.327 bits, causal emergence = +0.207

@@ -1,0 +1,109 @@
+## Shared notation and glossary
+
+The symbols in this table mean the same thing in every section; letters reused locally are listed below it.
+
+| Symbol | Meaning | Value or unit |
+|---|---|---|
+| $\hbar$ | reduced Planck constant | $1.055\times10^{-34}$ J s |
+| $G$ | Newton's gravitational constant | $6.674\times10^{-11}$ m³ kg⁻¹ s⁻² |
+| $c$ | speed of light | $2.998\times10^{8}$ m/s |
+| $k_B$, $T$ | Boltzmann constant, temperature | $1.381\times10^{-23}$ J/K; body $T\approx310$ K |
+| $\rho$ | density matrix of a quantum system (sections 3, 8, 12); radial coordinate (section 15); disk radius (section 23) | |
+| $\lvert\psi\rangle$ | quantum state vector | |
+| $H$ | Hamiltonian (energy operator) | J |
+| $\tau$ | a characteristic time (collapse, decoherence) | s |
+| $S(\cdot)$ | entropy (von Neumann or Shannon) | bits or nats |
+| $I(X;Y)$ | mutual information between $X$ and $Y$ | bits |
+| $\Phi$ | integrated information (IIT) | bits |
+| $F$ | variational free energy | nats |
+| $q(s)$, $p(o,s)$ | belief about hidden state $s$; generative model of observations $o$ | |
+| $\pi$ | precision (inverse variance) | |
+| $\kappa$ | brain-experience coupling strength (section 15) | dimensionless |
+| $b$ | throat radius (sections 14-15) | |
+| $L$ | Clairaut constant, angular momentum of a geodesic | |
+| $h$ | hit rate in a forced-choice psi trial | |
+| $\mathrm{BF}_{10}$ | Bayes factor for hypothesis 1 over 0 | |
+| $\mu$ | signed distance from a threshold, scaled by the threshold value (synthesis, "Recurring unexplained structure") | dimensionless |
+| $a$, $z$ | onset exponent (order parameter $\propto\mu^{a}$) and slowing exponent (time to switch $\propto\mu^{-z}$) | dimensionless |
+| $N_U$ | number of universes or branches in a multiverse model (section 21) | |
+
+**Symbols reused locally.** A few letters keep the meaning standard in their own field and are defined where they appear: $\gamma$ is a collapse rate in section 3, the Lorentz factor in section 17 and an avalanche scaling exponent in section 19 (with $\tau$ and $\alpha$ the size and duration exponents there, not times); $\beta$ is a speed as a fraction of $c$ in section 17 and an inverse temperature in section 19; $\pi(\cdot)$ is a transition probability in section 19, not a precision. $\Phi$ alone always means integrated information; the Morris-Thorne redshift function of sections 15 and 17 is written $\Phi_{\rm MT}$, Chaisson's energy rate density of section 19 is $\Phi_m$, and the magnetic flux of section 24 is $\Phi_B$. In section 23, $R$ is the size of the extra dimensions and $n$ their number. $\beta$ is also $\hbar/k_BT_H$ in section 16 and $\gamma$ the Lorentz factor in section 22; $H$ is a reference measurement in section 3, a hit rate in section 25, a harm in section 30 and a hysteresis width in the synthesis; $F$ is a false-alarm rate in section 25; $h$ is an entropy rate in section 9 and a hidden property in section 24; $k$ is a tidal stretch in section 16; and the $\kappa$ of toy 4.3 is a field gain in mV, not section 15's coupling.
+
+**Glossary**
+
+- **Superposition / collapse / decoherence.** A quantum system can be in a combination of states. *Collapse* is a (hypothetical, in some theories real) process that picks one outcome. *Decoherence* is the established process by which interaction with an environment makes a superposition behave like a classical mixture, without picking an outcome.
+- **Entanglement / no-signalling.** Entangled systems show correlations no classical model can reproduce, but neither party can use them to send a message. That is a theorem of quantum mechanics (section 13).
+- **Integrated information ($\Phi$).** IIT's measure of how much a system's causal structure is lost when it is cut into parts (section 2). A *complex* is a set of elements with locally maximal $\Phi$.
+- **Global workspace / ignition.** A brain-wide network that broadcasts selected content; *ignition* is its sudden, self-sustaining activation (section 5).
+- **Free energy / precision.** In predictive processing, an upper bound on surprise that perception and action minimise; *precision* is the weight given to a prediction error (section 6).
+- **Panpsychism / combination problem.** The view that experience is a basic feature of matter; the problem of how small subjects add up to a big one (section 7).
+- **Idealism / consciousness-first.** The view that consciousness is fundamental and physics describes its appearance (section 9).
+- **Phenomenal vs access consciousness.** What it is like to have an experience versus that experience being available for report and reasoning (Block 1995). This study uses **awareness** for the access side and the level of wakefulness, and **consciousness** for experience itself (section 10).
+- **NDE.** Near-death experience; the Greyson scale scores its features (section 14).
+- **Form constants.** Tunnels, spirals, lattices and cobwebs seen in many hallucinations (Klüver).
+- **Log-polar (complex-log) map.** The approximate map $w=\ln z$ from the visual field to primary visual cortex (sections 14-15).
+- **Throat.** The narrowest circle of a wormhole-like geometry, radius $b$ (sections 14-15).
+- **Event horizon.** The boundary of a black hole, radius $r_s=2GM/c^2$ for a non-rotating one, from inside which nothing reaches the outside (section 16).
+- **Page time and scrambling time.** The time after which a black hole's radiation starts to carry out the information that fell in, and the much shorter time the hole takes to mix that information through itself (section 16).
+- **Block universe.** The reading of relativity in which past, present and future events are equally real and there is no universal "now" (section 18).
+- **Page–Wootters time.** Time that appears for a subsystem only relative to a clock subsystem, inside a global state that does not change (section 18).
+- **Weak value.** The average a gentle measurement records between a chosen starting state and a later selected outcome; it can lie outside the usual range, but averaged over all later outcomes it never carries a message (section 18).
+- **Blind rank-order judging.** A judge who does not know the answer ranks the true target among decoys against a transcript; chance is one over the number of candidates (sections 13 and 18).
+- **Universality.** Systems with different microscopic physics sharing the same exponents because they flow to the same fixed point under coarse-graining; the precise meaning of "the same thing in different physics" (section 19).
+- **Dissipative structure.** An ordered pattern that persists far from equilibrium by passing energy through, from galaxies and stars to cells and brains (section 19).
+- **Decline effect.** The shrinking of an effect as it is repeated with larger, more careful studies (section 20).
+- **Quantum question (QQ) equality.** A parameter-free law that any quantum-probability model of two yes/no questions obeys whatever their order; survey data follow it (section 20).
+- **Bilking test.** A design in which a future random choice is made to depend on the present response, so that any genuine influence from the future must vanish (section 20).
+- **Bayes factor.** The ratio of how well two hypotheses predict the same data; above 30 counts as strong evidence.
+- **Meta-d′ and metacognitive efficiency.** Meta-d′ is the first-order sensitivity $d'$ that would produce the observed match between confidence and accuracy; $M=\text{meta-}d'/d'$ is 1 when confidence uses all the evidence the decision used (section 25).
+- **Higher-order representation.** A mental state that represents another state of the same mind ("I am seeing red"); higher-order theories make it the mark of a conscious state (section 25).
+- **Local recurrence.** Feedback between nearby areas within sensory cortex after the first feedforward sweep; recurrent processing theory makes it enough for experience (section 26).
+- **Illusionism / meta-problem.** Illusionism: phenomenal consciousness in the strong sense does not exist, only the brain's representation of it. Meta-problem: why we judge that there is a hard problem (section 27).
+- **Interoception / valence.** Interoception: the brain's sensing and prediction of the body's internal state. Valence: whether a state feels good or bad; in section 28 the rate at which homeostatic free energy is falling.
+- **Lempel–Ziv complexity.** The number of distinct patterns a parser finds in a binarised signal, normalised so that a random signal scores about 1 (section 29).
+- **REBUS.** "Relaxed beliefs under psychedelics": the proposal that psychedelics lower the precision of high-level priors (section 29).
+- **Connectome harmonics.** The standing-wave patterns (Laplacian eigenvectors) of the brain's wiring diagram, used to describe activity by spatial frequency (section 29).
+- **Indicator properties.** Checkable features derived from a theory of consciousness (for example algorithmic recurrence), used to assess animals and AI systems theory by theory (section 30).
+
+### The sections at a glance
+
+The sections are grouped into three Parts and keep their numbers, so cross-references and toy paths stay valid.
+
+The last column says what kind of source the key evidence is: **replicated** (independent repeats agree), **peer-reviewed** (published, not yet independently repeated) or **preprint** (not yet peer reviewed). Preprints are tagged [preprint] where they are cited.
+
+| # | Theory or topic | Status | Core quantity | Decisive or best test so far | Source type of key evidence |
+|---|---|---|---|---|---|
+| | **Part I: Theories of consciousness** | | | | |
+| 1 | Orch OR | Contested / speculative | $\tau=\hbar/E_G$ | Diósi-Penrose collapse tests; anaesthesia-microtubule studies | Peer-reviewed: collapse bounds from three experiments that agree, one anaesthesia study; 2026 preprint |
+| 2 | Integrated information theory | Contested | $\Phi$ | Cogitate adversarial test (2025) | Peer-reviewed, one adversarial study (Cogitate 2025); 2026 preprint |
+| 3 | Observer-based quantum mechanics | Speculative (interpretations) | Born rule, collapse rate | Wigner's-friend no-go theorems | Peer-reviewed theorems; small experiments; 2026 preprint |
+| 4 | Electromagnetic field theories (CEMI) | Contested | dipole field, synchrony | ephaptic coupling; field-perturbation tests | Replicated in tissue (ephaptic coupling); field theory itself untested |
+| 5 | Global neuronal workspace | Contested (mainstream) | ignition threshold | Cogitate adversarial test (2025) | Replicated (ignition, masking); one adversarial study |
+| 6 | Free-energy principle | Established as a framework; contested as a theory of consciousness | $F$ | none decisive for consciousness | Peer-reviewed models; no decisive test |
+| 7 | Panpsychism | Speculative | combination rule | none yet | Peer-reviewed arguments; no data |
+| 8 | Tegmark: decoherence and integration | Established (decoherence numbers); speculative (principles) | $\tau_{\text{dec}}$ | decoherence estimates | Peer-reviewed estimates that disagree; 2026 preprint |
+| 9 | Consciousness-first | Speculative | Markov kernels | none yet | Peer-reviewed models; no data; 2026 preprint |
+| 10 | Awareness vs consciousness | Established distinctions; contested interpretations | access vs phenomenal | partial report, blindsight | Replicated (partial report, blindsight) |
+| 11 | Abandoned physics | Historical | various | already decided | Replicated (the decisive results) |
+| 12 | Speculative frontiers | Speculative, some established parts | entanglement entropy | quantum-gravity and quantum-biology tests | Mixed: theory peer-reviewed, radical-pair compass partly replicated; 2026 preprint |
+| 25 | Higher-order theories and reality monitoring | Contested (mainstream) | $M=\text{meta-}d'/d'$ | prefrontal TMS with matched performance | Peer-reviewed; key TMS result failed replication |
+| 26 | Recurrent processing theory | Contested | late recurrent modulation | masking and no-report studies with recurrence markers | Replicated (feedforward and recurrent stages); sufficiency claim untested |
+| 27 | Illusionism and the meta-problem | Contested (philosophy), testable parts | schema gain $K$ | lag of reports after attention capture; cross-cultural surveys | Peer-reviewed arguments; one agent-model study |
+| 28 | Affect, the brainstem and the body | Contested | $V=-dF/dt$ | brainstem against cortical lesion data | Replicated (brainstem lesions and coma); affect claims peer-reviewed |
+| 29 | Altered states | Phenomena established; accounts contested | LZ complexity, $\pi_{\rm prior}$ | lab tunnels (section 15, T2 and T4) | Replicated (complexity changes); accounts peer-reviewed |
+| 30 | Animals and machines | Contested verdicts; established method | indicator profile $S_{s,T}$ | repeatable indicator audits | Peer-reviewed method; declarations; no test of any verdict |
+| 31 | Measured correlations | Measurements established; meaning contested | $\mathrm{PCI}$, $p=JBL$, $E=\pi f r B$ | the two clinical cutoffs run on one cohort; an independent xenon-isotope repeat | Peer-reviewed primary sources; the two quantum-relevant results unreplicated |
+| | **Part II: Anomalous claims tested against physics** | | | | |
+| 13 | Telepathy and remote viewing | Not supported by current evidence | hit rate $h$, capacity $C$ | large preregistered trials | Meta-analyses of unreplicated studies; large preregistered tests null; 2026 preprint |
+| 14 | The NDE tunnel | Phenomenon established; explanations contested | log-polar map | blind NDErs, prospective arrest studies | Replicated (reports); explanations peer-reviewed models; 2026 preprint |
+| 17 | NDE tunnel against known physics | Analysis of this study | trait scores, looming direction | prospective reports: looming, ring spacing, boundary | This study's judgements; not rescored blind |
+| 20 | Psychology anomalies | Effects needing new physics not established; quantum cognition and the readiness potential robust but not physics | pooled $d$, QQ equality, $\varepsilon$ per bit | bilking test; live versus precomputed random sources | Anomalies not replicated; quantum order effects and readiness potential replicated |
+| 22 | Instant telepathy: what physics would need | Conditional analysis; mechanism unknown | loop time $-vL/c^2$, sidereal delay $\mathbf u\cdot\mathbf L/c^2$ | factorial near/far, shielded, matched-pair design with timing and bilking arms | None for instant telepathy; entanglement tests find no hidden signal; 2026 preprint |
+| | **Part III: Constructions proposed in this study** | | | | |
+| 15 | Proposed tunnel framework | Proposed here | throat metric | model-discrimination tests | None yet (proposed here) |
+| 16 | Consciousness and the black hole | Established clocks; contested horizon physics; mappings proposed here | $\tau_{\rm in}$, $k$, $S_{BH}$ | gravitational-wave echoes; unitarity of evaporation | Replicated (relativity); horizon physics theoretical; 2026 preprint |
+| 18 | Spacetime and located views | Established physics; mappings proposed here; viewing not supported by blind tests so far | $\rho_S(r)$, $A_w$, rank-order hits | the blind two-arm protocol of section 18 | Replicated physics; viewing claims not replicated in blind tests |
+| 19 | Biology meets cosmology | Established methods; most parallels surface likeness; two shared mechanisms | $\tilde\alpha$, $\Phi_m$, signal crossings | exponents from untuned data at both scales | One peer-reviewed comparison; avalanches replicated |
+| 21 | One mind, many universes | Speculative; coherent only as one source with separate streams | reception weight $w_i$, $\Phi(A\cup B)$, $N_U$ | reception rule against Born statistics and our $\Lambda$ | No evidence; per-branch reception already ruled out |
+| 23 | Higher dimensions, down and up | Extra dimensions established as theory, not detected; link to mind proposed here | $M_{\rm Pl}^2\sim M_*^{n+2}R^n$, $f(\rho)$, network dimension $d$ | short-range gravity; network dimension across conscious states | No extra dimension found; high topological dimension in brain networks |
+| 24 | Hidden properties partly observed | Physics cases established; Russellian reading philosophical | residual coupling $\varepsilon$, CHSH $S$, embedding $m$ | shared residuals; report dimension; $S>2$ for paired reports | None for coupled hidden properties; idle version untestable |

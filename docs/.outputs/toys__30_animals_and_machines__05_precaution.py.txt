@@ -1,0 +1,15 @@
+lenient mapping (p = score^1): share of theory weightings that call for care, at cost/harm 0.01, 0.1, 0.3, 0.6
+  adult human                       : 100%, 100%, 100%, 100%
+  octopus                           : 100%, 100%, 100%, 99%
+  honeybee                          : 100%, 100%, 100%, 55%
+  feed-forward image classifier     : 94%, 6%, 0%, 0%
+  recurrent embodied RL agent       : 100%, 100%, 94%, 8%
+  transformer-style language model  : 100%, 89%, 7%, 0%
+strict mapping (p = score^4): share of theory weightings that call for care, at cost/harm 0.01, 0.1, 0.3, 0.6
+  adult human                       : 100%, 100%, 100%, 100%
+  octopus                           : 100%, 100%, 62%, 8%
+  honeybee                          : 99%, 70%, 9%, 0%
+  feed-forward image classifier     : 0%, 0%, 0%, 0%
+  recurrent embodied RL agent       : 91%, 14%, 0%, 0%
+  transformer-style language model  : 5%, 0%, 0%, 0%
+the verdict for the middle rows turns on the mapping and the cost ratio, which no theory supplies

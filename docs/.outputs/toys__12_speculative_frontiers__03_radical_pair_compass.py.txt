@@ -1,0 +1,8 @@
+field angle   0.0 deg: singlet yield 0.5001
+field angle  30.0 deg: singlet yield 0.4371
+field angle  60.0 deg: singlet yield 0.3150
+field angle  90.0 deg: singlet yield 0.2557
+field angle 120.0 deg: singlet yield 0.3150
+field angle 150.0 deg: singlet yield 0.4371
+field angle 180.0 deg: singlet yield 0.5001
+anisotropy (max - min) = 0.2444; yield without field = 0.5001

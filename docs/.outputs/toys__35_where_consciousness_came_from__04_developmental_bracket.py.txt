@@ -1,0 +1,59 @@
+The developmental clock, and the two-week trap inside it
+The two clocks
+  gestational age = postovulatory age + 2 weeks
+
+  Rados et al. 2006, in postovulatory weeks, and the same in gestational
+    trilaminar wall    10 pow        = 12 GA
+    fetal lamination   15 to 22 pow  = 17 to 24 GA
+    waiting peak       22 to 26 pow  = 24 to 28 GA
+    lamination blurs   27 to 30 pow  = 29 to 32 GA
+
+  Falsaperla et al. 2022     24 GA       = 22 pow
+
+Where the second date actually sits in the first paper's window
+  window                  22 to 26 postovulatory weeks, 4 weeks wide
+  converted date          22 pow, which is the window's lower edge
+  read without converting 24 looks like 50% of the way through
+  read after converting   it is 0% of the way through
+  so the unconverted reading is wrong by 50% of the window, which is the two weeks
+
+  the two papers name the same date, and the disagreement is a unit
+  mismatch, which is the same fault this study's shared-quantity gate
+  was built for after round 30
+
+Whether the data show a step or a ramp
+  the window runs 24 to 28 GA, 60% to 70% of a 40-week gestation
+  afferents then engage the plate and the lamination blurs by 32 GA
+  so the machinery arrives over 8 weeks, 20% of gestation, not at an instant
+  the clinical reviews read that as a step at the window's edge and
+  the anatomy reads it as an accumulation, from the same observations
+  the measurement that separates them is toy 35.3's: sample a
+  correlate weekly across the window rather than at its two ends
+(d) what a brain is, in information:
+    as matter, the microstate      5.68e+26 bits
+    as a pattern, the connectome   4.70e+14 bits
+    so the part anybody means is one part in 1.2e+12
+    Unitarity says the microstate information is never destroyed. It does
+    not say it stays together, and the pattern is the tiny part of it.
+    after one second  it has reached    0.002 AU, a shell of 1.13e+18 m2
+    after one hour    it has reached     7.21 AU, a shell of 1.46e+25 m2
+    after one day     it has reached      173 AU, a shell of 8.43e+27 m2
+    after one year    it has reached 6.32e+04 AU, a shell of 1.12e+33 m2
+    Catching the one hour shell means standing over 2.87e+10 Earths of it,
+    which is section 32's result for past light, reached again from the
+    other end: preserved in principle and gone in practice are both true.
+(e) the rejoining picture, stated precisely:
+    Page's result for a part of a pure whole: the part's entropy falls
+    short of maximal by about half the ratio of the two dimensions.
+    a part 1e-03 of the whole: short of maximal by 5.0e-04 of a nat
+    a part 1e-06 of the whole: short of maximal by 5.0e-07 of a nat
+    a part 1e-12 of the whole: short of maximal by 5.0e-13 of a nat
+    So a brain-sized part of a universe-sized whole is mixed to within
+    far less than a part in a trillion, and nothing of the whole reads off
+    the part. That is the picture's strength and its fatal weakness: it
+    predicts no measurable difference at death, which is round 42's
+    read-only problem again.
+
+[figure] the pattern is one part in 1.2e+12 of the matter's information,
+         gone over 2.87e+10 Earths within an hour, and a part of a pure whole
+         is mixed to within 5e-13 of a nat, so rejoining predicts nothing visible

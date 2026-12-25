@@ -1,0 +1,42 @@
+Page curve, N = 12 qubits: S(k) = 0.00 1.00 2.00 2.99 3.95 4.82 5.28 4.82 3.96 2.99 2.00 1.00 0.00
+max deviation from Page's formula: 0.002 bits
+Hayden-Preskill, diary + black hole = 7 qubits, I(R : radiation) in bits by qubits emitted:
+  old black hole:   0.00 1.41 1.86 1.97 1.99 2.00 2.00 2.00
+  young black hole: 0.00 0.02 0.12 0.54 1.47 1.88 1.97 2.00
+diary recovered (I > 1.9 bits) after 3 new qubits (old) versus 6 of 7 (young)
+
+How much information there is to lose
+  the most a brain-sized region can hold at all   2.886e+42 bits
+  a scene as sight delivers one                      1e+06 bits = 3.5e-37 of it
+  what a half-hour session can report              1.8e+04 bits = 6.2e-39 of it
+  so the physical bound is 38 orders above anything a person can report, and the
+  question of where a mind's information goes is not a question about a lot of it
+
+  what the horizon does with it
+  10 Msun              horizon holds 1.513e+79 bits, T_H 6.170e-09 K
+                       swallowing 1.4 kg adds 2.131e+48 bits, 7.38e+05 times the brain's own bound
+                       scrambled in 3.585e-02 s
+  Sgr A*, 4.3e6 Msun   horizon holds 2.798e+90 bits, T_H 1.435e-14 K
+                       swallowing 1.4 kg adds 9.163e+53 bits, 3.17e+11 times the brain's own bound
+                       scrambled in 1.761e+04 s
+  The horizon gains far more entropy than the brain could have held, so nothing
+  is squeezed: the bits fit with room to spare, and the Page curve above says
+  they come back out. What does not come back is the running of them.
+  One number is a coincidence worth naming so nobody mistakes it for a mechanism:
+  a 10 Msun hole scrambles in about 36 ms and a gamma cycle is about 25 ms. The
+  two come from unrelated constants and the agreement is numerology, not physics.
+
+Scrambling against the interior clock
+  t_scr = (beta / 2 pi) ln S is read on the distant clock; tau_max = pi G M / c^3 is
+  the infaller's own longest proper time. Different clocks, so the ratio is not an
+  invariant, but each is the natural clock for its own side of the horizon.
+  10 Msun   ln S  181.95   t_scr    0.03585 s   tau_max  0.0001547 s   ratio   231.7
+  Sgr A*    ln S  207.90   t_scr  1.761e+04 s   tau_max      66.54 s   ratio   264.7
+  M87*      ln S  222.54   t_scr   2.85e+07 s   tau_max  1.006e+05 s   ratio   283.3
+  TON 618   ln S  227.17   t_scr  2.954e+08 s   tau_max  1.021e+06 s   ratio   289.2
+  the ratio is (4 / pi) ln S at every mass, to 2.1e-16 relative
+  In units of the light-crossing time r_s / c the interior lasts pi / 2 = 1.571 and
+  scrambling takes 2 ln S, so the hole never finishes mixing an infaller in before
+  the singularity ends them, by a factor of 232 at 10 Msun rising to 289 at TON 618.
+  The factor only grows with mass, because ln S grows as 2 ln M. So there is no hole,
+  of any size, in which a mind lasts long enough inside to be scrambled while alive.

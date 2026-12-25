@@ -1,0 +1,6 @@
+whole report: 4.5 letters of 12
+partial report, cue delay 0.00 s: about 9.6 letters available
+partial report, cue delay 0.15 s: about 7.6 letters available
+partial report, cue delay 0.30 s: about 6.4 letters available
+partial report, cue delay 0.50 s: about 5.5 letters available
+partial report, cue delay 1.00 s: about 4.7 letters available

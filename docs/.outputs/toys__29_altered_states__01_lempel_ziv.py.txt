@@ -1,0 +1,5 @@
+check: LZ of a random 0/1 string of length 2000, normalised: 1.05 (should be close to 1)
+anaesthesia : mean normalised LZ complexity 0.079 (sd over runs 0.012)
+NREM sleep  : mean normalised LZ complexity 0.164 (sd over runs 0.021)
+waking      : mean normalised LZ complexity 0.548 (sd over runs 0.020)
+psychedelic : mean normalised LZ complexity 0.857 (sd over runs 0.012)

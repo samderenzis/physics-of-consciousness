@@ -1,0 +1,17 @@
+anaesthetic a = 0.00: OR events per step = 0.0196 +/- 0.0080 (sd, 8 runs)
+anaesthetic a = 0.05: OR events per step = 0.0131 +/- 0.0087 (sd, 8 runs)
+anaesthetic a = 0.10: OR events per step = 0.0160 +/- 0.0077 (sd, 8 runs)
+anaesthetic a = 0.15: OR events per step = 0.0147 +/- 0.0067 (sd, 8 runs)
+anaesthetic a = 0.20: OR events per step = 0.0126 +/- 0.0059 (sd, 8 runs)
+anaesthetic a = 0.25: OR events per step = 0.0087 +/- 0.0046 (sd, 8 runs)
+anaesthetic a = 0.30: OR events per step = 0.0093 +/- 0.0022 (sd, 8 runs)
+anaesthetic a = 0.35: OR events per step = 0.0070 +/- 0.0015 (sd, 8 runs)
+anaesthetic a = 0.40: OR events per step = 0.0058 +/- 0.0011 (sd, 8 runs)
+anaesthetic a = 0.45: OR events per step = 0.0046 +/- 0.0003 (sd, 8 runs)
+anaesthetic a = 0.50: OR events per step = 0.0037 +/- 0.0002 (sd, 8 runs)
+anaesthetic a = 0.55: OR events per step = 0.0029 +/- 0.0001 (sd, 8 runs)
+anaesthetic a = 0.60: OR events per step = 0.0023 +/- 0.0001 (sd, 8 runs)
+anaesthetic a = 0.65: OR events per step = 0.0020 +/- 0.0001 (sd, 8 runs)
+anaesthetic a = 0.70: OR events per step = 0.0018 +/- 0.0000 (sd, 8 runs)
+stabiliser (a = -0.15): 0.0138 +/- 0.0081 events per step
+graded decline: linear slope -0.0247 events per step per unit a

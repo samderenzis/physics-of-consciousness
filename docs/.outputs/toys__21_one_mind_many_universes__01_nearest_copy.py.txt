@@ -1,0 +1,6 @@
+region                                     max bits   log10 log10 (distance / m)
+brain (R 0.1 m, 1.4 kg), Bekenstein        3.61e+42                         41.6
+person (R 1 m, 70 kg), Bekenstein          1.80e+45                         44.3
+Hubble volume, holographic                3.26e+122                        121.5
+Tegmark (2003), states available at ordinary temperatures: about 10^(10^28) m for a person
+log10 log10 (distance / m) of the observable universe's radius: 1.42

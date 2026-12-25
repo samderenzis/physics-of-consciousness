@@ -1,0 +1,8 @@
+confidence noise sd   0.0: d' 1.51, meta-d' 1.46, M 0.97, accuracy 0.77
+confidence noise sd   0.5: d' 1.51, meta-d' 1.11, M 0.73, accuracy 0.77
+confidence noise sd   1.0: d' 1.51, meta-d' 0.66, M 0.44, accuracy 0.77
+confidence noise sd   2.0: d' 1.51, meta-d' 0.26, M 0.17, accuracy 0.77
+confidence noise sd   4.0: d' 1.51, meta-d' 0.08, M 0.05, accuracy 0.77
+confidence noise sd   8.0: d' 1.51, meta-d' 0.02, M 0.02, accuracy 0.77
+confidence noise sd  32.0: d' 1.51, meta-d' 0.00, M 0.00, accuracy 0.77
+Accuracy and d' do not change; only the second-order read-out degrades. At large noise the observer performs at about 77 % correct while its confidence tells it nothing.

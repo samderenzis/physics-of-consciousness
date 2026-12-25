@@ -1,0 +1,5 @@
+N =       1: synchronous         1   random phases       1.0   sqrt(N) =      1.0
+N =      20: synchronous        20   random phases       4.7   sqrt(N) =      4.5
+N =     233: synchronous       233   random phases      18.2   sqrt(N) =     15.3
+N =    2636: synchronous      2636   random phases      48.5   sqrt(N) =     51.3
+N =   29763: synchronous     29763   random phases     181.8   sqrt(N) =    172.5

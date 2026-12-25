@@ -1,0 +1,7 @@
+gain 0.90 x threshold: RMS pattern amplitude 0.000 (normal form predicts 0.000)
+gain 1.00 x threshold: RMS pattern amplitude 0.001 (normal form predicts 0.000); at threshold a seed decays only as 1/sqrt(t)
+gain 1.05 x threshold: RMS pattern amplitude 0.183 (normal form predicts 0.183); growth time 1/mu = 20 time units
+gain 1.10 x threshold: RMS pattern amplitude 0.258 (normal form predicts 0.258); growth time 1/mu = 10 time units
+gain 1.30 x threshold: RMS pattern amplitude 0.447 (normal form predicts 0.447); growth time 1/mu = 3 time units
+rings from cortical stripes with kx = 12: radii 0.015, 0.025, 0.043, 0.072, 0.122, 0.208, 0.350, 0.593
+ratio of successive radii 1.691 +/- 0.012 (expected exp(2 pi / kx) = 1.688); even spacing in ln r is section 15's T4

@@ -1,0 +1,120 @@
+What would make a leak more likely, and when
+
+Where: how sharp a thin spot would be
+
+    0 cm further from the thin spot: rate x  1.000e+00
+    1 cm further from the thin spot: rate x  1.353e-01
+    2 cm further from the thin spot: rate x  1.832e-02
+    5 cm further from the thin spot: rate x  4.540e-05
+   10 cm further from the thin spot: rate x  2.061e-09
+
+  An exponential has no middle. On a 1 cm decay length, 20 cm is
+  already a factor of 2.4e+17 and a metre is 7.2e+86,
+  so a tunnelling leak predicts a few hard-edged places and not a
+  haunted house. That is checkable: map
+  where reports happen to the nearest 10 cm and see whether the edges
+  are sharp. Nobody has published such a map.
+
+When: how narrow a resonance would be
+
+  a resonance of quality    10 passes  10.00 per cent of its centre frequency
+  a resonance of quality   100 passes   1.00 per cent of its centre frequency
+  a resonance of quality  1000 passes   0.10 per cent of its centre frequency
+
+  The real precedent is hidden-photon conversion, which peaks where
+  the plasma frequency of the medium matches the hidden mass. In a
+  room that plasma frequency depends on the free-charge density, so
+  humidity and ionisation would tune it. A resonant leak therefore
+  predicts that the SAME room works on some days and not others, and
+  that the days correlate with a measurable: humidity, temperature,
+  or the mains being on. A logger would settle it in a month.
+
+Why in bursts: what stored-then-released looks like
+
+  172 events over 4000 time steps
+  mean wait 23.2, mean size 22.9
+  correlation between the wait and the next event's size: +0.968
+  largest event 46, median 22, so a ratio of 2.1
+
+  A plain store gives sizes between 9 and 46, a ratio of 2.1,
+  which is NOT a heavy tail: a store with a threshold has a typical
+  event size. Running a critical branching process beside it, where
+  one nudge wakes on average one more element, gives 3000 cascades
+  between 1 and 100264, a ratio of 50132 to the median, with 37 per cent of them
+  stopping at the first step. That is the heavy tail.
+
+  So build-and-release splits in two, and the split is testable:
+    a plain store predicts a typical event size and a strong
+      wait-to-size coupling, which here is r = +0.97
+    a near-critical system predicts a heavy tail and a weak coupling
+  The heavy tail that gets quoted belongs to the second, not the
+  first, and a log of event sizes would say which, if one existed.
+
+  Three signatures, all testable in a log with timestamps:
+    1. the size of an event grows with the time since the last
+    2. whether sizes have a typical scale or a heavy tail
+    3. quiet stretches between clusters, not a steady rate
+
+  This study has looked and found no published haunting case with the
+  timestamps needed to test any of the three. That is not evidence
+  against the idea; it is the reason the idea has never been tested.
+
+Each cause, and the pattern it would leave in the reports
+
+  a thin spot
+    precedent: tunnelling falls off exponentially with barrier width
+    predicts:  a few fixed places, with sharp edges: a step across a threshold should change everything
+  resonance
+    precedent: hidden-photon conversion peaks where the plasma frequency matches the hidden mass
+    predicts:  particular conditions rather than particular places: humidity, temperature or time of day should select
+  an anchor
+    precedent: a strong pattern on our side acting as an antenna
+    predicts:  clustering around deaths, people and specific objects, and following a person when they move
+  a quiet noise floor
+    precedent: a weak signal shows when the background drops
+    predicts:  night, stillness and empty houses, with no dependence on place at all
+  build and release
+    precedent: stick-slip, capacitors, avalanches near a critical point
+    predicts:  quiet between events, size growing with the wait, and a heavy tail
+
+  These are not variations of one claim. A thin spot says place and
+  not time; a quiet floor says time and not place; an anchor says
+  person and not either. A hundred logged cases with locations and
+  timestamps would separate them, and a hundred such cases exist in
+  the popular literature without the locations or the timestamps.
+
+if they reach us, what would our reaching out look like to them?
+  Reciprocity is real but narrow. A coupling written in a Lagrangian is the
+  same both ways, as Newton's third law, detailed balance and Kirchhoff's
+  law all are, so one number is fixed. What each side SEES is that number
+  divided by its own noise, and nothing fixes the noise.
+  the smallest reported effect, a torch contact, is 2.5e-09 J,
+  which stands 5.84e+11 times above our own thermal quantum of 4.28e-21 J
+  the same work, seen against a noise floor unlike ours:
+    their floor    1e-06 times ours -> they see it    1e+06 times as strongly as we do
+    their floor    1e-03 times ours -> they see it    1e+03 times as strongly as we do
+    their floor    1e+00 times ours -> they see it    1e+00 times as strongly as we do
+    their floor    1e+03 times ours -> they see it    1e-03 times as strongly as we do
+    their floor    1e+06 times ours -> they see it    1e-06 times as strongly as we do
+  and if our part is a sample of a larger whole, each touch is spread thin:
+    a whole    1e+00 times ours -> each touch reaches    1e+00 of it
+    a whole    1e+03 times ours -> each touch reaches    1e-03 of it
+    a whole    1e+06 times ours -> each touch reaches    1e-06 of it
+    a whole    1e+09 times ours -> each touch reaches    1e-09 of it
+    a whole    1e+12 times ours -> each touch reaches    1e-12 of it
+  Those two unknowns alone span 1e+24, before any difference in where
+  their tipping points sit or how fast their time runs. So the symmetric
+  picture needs three unpinned ratios all to be near one, and reciprocity
+  pins none of them: it fixes the coupling and says nothing about visibility.
+  One case is settled, and it is this study's own. Section 33 concluded the
+  coupling must be read-only with respect to matter, because anything that
+  moved matter would have been measured. Read one way, our touches are not
+  events there at all: we are continuously legible to them, which is the
+  opposite of haunting rather than its mirror. Read the other way, section
+  38's own torch and thrown cup move matter, so these two sections do not
+  agree about the coupling, and the 4.1e+08 span between
+  the two reported effects is where the disagreement shows.
+
+[figure] a thin spot falls off by 4.2e-18 over 20 cm, a resonance
+         passes 1.00 per cent of its band, and build-and-release
+         couples wait to size at r = +0.97; 5 causes, 5 patterns

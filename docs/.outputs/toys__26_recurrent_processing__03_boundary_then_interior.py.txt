@@ -1,0 +1,5 @@
+figure width 30: enhancement onset at the edge 74.0 ms, at the centre 104.0 ms (30.0 ms later)
+width 10 units: centre lags edge by   5.5 ms
+width 20 units: centre lags edge by  18.0 ms
+width 30 units: centre lags edge by  30.0 ms
+width 40 units: centre lags edge by  41.5 ms

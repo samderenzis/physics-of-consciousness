@@ -1,0 +1,2 @@
+identical state after two steps for 8 of 8 starting states
+Phi (study's measure, bits): recurrent loop 0.919, unfolded feed-forward copy 0.000

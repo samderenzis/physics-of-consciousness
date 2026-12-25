@@ -1,0 +1,31 @@
+I = -0.3: fixed points at x = 0.000
+I = -0.1: fixed points at x = 0.001, 0.649, 0.993
+I = +0.0: fixed points at x = 0.002, 0.500, 0.998
+I = +0.1: fixed points at x = 0.007, 0.351, 0.999
+I = +0.3: fixed points at x = 1.000
+Fold at I = +0.224936 (closed form), its partner at I = -0.224936; activity there x = 0.0877
+  drive   0.044 % above the fold: ignites in   2713.8 ms
+  drive   0.079 % above the fold: ignites in   2021.4 ms
+  drive   0.141 % above the fold: ignites in   1502.1 ms
+  drive   0.250 % above the fold: ignites in   1112.5 ms
+  drive   0.445 % above the fold: ignites in    820.2 ms
+  drive   0.791 % above the fold: ignites in    600.8 ms
+  drive   1.406 % above the fold: ignites in    436.0 ms
+  drive   2.500 % above the fold: ignites in    312.3 ms
+  drive   4.446 % above the fold: ignites in    219.4 ms
+  drive   7.906 % above the fold: ignites in    149.8 ms
+  drive  14.059 % above the fold: ignites in     98.1 ms
+  drive  25.000 % above the fold: ignites in     60.8 ms
+  drive  44.457 % above the fold: ignites in     35.5 ms
+Fitted exponent: -0.516 over the closest 4 points, -0.609 over all 13 (three decades). A fold must give -1/2 in the limit.
+Reading a measured access latency back as a distance from threshold:
+  100 ms of ignition needs the drive 13.72 % above the fold
+  200 ms of ignition needs the drive  5.13 % above the fold
+  300 ms of ignition needs the drive  2.67 % above the fold
+  500 ms of ignition needs the drive  1.10 % above the fold
+The whole 100 to 500 ms range of reported access latencies fits in a band 12 times wide in distance from threshold, and under 14 % of the threshold itself.
+Across that window the fitted exponent is -0.634, not -1/2: an experiment covering 100 to 500 ms should expect about -0.63.
+How precisely the threshold has to be known to recover that:
+  threshold off by  0.1 %: exponent reads -0.65 to -0.61
+  threshold off by  1.0 %: exponent reads -0.82 to -0.33
+  threshold off by  3.0 %: exponent reads -1.13 to -0.43

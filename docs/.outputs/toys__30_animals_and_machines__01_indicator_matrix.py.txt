@@ -1,0 +1,72 @@
+
+Which count is the one that matters, as the published numbers leave it
+species                     total vs human   cortex vs human  what the paper says
+African elephant                      3.00              0.33  Herculano-Houzel et al. 2014: 257e9 neurons, 97.5 % of the
+long-finned pilot whale       not reported              1.90  Mortensen et al. 2014: 37.2e9 neocortical neurons, almost 
+human                                 1.00              1.00  the unit
+parrots and corvids           not reported              1.00  Olkowicz et al. 2016: forebrain counts equal to or greater
+
+The elephant swings by a factor of 9 between the two counts, leading on one and
+trailing on the other, and the pilot whale leads the human on the cortical count. So of
+the three variables on offer, total neurons, cortical neurons and brain mass, not one
+puts a human first. Birds remove the mass axis as well: the same packing argument gives
+a parrot a forebrain count matching primates many times its size.
+The literature contains both the claim and its refutation, five months apart in one
+journal and by one method. The elephant paper concludes that the human cortical count is
+what correlates with cognition; the whale paper measures a cortical count almost twice
+the human's and concludes that it is not. Neither has been withdrawn. This is the unit
+problem of toy 5.5 again: the data do not pick the variable, the theory has to.
+
+What a cross-species test would cost, and what each reading predicts
+detecting an effect in one arm at all: 465 trials, which is section 32's figure
+margin of equality      trials an arm   three arms
+within 5 points                  2033         6099
+within 10 points                  508         1525
+within 15 points                  226          678
+
+The two readings of a shared layer predict opposite things here. If mind is the basic
+layer, any conscious creature reaches it and the hit rate should not depend on how the
+brain is built, so three arms spanning the largest architectural distance available
+should agree. If instead a brain reaches the layer through its arrangement, the rates
+should order by whatever arrangement measure the account names, and the counting block
+above shows that no measure already on the shelf will do, because none of them even
+orders the species consistently. So the account has to name its own measure first, and
+then this experiment tests it.
+The asymmetry in cost is the part worth stating: finding an effect in one arm takes 465
+trials, while showing two arms agree within five points takes 2033 an arm, which is
+4.4 times as many. A null across arms proves nothing without that margin, and
+no study in this literature states one.
+per-theory scores (0 to 1), never pooled:
+  adult human                       : recurrent processing 1.00, global workspace 1.00, higher-order 1.00, attention schema 1.00, predictive processing 1.00, agency and embodiment 1.00, affect 1.00, integrated information 1.00
+  octopus                           : recurrent processing 1.00, global workspace 0.62, higher-order 0.50, attention schema 0.50, predictive processing 0.50, agency and embodiment 1.00, affect 1.00, integrated information 1.00
+  honeybee                          : recurrent processing 0.75, global workspace 0.62, higher-order 0.50, attention schema 0.00, predictive processing 0.50, agency and embodiment 1.00, affect 0.50, integrated information 1.00
+  feed-forward image classifier     : recurrent processing 0.25, global workspace 0.00, higher-order 0.12, attention schema 0.00, predictive processing 0.00, agency and embodiment 0.00, affect 0.00, integrated information 0.00
+  recurrent embodied RL agent       : recurrent processing 0.75, global workspace 0.12, higher-order 0.25, attention schema 0.00, predictive processing 0.50, agency and embodiment 1.00, affect 0.50, integrated information 0.50
+  transformer-style language model  : recurrent processing 0.50, global workspace 0.38, higher-order 0.12, attention schema 0.00, predictive processing 0.50, agency and embodiment 0.00, affect 0.00, integrated information 0.00
+
+claimed animal anomalies, by what their own record can support:
+  a dog meeting its owner        time series, two analyses        NO BASELINE
+                                 ordinary account: the two sides measured different things
+  behaviour before earthquakes   729 reports, 14 time series      NO BASELINE
+                                 ordinary account: foreshocks, with a matching probability density
+  memory across head regrowth    a controlled savings paradigm    baseline measured
+                                 ordinary account: memory stored outside the brain, which is biology
+  scale-free flocks              24 flocks, 122 to 4,268 birds    baseline measured
+                                 ordinary account: alignment rules near a critical point
+  a cat and the dying            a magazine essay                 NO BASELINE
+                                 ordinary account: no data to analyse
+  homing beyond known senses     decades of controlled work       baseline measured
+                                 ordinary account: magnetoreception and olfaction
+  3 of 6 rest on a record with a measured baseline rate.
+(b) if unusual behaviour happens on 5% of ordinary days, monitored earthquakes needed:
+    claimed on 50% of pre-quake days:    5 earthquakes
+    claimed on 30% of pre-quake days:   15 earthquakes
+    claimed on 20% of pre-quake days:   36 earthquakes
+    claimed on 15% of pre-quake days:   75 earthquakes
+    claimed on 10% of pre-quake days:  265 earthquakes
+    The review holds 160 earthquakes and 729 reports, of which 14 are time
+    series, and 217 of the 729 came from one earthquake in New Zealand.
+    So the record never lacked earthquakes. It lacked the 5%.
+
+[figure] 3 of 6 animal anomalies have a measured baseline rate,
+         and 15 monitored earthquakes would settle the pre-quake claim

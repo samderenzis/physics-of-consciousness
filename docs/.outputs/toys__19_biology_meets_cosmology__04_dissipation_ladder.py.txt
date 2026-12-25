@@ -1,0 +1,27 @@
+system                                      Phi_m (erg/s/g)   total power (W)  source
+Milky Way (stellar light / stellar mass)              0.802          9.57e+36  computed
+Sun                                                    1.92          3.83e+26  computed
+Earth's climate system                                   75                    Chaisson: about 75
+plants (photosynthesis)                                 900                    Chaisson: about 900
+human body at rest                                 1.43e+04               100  computed
+human brain                                        1.48e+05                20  computed
+per gram the brain sheds 7.7e+04 times more than the Sun; in total the Sun sheds 1.9e+25 times more
+brain glucose use relative to awake (sleep and propofol from PET studies; vegetative state and seizure rough) and whether experience is reported:
+  awake                    1.00  experience reported
+  REM sleep (dreaming)     1.04  experience reported
+  deep (N3) sleep          0.56  usually none reported
+  propofol anaesthesia     0.45  usually none reported
+  vegetative state         0.50  usually none reported
+  generalised seizure      1.50  usually none reported
+  brain death              0.00  usually none reported
+best single metabolic threshold classifies 86% of these states; the seizure is the
+standing counterexample: more dissipation, no experience. Dissipation is needed, not sufficient.
+
+how far above the thermodynamic floor the brain runs (DERIVED HERE):
+  one spike and its synaptic consequences cost 8.59e-11 to 1.72e-10 J (for 1e+08 down to 5e+07 neurons per gram)
+  erasing one bit costs k_B T ln2 = 2.97e-21 J = 0.0185 eV at 37 C
+  so one spike is 2.9e+10 to 5.8e+10 times the cost of one bit erasure
+  the brain's 20 W would pay for 6.7e+21 erasures per second at the floor, against 1.2e+11 spikes per second at the measured cost
+  and one spike is 2.0e+10 times k_B T, so thermal noise cannot flip one
+  the floor is real but nowhere near binding: a brain is not a thermodynamically limited computer,
+  and nothing here changes the use of the bound as a floor in sections 13, 19 and 22

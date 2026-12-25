@@ -1,0 +1,9 @@
+patch at x0 = -300 (width 20 lambda): apparent directions +1.90, +8.53, +16.69 deg; geometry says +1.91, +8.53, +16.70
+patch at x0 = +300 (width 20 lambda): apparent directions -16.69, -9.47, -2.86 deg; geometry says -16.70, -9.46, -2.86
+parallax: the near object sits +14.79 deg from the left far object at one patch, -7.24 at the other
+blur of a distant point against patch width (half-power, deg; a Gaussian patch gives 0.62 lambda/w):
+  w =    5 lambda:  7.164 deg  (0.62 lambda/w =  7.151)
+  w =   10 lambda:  3.579 deg  (0.62 lambda/w =  3.575)
+  w =   20 lambda:  1.787 deg  (0.62 lambda/w =  1.788)
+  w =   40 lambda:  0.891 deg  (0.62 lambda/w =  0.894)
+  w =   80 lambda:  0.441 deg  (0.62 lambda/w =  0.447)

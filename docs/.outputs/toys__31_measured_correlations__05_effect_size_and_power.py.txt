@@ -1,0 +1,86 @@
+Xenon isotopes: same polarisability 3.6 cubic angstroms, 80 mice in 4 groups of 20
+  isotope   nuclear spin   ED50 (%)   published +-
+  Xe-132            0.0       70.0           4.0
+  Xe-134            0.0       72.0           5.0
+  Xe-129            0.5       99.0           5.0
+  Xe-131            1.5      105.0           7.0
+
+  mean ED50, spin-zero isotopes: 71.0 %
+  mean ED50, isotopes with spin: 102.0 %
+  difference: 31.0 percentage points, in the direction the spin hypothesis predicts
+
+What the mice were actually given, with 0.50 % isoflurane present throughout:
+  isotope   nuclear spin   ED50 (%)   published +-
+  Xe-132            0.0       15.0           4.0
+  Xe-134            0.0       16.0           5.0
+  Xe-129            0.5       22.0           5.0
+  Xe-131            1.5       23.0           7.0
+
+The conversion between the two rows, isotope by isotope:
+  Xe-132    15.0 ->   70.0   factor 4.6667   spread 4.0 -> 4.0
+  Xe-134    16.0 ->   72.0   factor 4.5000   spread 5.0 -> 5.0
+  Xe-129    22.0 ->   99.0   factor 4.5000   spread 5.0 -> 5.0
+  Xe-131    23.0 ->  105.0   factor 4.5652   spread 7.0 -> 7.0
+  mean factor 4.5580, and it varies by only 0.1667 (3.7 % of the mean) across the four isotopes,
+  so the second row is the first row multiplied by one constant.
+
+  By additivity that constant means 0.50 % isoflurane supplied 78.1 % of
+  isoflurane's own ED50, so isoflurane's LORR ED50 in these mice was 0.641 %,
+  which sits inside the range reported for mice and makes the conversion credible.
+
+  But the published spreads are identical in the two rows, to the decimal point,
+  while the means grow by that factor. Scaling them with the means would have given:
+  Xe-132   published +-4.0, propagated +-18.2
+  Xe-134   published +-5.0, propagated +-22.8
+  Xe-129   published +-5.0, propagated +-22.8
+  Xe-131   published +-7.0, propagated +-31.9
+  So the error bars on the row everyone quotes belong to the measurement before
+  the conversion, and cannot be read as the spread of the calculated value.
+
+Effect size, spin-zero isotopes against spin-bearing ones, four readings:
+  row                          +- read as          d     per group, 80 % power
+  measured, with isoflurane    standard deviation  1.306           10
+  measured, with isoflurane    standard error      0.292          185
+  calculated, xenon alone      standard deviation  5.782            2
+  calculated, xenon alone      standard error      1.293           10
+  The four readings span a factor of 19.8, and the replication price with them.
+  The honest statement is the range: somewhere between 2 and 185 mice per group,
+  against the 20 the paper used. The two readings of the measured row are the
+  ones to quote, because that row is the one that was measured.
+
+What a replication would need, per group, at two-sided alpha = 0.05:
+  effect                                     d        80 % power   90 % power
+  xenon measured, +- a standard deviation    1.31           10           13
+  xenon measured, +- a standard error        0.29          185          247
+  epothilone B delay of righting reflex, 69 s   1.90            5            6
+
+  Two of the three are small, which is the point worth taking away for those two:
+  the published sample sizes are not their weakness, and a replication would not
+  need a big study either. The third case is the warning. If the xenon paper's
+  +- are standard errors of fitted ED50 values, which is the usual convention for
+  an ED50, then the comparison that was actually measured needs 185 mice per
+  group rather than 20, and the published study was underpowered for it.
+
+What the power calculation cannot tell you, and what actually limits these:
+  1. Neither result has been reproduced by an independent group. Power says
+     nothing about that. A large effect in one laboratory is exactly the shape
+     a systematic error takes, and small studies are where such errors hide.
+  2. Both measure loss of the righting reflex in a rodent, which is
+     responsiveness, not reportable experience. Toy 1 of this section shows
+     those two come apart in people, under ketamine and in REM sleep.
+  3. Epothilone B has effects besides stabilising microtubules, so the result
+     constrains the mechanism less tightly than it first appears. The rats were
+     all male, so the result does not speak to the other sex at all.
+  4. The epothilone paper's own conclusion reaches further than its data: a delay
+     in losing the righting reflex is consistent with microtubules being one
+     target of the anaesthetic, and does not by itself show that experience is a
+     quantum state of microtubules. Section 1 keeps that distinction.
+  So the honest summary is: two striking results, each cheap to test again,
+  neither tested again. That is why sections 1 to 6 keep their status labels.
+
+Falsifier: an independent laboratory running the xenon isotope comparison,
+blinded to isotope, reporting the measured ED50 values in the mixture rather
+than only the calculated ones, saying whether its +- are deviations or errors,
+and finding no difference between the spin-zero and spin-bearing isotopes. Size it
+for the worst reading, 185 mice per group, because the published study cannot
+tell you which reading is right.

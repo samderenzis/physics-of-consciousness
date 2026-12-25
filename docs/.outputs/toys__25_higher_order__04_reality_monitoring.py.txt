@@ -1,0 +1,5 @@
+Monte Carlo check at c = 0.5: imagery called real 0.265 (analytic 0.266)
+criterion c = +1.0: real stimuli tagged real 0.50, imagery tagged real (hallucination) 0.11, empty trials tagged real 0.01
+criterion c = +0.5: real stimuli tagged real 0.73, imagery tagged real (hallucination) 0.27, empty trials tagged real 0.03
+criterion c = +0.0: real stimuli tagged real 0.89, imagery tagged real (hallucination) 0.50, empty trials tagged real 0.11
+criterion c = -0.5: real stimuli tagged real 0.97, imagery tagged real (hallucination) 0.73, empty trials tagged real 0.27

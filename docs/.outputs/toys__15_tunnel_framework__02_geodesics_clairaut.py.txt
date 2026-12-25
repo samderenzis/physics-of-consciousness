@@ -1,0 +1,8 @@
+L = 0.0000: passes through; winding 0.00 turns; speed drift 0.0e+00
+L = 0.5000: passes through; winding 0.25 turns; speed drift 5.8e-15
+L = 0.9000: passes through; winding 0.63 turns; speed drift 8.0e-15
+L = 0.9900: passes through; winding 1.03 turns; speed drift 2.1e-15
+L = 0.9999: passes through; winding 1.76 turns; speed drift 1.6e-14
+L = 1.0001: turns back; winding 1.76 turns; speed drift 2.2e-16
+L = 1.0100: turns back; winding 1.04 turns; speed drift 8.1e-15
+L = 1.5000: turns back; winding 0.53 turns; speed drift 4.9e-15

@@ -1,0 +1,58 @@
+What salt water is, and what it is not
+
+What is actually in the bowl
+
+  seawater, 3.5 per cent salt               5 S/m   skin depth at 1 MHz       0.2251 m
+  a saturated brine                        20 S/m   skin depth at 1 MHz       0.1125 m
+  tap water                              0.05 S/m   skin depth at 1 MHz        2.251 m
+  distilled water                     5.5e-06 S/m   skin depth at 1 MHz        214.6 m
+  dried salt crystals                   1e-12 S/m   skin depth at 1 MHz    5.033e+05 m
+  human tissue at 1 MHz                   0.6 S/m   skin depth at 1 MHz       0.6497 m
+  aluminium foil                      3.5e+07 S/m   skin depth at 1 MHz    8.507e-05 m
+  room air                            2.4e-14 S/m   skin depth at 1 MHz    3.249e+06 m
+
+  Salt is what makes the difference: seawater conducts 100 times
+  better than tap water, so its skin depth is 10 times shorter.
+  That ratio is the whole physical content of 'salt water, not water'.
+
+  Two facts the practice does not predict and cannot survive:
+    a 1 cm film of seawater attenuates by 0.39 dB at 1 MHz,
+      and flicked droplets are a hundred times thinner than that
+    dried salt is an insulator, so once the water evaporates the corner
+      stops conducting altogether, and the protection should lapse
+
+What a conductor could and could not block
+
+  [blocks ] an electromagnetic field above a megahertz
+            blocked by any decent conductor, including foil, and by a thick enough film
+  [nothing] a magnetic field below a kilohertz
+            needs mu-metal; a conductor of any thickness is nearly transparent to it
+  [blocks ] a hidden sector mixing with photons
+            partly blocked, in proportion to the mixing, so weakly
+  [nothing] gravity or a scalar coupled to mass
+            nothing in a room blocks it, at any thickness
+  [nothing] a neutrino
+            170 m of seawater barely touches one, so a film does nothing
+  [nothing] a quantum outcome
+            not a field in the room, so there is nothing for a conductor to act on
+
+  A conductor touches 2 of the 6 channels, and the one
+  it touches best is the one nobody proposes: a megahertz-band field.
+  So the practice, read as screening, is aimed at the only channel
+  that no account of hauntings has ever suggested.
+
+Where that leaves it
+
+  If salt water does something, screening is not how, and three
+  predictions follow that the practice itself would not make:
+    1. kitchen foil should work better, being 2,646 times thinner
+       than a film of the same attenuation
+    2. fresh water should work a tenth as well, not not at all
+    3. the protection should lapse when the corner dries
+
+  Not one of the three has been tested, and a 0.39 dB film is the
+  reason to test them: the mechanism everyone assumes is ruled out by
+  arithmetic alone, so if the practice works it works by something
+  else, and the something else has its own signature.
+
+[figure] a tenfold cut at 1 MHz needs 51.8 cm of seawater, which is a bucket and not a sprinkle

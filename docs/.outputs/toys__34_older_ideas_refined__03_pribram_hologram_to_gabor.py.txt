@@ -1,0 +1,55 @@
+Pribram's hologram, refined to the Gabor code that was measured
+the joint uncertainty product, measured from each window's own moments
+            window       dx   dk (rad)   product   over the floor
+  gaussian (Gabor)   0.7071     0.7071    0.5000            1.00x
+     raised cosine   0.5658     0.9069    0.5131            1.03x
+        triangular   0.6325     0.8665    0.5480            1.10x
+        lorentzian   0.7898     0.8839    0.6981            1.40x
+       exponential   0.5657     1.2544    0.7096            1.42x
+            boxcar   0.6907    10.8947    7.5247           15.05x
+  the floor is 0.5, and the Gaussian sits on it to within 1.1e-16, which is the grid's own arithmetic
+  no other shape reaches it, so a cortex that wanted the best joint code at all
+  would have to use this one, which is what was measured thirty years later
+
+a hard-edged receptive field has no finite bandwidth at all
+ grid points   dk (rad)
+        2048      5.469
+        4096      7.691
+        8192     10.895
+       16384     15.390
+       32768     21.754
+  the width does not settle: it grows as the square root of the resolution, which
+  is what a divergent second moment looks like on a finite grid
+  so a cell with a sharp border is not a slightly worse Gabor atom, it is off the
+  scale, and the measured fields have smooth borders
+
+how many atoms a localized code needs, on a grid of 64 points
+           spacing  atoms per point   conditioning
+            8 by 8                1       2.42e+34
+            8 by 4                2           6.47
+            4 by 4                4           1.09
+            4 by 2                8           1.09
+            2 by 2               16              1
+  at one atom per point the system is singular, conditioning 2.4e+34, which means
+  that no stable reconstruction exists: a well-localized atom cannot tile space and
+  frequency at the critical rate, and the computation shows it without being told
+  two atoms per point brings it to 6.47 and four to 1.089
+  so a Gabor code has to carry several times more channels than the bare count
+
+what each version predicts, and which one the anatomy and the clinic match
+  the hologram needs no expansion at all, because a delocalized atom tiles at the
+  critical rate without trouble: that is the one case where the frame stays stable
+  the Gabor code needs about 4 atoms per input sample, from the test above
+  the cortex has room: 4.16e+08 V1 neurons against 1.2e+06 optic nerve axons
+  is a factor of 347, which clears the requirement 87 times over
+  these two counts come from different species, so read the factor as an order of
+  magnitude and not as a measurement; the requirement is cleared either way
+  the decisive difference is damage, and it has already been run. A hologram puts
+  something about every point in every cell, so losing cells blurs the whole field
+  and takes no part of it away. A Gabor code puts one place in each cell, so losing
+  a patch of cells takes that place away entirely. Cortical damage gives a scotoma,
+  a hole at a definite position, which is the local code's signature and not the
+  hologram's, and that is why the strong form is gone and the atom remains
+  the refined claim is therefore narrow and already supported: the cortex uses the
+  minimum-uncertainty atom, locally, with redundancy. The part of Pribram worth
+  keeping is the transform, and the part to drop is the word whole

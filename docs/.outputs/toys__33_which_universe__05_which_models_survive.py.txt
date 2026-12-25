@@ -1,0 +1,106 @@
+The ledger of model universes, and the cheapest way to tell them apart
+
+The catalogue, scored
+  model                         parts  bounds  addressing   decisive test
+  a global now                    1 /2       2  pointed at   sidereal timing
+  information-first               2 /2       2  indexed      none yet
+  panpsychist coupling            2 /2       3  pointed at   torsion balance
+  a complete record               1 /2       3  indexed      never-witnessed arm
+  nonlocal hidden variables       1 /2       2  pointed at   Born-rule test
+  retrocausal                     2 /2       2  pointed at   loop-closing test
+  a computed universe             2 /2       1  indexed      sidereal timing
+  a world-state coupling          2 /2       3  indexed      false-memory arm
+
+Every known way to join two sets of laws, and what the join couples to
+the connection                             the coupling                       it couples to                        kind
+kinetic mixing, a dark photon              eps F F'                           electric charge                     field
+the Higgs portal                           |H|^2 S^2                          mass                                field
+the neutrino portal                        L H N                              lepton number                       field
+the axion portal                           a F Fdual                          electromagnetic fields              field
+gravity shared between branes              stress-energy                      mass and energy                     field
+a bubble collision in eternal inflation    the metric, once                   geometry                         geometry
+nonlinear quantum mechanics                a state-dependent term             the state itself                    state
+many interacting worlds                    mutual repulsion between worlds    the classical configuration  configuration
+
+Seven of the eight couple to a field, to geometry or to the quantum state, and a
+coupling of that kind cannot tell a brain from a rock of the same atoms at the same
+density, because the fields are the same fields. Exactly one couples to the arrangement
+itself, and its own account spends that coupling on reproducing quantum mechanics: in
+the limit of many worlds the wave function comes back as a derived object, and the paper
+claims no prediction that differs from standard quantum mechanics. So the one connection
+in the catalogue with the right shape has nothing left over to carry anything else.
+
+What is left once everything this study rules out is written as a requirement
+class of mechanism                                   no carrier    no fall-off  faster than l  high accuracy  invisible to   no usable par   met
+a travelling carrier                                         no             no             no             no             no            yes     1
+a preferred-frame signal                                     no            yes            yes            yes             no            yes     4
+a retrocausal channel                                        no            yes            yes            yes             no             no     3
+a hidden-sector portal                                       no            yes             no            yes             no            yes     3
+many interacting worlds as published                        yes            yes             no             no            yes            yes     4
+shared access to a configuration-coupled layer              yes            yes            yes            yes            yes            yes     6
+
+Only one class meets all six: shared access to a configuration-coupled layer. That is not a theory, it is a shape, and the
+shape has four parts, each forced by one of the exclusions. It is access rather than
+transmission, because every carrier reading fails the energy and shielding arms. Its
+coupling is to the arrangement, because a coupling to a field would show up in every
+experiment ever run. It is read-only with respect to matter, because anything that moved
+matter would have been measured. And it needs a second coupling for addressing, because
+section 32 shows the target cannot be found by searching.
+The cost of that shape is severe and worth stating plainly: read-only means no
+instrument without a mind in it can ever register the effect, so the shape explains the
+absence of evidence by construction, which is what an unfalsifiable account does. One
+thing survives as a test. If a second coupling supplies the address, then accuracy has
+to track how well the target is specified rather than what the target physically is, so
+a protocol that varies the addressing while holding the target fixed separates this
+shape from every account on which the target's own properties matter.
+
+What the timing arm costs, by the channel's own jitter
+  jitter a clock's own limit        1.0e-08 s ->        1.0 trials
+  jitter one microsecond            1.0e-06 s ->        1.0 trials
+  jitter a tenth of a millisecond   1.0e-04 s ->       28.7 trials
+  jitter one millisecond            1.0e-03 s ->     2866.3 trials
+  jitter a gamma cycle              2.5e-02 s ->  1791451.8 trials
+
+Ranked by what can be got rid of
+  1. a computed universe          2/2 parts, 1 bounds, sidereal timing (an instrument, not trials)
+  2. retrocausal                  2/2 parts, 2 bounds, loop-closing test (20 trials)
+  3. a world-state coupling       2/2 parts, 3 bounds, false-memory arm (1,724 trials)
+  4. panpsychist coupling         2/2 parts, 3 bounds, torsion balance (an instrument, not trials)
+  5. information-first            2/2 parts, 2 bounds, none yet (an instrument, not trials)
+  6. a global now                 1/2 parts, 2 bounds, sidereal timing (an instrument, not trials)
+  7. nonlocal hidden variables    1/2 parts, 2 bounds, Born-rule test (an instrument, not trials)
+  8. a complete record            1/2 parts, 3 bounds, never-witnessed arm (1,724 trials)
+
+The cheapest battery that separates the survivors
+  sidereal timing, at a tenth of a millisecond of jitter      28.7 trials
+  the loop-closing test                                       20.0 trials
+  the false-memory arm                                      1724.0 trials
+  the pool-size curve at 64 choices                          245.0 trials
+  the whole battery                                         2017.7 trials
+  Four arms, none of which has been run, and together they separate
+  a mind-channel from a world-channel, a frame-locked channel from a
+  frame-free one, and a closed loop from a merely fast one.
+
+what keeping the microwave background costs a universe with other principles
+    angular acoustic scale, 100 theta*     1.0411 +- 0.0003 one part in    3470
+    scalar tilt n_s                        0.9650 +- 0.0040 one part in     241
+    optical depth tau                      0.0540 +- 0.0070 one part in       8
+    matter density Omega_m                 0.3150 +- 0.0070 one part in      45
+    Hubble constant H0                    67.4000 +- 0.5000 one part in     135
+    Those five fractional precisions, doubled for two-sided bands, multiply
+    to 8.17e-10, so a model that reproduces them without deriving them has
+    to hit a target one part in 1,224,296,650 across five numbers at once.
+    And the shape is harder than the numbers. The sound horizon subtends
+    0.5965 degrees, which sets an acoustic scale of 302 and a series of
+    peaks near 302, 604 and 905. That series is what a fluid of photons and
+    baryons does, with a sound speed of c over root three, 0.5774 c.
+    So the dichotomy is sharp. Either a universe contains that fluid, in which
+    case its new principles are decoration on standard cosmology and change no
+    prediction the background tests, or it does not, and then it owes both the
+    five numbers and the harmonic series by coincidence. Keeping the background
+    is not a weak constraint to design around: it is the strongest thing we
+    know about the early universe, and it has already eliminated more models
+    than any argument about consciousness could.
+
+[figure] keeping the background means hitting a target one part in 1,224,296,650 across five numbers,
+         and reproducing a peak series near 302, 604 and 905 that a photon-baryon fluid makes for free

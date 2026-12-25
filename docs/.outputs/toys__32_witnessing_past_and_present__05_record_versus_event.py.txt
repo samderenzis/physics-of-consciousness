@@ -1,0 +1,109 @@
+Showing one arm beats chance
+  hit rate claimed                         0.32 against 0.25
+  trials at alpha 0.005, 80 % power        465
+  sitting time                             232 hours
+  at the laxer alpha 0.05                  315 trials
+  Section 13 finds 465 by searching n, which is the same figure.
+
+The arms. Every arm costs the same number of trials, because power
+depends on the hit rate and not on the target, so each is 465 trials
+and what tells them apart is what it takes to prepare them.
+
+  target                                              removes   to prepare
+  sealed, one person knows the target                R0        blinding, which is standard practice
+  sealed in an archive, nobody now living knows      R0, R1    a sealed archive and a provenance record
+  recorded, sealed, then the record destroyed        R0, R1, R2 verified destruction, witnessed and logged
+  generated and sealed, never witnessed by anyone    R0, R1, R2 machine generation, machine scoring, log destroyed after scoring
+
+Telling two arms apart, which is the actual question
+  record-exists arm                        0.32
+  record-destroyed arm, if reading records 0.25
+  trials per arm                           966
+  which is the order of section 22's 1,100 a cell, at the same alpha
+  trials in both                           1932
+  sitting time in both                     966 hours
+  at 4 sittings a week, one site           9.3 years
+  across 8 sites                           1.2 years
+
+  That is the whole cost of the decisive experiment: about 1932 trials.
+  It is larger than most published studies and smaller than the ganzfeld database,
+  which already holds thousands of trials, none of them in a record-destroyed arm.
+
+Four arms tested together
+  arms                                     4
+  alpha a arm, to keep 0.005 overall       0.00125
+  the matching z                           3.023 against 2.576
+  trials an arm, uncorrected               465
+  trials an arm, corrected                 592
+  the correction costs                     127 trials an arm, 27 per cent
+  the whole four-arm programme             2368 trials, 1184 hours
+
+  Sequential testing gets some of that back, and how much depends on
+  which way the result goes. Wald's test between h = 0.25 and h = 0.32
+  (toy 13.5) stops as soon as the evidence is decisive:
+    alpha        no effect   a real effect   fixed sample
+    0.00500          136             410            465
+    0.00125          137             522            592
+  So if there is nothing there the test ends in a few hundred trials, and if
+  there is something it costs about a tenth less than the fixed design. The
+  saving is real and it is not the order-of-magnitude one the null case
+  suggests. It is bought with a stopping rule fixed in advance and published,
+  which is the condition section 13 says the early literature failed.
+
+Is it the sender's mind that is read, or the world?
+  the published hit rate carries 0.0178 bits in a trial, which in a
+  yes-or-no question is a deviation of 0.0785 from chance
+  on a trial where the sender sincerely misremembers, the two readings
+  predict 0.578 and 0.422, so the gap to find is 0.157
+  alpha 0.005: 474 trials on which the sender is wrong
+      lure taken as seen 40% of the time, lures 25% of probes -> 4,741 trials, 2,370 h
+      lure taken as seen 40% of the time, lures 50% of probes -> 2,370 trials, 1,185 h
+      lure taken as seen 55% of the time, lures 25% of probes -> 3,448 trials, 1,724 h
+      lure taken as seen 55% of the time, lures 50% of probes -> 1,724 trials, 862 h
+      lure taken as seen 70% of the time, lures 25% of probes -> 2,709 trials, 1,355 h
+      lure taken as seen 70% of the time, lures 50% of probes -> 1,355 trials, 677 h
+  alpha 0.05: 319 trials on which the sender is wrong
+      lure taken as seen 40% of the time, lures 25% of probes -> 3,186 trials, 1,593 h
+      lure taken as seen 40% of the time, lures 50% of probes -> 1,593 trials, 797 h
+      lure taken as seen 55% of the time, lures 25% of probes -> 2,317 trials, 1,159 h
+      lure taken as seen 55% of the time, lures 50% of probes -> 1,159 trials, 579 h
+      lure taken as seen 70% of the time, lures 25% of probes -> 1,821 trials, 910 h
+      lure taken as seen 70% of the time, lures 50% of probes -> 910 trials, 455 h
+  so the cheapest version is smaller than the databases already collected,
+  and the study could find no report of anyone having run it
+
+The viewpoint arm, which no trial count can replace
+  A scene witnessed from somewhere has an occluded side. A record read
+  from a photograph does not. So a target with a feature visible from one
+  vantage only, and hidden from the camera that made the record, splits the
+  two readings on a single trial rather than on a hit rate:
+    reports the hidden feature   -> not reading the surviving record
+    reports the camera's framing -> not witnessing from the claimed place
+    1 independent hidden features: chance of guessing all 0.500, so 5 clean trials give p < 0.05
+    2 independent hidden features: chance of guessing all 0.250, so 3 clean trials give p < 0.05
+    3 independent hidden features: chance of guessing all 0.125, so 2 clean trials give p < 0.05
+    4 independent hidden features: chance of guessing all 0.062, so 2 clean trials give p < 0.05
+
+The moment arm
+  A target that changes at a known instant inside the viewing window has
+  three answers, not two: the state before, the state after, and a mixture.
+  Witnessing picks a moment. Reading a record picks the recorded moment.
+  Chance gives the mixture. A 3-way response over 60 trials separates a
+  2-to-1 preference for one state from uniform answering at p < 0.05 by
+  the chi-square test, so this arm is cheap:
+      30 trials, a 50/25/25 split gives chi-square  3.75 on 2 df, critical 5.99 -> does not
+      60 trials, a 50/25/25 split gives chi-square  7.50 on 2 df, critical 5.99 -> separates
+     120 trials, a 50/25/25 split gives chi-square 15.00 on 2 df, critical 5.99 -> separates
+
+What the arms would show, if the claim is true in each reading
+  if it is R1, mind to mind:   only the remembered-target arm scores
+  if it is R2, record reading: the destroyed-record arm falls to chance
+  if it is R3, the event:      every arm scores alike, including the
+                               never-witnessed one, which is the result
+                               that would require new physics
+  if it is R0, leakage:        the sealed arms fall to chance
+
+Falsifier for this section. The never-witnessed arm at chance while the
+remembered arm scores above it would place the whole effect inside section
+13's claim and leave nothing here to explain. That is the cheaper outcome
+and the one no published programme has tested for.

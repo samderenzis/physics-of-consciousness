@@ -1,0 +1,8 @@
+ship at beta = 0.00: forward light boosted x1; brightness above half the peak within 180.0 deg of straight ahead
+ship at beta = 0.90: forward light boosted x361; brightness above half the peak within  11.8 deg of straight ahead
+ship at beta = 0.99: forward light boosted x3.96e+04; brightness above half the peak within   3.5 deg of straight ahead
+hovering at r = 1.50 r_s: sky disc  90.0 deg, 75.0% of the fisheye is the black hole, light boosted x9
+hovering at r = 1.10 r_s: sky disc  45.4 deg, 93.6% of the fisheye is the black hole, light boosted x121
+hovering at r = 1.01 r_s: sky disc  14.8 deg, 99.3% of the fisheye is the black hole, light boosted x1.02e+04
+both give a dark field with a bright central disc; in both the disc SHRINKS as the effect
+strengthens (more speed, deeper hover), the reverse of a light that grows as you approach.

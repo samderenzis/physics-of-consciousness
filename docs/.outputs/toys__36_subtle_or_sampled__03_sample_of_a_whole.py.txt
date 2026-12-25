@@ -1,0 +1,39 @@
+A part of a complete whole looks incomplete, and cannot reach the rest
+
+A pure, maximally entangled state of 10 qubits. The whole has entropy 0:
+it is completely specified. Now hold only part of it.
+
+  traced out   kept   entropy of the part (bits)   the whole
+  0            10     0.0                          0.0
+  1            9      1.0                          0.0
+  2            8      2.0                          0.0
+  3            7      3.0                          0.0
+  4            6      4.0                          0.0
+  5            5      5.0                          0.0
+  6            4      4.0                          0.0
+  7            3      3.0                          0.0
+  8            2      2.0                          0.0
+  9            1      1.0                          0.0
+  10           0      0.0                          0.0
+
+  The part is most incomplete, 5 bits missing, when the split is even,
+  and the whole is complete at every row. Nothing was lost; it is outside.
+
+The bill, which the analogy usually leaves out.
+
+  A local measurement on one half of a maximally entangled pair,
+  in each of three bases:
+
+    basis   outcome +1   outcome -1
+    Z       0.50         0.50
+    X       0.50         0.50
+    Y       0.50         0.50
+
+  Even odds in every basis, which is what a maximally mixed state gives, and
+  the same for every state in the family the global state could be. So the
+  part cannot tell which whole it belongs to, and cannot send anything to it.
+  That is F1, no-signalling. The quantum version of belonging to a greater
+  whole is therefore evidence for the sampling picture and against reaching
+  the rest of it, which is an awkward pair for any account that wants both.
+
+Even odds in all 3 bases, which is the whole of what a part can see.

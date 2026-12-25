@@ -1,0 +1,35 @@
+(a) pre-selected state: <sigma_z> = +0.1736
+    later basis at   0.0 deg: P=0.587, A_w= +1.000; P=0.413, A_w= -1.000; average +0.1736
+    later basis at  45.0 deg: P=0.910, A_w= +0.484; P=0.090, A_w= -2.950; average +0.1736
+    later basis at 120.0 deg: P=0.883, A_w= -0.185; P=0.117, A_w= +2.879; average +0.1736
+    later basis at 160.0 deg: P=0.587, A_w= -0.653; P=0.413, A_w= +1.347; average +0.1736
+    nearly orthogonal post-selection: P = 0.0019, A_w = +22.7 (outside +-1)
+    2000 people with no ability, 20 four-choice trials each: overall hit rate 0.252
+    keep only those with p < 0.05 afterwards: 96 people, their hit rate 0.473
+(b) vague    reading (8 statements): judged alone 'fits' 97.5% of random targets; ranked blind against 3 decoys, first place 26.1%
+(b) specific reading (8 statements): judged alone 'fits' 0.5% of random targets; ranked blind against 3 decoys, first place 25.5%
+(c) sessions needed for a four-choice blind ranking, one-sided alpha 0.01, power 0.80:
+    true hit rate 0.30: n =  802 sessions, significant at >= 230 hits (28.7%)
+    true hit rate 0.33: n =  320 sessions, significant at >= 99 hits (30.9%)
+    true hit rate 0.35: n =  210 sessions, significant at >= 68 hits (32.4%)
+    true hit rate 0.40: n =   97 sessions, significant at >= 35 hits (36.1%)
+    true hit rate 0.50: n =   39 sessions, significant at >= 17 hits (43.6%)
+    true hit rate 0.75: n =    9 sessions, significant at >= 6 hits (66.7%)
+    true hit rate 0.90: n =    6 sessions, significant at >= 5 hits (83.3%)
+(d) power of one arm contrast (M1 or M5), one-sided Fisher exact test, alpha 0.05;
+    favoured arm level at the hit rate shown, the other at chance 0.25:
+    0.90 vs 0.25: power 10 per level (20 sessions) 0.89, 20 per level (40 sessions) 1.00; 80 % power needs 9 per level
+    0.75 vs 0.25: power 10 per level (20 sessions) 0.62, 20 per level (40 sessions) 0.90; 80 % power needs 15 per level
+    0.50 vs 0.25: power 10 per level (20 sessions) 0.18, 20 per level (40 sessions) 0.37; 80 % power needs 54 per level
+(e) what the 2005 blind mediumship null could have caught:
+    design: 5 mediums x 5 sitters = 25 readings, chance 1 in 5 = 20%, so 5 hits expected
+    nothing below 9 of 25 hits (36.0%, 1.80x chance) would have been significant at one-sided alpha 0.05
+      power against a true rate of 32.0%: 40.6%
+      power against a true rate of 36.0%: 57.5%
+      power against a true rate of 42.4%: 80.0%
+    smallest rate it could catch at 80 % power: 42.36%, 2.12x chance
+    80 % power against 32% needs 85 readings, 3.4x this study
+    80 % power against 28% needs 177 readings, 7.1x this study
+    the reported outcome, 1 of 25 = 4.0%, bounds the true rate at 17.61% one-sided at 95 %, which is below chance
+    and the chance of 1 hit or fewer, if there were no ability at all, is 0.0274, so the result sits below chance at p = 0.027 one-tailed, not at it
+    the field's two most-cited nulls differ in size by 48x (1198 ganzfeld trials against 25 readings)

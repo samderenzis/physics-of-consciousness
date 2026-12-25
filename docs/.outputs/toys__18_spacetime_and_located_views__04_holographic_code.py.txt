@@ -1,0 +1,10 @@
+maximum I(R:X) = 2 log2 3 = 3.1699 bits
+  I(R : A  ) = 0.0000 bits
+  I(R : B  ) = 0.0000 bits
+  I(R : C  ) = 0.0000 bits
+  I(R : AB ) = 3.1699 bits
+  I(R : AC ) = 3.1699 bits
+  I(R : BC ) = 3.1699 bits
+  I(R : ABC) = 3.1699 bits
+recovery from shares A and B only: mean fidelity 1.000000 over 50 random messages
+information against shares read: 0: 0%, 1: 0%, 2: 100%, 3: 100%

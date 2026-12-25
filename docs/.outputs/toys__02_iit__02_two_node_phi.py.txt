@@ -1,0 +1,4 @@
+isolated self-loops (A->A, B->B)   Phi =  0.000 bits   weakest cut (0,) -> (1,)
+feed-forward (A->A, A->B)          Phi =  0.000 bits   weakest cut (1,) -> (0,)
+swap (A<-B, B<-A)                  Phi =  0.919 bits   weakest cut (0,) -> (1,)
+XOR pair (A=B, B=A xor B)          Phi =  0.919 bits   weakest cut (0,) -> (1,)

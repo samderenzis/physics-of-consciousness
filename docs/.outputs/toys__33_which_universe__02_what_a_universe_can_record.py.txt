@@ -1,0 +1,93 @@
+How much past a universe can keep, and what that rules out
+
+
+The oldest record there is, and what a consciousness-first universe owes for it
+the angular acoustic scale is 1.0411 +- 0.0003 in units of 0.01 radian, which is
+0.5965 degrees, so the particle horizon subtended about 1.033 degrees and the surface held
+at most 1.23e+04 causally disconnected patches, all at one temperature.
+
+what the background shows                            what such a story does with it
+opposite sides of the sky at one temperature                              predicted
+a red tilt, 1 - n_s = 0.035 +- 0.004                                      sign only
+Gaussian ripples, f_NL = -0.9 +- 5.1                          shared with inflation
+acoustic peaks spaced like harmonics                   borrowed from plasma physics
+the same laws at recombination as now                                   constrained
+large-angle anomalies in temperature                                      predicted
+no matching anomalies in polarization below l = 400                         run into
+
+Two of the seven are predicted, and the rest are borrowed, shared or awkward. The tilt is
+the clearest case. A story in which the splitting of one shared view slows down predicts a
+red tilt, which is the sign and nothing more, a one-in-two call; the size is measured at
+0.035 +- 0.004, which is 8.75 sigma from scale invariance, and the story has
+no parameter that sets it. Inflation ties the same number to the slope of a potential, so
+it spends a parameter and buys a number, which is the trade the story does not make.
+Gaussianity is the same shape of problem in reverse: independent splits give it by the
+central limit theorem, and so does inflation, so a measurement this tight discriminates
+nothing between them. At two sigma it bounds the local non-Gaussianity to 10.2 either way,
+and both accounts predict zero.
+What our own universe can hold
+  Planck length           1.6163e-35 m, Planck time 5.3912e-44 s
+  horizon radius c/H0     1.3725e+26 m
+  holographic capacity    3.2683e+122 bits = 10^122.51
+
+What each kind of ledger would cost
+  complete, every Planck tick            8.070e+60 snapshots -> 10^183.42 bits, over by 10^60.91
+  coarse, a snapshot per one gamma cycle 1.740e+19 snapshots -> 10^141.75 bits, over by 10^19.24
+  coarse, a snapshot per one second      4.351e+17 snapshots -> 10^140.15 bits, over by 10^17.64
+  coarse, a snapshot per one day         5.036e+12 snapshots -> 10^135.22 bits, over by 10^12.70
+  human, every m2 of Earth every second  7.307e+31 cells  -> 10^37.86 bits (7.307e+37), spare 10^84.65
+
+What writing the human ledger would cost
+  Landauer's limit at 2.72548 K: 2.608e-23 J per bit
+  the whole ledger:            1.906e+15 J
+  which is 3.18e-06 of a year of world energy use, so writing is not the obstacle
+
+five universes that keep the background, scored
+    a readout, not a relic
+        uniformity by construction, peaks by construction, tilt by construction, Gaussianity by construction
+        owes: the climb
+        observers: unclear: a readout has no history for memory to sit in
+        what separates it: the measured temperature at redshift, which a relic predicts and a readout has to copy
+    a boundary condition, no early times
+        uniformity free, peaks free, tilt free, Gaussianity free
+        owes: the climb
+        observers: kept: late times run normally
+        what separates it: the same climb, since a universe with no early times still has to produce the one that is measured
+    our part is a marginal of a larger state
+        uniformity free, peaks borrowed, tilt no, Gaussianity free
+        owes: the tilt
+        observers: kept: the part is an ordinary universe
+        what separates it: departures from Gaussianity at order one over the number of parts, which the measured bound already limits
+    correlation without contact
+        uniformity free, peaks borrowed, tilt no, Gaussianity borrowed
+        owes: the tilt, and an excess it does not want
+        observers: kept, but causal locality is the thing it gives up
+        what separates it: the large-angle correlation function, which is measured low where a contact-free link predicts high
+    observation fixes the initial conditions
+        uniformity free, peaks borrowed, tilt bought, Gaussianity free
+        owes: nothing it cannot buy with a parameter
+        observers: assumed: the model needs them to exist first
+        what separates it: the large-angle alignments in polarization, already looked for at full sensitivity and not found
+    Across 5 universes and four features each, 20 scores: 13 come free,
+    4 are borrowed from the standard picture, 1 is bought with a parameter
+    and 2 are refused outright. Nothing here is a success for the new principles:
+    what comes free comes free to inflation too, what is borrowed is borrowed
+    from the photon-baryon fluid, and what is refused is the tilt, which is the
+    one feature that tells a model from scale invariance.
+    Every one of the five is separated by a measurement that already exists.
+    And on the author's four requirements (stable structure, an energy gradient, an arrow of time with memory, local causation with connectivity),
+    the two that change the most, a readout with no history and a link without
+    contact, are the two that put an observer in doubt, which is the pattern
+    worth keeping: a universe loose enough to explain the phenomena may be too
+    loose to hold anyone who could have them.
+
+What this settles
+  A complete record is impossible inside the universe it records,
+  short by 61 orders, because one stored instant costs what the present costs.
+  A record of everything a person could ask to witness is not ruled out
+  by capacity at all, with 85 orders to spare, nor by the
+  energy to write it. So the record idea fails only in its strongest
+  form, and in its usable form it is held up by addressing instead.
+
+[figure] of 20 scores across five invented universes, 13 come free to inflation too,
+         4 are borrowed from the photon-baryon fluid, 1 is bought with a parameter and 2 refuse the tilt

@@ -1,0 +1,81 @@
+The recorder that hears what nobody heard, and the torch that answers
+
+The recorder: what it can and cannot hear
+
+  Johnson noise in a 2000 ohm input over 20 kHz: 0.814 uV
+  that is 3.31e-16 W of electrical noise
+  the ear's threshold over a 0.4 cm2 eardrum: 4e-17 W
+
+  So the recorder's floor is 8.3 times ABOVE the ear's,
+  not below it. The claim that a recorder is far more sensitive than
+  the ear is false as usually stated, and this study says so.
+
+  The better argument is a different one. A leak coupling into the
+  wiring, the capsule's coil or the preamp bypasses the air entirely.
+  Then the comparison of sensitivities is the wrong comparison: a
+  voice induced in a preamp never moved air, so no ear in the room
+  could have heard it however sensitive the ear was. That version
+  predicts something the sensitivity version does not: the voice
+  should appear on a channel whose microphone is disconnected.
+
+The torch: what closing a contact costs
+
+  closing a 10 um gap against a 50 N/m spring: 2.500e-09 J
+  in thermal units that is 6.04e+11 kT
+
+  That is the result, and it goes against the idea rather than for it.
+  A contact is NOT a knife edge at the thermal scale: it takes about a
+  6e+11-fold multiple of the thermal quantum to close one,
+  so a torch flickering is not an example of a tiny nudge at a tipping
+  point. Whatever it is, it is not the same mechanism as biasing an ion
+  channel, and this section does not get to use it as one.
+
+  The ordinary account fits the numbers exactly:
+    warming the body by  0.5 K expands it by   1.38 um   (does not close a 10 um gap)
+    warming the body by  1.0 K expands it by   2.76 um   (does not close a 10 um gap)
+    warming the body by  5.0 K expands it by  13.80 um   (closes a 10 um gap)
+    warming the body by 10.0 K expands it by  27.60 um   (closes a 10 um gap)
+  so 3.6 K of warming closes it, which a hand supplies in
+  a minute. A torch held, then set down, then picked up again walks
+  back and forth across that threshold on its own.
+
+What would separate them
+
+  a disconnected microphone channel
+    an electrical leak shows; an acoustic one cannot
+  the whole recorder in a Faraday cage
+    an electrical leak vanishes; so does stray radio, hence the next row
+  a dummy recorder with no microphone at all
+    separates stray radio pickup from a leak
+  a spectrum check for a broadcast carrier
+    catches demodulated radio, the commonest ordinary cause
+  transcription by listeners blind to the condition and unprimed
+    collapses auditory pareidolia, which no shielding touches
+  the torch contact held at a measured gap, temperature logged
+    separates thermal expansion from anything else
+  questions whose answers the questioner does not know
+    separates an informed agent from coincidence and cueing
+
+  The torch rows are the cheap ones and have never been run. The
+  recorder rows are cheaper still. Note which way each cuts: shielding
+  removes a leak AND stray radio together, so a cage alone proves
+  nothing, and the dummy channel is what tells the two apart.
+
+[figure] the recorder's floor sits 8.3 times above the ear's, and 3.6 K of warming closes the contact;
+         7 arms would settle both, and none of them is expensive
+(c) a neuron in its own synaptic noise, the knife edge everyone reaches for:
+    it crosses threshold on 2.28% of windows by itself, with the mean 4 mV short and 2 mV of noise
+    a 1.0% change in how often it fires: 8.43 uV, 3.371e-18 J, 814 kT
+    a 0.1% change in how often it fires: 0.84 uV, 3.371e-19 J, 81 kT
+    for contrast, the whole climb to threshold is 193,146 kT and one 0.2 mV vesicle there is 19,315 kT, moving firing by 24%
+    so a neuron is not a thermal-limited detector. Its membrane is a 100 pF
+    capacitor, and that alone puts the gentlest useful nudge hundreds of kT up.
+(d) what capacitance would put that same nudge at 1 kT: 0.12 pF,
+    so at 1.0 pF it costs 8.14 kT
+    so at 0.1 pF it costs 0.81 kT
+    which is why a built detector can beat a brain: pick a small capacitance.
+    steering every neuron that way at 40 Hz takes 13.48 uW, 6.74e-05 % of 20 W,
+    which section 37 reached independently at 8.56 uW from channel currents.
+
+[figure] the gentlest useful nudge on one neuron is 814 kT, a tenth of it 81 kT, and 0.12 pF would put it at 1 kT;
+         doing it to every neuron at once takes 13.48 uW

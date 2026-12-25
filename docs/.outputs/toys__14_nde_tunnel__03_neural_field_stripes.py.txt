@@ -1,0 +1,5 @@
+excitability r = -0.20: pattern amplitude 0.000 (decays to zero), wavelength 6.10 (2 pi / q0 = 6.28)
+excitability r = -0.05: pattern amplitude 0.000 (decays to zero), wavelength 6.28 (2 pi / q0 = 6.28)
+excitability r = +0.05: pattern amplitude 0.175 (settled), wavelength 6.10 (2 pi / q0 = 6.28), steady-state stripe RMS sqrt(2r/3) = 0.183
+excitability r = +0.20: pattern amplitude 0.365 (settled), wavelength 6.28 (2 pi / q0 = 6.28), steady-state stripe RMS sqrt(2r/3) = 0.365
+excitability r = +0.40: pattern amplitude 0.483 (settled), wavelength 6.28 (2 pi / q0 = 6.28), steady-state stripe RMS sqrt(2r/3) = 0.516

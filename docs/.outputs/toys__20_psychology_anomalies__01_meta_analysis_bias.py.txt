@@ -1,0 +1,29 @@
+A single small study, asked the same question
+  The design: 13 cases and 9 analysed controls, whole-exome
+  sequencing, two blind analyses. No protein-coding difference was found. One
+  intronic variant appeared in 7 of 9 controls and in no case, so the marker
+  is the absence of something common, not the presence of something rare.
+
+  observed table, one-sided Fisher exact p        0.000211
+  the most extreme table these sizes allow        2.01e-06  (1 in 497,420)
+  gene-level exome-wide threshold                 2.5e-06
+  genome-wide variant threshold                   5e-08
+
+  The observed result is 84 times short of even the looser threshold.
+  A perfect split would clear that one, but miss the variant threshold by
+  40 times. So at the level the finding was actually made, a variant in
+  one intron, this design could not have established it however the data fell.
+  a perfect split first clears the gene-level exome     threshold at  22 participants
+  a perfect split first clears the genome-wide variant  threshold at  28 participants
+  The authors' own most conservative reading is random population sampling, and
+  the arithmetic agrees with them. The pooling below is the same lesson at scale.
+
+90 published studies per literature, true effect d = 0; averages over 20 literatures
+practice                            pooled d      z  % sig  Egger  z > 3
+honest, all studies published         -0.001   -0.1     6%   0.02     0%
+publication bias only                  0.082    6.0    35%   0.59   100%
+flexible analysis only                 0.109    7.9    19%   0.80   100%
+optional stopping only                 0.003    0.2    15%   1.88     0%
+all three together                     0.157    8.9    65%   3.36   100%
+decline, for one of these literatures: pooled d as large preregistered replications (n 400 to 800) are added: 0.165, 0.128, 0.101, 0.087, 0.073, 0.062
+the replications on their own: pooled d = 0.001

@@ -1,0 +1,74 @@
+A lawless layer, and a Big Bang that came out of it
+
+1. A lawless layer still produces law, and quickly
+
+   a constant steady to 1 part in 1e3  needs about 1e+06 averaged events
+   a constant steady to 1 part in 1e5  needs about 1e+10 averaged events
+   a constant steady to 1 part in 1e10 needs about 1e+20 averaged events
+   the fine structure constant is known to 1 part in 1.6e+10,
+   so about 3e+20 events would account for its steadiness
+
+   This is only the law of large numbers, and that is the point. A
+   layer with no rules at all, averaged over enough of itself, gives
+   a mean that holds to any precision you like. Wheeler called this
+   law without law. So 'lawless underneath' is not ruled out by the
+   fact that our physics is lawful; it is what lawlessness looks like
+   from far enough away.
+
+   One caveat the toy insists on: averaging settles only if the
+   underlying spread is finite. Drawn from a Cauchy, which has no
+   mean, 1e+06 samples leave the average scattering by 25.7,
+   where a bounded draw has already settled to 0.000525.
+   So a lawless layer gives law only if it is lawless within bounds.
+
+2. But it does not produce minds as readily
+
+   a 1.4 kg brain holds of order 4.68e+25 molecules,
+   so a chance assembly of one is suppressed by about exp(-1e26)
+
+   That is the Boltzmann brain problem, and here it cuts in a useful
+   direction. Noise makes regularities cheaply and minds almost never.
+   So if a lawless layer is also where consciousness lives, the
+   consciousness is not an accident of the noise. It has to be a
+   property of the layer, not a fluctuation in it. The idea is
+   forced to be the stronger version of itself.
+
+3. Why the place it came from would survive
+
+   First, the scale of what is supposed to have done the destroying:
+     the observable universe masses about 3.03e+54 kg, or 2.73e+71 J,
+     spread over 3.57e+80 m3, which is 7.64e-10 J per cubic metre.
+     The Big Bang is space expanding, not an explosion into a place,
+     and the energy density it left behind is minute.
+
+     after  1 e-folds the inflating parent's volume has grown 20.1-fold,
+     after 10 e-folds the inflating parent's volume has grown 1.07e+13-fold,
+     after 60 e-folds the inflating parent's volume has grown 1.49e+78-fold,
+     while a bubble inside it grows only as the cube of elapsed time,
+     so the bubble never catches the region that made it.
+
+   Second, a parent sharing none of our forces takes none of our energy:
+     mixing of 1e-03 suppresses any transfer by 1e-06
+     mixing of 1e-06 suppresses any transfer by 1e-12
+     mixing of 1e-10 suppresses any transfer by 1e-20
+
+   eternal inflation, bubble nucleation
+     survives because: the parent inflates faster than any bubble can spread
+     would be checked by: collision marks on the microwave sky
+   universes born inside black holes (Smolin)
+     survives because: the parent only ever sees a black hole form
+     would be checked by: constants tuned to make black holes, which is checkable
+   conformal cyclic cosmology (Penrose)
+     survives because: the previous aeon ends by rescaling, not by being destroyed
+     would be checked by: Hawking points, claimed and disputed, in the microwave sky
+   the no-boundary state (Hartle-Hawking)
+     survives because: there is no prior moment for anything to be destroyed in
+     would be checked by: the spectrum of the earliest ripples
+
+   Every one of the four answers the destruction worry, and three of
+   the four predict something on the microwave sky. The consciousness
+   step is the one with nothing attached to it, which is where the
+   work would have to go.
+
+[figure] law from noise needs about 3e+20 events and bounded spread; a mind from noise is suppressed by exp(-1e26);
+         all 4 prior-universe models survive making one, at 7.64e-10 J per cubic metre left behind

@@ -1,0 +1,58 @@
+How many times it would have had to arise, and what decides
+What the dates say
+  animal multicellularity 800 Ma
+  bilaterian body plan    650 Ma
+  sister phyla diverge    560 to 540 Ma
+  claimed conscious       vertebrates, cephalopods, insects
+  their common ancestor   a bilaterian near 650 Ma, nerve cord, no centralised brain
+  dos Reis et al. 2015: the data cannot pinpoint these divergences,
+  so the age carries the clock's uncertainty and not a false precision
+
+One origin against three, counted
+  one origin   1 gain at 650 Ma + a loss in each lineage nobody claims
+  three origins 3 gains, no losses
+
+  lineages that must lose it   break-even loss/gain   how much easier a loss must be
+                           5                 0.400                        2.5 x
+                          10                 0.200                        5.0 x
+                          28                 0.071                       14.0 x
+                          34                 0.059                       17.0 x
+
+  at the usual 28 bilaterian phyla, losing it has to be 14 times
+  easier than gaining it before one origin is the cheaper story, and
+  no measurement of that ratio exists, which is why this is argued
+  the count itself is not firm either: 20 to 34 across treatments, which moves the
+  break-even from 0.100 to 0.059
+
+Why the comparative test cannot be run yet
+  section 31's measures, and whether the two lineages have the organ
+    cortical response to a pulse   needs cortex   cephalopod no  insect no 
+    cortical spectral exponent     needs cortex   cephalopod no  insect no 
+    cortical metabolic rate        needs cortex   cephalopod no  insect no 
+
+  so none of the quantities that track conscious states in people can
+  be read in a cephalopod or an insect, and the shared quantity would
+  have to be defined on the connectivity rather than on the anatomy
+  that is the measurement section 35 asks for and nobody has built
+
+a ground vaster than consciousness: three readings, scored by what could show it
+    one reality in layers: 2 of 3
+        parameter named: yes, mathematics published: yes, predicts something checkable: no
+        Bohm and Hiley write the implicate order algebraically, so the layer has mathematics; the parameter would be the scale at which the algebra's hierarchy stops reproducing ordinary quantum mechanics
+    many unfoldings with different laws: 1 of 3
+        parameter named: no, mathematics published: yes, predicts something checkable: no
+        quantum graphity derives space from a non-spatial graph, so an unfolding is a real construction, but nothing fixes how many unfoldings there are or what distinguishes ours
+    knowing and structure as two aspects: 2 of 3
+        parameter named: no, mathematics published: yes, predicts something checkable: yes
+        dual-aspect monism is written out as a neutral base with two aspects, and the idealist version of it carries one prediction that could be checked: that some impairments enrich inner life
+    1 of 3 reach a prediction, and it is the same one
+    what the record already holds on that prediction:
+        psilocybin imaging: only decreases in blood flow and signal, with the largest decrease predicting the strongest experience
+        terminal lucidity: 124 dementia patients, with over 80 per cent reported as briefly returning, most dying within hours or days
+    both are consistent with it and neither was collected to test it, so the
+    prediction is supported by cases chosen after the fact, which is the weakest
+    kind of support a prediction can have and still have any
+    the obstacle the three share is the other direction: no published account
+    derives many separate minds from one ground, and the combination problem is
+    named as open in its own literature rather than solved
+    of the three readings, 1 reaches a prediction

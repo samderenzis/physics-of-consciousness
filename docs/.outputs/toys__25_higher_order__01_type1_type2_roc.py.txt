@@ -1,0 +1,4 @@
+true d' 0.5: estimated d' 0.49, type-2 AUC 0.584, meta-d' 0.51, M = 1.04
+true d' 1.5: estimated d' 1.50, type-2 AUC 0.734, meta-d' 1.50, M = 1.00
+true d' 2.5: estimated d' 2.52, type-2 AUC 0.853, meta-d' 2.48, M = 0.99
+An observer whose confidence reads the same evidence as its decision has M close to 1.

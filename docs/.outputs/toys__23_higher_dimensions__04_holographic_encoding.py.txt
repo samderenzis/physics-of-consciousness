@@ -1,0 +1,30 @@
+Poincare disk: share of the boundary needed to hold a bulk point
+  radius 0.00:  50.0 % of the boundary (a centred arc)
+  radius 0.25:  34.4 % of the boundary (a centred arc)
+  radius 0.50:  20.5 % of the boundary (a centred arc)
+  radius 0.75:   9.0 % of the boundary (a centred arc)
+  radius 0.90:   3.3 % of the boundary (a centred arc)
+  radius 0.99:   0.3 % of the boundary (a centred arc)
+
+Shamir (4,7) code over GF(257): 300/300 recovered from 4 pieces; 1/300 from 3 (chance is 1.2)
+  brute force over GF(11), k=3: every possible pair of pieces fits each bulk value exactly 1 to 1 time(s), so two pieces carry 0 bits about it
+  combinations of 4 out of 7 pieces that hold the bulk value: 35
+
+(c) threshold against graded loss, which the falsifier never sized:
+    sharpness  200.0: widest gap 0.568 at a removed fraction of 0.57,   2 patients
+    sharpness   40.0: widest gap 0.483 at a removed fraction of 0.51,   2 patients
+    sharpness   15.0: widest gap 0.358 at a removed fraction of 0.43,   3 patients
+    sharpness    8.0: widest gap 0.233 at a removed fraction of 0.38,   5 patients
+    sharpness    4.0: widest gap 0.164 at a removed fraction of 0.99,  10 patients
+    sharpness    2.0: widest gap 0.304 at a removed fraction of 0.99,   3 patients
+    The worst case is a sharpness of 4, where the logistic most
+    resembles the line: the gap bottoms out at 0.164 and the test
+    needs 10 patients measured to a spread of 0.15.
+    Both sharper and flatter thresholds are easier, so that is the design
+    figure. It is a floor: the threshold shape fits two free parameters,
+    its edge and its sharpness, which a real comparison would have to pay
+    for. And the statistics were never the obstacle. Calibrated partial
+    lesions are, which is why a century of lesion work has not settled it.
+
+[figure] telling a threshold loss from a graded one costs 10 patients at its worst case,
+         a sharpness of 4 where the gap is only 0.164 of the score's range

@@ -1,0 +1,5 @@
+Target E_G for tau = 25 ms: 4.218e-33 J
+(a) smooth-protein model : E_G/tubulin = 3.90e-46 J -> 1.08e+13 tubulins
+(b) nuclear-mass model    : E_G/tubulin = 1.08e-43 J -> 3.91e+10 tubulins
+Ratio between models: 2.8e+02
+Assumes E_G adds linearly over independent tubulins (an Orch OR modelling choice).

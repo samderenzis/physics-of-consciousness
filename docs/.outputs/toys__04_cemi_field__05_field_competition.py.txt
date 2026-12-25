@@ -1,0 +1,3 @@
+resonant in-phase pulse : final coherence A = 0.00, B = 0.98
+resonant anti-phase     : final coherence A = 0.98, B = 0.00
+off-resonant (38 Hz)    : final B = 0.00

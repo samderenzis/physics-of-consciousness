@@ -1,0 +1,4 @@
+before any measurement   system rho = [[0.70, 0.46], [0.46, 0.30]]   whole chain still pure: 1.00
+apparatus entangled      system rho = [[0.70, 0.00], [0.00, 0.30]]   whole chain still pure: 1.00
+observer entangled       system rho = [[0.70, 0.00], [0.00, 0.30]]   whole chain still pure: 1.00
+P(0) for the system is 0.70 at every stage; only the off-diagonal coherence moves outward.

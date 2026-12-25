@@ -1,0 +1,171 @@
+brain field, quiet room (1 pT/rtHz): C at 5 cm = 0.23 bit/s; falls below 1 bit/s beyond 3.5 cm
+brain field, shielded SQUID (1 fT/rtHz): C at 5 cm = 139.66 bit/s; falls below 1 bit/s beyond 111.4 cm
+hypothetical distance-independent channel with SNR 0.05: 0.70 bit/s at every distance
+
+Running it backwards: what does the published effect actually demand?
+  one neuron's thermal noise: 1.308 uV per root Hz, 13.1 uV in 100 Hz
+  ganzfeld: 0.0178 bits per trial, one trial per 30 min
+  that is 9.913e-06 bits per second, or one bit every 28.0 hours
+  required signal power, measured against the noise in one hertz:
+    in a      1 Hz band: 6.8714e-06
+    in a     10 Hz band: 6.8714e-06
+    in a    100 Hz band: 6.8714e-06
+    in a   1000 Hz band: 6.8714e-06
+    the four agree to 3.4 parts per million, as they must
+  so the field at the neuron need only be 2.621e-04 mV/mm,
+  which is 3815 times BELOW the measured 1 mV/mm threshold
+  the detection bound therefore does not touch the published effect
+  but it is still 96.45 times ABOVE the antipodal ceiling of 2.718e-06 mV/mm,
+  so the fall-off bound bites even at this rate
+
+What rate would the detection floor actually bite at?
+  the floor is reached at a signal-to-noise ratio of 1, which by Shannon
+  means 100 bits per second in a 100 Hz band
+  the ganzfeld sits 1.01e+07 times under that
+  the same protocol would have to run 5604 trials per second to reach it
+
+  protocols, from the published one to ones nobody claims:
+   options  hit rate  per trial      bits/s  field needed  under floor
+         4      0.32      1800s   9.913e-06     2.621e-04      3814.8x  published ganzfeld
+         4      0.32         1s   1.784e-02     1.112e-02        89.9x  same hit rate, one per second
+        64      0.10        60s   2.524e-03     4.183e-03       239.1x  big pool, modest hit rate
+         4      0.50         1s   2.075e-01     3.794e-02        26.4x  half right, one per second
+         2      0.90         1s   5.310e-01     6.072e-02        16.5x  near-perfect binary
+        64      0.50         1s   2.011e+00     1.185e-01         8.4x  nobody has claimed this
+  not one of them reaches the floor, so no detection bound has ever
+  been the thing standing in the way of a claimed effect
+
+What would it take to share a thought rather than a forced choice?
+  measured human throughput runs 4.9 to 50 bits per second across 11 tasks
+  task                             bits/s  field needed  under floor  over ceiling
+  binary digit memorisation           4.9        0.1859         5.4x     6.84e+04x
+  choice reaction                     5.0        0.1878         5.3x     6.91e+04x
+  typing, English                    10.0        0.2679         3.7x     9.86e+04x
+  StarCraft, e-athlete               10.0        0.2679         3.7x     9.86e+04x
+  blindfolded speedcubing            11.8        0.2919         3.4x     1.07e+05x
+  listening comprehension            13.0        0.3071         3.3x     1.13e+05x
+  speed card                         17.7        0.3613         2.8x     1.33e+05x
+  reading, English, low              28.0        0.4628         2.2x     1.70e+05x
+  speech across 17 languages         39.0        0.5571         1.8x     2.05e+05x
+  reading, English, high             45.0        0.6050         1.7x     2.23e+05x
+  object recognition, high           50.0        0.6436         1.6x     2.37e+05x
+  so at the typing and StarCraft rate of 10 bits per second the field is
+  0.268 mV/mm, only 3.7 times under the detection threshold
+  the detection bound therefore bites on what people mean by telepathy,
+  and not on what the experiments measure, which is a million times slower
+
+And to share experience as it feels, rather than its reportable content?
+  the senses take in about 1e+09 bits per second
+  through one 100 Hz band that asks for a signal-to-noise ratio of
+  10^3,010,300, which is not a number anything physical has
+  driving a neuron at 100 mV/mm, the scale of a magnetic stimulation
+  pulse, buys only 1329 bits per second, because capacity grows as the
+  logarithm of power and only linearly with bandwidth
+  so it would take 7.53e+05 neurons addressed independently
+  but at 40 Hz the wavelength is 7.49e+06 m, so across a 0.2 m head
+  the phase turns by 1.68e-07 radians: the field is uniform to one part in 6.0e+06
+  a distant field is one channel, not a million, however much power it carries,
+  so this reading fails on structure and not on strength
+
+Three levels of reading a mind, and what each asks of the physics
+  level 1, what the person believes: 0.268 mV/mm at 10 bits a second,
+          which is the everyday claim priced above; it catches a lie, because
+          a liar's belief and statement differ, and misses a self-deception,
+          because there the belief is what the person holds
+  level 2, the processing under the belief: a true and a false memory differ
+          in early visual cortex, about 4 cm from the late areas, so a
+          reader has to tell two places in one head apart, not just hear it
+          at 1.27e+07 m that separation subtends 3.15e-09 rad, and at 40 Hz
+          the wavelength is 7.49e+06 m, so the aperture needed is 2.90e+15 m
+          = 19,406 times the Earth-Sun distance, 0.31 light years
+          an aperture the size of the Earth resolves 9,114 km there,
+          2.28e+08 times coarser than the separation it must resolve
+  level 3, whether the belief is true: two brains in the same state, one in a
+          world that makes the belief true and one in a world that makes it
+          false, are the same brain, so no reading of tissue at any resolution
+          separates them. What a reader can find is disagreement between two
+          records in the same head, which is not the same as falsity
+
+what 'basically fully accurate' and 'realtime' demand together
+    At the measured 0.0178 bits a trial, a 61-bit sentence takes 3,427 trials,
+    which at thirty seconds a trial is 28.6 hours for one sentence.
+    Delivering it within one second   asks   61.00 bits a second.
+    Delivering it within ten seconds  asks    6.10 bits a second.
+    Delivering it within one minute   asks    1.02 bits a second.
+    Accuracy is a separate demand, and a harder one. For that sentence to arrive
+    intact 99 times in 100, the per-symbol error rate has to stay below 1.647e-04,
+    which is one error in 6,070 symbols.
+    Read as a binary channel, the measured rate is 0.89 per cent of a 2-bit ceiling,
+    an error rate of 0.4445, which is 2,698 times what the claim needs.
+    But that last comparison is the one to distrust, and saying so is the point of
+    this block. A protocol that ranks targets reports whether the right one won,
+    never how many symbols were right, so it caps at 2 bits a trial however much
+    the receiver said and measures no per-symbol error rate at all. The record
+    therefore cannot tell a 2-bit channel from a 61-bit one, a span of 30.5,
+    and the claim of full accuracy is neither supported nor refuted by it.
+    What would settle it is a large answer space rather than more trials. Naming
+      a   20-bit target once is one chance in 1,048,576, worth 10.0 four-choice trials in a row
+      a   40-bit target once is one chance in 1,099,511,627,776, worth 20.0 four-choice trials in a row
+      a   61-bit target once is one chance in 2,305,843,009,213,693,952, worth 30.5 four-choice trials in a row
+
+taking the claim as given: the channel it specifies
+    rate            at least 10 bits a second, to keep pace with a thought
+    accuracy        per-symbol error below 1.647e-04
+    distance        no fall-off, no effect of shielding
+    latency         under 42.5 ms across the Earth, the light time, or it is not instant
+
+  what that rules out, and why
+    Any light-speed carrier, for the pre-formation version. A 550 ms lead
+    corresponds to 164,886 km of reach, which the Earth's diameter exhausts
+    12.9 times over, so two people on opposite sides cannot both
+    agree on the order of send and receive. Light speed is excluded by the
+    claim's own wording, not by any measurement.
+    The brain's own electromagnetic field, which meets the thermal noise floor at
+    0.74 m for the alpha rhythm, so distance independence excludes it outright.
+    A compact extra dimension as a shortcut, whose first travelling mode at the
+    30 um bound is 3.975e+10 times a 40 Hz rhythm.
+    Entanglement by itself, which the no-signalling theorem forbids from carrying
+    a message, whatever the correlation.
+    And every theory that makes experience identical to local brain activity, as
+    an account of shared experience rather than of an input: such a theory can
+    host a channel delivering content to a brain, and cannot host two people
+    sharing one experience, which is a distinction worth keeping separate.
+
+  what survives, and what each then owes
+    A preferred frame, bounded below at 1e4 c, owing a sidereal signature whose
+    hour the literature does not agree on.
+    Non-equilibrium hidden variables, owing 0.14 to 9.3 per cent off equilibrium in
+    brain matter, which the same elements would show in any laboratory.
+    Retrocausal formulations, which owe nothing and predict nothing new.
+
+  the gap the assumption creates, which is now the main thing to explain
+    A perfect channel against a 32 per cent hit rate on four choices is a factor
+    the claim has to account for, and there are four accounts, each testable:
+      openings a tenth        of the time cost  3.2 times the sensitivity
+      openings a hundredth    of the time cost 10.0 times the sensitivity
+      openings a thousandth   of the time cost 31.6 times the sensitivity
+    the scoring rule discards content, which the block above prices;
+    the receiver's state gates it, which selection results support;
+    and decoding fails late, which the analytical-overlay reports describe.
+
+what shared context carries, from the author's nearest experience
+    a short sentence costs 61 bits to send cold
+    choosing among   2 candidates both can see (ice cream or not): 1.00 bits
+    choosing among   4 candidates both can see (one of four stalls in view): 2.00 bits
+    choosing among   8 candidates both can see (one of eight things to do here): 3.00 bits
+    choosing among  30 candidates both can see (anything at a carnival): 4.91 bits
+    the choice is the same size whether context is shared or not, so context does
+    not shrink it: what it does is supply it from the scene instead of the channel
+        with the scene fixing all but 5% of a 2-way choice, a channel carries 0.050 bits, 20 times less
+        with the scene fixing all but 5% of a 4-way choice, a channel carries 0.100 bits, 20 times less
+        with the scene fixing all but 5% of a 8-way choice, a channel carries 0.150 bits, 20 times less
+    a measured brain-to-brain link carries 0.304 bits a decision, so it covers
+        a 4-way choice in 6.6 decisions and a residual nudge in one
+    a laboratory trial is the opposite case: its target is independent of everything
+        the receiver can see, so the whole 2.00 bits must cross, which at the
+        record's measured 0.0178 bits a trial is 112 trials per choice
+    so an exchange can feel complete while carrying almost nothing, and exactly where
+    that happens there is nothing for a channel to do
+
+[figure] a 61-bit sentence takes 3,427 trials at the measured 0.0178 bits a trial, and arriving
+         intact 99 times in 100 needs a per-symbol error below 1.647e-04, which a rank-scored protocol cannot measure

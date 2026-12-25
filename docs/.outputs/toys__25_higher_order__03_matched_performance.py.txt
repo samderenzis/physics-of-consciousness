@@ -1,0 +1,5 @@
+A: baseline                        d' 1.48  accuracy 0.771  'seen' 0.44  meta-d' 1.43
+B: stricter 'seen' criterion       d' 1.48  accuracy 0.771  'seen' 0.28  meta-d' 1.47
+C: noisier higher-order read-out   d' 1.49  accuracy 0.772  'seen' 0.53  meta-d' 0.64
+A and B: same d', same meta-d', different visibility (criterion story).
+A and C: same d', different meta-d' (read-out story). Both keep performance matched.

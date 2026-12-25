@@ -1,0 +1,40 @@
+The four escapes priced, and which one this section can actually buy
+
+Add it up: a per-observer effect too small to see, summed over observers.
+
+  effect per observer   observers needed   against section 20's 1,198 trials
+          0.050                4,672          4 times as many
+          0.020               29,198         24 times as many
+          0.010              116,790         97 times as many
+          0.002            2,919,742       2437 times as many
+
+  At one per cent of a standard deviation the cost is 116,790 observers.
+  Every anomalies database in section 20 put together is smaller than that,
+  and a single week of an online panel is larger, which is what makes this
+  the one route of the four that is merely expensive rather than undefined.
+
+Go round a loop: return the brain to its starting state and look for a
+residue that depends on the path taken, as a Berry phase does.
+
+  residue (person SD)   sittings needed
+           0.50                 47
+           0.20                292
+           0.10              1,168
+           0.05              4,672
+
+  A half-SD residue takes 47 sittings, which is one study. A
+  twentieth takes 4,672, which is not. So this route is cheap or
+  impossible with nothing in between, and which it is depends on a number
+  nobody has: how large the residue would be. The design is the useful part,
+  because unlike the other three it says what to do on a Tuesday.
+
+Two of the four cannot be priced at all, and saying so is the result:
+
+  excite it     no stated excitation, so no energy and no sample size
+  unscreen it   sleep and anaesthesia report nothing from inside either way
+
+  Printing an unpriceable route as unpriceable is the difference between a
+  hypothesis and a picture. Two of these four are still a picture.
+
+So one route costs 116,790 observers, one costs 47 sittings at its
+cheapest, and 2 cannot be priced at all.

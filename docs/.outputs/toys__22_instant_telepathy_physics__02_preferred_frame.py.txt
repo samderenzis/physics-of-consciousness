@@ -1,0 +1,41 @@
+target                          light delay  now differs (30 km/s)  now differs (369.82 km/s)
+across the Earth (12,742 km)        42.5 ms                4.25 us                 52.4 us
+the Moon                             1.28 s                 128 us                 1.58 ms
+the Sun                            8.32 min                49.9 ms                  616 ms
+Mars, closest (0.37 AU)            3.09 min                18.6 ms                  229 ms
+Mars, farthest (2.67 AU)           22.2 min                 133 ms                  1.64 s
+Voyager 1 (about 170 AU)             23.6 h                 8.49 s                1.74 min
+Proxima Centauri (4.24 ly)          4.24 yr                 3.72 h                  1.91 d
+Galactic centre (26,700 ly)     2.67e+04 yr                2.67 yr                 32.9 yr
+Andromeda (2.5 million ly)       2.5e+06 yr                 250 yr             3.08e+03 yr
+30 km/s is Earth's orbital speed; 369.82 km/s is the solar system's speed through the microwave background (Planck Collaboration 2020)
+loop of 4 relays, each taking 1 s, in the preferred frame: 4.0 s (never negative)
+
+what a real experiment would have to resolve, and what it bounds
+experiment                       baseline      swing   V/c, worst    V/c, best
+Salart et al. 2008, Geneva        18.0 km    73.5 ns          984        60042
+Yin et al. 2013, Delingha         15.3 km    62.5 ns          981        51035
+swing is the daily swing in arrival offset a preferred frame would produce at that baseline
+worst case takes the frame's velocity along the baseline at beta = 1e-3; best is the moment the
+projection passes through zero, twice a day, where only the timing resolution limits the bound
+both columns assume a 1 ns coincidence window; the published bounds are >1e4 c (Salart) and
+1.38e4 c (Yin), which sit between these two columns, as a full analysis over a day should
+
+the condition the published bounds are stated under, against this toy's own frame
+    both papers bound the influence speed at >1e+04 c provided the Earth's speed in the privileged frame is below 1e-03 c, that is 299.79 km/s
+    the solar system crosses the CMB rest frame at 369.82 km/s, which is 1.2336e-03 c, 1.234 times that condition
+    adding or subtracting the Earth's orbit, 29.79 km/s, keeps it between 1.1342e-03 c and 1.3330e-03 c, so it is above the condition all year
+    a frame at rest with respect to the Galaxy does satisfy it, since the Sun orbits at about 220 km/s; the CMB rest frame does not
+    Salart et al. 2008, Geneva: worst case 984 c at the stated condition, 800 c at the CMB frame's own speed, 19 % weaker
+    Yin et al. 2013, Delingha: worst case 981 c at the stated condition, 798 c at the CMB frame's own speed, 19 % weaker
+
+what a two-site human experiment at the antipodes could and could not measure
+    baseline 12742 km, light delay 42.5 ms, EEG at 1 kHz so 1 ms a sample
+    light delay is 43 times the sample, so EEG settles light speed against instant easily
+    but the speed bound it could set is only 42.5 c at best and 40.4 c with the frame along the baseline, against the published 1e+04 c, which is 235 times stronger
+    and the frame disagreement across this baseline is u L / c^2 = 52.4 microseconds, 19.1 times finer than one EEG sample
+    the daily swing the table above prints, 52.0 microseconds, is that figure cut by cos(7 deg), the CMB dipole's declination, since the baseline is idealised into the equatorial plane
+    ten samples across that swing needs 5.24 microseconds, that is 191 kHz, so the signature needs event timestamps, not EEG sampling
+12,742 km (antipodes, idealised)         daily swing +/-     52.0 microseconds; light time     42.5 ms
+6,000 km                                 daily swing +/-     24.5 microseconds; light time     20.0 ms
+1,000 km                                 daily swing +/-      4.1 microseconds; light time      3.3 ms

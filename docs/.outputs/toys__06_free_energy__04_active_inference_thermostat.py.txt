@@ -1,0 +1,2 @@
+perceiving only : final temperature 30.00 C, final belief 31.37 C
+acting agent    : final temperature 36.47 C, final belief 36.61 C

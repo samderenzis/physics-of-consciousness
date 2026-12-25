@@ -1,0 +1,38 @@
+Assumptions for the absolute pressures (chosen here, not measured):
+  ionic current            1e-06 A
+  cupula cross-section     2e-07 m^2
+  so current density       5 A/m^2
+  column length            0.005 m
+  pressure across the cupula  p = J B L
+
+  field                                                 B (T)      p (Pa)    observed
+  MRI, 7 T                                                     7       0.175    nystagmus reported
+  MRI, 3 T                                                     3       0.075    nystagmus reported
+  MRI, 1.5 T                                                 1.5      0.0375    nystagmus reported
+  fridge magnet at the skin                                0.005    0.000125    no vestibular effect reported
+  Earth's field                                            5e-05    1.25e-06    no vestibular effect reported
+  transcranial magnetic stimulation, mean over a pulse       0.1      0.0025    acts by induction, not this route
+  Schumann resonance, section 13                           1e-12     2.5e-14    no vestibular effect reported
+  brain's own field at the scalp (MEG)                     1e-13     2.5e-15    no vestibular effect reported
+
+A 3 T magnet exceeds a 1 pT Schumann field by a factor of 3e+12.
+Because p is linear in B, the pressure ratio is the same number, whatever the
+current density is. Checking that across four decades of assumed current density:
+  J =    0.5 A/m^2   pressure ratio = 3e+12
+  J =    5.0 A/m^2   pressure ratio = 3e+12
+  J =   50.0 A/m^2   pressure ratio = 3e+12
+  J =  500.0 A/m^2   pressure ratio = 3e+12
+  So the conclusion below survives any plausible error in the assumptions above.
+
+Where the threshold must lie, from the observations alone:
+  The effect appears at 1.5 T and above. Nobody reports vertigo from the Earth's
+  field, which is 3e+04 times weaker. So the threshold for this route sits
+  somewhere in that gap, and the Earth's field is already below it.
+  A 1 pT field is a further factor of 5e+07 below the Earth's field.
+  A mechanism of this kind therefore cannot be how a Schumann-scale field would
+  act on a brain. Any theory in sections 13 or 20 that invokes such a field needs
+  a different coupling, not this one, and should say which.
+
+Falsifier for the derivation: a vestibular or perceptual effect of a static field
+at or below the Earth's field, replicated, with labyrinthine origin confirmed the way
+Roberts et al. confirmed it, would show the force law is not the limiting factor.

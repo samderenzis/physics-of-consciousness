@@ -1,0 +1,4 @@
+CHSH S = 2.829 (classical limit 2, quantum 2.828)
+Alice uses  0 deg: Bob sees +1 on 50.05% of trials
+Alice uses 45 deg: Bob sees +1 on 50.09% of trials
+information Bob gets about Alice's choice: 1.18e-07 bits per pair

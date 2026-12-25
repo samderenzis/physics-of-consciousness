@@ -1,0 +1,94 @@
+Four physical quantities, four papers, two physical quantities, two papers
+  energy:    42% of normal cortical glucose metabolism
+             accounted for awareness in 94% of 131 patients (Stender 2016)
+  structure: PCI* = 0.31
+             separated the 150-person benchmark with AUC 100 % (Casarotto 2016)
+             sensitivity in the minimally conscious state: 36/38 = 94.7%
+
+If the two were applied to the same patient, with their overlap unknown:
+  both must clear the cutoff: between 89% and 94% correct
+  either one suffices:        between 95% and 100% correct
+  The lower bounds assume the two measures fail on different patients as far as
+  arithmetic allows. Nothing here shows they are independent, and they are not:
+  a cortex below 42 % of normal metabolism is unlikely to mount a complex response.
+
+The published vegetative-state cohort, split by PCI band (Casarotto 2016):
+  band                       n   emerged to MCS by 6 months
+  no response (PCI = 0)      13   none
+  low (0 < PCI <= 0.31)      21   5/21 = 24%
+  high (PCI > 0.31)           9   6/9 = 67%
+
+  Patients above the cutoff emerged at 2.8 times the rate of those below it (67% against 24%).
+  Those 9 are the interesting cases: judged vegetative at the bedside, above the
+  cutoff on the physics, and two thirds of them later met the behavioural criteria
+  for the minimally conscious state. The measure led the diagnosis.
+
+What would break the pairing: a patient series in which the two cutoffs disagree
+more often than either errs alone. That is arithmetically possible and would mean
+the quantities track different things. No published series has tested them together
+on one cohort, which is why the comparison above is labelled a conjecture.
+
+3. TEMPERATURE. Where the electrical events fall as the brain is cooled
+   (Stecker et al. 2001, 109 patients, nasopharyngeal temperature):
+     periodic complexes in the EEG   29.6 +/- 3 C   metabolism at 55.2% of normal (Q10 = 2.23)
+     EEG burst suppression           24.4 +/- 4 C   metabolism at 36.4% of normal (Q10 = 2.23)
+     somatosensory N20-P22 gone      21.4 +/- 4 C   metabolism at 28.6% of normal (Q10 = 2.23)
+     electrocerebral silence         17.8 +/- 4 C   metabolism at 21.4% of normal (Q10 = 2.23)
+     somatosensory N13 gone          17.3 +/- 4 C   metabolism at 20.6% of normal (Q10 = 2.23)
+   Only 60 % of their patients were silent by 18 C or 30 minutes; the only absolute
+   predictors of silence were below 12.5 C and more than 50 minutes of cooling.
+
+   DERIVED HERE. Cooling at Q10 = 2.23 reaches Stender's 42% metabolic floor
+   at 26.2 C. The measured burst-suppression temperature is 24.4 +/- 4 C,
+   which is 0.45 standard deviations away. A PET study of brain-injured patients
+   and a cooling curve in cardiac surgery, with nothing in common but the brain,
+   put the end of awareness in the same place. The Q10 is a dog's and the
+   temperatures are people's, so this is a cross-species comparison.
+
+   DERIVED HERE. From 27 to 14 C the measured rate falls 7.13-fold (Q10 = 4.53),
+   while chemistry alone would fall 2.77-fold (Q10 = 2.19, measured once
+   the EEG was already silent). The excess factor is 2.57, so about 61% of cerebral
+   metabolism at 27 C was paying for function rather than for upkeep. That share is
+   read off two temperature coefficients and nothing else: no assumption about what
+   the function is, and no model of the brain.
+   The silent Q10 is published as 2.19 +/- 0.59, and that standard deviation was
+   sitting in this file unused until 18 December 2026. Carried through, one sigma moves
+   the excess factor from 2.57 to between 1.89 and 3.87, and the functional share from
+   61% to between 47% and 74%. The share vanishes only if the silent Q10 equals the
+   shutting-down one, 4.53, which is 3.97 standard deviations away, so that some of the
+   metabolism pays for function is safe and the size of the share is not.
+
+4. SOLUBILITY. The Meyer-Overton correlation needs potency x solubility to be
+   constant, which means a slope of exactly -1 for log MAC against log solubility.
+   Taheri et al. (1991), seven anaesthetics (slope +/- SD, distance from -1):
+     lecithin     -1.04 +/- 0.07    0.6 sigma   consistent with the law
+     olive oil    -0.87 +/- 0.05    2.6 sigma   rules the law out for this solvent
+     benzene      -0.82 +/- 0.05    3.6 sigma   rules the law out for this solvent
+   And the law is not sufficient either. Koblin et al. (1994) tested 14 polyhalogenated
+   or perfluorinated compounds in rats: 9 had MAC x oil/gas products of 3.7 to 24.8 atm
+   against 1.8 atm for conventional anaesthetics, and 5 abolished nothing at all while
+   dissolving in lipid and reaching the brain. Their own test follows: any change that
+   conventional anaesthetics produce and that matters for anaesthesia should not be
+   produced by these non-anaesthetics.
+   So the law holds exactly for a membrane lipid and fails for the simple solvents,
+   which is the paper's own conclusion. It constrains where anaesthetics act without
+   saying what they do there: Franks & Lieb (1994) argue from the pharmacology that
+   they act on proteins, not on lipids, so a tight fit to a lipid solvent is not by
+   itself evidence for a lipid target.
+
+5. SPECTRAL SLOPE. Once the oscillatory peaks are removed, the resting EEG's power
+   spectrum is close to a straight line on log axes. Its exponent steepens when
+   consciousness goes (Colombo et al. 2019) and has itself been measured at steady
+   state (Shen et al. 2026):
+     propofol (n=27)      exponent 2.07
+     sevoflurane (n=17)   exponent 2.37
+   the two differ by 0.30, a factor of 2.00 per decade of frequency in the
+   ratio of low-frequency to high-frequency power, whatever band either was fitted over.
+   Both sit at or just above 2, which is the exponent one relaxation process gives:
+     S(f) = 1 / (1 + (f / f_knee)^2) has log-log slope -1.9998 a hundred knees up,
+     and is flat below the knee, with f_knee = 1 / (2 pi tau), so
+       a knee at  5.0 Hz means tau = 31.8 ms
+       a knee at 10.0 Hz means tau = 15.9 ms
+       a knee at 20.0 Hz means tau =  8.0 ms
+   A knee anywhere in 5 to 20 Hz lands in the study's recurring 25 ms to 0.3 s decade.
+   NOT MEASURED: neither abstract reports a knee, so this is a reading to be checked.
