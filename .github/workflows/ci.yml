@@ -32,6 +32,7 @@ jobs:
         run: python tools/check_ci_covers_gates.py
       - name: Gates
         run: |
+          python tools/check_education.py
           python tools/check_labels.py
           python tools/check_grades.py
           python tools/check_verify.py --reconcile

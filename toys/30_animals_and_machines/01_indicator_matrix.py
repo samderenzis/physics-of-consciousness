@@ -97,6 +97,9 @@ def cross_species_block(hit=0.32, chance=0.25):
     test with a stated margin, and that is the number the literature never gives.
     """
     z_a, z_b = 2.575829, 0.841621
+    # An equivalence test at true equality needs z_{1-beta/2}, not z_{1-beta}:
+    # both one-sided tests must pass. This is the convention toy 25.5 states.
+    z_b2 = 1.281552
     print("\nWhat a cross-species test would cost, and what each reading predicts")
     exact = ((z_a * np.sqrt(chance * (1 - chance))
               + z_b * np.sqrt(hit * (1 - hit))) / (hit - chance)) ** 2
@@ -105,11 +108,18 @@ def cross_species_block(hit=0.32, chance=0.25):
     print(f"detecting an effect in one arm at all: {one_arm:.0f} trials, which is section 32's figure")
     print(f"{'margin of equality':22s} {'trials an arm':>14s} {'three arms':>12s}")
     for margin in (0.05, 0.10, 0.15):
-        n = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / margin ** 2
+        # rounded up like one_arm above: every arm must reach the minimum, so the
+        # three-arm total is three times the rounded arm and not the rounded total
+        n = float(np.ceil(2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / margin ** 2))
         print(f"{'within ' + format(margin * 100, '.0f') + ' points':22s} {n:14.0f} {3 * n:12.0f}")
-    tight = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / 0.05 ** 2
-    loose = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / 0.10 ** 2
+    supportable = (z_a + z_b2) * np.sqrt(2.0 * hit * (1 - hit) / one_arm)
+    print(f"the margin {one_arm:.0f} trials an arm can support: "
+          f"{100 * supportable:.1f} points, {supportable / (hit - chance):.1f} times"
+          f" the claimed effect of {100 * (hit - chance):.0f}")
+    tight = 2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / 0.05 ** 2
+    loose = 2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / 0.10 ** 2
     assert tight / loose == 4.0, "halving the margin quadruples the trials"
+    tight = float(np.ceil(tight))
     assert one_arm == 465.0, "the one-arm figure must match sections 13 and 32 exactly"
     print("\nThe two readings of a shared layer predict opposite things here. If mind is the basic")
     print("layer, any conscious creature reaches it and the hit rate should not depend on how the")

@@ -65,6 +65,29 @@ The symbols in this table mean the same thing in every section; letters reused l
 - **Connectome harmonics.** The standing-wave patterns (Laplacian eigenvectors) of the brain's wiring diagram, used to describe activity by spatial frequency (section 29).
 - **Indicator properties.** Checkable features derived from a theory of consciousness (for example algorithmic recurrence), used to assess animals and AI systems theory by theory (section 30).
 
+### Terms
+
+Symbols are above; these are the words. A term is **Established** where the whole field uses it
+the same way, **Context-dependent** where disciplines use it differently and the difference
+matters here, and **Project-specific** where this study coined or narrowed it. Where a term is
+widely misread, the misreading is named, because several of the corrections recorded on the
+running page began as exactly that misreading.
+
+| Term | What it means | Kind | Where |
+|---|---|---|---|
+| Superposition | A quantum system in more than one state at once, until something ends it. Not "in an unknown state": the alternatives interfere, which is measurable. | Established | 1, 3, 8, 12 |
+| Decoherence | The surroundings entangling with a quantum system and destroying the interference. It is not the same as the system being measured by anyone, and it needs no observer. | Established | 1, 8, 12 |
+| Objective reduction | A proposed physical process that ends a superposition by itself, with no measurement. Distinct from decoherence, which only hides it. | Context-dependent | 1 |
+| Integrated information ($\Phi$) | How much causal power a system has over itself beyond the sum of its parts. Several inequivalent measures share the name, so a $\Phi$ from one paper is rarely a $\Phi$ from another. | Context-dependent | 2, 7, 21, 30 |
+| Qualia | The felt character of an experience, the redness of red. Philosophers argue over whether the word names anything coherent; the study uses it only where a cited source does. | Context-dependent | 7, 24, 27 |
+| The hard problem | Why physical processing is accompanied by experience at all, as opposed to how the brain performs any particular function. A theory can answer every easy problem and leave this one untouched. | Established | 7, 9, 27, 37 |
+| Ephaptic coupling | One neuron influencing another through the electric field rather than through a synapse. Measured and real; its size is the question, not its existence. | Established | 4, 31 |
+| Current dipole | A source described by a current times a length, in ampere metres, which is what a patch of cortex is. Not an electric dipole, in coulomb metres: putting one into the other's field equation does not even give volts per metre. | Established | 4, 31 |
+| Effect size (Cohen's $d$) | A difference expressed in standard deviations. Its definition differs between paired and independent designs, and a reported $d$ often does not say which, so a replication cannot always be sized from it. | Context-dependent | 1, 13, 20, 30 |
+| Equivalence test | A test that something is absent within a stated margin. Failing to detect an effect is not the same claim and costs about 27 per cent fewer subjects, which is the error corrected in sections 20 and 30. | Established | 20, 25, 30 |
+| Falsifier | In this study, the specific result that would sink a claim, stated by the claim's own section. A claim whose falsifier no experiment could reach is weaker than one a funded study could settle. | Project-specific | every section |
+| Toy | A short runnable Python program that produces a figure the study quotes. A toy is a demonstration of what a model implies, never evidence that the model is true. | Project-specific | every section |
+
 ### The sections at a glance
 
 The sections are grouped into three Parts and keep their numbers, so cross-references and toy paths stay valid.

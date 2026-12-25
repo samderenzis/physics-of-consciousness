@@ -16,9 +16,10 @@ These views turn the usual question around. Instead of asking how matter produce
 
 Hoffman and Prakash define a conscious agent by three Markov kernels between experiences $X$, actions $G$ and a world $W$:
 
-$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = P\,D\,A\ \ (\text{experience-to-experience kernel})$$
+$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\,A\,P\ \ (\text{experience-to-experience kernel})$$
 
 - $P$ (perceive), $D$ (decide), $A$ (act): matrices whose rows are probability distributions.
+- The order is $DAP$ and not $PDA$: with row-stochastic kernels acting on a row vector, a distribution over experiences passes through $D$ to actions, $A$ to the world and $P$ back to experiences. $PDA$ composes to a world-to-world kernel instead, and gives $\pi=(0.519,0.481)$ with $h=0.967$, which is not what the toy computes.
 - The stationary vector $\pi$ of $E$ ($\pi E=\pi$) gives the long-run distribution of experiences; the entropy rate $h=-\sum_i\pi_i\sum_j E_{ij}\log_2E_{ij}$ gives how much new experience arrives per step.
 
 In toy 9.1 the stationary distribution is (0.563, 0.437) and the entropy rate 0.956 bits per step, matched by simulating 20,000 loops. Two agents "join" by making each one's world the other's experience; the mutual information between them falls from 1.585 bits to 0 as noise is added (toy 9.2).

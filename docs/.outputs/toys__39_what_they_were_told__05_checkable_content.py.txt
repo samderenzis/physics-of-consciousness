@@ -20,12 +20,12 @@ What it would cost
   of whom about 17% report an experience,
   so about 2.6 experiencers a hospital a year
 
-  one in ten experiencers reports the fact    113 experiencers     1.8 years across 25 hospitals
-  one in twenty                             241 experiencers     3.8 years across 25 hospitals
-  one in fifty                              671 experiencers    10.5 years across 25 hospitals
-  one in a hundred                         1576 experiencers    24.7 years across 25 hospitals
+  one in ten experiencers reports the fact     29 experiencers     0.5 years across 25 hospitals
+  one in twenty                              59 experiencers     0.9 years across 25 hospitals
+  one in fifty                              213 experiencers     3.3 years across 25 hospitals
+  one in a hundred                          551 experiencers     8.6 years across 25 hospitals
 
-  The headline is the first row: 113 experiencers, which is 1.8 years
+  The headline is the first row: 29 experiencers, which is 0.5 years
   across a 25-hospital network. That is the scale of studies
   that have already run. The expensive part of this field has never
   been the sample size; it has been that nobody placed a target fact.
@@ -40,8 +40,8 @@ What each outcome would mean
     the feature is rarer than the literature suggests, and the composite built from pooled accounts was overcounting it
 
   The second outcome is the likely one and is worth having. A measured
-  null at 113 experiencers would bound the rate below 10%,
+  null at 29 experiencers would bound the rate below 10%,
   which no published work does, and the field has no such bound now.
 
 [figure] 5 steps, 3 outcomes, and within five years a 25-hospital network
-         could bound the rate below 3.9 per cent, which nothing published does
+         could bound the rate below 1.3 per cent, which nothing published does

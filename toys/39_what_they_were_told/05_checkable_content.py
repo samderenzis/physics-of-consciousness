@@ -33,13 +33,43 @@ def z_for(tail):
     return 0.5 * (lo + hi)
 
 
+def binom_tail(k, n, p):
+    """P(X >= k) for X ~ Binomial(n, p), from the exact pmf recurrence.
+
+    The lower tail is the short one here (k is 2 to 4), so it is the one summed.
+    """
+    if k <= 0:
+        return 1.0
+    pmf = (1.0 - p) ** n
+    lower = 0.0
+    for i in range(min(k, n + 1)):
+        lower += pmf
+        pmf *= (n - i) / (i + 1.0) * p / (1.0 - p)
+    return max(0.0, 1.0 - lower)
+
+
+def critical_count(n, p0=FLOOR, alpha=ALPHA):
+    """Fewest hits whose chance under the floor alone is at or under alpha."""
+    k = 1
+    while k <= n and binom_tail(k, n, p0) > alpha:
+        k += 1
+    return k
+
+
 def n_for(p1, p0=FLOOR, alpha=ALPHA, power=POWER):
-    """One-sided normal approximation for one proportion against a floor."""
-    za, zb = z_for(alpha), z_for(1.0 - power)
-    pbar = (p1 + p0) / 2.0
-    num = (za * np.sqrt(2.0 * pbar * (1.0 - pbar))
-           + zb * np.sqrt(p1 * (1.0 - p1) + p0 * (1.0 - p0))) ** 2
-    return int(np.ceil(num / (p1 - p0) ** 2))
+    """Experiencers needed to beat a fixed floor, by the exact binomial test.
+
+    The floor is a known rate, not a second sampled arm, so this is a one-sample
+    test and the two-proportion formula does not apply. Nor does the one-sample
+    normal approximation: at p0 = 0.001 it returns 12 for p1 = 0.10, where the
+    exact test has 34 per cent power, because a handful of hits is not normal.
+    So the rejection count and the power are both computed exactly.
+    """
+    for n in range(2, 20000):
+        k = critical_count(n, p0, alpha)
+        if k <= n and binom_tail(k, n, p1) >= power:
+            return n
+    raise ValueError("no sample size reaches that power below 20,000")
 
 
 def protocol_block():

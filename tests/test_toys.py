@@ -886,19 +886,21 @@ def test_the_cross_species_null_needs_a_margin_nobody_states():
     """Equality across arms is not shown by failing to find a difference.
 
     Finding an effect takes 465 trials an arm; showing two arms agree within five
-    points takes 2,033, which is the number the literature never gives. Added 22
-    December 2026.
+    points takes 2,591, which is the number the literature never gives. Added 22
+    December 2026; resized 24 December 2026, when the equivalence rows turned out
+    to be using the detection quantile rather than TOST's, and rounded up on 25
+    December, because every arm has to reach the minimum.
     """
     m = _load_toy("30_animals_and_machines", "01_indicator_matrix.py")
     one_arm, tight = m.cross_species_block()
     assert one_arm == 465.0, "the one-arm figure is sections 13 and 32's own"
-    assert abs(tight - 2033.0) < 2.0, "section 30 states 2,033 an arm at a five-point margin"
-    assert abs(tight / one_arm - 4.37) < 0.05, "section 30 states 4.4 times as many"
-    # the margin a 465-trial arm could actually support is about fifteen points
-    z_a, z_b = 2.575829, 0.841621
-    margin = (2.0 * (z_a + z_b) ** 2 * 0.32 * 0.68 / one_arm) ** 0.5
-    assert abs(margin - 0.1045) < 5e-4, "section 30 states 10.5 points"
-    assert abs(margin / (0.32 - 0.25) - 1.49) < 0.02, "one and a half times the claimed effect"
+    assert tight == 2591.0, "section 30 states 2,591 an arm at a five-point margin"
+    assert abs(tight / one_arm - 5.57) < 0.05, "section 30 states 5.6 times as many"
+    # the margin a 465-trial arm could actually support, at TOST's quantile
+    z_a, z_b2 = 2.575829, 1.281552
+    margin = (2.0 * (z_a + z_b2) ** 2 * 0.32 * 0.68 / one_arm) ** 0.5
+    assert abs(margin - 0.1180) < 5e-4, "section 30 states 11.8 points"
+    assert abs(margin / (0.32 - 0.25) - 1.69) < 0.02, "1.7 times the claimed effect"
 
 def test_the_microwave_background_scores_a_consciousness_first_universe():
     """One measured number gives the patch count; the tilt gives the verdict.
@@ -975,13 +977,13 @@ def test_a_denser_cap_raises_the_bar_on_the_two_site_recording():
 
     n_pub = m.n_for_effect(m.SMALL_EFFECT, published)
     n_mod = m.n_for_effect(m.SMALL_EFFECT, modern)
-    assert n_pub == 78, n_pub
-    assert n_mod == 272, n_mod
-    assert abs(n_mod / n_pub - 3.5) < 0.05
+    assert n_pub == 135, n_pub
+    assert n_mod == 372, n_mod
+    assert abs(n_mod / n_pub - 2.76) < 0.05
 
     prose = open(os.path.join(ROOT, "docs", "source", "sections",
                               "11_abandoned_physics.md")).read()
-    for s in ("64,000", "10,667", "z=2.638", "z=4.940", "78 subjects to 272", "factor of 3.5"):
+    for s in ("64,000", "10,667", "z=2.638", "z=4.940", "135 subjects to 372", "factor of 2.8"):
         assert s in prose, s
 
 
@@ -1454,7 +1456,7 @@ def test_the_six_figures_the_registry_was_missing_are_now_held():
         "transparent_psi_trials": ("37,836", {"13", "18", "20"}),
         "prefrontal_electrodes": ("655", {"02", "05", "34"}),
         "phi_small_subject": ("0.919", {"02", "07", "30"}),
-        "metabolic_activation_energy": ("1.16 eV", {"08", "31"}),
+        "metabolic_activation_energy": ("1.12 eV", {"08", "31"}),
         "hover_radius_blueshift_ten": ("1.01", {"16", "17"}),
     }
     for key, (value, sections) in expected.items():
@@ -1699,39 +1701,47 @@ def test_section_20s_four_falsifiers_are_sized():
     import math
 
     za, zb = 2.575829, 0.841621   # one-sided alpha 0.005, 80 per cent power
+    zb2 = 1.281552                # TOST at true equality needs z_{1-beta/2}
 
     def n_for(effect):
         return math.ceil(((za + zb) / effect) ** 2)
+
+    def n_equiv(margin):
+        return math.ceil(((za + zb2) / margin) ** 2)
 
     # 1. Presentiment: ES = 0.21, published interval down to 0.13.
     assert n_for(0.21) == 265
     assert n_for(0.13) == 692
     # Showing the bilking arm empty needs a margin, not a point estimate.
-    assert n_for(0.21 / 2) == 1060
-    assert n_for(0.05) == 4672
+    assert n_equiv(0.21 / 2) == 1350
+    assert n_equiv(0.05) == 5952
 
     # 2. PEAR: a shift of one part in 10^4 on a binary rate of 0.5.
     bits = ((za + zb) * 0.5 / 1e-4) ** 2
     assert 2.9e8 < bits < 2.93e8
+    absent = ((za + zb2) * 0.5 / 1e-4) ** 2
+    assert 3.7e8 < absent < 3.73e8
 
     # 3. Global consciousness: Z = 7.31 over 500 pre-registered events.
     per_event = 7.31 / math.sqrt(500)
     assert abs(per_event - 0.327) < 0.001
     assert n_for(per_event) == 110
-    assert n_for(per_event / 2) == 438
+    assert n_equiv(per_event / 2) == 557
 
     # 4. QQ equality: the difference of four proportions, SE near 1/sqrt(n) an order.
     for n, deviation in ((1000, 0.108), (5000, 0.048)):
         se = math.sqrt(4 * 0.25 / n)
         assert abs((za + zb) * se - deviation) < 0.001
-    assert math.ceil(((za + zb) / 0.05) ** 2 * 4 * 0.25) == 4672
+    assert math.ceil(((za + zb) / 0.05) ** 2 * 4 * 0.25) == 4672   # catching it
+    assert math.ceil(((za + zb2) / 0.05) ** 2 * 4 * 0.25) == 5952  # showing it holds
+    assert abs((za + zb2) * math.sqrt(4 * 0.25 / 1000) - 0.122) < 0.001
 
     section = os.path.join(ROOT, "docs", "source", "sections",
                            "20_psychology_anomalies.md")
     with open(section, encoding="utf-8") as handle:
         text = handle.read()
     for phrase in ("the standard arm needs 265 sessions",
-                   "1,060 sessions an arm",
+                   "1,350 sessions an arm",
                    "$2.9\\times10^{8}$ bits",
                    "needs 110 events to",
                    "4,672 an order"):
@@ -1814,12 +1824,20 @@ def test_the_round_61_falsifier_sizings_are_recomputed():
     def per_group(d):
         return math.ceil(2 * ((za + zb) / d) ** 2)
 
-    # Section 1: Khan et al.'s d = 1.9 from N = 8, read both ways.
+    # Section 1: Khan et al. was within-subject, eight rats measured before and
+    # after, so an independent-groups interval sizes the wrong experiment. The
+    # arithmetic that produced the retired 46 and 441 is kept here to show what it
+    # was; the page states neither figure now. Corrected 24 December 2026.
     assert per_group(1.9) == 7
     for n, bottom, needed in ((8, 0.72, 46), (4, 0.23, 441)):
         se = math.sqrt(2 / n + 1.9 ** 2 / (4 * n))
         assert abs((1.9 - 1.96 * se) - bottom) < 0.01, n
         assert per_group(1.9 - 1.96 * se) == needed, n
+    orch = open(os.path.join(ROOT, "docs", "source", "sections",
+                             "01_orch_or.md"), encoding="utf-8").read()
+    assert "within-subject" in orch, "section 1 must state the design"
+    for gone in ("needs 46 per group", "the bottom needs 441"):
+        assert gone not in orch, gone
 
     # Section 1: how far the parameter-free collapse model is excluded.
     assert round(0.54e-10 / 5e-12, 1) == 10.8
@@ -1839,7 +1857,7 @@ def test_the_round_61_falsifier_sizings_are_recomputed():
 
     src = os.path.join(ROOT, "docs", "source", "sections")
     for name, phrase in (
-        ("01_orch_or.md", "needs 46 per group"),
+        ("01_orch_or.md", "the published experiment was within-subject"),
         ("01_orch_or.md", "factor of 10.8 below the Gran Sasso bound and 98"),
         ("08_tegmark_decoherence.md", "10 orders of magnitude at the most favourable"),
         ("02_iit.md", "90.9 %"),

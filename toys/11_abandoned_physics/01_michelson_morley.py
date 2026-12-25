@@ -33,6 +33,7 @@ from _common import np, plt, savefig, quick_flag, C  # noqa: E402
 WACKERMANN_CHANNELS = 6
 MODERN_CHANNELS = 256
 SAMPLE_RATE = 500.0       # Hz, ordinary for a modern cap
+Z_POWER = 0.841621        # z for 80 per cent power, the study's convention
 WINDOW_S = 0.5            # s of latency searched
 ALPHA = 0.05
 SMALL_EFFECT = 0.3        # the kind of effect this literature reports
@@ -55,8 +56,13 @@ def places_to_look(channels, latencies):
 
 
 def n_for_effect(d, tests, alpha=ALPHA):
-    """Subjects needed to hold a one-sample effect d past a corrected threshold."""
-    return math.ceil((z_two_sided(alpha / tests) / d) ** 2)
+    """Subjects needed to find a one-sample effect d at 80 per cent power.
+
+    (z/d)^2 on its own is the size at which the expected statistic lands exactly
+    on the threshold, which is 50 per cent power, not 80. The power term is what
+    the rest of the study carries, so it is carried here too.
+    """
+    return math.ceil(((z_two_sided(alpha / tests) + Z_POWER) / d) ** 2)
 
 
 def apparatus_block():

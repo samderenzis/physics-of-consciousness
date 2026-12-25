@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.2.0, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
+**Working draft v1.4.0, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
 
 ## What this is
 
@@ -131,8 +131,11 @@ Sources are cited as (Author year) and listed in [Sources](study/sources.md#sour
 
 ## Contents
 
+- [Start here](study/start-here.md)
 - [Shared notation and glossary](study/notation.md)
 - [Find your idea](study/find-your-idea.md)
+- [Reading paths](study/reading-paths.md)
+- [Three levels: eight concepts to start from](study/three-levels.md)
 - [Keep in mind](study/keep-in-mind.md)
 - [When physics had to catch up](study/when-physics-had-to-catch-up.md)
 - [How this study was put together](study/methods.md)

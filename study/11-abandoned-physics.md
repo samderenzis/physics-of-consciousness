@@ -61,7 +61,7 @@ protocols in sections 13, 22 and 32.
   design looked at 6 places for a departure, which at $\alpha=0.05$ corrected across them
   needs $z=2.638$. A 256-channel cap sampled at 500 Hz across a 500 ms window offers 64,000
   places, 10,667 times as many, lifting the threshold to $z=4.940$. Holding an effect of
-  $d=0.3$, the size this literature reports, goes from 78 subjects to 272, a factor of 3.5
+  $d=0.3$, the size this literature reports, goes from 135 subjects to 372, a factor of 2.8
   (toy 11.1).
 - **Argument.** **[E]** So the better instrument costs about three times the subjects, unless
   the channel and the latency are fixed in advance. And if they are fixed in advance, the
@@ -157,6 +157,7 @@ from _common import np, plt, savefig, quick_flag, C  # noqa: E402
 WACKERMANN_CHANNELS = 6
 MODERN_CHANNELS = 256
 SAMPLE_RATE = 500.0       # Hz, ordinary for a modern cap
+Z_POWER = 0.841621        # z for 80 per cent power, the study's convention
 WINDOW_S = 0.5            # s of latency searched
 ALPHA = 0.05
 SMALL_EFFECT = 0.3        # the kind of effect this literature reports
@@ -179,8 +180,13 @@ def places_to_look(channels, latencies):
 
 
 def n_for_effect(d, tests, alpha=ALPHA):
-    """Subjects needed to hold a one-sample effect d past a corrected threshold."""
-    return math.ceil((z_two_sided(alpha / tests) / d) ** 2)
+    """Subjects needed to find a one-sample effect d at 80 per cent power.
+
+    (z/d)^2 on its own is the size at which the expected statistic lands exactly
+    on the threshold, which is 50 per cent power, not 80. The power term is what
+    the rest of the study carries, so it is carried here too.
+    """
+    return math.ceil(((z_two_sided(alpha / tests) + Z_POWER) / d) ** 2)
 
 
 def apparatus_block():
@@ -257,14 +263,14 @@ An abandoned apparatus whose sensitivity was never the limit
   two comments with replies. The hardware was ordinary then and is cheap now.
 
   design                                      places    threshold z    subjects for d = 0.3
-  as published: 6 channels, one latency            6        2.638        78
-  same rig, every latency sample                1500        4.149       192
-  a 256-channel cap, one latency                 256        3.725       155
-  a 256-channel cap, every latency sample      64000        4.940       272
+  as published: 6 channels, one latency            6        2.638       135
+  same rig, every latency sample                1500        4.149       277
+  a 256-channel cap, one latency                 256        3.725       232
+  a 256-channel cap, every latency sample      64000        4.940       372
 
   Going from the published rig to a modern cap multiplies the places a departure
   could be found by 10,667, lifts the threshold it must clear from 2.638 to 4.940,
-  and raises the subjects needed to hold a 0.3 effect from 78 to 272, a factor of 3.5.
+  and raises the subjects needed to hold a 0.3 effect from 135 to 372, a factor of 2.8.
   So the better instrument costs about three times the subjects, unless the
   channel and latency are fixed in advance. And if they are fixed in advance,
   the extra channels were not what the experiment needed.

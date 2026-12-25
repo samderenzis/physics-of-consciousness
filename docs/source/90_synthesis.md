@@ -340,7 +340,7 @@ A theory of consciousness that names a physical quantity inherits that quantity'
 
 | Quantity | Against | Behaviour | Source | Grade | What it decides |
 |---|---|---|---|---|---|
-| Cerebral oxygen consumption | temperature | Arrhenius, $Q_{10}=2.23$ from 37 to 27 °C, 4.53 from 27 to 14 °C, 2.19 below silence | Michenfelder & Milde 1991, 1992 | Peer-reviewed | Sections 8 and 31: the temperature dependence of consciousness is the temperature dependence of enzyme chemistry, at 0.56 to 1.16 eV |
+| Cerebral oxygen consumption | temperature | Arrhenius, $Q_{10}=2.23$ from 37 to 27 °C, 4.53 from 27 to 14 °C, 2.19 below silence | Michenfelder & Milde 1991, 1992 | Peer-reviewed | Sections 8 and 31: the temperature dependence of consciousness is the temperature dependence of enzyme chemistry, at 0.54 to 1.12 eV |
 | Cortical electrical events | temperature | thresholds at 29.6, 24.4, 21.4, 17.8 and 17.3 °C, each $\pm$ 3 to 4 °C over 109 patients | Stecker et al. 2001 | Peer-reviewed | Section 31: that the loss is a sharp function of one measured quantity, not a gradual dimming |
 | Anaesthetic potency | solubility in a hydrophobic phase | log-log slope $-1.04\pm0.07$ in lecithin, $-0.87\pm0.05$ in olive oil, $-0.82\pm0.05$ in benzene | Taheri et al. 1991 | Peer-reviewed | Section 31: the one exact power law in the study that survives its own error bars, and only in one solvent |
 | Neuronal spiking | applied electric field | no change below about 1 mV/mm in the tissue; about 75 % of scalp-applied current lost in soft tissue and skull | Vöröslakos et al. 2018 | Peer-reviewed | Sections 4, 13, 20 and 31: the field strength an electromagnetic account has to reach |

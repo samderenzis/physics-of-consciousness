@@ -1,9 +1,12 @@
 """Level 2 - the field of a neural assembly: superposed dipoles, aligned versus disordered.
 Status: [Established] (labels as in the README's label table).
 
-Each active patch of cortex is modelled as a current dipole p_i. The field at
-r is E(r) = sum_i (1 / 4 pi eps0) [3 (p_i . u) u - p_i] / |r - r_i|^3, with u the
-unit vector from the dipole to r. The toy maps |E| in a plane for an aligned
+Each active patch of cortex is modelled as a current dipole p_i, in A m. A
+current dipole in a conducting medium is not an electric dipole in vacuum: the
+field is E(r) = sum_i [3 (p_i . u) u - p_i] / (4 pi sigma |r - r_i|^3), with
+sigma the tissue conductivity and u the unit vector from the dipole to r.
+Putting a current dipole into the 1 / 4 pi eps0 form does not even give V/m,
+which is the error this toy carried until v1.3.0. The toy maps |E| in a plane for an aligned
 assembly and a disordered one and plots the 1/r^3 fall-off far away: aligned
 dipoles reach much further, disordered ones cancel.
 """
@@ -11,7 +14,9 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import EPS0, np, plt, rng, savefig, quick_flag  # noqa: E402
+from _common import np, plt, rng, savefig, quick_flag  # noqa: E402
+
+SIGMA = 0.3              # S/m, grey-matter conductivity at low frequency
 
 
 def field(points, pos, mom):
@@ -21,14 +26,14 @@ def field(points, pos, mom):
         dist = np.linalg.norm(d, axis=-1, keepdims=True)
         u = d / dist
         E += (3 * (u @ p)[..., None] * u - p) / dist**3
-    return E / (4 * np.pi * EPS0)
+    return E / (4 * np.pi * SIGMA)
 
 
 def main(quick=False):
     gen = rng(10)
     n = 40
     pos = np.c_[gen.normal(0, 2e-3, n), gen.normal(0, 2e-3, n), np.zeros(n)]
-    aligned = np.tile([0, 1e-12, 0], (n, 1))                      # arbitrary dipole strength
+    aligned = np.tile([0, 1e-12, 0], (n, 1))     # A m, one pyramidal neuron's order
     ang = gen.uniform(0, 2 * np.pi, n)
     disordered = 1e-12 * np.c_[np.cos(ang), np.sin(ang), np.zeros(n)]
     g = 80 if quick else 160

@@ -61,7 +61,7 @@ protocols in sections 13, 22 and 32.
   design looked at 6 places for a departure, which at $\alpha=0.05$ corrected across them
   needs $z=2.638$. A 256-channel cap sampled at 500 Hz across a 500 ms window offers 64,000
   places, 10,667 times as many, lifting the threshold to $z=4.940$. Holding an effect of
-  $d=0.3$, the size this literature reports, goes from 78 subjects to 272, a factor of 3.5
+  $d=0.3$, the size this literature reports, goes from 135 subjects to 372, a factor of 2.8
   (toy 11.1).
 - **Argument.** **[E]** So the better instrument costs about three times the subjects, unless
   the channel and the latency are fixed in advance. And if they are fixed in advance, the

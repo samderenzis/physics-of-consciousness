@@ -73,12 +73,19 @@ def occupation_exponent(T=T_BODY, freq_hz=1e9, h=1e-4):
 
 
 def arrhenius(q10, t_low_c, t_high_c):
-    """Activation energy (eV) and log-log slope for a measured Q10.
+    """Activation energy (eV) and log-log slope for a Q10 measured over an interval.
 
-    Q10 = exp((Ea / k)(1 / T - 1 / (T + 10))) at the interval's midpoint.
+    A Q10 reported from T_low to T_high says the rate ratio across that interval is
+    Q10 ** ((T_high - T_low) / 10), and for an Arrhenius rate that gives
+    Ea / k = ln(Q10) T_low T_high / 10 exactly, from the measured endpoints.
+    Until v1.3.0 this used T_mid (T_mid + 10) instead, a forward 10 K step starting
+    at the interval's midpoint, which overstates Ea by about 3.3 per cent. The slope
+    is still reported at the midpoint, where it represents the measured range.
     """
-    t_mid = 0.5 * (t_low_c + t_high_c) + 273.15
-    ea_over_k = np.log(q10) * t_mid * (t_mid + 10.0) / 10.0
+    t_low = min(t_low_c, t_high_c) + 273.15
+    t_high = max(t_low_c, t_high_c) + 273.15
+    t_mid = 0.5 * (t_low + t_high)
+    ea_over_k = np.log(q10) * t_low * t_high / 10.0
     return ea_over_k * KB_EV, ea_over_k / t_mid, t_mid
 
 

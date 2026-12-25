@@ -55,10 +55,18 @@ WINDOW = 400
 
 
 def occurrences(text, needle):
-    """Every index at which `needle` appears."""
+    """Every index at which `needle` appears as a figure in its own right.
+
+    A match whose first character is a digit must not be preceded by a digit, a
+    comma or a decimal point, or "591 an arm" matches inside "2,591 an arm" and a
+    retired figure is reported wherever a larger number happens to end in it. That
+    is how this gate first failed on 25 December 2026.
+    """
     out, i = [], text.find(needle)
     while i != -1:
-        out.append(i)
+        before = text[i - 1] if i else ""
+        if not (needle[:1].isdigit() and (before.isdigit() or before in ",.")):
+            out.append(i)
         i = text.find(needle, i + 1)
     return out
 

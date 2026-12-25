@@ -202,7 +202,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, quick_flag, savefig, toy_title  # noqa: E402
 
 HBARC = 1.97327e-7       # eV m
-M_PL = 1.22e28           # eV, the Planck mass we measure
+M_PL = 2.4e27            # eV, the reduced Planck mass, section 23's convention
 TORSION = 38.6e-6        # m, shortest distance the inverse-square law is tested to
 SOLAR = 1.0e9            # m, a generous bound from solar-system dynamics
 DIMENSIONS = (1, 2, 3, 4, 6)
@@ -291,18 +291,18 @@ A strong coupling, diluted into n hidden dimensions of size R, looks as
 weak here as gravity does. What size would R have to be?
 
   true scale 1 TeV
-    n = 1: R = 2.94e+13 m   excluded by the solar system
-    n = 2: R = 0.00241 m   excluded: 62 times the torsion-balance reach
-    n = 3: R = 1.05e-08 m   3.69e+03 times smaller than any test reaches
-    n = 4: R = 2.18e-11 m   1.77e+06 times smaller than any test reaches
-    n = 6: R = 4.54e-14 m   8.5e+08 times smaller than any test reaches
+    n = 1: R = 1.14e+12 m   excluded by the solar system
+    n = 2: R = 0.000474 m   excluded: 12 times the torsion-balance reach
+    n = 3: R = 3.54e-09 m   1.09e+04 times smaller than any test reaches
+    n = 4: R = 9.67e-12 m   3.99e+06 times smaller than any test reaches
+    n = 6: R = 2.64e-14 m   1.46e+09 times smaller than any test reaches
 
   true scale 10 TeV
-    n = 1: R = 2.94e+10 m   excluded by the solar system
-    n = 2: R = 2.41e-05 m   1.6 times smaller than any test reaches
-    n = 3: R = 2.25e-10 m   1.71e+05 times smaller than any test reaches
-    n = 4: R = 6.89e-13 m   5.6e+07 times smaller than any test reaches
-    n = 6: R = 2.11e-15 m   1.83e+10 times smaller than any test reaches
+    n = 1: R = 1.14e+09 m   excluded by the solar system
+    n = 2: R = 4.74e-06 m   8.15 times smaller than any test reaches
+    n = 3: R = 7.62e-11 m   5.07e+05 times smaller than any test reaches
+    n = 4: R = 3.06e-13 m   1.26e+08 times smaller than any test reaches
+    n = 6: R = 1.23e-15 m   3.15e+10 times smaller than any test reaches
 
 So the picture is measurable for n = 2 and unmeasurable from n = 3 up,
 which is the shape of every dilution story: it predicts something only
@@ -312,13 +312,13 @@ Read as an analogy, the arithmetic says what such an account owes.
 Two numbers fix everything: a true scale and a volume. Fix the apparent
 strength alone and n is free, so any weakness can be fitted.
 
-  n = 2 at 1 TeV needs R = 2.41 mm, which is 62 times
+  n = 2 at 1 TeV needs R = 0.47 mm, which is 12 times
   the 38.6 micrometre reach of the torsion balance, so it is
   already excluded. That is what a prediction looks like.
   A consciousness diluted by an unspecified volume names no distance, so
   no experiment can fail it. The analogy is a demand, not a defence.
 
-That excluded case overshoots the shortest tested distance by 62
+That excluded case overshoots the shortest tested distance by 12
 times, which is what it means for a dilution story to say something.
 
 ```

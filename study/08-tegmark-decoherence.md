@@ -23,7 +23,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Brains are classical at the level of neurons, so if consciousness depends on quantum states they must be specially protected; weakly coupled nuclear spins are the best candidates (section 12). Toy 8.2 shows the general mechanism: a qubit coupled to more environment spins loses coherence faster, with a Gaussian decay whose rate grows with the summed coupling.
 - **[C]** No decoherence channel in warm tissue answers to temperature steeply enough to be what cooling switches off. Tegmark's own channel gives $d\ln\tau/d\ln T=+3/2$, and a channel limited by the thermal occupation of any mode below about 6 THz gives $-1$, so the two commonest kinds pull opposite ways and both by an exponent of order one. Cooling from 37 to 17.8 °C, the measured temperature of electrocerebral silence, changes either coherence time by a factor of 1.1 while cerebral oxygen consumption falls 9.0-fold (toy 8.1, **Derived here**; the temperatures and the $Q_{10}$ values are section 31's measurements).
-- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.56$, 0.66 and 1.16 eV and slopes of 23.0, 25.3 and 45.9, that is 15 to 31 times the steepest decoherence slope above (toy 8.1, **Derived here**). Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
+- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints; until v1.3.0 this page took a forward 10 K step from the interval's midpoint instead, which overstated every $E_a$ here by about 3.3 per cent. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
 - **[S]** A conscious system needs to be integrated but also partly independent of its surroundings; stronger coupling to the outside first lowers independence (toy 8.4: autonomy 1.00 to 0.79).
 - **[S]** Which subsystem counts as "the observer" depends on how one factorises the total Hilbert space. Natural splits minimise the interaction between parts (toy 8.5: the natural split has a cross-coupling of 0.05 against a random median of 0.78).
 
@@ -153,12 +153,19 @@ def occupation_exponent(T=T_BODY, freq_hz=1e9, h=1e-4):
 
 
 def arrhenius(q10, t_low_c, t_high_c):
-    """Activation energy (eV) and log-log slope for a measured Q10.
+    """Activation energy (eV) and log-log slope for a Q10 measured over an interval.
 
-    Q10 = exp((Ea / k)(1 / T - 1 / (T + 10))) at the interval's midpoint.
+    A Q10 reported from T_low to T_high says the rate ratio across that interval is
+    Q10 ** ((T_high - T_low) / 10), and for an Arrhenius rate that gives
+    Ea / k = ln(Q10) T_low T_high / 10 exactly, from the measured endpoints.
+    Until v1.3.0 this used T_mid (T_mid + 10) instead, a forward 10 K step starting
+    at the interval's midpoint, which overstates Ea by about 3.3 per cent. The slope
+    is still reported at the midpoint, where it represents the measured range.
     """
-    t_mid = 0.5 * (t_low_c + t_high_c) + 273.15
-    ea_over_k = np.log(q10) * t_mid * (t_mid + 10.0) / 10.0
+    t_low = min(t_low_c, t_high_c) + 273.15
+    t_high = max(t_low_c, t_high_c) + 273.15
+    t_mid = 0.5 * (t_low + t_high)
+    ea_over_k = np.log(q10) * t_low * t_high / 10.0
     return ea_over_k * KB_EV, ea_over_k / t_mid, t_mid
 
 
@@ -250,10 +257,10 @@ how steeply a coherence time answers to temperature
               an occupation-limited tau rises by 7 %
 
 how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
-  Q10 = 2.23 (37 to 27 C, awake range): Ea = 0.66 eV, d ln rate / d ln T = 25.3 at 32.0 C
-  Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.16 eV, d ln rate / d ln T = 45.9 at 20.5 C
-  Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.56 eV, d ln rate / d ln T = 23.0 at 10.0 C
-  so function's slope is 15 to 31 times the steepest decoherence slope
+  Q10 = 2.23 (37 to 27 C, awake range): Ea = 0.64 eV, d ln rate / d ln T = 24.5 at 32.0 C
+  Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.12 eV, d ln rate / d ln T = 44.3 at 20.5 C
+  Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.54 eV, d ln rate / d ln T = 22.2 at 10.0 C
+  so function's slope is 15 to 30 times the steepest decoherence slope
   37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
   against a factor of 1.10 in either coherence time
   kT itself is 0.027 eV, so every decoherence slope here

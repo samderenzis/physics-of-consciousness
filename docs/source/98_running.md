@@ -119,6 +119,53 @@ one of them passed every gate, because a gate holds a figure to the toy that com
 cannot tell whether the physics in the toy is right. A reader who quoted any figure from 1.0.0
 should check that list.
 
+Version 1.3.0 corrects sixteen more faults, found in two rounds on 24 and 25 December 2026. The
+first put the twenty-one sections no earlier round had examined to an outside AI review and
+checked every displayed equation against the figure quoted beside it; the second audited those
+nine corrections themselves, which is how seven more were found, three of them introduced or left
+behind by the first nine. The pattern in this round is narrower
+than the last and worth stating plainly: six of the nine are cases where the equation printed on
+the page and the program behind it answer different questions, and four of those six are
+statistical, a formula sized for detecting an effect used to show one absent, or a two-sample
+formula used on a one-sample design. No gate here can see any of them, because in every case the
+figure and the program agreed; what disagreed was the equation beside the figure.
+
+Version 1.4.0 corrects nothing. It adds four ways in: a Start Here page, three reading paths by
+background rather than by topic, twelve terms in the glossary beside the symbols, and an
+eight-concept pilot that names where each section's three levels already are. All of it is
+navigation over text that was already here. Not a line of the 39 sections was rewritten for it.
+
+One design point is worth stating, because it is what makes an accessible layer safe to add to a
+study whose labels matter more than its prose. The educational pages state no claim of their own.
+Where a claim is needed they carry a marker, and the build replaces it with that section's own
+status line and its own falsifiers. So a reader who stops at the plain-language end meets exactly
+the label and the falsifier that a reader who works through the formula meets, and since nothing
+is copied there is no second version to drift. Two things hold the arrangement, and it is worth
+saying which does what. A nineteenth gate, `tools/check_education.py`, checks that every concept
+carries a marker naming a real section, that every link resolves to a heading that exists, that no
+educational page attaches a status or a measured figure by hand, that the glossary entries are
+classified and unique, and that the whole addition stays inside a 3,000-word budget. What it does
+not do is generate the panel or compare it with its section: that is `build_readme.py`'s work, and
+`tests/test_education.py` covers the seam, checking for every concept that the panel holds its
+section's own status and falsifiers word for word, and that a panel follows its section when the
+section changes. Twenty-two tests in all, most of them breaking the pages one fault at a time and
+requiring the gate to notice, two of them changing a section's status and then its falsifier and
+requiring the panel to follow, because the five machinery faults above were every one of them found
+in a gate that had been passing while wrong.
+
+What that gate cannot do is judge whether a plain sentence is accurate or a definition correct.
+That needs a reader, and none of this has had one.
+
+Two statements on the Start Here page were corrected before release, both caught by an outside
+review and neither catchable by any gate here. The page said a claim's label travels with it into
+the plain-language parts, which contradicts the rule stated at the top of this study: the plain
+summaries and the criticism lists carry no tags. And it said every figure is printed by a program
+you can run, five lines before telling the reader that a row marked "derived here" does its
+arithmetic in prose instead. Neither is a figure or a status tag, so the new gate could not have
+seen either, and the gate's own description of itself was meanwhile stronger than the gate. All of
+it is fixed. A page written to tell a reader where this study is weakest had contained two claims
+of exactly the kind it warns about, which is the most useful thing about this release to know.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.
@@ -139,6 +186,7 @@ scratch and put the same questions to two AI reviews, and corrected in version 1
 round of that audit went after the equations written for this study rather than its arithmetic,
 which is why the entries below it are mostly about what a model demonstrates rather than about a
 number: four of them are cases where the prose claimed something the equation does not produce.
+The third and fourth rounds, corrected in version 1.3.0, are the last sixteen rows.
 
 | Where | It said | It says now | Conclusion |
 |---|---|---|---|
@@ -167,6 +215,23 @@ number: four of them are cases where the prose claimed something the equation do
 | The samplers page, the alpha band | "the alpha rhythm's 4 Hz" | 4 Hz is the width of the band, not the frequency, and the figure is conditional on it: at 100 Hz the gap is still $1.0\times10^{6}$ | Survives for any band a brain rhythm could supply |
 | 38, fresh water | Fresh water should work a tenth as well as brine | 96 times less for a droplet film and 26 times less for an unbroken 1 cm sheet. A tenth is the ratio of skin depths, not of attenuations | Survives as a graded prediction, which is what a blind comparison would show |
 | 2, the cost of an exact $\Phi$ | An hour of the machine that built this README reaches about fifteen nodes and a year about twenty-two, from a wall-clock timing the toy measured and printed | Fifteen and twenty-one, computed at a stated reference rate of $10^{-7}$ s per evaluation. The toy still measures its own rate and checks it against the reference, and prints no wall-clock number | Survives, one node lower. See below: this is the fault that kept the build from reproducing itself |
+| 37, the channel nudge | $\delta = 0.01$ gives 8.56 µW | The equation with $\delta = 0.01$ gives 17.1 µW. 8.56 µW is $\delta = 0.005$, the one per cent read as a relative shift, which is what the toy computes | Survives: the objection fails by five orders on either reading |
+| 9, the agent kernel | $E = P\,D\,A$ is the experience-to-experience kernel | $E = D\,A\,P$. $PDA$ composes to a world-to-world kernel and gives $\pi=(0.519,0.481)$ with $h=0.967$, not the (0.563, 0.437) and 0.956 the page quotes | Survives: the toy always computed $DAP$, and only the printed equation was wrong |
+| 20, the absence tests | A margin of half the claimed effect takes 1,060 sessions an arm, and a margin of 0.05 takes 4,672 | 1,350 and 5,952. An equivalence test at true equality needs both of its one-sided tests to pass, which costs 27 per cent more than detection at the same margin | Survives, and strengthens: the bilking arm is dearer still |
+| 30, the cross-species margins | Agreement within five points costs 2,033 trials an arm, within ten 508, within fifteen 226, and the deciding version 6,099 | 2,590, 648, 288 and 7,771, by the same equivalence correction | Survives, and strengthens: the asymmetry in cost is larger than the page claimed |
+| 39, the target-fact study | 113 experiencers at a one-in-ten reporting rate, which is 1.8 years across 25 hospitals | 29, which is half a year. The 0.1 per cent floor is a known rate and not a sampled arm, so the test is one-sample; and at that floor the normal approximation fails badly, so the count is now exact | Survives, and strengthens: the study is four times cheaper than claimed |
+| 4, the field of an assembly | The field is $(1/4\pi\varepsilon_0)\sum_k[3(\mathbf p_k\cdot\hat{\mathbf u}_k)\hat{\mathbf u}_k-\mathbf p_k]/r_k^3$ for sources the toy calls current dipoles | A current dipole in conducting tissue is $(1/4\pi\sigma)\sum_k[\ldots]$. The vacuum form fed A m does not even give V/m | Survives: the toy maps relative geometry and phase, which the constant does not touch |
+| 1, the Khan replication | A replication needs 46 per group, or 441 on the other reading of the eight rats | Neither. The experiment was within-subject, eight rats measured before and after, so an independent-groups interval sizes the wrong design, and a paired size cannot be recovered from a reported $d$ alone | Does not survive: the published result fixes no replication size, and the page now says so |
+| 36, the dilution radius | Two hidden dimensions at 1 TeV need $R = 2.41$ mm | 0.47 mm. Section 23 defines $M_{\rm Pl}$ as the reduced Planck mass and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens: the measurable dilution picture is excluded by more, not less |
+| 11, the denser cap | Holding an effect of $d=0.3$ goes from 78 subjects to 272 | 135 to 372. $(z/d)^2$ is the size at which the expected statistic lands on the threshold, which is 50 per cent power, and the rest of the study uses 80 | Survives: the factor is 2.8 rather than 3.5 |
+
+| 91, two claims rows | Section 1 needs 46 per group or 441; section 20's bilking arm takes 1,060 sessions | The sections had already been corrected and these rows had not followed them | Survives: the rows now say what their sections say |
+| 30, rounding | 2,591 an arm printed as 2,590, and three arms as 7,771 | A sample size rounds up, and every arm has to reach the minimum, so three arms is three times the rounded arm and not the rounded total | Survives: the figures move by one and two |
+| 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the *thermal* floor. This page's own next bullet says the floor a neuron clears is higher, so the field is below the floor by about forty times on the kinder reading of the channel-noise figure | Does not survive as stated: the position is weaker than the page claimed, not merely uncomfortable |
+| 94, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
+| 95, open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
+| 8, the Arrhenius conversion | Ea = 0.56, 0.66 and 1.16 eV, slopes 23.0, 25.3 and 45.9 | 0.54, 0.64 and 1.12 eV, slopes 22.2, 24.5 and 44.3. A Q10 measured over an interval fixes Ea from its endpoints; a forward 10 K step from the midpoint overstates it by 3.3 per cent | Survives, and barely moves: metabolism still answers to temperature 15 to 30 times more steeply than any decoherence channel |
+
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -191,6 +256,29 @@ for, but left a correction stated in place no way to quote the figure it replace
 one inside a sentence that names the date the figure was retired, and nowhere else. All of it is
 the same lesson as the table: a check is only evidence about what it actually checks, and a check
 nobody has watched run is not evidence at all.
+
+A second hole in the checking sits beside the first and was found the same way. `check_claim_figures.py`
+holds a claims row's figures to the toy that row cites, so a row citing no toy, one marked "derived
+here", is checked by nothing at all. That is how two rows went on stating figures their own sections
+had already retired. Between them, the untoyed claims rows and the unchecked prose equations are
+where every fault in these last two rounds lived.
+
+A fourth fault of the same kind is fixed in 1.3.0, and it is the worst of them, because it meant
+no gate here had run on anybody's machine but the author's since the scipy imports went in.
+`requirements.txt` declared numpy and matplotlib but not scipy, which three toys import at the
+top of the file, so a clean checkout installed from that file could not import them and the
+continuous-integration run failed at the tests before reaching a single gate. It passed locally
+the whole time, because the machine the study was written on already had scipy. A dependency
+file that does not list a dependency is the same failure as a gate that cannot run, one step
+further out: the checks were real, and nothing was running them. Anyone rebuilding from a
+version before 1.3.0 should install scipy by hand.
+
+And a fifth, found by the correction that tripped it: `check_shared.py` matched a retired figure
+anywhere in a page's text, so when section 30's figure was rounded up from 2,590 to 2,591 the
+gate read the retired "591 an arm" inside "2,591 an arm" and reported a page as stating a figure
+it had just corrected. It now requires a figure's first digit not to be preceded by a digit, a
+comma or a point. A gate that cannot tell a number from the end of a larger number was, for as
+long as it stood, reporting on something other than what it claimed to check.
 
 Two things in that table are worth a reader's attention more than the arithmetic. The xenon
 entry is the only one that costs the study a conclusion rather than a number, and it is the

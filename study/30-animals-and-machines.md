@@ -49,8 +49,8 @@ second, a brain reaches the layer through its arrangement, so linking should tra
 arrangement measure the account names.
 
 - **[P]** **The design is three arms at the largest architectural distance available.** A human receiver paired with, in turn, a dog, a parrot and an octopus spans a cortex, a pallium at twice the packing density, and a nervous system with two thirds of its neurons outside the central brain. Four-choice forced choice, with the animal's state manipulated and the human reporting, at the effect size this study uses throughout.
-- **[E]** **The cost of finding an effect in one arm is 465 trials, which is the figure sections 13 and 32 already use.** The cost of the test that actually decides between the readings is different, and it is the number this literature never states. Equality across arms cannot be shown by failing to find a difference; it needs an equivalence test with a declared margin. Showing two arms agree within five percentage points takes 2,033 trials an arm, 4.4 times the cost of finding an effect at all; within ten points, 508; within fifteen, 226 (toy 30.1, **Derived here**). Halving the margin quadruples the trials.
-- **[P]** **That asymmetry is the practical result.** A cross-species null reported as "no difference between species" means nothing without the margin, and with 465 trials an arm the margin it could actually support is 10.5 points, which is one and a half times the whole claimed effect of seven. So the cheap version of this experiment cannot decide anything, and the version that can decide costs 6,099 trials across three arms. **[S]** The second reading has a further problem the first does not: the counting block above shows that no arrangement measure already on the shelf orders the species consistently, so an account of that kind has to name its own measure before this experiment can test it, and naming it is the part nobody has done.
+- **[E]** **The cost of finding an effect in one arm is 465 trials, which is the figure sections 13 and 32 already use.** The cost of the test that actually decides between the readings is different, and it is the number this literature never states. Equality across arms cannot be shown by failing to find a difference; it needs an equivalence test with a declared margin. Showing two arms agree within five percentage points takes 2,591 trials an arm, 5.6 times the cost of finding an effect at all; within ten points, 648; within fifteen, 288 (toy 30.1, **Derived here**). Halving the margin quadruples the trials.
+- **[P]** **That asymmetry is the practical result.** A cross-species null reported as "no difference between species" means nothing without the margin, and with 465 trials an arm the margin it could actually support is 11.8 points, which is 1.7 times the whole claimed effect of seven. So the cheap version of this experiment cannot decide anything, and the version that can decide costs 7,773 trials across three arms. **[S]** The second reading has a further problem the first does not: the counting block above shows that no arrangement measure already on the shelf orders the species consistently, so an account of that kind has to name its own measure before this experiment can test it, and naming it is the part nobody has done.
 
 ### The leftovers: what is actually unexplained in animals
 
@@ -244,6 +244,9 @@ def cross_species_block(hit=0.32, chance=0.25):
     test with a stated margin, and that is the number the literature never gives.
     """
     z_a, z_b = 2.575829, 0.841621
+    # An equivalence test at true equality needs z_{1-beta/2}, not z_{1-beta}:
+    # both one-sided tests must pass. This is the convention toy 25.5 states.
+    z_b2 = 1.281552
     print("\nWhat a cross-species test would cost, and what each reading predicts")
     exact = ((z_a * np.sqrt(chance * (1 - chance))
               + z_b * np.sqrt(hit * (1 - hit))) / (hit - chance)) ** 2
@@ -252,11 +255,18 @@ def cross_species_block(hit=0.32, chance=0.25):
     print(f"detecting an effect in one arm at all: {one_arm:.0f} trials, which is section 32's figure")
     print(f"{'margin of equality':22s} {'trials an arm':>14s} {'three arms':>12s}")
     for margin in (0.05, 0.10, 0.15):
-        n = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / margin ** 2
+        # rounded up like one_arm above: every arm must reach the minimum, so the
+        # three-arm total is three times the rounded arm and not the rounded total
+        n = float(np.ceil(2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / margin ** 2))
         print(f"{'within ' + format(margin * 100, '.0f') + ' points':22s} {n:14.0f} {3 * n:12.0f}")
-    tight = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / 0.05 ** 2
-    loose = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / 0.10 ** 2
+    supportable = (z_a + z_b2) * np.sqrt(2.0 * hit * (1 - hit) / one_arm)
+    print(f"the margin {one_arm:.0f} trials an arm can support: "
+          f"{100 * supportable:.1f} points, {supportable / (hit - chance):.1f} times"
+          f" the claimed effect of {100 * (hit - chance):.0f}")
+    tight = 2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / 0.05 ** 2
+    loose = 2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / 0.10 ** 2
     assert tight / loose == 4.0, "halving the margin quadruples the trials"
+    tight = float(np.ceil(tight))
     assert one_arm == 465.0, "the one-arm figure must match sections 13 and 32 exactly"
     print("\nThe two readings of a shared layer predict opposite things here. If mind is the basic")
     print("layer, any conscious creature reaches it and the hit rate should not depend on how the")
@@ -389,9 +399,10 @@ problem of toy 5.5 again: the data do not pick the variable, the theory has to.
 What a cross-species test would cost, and what each reading predicts
 detecting an effect in one arm at all: 465 trials, which is section 32's figure
 margin of equality      trials an arm   three arms
-within 5 points                  2033         6099
-within 10 points                  508         1525
-within 15 points                  226          678
+within 5 points                  2591         7773
+within 10 points                  648         1944
+within 15 points                  288          864
+the margin 465 trials an arm can support: 11.8 points, 1.7 times the claimed effect of 7
 
 The two readings of a shared layer predict opposite things here. If mind is the basic
 layer, any conscious creature reaches it and the hit rate should not depend on how the
@@ -402,8 +413,8 @@ above shows that no measure already on the shelf will do, because none of them e
 orders the species consistently. So the account has to name its own measure first, and
 then this experiment tests it.
 The asymmetry in cost is the part worth stating: finding an effect in one arm takes 465
-trials, while showing two arms agree within five points takes 2033 an arm, which is
-4.4 times as many. A null across arms proves nothing without that margin, and
+trials, while showing two arms agree within five points takes 2591 an arm, which is
+5.6 times as many. A null across arms proves nothing without that margin, and
 no study in this literature states one.
 per-theory scores (0 to 1), never pooled:
   adult human                       : recurrent processing 1.00, global workspace 1.00, higher-order 1.00, attention schema 1.00, predictive processing 1.00, agency and embodiment 1.00, affect 1.00, integrated information 1.00

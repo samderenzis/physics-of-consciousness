@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.2.0, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.4.0, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 **Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-one sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, and one on where consciousness came from. Part II tests nine anomalous claims against physics, and Part III builds nine constructions of its own: the eighth asks whether consciousness is faint here or strong where it resides, and the ninth asks why anyone should take it as fundamental at all and what kind of thing it would be. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 195 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
@@ -36,8 +36,11 @@ Sources are cited as (Author year) and listed in [Sources](#sources). Earlier dr
 
 ## Contents
 
+- [Start here](#start-here)
 - [Shared notation and glossary](#shared-notation-and-glossary)
 - [Find your idea](#find-your-idea)
+- [Reading paths](#reading-paths)
+- [Three levels: eight concepts to start from](#three-levels-eight-concepts-to-start-from)
 - [Keep in mind](#keep-in-mind)
 - [When physics had to catch up](#when-physics-had-to-catch-up)
 - [How this study was put together](#how-this-study-was-put-together)
@@ -94,6 +97,89 @@ Sources are cited as (Author year) and listed in [Sources](#sources). Earlier dr
 - [Sampler equations](#sampler-equations)
 - [Running the toys, repository layout and citation](#running-the-toys-repository-layout-and-citation)
 - [Sources](#sources)
+
+## Start here
+
+This page is for a reader opening the study for the first time. It says what the study is
+trying to do, how to read one of its sections, and how to check anything in it for yourself.
+It introduces no findings of its own.
+
+### What this study does not do
+
+It does not define consciousness. Different scientific and philosophical approaches use the
+word in different ways, and picking one would settle by assumption what the study is trying
+to examine. Instead it asks what established physics can and cannot say, what the competing
+theories propose, and where the questions remain open. The competing definitions are compared
+in [Synthesis: where the theories meet, where they clash, and what a unified account must
+explain](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain).
+
+It is also not peer reviewed, and it was written with AI assistance. Four rounds of audit have
+found faults in it, and the record of every correction is in [Running the toys, repository
+layout and citation](#running-the-toys-repository-layout-and-citation). Read the labels, not
+the confidence of the prose.
+
+### The labels are the load-bearing part
+
+Every claim carries one of four labels: **[E]** Established, **[C]** Contested, **[S]**
+Speculative, **[P]** Proposed here. They are defined at the top of the study, and they mean
+exactly what they say: a Proposed here claim is something this study made up, and no amount of
+surrounding mathematics changes that. A section can hold claims of all four kinds at once.
+
+The labels belong to the claims in the labelled lists: a section's properties, its predictions
+and its evidence, plus its status line and each of its toys. The plain summaries and the
+criticism lists are prose and carry no tags, which is why they should be read against the
+section's status and its falsifiers rather than as separately graded claims of their own. On
+[Three levels: eight concepts to start from](#three-levels-eight-concepts-to-start-from) the
+status and the falsifiers are reproduced beside each concept for exactly that reason.
+
+### How to read a section
+
+Each of the 39 sections has the same shape, and you can enter at whichever part suits you.
+
+- **Plain summary** — the idea in ordinary language, no mathematics.
+- **Core formula** — the mathematics, with every symbol defined.
+- **Extrapolated properties** — what would follow if the idea held, each line labelled.
+- **Predictions and falsifiers** — what the idea forbids, and what result would sink it.
+- **Evidence for** — what has actually been measured, with the study design and the numbers.
+- **Criticism** — the strongest objections, in prose and untagged.
+- **Constraint ledger** — which fixed piece of physics the section bends, if any, and the cost.
+- **In light of the others** — how it stands against the rest of the study.
+- **Toys** — five runnable Python programs that produce the section's figures.
+
+### How to check a number
+
+Most figures in the study are printed by a program you can run. The claims register, [The claims
+this study rests on](#the-claims-this-study-rests-on), lists the claims the study leans on, with
+the toy behind each one where there is one. Pick a row, open the toy it cites, run it, and compare. [Running the
+toys, repository layout and citation](#running-the-toys-repository-layout-and-citation) says how.
+
+If a row cites no toy and says "derived here", the arithmetic is in the prose rather than in a
+program. Those rows are the ones that have historically been wrong most often, and they are
+worth more of your scepticism, not less.
+
+### How to read a falsifier
+
+A falsifier is the result that would sink the claim. It is the most useful line in any section,
+because a claim with no falsifier is not yet science, and this study says so about its own
+constructions where that is true. A falsifier that no experiment could reach is weaker than one
+that a funded study could settle next year, and the sections say which kind they have.
+
+Limitations work the same way. [Limitations](#limitations) collects what the study cannot do at
+all, and each toy carries its own note about what its model leaves out.
+
+### Where the open questions are
+
+[Open checks before publishing](#open-checks-before-publishing) lists what has not been settled
+inside the study. [Frontier watch: recent work, and where it could
+lead](#frontier-watch-recent-work-and-where-it-could-lead) lists what is moving outside it.
+
+### Where to go next
+
+If you arrived with an idea of your own, [Find your idea](#find-your-idea) maps ordinary ways of
+putting it to the section that deals with it. If you would rather follow a route, [Reading
+paths](#reading-paths) offers three, by background rather than by topic. If you want the
+vocabulary first, [Shared notation and glossary](#shared-notation-and-glossary) defines the
+symbols and the terms.
 
 ## Shared notation and glossary
 
@@ -161,6 +247,29 @@ The symbols in this table mean the same thing in every section; letters reused l
 - **REBUS.** "Relaxed beliefs under psychedelics": the proposal that psychedelics lower the precision of high-level priors (section 29).
 - **Connectome harmonics.** The standing-wave patterns (Laplacian eigenvectors) of the brain's wiring diagram, used to describe activity by spatial frequency (section 29).
 - **Indicator properties.** Checkable features derived from a theory of consciousness (for example algorithmic recurrence), used to assess animals and AI systems theory by theory (section 30).
+
+### Terms
+
+Symbols are above; these are the words. A term is **Established** where the whole field uses it
+the same way, **Context-dependent** where disciplines use it differently and the difference
+matters here, and **Project-specific** where this study coined or narrowed it. Where a term is
+widely misread, the misreading is named, because several of the corrections recorded on the
+running page began as exactly that misreading.
+
+| Term | What it means | Kind | Where |
+|---|---|---|---|
+| Superposition | A quantum system in more than one state at once, until something ends it. Not "in an unknown state": the alternatives interfere, which is measurable. | Established | 1, 3, 8, 12 |
+| Decoherence | The surroundings entangling with a quantum system and destroying the interference. It is not the same as the system being measured by anyone, and it needs no observer. | Established | 1, 8, 12 |
+| Objective reduction | A proposed physical process that ends a superposition by itself, with no measurement. Distinct from decoherence, which only hides it. | Context-dependent | 1 |
+| Integrated information ($\Phi$) | How much causal power a system has over itself beyond the sum of its parts. Several inequivalent measures share the name, so a $\Phi$ from one paper is rarely a $\Phi$ from another. | Context-dependent | 2, 7, 21, 30 |
+| Qualia | The felt character of an experience, the redness of red. Philosophers argue over whether the word names anything coherent; the study uses it only where a cited source does. | Context-dependent | 7, 24, 27 |
+| The hard problem | Why physical processing is accompanied by experience at all, as opposed to how the brain performs any particular function. A theory can answer every easy problem and leave this one untouched. | Established | 7, 9, 27, 37 |
+| Ephaptic coupling | One neuron influencing another through the electric field rather than through a synapse. Measured and real; its size is the question, not its existence. | Established | 4, 31 |
+| Current dipole | A source described by a current times a length, in ampere metres, which is what a patch of cortex is. Not an electric dipole, in coulomb metres: putting one into the other's field equation does not even give volts per metre. | Established | 4, 31 |
+| Effect size (Cohen's $d$) | A difference expressed in standard deviations. Its definition differs between paired and independent designs, and a reported $d$ often does not say which, so a replication cannot always be sized from it. | Context-dependent | 1, 13, 20, 30 |
+| Equivalence test | A test that something is absent within a stated margin. Failing to detect an effect is not the same claim and costs about 27 per cent fewer subjects, which is the error corrected in sections 20 and 30. | Established | 20, 25, 30 |
+| Falsifier | In this study, the specific result that would sink a claim, stated by the claim's own section. A claim whose falsifier no experiment could reach is weaker than one a funded study could settle. | Project-specific | every section |
+| Toy | A short runnable Python program that produces a figure the study quotes. A toy is a demonstration of what a model implies, never evidence that the model is true. | Project-specific | every section |
 
 ### The sections at a glance
 
@@ -483,6 +592,226 @@ If you want the measurements rather than the theories, start at [31. Measured co
 If you want to know how a quantity behaves rather than what it measures, [How each quantity behaves with its variable](#how-each-quantity-behaves-with-its-variable) sets out, in three tables, every behaviour the study leans on: the ones somebody measured, the ones the study works out from a formula, and the ones a proposal needs but nobody has measured. An idea that names a physical quantity inherits that quantity's behaviour, so the third table is where most of the ideas above are decided.
 
 If you want to know which proposed mechanisms have actually been measured against, the rate comparison in [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) puts each of the eight frameworks against the strongest published bound on the thing it needs.
+
+## Reading paths
+
+Three routes through the same 39 sections, by background rather than by topic. Nothing here is
+new material: each entry links to a section that already exists, and every claim keeps the
+label it carries there. If you would rather enter by subject, [Find your idea](#find-your-idea)
+maps ordinary ways of putting an idea to the section that deals with it.
+
+### Beginner
+
+For a reader with no physics or neuroscience background. Read the plain summary of each section
+and skip the formula; the summaries are written to stand alone.
+
+1. [Start here](#start-here), then the label table at the top of the study.
+2. [Keep in mind](#keep-in-mind) — what "ruled out" and "not yet testable" actually mean here.
+3. [10. Awareness versus consciousness](#10-awareness-versus-consciousness) — the distinction
+   almost every argument in this field turns on.
+4. [2. Integrated information theory (IIT)](#2-integrated-information-theory-iit) and
+   [5. Global neuronal workspace (GNW)](#5-global-neuronal-workspace-gnw) — the two leading
+   scientific theories, which disagree.
+5. [30. Who is conscious: animals and machines](#30-who-is-conscious-animals-and-machines) —
+   the question most people actually want answered.
+6. [14. The near-death tunnel](#14-the-near-death-tunnel) — a worked example of how this study
+   takes an extraordinary claim seriously without endorsing it.
+7. [Limitations](#limitations) — what the study cannot do.
+
+### Intermediate
+
+For a reader comfortable with basic science who wants the mechanisms and the evidence.
+
+1. [How this study was put together](#how-this-study-was-put-together) — how sources were
+   chosen, including what was arbitrary.
+2. [1. Orchestrated objective reduction (Orch OR)](#1-orchestrated-objective-reduction-orch-or)
+   against [8. Tegmark: decoherence numbers and consciousness as a state of
+   matter](#8-tegmark-decoherence-numbers-and-consciousness-as-a-state-of-matter) — a proposal
+   and its strongest numerical objection, read as a pair.
+3. [4. Electromagnetic field theories (CEMI)](#4-electromagnetic-field-theories-cemi) with
+   [31. Measured correlations: which physical quantities track conscious
+   states](#31-measured-correlations-which-physical-quantities-track-conscious-states).
+4. [6. The free-energy principle and predictive
+   processing](#6-the-free-energy-principle-and-predictive-processing).
+5. [25. Higher-order theories and perceptual reality
+   monitoring](#25-higher-order-theories-and-perceptual-reality-monitoring) and
+   [26. Recurrent processing theory](#26-recurrent-processing-theory).
+6. [Synthesis: where the theories meet, where they clash, and what a unified account must
+   explain](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain).
+
+### Advanced
+
+For a reader who wants the mathematics, the provenance and the places the study is weakest.
+
+1. [Shared notation and glossary](#shared-notation-and-glossary), then the core formula of any
+   section that interests you.
+2. [The claims this study rests on](#the-claims-this-study-rests-on) — pick a row, run the toy
+   it cites, check the figure.
+3. Part III, the study's own constructions, where the Proposed here label is densest:
+   [15. A proposed base mathematics for the tunnel](#15-a-proposed-base-mathematics-for-the-tunnel),
+   [21. One fundamental consciousness, many universes: a hypothesis
+   examined](#21-one-fundamental-consciousness-many-universes-a-hypothesis-examined) and
+   [37. Why fundamental at all, and what it would be](#37-why-fundamental-at-all-and-what-it-would-be).
+4. [Open checks before publishing](#open-checks-before-publishing) — what is unsettled inside
+   the study.
+5. [Running the toys, repository layout and
+   citation](#running-the-toys-repository-layout-and-citation) — the correction record, which is
+   the fastest way to judge how much of this to trust.
+
+## Three levels: eight concepts to start from
+
+Eight ideas the rest of the study leans on, each readable at three depths. The three levels are
+not new writing: every section already contains all three, and this page names where they are
+and links them together.
+
+- **Level 1, understand** — the section's *Plain summary*, in ordinary language.
+- **Level 2, learn** — its *Evidence for*, *Criticism* and *In light of the others*.
+- **Level 3, investigate** — its *Core formula*, its *Constraint ledger* and its five toys.
+
+Under each concept is a canonical panel holding that section's own status line and its own
+falsifiers, lifted from the section itself rather than restated here. That is deliberate. A
+reader who stops at Level 1 meets exactly the label and the falsifier that a reader who works
+through the formula meets, and because the panel is generated at build time there is no second
+copy of it to drift out of date.
+
+This is a pilot of eight concepts, not a layer over all 39 sections.
+
+### 1. Objective reduction: gravity collapsing a quantum state
+
+The proposal that a quantum superposition ends by itself once enough mass has been displaced,
+and that neurons could host the process. Read it with concept 5, which is the objection.
+
+Levels 1 to 3 are all in [1. Orchestrated objective reduction (Orch
+OR)](#1-orchestrated-objective-reduction-orch-or).
+
+**Canonical panel, from [1. Orchestrated objective reduction (Orch OR)](#1-orchestrated-objective-reduction-orch-or).** Its status and its falsifiers, in that section's own words:
+
+**Status: Contested (biology) and Speculative (physics).** The gravity-related collapse it relies on is unconfirmed; the simplest version of that collapse has been ruled out; the microtubule biology has gained some support.
+
+- **[S]** **Gravity-related collapse must exist.** Detecting the faint heating or radiation that Diósi-Penrose collapse predicts, or ruling out every version of it, decides the physics. **Sized here:** half of this has been done. The parameter-free model's own smearing length, $R_0\sim5\times10^{-12}$ m, now sits a factor of 10.8 below the Gran Sasso bound and 98 below XENONnT's, so that version is excluded outright. The other half, every version, cannot be sized, because the coloured-noise and dissipative variants carry a free function rather than a free number and no equivalent bound exists for them (**Derived here**).
+- **[C]** **Coherence must survive in warm microtubules for milliseconds or longer.** A measurement showing decoherence far faster than $\tau$ (toy 1.4) would falsify the biology.
+- **[C]** **Drugs that stabilise microtubules should change anaesthetic sensitivity.** **Sized here:** the published experiment was within-subject. Eight rats made up the epothilone B group and each was measured before and after treatment, which is why the paper reports a repeated-isoflurane control to rule out tolerance. Neither eight per group nor four per group describes that design, so an independent-groups interval sizes the wrong experiment. A paired replication is sized from the paired effect size, which needs the within-rat correlation, and that cannot be recovered from a reported Cohen's $d$ alone. So the published result does not fix a replication size, and the first thing a replication has to report is that correlation (**Derived here**).
+- **[C]** **If anaesthesia acts in microtubules, anaesthetic potency should be magnetosensitive.** Tubulin polymerization has now been shown to depend on the nuclear spin of the magnesium isotope present, with the effect enhanced under a static 3 mT field and fitted quantitatively by a radical-pair model (section 12). This view already rests on the claim that a microtubule stabiliser delays anaesthetic-induced unconsciousness. Put the two together and a static field of a few mT, which induces no electric field and is far below any known vestibular or perceptual threshold (section 31), should shift the dose needed. That experiment has not been run, and it is cheaper than anything else on this list. A clean null would not refute the view, since the assembly effect need not reach the dynamics the view depends on, but it would remove the only route by which this view's substrate is known to answer to a field at all.
+- **[S]** **Conscious moments should relate to $E_G$**, so the gamma rhythm should scale with the amount of tubulin involved.
+
+### 2. Integrated information: consciousness as irreducible causal structure
+
+A measure, written $\Phi$, of how much a system's causal power exceeds the sum of its parts.
+The most mathematically developed theory in the field, and among the most criticised.
+
+Levels 1 to 3 are all in [2. Integrated information theory (IIT)](#2-integrated-information-theory-iit).
+
+**Canonical panel, from [2. Integrated information theory (IIT)](#2-integrated-information-theory-iit).** Its status and its falsifiers, in that section's own words:
+
+**Status: Contested.** A leading scientific theory with a formal measure, a large research programme and a recent mixed adversarial test, and also a vocal group of critics who call it unfalsifiable.
+
+- **[C]** The posterior cortex, with its grid-like recurrent wiring, should be the main substrate of experience; the prefrontal cortex is not required. **Sized here:** the Cogitate test is the measurement, and its posterior-synchrony Bayes factors of 1.15 to 4.9 put the null between 53.5 % and 83.1 % from even odds. Strong evidence by the usual convention is $\mathrm{BF}_{01}=10$, which puts it at 90.9 %, so settling this needs about twice the evidence the test reached at its best and four times what it reached at its weakest (**Derived here**).
+- **[C]** Content-specific activity and synchronisation in posterior cortex should last as long as an experience lasts.
+- **[C]** **The test of that needs stimuli longer than the effect.** An effect lasting $\tau$ seconds covers the whole of any trial shorter than $\tau$, so a trial of length $d$ discriminates only when $d>\tau$, and the shortfall it can show is $d-\tau$. With the 0.75 s effect the 2025 test measured, trials of 0.5 s show no shortfall at all, 1.0 s shows 0.25 s and 1.5 s shows 0.75 s. A clean test therefore holds every stimulus above the longest transient the method can resolve, and reports the shortfall in seconds rather than the presence or absence of synchrony. Finding a shortfall that grows with trial length, as those two durations already hint, would count against the theory more sharply than any single null (toy 5.5).
+- **[C]** Measures inspired by IIT, such as the perturbational complexity index, should separate conscious from unconscious states (Casali et al. 2013).
+
+### 3. The observer in quantum mechanics
+
+Whether measurement needs a conscious observer, and what follows if it does. This is where most
+popular accounts of "quantum consciousness" start, and usually where they go wrong.
+
+Levels 1 to 3 are all in [3. Observer-based quantum mechanics](#3-observer-based-quantum-mechanics).
+
+**Canonical panel, from [3. Observer-based quantum mechanics](#3-observer-based-quantum-mechanics).** Its status and its falsifiers, in that section's own words:
+
+**Status: Speculative.** These are interpretations of quantum mechanics plus, in a few cases, proposals that consciousness causes collapse. Standard quantum predictions are not in question; what they mean is.
+
+- **[S]** Consciousness-caused collapse predicts that an interference pattern recorded by an apparatus but never looked at by anyone would differ from one looked at. All such tests so far find the standard predictions; most versions of the idea predict no difference at all, which makes them hard to falsify.
+- **[S]** Collapse models with a $\Phi$-dependent rate predict extra noise in systems with high $\Phi$ and can in principle be bounded by the same experiments that bound other collapse models (section 1).
+- **[E]** Wigner's-friend scenarios test whether "observed events" are absolute. Bong et al. (2020) showed that three assumptions (no superdeterminism, locality and absoluteness of observed events) jointly imply inequalities that quantum mechanics violates, and observed violations in a small photonic experiment.
+
+### 4. The brain's electromagnetic field
+
+Whether the field the brain produces is itself part of the experience, rather than a by-product
+of the firing that makes it.
+
+Levels 1 to 3 are all in [4. Electromagnetic field theories (CEMI)](#4-electromagnetic-field-theories-cemi).
+
+**Canonical panel, from [4. Electromagnetic field theories (CEMI)](#4-electromagnetic-field-theories-cemi).** Its status and its falsifiers, in that section's own words:
+
+**Status: Contested.** Ephaptic coupling (neurons influencing each other through the brain's own electric field) is **Established**. The claim that this field is consciousness is **Contested** at best.
+
+- **[C]** Conscious perception should correlate with long-range synchrony more than with firing rate (McFadden 2020).
+- **[C]** Weak, phase-matched external fields should alter perception or decisions; the field needed should match the brain's endogenous field strength (roughly 1 mV/mm or less).
+- **[C]** Disrupting field coupling without disrupting synapses should disrupt consciousness. Toy 4.3 prices it from both edges. A field above 1 mV/mm is such an intervention, and reaching it in a human brain needs 4 to 6 mA at the scalp, while conventional tACS and tDCS use 1 to 2 mA, so the usual dose falls short by a factor of 2 to 6 and a null below 4 mA tests the protocol rather than the theory. A second intracranial measurement puts the requirement lower: in ten epilepsy patients, 2 mA produced cortical fields reaching 0.8 V/m, which the authors call the lower limit of effectiveness in animal studies, so 1 mV/mm would take 2.5 mA, 1.6 to 2.4 times less than the first figure (Huang et al. 2017, abstract read). The likely reason is peak against target, since a peak somewhere in cortex is easier to reach than a stated field at a chosen place. Both readings are given because the conclusion survives either: a conventional 2 mA protocol falls short on both. The other edge cuts this theory: at a dose that does arrive, the field is changing spike timing directly, which every theory that cares about spiking also predicts, so a positive result is ambiguous as well. What separates them is the shape of the dose response, with the spiking change held fixed while the field's geometry is varied, and awareness expected to follow the geometry. That experiment has not been run, and this falsifier as it was written does not ask for it.
+
+### 5. Decoherence: why warm wet matter loses quantum states fast
+
+The arithmetic of how quickly a quantum state in a brain would be destroyed by its surroundings.
+It is the main quantitative obstacle any quantum theory of consciousness has to clear.
+
+Levels 1 to 3 are all in [8. Tegmark: decoherence numbers and consciousness as a state of
+matter](#8-tegmark-decoherence-numbers-and-consciousness-as-a-state-of-matter).
+
+**Canonical panel, from [8. Tegmark: decoherence numbers and consciousness as a state of matter](#8-tegmark-decoherence-numbers-and-consciousness-as-a-state-of-matter).** Its status and its falsifiers, in that section's own words:
+
+**Status: Established** for the decoherence estimates (their order of magnitude is widely accepted; the exact prefactors are debated); **Speculative** for the proposed principles of "perceptronium".
+
+- **[E]** Any claimed quantum effect relevant to consciousness must show coherence times near neural timescales in warm tissue. Measuring such times directly would refute the objection. **Sized here:** the gap is this section's own central figure and the falsifier had not stated it. Tegmark's $10^{-13}$ to $10^{-20}$ s against 1 to 100 ms of neural dynamics is 10 orders of magnitude at the most favourable reading of both and 19 at the least, so a measurement refutes the objection only if it closes at least 10 (**Derived here**).
+- **[C]** Photosynthesis and bird navigation are the two places where quantum effects in warm biology have been claimed to matter (section 12). If either turns out to rely on coherence lasting far longer than a decoherence estimate for its own environment gives, the method behind the estimates needs revising, not only their inputs.
+- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 20 or more in temperature, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.6 to 1.2 eV that the measured $Q_{10}$ values imply. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
+- **[S]** The perceptronium principles predict that systems lacking any one of them (for example, a highly integrated but memory-less system) are not conscious; this is not yet testable.
+
+### 6. Prediction and free energy
+
+The idea that a brain is in the business of minimising surprise, and the question of whether
+that account explains experience or only behaviour.
+
+Levels 1 to 3 are all in [6. The free-energy principle and predictive
+processing](#6-the-free-energy-principle-and-predictive-processing).
+
+**Canonical panel, from [6. The free-energy principle and predictive processing](#6-the-free-energy-principle-and-predictive-processing).** Its status and its falsifiers, in that section's own words:
+
+**Status: Established** as a mathematical framework for inference and learning; **Contested** as a theory of consciousness, which it does not claim to be on its own.
+
+- **[C]** Neural responses should scale with precision-weighted prediction error (for example, mismatch responses that grow with surprise and shrink with expectation).
+- **[C]** Disrupting precision (pharmacologically or in disorders such as psychosis) should change perception in the direction the model predicts.
+- **[E]** As a principle it is not falsifiable on its own (Friston says so); specific process models built on it are.
+
+### 7. Treating an extraordinary claim as if it were true
+
+A method rather than a theory: assume the claim holds, then work out what physics would have to
+give up. The clearest worked example in the study, and the one that shows what taking something
+seriously does and does not mean.
+
+Levels 1 to 3 are all in [13. Telepathy and remote viewing, treated as if
+true](#13-telepathy-and-remote-viewing-treated-as-if-true).
+
+**Canonical panel, from [13. Telepathy and remote viewing, treated as if true](#13-telepathy-and-remote-viewing-treated-as-if-true).** Its status and its falsifiers, in that section's own words:
+
+**Status: Not supported by current evidence.** This section takes the hypothesis as stated and works out what it would require to hold, and then sets out the evidence record honestly. The two parts are kept separate.
+
+- **[S]** If real and field-like: effects fall with distance and with shielding. The shielding half has to name a band, because a copper screen takes 0.2 dB off a 10 Hz field and 65.7 dB off 1 MHz (toy 22.3), so a screened-room null tests radio and not the band a brain produces.
+- **[S]** If real and non-local: effects independent of distance, shielding and possibly time order. Both halves of that were asserted in print in 1976, but on separations that were never varied inside one protocol (section 22).
+- **[C]** If an artefact: effects shrink toward chance as preregistration, sample size and blinding improve. This is what the record shows so far.
+- **[S]** **Falsifier for the full-accuracy claim, which the record cannot currently address.** For a 61-bit message to arrive intact 99 times in 100 the per-symbol error rate must stay below $1.647\times10^{-4}$, one error in 6,070 symbols. No protocol in the record measures a per-symbol error rate, because rank scoring caps a four-choice trial at two bits however much the receiver said, so the record cannot tell a two-bit channel from a 61-bit one. The test is a target drawn from a space of stated size with the content scored against a prearranged symbol set, scoring fixed before the session: one clean success on a 20-bit target is worth ten four-choice trials in a row, and on the 61-bit sentence 30.5. A clean failure at high accuracy on a large space, repeated, finishes the strong claim; continued success at two bits a trial says nothing about it either way.
+
+### 8. Taking consciousness as fundamental
+
+Whether treating experience as a basic feature of the world explains anything, and what it would
+cost if it did. The study's own position is examined here rather than assumed.
+
+Levels 1 to 3 are all in [37. Why fundamental at all, and what it would
+be](#37-why-fundamental-at-all-and-what-it-would-be).
+
+**Canonical panel, from [37. Why fundamental at all, and what it would be](#37-why-fundamental-at-all-and-what-it-would-be).** Its status and its falsifiers, in that section's own words:
+
+Status: Speculative. Nothing in this section is established. It is the argument
+behind the idea, and the shapes the idea could take, each labelled and each
+priced where a price can be put on it.
+
+- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-12}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 02).
+- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 13.2 (**Derived here**, toy 02).
+- **[S]** **The property-giver predicts a threshold.** If it gives a property rather than a push, systems that couple should have it and systems that do not should not, with no gradient between. Falsified by a smooth gradient across any series of systems where the claim can be put (**Derived here**, toy 03).
+- **[S]** **The medium predicts a boundary effect.** If it is a ground state, cutting it should show, as the Casimir effect shows. Falsified by a null at a stated boundary, which nobody has yet stated (**Derived here**, toy 03).
+- **[S]** **The second system above one watt is excluded.** Any version delivering more than 1 W into a brain is already ruled out by metabolic measurement. Falsified, as a version, by the measurements already in hand (**Derived here**, toy 04).
+- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a thousandfold improvement in metabolic measurement (**Derived here**, toy 01).
+- **[S]** **The honest failure mode.** Two of the four surviving forms predict nothing new by construction. If the other two are also shown to predict nothing, the whole family becomes untestable and this section says so rather than counting its survivors as support.
 
 ## Keep in mind
 
@@ -813,7 +1142,7 @@ file was written and then widened, and they are listed in
 | 37,836 | preregistered trials in the Transparent Psi Project (Kekecs et al. 2023) | 13, 18, 20 |
 | 655 | prefrontal electrodes in the 2025 adversarial test's offset analysis | 02, 05, 34 |
 | 0.919 | phi in bits of the XOR triad and the copy pair under the exclusion rule | 02, 07, 30 |
-| 1.16 eV | the upper activation energy for cerebral oxygen consumption, the lower being 0.56 | 08, 31 |
+| 1.12 eV | the upper activation energy for cerebral oxygen consumption, the lower being 0.54 | 08, 31 |
 | 1.01 | the radius in units of r_s where outside clocks run ten times fast | 16, 17 |
 | 8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
 | 2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |
@@ -868,7 +1197,7 @@ For one conscious moment of 25 ms the formula needs $E_G = \hbar/0.025\ \text{s}
 
 - **[S]** **Gravity-related collapse must exist.** Detecting the faint heating or radiation that Diósi-Penrose collapse predicts, or ruling out every version of it, decides the physics. **Sized here:** half of this has been done. The parameter-free model's own smearing length, $R_0\sim5\times10^{-12}$ m, now sits a factor of 10.8 below the Gran Sasso bound and 98 below XENONnT's, so that version is excluded outright. The other half, every version, cannot be sized, because the coloured-noise and dissipative variants carry a free function rather than a free number and no equivalent bound exists for them (**Derived here**).
 - **[C]** **Coherence must survive in warm microtubules for milliseconds or longer.** A measurement showing decoherence far faster than $\tau$ (toy 1.4) would falsify the biology.
-- **[C]** **Drugs that stabilise microtubules should change anaesthetic sensitivity.** **Sized here:** Khan et al.'s $d=1.9$ is adequately powered at its own size, 7 per group, which is why 8 sufficed. But $d$ from a study that small has a 95 % interval of 0.72 to 3.08 if those were 8 a group, so a replication sized for the bottom of it needs 46 per group. If the 8 were the whole experiment the interval runs from 0.23 and the bottom needs 441, so the first thing a replication has to settle is which reading is right (**Derived here**).
+- **[C]** **Drugs that stabilise microtubules should change anaesthetic sensitivity.** **Sized here:** the published experiment was within-subject. Eight rats made up the epothilone B group and each was measured before and after treatment, which is why the paper reports a repeated-isoflurane control to rule out tolerance. Neither eight per group nor four per group describes that design, so an independent-groups interval sizes the wrong experiment. A paired replication is sized from the paired effect size, which needs the within-rat correlation, and that cannot be recovered from a reported Cohen's $d$ alone. So the published result does not fix a replication size, and the first thing a replication has to report is that correlation (**Derived here**).
 - **[C]** **If anaesthesia acts in microtubules, anaesthetic potency should be magnetosensitive.** Tubulin polymerization has now been shown to depend on the nuclear spin of the magnesium isotope present, with the effect enhanced under a static 3 mT field and fitted quantitatively by a radical-pair model (section 12). This view already rests on the claim that a microtubule stabiliser delays anaesthetic-induced unconsciousness. Put the two together and a static field of a few mT, which induces no electric field and is far below any known vestibular or perceptual threshold (section 31), should shift the dose needed. That experiment has not been run, and it is cheaper than anything else on this list. A clean null would not refute the view, since the assembly effect need not reach the dynamics the view depends on, but it would remove the only route by which this view's substrate is known to answer to a field at all.
 - **[S]** **Conscious moments should relate to $E_G$**, so the gamma rhythm should scale with the amount of tubulin involved.
 
@@ -2299,15 +2628,15 @@ Every firing neuron moves charge, and the brain as a whole produces an electroma
 
 ### Core formula
 
-The field of a current or charge dipole $\mathbf p$ at distance $r$ in direction $\hat{\mathbf u}$, summed over neurons:
+The field of a current dipole $\mathbf p$ at distance $r$ in direction $\hat{\mathbf u}$, in a medium of conductivity $\sigma$, summed over neurons:
 
-$$\mathbf E(\mathbf r)=\frac{1}{4\pi\varepsilon_0}\sum_k\frac{3(\mathbf p_k\cdot\hat{\mathbf u}_k)\hat{\mathbf u}_k-\mathbf p_k}{r_k^3}$$
+$$\mathbf E(\mathbf r)=\frac{1}{4\pi\sigma}\sum_k\frac{3(\mathbf p_k\cdot\hat{\mathbf u}_k)\hat{\mathbf u}_k-\mathbf p_k}{r_k^3}$$
 
 and the amplitude of $N$ oscillating sources with phases $\phi_k$,
 
 $$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ \begin{cases}N & \text{synchronous}\\ \sqrt N & \text{random phases}\end{cases}$$
 
-- $\varepsilon_0$: vacuum permittivity; $\mathbf p_k$: dipole moment of neuron $k$; $r_k$: distance.
+- $\sigma$: tissue conductivity, 0.3 S/m for grey matter; $\mathbf p_k$: current dipole moment of neuron $k$, in A m; $r_k$: distance. A neural source is a current dipole and not a charge dipole, and putting A m into the $1/4\pi\varepsilon_0$ form does not even give V/m, which is the error this page carried until v1.3.0.
 - $A_N$: summed field amplitude; for $N=10^6$ synchrony gives a thousandfold stronger field (toy 4.1 shows the same $N$ against $\sqrt N$ scaling up to $N\approx3\times10^4$).
 
 Synchrony itself can arise through the field. Toy 4.4 uses the Kuramoto model, in which oscillators with spread of natural frequencies $\sigma$ (Gaussian) lock above a coupling $K_c=2\sigma\sqrt{2\pi}/\pi$; with $\sigma=1$ the toy finds the order parameter rising from 0.05 below $K_c=1.596$ to 0.98 at strong coupling.
@@ -2386,8 +2715,14 @@ $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$.
 What this settles. The threshold is a property of neural tissue and not of the stimulator, so
 better electrodes will not lower it, and the 4 to 6 mA price above is not a temporary
 engineering problem. It also makes this section's own position uncomfortable rather than
-refuted: the endogenous field, at roughly 1 mV/mm or less, sits at the noise floor of the very
-neurons it is supposed to act on. A mechanism operating there is marginal by construction. It
+refuted: the endogenous field, at roughly 1 mV/mm or less, sits at the *thermal* floor, and the
+bullet above says the floor a real neuron has to clear is higher than that one. How much higher
+turns on whether the three orders of magnitude is a ratio of variances or of amplitudes, which
+the source does not settle here: read as variances it puts the channel-noise floor near 40 mV/mm,
+and as amplitudes near 1,300 mV/mm. Either way the field is below the floor rather than at it, by
+a factor of about forty on the kinder reading. Until v1.3.0 this page said it sat at the floor,
+which took the thermal figure for the real one and contradicted the bullet directly above it. A
+mechanism operating below the floor is weaker than marginal. It
 is not ruled out, because a signal at the floor still shifts a threshold crossing some of the
 time, which is what toy 4.1 and the stochastic-resonance literature describe. But it cannot be
 comfortable, and any version of this theory that needs the field to carry much influence is
@@ -2522,9 +2857,12 @@ N =   29763: synchronous     29763   random phases     181.8   sqrt(N) =    172.
 """Level 2 - the field of a neural assembly: superposed dipoles, aligned versus disordered.
 Status: [Established] (labels as in the README's label table).
 
-Each active patch of cortex is modelled as a current dipole p_i. The field at
-r is E(r) = sum_i (1 / 4 pi eps0) [3 (p_i . u) u - p_i] / |r - r_i|^3, with u the
-unit vector from the dipole to r. The toy maps |E| in a plane for an aligned
+Each active patch of cortex is modelled as a current dipole p_i, in A m. A
+current dipole in a conducting medium is not an electric dipole in vacuum: the
+field is E(r) = sum_i [3 (p_i . u) u - p_i] / (4 pi sigma |r - r_i|^3), with
+sigma the tissue conductivity and u the unit vector from the dipole to r.
+Putting a current dipole into the 1 / 4 pi eps0 form does not even give V/m,
+which is the error this toy carried until v1.3.0. The toy maps |E| in a plane for an aligned
 assembly and a disordered one and plots the 1/r^3 fall-off far away: aligned
 dipoles reach much further, disordered ones cancel.
 """
@@ -2532,7 +2870,9 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import EPS0, np, plt, rng, savefig, quick_flag  # noqa: E402
+from _common import np, plt, rng, savefig, quick_flag  # noqa: E402
+
+SIGMA = 0.3              # S/m, grey-matter conductivity at low frequency
 
 
 def field(points, pos, mom):
@@ -2542,14 +2882,14 @@ def field(points, pos, mom):
         dist = np.linalg.norm(d, axis=-1, keepdims=True)
         u = d / dist
         E += (3 * (u @ p)[..., None] * u - p) / dist**3
-    return E / (4 * np.pi * EPS0)
+    return E / (4 * np.pi * SIGMA)
 
 
 def main(quick=False):
     gen = rng(10)
     n = 40
     pos = np.c_[gen.normal(0, 2e-3, n), gen.normal(0, 2e-3, n), np.zeros(n)]
-    aligned = np.tile([0, 1e-12, 0], (n, 1))                      # arbitrary dipole strength
+    aligned = np.tile([0, 1e-12, 0], (n, 1))     # A m, one pyramidal neuron's order
     ang = gen.uniform(0, 2 * np.pi, n)
     disordered = 1e-12 * np.c_[np.cos(ang), np.sin(ang), np.zeros(n)]
     g = 80 if quick else 160
@@ -2583,8 +2923,8 @@ if __name__ == "__main__":
 Output of `python run_toys.py 04/02 -v`:
 
 ```text
-aligned   : |E| at 1 cm = 3.280e+05, at 1 m = 3.591e-01 (ratio 9.1e+05)
-disordered: |E| at 1 cm = 3.143e+04, at 1 m = 5.434e-02 (ratio 5.8e+05)
+aligned   : |E| at 1 cm = 9.680e-06, at 1 m = 1.060e-11 (ratio 9.1e+05)
+disordered: |E| at 1 cm = 9.277e-07, at 1 m = 1.604e-12 (ratio 5.8e+05)
 ```
 
 ![the field of a neural assembly: superposed dipoles, aligned versus disordered](../figures/04_cemi_field/02_dipole_field_map.png)
@@ -5258,7 +5598,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Brains are classical at the level of neurons, so if consciousness depends on quantum states they must be specially protected; weakly coupled nuclear spins are the best candidates (section 12). Toy 8.2 shows the general mechanism: a qubit coupled to more environment spins loses coherence faster, with a Gaussian decay whose rate grows with the summed coupling.
 - **[C]** No decoherence channel in warm tissue answers to temperature steeply enough to be what cooling switches off. Tegmark's own channel gives $d\ln\tau/d\ln T=+3/2$, and a channel limited by the thermal occupation of any mode below about 6 THz gives $-1$, so the two commonest kinds pull opposite ways and both by an exponent of order one. Cooling from 37 to 17.8 °C, the measured temperature of electrocerebral silence, changes either coherence time by a factor of 1.1 while cerebral oxygen consumption falls 9.0-fold (toy 8.1, **Derived here**; the temperatures and the $Q_{10}$ values are section 31's measurements).
-- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.56$, 0.66 and 1.16 eV and slopes of 23.0, 25.3 and 45.9, that is 15 to 31 times the steepest decoherence slope above (toy 8.1, **Derived here**). Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
+- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints; until v1.3.0 this page took a forward 10 K step from the interval's midpoint instead, which overstated every $E_a$ here by about 3.3 per cent. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
 - **[S]** A conscious system needs to be integrated but also partly independent of its surroundings; stronger coupling to the outside first lowers independence (toy 8.4: autonomy 1.00 to 0.79).
 - **[S]** Which subsystem counts as "the observer" depends on how one factorises the total Hilbert space. Natural splits minimise the interaction between parts (toy 8.5: the natural split has a cross-coupling of 0.05 against a random median of 0.78).
 
@@ -5388,12 +5728,19 @@ def occupation_exponent(T=T_BODY, freq_hz=1e9, h=1e-4):
 
 
 def arrhenius(q10, t_low_c, t_high_c):
-    """Activation energy (eV) and log-log slope for a measured Q10.
+    """Activation energy (eV) and log-log slope for a Q10 measured over an interval.
 
-    Q10 = exp((Ea / k)(1 / T - 1 / (T + 10))) at the interval's midpoint.
+    A Q10 reported from T_low to T_high says the rate ratio across that interval is
+    Q10 ** ((T_high - T_low) / 10), and for an Arrhenius rate that gives
+    Ea / k = ln(Q10) T_low T_high / 10 exactly, from the measured endpoints.
+    Until v1.3.0 this used T_mid (T_mid + 10) instead, a forward 10 K step starting
+    at the interval's midpoint, which overstates Ea by about 3.3 per cent. The slope
+    is still reported at the midpoint, where it represents the measured range.
     """
-    t_mid = 0.5 * (t_low_c + t_high_c) + 273.15
-    ea_over_k = np.log(q10) * t_mid * (t_mid + 10.0) / 10.0
+    t_low = min(t_low_c, t_high_c) + 273.15
+    t_high = max(t_low_c, t_high_c) + 273.15
+    t_mid = 0.5 * (t_low + t_high)
+    ea_over_k = np.log(q10) * t_low * t_high / 10.0
     return ea_over_k * KB_EV, ea_over_k / t_mid, t_mid
 
 
@@ -5485,10 +5832,10 @@ how steeply a coherence time answers to temperature
               an occupation-limited tau rises by 7 %
 
 how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
-  Q10 = 2.23 (37 to 27 C, awake range): Ea = 0.66 eV, d ln rate / d ln T = 25.3 at 32.0 C
-  Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.16 eV, d ln rate / d ln T = 45.9 at 20.5 C
-  Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.56 eV, d ln rate / d ln T = 23.0 at 10.0 C
-  so function's slope is 15 to 31 times the steepest decoherence slope
+  Q10 = 2.23 (37 to 27 C, awake range): Ea = 0.64 eV, d ln rate / d ln T = 24.5 at 32.0 C
+  Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.12 eV, d ln rate / d ln T = 44.3 at 20.5 C
+  Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.54 eV, d ln rate / d ln T = 22.2 at 10.0 C
+  so function's slope is 15 to 30 times the steepest decoherence slope
   37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
   against a factor of 1.10 in either coherence time
   kT itself is 0.027 eV, so every decoherence slope here
@@ -5810,9 +6157,10 @@ These views turn the usual question around. Instead of asking how matter produce
 
 Hoffman and Prakash define a conscious agent by three Markov kernels between experiences $X$, actions $G$ and a world $W$:
 
-$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = P\,D\,A\ \ (\text{experience-to-experience kernel})$$
+$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\,A\,P\ \ (\text{experience-to-experience kernel})$$
 
 - $P$ (perceive), $D$ (decide), $A$ (act): matrices whose rows are probability distributions.
+- The order is $DAP$ and not $PDA$: with row-stochastic kernels acting on a row vector, a distribution over experiences passes through $D$ to actions, $A$ to the world and $P$ back to experiences. $PDA$ composes to a world-to-world kernel instead, and gives $\pi=(0.519,0.481)$ with $h=0.967$, which is not what the toy computes.
 - The stationary vector $\pi$ of $E$ ($\pi E=\pi$) gives the long-run distribution of experiences; the entropy rate $h=-\sum_i\pi_i\sum_j E_{ij}\log_2E_{ij}$ gives how much new experience arrives per step.
 
 In toy 9.1 the stationary distribution is (0.563, 0.437) and the entropy rate 0.956 bits per step, matched by simulating 20,000 loops. Two agents "join" by making each one's world the other's experience; the mutual information between them falls from 1.585 bits to 0 as noise is added (toy 9.2).
@@ -7141,7 +7489,7 @@ protocols in sections 13, 22 and 32.
   design looked at 6 places for a departure, which at $\alpha=0.05$ corrected across them
   needs $z=2.638$. A 256-channel cap sampled at 500 Hz across a 500 ms window offers 64,000
   places, 10,667 times as many, lifting the threshold to $z=4.940$. Holding an effect of
-  $d=0.3$, the size this literature reports, goes from 78 subjects to 272, a factor of 3.5
+  $d=0.3$, the size this literature reports, goes from 135 subjects to 372, a factor of 2.8
   (toy 11.1).
 - **Argument.** **[E]** So the better instrument costs about three times the subjects, unless
   the channel and the latency are fixed in advance. And if they are fixed in advance, the
@@ -7237,6 +7585,7 @@ from _common import np, plt, savefig, quick_flag, C  # noqa: E402
 WACKERMANN_CHANNELS = 6
 MODERN_CHANNELS = 256
 SAMPLE_RATE = 500.0       # Hz, ordinary for a modern cap
+Z_POWER = 0.841621        # z for 80 per cent power, the study's convention
 WINDOW_S = 0.5            # s of latency searched
 ALPHA = 0.05
 SMALL_EFFECT = 0.3        # the kind of effect this literature reports
@@ -7259,8 +7608,13 @@ def places_to_look(channels, latencies):
 
 
 def n_for_effect(d, tests, alpha=ALPHA):
-    """Subjects needed to hold a one-sample effect d past a corrected threshold."""
-    return math.ceil((z_two_sided(alpha / tests) / d) ** 2)
+    """Subjects needed to find a one-sample effect d at 80 per cent power.
+
+    (z/d)^2 on its own is the size at which the expected statistic lands exactly
+    on the threshold, which is 50 per cent power, not 80. The power term is what
+    the rest of the study carries, so it is carried here too.
+    """
+    return math.ceil(((z_two_sided(alpha / tests) + Z_POWER) / d) ** 2)
 
 
 def apparatus_block():
@@ -7337,14 +7691,14 @@ An abandoned apparatus whose sensitivity was never the limit
   two comments with replies. The hardware was ordinary then and is cheap now.
 
   design                                      places    threshold z    subjects for d = 0.3
-  as published: 6 channels, one latency            6        2.638        78
-  same rig, every latency sample                1500        4.149       192
-  a 256-channel cap, one latency                 256        3.725       155
-  a 256-channel cap, every latency sample      64000        4.940       272
+  as published: 6 channels, one latency            6        2.638       135
+  same rig, every latency sample                1500        4.149       277
+  a 256-channel cap, one latency                 256        3.725       232
+  a 256-channel cap, every latency sample      64000        4.940       372
 
   Going from the published rig to a modern cap multiplies the places a departure
   could be found by 10,667, lifts the threshold it must clear from 2.638 to 4.940,
-  and raises the subjects needed to hold a 0.3 effect from 78 to 272, a factor of 3.5.
+  and raises the subjects needed to hold a 0.3 effect from 135 to 372, a factor of 2.8.
   So the better instrument costs about three times the subjects, unless the
   channel and latency are fixed in advance. And if they are fixed in advance,
   the extra channels were not what the experiment needed.
@@ -10934,8 +11288,8 @@ second, a brain reaches the layer through its arrangement, so linking should tra
 arrangement measure the account names.
 
 - **[P]** **The design is three arms at the largest architectural distance available.** A human receiver paired with, in turn, a dog, a parrot and an octopus spans a cortex, a pallium at twice the packing density, and a nervous system with two thirds of its neurons outside the central brain. Four-choice forced choice, with the animal's state manipulated and the human reporting, at the effect size this study uses throughout.
-- **[E]** **The cost of finding an effect in one arm is 465 trials, which is the figure sections 13 and 32 already use.** The cost of the test that actually decides between the readings is different, and it is the number this literature never states. Equality across arms cannot be shown by failing to find a difference; it needs an equivalence test with a declared margin. Showing two arms agree within five percentage points takes 2,033 trials an arm, 4.4 times the cost of finding an effect at all; within ten points, 508; within fifteen, 226 (toy 30.1, **Derived here**). Halving the margin quadruples the trials.
-- **[P]** **That asymmetry is the practical result.** A cross-species null reported as "no difference between species" means nothing without the margin, and with 465 trials an arm the margin it could actually support is 10.5 points, which is one and a half times the whole claimed effect of seven. So the cheap version of this experiment cannot decide anything, and the version that can decide costs 6,099 trials across three arms. **[S]** The second reading has a further problem the first does not: the counting block above shows that no arrangement measure already on the shelf orders the species consistently, so an account of that kind has to name its own measure before this experiment can test it, and naming it is the part nobody has done.
+- **[E]** **The cost of finding an effect in one arm is 465 trials, which is the figure sections 13 and 32 already use.** The cost of the test that actually decides between the readings is different, and it is the number this literature never states. Equality across arms cannot be shown by failing to find a difference; it needs an equivalence test with a declared margin. Showing two arms agree within five percentage points takes 2,591 trials an arm, 5.6 times the cost of finding an effect at all; within ten points, 648; within fifteen, 288 (toy 30.1, **Derived here**). Halving the margin quadruples the trials.
+- **[P]** **That asymmetry is the practical result.** A cross-species null reported as "no difference between species" means nothing without the margin, and with 465 trials an arm the margin it could actually support is 11.8 points, which is 1.7 times the whole claimed effect of seven. So the cheap version of this experiment cannot decide anything, and the version that can decide costs 7,773 trials across three arms. **[S]** The second reading has a further problem the first does not: the counting block above shows that no arrangement measure already on the shelf orders the species consistently, so an account of that kind has to name its own measure before this experiment can test it, and naming it is the part nobody has done.
 
 ### The leftovers: what is actually unexplained in animals
 
@@ -11129,6 +11483,9 @@ def cross_species_block(hit=0.32, chance=0.25):
     test with a stated margin, and that is the number the literature never gives.
     """
     z_a, z_b = 2.575829, 0.841621
+    # An equivalence test at true equality needs z_{1-beta/2}, not z_{1-beta}:
+    # both one-sided tests must pass. This is the convention toy 25.5 states.
+    z_b2 = 1.281552
     print("\nWhat a cross-species test would cost, and what each reading predicts")
     exact = ((z_a * np.sqrt(chance * (1 - chance))
               + z_b * np.sqrt(hit * (1 - hit))) / (hit - chance)) ** 2
@@ -11137,11 +11494,18 @@ def cross_species_block(hit=0.32, chance=0.25):
     print(f"detecting an effect in one arm at all: {one_arm:.0f} trials, which is section 32's figure")
     print(f"{'margin of equality':22s} {'trials an arm':>14s} {'three arms':>12s}")
     for margin in (0.05, 0.10, 0.15):
-        n = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / margin ** 2
+        # rounded up like one_arm above: every arm must reach the minimum, so the
+        # three-arm total is three times the rounded arm and not the rounded total
+        n = float(np.ceil(2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / margin ** 2))
         print(f"{'within ' + format(margin * 100, '.0f') + ' points':22s} {n:14.0f} {3 * n:12.0f}")
-    tight = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / 0.05 ** 2
-    loose = 2.0 * (z_a + z_b) ** 2 * hit * (1 - hit) / 0.10 ** 2
+    supportable = (z_a + z_b2) * np.sqrt(2.0 * hit * (1 - hit) / one_arm)
+    print(f"the margin {one_arm:.0f} trials an arm can support: "
+          f"{100 * supportable:.1f} points, {supportable / (hit - chance):.1f} times"
+          f" the claimed effect of {100 * (hit - chance):.0f}")
+    tight = 2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / 0.05 ** 2
+    loose = 2.0 * (z_a + z_b2) ** 2 * hit * (1 - hit) / 0.10 ** 2
     assert tight / loose == 4.0, "halving the margin quadruples the trials"
+    tight = float(np.ceil(tight))
     assert one_arm == 465.0, "the one-arm figure must match sections 13 and 32 exactly"
     print("\nThe two readings of a shared layer predict opposite things here. If mind is the basic")
     print("layer, any conscious creature reaches it and the hit rate should not depend on how the")
@@ -11274,9 +11638,10 @@ problem of toy 5.5 again: the data do not pick the variable, the theory has to.
 What a cross-species test would cost, and what each reading predicts
 detecting an effect in one arm at all: 465 trials, which is section 32's figure
 margin of equality      trials an arm   three arms
-within 5 points                  2033         6099
-within 10 points                  508         1525
-within 15 points                  226          678
+within 5 points                  2591         7773
+within 10 points                  648         1944
+within 15 points                  288          864
+the margin 465 trials an arm can support: 11.8 points, 1.7 times the claimed effect of 7
 
 The two readings of a shared layer predict opposite things here. If mind is the basic
 layer, any conscious creature reaches it and the hit rate should not depend on how the
@@ -11287,8 +11652,8 @@ above shows that no measure already on the shelf will do, because none of them e
 orders the species consistently. So the account has to name its own measure first, and
 then this experiment tests it.
 The asymmetry in cost is the part worth stating: finding an effect in one arm takes 465
-trials, while showing two arms agree within five points takes 2033 an arm, which is
-4.4 times as many. A null across arms proves nothing without that margin, and
+trials, while showing two arms agree within five points takes 2591 an arm, which is
+5.6 times as many. A null across arms proves nothing without that margin, and
 no study in this literature states one.
 per-theory scores (0 to 1), never pooled:
   adult human                       : recurrent processing 1.00, global workspace 1.00, higher-order 1.00, attention schema 1.00, predictive processing 1.00, agency and embodiment 1.00, affect 1.00, integrated information 1.00
@@ -11832,7 +12197,7 @@ Section 28's case for the brainstem gains from the metabolic floor, which is cor
 
 Section 1 gains an experiment it has not run. Koblin et al.'s non-anaesthetics dissolve in lipid, reach the brain and abolish nothing, so they are the control for any claim that an anaesthetic acts through a particular structure. If epothilone B delays unconsciousness because anaesthetics act in microtubules, a non-anaesthetic should leave microtubules alone; if it does not, the microtubule effect is not the one that matters. The same control applies to the xenon isotope result and to every mechanism in sections 1 to 6.
 
-Every section with a physical substrate now faces the temperature window. Whatever carries a conscious state has to survive cooling by 7.4 K, because patients recover from 29.6 °C, and has to fail by 19.2 K, because the cortex is electrically silent at 17.8 °C. That is a hard constraint on a quantum proposal in particular, and section 8 works it out there. The short of it: a coherence time has a temperature dependence of its own, and it is shallow whichever channel dominates, $T^{3/2}$ for Tegmark's ion scattering and $1/T$ for a channel limited by a mode's thermal occupation. Over the 19.2 K that abolishes the cortical EEG, either one changes by a factor of 1.1 while the measurements above have cerebral oxygen consumption falling 9.0-fold. The two commonest channels also pull opposite ways, so such a proposal cannot say which way cooling should push it until it names its channel. The temperature dependence of consciousness is the temperature dependence of enzyme chemistry, at 0.56 to 1.16 eV, not of coherence, at an energy of order $k_BT$.
+Every section with a physical substrate now faces the temperature window. Whatever carries a conscious state has to survive cooling by 7.4 K, because patients recover from 29.6 °C, and has to fail by 19.2 K, because the cortex is electrically silent at 17.8 °C. That is a hard constraint on a quantum proposal in particular, and section 8 works it out there. The short of it: a coherence time has a temperature dependence of its own, and it is shallow whichever channel dominates, $T^{3/2}$ for Tegmark's ion scattering and $1/T$ for a channel limited by a mode's thermal occupation. Over the 19.2 K that abolishes the cortical EEG, either one changes by a factor of 1.1 while the measurements above have cerebral oxygen consumption falling 9.0-fold. The two commonest channels also pull opposite ways, so such a proposal cannot say which way cooling should push it until it names its channel. The temperature dependence of consciousness is the temperature dependence of enzyme chemistry, at 0.54 to 1.12 eV, not of coherence, at an energy of order $k_BT$.
 
 The spectral slope reaches three sections at once. Section 19 is built on power laws in cortical activity, and this is a power law in the same signal measured under a controlled loss of consciousness, so the two should be fitted together rather than apart. Section 8 is about steepness, and so is this: both agents steepen the spectrum, and the question in both places is what sets an exponent. And the study's recurring 25 ms to 0.3 s, listed as the third recurring structure in the synthesis, would gain a fourth independent source if the aperiodic knee turned out to lie between 5 and 20 Hz. Sections 10 and 25 gain most, because the ketamine result is a second dissociation of experience from responsiveness alongside the one in toy 31.1, and this time the quantity that stays put is a physical property of the signal rather than a derived index.
 
@@ -19731,10 +20096,10 @@ The verdict on each study is in the [summary](#summary) that follows; the eviden
 
 ### Predictions and falsifiers
 
-- **[S]** **Retrocausal influence:** effect present in the standard design, absent under bilking, unchanged by analysis choices. Falsified as physics if it persists under bilking or disappears under independent draws and pooled analysis. **Sized here:** at the meta-analytic $ES=0.21$ and the study's usual one-sided $\alpha=0.005$ with 80 % power, the standard arm needs 265 sessions, and 692 at the bottom of the published interval, 0.13. The bilking arm is the expensive half, because absence has to be shown and not merely failed to be found: a margin of half the claimed effect takes 1,060 sessions an arm and a margin of 0.05 takes 4,672 (**Derived here**).
-- **[S]** **Intention and randomness:** effect with a live quantum source, none with a precomputed sequence, independent of whether conditions are blocked. Falsified as physics if it appears equally with precomputed sequences or only with blocked designs. **Sized here:** at the reported one part in $10^{4}$ per bit, each arm needs $2.9\times10^{8}$ bits to detect the shift, and the same again to show its absence within that margin. That is what makes this design costly rather than difficult, and it is why the three-lab consortium's null is the result that counts (**Derived here**).
-- **[S]** **Global consciousness:** effect present for events chosen by people unconnected with the project and analysed with windows fixed in advance. Bancel's analysis already points the other way. **Sized here:** $Z=7.31$ over 500 events is 0.327 standard deviations an event, so an independent replication needs 110 events to detect it and 438 to show it absent within half that size. 110 is the cheapest decisive test in this section, and nobody outside the project has run it (**Derived here**).
-- **[C]** **Quantum cognition:** the QQ equality holds wherever order effects occur. A clear violation in a large survey would count against the quantum model (not against physics). **Sized here:** the equality predicts a difference of exactly zero, and the difference of four proportions has a standard error near $1/\sqrt{n}$ for $n$ respondents an order, so a survey of 1,000 an order can only catch a deviation of 0.108 and one of 5,000 a deviation of 0.048. Catching 0.05 takes 4,672 an order, which is larger than most of the 70 surveys that confirmed it, so what those surveys establish is that the equality holds to about a tenth and not that it holds exactly (**Derived here**).
+- **[S]** **Retrocausal influence:** effect present in the standard design, absent under bilking, unchanged by analysis choices. Falsified as physics if it persists under bilking or disappears under independent draws and pooled analysis. **Sized here:** at the meta-analytic $ES=0.21$ and the study's usual one-sided $\alpha=0.005$ with 80 % power, the standard arm needs 265 sessions, and 692 at the bottom of the published interval, 0.13. The bilking arm is the expensive half, because absence has to be shown and not merely failed to be found, and an equivalence test at true equality needs both of its one-sided tests to pass, which costs 27 % more than detection at the same margin: a margin of half the claimed effect takes 1,350 sessions an arm and a margin of 0.05 takes 5,952 (**Derived here**).
+- **[S]** **Intention and randomness:** effect with a live quantum source, none with a precomputed sequence, independent of whether conditions are blocked. Falsified as physics if it appears equally with precomputed sequences or only with blocked designs. **Sized here:** at the reported one part in $10^{4}$ per bit, each arm needs $2.9\times10^{8}$ bits to detect the shift, and $3.7\times10^{8}$ to show its absence within that margin. That is what makes this design costly rather than difficult, and it is why the three-lab consortium's null is the result that counts (**Derived here**).
+- **[S]** **Global consciousness:** effect present for events chosen by people unconnected with the project and analysed with windows fixed in advance. Bancel's analysis already points the other way. **Sized here:** $Z=7.31$ over 500 events is 0.327 standard deviations an event, so an independent replication needs 110 events to detect it and 557 to show it absent within half that size. 110 is the cheapest decisive test in this section, and nobody outside the project has run it (**Derived here**).
+- **[C]** **Quantum cognition:** the QQ equality holds wherever order effects occur. A clear violation in a large survey would count against the quantum model (not against physics). **Sized here:** the equality predicts a difference of exactly zero, and the difference of four proportions has a standard error near $1/\sqrt{n}$ for $n$ respondents an order, so a survey of 1,000 an order can only catch a deviation of 0.108 and one of 5,000 a deviation of 0.048. Catching 0.05 takes 4,672 an order. Establishing that the equality *holds* within a margin is the dearer direction, because both one-sided tests have to pass: 1,000 an order settles it only to 0.122, and a margin of 0.05 takes 5,952. Either figure is larger than most of the 70 surveys that confirmed it, so what those surveys establish is that the equality holds to about an eighth and not that it holds exactly (**Derived here**).
 - **[C]** **Readiness potential:** in Schurger's random-interruption design, responses are faster when the accumulator happens to be near threshold. This was reported (Schurger et al. 2012) and supports the noise account.
 
 ### Physics the mechanism rests on **[E]**
@@ -29315,12 +29680,12 @@ What it costs. A large hospital sees of order 100 cardiac arrests a year, of whi
 
 | If this fraction reports the fact | Experiencers needed | Years across 25 hospitals |
 |---|---|---|
-| one in ten | 113 | 1.8 |
-| one in twenty | 241 | 3.8 |
-| one in fifty | 671 | 10.5 |
-| one in a hundred | 1,576 | 24.7 |
+| one in ten | 29 | 0.5 |
+| one in twenty | 59 | 0.9 |
+| one in fifty | 213 | 3.3 |
+| one in a hundred | 551 | 8.6 |
 
-The headline is the first row. **113 experiencers, which is 1.8 years across a 25-hospital network**, and that is the scale of studies that have already run in this field. The expensive thing has never been the sample size. It is that nobody has placed a target fact to be told.
+The headline is the first row. **29 experiencers, which is half a year across a 25-hospital network**, and that is well under the scale of studies that have already run in this field. The floor is a known rate rather than a second sampled arm, so the test is a one-sample binomial one, and at a floor of 0.1 % the normal approximation is useless: two hits in 29 experiencers would already be decisive. The expensive thing has never been the sample size. It is that nobody has placed a target fact to be told.
 
 Within five years such a network could bound the rate below 4.1 per cent, and nothing published bounds it at all.
 
@@ -29349,7 +29714,7 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 - **[S]** **The words-or-knowing split is measurable.** One interview question would give the fraction. Falsified as a gap if any published study already reports it, which this study could not find (**Derived here**, toy 02).
 - **[S]** **A union composite collects noise in proportion to pool size.** At a 3 % rare-feature rate, a pool of 465 collects essentially all of them. Falsified if a union over a large published pool contains no more rare features than a union over a small one (**Derived here**, toy 03).
 - **[S]** **Capacity does not discriminate here.** At 61 bits a message, no capacity argument separates a conveyed message from a composed one. Falsified if a reported message is ever shown to carry detail beyond a few hundred bits, which the life-review question could do (**Derived here**, toy 04).
-- **[S]** **113 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 05).
+- **[S]** **29 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 05).
 - **[P]** **A measured null is worth having.** No published work bounds the rate at which conveyed facts are reported. Falsified as a gap by any study that places a target fact and reports a rate, and this study found none (**Derived here**, toy 05).
 - **[S]** **The honest failure mode.** If the fraction arriving in words turns out to be near zero, this section's whole question is unanswerable as posed, and it would say so rather than substitute interpretations for words.
 
@@ -29360,7 +29725,7 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 - **Peer-reviewed.** **[E]** In a survey of 100 researchers and 100 experiencers, meaning and interpretation appeared in 22 researcher descriptions and 41 experiencer descriptions, $p = .004$, while physical circumstances appeared in 77 and 26 (Greyson 2023).
 - **Peer-reviewed.** **[E]** Greyson records that the earliest researchers found most experiencers call these experiences ineffable, and his own survey has 7 experiencers raising it unprompted, which is the obstacle no better interviewing can remove (Greyson 2023).
 - **Derived here.** **[E]** A reported message of five words is 61 bits, so no capacity argument in this study bears on it (toy 04).
-- **Derived here.** **[E]** 113 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 1.8 years across 25 hospitals at the published arrest and experience rates (toy 05).
+- **Derived here.** **[E]** 29 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals at the published arrest and experience rates (toy 05).
 
 ### Criticism
 
@@ -30284,13 +30649,43 @@ def z_for(tail):
     return 0.5 * (lo + hi)
 
 
+def binom_tail(k, n, p):
+    """P(X >= k) for X ~ Binomial(n, p), from the exact pmf recurrence.
+
+    The lower tail is the short one here (k is 2 to 4), so it is the one summed.
+    """
+    if k <= 0:
+        return 1.0
+    pmf = (1.0 - p) ** n
+    lower = 0.0
+    for i in range(min(k, n + 1)):
+        lower += pmf
+        pmf *= (n - i) / (i + 1.0) * p / (1.0 - p)
+    return max(0.0, 1.0 - lower)
+
+
+def critical_count(n, p0=FLOOR, alpha=ALPHA):
+    """Fewest hits whose chance under the floor alone is at or under alpha."""
+    k = 1
+    while k <= n and binom_tail(k, n, p0) > alpha:
+        k += 1
+    return k
+
+
 def n_for(p1, p0=FLOOR, alpha=ALPHA, power=POWER):
-    """One-sided normal approximation for one proportion against a floor."""
-    za, zb = z_for(alpha), z_for(1.0 - power)
-    pbar = (p1 + p0) / 2.0
-    num = (za * np.sqrt(2.0 * pbar * (1.0 - pbar))
-           + zb * np.sqrt(p1 * (1.0 - p1) + p0 * (1.0 - p0))) ** 2
-    return int(np.ceil(num / (p1 - p0) ** 2))
+    """Experiencers needed to beat a fixed floor, by the exact binomial test.
+
+    The floor is a known rate, not a second sampled arm, so this is a one-sample
+    test and the two-proportion formula does not apply. Nor does the one-sample
+    normal approximation: at p0 = 0.001 it returns 12 for p1 = 0.10, where the
+    exact test has 34 per cent power, because a handful of hits is not normal.
+    So the rejection count and the power are both computed exactly.
+    """
+    for n in range(2, 20000):
+        k = critical_count(n, p0, alpha)
+        if k <= n and binom_tail(k, n, p1) >= power:
+            return n
+    raise ValueError("no sample size reaches that power below 20,000")
 
 
 def protocol_block():
@@ -30442,12 +30837,12 @@ What it would cost
   of whom about 17% report an experience,
   so about 2.6 experiencers a hospital a year
 
-  one in ten experiencers reports the fact    113 experiencers     1.8 years across 25 hospitals
-  one in twenty                             241 experiencers     3.8 years across 25 hospitals
-  one in fifty                              671 experiencers    10.5 years across 25 hospitals
-  one in a hundred                         1576 experiencers    24.7 years across 25 hospitals
+  one in ten experiencers reports the fact     29 experiencers     0.5 years across 25 hospitals
+  one in twenty                              59 experiencers     0.9 years across 25 hospitals
+  one in fifty                              213 experiencers     3.3 years across 25 hospitals
+  one in a hundred                          551 experiencers     8.6 years across 25 hospitals
 
-  The headline is the first row: 113 experiencers, which is 1.8 years
+  The headline is the first row: 29 experiencers, which is 0.5 years
   across a 25-hospital network. That is the scale of studies
   that have already run. The expensive part of this field has never
   been the sample size; it has been that nobody placed a target fact.
@@ -30462,11 +30857,11 @@ What each outcome would mean
     the feature is rarer than the literature suggests, and the composite built from pooled accounts was overcounting it
 
   The second outcome is the likely one and is worth having. A measured
-  null at 113 experiencers would bound the rate below 10%,
+  null at 29 experiencers would bound the rate below 10%,
   which no published work does, and the field has no such bound now.
 
 [figure] 5 steps, 3 outcomes, and within five years a 25-hospital network
-         could bound the rate below 3.9 per cent, which nothing published does
+         could bound the rate below 1.3 per cent, which nothing published does
 ```
 
 ![What it would take to check one piece of conveyed information](../figures/39_what_they_were_told/05_checkable_content.png)
@@ -37019,7 +37414,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, quick_flag, savefig, toy_title  # noqa: E402
 
 HBARC = 1.97327e-7       # eV m
-M_PL = 1.22e28           # eV, the Planck mass we measure
+M_PL = 2.4e27            # eV, the reduced Planck mass, section 23's convention
 TORSION = 38.6e-6        # m, shortest distance the inverse-square law is tested to
 SOLAR = 1.0e9            # m, a generous bound from solar-system dynamics
 DIMENSIONS = (1, 2, 3, 4, 6)
@@ -37108,18 +37503,18 @@ A strong coupling, diluted into n hidden dimensions of size R, looks as
 weak here as gravity does. What size would R have to be?
 
   true scale 1 TeV
-    n = 1: R = 2.94e+13 m   excluded by the solar system
-    n = 2: R = 0.00241 m   excluded: 62 times the torsion-balance reach
-    n = 3: R = 1.05e-08 m   3.69e+03 times smaller than any test reaches
-    n = 4: R = 2.18e-11 m   1.77e+06 times smaller than any test reaches
-    n = 6: R = 4.54e-14 m   8.5e+08 times smaller than any test reaches
+    n = 1: R = 1.14e+12 m   excluded by the solar system
+    n = 2: R = 0.000474 m   excluded: 12 times the torsion-balance reach
+    n = 3: R = 3.54e-09 m   1.09e+04 times smaller than any test reaches
+    n = 4: R = 9.67e-12 m   3.99e+06 times smaller than any test reaches
+    n = 6: R = 2.64e-14 m   1.46e+09 times smaller than any test reaches
 
   true scale 10 TeV
-    n = 1: R = 2.94e+10 m   excluded by the solar system
-    n = 2: R = 2.41e-05 m   1.6 times smaller than any test reaches
-    n = 3: R = 2.25e-10 m   1.71e+05 times smaller than any test reaches
-    n = 4: R = 6.89e-13 m   5.6e+07 times smaller than any test reaches
-    n = 6: R = 2.11e-15 m   1.83e+10 times smaller than any test reaches
+    n = 1: R = 1.14e+09 m   excluded by the solar system
+    n = 2: R = 4.74e-06 m   8.15 times smaller than any test reaches
+    n = 3: R = 7.62e-11 m   5.07e+05 times smaller than any test reaches
+    n = 4: R = 3.06e-13 m   1.26e+08 times smaller than any test reaches
+    n = 6: R = 1.23e-15 m   3.15e+10 times smaller than any test reaches
 
 So the picture is measurable for n = 2 and unmeasurable from n = 3 up,
 which is the shape of every dilution story: it predicts something only
@@ -37129,13 +37524,13 @@ Read as an analogy, the arithmetic says what such an account owes.
 Two numbers fix everything: a true scale and a volume. Fix the apparent
 strength alone and n is free, so any weakness can be fitted.
 
-  n = 2 at 1 TeV needs R = 2.41 mm, which is 62 times
+  n = 2 at 1 TeV needs R = 0.47 mm, which is 12 times
   the 38.6 micrometre reach of the torsion balance, so it is
   already excluded. That is what a prediction looks like.
   A consciousness diluted by an unspecified volume names no distance, so
   no experiment can fail it. The analogy is a demand, not a defence.
 
-That excluded case overshoots the shortest tested distance by 62
+That excluded case overshoots the shortest tested distance by 12
 times, which is what it means for a dilution story to say something.
 
 ```
@@ -38173,7 +38568,13 @@ $$W = k_B T \ln\!\left(\frac{p + \delta}{1 - p - \delta} \cdot \frac{1 - p}{p}\r
 
 which for $p = 1/2$ and small $\delta$ is $W \approx 4 k_B T \delta$. Over $N$
 channels gating at rate $f$ the power is $P = N f W$. With $N = 10^{14}$,
-$f = 10^3$ Hz, $T = 310$ K and $\delta = 0.01$ this is 8.56 µW.
+$f = 10^3$ Hz, $T = 310$ K and $\delta = 0.005$ this is 8.56 µW. The one per
+cent above is a relative shift, which at $p = 1/2$ moves the open probability to
+0.505; read instead as a whole percentage point, $\delta = 0.01$ gives 17.1 µW,
+and nothing below turns on which reading is taken. $W$ is the shift in the
+channel's equilibrium bias, and multiplying by $N f$ prices that as paid afresh at
+every gating event, which is a ceiling rather than a derivation: a bias held by a
+standing field is paid once, so the true cost is lower and the conclusion stronger.
 
 The selectivity question has its own relation. For a coupling that scales with
 distance from equilibrium, the ratio between two systems is the ratio of their
@@ -39806,7 +40207,7 @@ A theory of consciousness that names a physical quantity inherits that quantity'
 
 | Quantity | Against | Behaviour | Source | Grade | What it decides |
 |---|---|---|---|---|---|
-| Cerebral oxygen consumption | temperature | Arrhenius, $Q_{10}=2.23$ from 37 to 27 °C, 4.53 from 27 to 14 °C, 2.19 below silence | Michenfelder & Milde 1991, 1992 | Peer-reviewed | Sections 8 and 31: the temperature dependence of consciousness is the temperature dependence of enzyme chemistry, at 0.56 to 1.16 eV |
+| Cerebral oxygen consumption | temperature | Arrhenius, $Q_{10}=2.23$ from 37 to 27 °C, 4.53 from 27 to 14 °C, 2.19 below silence | Michenfelder & Milde 1991, 1992 | Peer-reviewed | Sections 8 and 31: the temperature dependence of consciousness is the temperature dependence of enzyme chemistry, at 0.54 to 1.12 eV |
 | Cortical electrical events | temperature | thresholds at 29.6, 24.4, 21.4, 17.8 and 17.3 °C, each $\pm$ 3 to 4 °C over 109 patients | Stecker et al. 2001 | Peer-reviewed | Section 31: that the loss is a sharp function of one measured quantity, not a gradual dimming |
 | Anaesthetic potency | solubility in a hydrophobic phase | log-log slope $-1.04\pm0.07$ in lecithin, $-0.87\pm0.05$ in olive oil, $-0.82\pm0.05$ in benzene | Taheri et al. 1991 | Peer-reviewed | Section 31: the one exact power law in the study that survives its own error bars, and only in one solvent |
 | Neuronal spiking | applied electric field | no change below about 1 mV/mm in the tissue; about 75 % of scalp-applied current lost in soft tissue and skull | Vöröslakos et al. 2018 | Peer-reviewed | Sections 4, 13, 20 and 31: the field strength an electromagnetic account has to reach |
@@ -39999,7 +40400,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 |---|---|---|---|---|---|
 | 1 | Rats given epothilone B took on average 69 s longer to lose their righting reflex under isoflurane (N = 8, p = 0.0016, Cohen's d = 1.9) | Khan et al. 2024 | **[C]** | Peer-reviewed | Microtubules as an anaesthetic target. Not any quantum claim; section 1 says so explicitly |
 | 1 | Fluorescence quantum yield rose from 10.6 % in free tubulin to 17.6 % in microtubules, read as superradiance at room temperature | Babcock et al. 2024 | **[C]** | Peer-reviewed | The only room-temperature collective quantum optical effect claimed for microtubules; the brightness is measured, the superradiance is the reading of it |
-| 1 | A replication of the microtubule-stabiliser result sized for the bottom of its own effect-size interval needs 46 per group, or 441 if the published 8 was the whole experiment | derived here from Khan et al. 2024 | **[C]** | Derived here | Whether the one animal result behind the microtubule anaesthetic claim is replicable |
+| 1 | The published microtubule-stabiliser result fixes no replication size: the experiment was within-subject, eight rats measured before and after, so an independent-groups interval sizes the wrong design and a paired size needs the within-rat correlation, which a reported Cohen's d does not carry | derived here from Khan et al. 2024 | **[C]** | Derived here | Whether the one animal result behind the microtubule anaesthetic claim is replicable |
 | 2 | The perturbational complexity index separates wakefulness and dreaming from deep sleep and anaesthesia in single individuals | Casali et al. 2013 | **[E]** | Replicated | Every integration-based theory's main empirical foothold; sections 2, 5, 26, 29, 31 |
 | 5 | Early occipito-temporal responses before about 250 ms track subliminal processing; a late, widely distributed activation after about 270 ms follows the same nonlinear curve as reports | Del Cul, Baillet & Dehaene 2007 | **[C]** | Peer-reviewed | The ignition timing that separates workspace theory from recurrent processing |
 | 8 | Decoherence times for a microtubule kink are of order $10^{-13}$ s, against the $10^{-3}$ to $10^{-1}$ s of neural dynamics | Tegmark 2000 | **[E]** | Peer-reviewed | Constraint F4, and the standing objection to sections 1 to 6 |
@@ -40065,7 +40466,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 30 | The same current language models score anywhere from below 0.01 to about 0.8 depending on which reading and which spread of credence across levels is stipulated | Chandaria et al. 2026 | **[C]** | Preprint | That no pooled number for AI consciousness is fixed by the evidence; it reaches toy 30.4's conclusion independently |
 | 30 | The African elephant holds three times the human's neurons and a third of the human's cortical neurons, a swing of nine between the two counts, and the long-finned pilot whale's neocortex holds almost twice the human's | Herculano-Houzel et al. 2014; Mortensen et al. 2014 | **[E]** | Peer-reviewed | That none of brain mass, total neurons or cortical neurons puts a human first, so an indicator scheme that scores one of them is scoring a choice |
 | 30 | The same journal published the claim that the human cortical count explains human cognition and, five months later by the same method, a measurement contradicting it, and neither paper has been withdrawn | Herculano-Houzel et al. 2014; Mortensen et al. 2014 | **[E]** | Peer-reviewed | The unit problem of section 5 restated for animals: the data cannot pick the variable and the theory has to |
-| 30 | Finding an effect in one arm of a cross-species test costs 465 trials, while showing two arms agree within five percentage points costs 2,033 an arm, 4.4 times as many | toy 30.1 | **[P]** | Derived here | That a cross-species null means nothing without a declared equivalence margin, and that the version of the experiment which could decide costs 6,099 trials |
+| 30 | Finding an effect in one arm of a cross-species test costs 465 trials, while showing two arms agree within five percentage points costs 2,591 an arm, 5.6 times as many | toy 30.1 | **[P]** | Derived here | That a cross-species null means nothing without a declared equivalence margin, and that the version of the experiment which could decide costs 7,773 trials |
 | 30 | The two studies of the same dog used different dependent variables, a first porch visit against total time at the porch, so the case is unresolved by what was published rather than replicated or refuted | Wiseman et al. 1998 | **[E]** | Peer-reviewed | Why the best-known animal case is still open, and what would close it |
 | 30 | Of 729 claimed animal earthquake precursors across 160 earthquakes, only 14 are time series and 217 came from one event, so 98 per cent of the record has no baseline by construction | Woith et al. 2018 | **[E]** | Peer-reviewed | Why the largest body of animal reports cannot settle anything |
 | 30 | Fifteen monitored earthquakes would settle a claim of unusual behaviour on 30 per cent of pre-quake days against 5 per cent of ordinary days, and the review holds 160 earthquakes | derived here, toy 30.1 | **[E]** | Derived here | That the record lacked baselines rather than earthquakes |
@@ -40073,7 +40474,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 30 | Planarian memory persists through head regrowth as savings, meaning faster relearning rather than recall | Shomrat & Levin 2013 | **[E]** | Peer-reviewed | Where memory sits in tissue, which is a biology question |
 | 30 | Three of six claimed animal anomalies rest on a record with a measured baseline rate, and every case with a quantitative record has an ordinary account or a live mechanism question inside ordinary science | derived here, toy 30.1 | **[S]** | Derived here | What the class of animal clues has in common |
 | 8 | At fixed ion density Tegmark's own estimate scales as $T^{3/2}$, so cooling shortens that coherence time, while a channel limited by a mode's thermal occupation scales as $1/T$ and cooling lengthens it; over the 19.2 K from 37 °C to electrocerebral silence either changes by a factor of 1.1 | Toy 8.1, from the formula the section quotes | **[C]** | Derived here | The study's case that cooling does not act on coherence, which is the sharpest thing section 8 says to sections 1, 3 and 12 |
-| 8 | The three measured $Q_{10}$ values for cerebral oxygen consumption correspond to activation energies of 0.56, 0.66 and 1.16 eV and to log-log slopes in temperature of 23.0, 25.3 and 45.9, 15 to 31 times the steepest decoherence slope above | Toy 8.1, from Michenfelder & Milde 1991 and 1992 | **[C]** | Derived here | The identification of the temperature dependence of consciousness with enzyme chemistry rather than coherence |
+| 8 | The three measured $Q_{10}$ values for cerebral oxygen consumption correspond to activation energies of 0.54, 0.64 and 1.12 eV and to log-log slopes in temperature of 22.2, 24.5 and 44.3, 15 to 30 times the steepest decoherence slope above | Toy 8.1, from Michenfelder & Milde 1991 and 1992 | **[C]** | Derived here | The identification of the temperature dependence of consciousness with enzyme chemistry rather than coherence |
 | 8 | A measurement refutes the decoherence objection only if it closes at least 10 orders of magnitude, the gap between Tegmark's 10^{-13} to 10^{-20} s and 1 to 100 ms of neural dynamics | derived here from Tegmark 2000 | **[E]** | Derived here | What the central objection of sections 1, 3 and 8 would take to answer |
 | 31 | The resting EEG's broad-band spectral exponent steepened on loss of consciousness under xenon and propofol in every subject, while ketamine, which left experience reportable, kept a wakefulness-like broad-band decay and flattened only the 20 to 40 Hz part | Colombo et al. 2019 | **[E]** | Peer-reviewed | Section 31's seventh quantity, and the only one here that tracks reportable experience rather than responsiveness. Five subjects per agent |
 | 31 | The aperiodic exponent at steady state is 2.07 under propofol and 2.37 under sevoflurane, $p=0.039$ | Shen et al. 2026 | **[E]** | Peer-reviewed | The only numerical exponents the study quotes; the 0.30 between them is a factor of 2 per decade of frequency |
@@ -40252,7 +40653,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 35 | Of three readings of a ground vaster than consciousness, all three have some published mathematics, one names a parameter that could be made large, and one reaches a checkable prediction, which is that some impairments of brain function should enrich inner life | toy 35.5 | **[S]** | Derived here | That the readings can be ordered by what could ever show them, rather than treated as equally empty or equally strong |
 | 35 | The two case classes consistent with that prediction, psilocybin's decreases-only imaging and 124 reported cases of terminal lucidity, were both collected for other purposes, so the prediction is supported only by cases chosen after the fact | sections 29, 34 | **[S]** | Argument | That the one prediction a ground reading reaches has not been tested, rather than having passed |
 | 36 | A quantity shared by both arms of a differential measurement cancels exactly, whatever its size: the estimate stays within 0.005 of zero across twenty orders of magnitude | derived here, toy 36.02 | **[E]** | Derived here | Why reporting nothing is not evidence that there is nothing |
-| 36 | At a true scale of 1 TeV, two hidden dimensions need R = 2.41 mm, 62 times the 38.6 um the torsion balance reaches, so the measurable dilution picture is already excluded | derived here from Arkani-Hamed et al. 1998 | **[E]** | Derived here | That a dilution account predicts nothing until it states a scale and a volume |
+| 36 | At a true scale of 1 TeV, two hidden dimensions need R = 0.47 mm, 12 times the 38.6 um the torsion balance reaches, so the measurable dilution picture is already excluded | derived here from Arkani-Hamed et al. 1998 | **[E]** | Derived here | That a dilution account predicts nothing until it states a scale and a volume |
 | 36 | The part of a maximally entangled whole of ten qubits is up to 5 bits short while the whole stays at zero entropy, and no local measurement shows which whole it belongs to | Nielsen & Chuang 2010 | **[E]** | Textbook | The sampling analogy, which supports sections 9 and 21 and argues against 13 and 22 |
 | 36 | Summing a per-observer effect of one per cent of a standard deviation needs 116,790 observers, and a closed-loop residue of half a standard deviation needs 47 sittings | derived here, toy 36.05 | **[P]** | Derived here | The price of the two escapes from no contrast that can be priced |
 | 36 | Either the field touches the matter that reports, so a person is an instrument for it, or it touches nothing reportable, so no report is about it | derived here | **[S]** | Argument | Why only-perceivable-by-being-conscious survives in a narrow form and not a strong one |
@@ -40284,7 +40685,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 39 | Meaning and interpretation appeared in 22 of 100 researcher descriptions and 41 of 100 experiencer descriptions, p = .004, while physical circumstances went 77 to 26 | Greyson 2023 | **[E]** | Peer-reviewed | Why the record is interpretation-heavy where the words are wanted |
 | 39 | A composite built by union collects rare features in proportion to pool size, reaching all 40 of a modelled set by 465 accounts, so pooling distorts more as it grows | derived here, toy 03 | **[E]** | Derived here | Why a composite needs a stated frequency threshold |
 | 39 | A five-word reported message is 61 bits at log2(5,000) a word, so no capacity argument in this study bears on it, while a full life replay is 1.2e11 to 2.4e16 bits | derived here, toy 04 | **[E]** | Derived here | Where the bandwidth objections stop applying |
-| 39 | 113 experiencers give 80 per cent power against a 0.1 per cent floor at a one-in-ten reporting rate, which is 1.8 years across 25 hospitals | derived here, toy 05 | **[E]** | Derived here | What the study that would settle this costs |
+| 39 | 29 experiencers give 80 per cent power against a 0.1 per cent floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals | derived here, toy 05 | **[E]** | Derived here | What the study that would settle this costs |
 | 39 | Nobody has published the fraction of near-death messages that arrived in words rather than as direct knowing, so every claim about what people were told concerns an unmeasured subset | derived here, toy 02 | **[S]** | Derived here | The first thing a single interview question would fix |
 | 5 | Zero offset ignitions in 655 prefrontal electrodes bound the share of igniting sites at 0.456 % (one-sided 95 %), but the same zero across the 31 patients those electrodes came from bounds it only at 9.21 %, 20.2 times looser | toy 5.5, counts from Cogitate Consortium 2025 | **[C]** | Derived here | Which bound is right depends on whether GNW is read brain by brain or site by site, so the strength of the test's best-known null is a question about the theory |
 | 5 | The exploratory pass of the same test found one prefrontal electrode with the predicted onset-and-offset pattern, in the inferior frontal sulcus at 0.15 s after each edge, which loosens the electrode bound to 0.722 % | Cogitate Consortium 2025 | **[C]** | Peer-reviewed | "None of 655" is the preregistered count, not the complete one |
@@ -40309,7 +40710,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 31 | A brain's alpha rhythm, falling as 1/r³ from 3 cm, reaches that floor at 0.74 m, and following it to the antipodal baseline would take 2.61e43 s | derived here, toy 31.4 | **[E]** | Derived here | The field route closed at any useful distance by thermodynamics rather than engineering |
 | 31 | The metabolic floor and the complexity index must disagree on between 0.7 and 11.3 per cent of patients, and 21 patients tell independent errors from nested | derived here from Stender et al. 2016 and Casarotto et al. 2016 | **[C]** | Derived here | Whether the two clinical cutoffs measure the same thing |
 | 11 | Two spatially separated, shielded subjects showed correlated EEG departures in most non-stimulated subjects, with no biophysical mechanism known to the authors, and the journal printed two comments with replies | Wackermann et al. (2003), PubMed record | **[C]** | Peer-reviewed | The one two-site recording in a mainstream journal that the protocols in sections 13, 22 and 32 descend from |
-| 11 | Replacing the published six-channel rig with a 256-channel cap sampled at 500 Hz offers 10,667 times as many places to find a departure and raises the subjects needed for d = 0.3 from 78 to 272 | derived here, toy 11.1 | **[E]** | Derived here | That the thing to buy for this design is a preregistered channel, not a denser cap |
+| 11 | Replacing the published six-channel rig with a 256-channel cap sampled at 500 Hz offers 10,667 times as many places to find a departure and raises the subjects needed for d = 0.3 at 80 per cent power from 135 to 372 | derived here, toy 11.1 | **[E]** | Derived here | That the thing to buy for this design is a preregistered channel, not a denser cap |
 | 13 | The one brain-to-brain interface built, with EEG senders and magnetic stimulation of a receiver's occipital cortex over the Internet, reached 81.25 per cent on a binary choice across five groups of three, which is 0.304 bits a decision | Jiang et al. 2019; toy 13.2 | **[E]** | Peer-reviewed | That deliberate engineering between two brains carries about a third of a bit at a time, which is the only measured rate any claim can be compared against |
 | 34 | Synapse elimination in human cortex is heterochronous: ended by age 12 in auditory cortex, extending to midadolescence in prefrontal | Huttenlocher & Dabholkar (1997), PubMed record | **[E]** | Peer-reviewed | That the filter idea must name its tissue before it predicts an age at which anything changes |
 | 34 | In 103 subjects aged 5 to 32, 221 scans, projection and commissural tracts matured by late adolescence while association tracts went on past it | Lebel & Beaulieu (2011), PubMed record | **[E]** | Peer-reviewed | The third and latest of the three filter-tightening milestones, about 20 years from the first |
@@ -40321,7 +40722,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 20 | A reported genetic marker for psychic ability rests on one intronic variant found in 7 of 9 controls and no case, with no protein-coding difference and no statistical test reported | Wahbeh et al. (2021), PubMed record | **[S]** | Peer-reviewed | The only biological marker claim this study has found, and the authors' own reading is random sampling |
 | 20 | With 13 cases and 9 controls the most extreme table possible gives p = 2.01e-6, which misses the genome-wide variant threshold by 40 times | derived here, toy 20.1 | **[E]** | Derived here | That the design could not have established a single-variant finding however the data had fallen |
 | 20 | An independent replication of the global-consciousness result needs 110 events to detect 0.327 standard deviations an event, the cheapest decisive test in section 20 | derived here from Nelson 2024 | **[S]** | Derived here | The claim that nobody outside the project has run the test that would settle it |
-| 20 | Showing the bilking arm of a presentiment experiment empty, within half the claimed effect, takes 1,060 sessions, four times the 265 the standard arm needs | derived here from the meta-analytic $ES=0.21$ | **[S]** | Derived here | The reading that the absence half of a retrocausal design is its expensive half |
+| 20 | Showing the bilking arm of a presentiment experiment empty, within half the claimed effect, takes 1,350 sessions, five times the 265 the standard arm needs | derived here from the meta-analytic $ES=0.21$ | **[S]** | Derived here | The reading that the absence half of a retrocausal design is its expensive half |
 | 20 | The 70 surveys that confirmed the QQ equality establish that it holds to about a tenth, not that it holds exactly, because catching a deviation of 0.05 takes 4,672 respondents an order | derived here | **[C]** | Derived here | How far the quantum cognition result constrains the model |
 | 90 | The one published test of morphic resonance this study has found reports that 101 participants identified real and imitative characters at a similar rate, failing to confirm the earlier result | Roe & Hitchman (2011), portal record | **[S]** | Peer-reviewed | Why morphic resonance has no section here: what it needs first is a formal statement, not an experiment |
 | 90 | Thirty-six functions in the study returned a value that no caller anywhere read, and no test called any block function at all, so every figure printed into the README reached it by a different path from the figure a test pinned | derived here, tools/check_ignored_returns.py | **[E]** | Derived here | A new gate, and 39 block returns now read by the test suite |
@@ -40807,7 +41208,7 @@ So the thing to watch is not whether more microtubule drugs delay anaesthesia. I
 
 **The experiment, which the radical-pair authors propose themselves.** Their model agrees with the measured potencies only for external magnetic fields up to about 2,525 µT, which comfortably includes the Earth's 25 to 65 µT. At fields roughly two orders of magnitude above the geomagnetic one, it predicts that xenon 131 would become more potent than has been observed. So measuring isotope potency inside a controllable magnetic field is an out-of-sample test of a fitted model, and the fit does not get to choose the answer.
 
-The sizing is modest on the reading that makes the effect large, and not on the other one. If the published ± are deviations, the effect is 5.8 standard deviations and a replication is limited by what it takes to estimate a dose at which half the animals respond rather than by statistical power, so the original study's 20 animals an arm is the sensible unit. If they are standard errors, section 31's arithmetic asks for 185 an arm, and a field-dependence design built on 20 would be underpowered before it started. Size it for the worse reading. A design with two isotopes crossed against three field levels, the geomagnetic field, about 2.5 mT and about 25 mT, is six cells and roughly 120 animals. For an effect this large that is a small study, and nobody has run it in the eight years since the original.
+The sizing is modest on the reading that makes the effect large, and not on the other one. If the published ± are deviations, the effect is 5.8 standard deviations and a replication is limited by what it takes to estimate a dose at which half the animals respond rather than by statistical power, so the original study's 20 animals an arm is the sensible unit. If they are standard errors, section 31's arithmetic asks for 185 an arm, and a field-dependence design built on 20 would be underpowered before it started. Size it for the worse reading. A design with two isotopes crossed against three field levels, the geomagnetic field, about 2.5 mT and about 25 mT, is six cells, and at 185 an arm that is 1,110 animals. Until v1.3.0 this page put that design at roughly 120 animals, which is 20 an arm: the better reading's number, written two sentences after saying a design built on 20 would be underpowered before it started. The gap between 120 and 1,110 is the entire cost of the ambiguity in the published uncertainties, and closing it needs no animals at all, only an answer from the original authors on whether their figures are deviations or errors. Nobody has run the experiment in the eight years since the original on either sizing.
 
 **[Speculative]** If the field dependence appears, the consequences run in two directions at once. It would be the first out-of-sample confirmation of a quantum mechanism in a consciousness-adjacent measurement, and it would simultaneously make the mechanism molecular rather than mental, which weakens the Orch OR reading rather than strengthening it. If the field dependence does not appear, the radical-pair model is out and the isotope effect still stands unexplained, which is the more interesting outcome of the two, because an unexplained 5.8-sigma effect with the classical handle held fixed is exactly the kind of thing this study was built to notice.
 
@@ -40847,7 +41248,7 @@ recorded in the tool with its reason rather than counted as a fault.
 ### Still open
 
 48. **Vasiliev's own report has not been read.** The Faraday-cage claim that the shielding row and section 22 both lean on is taken from the Society for Psychical Research's encyclopedia, which sources it to a popular book of 1973 rather than to Vasiliev's own 1962 report, gives no trial count, and quotes a sympathetic reviewer's criticism that the experiments are not described in the detail a scientific publication would expect. *Experiments in Distant Influence* is not reachable from here. Until someone reads it, the number of trials behind the foundational shielding claim is unknown, and this study states that rather than repeating the claim as though it had a sample size.
-49. **No study has shielded the band that is actually open.** Of the five shielding and distance results, four bound the megahertz band and above, which no account of telepathy proposes, and one bounds the band below a kilohertz. A mu-metal enclosure would close the open band for a few hundred dollars, and nobody has reported running one. Whether a null inside one exists unpublished cannot be established from here.
+49. **The band that is actually open has been shielded once, by two sessions.** Of the five shielding and distance results, four bound the megahertz band and above, which no account of telepathy proposes, and one bounds the band below a kilohertz: Deep Quest, whose 170 m of seawater section 92 prices at 57.2 dB at 76 Hz, on two reported sessions. Until v1.3.0 this check was headed "no study has shielded the band that is actually open", which its own next clause contradicted. A mu-metal enclosure would close the open band for a few hundred dollars, and nobody has reported running one. Whether a null inside one exists unpublished cannot be established from here.
 50. **Whether the random-generator experiments whitened their output, and how, could not be read.** The profile page shows that one exclusive-or of two bits raises the bits a steady 1e-3 nudge needs by 250,000 times, and that exclusive-or against a regular template cancels a steady bias exactly. Whether the PEAR programme and the Global Consciousness Project applied either step to the stream they analysed, or only to a hardware calibration channel, decides whether their nulls bear on a steady nudge at all. Neither programme's instrument papers could be reached from here. Until they are, the arithmetic stands as a design lesson and not as a reading of their results, and the pages that cite it say so.
 51. **Settled in round 79: every figure in the claims table is now recomputed.** The gate `tools/check_claim_figures.py` checks each figure a claims row states against the output and the source of the toy that row cites. Eleven figures once failed it, each checked by hand and recorded with its derivation, because each was arrived at in the prose: unit conversions, an antilog, and divisions of two figures from different toys. All eleven now sit in the toy that cites them, and the gate passes with nothing excused by hand across 378 figures in 130 rows. Moving them turned up two faults the hand checks had been covering. The claims table stated the pooled EEG timing arm at 2,729 trials a pair where its own section and its own toy both say 2,684, so the table contradicted the page it summarises and the note excused it as a figure the toy "argues against rather than computes", which was not true. And the gate itself matched a toy's number anywhere in a cache filename, so in sections 1 to 5, where a section number and a toy number can collide, it read that section's first toy while judging a row citing a different one: section 5's posterior of 83.1 per cent was recorded as prose arithmetic when toy 5.5 prints it. Both are fixed. The lesson is recorded in the gate: a hand check is a promise that someone looked, and these two slipped through exactly there.
 52. **For 60 of the claims rows graded as read, the sources list does not say how the paper was read.** Found in the issues pass of 24 December. The provenance gate added earlier that day only looks at entries that state a figure in the sources list itself, so an entry that states none can still carry a section's figures on its authority, which is how the Transparent Psi entry escaped it. `tools/check_source_provenance.py` now counts these and fails if the number grows, so the gap cannot widen while it is worked down. Clearing it means re-reading those papers, one at a time, and writing what was actually read; writing a provenance note for a paper nobody has re-read would be worse than leaving the gap visible.
@@ -41657,6 +42058,53 @@ one of them passed every gate, because a gate holds a figure to the toy that com
 cannot tell whether the physics in the toy is right. A reader who quoted any figure from 1.0.0
 should check that list.
 
+Version 1.3.0 corrects sixteen more faults, found in two rounds on 24 and 25 December 2026. The
+first put the twenty-one sections no earlier round had examined to an outside AI review and
+checked every displayed equation against the figure quoted beside it; the second audited those
+nine corrections themselves, which is how seven more were found, three of them introduced or left
+behind by the first nine. The pattern in this round is narrower
+than the last and worth stating plainly: six of the nine are cases where the equation printed on
+the page and the program behind it answer different questions, and four of those six are
+statistical, a formula sized for detecting an effect used to show one absent, or a two-sample
+formula used on a one-sample design. No gate here can see any of them, because in every case the
+figure and the program agreed; what disagreed was the equation beside the figure.
+
+Version 1.4.0 corrects nothing. It adds four ways in: a Start Here page, three reading paths by
+background rather than by topic, twelve terms in the glossary beside the symbols, and an
+eight-concept pilot that names where each section's three levels already are. All of it is
+navigation over text that was already here. Not a line of the 39 sections was rewritten for it.
+
+One design point is worth stating, because it is what makes an accessible layer safe to add to a
+study whose labels matter more than its prose. The educational pages state no claim of their own.
+Where a claim is needed they carry a marker, and the build replaces it with that section's own
+status line and its own falsifiers. So a reader who stops at the plain-language end meets exactly
+the label and the falsifier that a reader who works through the formula meets, and since nothing
+is copied there is no second version to drift. Two things hold the arrangement, and it is worth
+saying which does what. A nineteenth gate, `tools/check_education.py`, checks that every concept
+carries a marker naming a real section, that every link resolves to a heading that exists, that no
+educational page attaches a status or a measured figure by hand, that the glossary entries are
+classified and unique, and that the whole addition stays inside a 3,000-word budget. What it does
+not do is generate the panel or compare it with its section: that is `build_readme.py`'s work, and
+`tests/test_education.py` covers the seam, checking for every concept that the panel holds its
+section's own status and falsifiers word for word, and that a panel follows its section when the
+section changes. Twenty-two tests in all, most of them breaking the pages one fault at a time and
+requiring the gate to notice, two of them changing a section's status and then its falsifier and
+requiring the panel to follow, because the five machinery faults above were every one of them found
+in a gate that had been passing while wrong.
+
+What that gate cannot do is judge whether a plain sentence is accurate or a definition correct.
+That needs a reader, and none of this has had one.
+
+Two statements on the Start Here page were corrected before release, both caught by an outside
+review and neither catchable by any gate here. The page said a claim's label travels with it into
+the plain-language parts, which contradicts the rule stated at the top of this study: the plain
+summaries and the criticism lists carry no tags. And it said every figure is printed by a program
+you can run, five lines before telling the reader that a row marked "derived here" does its
+arithmetic in prose instead. Neither is a figure or a status tag, so the new gate could not have
+seen either, and the gate's own description of itself was meanwhile stronger than the gate. All of
+it is fixed. A page written to tell a reader where this study is weakest had contained two claims
+of exactly the kind it warns about, which is the most useful thing about this release to know.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.
@@ -41677,6 +42125,7 @@ scratch and put the same questions to two AI reviews, and corrected in version 1
 round of that audit went after the equations written for this study rather than its arithmetic,
 which is why the entries below it are mostly about what a model demonstrates rather than about a
 number: four of them are cases where the prose claimed something the equation does not produce.
+The third and fourth rounds, corrected in version 1.3.0, are the last sixteen rows.
 
 | Where | It said | It says now | Conclusion |
 |---|---|---|---|
@@ -41705,6 +42154,23 @@ number: four of them are cases where the prose claimed something the equation do
 | The samplers page, the alpha band | "the alpha rhythm's 4 Hz" | 4 Hz is the width of the band, not the frequency, and the figure is conditional on it: at 100 Hz the gap is still $1.0\times10^{6}$ | Survives for any band a brain rhythm could supply |
 | 38, fresh water | Fresh water should work a tenth as well as brine | 96 times less for a droplet film and 26 times less for an unbroken 1 cm sheet. A tenth is the ratio of skin depths, not of attenuations | Survives as a graded prediction, which is what a blind comparison would show |
 | 2, the cost of an exact $\Phi$ | An hour of the machine that built this README reaches about fifteen nodes and a year about twenty-two, from a wall-clock timing the toy measured and printed | Fifteen and twenty-one, computed at a stated reference rate of $10^{-7}$ s per evaluation. The toy still measures its own rate and checks it against the reference, and prints no wall-clock number | Survives, one node lower. See below: this is the fault that kept the build from reproducing itself |
+| 37, the channel nudge | $\delta = 0.01$ gives 8.56 µW | The equation with $\delta = 0.01$ gives 17.1 µW. 8.56 µW is $\delta = 0.005$, the one per cent read as a relative shift, which is what the toy computes | Survives: the objection fails by five orders on either reading |
+| 9, the agent kernel | $E = P\,D\,A$ is the experience-to-experience kernel | $E = D\,A\,P$. $PDA$ composes to a world-to-world kernel and gives $\pi=(0.519,0.481)$ with $h=0.967$, not the (0.563, 0.437) and 0.956 the page quotes | Survives: the toy always computed $DAP$, and only the printed equation was wrong |
+| 20, the absence tests | A margin of half the claimed effect takes 1,060 sessions an arm, and a margin of 0.05 takes 4,672 | 1,350 and 5,952. An equivalence test at true equality needs both of its one-sided tests to pass, which costs 27 per cent more than detection at the same margin | Survives, and strengthens: the bilking arm is dearer still |
+| 30, the cross-species margins | Agreement within five points costs 2,033 trials an arm, within ten 508, within fifteen 226, and the deciding version 6,099 | 2,590, 648, 288 and 7,771, by the same equivalence correction | Survives, and strengthens: the asymmetry in cost is larger than the page claimed |
+| 39, the target-fact study | 113 experiencers at a one-in-ten reporting rate, which is 1.8 years across 25 hospitals | 29, which is half a year. The 0.1 per cent floor is a known rate and not a sampled arm, so the test is one-sample; and at that floor the normal approximation fails badly, so the count is now exact | Survives, and strengthens: the study is four times cheaper than claimed |
+| 4, the field of an assembly | The field is $(1/4\pi\varepsilon_0)\sum_k[3(\mathbf p_k\cdot\hat{\mathbf u}_k)\hat{\mathbf u}_k-\mathbf p_k]/r_k^3$ for sources the toy calls current dipoles | A current dipole in conducting tissue is $(1/4\pi\sigma)\sum_k[\ldots]$. The vacuum form fed A m does not even give V/m | Survives: the toy maps relative geometry and phase, which the constant does not touch |
+| 1, the Khan replication | A replication needs 46 per group, or 441 on the other reading of the eight rats | Neither. The experiment was within-subject, eight rats measured before and after, so an independent-groups interval sizes the wrong design, and a paired size cannot be recovered from a reported $d$ alone | Does not survive: the published result fixes no replication size, and the page now says so |
+| 36, the dilution radius | Two hidden dimensions at 1 TeV need $R = 2.41$ mm | 0.47 mm. Section 23 defines $M_{\rm Pl}$ as the reduced Planck mass and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens: the measurable dilution picture is excluded by more, not less |
+| 11, the denser cap | Holding an effect of $d=0.3$ goes from 78 subjects to 272 | 135 to 372. $(z/d)^2$ is the size at which the expected statistic lands on the threshold, which is 50 per cent power, and the rest of the study uses 80 | Survives: the factor is 2.8 rather than 3.5 |
+
+| 91, two claims rows | Section 1 needs 46 per group or 441; section 20's bilking arm takes 1,060 sessions | The sections had already been corrected and these rows had not followed them | Survives: the rows now say what their sections say |
+| 30, rounding | 2,591 an arm printed as 2,590, and three arms as 7,771 | A sample size rounds up, and every arm has to reach the minimum, so three arms is three times the rounded arm and not the rounded total | Survives: the figures move by one and two |
+| 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the *thermal* floor. This page's own next bullet says the floor a neuron clears is higher, so the field is below the floor by about forty times on the kinder reading of the channel-noise figure | Does not survive as stated: the position is weaker than the page claimed, not merely uncomfortable |
+| 94, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
+| 95, open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
+| 8, the Arrhenius conversion | Ea = 0.56, 0.66 and 1.16 eV, slopes 23.0, 25.3 and 45.9 | 0.54, 0.64 and 1.12 eV, slopes 22.2, 24.5 and 44.3. A Q10 measured over an interval fixes Ea from its endpoints; a forward 10 K step from the midpoint overstates it by 3.3 per cent | Survives, and barely moves: metabolism still answers to temperature 15 to 30 times more steeply than any decoherence channel |
+
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -41730,6 +42196,29 @@ one inside a sentence that names the date the figure was retired, and nowhere el
 the same lesson as the table: a check is only evidence about what it actually checks, and a check
 nobody has watched run is not evidence at all.
 
+A second hole in the checking sits beside the first and was found the same way. `check_claim_figures.py`
+holds a claims row's figures to the toy that row cites, so a row citing no toy, one marked "derived
+here", is checked by nothing at all. That is how two rows went on stating figures their own sections
+had already retired. Between them, the untoyed claims rows and the unchecked prose equations are
+where every fault in these last two rounds lived.
+
+A fourth fault of the same kind is fixed in 1.3.0, and it is the worst of them, because it meant
+no gate here had run on anybody's machine but the author's since the scipy imports went in.
+`requirements.txt` declared numpy and matplotlib but not scipy, which three toys import at the
+top of the file, so a clean checkout installed from that file could not import them and the
+continuous-integration run failed at the tests before reaching a single gate. It passed locally
+the whole time, because the machine the study was written on already had scipy. A dependency
+file that does not list a dependency is the same failure as a gate that cannot run, one step
+further out: the checks were real, and nothing was running them. Anyone rebuilding from a
+version before 1.3.0 should install scipy by hand.
+
+And a fifth, found by the correction that tripped it: `check_shared.py` matched a retired figure
+anywhere in a page's text, so when section 30's figure was rounded up from 2,590 to 2,591 the
+gate read the retired "591 an arm" inside "2,591 an arm" and reported a page as stating a figure
+it had just corrected. It now requires a figure's first digit not to be preceded by a digit, a
+comma or a point. A gate that cannot tell a number from the end of a larger number was, for as
+long as it stood, reporting on something other than what it claimed to check.
+
 Two things in that table are worth a reader's attention more than the arithmetic. The xenon
 entry is the only one that costs the study a conclusion rather than a number, and it is the
 entry that matters most, because sections 1 to 6 had leaned on it. And the samplers page
@@ -41746,7 +42235,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 Physics and the origin of consciousness: a working study.
-Working draft v1.2.0, built 2026-12-25. Not peer reviewed.
+Working draft v1.4.0, built 2026-12-25. Not peer reviewed.
 ```
 
 `CITATION.cff` in the repository root carries the same details in the format GitHub reads, so

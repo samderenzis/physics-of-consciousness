@@ -8,15 +8,15 @@ Every firing neuron moves charge, and the brain as a whole produces an electroma
 
 ### Core formula
 
-The field of a current or charge dipole $\mathbf p$ at distance $r$ in direction $\hat{\mathbf u}$, summed over neurons:
+The field of a current dipole $\mathbf p$ at distance $r$ in direction $\hat{\mathbf u}$, in a medium of conductivity $\sigma$, summed over neurons:
 
-$$\mathbf E(\mathbf r)=\frac{1}{4\pi\varepsilon_0}\sum_k\frac{3(\mathbf p_k\cdot\hat{\mathbf u}_k)\hat{\mathbf u}_k-\mathbf p_k}{r_k^3}$$
+$$\mathbf E(\mathbf r)=\frac{1}{4\pi\sigma}\sum_k\frac{3(\mathbf p_k\cdot\hat{\mathbf u}_k)\hat{\mathbf u}_k-\mathbf p_k}{r_k^3}$$
 
 and the amplitude of $N$ oscillating sources with phases $\phi_k$,
 
 $$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ \begin{cases}N & \text{synchronous}\\ \sqrt N & \text{random phases}\end{cases}$$
 
-- $\varepsilon_0$: vacuum permittivity; $\mathbf p_k$: dipole moment of neuron $k$; $r_k$: distance.
+- $\sigma$: tissue conductivity, 0.3 S/m for grey matter; $\mathbf p_k$: current dipole moment of neuron $k$, in A m; $r_k$: distance. A neural source is a current dipole and not a charge dipole, and putting A m into the $1/4\pi\varepsilon_0$ form does not even give V/m, which is the error this page carried until v1.3.0.
 - $A_N$: summed field amplitude; for $N=10^6$ synchrony gives a thousandfold stronger field (toy 4.1 shows the same $N$ against $\sqrt N$ scaling up to $N\approx3\times10^4$).
 
 Synchrony itself can arise through the field. Toy 4.4 uses the Kuramoto model, in which oscillators with spread of natural frequencies $\sigma$ (Gaussian) lock above a coupling $K_c=2\sigma\sqrt{2\pi}/\pi$; with $\sigma=1$ the toy finds the order parameter rising from 0.05 below $K_c=1.596$ to 0.98 at strong coupling.
@@ -95,8 +95,14 @@ $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$.
 What this settles. The threshold is a property of neural tissue and not of the stimulator, so
 better electrodes will not lower it, and the 4 to 6 mA price above is not a temporary
 engineering problem. It also makes this section's own position uncomfortable rather than
-refuted: the endogenous field, at roughly 1 mV/mm or less, sits at the noise floor of the very
-neurons it is supposed to act on. A mechanism operating there is marginal by construction. It
+refuted: the endogenous field, at roughly 1 mV/mm or less, sits at the *thermal* floor, and the
+bullet above says the floor a real neuron has to clear is higher than that one. How much higher
+turns on whether the three orders of magnitude is a ratio of variances or of amplitudes, which
+the source does not settle here: read as variances it puts the channel-noise floor near 40 mV/mm,
+and as amplitudes near 1,300 mV/mm. Either way the field is below the floor rather than at it, by
+a factor of about forty on the kinder reading. Until v1.3.0 this page said it sat at the floor,
+which took the thermal figure for the real one and contradicted the bullet directly above it. A
+mechanism operating below the floor is weaker than marginal. It
 is not ruled out, because a signal at the floor still shifts a threshold crossing some of the
 time, which is what toy 4.1 and the stochastic-resonance literature describe. But it cannot be
 comfortable, and any version of this theory that needs the field to carry much influence is
@@ -231,9 +237,12 @@ N =   29763: synchronous     29763   random phases     181.8   sqrt(N) =    172.
 """Level 2 - the field of a neural assembly: superposed dipoles, aligned versus disordered.
 Status: [Established] (labels as in the README's label table).
 
-Each active patch of cortex is modelled as a current dipole p_i. The field at
-r is E(r) = sum_i (1 / 4 pi eps0) [3 (p_i . u) u - p_i] / |r - r_i|^3, with u the
-unit vector from the dipole to r. The toy maps |E| in a plane for an aligned
+Each active patch of cortex is modelled as a current dipole p_i, in A m. A
+current dipole in a conducting medium is not an electric dipole in vacuum: the
+field is E(r) = sum_i [3 (p_i . u) u - p_i] / (4 pi sigma |r - r_i|^3), with
+sigma the tissue conductivity and u the unit vector from the dipole to r.
+Putting a current dipole into the 1 / 4 pi eps0 form does not even give V/m,
+which is the error this toy carried until v1.3.0. The toy maps |E| in a plane for an aligned
 assembly and a disordered one and plots the 1/r^3 fall-off far away: aligned
 dipoles reach much further, disordered ones cancel.
 """
@@ -241,7 +250,9 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import EPS0, np, plt, rng, savefig, quick_flag  # noqa: E402
+from _common import np, plt, rng, savefig, quick_flag  # noqa: E402
+
+SIGMA = 0.3              # S/m, grey-matter conductivity at low frequency
 
 
 def field(points, pos, mom):
@@ -251,14 +262,14 @@ def field(points, pos, mom):
         dist = np.linalg.norm(d, axis=-1, keepdims=True)
         u = d / dist
         E += (3 * (u @ p)[..., None] * u - p) / dist**3
-    return E / (4 * np.pi * EPS0)
+    return E / (4 * np.pi * SIGMA)
 
 
 def main(quick=False):
     gen = rng(10)
     n = 40
     pos = np.c_[gen.normal(0, 2e-3, n), gen.normal(0, 2e-3, n), np.zeros(n)]
-    aligned = np.tile([0, 1e-12, 0], (n, 1))                      # arbitrary dipole strength
+    aligned = np.tile([0, 1e-12, 0], (n, 1))     # A m, one pyramidal neuron's order
     ang = gen.uniform(0, 2 * np.pi, n)
     disordered = 1e-12 * np.c_[np.cos(ang), np.sin(ang), np.zeros(n)]
     g = 80 if quick else 160
@@ -292,8 +303,8 @@ if __name__ == "__main__":
 Output of `python run_toys.py 04/02 -v`:
 
 ```text
-aligned   : |E| at 1 cm = 3.280e+05, at 1 m = 3.591e-01 (ratio 9.1e+05)
-disordered: |E| at 1 cm = 3.143e+04, at 1 m = 5.434e-02 (ratio 5.8e+05)
+aligned   : |E| at 1 cm = 9.680e-06, at 1 m = 1.060e-11 (ratio 9.1e+05)
+disordered: |E| at 1 cm = 9.277e-07, at 1 m = 1.604e-12 (ratio 5.8e+05)
 ```
 
 ![the field of a neural assembly: superposed dipoles, aligned versus disordered](../figures/04_cemi_field/02_dipole_field_map.png)

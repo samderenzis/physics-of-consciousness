@@ -206,7 +206,7 @@ file was written and then widened, and they are listed in
 | 37,836 | preregistered trials in the Transparent Psi Project (Kekecs et al. 2023) | 13, 18, 20 |
 | 655 | prefrontal electrodes in the 2025 adversarial test's offset analysis | 02, 05, 34 |
 | 0.919 | phi in bits of the XOR triad and the copy pair under the exclusion rule | 02, 07, 30 |
-| 1.16 eV | the upper activation energy for cerebral oxygen consumption, the lower being 0.56 | 08, 31 |
+| 1.12 eV | the upper activation energy for cerebral oxygen consumption, the lower being 0.54 | 08, 31 |
 | 1.01 | the radius in units of r_s where outside clocks run ten times fast | 16, 17 |
 | 8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
 | 2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |

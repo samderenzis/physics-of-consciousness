@@ -202,7 +202,13 @@ $$W = k_B T \ln\!\left(\frac{p + \delta}{1 - p - \delta} \cdot \frac{1 - p}{p}\r
 
 which for $p = 1/2$ and small $\delta$ is $W \approx 4 k_B T \delta$. Over $N$
 channels gating at rate $f$ the power is $P = N f W$. With $N = 10^{14}$,
-$f = 10^3$ Hz, $T = 310$ K and $\delta = 0.01$ this is 8.56 µW.
+$f = 10^3$ Hz, $T = 310$ K and $\delta = 0.005$ this is 8.56 µW. The one per
+cent above is a relative shift, which at $p = 1/2$ moves the open probability to
+0.505; read instead as a whole percentage point, $\delta = 0.01$ gives 17.1 µW,
+and nothing below turns on which reading is taken. $W$ is the shift in the
+channel's equilibrium bias, and multiplying by $N f$ prices that as paid afresh at
+every gating event, which is a ceiling rather than a derivation: a bias held by a
+standing field is paid once, so the true cost is lower and the conclusion stronger.
 
 The selectivity question has its own relation. For a coupling that scales with
 distance from equilibrium, the ratio between two systems is the ratio of their

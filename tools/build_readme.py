@@ -13,7 +13,8 @@ open checks, how to run the toys, and the sources.
 
 The hand-written sources are docs/source/00_header.md, 01_notation.md,
 02_find_your_idea.md, 03_methods.md, parts/part_N.md, sections/NN_*.md,
-04_keep_in_mind.md, 05_when_physics_had_to_catch_up.md,
+04_keep_in_mind.md, 05_when_physics_had_to_catch_up.md, 06_start_here.md,
+07_reading_paths.md, 08_three_levels.md,
 90_synthesis.md, 91_claims.md, 95_open_checks.md, 96_limitations.md,
 98_running.md and 99_sources.md. Sections are grouped into three Parts (PARTS below) but keep
 their numbers, so cross-references and toy paths stay valid.
@@ -21,6 +22,10 @@ their numbers, so cross-references and toy paths stay valid.
 Each section file may contain the marker <!-- TOYS NN -->, which is replaced
 by a table of that section's five toys and, for each toy, a collapsible block
 with its code, the text it prints and its figure.
+The educational pages may contain the marker <!-- CANON NN -->, which is
+replaced by section NN's own status line and its own predictions and
+falsifiers, lifted from its source. Those pages therefore hold no second copy
+of a claim that could drift away from the section it came from.
 The line "**Working draft vX, built YYYY-MM-DD.**" is stamped under the title:
 the version comes from docs/VERSION and the date is today's (UTC), or the
 date given by the SOURCE_DATE_EPOCH environment variable when it is set.
@@ -230,6 +235,30 @@ def relink(files):
 SECTION_PATHS = {}
 
 
+def canon_block(section_num):
+    """Section NN's status line and falsifiers, lifted from that section's source.
+
+    A reader who enters at the plain summary has to meet the same label and the
+    same falsifier as a reader who enters at the formula, or the beginner route
+    quietly becomes the confident one. Generating this block means the
+    educational pages keep no copy of their own: there is nothing to go stale,
+    the drift check already covers it, and tools/check_education.py only has to
+    show that every educational entry carries one.
+    """
+    path = section_files()[int(section_num)]
+    text = open(path, encoding="utf-8").read()
+    title = text.split("\n", 1)[0].lstrip("# ").strip()
+    # 36 sections bold the status line and sections 37 to 39 do not, so accept both
+    status = re.search(r"\n(\*{0,2}Status:.*?)\n\n", text, re.S)
+    falsifiers = re.search(r"\n### Predictions and falsifiers\n(.*?)(?=\n### )", text, re.S)
+    assert status, f"section {section_num} states no status line"
+    assert falsifiers, f"section {section_num} states no predictions and falsifiers"
+    return "\n".join([
+        f"**Canonical panel, from [{title}](#{slug(title)}).** "
+        "Its status and its falsifiers, in that section's own words:",
+        "", status.group(1).strip(), "", falsifiers.group(1).strip()])
+
+
 def section_files():
     found = {}
     for f in sorted(glob.glob(os.path.join(SRC, "sections", "*.md"))):
@@ -270,8 +299,11 @@ def main():
     for n, f in secs.items():
         text = open(f, encoding="utf-8").read()
         sec_text[n] = re.sub(r"<!-- TOYS (\d\d) -->", lambda m: toy_block(m.group(1), run), text).strip()
-    front = [read(n).replace("<!-- SHARED -->", shared_block())
-             for n in ("01_notation.md", "02_find_your_idea.md", "04_keep_in_mind.md",
+    front = [re.sub(r"<!-- CANON (\d\d) -->",
+                    lambda m: canon_block(m.group(1)),
+                    read(n).replace("<!-- SHARED -->", shared_block()))
+             for n in ("06_start_here.md", "01_notation.md", "02_find_your_idea.md",
+                       "07_reading_paths.md", "08_three_levels.md", "04_keep_in_mind.md",
                        "05_when_physics_had_to_catch_up.md", "03_methods.md")]
     tail = [read(n) for n in ("89_cross_links.md", "90_synthesis.md", "91_claims.md", "92_interface.md",
                              "93_profile.md", "94_frontier.md",
@@ -441,7 +473,15 @@ def split_build(header, sec_text, front, tail, parts):
         files[path] = text.strip() + "\n"
         order.append((path, headings(text, 2)[0] if headings(text, 2) else ""))
 
-    for name, text in zip(("notation", "find-your-idea", "keep-in-mind", "when-physics-had-to-catch-up", "methods"), front):
+    front_names = ("start-here", "notation", "find-your-idea", "reading-paths",
+                   "three-levels", "keep-in-mind", "when-physics-had-to-catch-up",
+                   "methods")
+    # zip stops at the shorter of the two and says nothing, so adding a page to the
+    # front list in build_readme and forgetting it here silently renamed every page
+    # after it and dropped the last three. It did exactly that on 25 December 2026.
+    assert len(front_names) == len(front), (
+        f"{len(front)} front pages and {len(front_names)} names for them")
+    for name, text in zip(front_names, front):
         add(f"study/{name}.md", text)
     for (num, ptext, ns) in parts:
         add(f"study/part-{num.lower()}.md", ptext)

@@ -36,7 +36,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, quick_flag, savefig, toy_title  # noqa: E402
 
 HBARC = 1.97327e-7       # eV m
-M_PL = 1.22e28           # eV, the Planck mass we measure
+M_PL = 2.4e27            # eV, the reduced Planck mass, section 23's convention
 TORSION = 38.6e-6        # m, shortest distance the inverse-square law is tested to
 SOLAR = 1.0e9            # m, a generous bound from solar-system dynamics
 DIMENSIONS = (1, 2, 3, 4, 6)

@@ -108,12 +108,12 @@ What it costs. A large hospital sees of order 100 cardiac arrests a year, of whi
 
 | If this fraction reports the fact | Experiencers needed | Years across 25 hospitals |
 |---|---|---|
-| one in ten | 113 | 1.8 |
-| one in twenty | 241 | 3.8 |
-| one in fifty | 671 | 10.5 |
-| one in a hundred | 1,576 | 24.7 |
+| one in ten | 29 | 0.5 |
+| one in twenty | 59 | 0.9 |
+| one in fifty | 213 | 3.3 |
+| one in a hundred | 551 | 8.6 |
 
-The headline is the first row. **113 experiencers, which is 1.8 years across a 25-hospital network**, and that is the scale of studies that have already run in this field. The expensive thing has never been the sample size. It is that nobody has placed a target fact to be told.
+The headline is the first row. **29 experiencers, which is half a year across a 25-hospital network**, and that is well under the scale of studies that have already run in this field. The floor is a known rate rather than a second sampled arm, so the test is a one-sample binomial one, and at a floor of 0.1 % the normal approximation is useless: two hits in 29 experiencers would already be decisive. The expensive thing has never been the sample size. It is that nobody has placed a target fact to be told.
 
 Within five years such a network could bound the rate below 4.1 per cent, and nothing published bounds it at all.
 
@@ -142,7 +142,7 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 - **[S]** **The words-or-knowing split is measurable.** One interview question would give the fraction. Falsified as a gap if any published study already reports it, which this study could not find (**Derived here**, toy 02).
 - **[S]** **A union composite collects noise in proportion to pool size.** At a 3 % rare-feature rate, a pool of 465 collects essentially all of them. Falsified if a union over a large published pool contains no more rare features than a union over a small one (**Derived here**, toy 03).
 - **[S]** **Capacity does not discriminate here.** At 61 bits a message, no capacity argument separates a conveyed message from a composed one. Falsified if a reported message is ever shown to carry detail beyond a few hundred bits, which the life-review question could do (**Derived here**, toy 04).
-- **[S]** **113 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 05).
+- **[S]** **29 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 05).
 - **[P]** **A measured null is worth having.** No published work bounds the rate at which conveyed facts are reported. Falsified as a gap by any study that places a target fact and reports a rate, and this study found none (**Derived here**, toy 05).
 - **[S]** **The honest failure mode.** If the fraction arriving in words turns out to be near zero, this section's whole question is unanswerable as posed, and it would say so rather than substitute interpretations for words.
 
@@ -153,7 +153,7 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 - **Peer-reviewed.** **[E]** In a survey of 100 researchers and 100 experiencers, meaning and interpretation appeared in 22 researcher descriptions and 41 experiencer descriptions, $p = .004$, while physical circumstances appeared in 77 and 26 (Greyson 2023).
 - **Peer-reviewed.** **[E]** Greyson records that the earliest researchers found most experiencers call these experiences ineffable, and his own survey has 7 experiencers raising it unprompted, which is the obstacle no better interviewing can remove (Greyson 2023).
 - **Derived here.** **[E]** A reported message of five words is 61 bits, so no capacity argument in this study bears on it (toy 04).
-- **Derived here.** **[E]** 113 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 1.8 years across 25 hospitals at the published arrest and experience rates (toy 05).
+- **Derived here.** **[E]** 29 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals at the published arrest and experience rates (toy 05).
 
 ### Criticism
 
@@ -1077,13 +1077,43 @@ def z_for(tail):
     return 0.5 * (lo + hi)
 
 
+def binom_tail(k, n, p):
+    """P(X >= k) for X ~ Binomial(n, p), from the exact pmf recurrence.
+
+    The lower tail is the short one here (k is 2 to 4), so it is the one summed.
+    """
+    if k <= 0:
+        return 1.0
+    pmf = (1.0 - p) ** n
+    lower = 0.0
+    for i in range(min(k, n + 1)):
+        lower += pmf
+        pmf *= (n - i) / (i + 1.0) * p / (1.0 - p)
+    return max(0.0, 1.0 - lower)
+
+
+def critical_count(n, p0=FLOOR, alpha=ALPHA):
+    """Fewest hits whose chance under the floor alone is at or under alpha."""
+    k = 1
+    while k <= n and binom_tail(k, n, p0) > alpha:
+        k += 1
+    return k
+
+
 def n_for(p1, p0=FLOOR, alpha=ALPHA, power=POWER):
-    """One-sided normal approximation for one proportion against a floor."""
-    za, zb = z_for(alpha), z_for(1.0 - power)
-    pbar = (p1 + p0) / 2.0
-    num = (za * np.sqrt(2.0 * pbar * (1.0 - pbar))
-           + zb * np.sqrt(p1 * (1.0 - p1) + p0 * (1.0 - p0))) ** 2
-    return int(np.ceil(num / (p1 - p0) ** 2))
+    """Experiencers needed to beat a fixed floor, by the exact binomial test.
+
+    The floor is a known rate, not a second sampled arm, so this is a one-sample
+    test and the two-proportion formula does not apply. Nor does the one-sample
+    normal approximation: at p0 = 0.001 it returns 12 for p1 = 0.10, where the
+    exact test has 34 per cent power, because a handful of hits is not normal.
+    So the rejection count and the power are both computed exactly.
+    """
+    for n in range(2, 20000):
+        k = critical_count(n, p0, alpha)
+        if k <= n and binom_tail(k, n, p1) >= power:
+            return n
+    raise ValueError("no sample size reaches that power below 20,000")
 
 
 def protocol_block():
@@ -1235,12 +1265,12 @@ What it would cost
   of whom about 17% report an experience,
   so about 2.6 experiencers a hospital a year
 
-  one in ten experiencers reports the fact    113 experiencers     1.8 years across 25 hospitals
-  one in twenty                             241 experiencers     3.8 years across 25 hospitals
-  one in fifty                              671 experiencers    10.5 years across 25 hospitals
-  one in a hundred                         1576 experiencers    24.7 years across 25 hospitals
+  one in ten experiencers reports the fact     29 experiencers     0.5 years across 25 hospitals
+  one in twenty                              59 experiencers     0.9 years across 25 hospitals
+  one in fifty                              213 experiencers     3.3 years across 25 hospitals
+  one in a hundred                          551 experiencers     8.6 years across 25 hospitals
 
-  The headline is the first row: 113 experiencers, which is 1.8 years
+  The headline is the first row: 29 experiencers, which is 0.5 years
   across a 25-hospital network. That is the scale of studies
   that have already run. The expensive part of this field has never
   been the sample size; it has been that nobody placed a target fact.
@@ -1255,11 +1285,11 @@ What each outcome would mean
     the feature is rarer than the literature suggests, and the composite built from pooled accounts was overcounting it
 
   The second outcome is the likely one and is worth having. A measured
-  null at 113 experiencers would bound the rate below 10%,
+  null at 29 experiencers would bound the rate below 10%,
   which no published work does, and the field has no such bound now.
 
 [figure] 5 steps, 3 outcomes, and within five years a 25-hospital network
-         could bound the rate below 3.9 per cent, which nothing published does
+         could bound the rate below 1.3 per cent, which nothing published does
 ```
 
 ![What it would take to check one piece of conveyed information](../figures/39_what_they_were_told/05_checkable_content.png)
