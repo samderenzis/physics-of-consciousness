@@ -502,13 +502,23 @@ def split_build(header, sec_text, front, tail, parts):
             continue
         indent = "  " if path.startswith("study/") and re.match(r"study/\d\d-", path) else ""
         contents.append(f"{indent}- [{heading}]({path})")
-    readme = "\n\n".join([
+    # The DOI badge lives in 00_header.md so the study pages carry it, but in the README
+    # it has to sit at the top to read as a badge rather than as a line of markup a
+    # hundred lines down, which is where it landed when it was first added.
+    badge, body = "", []
+    for line in abstract.strip().split("\n"):
+        if line.startswith("[![DOI]") and not badge:
+            badge = line
+        else:
+            body.append(line)
+    readme = "\n\n".join(part for part in [
         title.strip(),
         draft.strip(),
+        badge,
         PLAYGROUND.strip(),
-        abstract.strip(),
+        "\n".join(body).strip(),
         "\n".join(contents),
-    ]) + "\n"
+    ] if part) + "\n"
     files["README.md"] = readme
 
     out, broken = relink(files)

@@ -67,6 +67,26 @@ def main():
     if wanted != got:
         problems.append(f"creators: .zenodo.json has {got}, CITATION.cff has {wanted}")
 
+    # the DOI now appears in three places a reader meets: the citation file GitHub's
+    # "Cite this repository" button reads, the badge at the top of the study, and the
+    # block anyone citing it will copy. They have to be one DOI.
+    doi = cff_value(cff, "doi")
+    if doi:
+        def page(name):
+            path = os.path.join(ROOT, "docs", "source", name)
+            if not os.path.exists(path):
+                problems.append(f"{name} is missing, so the DOI in CITATION.cff is unchecked")
+                return ""
+            return open(path, encoding="utf-8").read()
+
+        header, running = page("00_header.md"), page("98_running.md")
+        for where, text in (("the badge in 00_header.md", header),
+                            ("the cite block in 98_running.md", running)):
+            if doi not in text:
+                problems.append(f"CITATION.cff gives the DOI {doi}, which is not in {where}")
+        for found in set(re.findall(r"10\.5281/zenodo\.\d+", header + running)) - {doi}:
+            problems.append(f"a different DOI, {found}, appears beside the one in CITATION.cff")
+
     licence = zen.get("license")
     if not isinstance(licence, str):
         problems.append("license in .zenodo.json must be one string, not a list:"

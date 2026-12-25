@@ -1,8 +1,21 @@
-# Handoff note, v1.4.2
+# Handoff note, v1.4.3
 
 Working note for whoever picks this up next, human or AI. Not part of the study; not
 built from `docs/source/`. The study's own account of what changed is in
 `docs/source/98_running.md` under "Corrections", which is the authoritative list.
+
+## v1.4.3, the DOI
+
+Zenodo accepted the v1.4.2 release and minted **10.5281/zenodo.25642966**, on the third attempt.
+The identifier now sits in the three places a reader meets it: the badge at the top of the
+README, the block in `study/running.md` that anyone citing this will copy, and `CITATION.cff`,
+which is what GitHub's "Cite this repository" button reads. `tools/check_zenodo.py` holds those
+three to one DOI, because three copies of an identifier is three chances to publish a wrong one.
+
+One wrinkle worth knowing if you add anything else to the top of the study: `00_header.md` is the
+source of the badge, but `README.md` is assembled separately from the study pages, and the first
+version of the badge landed a hundred lines down it, as markup rather than as a badge.
+`build_readme.py` now lifts it to the top of the README explicitly.
 
 ## v1.4.2, what the source could not see
 

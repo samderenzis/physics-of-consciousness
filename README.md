@@ -1,6 +1,8 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.4.2, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
+**Working draft v1.4.3, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642966.svg)](https://doi.org/10.5281/zenodo.25642966)
 
 ## What this is
 

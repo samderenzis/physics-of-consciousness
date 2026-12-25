@@ -30,6 +30,10 @@ def sandbox(tmp_path):
     shutil.copy(os.path.join(ROOT, ".zenodo.json"), tmp_path / ".zenodo.json")
     shutil.copy(os.path.join(ROOT, "CITATION.cff"), tmp_path / "CITATION.cff")
     shutil.copy(os.path.join(ROOT, "docs", "VERSION"), tmp_path / "docs" / "VERSION")
+    (tmp_path / "docs" / "source").mkdir()
+    for name in ("00_header.md", "98_running.md"):
+        shutil.copy(os.path.join(ROOT, "docs", "source", name),
+                    tmp_path / "docs" / "source" / name)
     gate.ROOT = str(tmp_path)
     return gate, tmp_path
 
@@ -159,3 +163,21 @@ def test_a_less_than_before_a_digit_is_allowed(pages):
     gate, folder = pages
     write(folder, r"The condition $x<3$ holds.")
     assert gate.main() == 0
+
+
+def test_a_doi_missing_from_the_badge_is_caught(sandbox):
+    """The citation file, the badge and the cite block must name one DOI."""
+    gate, folder = sandbox
+    source = folder / "docs" / "source"
+    (source / "00_header.md").write_text("# Title\n\nNo badge here.\n", encoding="utf-8")
+    (source / "98_running.md").write_text("Cite: 10.5281/zenodo.25642966\n", encoding="utf-8")
+    assert gate.main() == 1
+
+
+def test_two_different_dois_are_caught(sandbox):
+    gate, folder = sandbox
+    source = folder / "docs" / "source"
+    doi = "10.5281/zenodo.25642966"
+    (source / "00_header.md").write_text(f"badge {doi}\n", encoding="utf-8")
+    (source / "98_running.md").write_text("cite 10.5281/zenodo.99999999\n", encoding="utf-8")
+    assert gate.main() == 1

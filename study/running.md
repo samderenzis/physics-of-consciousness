@@ -210,6 +210,12 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.4.3 adds the DOI. The deposit exists from 1.4.2 onward, and the identifier now appears
+in the three places a reader meets it: the badge at the top, the block anyone citing this will
+copy, and `CITATION.cff`, which is what GitHub's "Cite this repository" button reads. The gate
+that holds the metadata files in step holds those three to one DOI as well, because three copies
+of an identifier is three chances to publish a wrong one.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.
@@ -339,12 +345,14 @@ an audit here; everything that has failed was written for this study.
 This is an unreviewed working draft and will change. If you cite it, give the version and build date shown under the title:
 
 ```text
-Physics and the origin of consciousness: a working study.
+DeRenzis, S. Physics and the origin of consciousness: a working study.
 Working draft v{{VERSION}}, built {{DATE}}. Not peer reviewed.
+https://doi.org/10.5281/zenodo.25642966
 ```
 
-`CITATION.cff` in the repository root carries the same details in the format GitHub reads, so
-the "Cite this repository" button gives a reference with the version in it.
+The archive is at <https://doi.org/10.5281/zenodo.25642966>, which resolves to the deposit Zenodo holds for this
+repository. `CITATION.cff` in the repository root carries the same details in the format GitHub
+reads, so the "Cite this repository" button gives a reference with the version and the DOI in it.
 
 ### Licence
 
