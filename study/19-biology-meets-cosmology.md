@@ -23,7 +23,7 @@ A parallel passes as a shared mechanism only if all four hold:
 
 | Parallel | Formula | Toy |
 |---|---|---|
-| Network statistics | $\langle k\rangle$, $C=\dfrac{\#\text{triangles at }i}{k_i(k_i-1)/2}$, $C_{\rm ER}=\langle k\rangle/n$ | 19.1 |
+| Network statistics | $\langle k\rangle$, $C=\dfrac{\text{triangles at }i}{k_i(k_i-1)/2}$, $C_{\rm ER}=\langle k\rangle/n$ | 19.1 |
 | Criticality | $P(S)\propto S^{-\tau},\ P(T)\propto T^{-\alpha},\ \langle S\rangle(T)\propto T^{\gamma},\ \gamma=\dfrac{\alpha-1}{\tau-1}$ | 19.2 |
 | Renormalisation | $\mathrm{Var}\Big(\sum_{i\in K}x_i\Big)\propto K^{\tilde\alpha}$, $\ 1\le\tilde\alpha\le2$ | 19.3 |
 | Dissipation | $\Phi_m=P/m$; $\ \ln\dfrac{\pi(\mathrm{I}\to\mathrm{II})}{\pi(\mathrm{II}\to\mathrm{I})}+\Delta s_{\rm int}\le\beta\langle Q\rangle$ | 19.4 |

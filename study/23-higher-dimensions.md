@@ -35,7 +35,7 @@ Consciousness may reside in a higher-dimensional space and propagate to lower di
 
 **Slicing and shadow.** A 4-ball of radius $R$ moving through our space at speed $v$ appears as a 3-ball of radius
 
-$$r(t)=\sqrt{R^2-v^2t^2}\quad\text{for }|vt|<R$$
+$$r(t)=\sqrt{R^2-v^2t^2}\quad\text{for }|vt|\lt R$$
 
 appearing from nothing and shrinking to nothing (toy 23.1). A shadow along one axis keeps at most $N^2H(q)$ of the $N^3H(p)$ bits of a voxel object, where $q=1-(1-p)^N$ is the chance a column has anything in it.
 
@@ -45,7 +45,7 @@ $$M_{\rm Pl}^2\sim M_*^{\,n+2}R^{\,n}$$
 
 so $M_*=1$ TeV needs $R\approx10^{12}$ m for $n=1$ (excluded by the solar system), 0.5 mm for $n=2$ (also excluded: torsion balances find Newton's law intact down to 52 µm and rule out gravitational-strength deviations with range above 38.6 µm, Lee et al. 2020, while SN 1987A and neutron-star heating put $M_*$ for $n=2$ above 8.9 and 36 TeV, Hannestad & Raffelt 2003), and 3.6 nm for $n=3$ (toy 23.2). The 1 TeV examples show how the sizes scale, not allowed values. Below $R$ gravity changes as
 
-$$V(r)=-\frac{GMm}{r}\left(1+\alpha e^{-r/R}\right),\qquad\alpha=\tfrac{8n}{3}\text{ for a torus (Kehagias \& Sfetsos 2000)}$$
+$$V(r)=-\frac{GMm}{r}\left(1+\alpha e^{-r/R}\right),\qquad\alpha=\tfrac{8n}{3}\text{ for a torus (Kehagias and Sfetsos 2000)}$$
 
 **The gravity channel.** Mass $\delta M$ moving over distance $L$ at angular frequency $\omega$ changes the field at distance $r$ by about $G\,\delta M\,L/r^3$ and radiates
 

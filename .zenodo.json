@@ -1,0 +1,23 @@
+{
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "title": "Physics and the origin of consciousness: a working study",
+  "version": "1.4.2",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "DeRenzis, Sam"
+    }
+  ],
+  "description": "An exploratory study of what established physics can and cannot say about where consciousness comes from. Thirty-nine sections, each isolating one idea, giving it its strongest version, working out what would have to be true for it to hold and what stands against it, with 195 runnable Python programs. Every claim carries a label saying whether it is established, contested, speculative, or proposed here, and every figure is either cited or computed by a program in the repository. Not peer reviewed. The prose, figures and generated pages are CC BY 4.0; the programs under toys/, tools/ and tests/ are MIT. See the LICENSE file for which applies where. Zenodo records carry a single licence, so the one named here is the one covering the bulk of the deposit.",
+  "keywords": [
+    "consciousness",
+    "physics",
+    "integrated information theory",
+    "quantum biology",
+    "decoherence",
+    "near-death experience",
+    "anomalous cognition"
+  ]
+}

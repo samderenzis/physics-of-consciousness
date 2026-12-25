@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.4.1, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.4.2, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 **Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-one sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, and one on where consciousness came from. Part II tests nine anomalous claims against physics, and Part III builds nine constructions of its own: the eighth asks whether consciousness is faint here or strong where it resides, and the ninth asks why anyone should take it as fundamental at all and what kind of thing it would be. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 195 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
@@ -5059,7 +5059,7 @@ There is no agreed equation. The toys compare three candidate combination rules 
 
 1. **Naive summation:** $E=\sum_i e_i$. With random signs, $|E|\sim\sqrt N$ and the overlap between the whole and any one part falls as $1/\sqrt N$: the "big subject" is noise (toy 7.1).
 2. **Integration with exclusion (IIT-style):** only a set of elements with locally maximal $\Phi$ (section 2) is a subject, and a subject excludes subjects that overlap it:
-$$\text{subjects}=\{S:\ \Phi(S)>0,\ \Phi(S)>\Phi(S')\ \forall S'\cap S\neq\varnothing,\ S'\neq S\}$$
+$$\text{subjects}=\lbrace S:\ \Phi(S)>0,\ \Phi(S)>\Phi(S')\ \forall S'\cap S\neq\varnothing,\ S'\neq S\rbrace$$
 3. **Fusion by coupling:** two subjects become one when the coupling $w$ between them makes the joint system's $\Phi$ exceed each part's.
 
 - $\Phi(S)$: integrated information of subset $S$ (bits); $w$: coupling strength between groups.
@@ -11259,7 +11259,7 @@ This section makes no claim about any particular deployed AI system or product. 
 
 ### Core formula
 
-An **indicator matrix** $I_{s,j}\in\{0,\tfrac12,1\}$ records whether system $s$ has indicator $j$. Each theory $T$ has a set of indicators $J_T$, and the study reports a per-theory score
+An **indicator matrix** $I_{s,j}\in\lbrace 0,\tfrac12,1\rbrace$ records whether system $s$ has indicator $j$. Each theory $T$ has a set of indicators $J_T$, and the study reports a per-theory score
 
 $$S_{s,T}=\frac{1}{|J_T|}\sum_{j\in J_T} I_{s,j}$$
 
@@ -15323,7 +15323,7 @@ $$\int_0^1\left(\Theta(x-\tfrac12)-x\right)^2dx=\frac{1}{12},\qquad \mathrm{rms}
 
 so the observations needed to prefer the right one scale as $d^{-2}$ in the signal-to-noise $d$, with the fitted constant 48 for an Akaike comparison and about 94 for a 5 % test. Those two were measured with a step generating the data, so they price recognising a step and not the test; against a true ramp the Akaike comparison is lopsided, and about 128 observations at a balanced decision threshold are what put both truths above 80 %.
 
-The origin count. For $k$ lineages claimed conscious and $L$ lineages that a single origin would require to have lost it, one origin is the cheaper story only when $1+Lc_{\text{loss}}<kc_{\text{gain}}$, so the break-even is $c_{\text{loss}}/c_{\text{gain}}=(k-1)/L$.
+The origin count. For $k$ lineages claimed conscious and $L$ lineages that a single origin would require to have lost it, one origin is the cheaper story only when $1+Lc_{\text{loss}}\lt kc_{\text{gain}}$, so the break-even is $c_{\text{loss}}/c_{\text{gain}}=(k-1)/L$.
 
 ### Empirical support
 
@@ -30915,7 +30915,7 @@ $$L=R(\rho)^2\frac{d\theta}{ds}=\text{constant}$$
 
 - $L$: conserved "spin" of the path; $s$: path length.
 
-A path with $|L|<b$ passes through the throat; one with $|L|>b$ turns back. Paths with $L$ close to $b$ wind round many times near the throat, with the number of turns growing like $\ln(1/|b-L|)$ (toy 15.2: 1.76 turns at $|L-b|=10^{-4}$; speed stays constant to about $10^{-15}$).
+A path with $|L|\lt b$ passes through the throat; one with $|L|>b$ turns back. Paths with $L$ close to $b$ wind round many times near the throat, with the number of turns growing like $\ln(1/|b-L|)$ (toy 15.2: 1.76 turns at $|L-b|=10^{-4}$; speed stays constant to about $10^{-15}$).
 
 ### Conserved quantities
 
@@ -30926,7 +30926,7 @@ A path with $|L|<b$ passes through the throat; one with $|L|>b$ turns back. Path
 
 ### Extrapolated properties: derived observables
 
-- **[P]** **Size of the light.** A ray leaving the viewpoint at angle $\alpha$ to the axis has $L=R(\rho_0)\sin\alpha$ and reaches the far side only if $L<b$. The far region therefore fills a disc of angular radius
+- **[P]** **Size of the light.** A ray leaving the viewpoint at angle $\alpha$ to the axis has $L=R(\rho_0)\sin\alpha$ and reaches the far side only if $L\lt b$. The far region therefore fills a disc of angular radius
 $$\alpha(\rho_0)=\arcsin\frac{b}{\sqrt{\rho_0^2+b^2}}$$
 which grows from 5.7° at ten throat radii to 84.3° a tenth of a throat radius away, and fills a hemisphere at the throat (toy 15.3).
 - **[P]** **Looming rate, with the throat held fixed.** $d\alpha/dt=vb/(\rho^2+b^2)$, which is **capped at $v/b$** (57.3°/s for $v=1$ throat radius per second). The cortical account (toy 14.2) predicts an uncapped, exponential acceleration.
@@ -33809,7 +33809,7 @@ A parallel passes as a shared mechanism only if all four hold:
 
 | Parallel | Formula | Toy |
 |---|---|---|
-| Network statistics | $\langle k\rangle$, $C=\dfrac{\#\text{triangles at }i}{k_i(k_i-1)/2}$, $C_{\rm ER}=\langle k\rangle/n$ | 19.1 |
+| Network statistics | $\langle k\rangle$, $C=\dfrac{\text{triangles at }i}{k_i(k_i-1)/2}$, $C_{\rm ER}=\langle k\rangle/n$ | 19.1 |
 | Criticality | $P(S)\propto S^{-\tau},\ P(T)\propto T^{-\alpha},\ \langle S\rangle(T)\propto T^{\gamma},\ \gamma=\dfrac{\alpha-1}{\tau-1}$ | 19.2 |
 | Renormalisation | $\mathrm{Var}\Big(\sum_{i\in K}x_i\Big)\propto K^{\tilde\alpha}$, $\ 1\le\tilde\alpha\le2$ | 19.3 |
 | Dissipation | $\Phi_m=P/m$; $\ \ln\dfrac{\pi(\mathrm{I}\to\mathrm{II})}{\pi(\mathrm{II}\to\mathrm{I})}+\Delta s_{\rm int}\le\beta\langle Q\rangle$ | 19.4 |
@@ -35502,7 +35502,7 @@ Consciousness may reside in a higher-dimensional space and propagate to lower di
 
 **Slicing and shadow.** A 4-ball of radius $R$ moving through our space at speed $v$ appears as a 3-ball of radius
 
-$$r(t)=\sqrt{R^2-v^2t^2}\quad\text{for }|vt|<R$$
+$$r(t)=\sqrt{R^2-v^2t^2}\quad\text{for }|vt|\lt R$$
 
 appearing from nothing and shrinking to nothing (toy 23.1). A shadow along one axis keeps at most $N^2H(q)$ of the $N^3H(p)$ bits of a voxel object, where $q=1-(1-p)^N$ is the chance a column has anything in it.
 
@@ -35512,7 +35512,7 @@ $$M_{\rm Pl}^2\sim M_*^{\,n+2}R^{\,n}$$
 
 so $M_*=1$ TeV needs $R\approx10^{12}$ m for $n=1$ (excluded by the solar system), 0.5 mm for $n=2$ (also excluded: torsion balances find Newton's law intact down to 52 µm and rule out gravitational-strength deviations with range above 38.6 µm, Lee et al. 2020, while SN 1987A and neutron-star heating put $M_*$ for $n=2$ above 8.9 and 36 TeV, Hannestad & Raffelt 2003), and 3.6 nm for $n=3$ (toy 23.2). The 1 TeV examples show how the sizes scale, not allowed values. Below $R$ gravity changes as
 
-$$V(r)=-\frac{GMm}{r}\left(1+\alpha e^{-r/R}\right),\qquad\alpha=\tfrac{8n}{3}\text{ for a torus (Kehagias \& Sfetsos 2000)}$$
+$$V(r)=-\frac{GMm}{r}\left(1+\alpha e^{-r/R}\right),\qquad\alpha=\tfrac{8n}{3}\text{ for a torus (Kehagias and Sfetsos 2000)}$$
 
 **The gravity channel.** Mass $\delta M$ moving over distance $L$ at angular frequency $\omega$ changes the field at distance $r$ by about $G\,\delta M\,L/r^3$ and radiates
 
@@ -36441,9 +36441,9 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 
 **One channel.** Rotation speed fixes only the enclosed mass:
 
-$$v(r)^2=\frac{G\,M(<r)}{r}$$
+$$v(r)^2=\frac{G\,M(\lt r)}{r}$$
 
-so any hidden density with the same $M(<r)$ fits equally well (toy 24.1).
+so any hidden density with the same $M(\lt r)$ fits equally well (toy 24.1).
 
 **Trace or nothing.** If behaviour is $y=f(x)+\varepsilon h+\text{noise}$, with $x$ everything measured and $h$ a hidden property, two behaviours sharing $h$ have residual correlation
 
@@ -42129,6 +42129,40 @@ All three now assert the bound they are really demonstrating and print that inst
 worth noticing is not the fix but the order of events: this fault was undetectable on one machine
 by construction, and the first run on a second machine found it in eight minutes.
 
+Version 1.4.2 fixes the third thing that was failing silently. The releases of 1.4.0 and 1.4.1
+were both refused by Zenodo, so neither was ever archived and neither got a DOI, and nothing in
+this repository said so: every gate passed, because no gate looked. Zenodo accepts only a subset
+of the Citation File Format, and in particular it takes a single string for a licence where the
+format allows a list. This study needs a list, because the prose and the programs are under
+different licences. So `.zenodo.json` now carries the metadata Zenodo reads, and `CITATION.cff`
+stays valid for everything else.
+
+That creates its own hazard, which is why there is a twentieth gate. Zenodo reads `.zenodo.json`
+and ignores `CITATION.cff` entirely when both exist, so the citation box on this repository's
+front page and the DOI record could say different things and nobody would be told.
+`tools/check_zenodo.py` holds the title, the version and the authors identical across both files
+and against `docs/VERSION`, and it refuses the licence forms that were refused twice. Nine tests
+break the metadata one way at a time and require it to notice.
+
+And a fault that was visible to every reader of this study and to nobody who built it. GitHub
+runs its markdown parser before its mathematics renderer, and CommonMark treats a backslash
+before a character like `#` or `&` or a brace as an escape and removes it. Section 19's
+clustering formula was written correctly in LaTeX, reproduced exactly by the build, and passed
+every gate; GitHub delivered a bare `#` to the renderer, which replaced the formula on the
+published page with the words "You can't use 'macro parameter character #' in math mode".
+Sections 7, 23 and 30 carried the same shape more quietly, in braces and an ampersand, where
+what goes missing is a pair of braces rather than the whole formula.
+
+A twenty-first gate, `tools/check_math_rendering.py`, now reads all 2,573 formulas in the sources
+and refuses a backslash escape inside mathematics, and a `<` placed immediately before a letter,
+which is the one shape a markdown parser can mistake for an opening HTML tag. The repair is
+ordinary LaTeX in every case: `\lbrace` for a brace, `\lt` for a less-than, a word for an
+ampersand, and for a count, saying what is counted.
+
+The pattern across these last three faults is one pattern. A check that reads the source cannot
+see what a reader sees, and the three things this study could not check were the three that
+broke: what a second machine computes, what an archive accepts, and what a browser draws.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.
@@ -42259,7 +42293,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 Physics and the origin of consciousness: a working study.
-Working draft v1.4.1, built 2026-12-25. Not peer reviewed.
+Working draft v1.4.2, built 2026-12-25. Not peer reviewed.
 ```
 
 `CITATION.cff` in the repository root carries the same details in the format GitHub reads, so

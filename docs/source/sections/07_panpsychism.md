@@ -12,7 +12,7 @@ There is no agreed equation. The toys compare three candidate combination rules 
 
 1. **Naive summation:** $E=\sum_i e_i$. With random signs, $|E|\sim\sqrt N$ and the overlap between the whole and any one part falls as $1/\sqrt N$: the "big subject" is noise (toy 7.1).
 2. **Integration with exclusion (IIT-style):** only a set of elements with locally maximal $\Phi$ (section 2) is a subject, and a subject excludes subjects that overlap it:
-$$\text{subjects}=\{S:\ \Phi(S)>0,\ \Phi(S)>\Phi(S')\ \forall S'\cap S\neq\varnothing,\ S'\neq S\}$$
+$$\text{subjects}=\lbrace S:\ \Phi(S)>0,\ \Phi(S)>\Phi(S')\ \forall S'\cap S\neq\varnothing,\ S'\neq S\rbrace$$
 3. **Fusion by coupling:** two subjects become one when the coupling $w$ between them makes the joint system's $\Phi$ exceed each part's.
 
 - $\Phi(S)$: integrated information of subset $S$ (bits); $w$: coupling strength between groups.

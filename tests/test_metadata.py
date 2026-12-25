@@ -1,0 +1,161 @@
+"""Adversarial tests for tools/check_zenodo.py.
+
+Zenodo rejected this repository's releases twice, both times silently as far as
+the build was concerned: every gate passed and the archive simply never
+appeared. The gate exists so the third kind of failure cannot be silent, and
+these tests break the metadata one way at a time and require it to notice.
+"""
+import importlib.util
+import json
+import os
+import shutil
+
+import pytest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def load_gate():
+    spec = importlib.util.spec_from_file_location(
+        "check_zenodo", os.path.join(ROOT, "tools", "check_zenodo.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def sandbox(tmp_path):
+    gate = load_gate()
+    (tmp_path / "docs").mkdir()
+    shutil.copy(os.path.join(ROOT, ".zenodo.json"), tmp_path / ".zenodo.json")
+    shutil.copy(os.path.join(ROOT, "CITATION.cff"), tmp_path / "CITATION.cff")
+    shutil.copy(os.path.join(ROOT, "docs", "VERSION"), tmp_path / "docs" / "VERSION")
+    gate.ROOT = str(tmp_path)
+    return gate, tmp_path
+
+
+def rewrite(folder, change):
+    path = folder / ".zenodo.json"
+    data = json.load(open(path, encoding="utf-8"))
+    change(data)
+    json.dump(data, open(path, "w", encoding="utf-8"), indent=2)
+
+
+def test_the_real_metadata_agrees(sandbox):
+    gate, _ = sandbox
+    assert gate.main() == 0
+
+
+def test_a_licence_given_as_a_list_is_caught(sandbox):
+    """Exactly what Zenodo rejected in v1.4.0 and v1.4.1."""
+    gate, folder = sandbox
+    rewrite(folder, lambda d: d.update(license=["MIT", "CC-BY-4.0"]))
+    assert gate.main() == 1
+
+
+def test_an_uppercase_licence_is_caught(sandbox):
+    gate, folder = sandbox
+    rewrite(folder, lambda d: d.update(license="CC-BY-4.0"))
+    assert gate.main() == 1
+
+
+def test_a_version_that_drifted_from_citation_cff_is_caught(sandbox):
+    gate, folder = sandbox
+    rewrite(folder, lambda d: d.update(version="9.9.9"))
+    assert gate.main() == 1
+
+
+def test_a_version_that_drifted_from_docs_version_is_caught(sandbox):
+    gate, folder = sandbox
+    (folder / "docs" / "VERSION").write_text("9.9.9\n", encoding="utf-8")
+    assert gate.main() == 1
+
+
+def test_a_title_that_drifted_is_caught(sandbox):
+    """The citation box on GitHub and the DOI record must not say different things."""
+    gate, folder = sandbox
+    rewrite(folder, lambda d: d.update(title="Something else entirely"))
+    assert gate.main() == 1
+
+
+def test_a_dropped_author_is_caught(sandbox):
+    gate, folder = sandbox
+    rewrite(folder, lambda d: d.update(creators=[{"name": "Nobody, A"}]))
+    assert gate.main() == 1
+
+
+def test_a_publication_without_a_publication_type_is_caught(sandbox):
+    gate, folder = sandbox
+    rewrite(folder, lambda d: d.pop("publication_type"))
+    assert gate.main() == 1
+
+
+def test_json_that_zenodo_could_not_parse_is_caught(sandbox):
+    gate, folder = sandbox
+    (folder / ".zenodo.json").write_text("{ not json", encoding="utf-8")
+    assert gate.main() == 1
+
+
+# --- what GitHub actually renders ---
+#
+# Section 19 published an error box in place of a formula, because GitHub's markdown
+# parser removed a backslash before its mathematics renderer ever saw the line. The
+# source was valid LaTeX and every gate passed. These tests put each shape back and
+# require tools/check_math_rendering.py to catch it.
+
+def load_math_gate():
+    spec = importlib.util.spec_from_file_location(
+        "check_math_rendering", os.path.join(ROOT, "tools", "check_math_rendering.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def pages(tmp_path):
+    gate = load_math_gate()
+    (tmp_path / "sections").mkdir()
+    gate.SRC = str(tmp_path)
+    gate.ROOT = str(tmp_path)
+    return gate, tmp_path
+
+
+def write(folder, body):
+    (folder / "sections" / "99_test.md").write_text(body + "\n", encoding="utf-8")
+
+
+def test_clean_mathematics_passes(pages):
+    gate, folder = pages
+    write(folder, r"The ratio is $C=\dfrac{\text{triangles at }i}{k_i(k_i-1)/2}$ here.")
+    assert gate.main() == 0
+
+
+def test_the_real_repository_passes():
+    """Not a sandbox: the actual sources, as GitHub will receive them."""
+    assert load_math_gate().main() == 0
+
+
+@pytest.mark.parametrize("formula, why", [
+    (r"$C=\dfrac{\#\text{triangles}}{2}$", "the hash that printed an error box in section 19"),
+    (r"$$\text{subjects}=\{S:\Phi(S)>0\}$$", "braces that silently vanish"),
+    (r"$\alpha\text{ (Kehagias \& Sfetsos)}$", "an ampersand, an alignment character"),
+    (r"$a\_b$", "an underscore"),
+    (r"$50\%$", "a per-cent sign"),
+])
+def test_a_backslash_escape_inside_mathematics_is_caught(pages, formula, why):
+    gate, folder = pages
+    write(folder, f"Text around {formula} more text.")
+    assert gate.main() == 1, why
+
+
+def test_a_tag_like_less_than_is_caught(pages):
+    gate, folder = pages
+    write(folder, r"The condition $|L|<b$ holds.")
+    assert gate.main() == 1
+
+
+def test_a_less_than_before_a_digit_is_allowed(pages):
+    """Only a letter can begin an HTML tag, so $x<3$ is fine and must not be churned."""
+    gate, folder = pages
+    write(folder, r"The condition $x<3$ holds.")
+    assert gate.main() == 0

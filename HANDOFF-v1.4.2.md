@@ -1,8 +1,33 @@
-# Handoff note, v1.4.1
+# Handoff note, v1.4.2
 
 Working note for whoever picks this up next, human or AI. Not part of the study; not
 built from `docs/source/`. The study's own account of what changed is in
 `docs/source/98_running.md` under "Corrections", which is the authoritative list.
+
+## v1.4.2, what the source could not see
+
+Two more faults of the same family as 1.4.1's, and together the three name the blind spot.
+
+**Zenodo had refused both releases, silently.** v1.4.0 and v1.4.1 were never archived and never
+got a DOI, and nothing here said so, because no gate looked. Zenodo accepts only a subset of the
+Citation File Format and takes a single string where the format allows a list; this study needs a
+list, since the prose and the programs carry different licences. `.zenodo.json` now holds the
+metadata Zenodo reads and `CITATION.cff` stays valid for everything else. Zenodo ignores the CFF
+entirely when both exist, so `tools/check_zenodo.py` (gate 20) holds title, version and authors
+identical across both files and `docs/VERSION`, and refuses the licence forms that were refused.
+
+**Section 19 was publishing an error box.** GitHub runs its markdown parser before its
+mathematics renderer, and CommonMark strips a backslash before `#`, `&`, `{` or `}`. Correct
+LaTeX therefore arrives broken. Section 19's clustering formula was replaced on the published
+page by "You can't use 'macro parameter character #' in math mode". Sections 7, 23 and 30 carried
+the same shape where it fails quietly, losing braces. `tools/check_math_rendering.py` (gate 21)
+reads all 2,573 formulas and refuses those escapes, and a `<` before a letter, which a parser can
+read as an opening tag. Use `\lbrace`, `\rbrace`, `\lt`, a word for an ampersand, and for a
+count, say what is counted.
+
+**The pattern.** The three faults of 1.4.1 and 1.4.2 were what a second machine computes, what an
+archive accepts, and what a browser draws. A check that reads the source cannot see any of them.
+If a twenty-second gate is wanted, that is where to look for it, not at the prose.
 
 ## v1.4.1, the first fault CI caught
 

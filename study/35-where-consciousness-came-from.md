@@ -30,7 +30,7 @@ $$\int_0^1\left(\Theta(x-\tfrac12)-x\right)^2dx=\frac{1}{12},\qquad \mathrm{rms}
 
 so the observations needed to prefer the right one scale as $d^{-2}$ in the signal-to-noise $d$, with the fitted constant 48 for an Akaike comparison and about 94 for a 5 % test. Those two were measured with a step generating the data, so they price recognising a step and not the test; against a true ramp the Akaike comparison is lopsided, and about 128 observations at a balanced decision threshold are what put both truths above 80 %.
 
-The origin count. For $k$ lineages claimed conscious and $L$ lineages that a single origin would require to have lost it, one origin is the cheaper story only when $1+Lc_{\text{loss}}<kc_{\text{gain}}$, so the break-even is $c_{\text{loss}}/c_{\text{gain}}=(k-1)/L$.
+The origin count. For $k$ lineages claimed conscious and $L$ lineages that a single origin would require to have lost it, one origin is the cheaper story only when $1+Lc_{\text{loss}}\lt kc_{\text{gain}}$, so the break-even is $c_{\text{loss}}/c_{\text{gain}}=(k-1)/L$.
 
 ### Empirical support
 

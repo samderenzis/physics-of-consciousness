@@ -176,6 +176,40 @@ All three now assert the bound they are really demonstrating and print that inst
 worth noticing is not the fix but the order of events: this fault was undetectable on one machine
 by construction, and the first run on a second machine found it in eight minutes.
 
+Version 1.4.2 fixes the third thing that was failing silently. The releases of 1.4.0 and 1.4.1
+were both refused by Zenodo, so neither was ever archived and neither got a DOI, and nothing in
+this repository said so: every gate passed, because no gate looked. Zenodo accepts only a subset
+of the Citation File Format, and in particular it takes a single string for a licence where the
+format allows a list. This study needs a list, because the prose and the programs are under
+different licences. So `.zenodo.json` now carries the metadata Zenodo reads, and `CITATION.cff`
+stays valid for everything else.
+
+That creates its own hazard, which is why there is a twentieth gate. Zenodo reads `.zenodo.json`
+and ignores `CITATION.cff` entirely when both exist, so the citation box on this repository's
+front page and the DOI record could say different things and nobody would be told.
+`tools/check_zenodo.py` holds the title, the version and the authors identical across both files
+and against `docs/VERSION`, and it refuses the licence forms that were refused twice. Nine tests
+break the metadata one way at a time and require it to notice.
+
+And a fault that was visible to every reader of this study and to nobody who built it. GitHub
+runs its markdown parser before its mathematics renderer, and CommonMark treats a backslash
+before a character like `#` or `&` or a brace as an escape and removes it. Section 19's
+clustering formula was written correctly in LaTeX, reproduced exactly by the build, and passed
+every gate; GitHub delivered a bare `#` to the renderer, which replaced the formula on the
+published page with the words "You can't use 'macro parameter character #' in math mode".
+Sections 7, 23 and 30 carried the same shape more quietly, in braces and an ampersand, where
+what goes missing is a pair of braces rather than the whole formula.
+
+A twenty-first gate, `tools/check_math_rendering.py`, now reads all 2,573 formulas in the sources
+and refuses a backslash escape inside mathematics, and a `<` placed immediately before a letter,
+which is the one shape a markdown parser can mistake for an opening HTML tag. The repair is
+ordinary LaTeX in every case: `\lbrace` for a brace, `\lt` for a less-than, a word for an
+ampersand, and for a count, saying what is counted.
+
+The pattern across these last three faults is one pattern. A check that reads the source cannot
+see what a reader sees, and the three things this study could not check were the three that
+broke: what a second machine computes, what an archive accepts, and what a browser draws.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.

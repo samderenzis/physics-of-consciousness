@@ -14,7 +14,7 @@ This section makes no claim about any particular deployed AI system or product. 
 
 ### Core formula
 
-An **indicator matrix** $I_{s,j}\in\{0,\tfrac12,1\}$ records whether system $s$ has indicator $j$. Each theory $T$ has a set of indicators $J_T$, and the study reports a per-theory score
+An **indicator matrix** $I_{s,j}\in\lbrace 0,\tfrac12,1\rbrace$ records whether system $s$ has indicator $j$. Each theory $T$ has a set of indicators $J_T$, and the study reports a per-theory score
 
 $$S_{s,T}=\frac{1}{|J_T|}\sum_{j\in J_T} I_{s,j}$$
 

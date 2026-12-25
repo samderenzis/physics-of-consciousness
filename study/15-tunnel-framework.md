@@ -33,7 +33,7 @@ $$L=R(\rho)^2\frac{d\theta}{ds}=\text{constant}$$
 
 - $L$: conserved "spin" of the path; $s$: path length.
 
-A path with $|L|<b$ passes through the throat; one with $|L|>b$ turns back. Paths with $L$ close to $b$ wind round many times near the throat, with the number of turns growing like $\ln(1/|b-L|)$ (toy 15.2: 1.76 turns at $|L-b|=10^{-4}$; speed stays constant to about $10^{-15}$).
+A path with $|L|\lt b$ passes through the throat; one with $|L|>b$ turns back. Paths with $L$ close to $b$ wind round many times near the throat, with the number of turns growing like $\ln(1/|b-L|)$ (toy 15.2: 1.76 turns at $|L-b|=10^{-4}$; speed stays constant to about $10^{-15}$).
 
 ### Conserved quantities
 
@@ -44,7 +44,7 @@ A path with $|L|<b$ passes through the throat; one with $|L|>b$ turns back. Path
 
 ### Extrapolated properties: derived observables
 
-- **[P]** **Size of the light.** A ray leaving the viewpoint at angle $\alpha$ to the axis has $L=R(\rho_0)\sin\alpha$ and reaches the far side only if $L<b$. The far region therefore fills a disc of angular radius
+- **[P]** **Size of the light.** A ray leaving the viewpoint at angle $\alpha$ to the axis has $L=R(\rho_0)\sin\alpha$ and reaches the far side only if $L\lt b$. The far region therefore fills a disc of angular radius
 $$\alpha(\rho_0)=\arcsin\frac{b}{\sqrt{\rho_0^2+b^2}}$$
 which grows from 5.7° at ten throat radii to 84.3° a tenth of a throat radius away, and fills a hemisphere at the throat (toy 15.3).
 - **[P]** **Looming rate, with the throat held fixed.** $d\alpha/dt=vb/(\rho^2+b^2)$, which is **capped at $v/b$** (57.3°/s for $v=1$ throat radius per second). The cortical account (toy 14.2) predicts an uncapped, exponential acceleration.

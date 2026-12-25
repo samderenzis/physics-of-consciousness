@@ -31,9 +31,9 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 
 **One channel.** Rotation speed fixes only the enclosed mass:
 
-$$v(r)^2=\frac{G\,M(<r)}{r}$$
+$$v(r)^2=\frac{G\,M(\lt r)}{r}$$
 
-so any hidden density with the same $M(<r)$ fits equally well (toy 24.1).
+so any hidden density with the same $M(\lt r)$ fits equally well (toy 24.1).
 
 **Trace or nothing.** If behaviour is $y=f(x)+\varepsilon h+\text{noise}$, with $x$ everything measured and $h$ a hidden property, two behaviours sharing $h$ have residual correlation
 
