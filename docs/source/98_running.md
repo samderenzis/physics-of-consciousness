@@ -166,6 +166,16 @@ seen either, and the gate's own description of itself was meanwhile stronger tha
 it is fixed. A page written to tell a reader where this study is weakest had contained two claims
 of exactly the kind it warns about, which is the most useful thing about this release to know.
 
+And the first thing the continuous-integration run found once it could run at all. With scipy
+declared, the build reached GitHub's machine, passed every test, every toy and all nineteen
+gates, and then failed the drift check: toy 18.2 prints the residual of an identity that holds
+exactly, and that residual is floating-point roundoff, 3.4e-15 on the machine this study is
+written on and 9.5e-16 on theirs. The page built from it differed, so the build failed, correctly.
+Toys 11.5 and 16.3 printed the same kind of number and were the same fault waiting to happen.
+All three now assert the bound they are really demonstrating and print that instead. The thing
+worth noticing is not the fix but the order of events: this fault was undetectable on one machine
+by construction, and the first run on a second machine found it in eight minutes.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.

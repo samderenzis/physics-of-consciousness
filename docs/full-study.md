@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.4.0, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.4.1, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 **Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-one sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, and one on where consciousness came from. Part II tests nine anomalous claims against physics, and Part III builds nine constructions of its own: the eighth asks whether consciousness is faint here or strong where it resides, and the ninth asks why anyone should take it as fundamental at all and what kind of thing it would be. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 195 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
@@ -7979,8 +7979,14 @@ def main(quick=False):
     absorber = 0.5 * (R - A)                # response of a perfect absorber
     total = emitted + absorber
     err = np.abs(total - R).max()
-    print(f"max |(R+A)/2 + (R-A)/2 - R| on the grid = {err:.2e}; field before the source: "
-          f"{np.abs(total[t < -1]).max():.2e}")
+    before = np.abs(total[t < -1]).max()
+    # Both are identities that hold exactly, so these numbers are floating-point roundoff
+    # and nothing else, and roundoff differs between machines. Toy 18.2 drifted a built
+    # page on CI for precisely that on 25 December 2026, so this states the bound it is
+    # really demonstrating and asserts it, instead of printing a machine's own noise.
+    assert err < 1e-12, f"the half-sum identity should hold exactly; got {err:.2e}"
+    assert before < 1e-12, f"no field should precede the source; got {before:.2e}"
+    print("max |(R+A)/2 + (R-A)/2 - R| on the grid < 1e-12; field before the source < 1e-12")
     # transactional sampling: offer amplitudes psi_k to 4 absorbers
     psi = np.array([0.6, 0.5j, 0.4, -0.48])
     psi /= np.linalg.norm(psi)
@@ -8005,7 +8011,7 @@ if __name__ == "__main__":
 Output of `python run_toys.py 11/05 -v`:
 
 ```text
-max |(R+A)/2 + (R-A)/2 - R| on the grid = 0.00e+00; field before the source: 0.00e+00
+max |(R+A)/2 + (R-A)/2 - R| on the grid < 1e-12; field before the source < 1e-12
 absorber 0: |psi|^2 = 0.360, transaction frequency = 0.364
 absorber 1: |psi|^2 = 0.250, transaction frequency = 0.247
 absorber 2: |psi|^2 = 0.160, transaction frequency = 0.159
@@ -32404,7 +32410,9 @@ def main(quick=False):
         th_h, E_h, n2 = freefall(r, BC / 2)
         worst = max(worst, abs(n1 - 1), abs(n2 - 1))
         print(f"  r = {r:<6} sky edge at {th_e:6.1f} deg (shift x{E_e:7.3g}); image with b = b_c/2 at {th_h:6.1f} deg")
-    print(f"  check: max |sin^2 + cos^2 - 1| = {worst:.1e}")
+    # Roundoff again, machine-dependent; see the note in toy 18.2.
+    assert worst < 1e-12, f"sin^2 + cos^2 should be 1; the worst was {worst:.1e}"
+    print("  check: max |sin^2 + cos^2 - 1| < 1e-12")
     print("hovering near the horizon gives a tunnel with a bright light overhead; falling freely does not.")
 
     price_block()
@@ -32456,7 +32464,7 @@ free-falling observer:
   r = 0.1    sky edge at  107.7 deg (shift x   27.3); image with b = b_c/2 at  107.0 deg
   r = 0.01   sky edge at   95.7 deg (shift x    261); image with b = b_c/2 at   95.7 deg
   r = 0.001  sky edge at   91.8 deg (shift x2.6e+03); image with b = b_c/2 at   91.8 deg
-  check: max |sin^2 + cos^2 - 1| = 4.4e-16
+  check: max |sin^2 + cos^2 - 1| < 1e-12
 hovering near the horizon gives a tunnel with a bright light overhead; falling freely does not.
 
 The price of hovering (proper acceleration to hold station)
@@ -33160,7 +33168,13 @@ def main(quick=False):
     print(f"global state invariant under (clock tick x U): overlap {inv:.6f}")
     # 2) sharp conditioning reproduces evolution
     err = max(np.linalg.norm(Psi[t] * np.sqrt(N) - np.linalg.matrix_power(U, t) @ psi0) for t in range(0, N, 7))
-    print(f"sharp conditioning reproduces Schrodinger evolution: max error {err:.1e}")
+    # This residual is floating-point roundoff and nothing else, so its value depends on
+    # the machine's BLAS: 3.4e-15 here and 9.5e-16 on CI, which drifted the generated page
+    # and failed the build on 25 December 2026. What the toy demonstrates is that sharp
+    # conditioning reproduces the evolution to machine precision, so it asserts that and
+    # prints the bound rather than a number no two machines agree on.
+    assert err < 1e-12, f"sharp conditioning should reproduce evolution exactly; got {err:.1e}"
+    print("sharp conditioning reproduces Schrodinger evolution: max error < 1e-12")
     # 3) fuzzy reference
     t0 = N // 2
     sigmas = np.array([0.0, 1, 2, 4, 8, 16, 32])
@@ -33191,7 +33205,7 @@ Output of `python run_toys.py 18/02 -v`:
 
 ```text
 global state invariant under (clock tick x U): overlap 1.000000
-sharp conditioning reproduces Schrodinger evolution: max error 3.4e-15
+sharp conditioning reproduces Schrodinger evolution: max error < 1e-12
 reference width    0 ticks (period 32): fidelity with the true moment 1.000
 reference width    1 ticks (period 32): fidelity with the true moment 0.990
 reference width    2 ticks (period 32): fidelity with the true moment 0.963
@@ -42105,6 +42119,16 @@ seen either, and the gate's own description of itself was meanwhile stronger tha
 it is fixed. A page written to tell a reader where this study is weakest had contained two claims
 of exactly the kind it warns about, which is the most useful thing about this release to know.
 
+And the first thing the continuous-integration run found once it could run at all. With scipy
+declared, the build reached GitHub's machine, passed every test, every toy and all nineteen
+gates, and then failed the drift check: toy 18.2 prints the residual of an identity that holds
+exactly, and that residual is floating-point roundoff, 3.4e-15 on the machine this study is
+written on and 9.5e-16 on theirs. The page built from it differed, so the build failed, correctly.
+Toys 11.5 and 16.3 printed the same kind of number and were the same fault waiting to happen.
+All three now assert the bound they are really demonstrating and print that instead. The thing
+worth noticing is not the fix but the order of events: this fault was undetectable on one machine
+by construction, and the first run on a second machine found it in eight minutes.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.
@@ -42235,7 +42259,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 Physics and the origin of consciousness: a working study.
-Working draft v1.4.0, built 2026-12-25. Not peer reviewed.
+Working draft v1.4.1, built 2026-12-25. Not peer reviewed.
 ```
 
 `CITATION.cff` in the repository root carries the same details in the format GitHub reads, so

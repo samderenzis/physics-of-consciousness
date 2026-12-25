@@ -1,4 +1,4 @@
-max |(R+A)/2 + (R-A)/2 - R| on the grid = 0.00e+00; field before the source: 0.00e+00
+max |(R+A)/2 + (R-A)/2 - R| on the grid < 1e-12; field before the source < 1e-12
 absorber 0: |psi|^2 = 0.360, transaction frequency = 0.364
 absorber 1: |psi|^2 = 0.250, transaction frequency = 0.247
 absorber 2: |psi|^2 = 0.160, transaction frequency = 0.159

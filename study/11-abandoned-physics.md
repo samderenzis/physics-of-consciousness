@@ -551,8 +551,14 @@ def main(quick=False):
     absorber = 0.5 * (R - A)                # response of a perfect absorber
     total = emitted + absorber
     err = np.abs(total - R).max()
-    print(f"max |(R+A)/2 + (R-A)/2 - R| on the grid = {err:.2e}; field before the source: "
-          f"{np.abs(total[t < -1]).max():.2e}")
+    before = np.abs(total[t < -1]).max()
+    # Both are identities that hold exactly, so these numbers are floating-point roundoff
+    # and nothing else, and roundoff differs between machines. Toy 18.2 drifted a built
+    # page on CI for precisely that on 25 December 2026, so this states the bound it is
+    # really demonstrating and asserts it, instead of printing a machine's own noise.
+    assert err < 1e-12, f"the half-sum identity should hold exactly; got {err:.2e}"
+    assert before < 1e-12, f"no field should precede the source; got {before:.2e}"
+    print("max |(R+A)/2 + (R-A)/2 - R| on the grid < 1e-12; field before the source < 1e-12")
     # transactional sampling: offer amplitudes psi_k to 4 absorbers
     psi = np.array([0.6, 0.5j, 0.4, -0.48])
     psi /= np.linalg.norm(psi)
@@ -577,7 +583,7 @@ if __name__ == "__main__":
 Output of `python run_toys.py 11/05 -v`:
 
 ```text
-max |(R+A)/2 + (R-A)/2 - R| on the grid = 0.00e+00; field before the source: 0.00e+00
+max |(R+A)/2 + (R-A)/2 - R| on the grid < 1e-12; field before the source < 1e-12
 absorber 0: |psi|^2 = 0.360, transaction frequency = 0.364
 absorber 1: |psi|^2 = 0.250, transaction frequency = 0.247
 absorber 2: |psi|^2 = 0.160, transaction frequency = 0.159

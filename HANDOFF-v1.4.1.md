@@ -1,8 +1,29 @@
-# Handoff note, v1.4.0
+# Handoff note, v1.4.1
 
 Working note for whoever picks this up next, human or AI. Not part of the study; not
 built from `docs/source/`. The study's own account of what changed is in
 `docs/source/98_running.md` under "Corrections", which is the authoritative list.
+
+## v1.4.1, the first fault CI caught
+
+v1.4.0 was pushed and its CI run failed, for the first useful reason in this repository's
+history. With scipy declared, the build finally reached GitHub's machine: it passed every test,
+all 195 toys and all nineteen gates, and then failed the drift check at eight minutes.
+
+`toys/18_spacetime_and_located_views/02_page_wootters_reference.py` printed the residual of an
+identity that holds exactly. That residual is floating-point roundoff and nothing else: 3.4e-15
+on the machine this study is written on, 9.5e-16 on GitHub's. The generated page differed, so
+the build failed, correctly. Toys 11.5 and 16.3 printed the same kind of number and were the
+same fault waiting for a different machine. All three now assert the bound they are really
+demonstrating and print that bound.
+
+This fault was undetectable on a single machine by construction, and the first run on a second
+machine found it in eight minutes. That is the argument for CI in one sentence.
+
+Residual risk worth knowing: rebuilding here with AVX disabled leaves all text identical but
+shifts three figure PNGs by a few bytes (29.3 and 34.3 among them). GitHub's own run showed no
+figure drift, so this has not bitten, but a machine different enough could drift a figure and
+fail the same check.
 
 ## v1.4.0, the accessibility release
 

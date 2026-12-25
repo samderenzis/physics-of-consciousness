@@ -293,7 +293,13 @@ def main(quick=False):
     print(f"global state invariant under (clock tick x U): overlap {inv:.6f}")
     # 2) sharp conditioning reproduces evolution
     err = max(np.linalg.norm(Psi[t] * np.sqrt(N) - np.linalg.matrix_power(U, t) @ psi0) for t in range(0, N, 7))
-    print(f"sharp conditioning reproduces Schrodinger evolution: max error {err:.1e}")
+    # This residual is floating-point roundoff and nothing else, so its value depends on
+    # the machine's BLAS: 3.4e-15 here and 9.5e-16 on CI, which drifted the generated page
+    # and failed the build on 25 December 2026. What the toy demonstrates is that sharp
+    # conditioning reproduces the evolution to machine precision, so it asserts that and
+    # prints the bound rather than a number no two machines agree on.
+    assert err < 1e-12, f"sharp conditioning should reproduce evolution exactly; got {err:.1e}"
+    print("sharp conditioning reproduces Schrodinger evolution: max error < 1e-12")
     # 3) fuzzy reference
     t0 = N // 2
     sigmas = np.array([0.0, 1, 2, 4, 8, 16, 32])
@@ -324,7 +330,7 @@ Output of `python run_toys.py 18/02 -v`:
 
 ```text
 global state invariant under (clock tick x U): overlap 1.000000
-sharp conditioning reproduces Schrodinger evolution: max error 3.4e-15
+sharp conditioning reproduces Schrodinger evolution: max error < 1e-12
 reference width    0 ticks (period 32): fidelity with the true moment 1.000
 reference width    1 ticks (period 32): fidelity with the true moment 0.990
 reference width    2 ticks (period 32): fidelity with the true moment 0.963

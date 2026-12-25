@@ -107,7 +107,9 @@ def main(quick=False):
         th_h, E_h, n2 = freefall(r, BC / 2)
         worst = max(worst, abs(n1 - 1), abs(n2 - 1))
         print(f"  r = {r:<6} sky edge at {th_e:6.1f} deg (shift x{E_e:7.3g}); image with b = b_c/2 at {th_h:6.1f} deg")
-    print(f"  check: max |sin^2 + cos^2 - 1| = {worst:.1e}")
+    # Roundoff again, machine-dependent; see the note in toy 18.2.
+    assert worst < 1e-12, f"sin^2 + cos^2 should be 1; the worst was {worst:.1e}"
+    print("  check: max |sin^2 + cos^2 - 1| < 1e-12")
     print("hovering near the horizon gives a tunnel with a bright light overhead; falling freely does not.")
 
     price_block()

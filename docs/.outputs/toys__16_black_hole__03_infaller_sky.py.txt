@@ -10,7 +10,7 @@ free-falling observer:
   r = 0.1    sky edge at  107.7 deg (shift x   27.3); image with b = b_c/2 at  107.0 deg
   r = 0.01   sky edge at   95.7 deg (shift x    261); image with b = b_c/2 at   95.7 deg
   r = 0.001  sky edge at   91.8 deg (shift x2.6e+03); image with b = b_c/2 at   91.8 deg
-  check: max |sin^2 + cos^2 - 1| = 4.4e-16
+  check: max |sin^2 + cos^2 - 1| < 1e-12
 hovering near the horizon gives a tunnel with a bright light overhead; falling freely does not.
 
 The price of hovering (proper acceleration to hold station)
