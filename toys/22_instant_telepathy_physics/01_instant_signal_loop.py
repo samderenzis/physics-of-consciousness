@@ -2,11 +2,16 @@
 Status: [Established] (labels as in the README's label table).
 
 Alice, at rest, sends a message that arrives instantly in her frame to Bob,
-a distance L away, who moves away from her at speed v. Bob answers
-instantly in his own frame. Bob's "instant" is the line t = v (x - L) / c^2
-in Alice's frame, so the answer reaches Alice at t = -v L / c^2 + gamma d,
-where d is Bob's processing time. When v L / c^2 exceeds gamma d, Alice gets
-the answer before she sent the question (Tolman's paradox, the "tachyonic
+a distance L away in her frame, who moves away from her at speed v. Bob takes
+a time d on his own clock and answers instantly in his own frame. In Alice's
+frame he answers at t = gamma d, by which time he is at x = L + v gamma d, and
+his "instant" is the line t = gamma d + v (x - L - v gamma d) / c^2. At Alice,
+x = 0, that is
+
+    t = gamma d (1 - v^2 / c^2) - v L / c^2 = d / gamma - v L / c^2.
+
+When v L / c^2 exceeds d / gamma, Alice gets the answer before she sent the
+question (Tolman's paradox, the "tachyonic
 antitelephone"). The toy prints the arrival time for a range of distances
 and speeds. Any telepathy that is instant in each sender's own frame inherits
 this loop; section 22 lists the ways out.
@@ -24,7 +29,15 @@ DAY = 86400.0
 def return_time(L, v, d=0.0):
     """Arrival time at Alice (s, Alice's frame) of Bob's instant reply; question sent at t = 0."""
     g = 1 / np.sqrt(1 - (v / C) ** 2)
-    return -v * L / C**2 + g * d
+    return d / g - v * L / C**2
+
+
+def return_time_stepwise(L, v, d=0.0):
+    """The same arrival, followed event by event instead of from the closed form."""
+    g = 1 / np.sqrt(1 - (v / C) ** 2)
+    t_reply = g * d                      # Bob's clock reads d
+    x_reply = L + v * t_reply            # and he has kept moving meanwhile
+    return t_reply - v * x_reply / C**2  # along his line of simultaneity to x = 0
 
 
 BETA_CMB = 3.6982e5 / C       # solar system through the microwave background
@@ -106,8 +119,13 @@ def main(quick=False):
     for name, L in cases:
         for beta in (0.001, 0.1, 0.5):
             t = return_time(L, beta * C, d=1.0)
+            check = return_time_stepwise(L, beta * C, d=1.0)
+            assert abs(t - check) <= 1e-9 * max(1.0, abs(t)), "the two routes must agree"
             unit, s = ("days", t / DAY) if abs(t) > DAY else ("s", t)
             print(f"{name:20s} {beta:6.3f} {s:+26.3g} {unit:>5s}")
+    near = return_time(3.0e8, 0.9 * C, d=1.0)
+    print(f"close and fast: 300,000 km at 0.9 c with a one-second reply arrives at {near:+.2f} s, so the")
+    print("loop closes there even though Bob waited a whole second before answering")
     fig, ax = plt.subplots(figsize=(6.5, 4))
     vs = np.linspace(0, 0.9, 200) * C
     for name, L in cases:

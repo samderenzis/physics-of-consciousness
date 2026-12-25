@@ -30,6 +30,14 @@ SECTIONS = os.path.join(ROOT, "docs", "source", "sections")
 SYNTHESIS = os.path.join(ROOT, "docs", "source", "90_synthesis.md")
 
 CITE = re.compile(r"\b([A-Z][A-Za-z\u00c0-\u024f'-]{2,})\s+(?:et al\.\s*)?\(?(\d{4})\)?")
+# A month followed by a year is a date, not a surname and a year. Without this the
+# corrections notes added on 25 December 2026 read as a citation to "December 2026"
+# shared by every section that carries one, which invented fourteen shared pairs
+# out of nothing. Found by the test that holds the shared-pair count.
+NOT_SURNAMES = frozenset((
+    "January", "February", "March", "April", "May", "June", "July", "August",
+    "September", "October", "November", "December",
+))
 MARKS = ("+", "\u00d7", "\u00b1")
 YEAR_LO, YEAR_HI = 1850, 2026
 
@@ -42,6 +50,8 @@ def citations_by_section():
         with open(path) as handle:
             text = handle.read()
         for match in CITE.finditer(text):
+            if match.group(1) in NOT_SURNAMES:
+                continue
             if YEAR_LO <= int(match.group(2)) <= YEAR_HI:
                 out[(match.group(1), match.group(2))].add(number)
     return out

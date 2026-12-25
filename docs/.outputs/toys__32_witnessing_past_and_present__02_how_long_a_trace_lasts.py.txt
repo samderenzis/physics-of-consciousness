@@ -6,15 +6,19 @@ The gas, from first principles
 
 How fast the fine record scrambles
   amplification per collision  A = l / d       180
-  pull of one electron at 4.40e+26 m      3.14e-94 m/s^2
-  its displacement in one collision time        3.11e-114 m
-  as a fraction of a molecular diameter         8.40e-105
-  collisions until that fraction reaches one    46
-  which takes                                   6.5 ns
-  checking: 8.40e-105 times 180^46 = 1.000, of order one as required
+  common pull of one electron at 4.40e+26 m 3.14e-94 m/s^2
+  the tidal part of it across one free path     9.53e-128 m/s^2
+  smaller by 2 l / R                            3.0e-34
+  tidal displacement in one collision time      9.43e-148 m
+  as a fraction of a molecular diameter         2.55e-138
+  collisions until that fraction reaches one    61
+  which takes                                   8.6 ns
+  (the common pull, which scrambles nothing, would give 46
+   collisions and 6.5 ns: this toy used it until 25 December 2026)
+  checking: 2.55e-138 times 180^61 = 1.000, of order one as required
 
 What that means. To predict or retrodict the microstate of the air in a room
-past about 6 nanoseconds, one would need the position of every electron
+past about 9 nanoseconds, one would need the position of every electron
 in the observable universe. The information is not gone: by the no-hiding
 theorem it is in the rest of the state. It is in correlations among every
 molecule that has since collided, which is a different thing from being
@@ -23,16 +27,22 @@ readable.
   molecules in a 30 m^3 room, from PV = NkT      7.39e+26
   so the number of parties to the correlation is of that order
 
-How big the record is
+How big the record could be at most
   one second of a 10 W candle flame delivers       10 J
   entropy to a 298 K environment                  0.0336 J/K
   the same in bits                               3.51e+21
   a visual scene a person could report is about   10^6 to 10^7 bits
-  so the environment holds about 4e+14 times as much as the report needs,
-  and the difficulty is not quantity but access
+  so the room's entropy is about 4e+14 times the report's size.
+  What that is NOT, and this toy said otherwise until 25 December 2026, is
+  the number of facts the room holds about the candle. Thermodynamic
+  entropy counts the microstates consistent with the room's macrostate; the
+  information about the candle is the mutual information between candle and
+  room, and nothing here computes it. The entropy is a ceiling on that
+  number and no more, which is still worth having, because the ceiling is
+  enormous and the access problem is what actually binds.
 
 The two kinds of record, side by side:
-  fine microstate of the air in the room      unreadable after 6.5 ns
+  fine microstate of the air in the room      unreadable after 8.6 ns
   coarse fact that the candle was lit        lasts as long as its carrier
   How long that is this calculation does not say: it is set by the soot, the
   spent wax, a photograph or a memory, each with its own decay, and not by the

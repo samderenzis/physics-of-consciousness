@@ -63,6 +63,8 @@ docs/source/              sources of this README (header, notation, parts, secti
 docs/source/limits.tsv    one line per toy on what it does not show
 docs/source/shared.tsv    quantities more than one section states, with the value each must use
 docs/VERSION              draft version stamped into the README
+LICENSE                   MIT for the code, CC BY 4.0 for the writing and figures
+CITATION.cff              how to cite, in the format GitHub's cite button reads
 data/                     blank rescoring sheets for section 17
 tools/build_readme.py     rebuilds README.md from docs/ and toys/
 tools/check_verify.py     publication gate: fails while verify marks remain
@@ -100,16 +102,105 @@ The figures are committed, because the README shows them inline and a reader on 
 
 ### Version numbers
 
-This is version 1.0.0, the first version published here. The numbers before it, which ran as
+Version 1.0.0 was the first version published here. Version 1.1.0 was built and never published, because a second round of the audit found eleven more faults in it; 1.2.0 is the first version that carries both rounds. The numbers before it, which ran as
 high as 0.9.37 in one copy and 0.43.0 in another, were internal working numbers from before
 anything was published, and they did not run in a single sequence, so they are not worth
 tracing. Treat 1.0.0 as the start of the record. From here each change raises the number in
 plain steps, and the header of every page carries the version it was built from alongside the
 date, so a quotation can be tied to a version.
 
+Version 1.2.0 corrects twenty-five faults in the study and three in its own checking machinery.
+They were found over two rounds, on 24 and 25 December 2026, by recomputing the worst-affected
+pages from scratch and putting the same questions to two AI reviews, which is what the audit
+was: no human specialist has reviewed any of this. Version 1.1.0 was never published, because
+the second round found eleven more faults before it went out.
+Each one is listed, with its old figure and its new one, in [Corrections](#corrections). Every
+one of them passed every gate, because a gate holds a figure to the toy that computes it and
+cannot tell whether the physics in the toy is right. A reader who quoted any figure from 1.0.0
+should check that list.
+
 The number says nothing about how settled the contents are. This is still a working draft and
 the status labels on each claim, not the version, are what say how far anything is to be
 trusted.
+
+### Corrections
+
+Every figure this study has had to retract, with what it said, what it says now, and whether
+the conclusion it was supporting survived. The page exists because a reader who quoted version
+1.0.0 has no other way to find out, and because the pattern in the list is worth more than any
+single entry: **every gate in this repository passed every one of these.** A gate checks that a
+number in the prose matches the toy that computes it, and almost all of the faults below were in
+what the toy computed, or in what the prose concluded from it, which no gate here can see. The
+gates were doing their job. Their job is narrower than this study has implied, and the
+[Limitations](limitations.md#limitations) now say so.
+
+Found in the audit of 24 to 25 December 2026, which recomputed the worst-affected pages from
+scratch and put the same questions to two AI reviews, and corrected in version 1.2.0. The second
+round of that audit went after the equations written for this study rather than its arithmetic,
+which is why the entries below it are mostly about what a model demonstrates rather than about a
+number: four of them are cases where the prose claimed something the equation does not produce.
+
+| Where | It said | It says now | Conclusion |
+|---|---|---|---|
+| 38, salt water, and the interface page | A 1 cm film of seawater attenuates a megahertz field by 0.39 dB, and a tenfold cut needs 51.8 cm | 0.39 dB is absorption alone; with the reflection at the surface counted, an unbroken 1 cm film gives 20.36 dB, and the sprinkle the practice uses gives 0.78 dB | Survives, on a different reason: coverage and continuity, not thickness |
+| Samplers, equation 2 | The claim and the record differ by about 1,500 in signal-to-noise | Bits a trial and bits a second are not the same unit; over the protocol's half-hour session the gap is $2.7\times10^{6}$ | Survives and strengthens, by about 1,800 times |
+| Samplers, equation 1 | The germanium bound leaves $\kappa$ at most 5,199 | The bound is $\kappa \le 5{,}199\,\Phi_0/\Phi_{\rm Ge}$, and nobody has computed $\Phi$ for a crystal, so the experiment may bound the term not at all | Does not survive. The equation has no measurable consequence and is kept as an example of one that escapes every cheap measurement |
+| Samplers, equation 4 | A size distribution with many small releases and few large ones | A fixed threshold emptied completely gives one event size and no distribution; the heavy tail belongs to the branching model of toy 38.03 | Does not survive as stated. The waiting time survives |
+| Samplers, equation 4 | The 0.05 J in a thrown cup, so one release every 27.8 hours | Section 38 prices the cup at 1.031 J, so 573 hours | Survives, twenty times slower |
+| 36, the collective route | 116,790 observers finding nothing rules out any effect above 0.002 standard deviations | That sample is powered for 0.01, leaves an upper bound near 0.0075, and 0.002 needs 2,919,742, which the toy's own table already gave | Survives at the corrected effect size |
+| 36, the filter against the slice | The sign of the raw correlation between two dimensions decides between them, from data already collected | The covariance is $\operatorname{Var}(I)-\operatorname{Var}(S)$, so a real trade-off reads as a rise whenever shared intensity varies more; overall intensity has to be measured and partialled out | Survives as a test, at 35 subjects instead of 34, and stops being answerable from existing data |
+| The profile page | 8.56 µW is 508 times below the best measurement floor | 116,822 times below 1 W. The 508 belongs to the 1.97 mW rung of the same ladder | Survives and strengthens by 230 times |
+| 13, the core formula | Every localised field falls as $1/r^2$ or faster in amplitude | A radiated field falls as $1/r$; only the near-zone dipole falls faster. The old wording also disagreed with section 22 | Survives. The correction loosens the bound in the hypothesis's favour and the brain's field is the near-zone case anyway |
+| 31, the xenon isotope result | Labelled Established | Labelled Contested. The paper does not say whether its ± are deviations or standard errors, and on the standard-error reading the comparison it measured stands at about 1.35 standard errors | The measurement stands and what it establishes does not. Sections 1 to 6 lose their firmest support |
+| 31, the xenon replication size | Read as a deviation the effect is d = 6.4 and as an error d = 1.4, so a replication needs 2 to 11 animals a group | 1.31 and 0.29, so 10 or 185 a group, which is what the toy and the section's own falsifier said | Survives. The section had contradicted itself about one quantity |
+| Open checks 52 and Limitations | 62 claims rows graded as read cite an entry that does not say how it was read | 60, which is what the gate counts | Survives |
+| 34, the Gabor frame test | The system is singular at one atom per sample, conditioning $2.4\times10^{34}$ | A singular matrix has no conditioning. The printed value is the machine's own floating-point floor and came out $4.7\times10^{33}$ on the next rebuild, from identical input | Survives. The singularity is a theorem, and the 6.47 and 1.09 beside it are stable. The quoted digits were never a result |
+| 22, the instant-signal loop | The simultaneity shift is $-vL/c^2$ and the round trip $-vL/c^2+\gamma d/c$ | $-\gamma vL/c^2$ and $d/\gamma-vL/c^2$. The old round trip divided a time by a speed and let the receiver's thinking time grow with $\gamma$ instead of shrinking | Survives, and the loop closes more easily. At 300,000 km and $0.9c$ the reply arrives 0.46 s before the question, where the old formula reported no loop |
+| 32, the fine record in air | A perturbation the size of one electron's pull from the edge of the observable universe scrambles the air in 46 collisions, 6.5 ns | The tidal difference in that pull, which is what disturbs a collision, gives 61 collisions and 8.6 ns. A common acceleration moves the whole room and scrambles nothing | Survives. Fifteen collisions cover a factor of $3\times10^{-34}$, because the amplification is exponential |
+| 32, the size of the record | One second of a 10 W candle leaves $3.51\times10^{21}$ bits in the room | The same number is a *ceiling*. Thermodynamic entropy counts microstates consistent with a macrostate; what a reader needs is the mutual information between candle and room, which nothing here computes | Survives. The section's argument runs on access, not on quantity |
+| 35, the cosmic budget | The budget is $\Omega_m$ of the memory in every epoch, and the fraction is 0.315 | $\Omega_m$ at that epoch: 0.99 at a tenth of today's size, 0.315 now, falling toward zero | Survives and strengthens. The budget shrinks faster than a colder universe cheapens a bit |
+| 35, the shape test | 48 observations tell a step from a ramp at a signal-to-noise of one | 48 recognises a true *step*; it recognises a true ramp about a third of the time, because Akaike's penalty on the step is light. About 128, at a balanced threshold, puts both above 80 % | Survives at the corrected count. The test had never been run against a ramp |
+| 35, the origin count | 28 bilaterian lineages would have had to lose consciousness, so the break-even is 0.071 | The three claimed lineages sit in three phyla, so 25 would have had to lose it and the break-even is 0.080 | Survives. The dispute still rests on a ratio nobody has measured |
+| 15, the looming cap | The light's growth is capped at $v/b$, a prediction of the framework | At onset the throat opens as $\sqrt{t-t_0}$, so the rate diverges: there is no cap there, and the framework predicts a flash. After the opening the cap is $v/b$ at the radius of passage, which $\kappa(t)$ fixes | Does not survive as stated. The cap belongs to toy 15.3, where $b$ is frozen, and the looming test now bears on the rate after onset only |
+| 15, the units note | $v$ is in throat radii per second of experienced time | Of clock time, which is what the toys use. Advancing in experienced time instead shortens toy 15.4's 20.0 s passage to 15.9 s | Survives. Which one P4 means is unsettled and has to be chosen before any fit |
+| 13 and 22, information per trial | A forced-choice trial at a 32 % hit rate carries 0.0178 bits | The same, *if* errors are spread evenly over the decoys. With every error on one decoy the same hit rate carries 1.10 bits, sixty times more | Survives as a floor, which is the conservative end for every argument that uses it. The confusion matrix would settle it and is not published |
+| The samplers page, the alpha band | "the alpha rhythm's 4 Hz" | 4 Hz is the width of the band, not the frequency, and the figure is conditional on it: at 100 Hz the gap is still $1.0\times10^{6}$ | Survives for any band a brain rhythm could supply |
+| 38, fresh water | Fresh water should work a tenth as well as brine | 96 times less for a droplet film and 26 times less for an unbroken 1 cm sheet. A tenth is the ratio of skin depths, not of attenuations | Survives as a graded prediction, which is what a blind comparison would show |
+| 2, the cost of an exact $\Phi$ | An hour of the machine that built this README reaches about fifteen nodes and a year about twenty-two, from a wall-clock timing the toy measured and printed | Fifteen and twenty-one, computed at a stated reference rate of $10^{-7}$ s per evaluation. The toy still measures its own rate and checks it against the reference, and prints no wall-clock number | Survives, one node lower. See below: this is the fault that kept the build from reproducing itself |
+
+**The build could not reproduce itself, and that is the most consequential thing in this list.**
+The last step of continuous integration rebuilds every page and fails if the result differs from
+what is committed, which is the mechanism behind the claim that the text and the code cannot
+drift apart. Toy 2.3 printed the wall-clock time it took to run, so that step compared a fresh
+timing against a committed one and found a difference on every run, on any machine, including
+the one that wrote the page. The check therefore could not pass, and a reader who took the
+repository's word that the pages are held to the code was relying on a step that was failing.
+Three other toys printed values that are stable on one machine and not across machines: two
+signed zeros and a numerical residual near the floating-point floor. None of those three is
+quoted anywhere, so none changes a figure, and they are left as they are.
+
+Three faults in the gates themselves were found in the same audit and are fixed in 1.2.0, because
+a gate that cannot run is worse than no gate. `check_claim_figures.py` crashed with an
+overflow whenever a claim's figure and a toy's output sat far enough apart in magnitude, which
+means the row it crashed on had never actually been checked; that row is the Gabor one above,
+and the fault hid the fault. And `check_evidence_overlap.py` read any month followed by a year
+as an author and a year, so the dated notes on this page registered as a citation to "December
+2026" shared between five sections, inventing fourteen shared pairs. Neither changes a
+conclusion. And `check_shared.py` barred a retired figure from every page, which is what it is
+for, but left a correction stated in place no way to quote the figure it replaced; it now allows
+one inside a sentence that names the date the figure was retired, and nowhere else. All of it is
+the same lesson as the table: a check is only evidence about what it actually checks, and a check
+nobody has watched run is not evidence at all.
+
+Two things in that table are worth a reader's attention more than the arithmetic. The xenon
+entry is the only one that costs the study a conclusion rather than a number, and it is the
+entry that matters most, because sections 1 to 6 had leaned on it. And the samplers page
+contributed five of the twenty-five entries from four of its five equations, which is the worst
+rate of any page here: exploratory equations written for this study got less checking than
+anything borrowed from the literature, and that is the opposite of the care they needed. The
+second round makes the same point about the study's own constructions in sections 15, 22, 32 and
+35, which between them produced eight more. Nothing borrowed from the literature has yet failed
+an audit here; everything that has failed was written for this study.
 
 ### How to cite this working draft
 
@@ -119,3 +210,22 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 Physics and the origin of consciousness: a working study.
 Working draft v{{VERSION}}, built {{DATE}}. Not peer reviewed.
 ```
+
+`CITATION.cff` in the repository root carries the same details in the format GitHub reads, so
+the "Cite this repository" button gives a reference with the version in it.
+
+### Licence
+
+Two parts, because the repository holds two kinds of work, and `LICENSE` in the root has the
+full text of both.
+
+- **Code**, meaning `toys/`, `tools/`, `tests/` and `run_toys.py`: **MIT**. Take it, change it,
+  build on it, with the copyright notice kept.
+- **Writing and figures**, meaning `docs/`, `study/`, `figures/`, `README.md` and `AGENTS.md`:
+  **CC BY 4.0**. Use it for anything, including commercially, provided you credit the author,
+  link the licence and say what you changed.
+
+Neither covers the sources. Everything this study cites belongs to its own publishers, and the
+figures and quotations taken from them stay theirs; nothing here relicenses them. And a licence
+is a statement about copying rather than about truth: the status labels say how far each claim
+is supported, and [Corrections](#corrections) says what has already been withdrawn.

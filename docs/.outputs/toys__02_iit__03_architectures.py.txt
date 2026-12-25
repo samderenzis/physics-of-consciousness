@@ -22,6 +22,7 @@ Lloyd's bound on the observable universe is 1e+120 elementary operations;
   at one operation per partition that pays for a network of 252 nodes,
   and counting a repertoire over 2^n states for each partition, 151 nodes
   against 8.6e+10 neurons in a brain, short by a factor of 5.7e+08
-  this toy took 0.011 s over four 6-node networks, which is 1.19e-07 s per cut-state evaluation
-  at that rate an hour on this machine reaches n = 15 (the toy's own search grows as 4^n)
-  at that rate a year on this machine reaches n = 21 (the toy's own search grows as 4^n)
+  the reach below is computed at a reference 1e-07 s per cut-state evaluation, which this run checked itself against and which
+  does not move between machines; no wall-clock number is printed, because a generated page cannot hold one and still rebuild identically
+  at that rate an hour reaches n = 15 (the toy's own search grows as 4^n)
+  at that rate a year reaches n = 21 (the toy's own search grows as 4^n)

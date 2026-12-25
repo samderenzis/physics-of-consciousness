@@ -324,7 +324,7 @@ Output of `python run_toys.py 18/02 -v`:
 
 ```text
 global state invariant under (clock tick x U): overlap 1.000000
-sharp conditioning reproduces Schrodinger evolution: max error 9.5e-16
+sharp conditioning reproduces Schrodinger evolution: max error 3.4e-15
 reference width    0 ticks (period 32): fidelity with the true moment 1.000
 reference width    1 ticks (period 32): fidelity with the true moment 0.990
 reference width    2 ticks (period 32): fidelity with the true moment 0.963

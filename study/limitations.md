@@ -2,13 +2,31 @@
 
 What follows is this study's own account of where it is weakest. It is deliberately specific, because a general disclaimer tells a reader nothing.
 
+**The gates check consistency, not correctness, and version 1.1.0 is what showed how much that
+leaves open.** Twenty-five faults were found over two rounds by recomputing the worst-affected
+pages from scratch, and every gate in this repository had passed every one of them, because a
+gate holds a figure to the toy that computes it and nothing here asks whether the toy's physics
+is right, whether the units on two sides of a comparison match, whether a model produces what the
+prose says it predicts, or whether a sample size supports the sentence it appears in. Five of the
+twenty-five came from four of the five exploratory equations on the samplers page, which is the
+worst rate of any page, and eight more from the study's own constructions in sections 15, 22, 32
+and 35. Nothing taken from the literature has yet failed an audit here; everything that failed was
+written for this study, which is the single most useful thing a reader can know about which parts
+to trust. One fault was a figure that is not reproducible between machines at all, and one was a
+wall-clock timing printed into a generated page, which meant the build step that is supposed to
+prove the pages match the code could not pass on any machine. The audit itself was two AI reviews and a recomputation, with no human specialist
+involved, so it should be read as a first pass and not as peer review.
+[Corrections](running.md#corrections) lists them. The honest reading of the repository's central promise,
+that every figure is traceable, is that a figure here is traceable to the computation that
+produced it and no further.
+
 **It reviews theories against physics, not against each other's data.** The constraint ledgers ask what each theory costs in physics. That is a real test, and it is not the test most of these theories fail or pass on. Where the decisive evidence is neuroscientific rather than physical, this study reports it but does not weigh it the way a specialist review would.
 
 **Most of the evidence measures responsiveness, not experience.** This runs through the whole study and is set out in section 31. Loss of the righting reflex in a rodent, the bedside criteria for the vegetative and minimally conscious states, and anaesthetic potency are all measures of what a system does, not of what it feels. The one measure anchored to report rather than behaviour is the complexity index, and its benchmark was built on people who could report, which anchors it to report rather than to experience.
 
-**A reader cannot always tell which figures were verified at source.** Every source entry that states a research figure says how the paper was read, and a gate keeps it that way. But for 62 of the claims rows graded as peer-reviewed or replicated, the entry they cite states no figure of its own and says nothing about how it was read, so the reader cannot tell whether the figure in the section came from the paper or from a search result. One such figure, a participant count, turned out to be unverified and is now marked as such in section 13. The number is recorded as open check 52 and a gate fails if it grows.
+**A reader cannot always tell which figures were verified at source.** Every source entry that states a research figure says how the paper was read, and a gate keeps it that way. But for 60 of the claims rows graded as peer-reviewed or replicated, the entry they cite states no figure of its own and says nothing about how it was read, so the reader cannot tell whether the figure in the section came from the paper or from a search result. One such figure, a participant count, turned out to be unverified and is now marked as such in section 13. The number is recorded as open check 52 and a gate fails if it grows.
 
-**Several load-bearing results are single studies.** The xenon-isotope and epothilone results carry more weight in this study than any other experimental findings, and neither has an independent replication. Section 31 says what a replication would cost, which is a handful of animals.
+**Several load-bearing results are single studies.** The xenon-isotope and epothilone results carry more weight in this study than any other experimental findings, and neither has an independent replication. Section 31 says what a replication would cost, which is 10 mice per group if the xenon paper's ± are deviations and 185 if they are standard errors of the fitted ED50, and the paper does not say which. Until 25 December 2026 this page called it a handful of animals, which is true only on the first reading.
 
 **The selection of anomalous claims is not systematic.** Sections 13, 14, 17, 20 and 22 take the claims that come up most often, which is not the same as the claims with the best evidence, and not a sample of anything.
 

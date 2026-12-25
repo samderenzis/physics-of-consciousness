@@ -22,7 +22,7 @@ CHARGES_SEAWATER = 6e25        # per m3, dissociated sodium and chloride
 # Each mechanism, what it needs, and what it predicts for salt and for smoke.
 MECHANISMS = (
     ("screening", "a conductor many skin depths thick",
-     "salt: no (a film is 0.4 dB)", "smoke: no (air stays 1e-14 S/m)",
+     "salt: no (a droplet film is 0.8 dB)", "smoke: no (air stays 1e-14 S/m)",
      "both fail on arithmetic alone"),
     ("loss of coherence", "many free charges to scatter off",
      "salt: yes, strongly", "smoke: the WRONG WAY, it removes ions",
@@ -90,7 +90,7 @@ def design_block():
     rows = (
         ("salt water, earthed", "coherence, sink", "effect"),
         ("salt water, insulated", "coherence only", "effect, weaker"),
-        ("fresh water, earthed", "sink only", "a tenth of the effect"),
+        ("fresh water, earthed", "sink only", "a weaker effect, not none"),
         ("kitchen foil, earthed", "screening, sink", "the strongest effect"),
         ("sage smoke", "receiver only", "effect on people, none on recorders"),
         ("unscented smoke", "receiver, no scent", "separates scent from smoke"),

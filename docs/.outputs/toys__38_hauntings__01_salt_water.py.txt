@@ -15,9 +15,23 @@ What is actually in the bowl
   better than tap water, so its skin depth is 10 times shorter.
   That ratio is the whole physical content of 'salt water, not water'.
 
-  Two facts the practice does not predict and cannot survive:
-    a 1 cm film of seawater attenuates by 0.39 dB at 1 MHz,
-      and flicked droplets are a hundred times thinner than that
+  What a film does, counted properly. Absorption inside the water is
+  only one of the two terms, and it is the smaller one: most of a wave
+  meeting a conductor is turned back at the surface.
+    absorption alone through a 1 cm film           0.39 dB
+    the whole unbroken slab, interfaces included    20.36 dB
+    so reflection carries 19.97 dB of it, 53 times the absorption
+
+  That is the correction this toy needed, and it cuts against the
+  section's old wording: an unbroken sheet of brine is not a feeble
+  shield at a megahertz. It clears a tenfold cut on its own.
+
+  What the practice does is still not that, for two reasons it cannot
+  escape, and the second is the one that does the work:
+    a 0.1 mm droplet film gives 0.78 dB, because reflection
+      needs a continuous surface and thinness eats the rest
+    flicked drops cover corners, not walls, and a shield with gaps is
+      not a shield: a field goes round it, as it does through a window
     dried salt is an insulator, so once the water evaporates the corner
       stops conducting altogether, and the protection should lapse
 
@@ -43,16 +57,23 @@ What a conductor could and could not block
 
 Where that leaves it
 
-  If salt water does something, screening is not how, and three
-  predictions follow that the practice itself would not make:
+  Coverage and continuity decide this, not conductivity, and that is
+  a sharper claim than the one this toy made before: a bucket of brine
+  poured over a wall would screen a megahertz field, and the practice
+  is not that. Three predictions follow that the practice itself would
+  not make:
     1. kitchen foil should work better, being 2,646 times thinner
-       than a film of the same attenuation
-    2. fresh water should work a tenth as well, not not at all
+       than a film of the same absorption, and continuous besides
+    2. fresh water should work measurably, not not at all: a droplet film
+       gives 96 times less than brine and an unbroken 1 cm sheet 26 times less
     3. the protection should lapse when the corner dries
 
-  Not one of the three has been tested, and a 0.39 dB film is the
-  reason to test them: the mechanism everyone assumes is ruled out by
-  arithmetic alone, so if the practice works it works by something
-  else, and the something else has its own signature.
+  Not one of the three has been tested, and a 0.78 dB droplet film
+  is the reason to test them: whatever the practice does, a sprinkle
+  does not screen, so if it works it works by something else, and the
+  something else has its own signature.
 
-[figure] a tenfold cut at 1 MHz needs 51.8 cm of seawater, which is a bucket and not a sprinkle
+[figure] on absorption alone a tenfold cut would need 51.8 cm of
+         seawater; counted properly an unbroken 1 cm film already gives
+         20.36 dB, and a sprinkle gives 0.78 dB, which is the figure that
+         bears on the practice

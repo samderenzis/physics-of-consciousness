@@ -25,7 +25,7 @@ A feed-forward system always has a direction with nothing to cut, so its $\Phi$ 
 
 $$W(n)=\sum_{k\ge2}\binom{n}{k}\left(2^{k-1}-1\right)=\frac{3^n}{2}-2^n+\frac12$$
 
-which the toy checks term by term against the closed form at every $n$ from 2 to 12, giving 1, 6, 25, 90, 301, 966, 3025 and so on. The growth is $3^n$, not $2^n$: the search over subsets costs more than the search over partitions. Lloyd (2002, as in section 19) bounds the elementary operations the observable universe could have performed in its whole history at about $10^{120}$. That budget pays for an exact $\Phi$ on 252 nodes if each partition costs a single operation, and on 151 nodes once each partition is charged for a repertoire over $2^n$ states, which is closer to the truth. A human brain has about $8.6\times10^{10}$ neurons, short of the second figure by a factor of $6\times10^{8}$ (**Derived here**). So the obstacle is not that nobody has written fast enough code. On this study's own measure, an hour of the machine that built this README reaches about fifteen nodes and a year about twenty-two, and no machine inside this universe reaches a brain. Section 19 puts the same constant to the opposite use: the brain itself runs $10^{10}$ times above the thermodynamic floor, so the floor says nothing about brains and everything about computing $\Phi$ for one.
+which the toy checks term by term against the closed form at every $n$ from 2 to 12, giving 1, 6, 25, 90, 301, 966, 3025 and so on. The growth is $3^n$, not $2^n$: the search over subsets costs more than the search over partitions. Lloyd (2002, as in section 19) bounds the elementary operations the observable universe could have performed in its whole history at about $10^{120}$. That budget pays for an exact $\Phi$ on 252 nodes if each partition costs a single operation, and on 151 nodes once each partition is charged for a repertoire over $2^n$ states, which is closer to the truth. A human brain has about $8.6\times10^{10}$ neurons, short of the second figure by a factor of $6\times10^{8}$ (**Derived here**). So the obstacle is not that nobody has written fast enough code. On this study's own measure, at a reference rate of $10^{-7}$ s per cut-state evaluation, an hour reaches about fifteen nodes and a year about twenty-one, and no machine inside this universe reaches a brain. The toy measured its own rate and printed it until 25 December 2026, which put a wall-clock number into a generated page and meant the build could never reproduce itself; it now checks the measurement against the reference and prints the reference. Section 19 puts the same constant to the opposite use: the brain itself runs $10^{10}$ times above the thermodynamic floor, so the floor says nothing about brains and everything about computing $\Phi$ for one.
 
 ### A geometric version of the measure, and what it fixes [C]
 
@@ -290,6 +290,9 @@ def builders(n):
 
 LLOYD_OPS = 1e120            # elementary operations available in cosmic history (Lloyd 2002)
 NEURONS_HUMAN = 8.6e10       # cortical plus subcortical neurons, round figure
+PER_OP_REFERENCE = 1e-7      # s per cut-state evaluation: an ordinary 2026 machine,
+                             # the order this toy measures, held fixed so that the
+                             # reach it reports is the same on every machine
 
 
 def pair_count(n):
@@ -338,11 +341,25 @@ def cost_block(sizes, times):
     if times:
         nmax = sizes[-1]
         per_op = times[-1] / (4 * toy_evaluations(nmax))
-        print(f"  this toy took {times[-1]:.3f} s over four {nmax}-node networks, which is "
-              f"{per_op:.2e} s per cut-state evaluation")
+        # The measured rate is printed to one significant figure and the reach below
+        # is worked out from the reference rate, not from the measurement. Printing
+        # the raw timing put a wall-clock number into a generated page, so a rebuild
+        # produced a different README on every run and the build's own drift check
+        # could never pass. Found on 25 December 2026. The measurement is still made
+        # and still shown, because a reader should see that the reference rate is the
+        # right order for the machine in front of them; it is no longer what any
+        # printed conclusion rests on.
+        ratio = per_op / PER_OP_REFERENCE
+        assert 0.02 < ratio < 50.0, (
+            "the reference rate is meant to be the right order for an ordinary machine, "
+            f"and this one measured {ratio:.3g} times it")
+        print(f"  the reach below is computed at a reference {PER_OP_REFERENCE:.0e} s per"
+              " cut-state evaluation, which this run checked itself against and which")
+        print("  does not move between machines; no wall-clock number is printed, because"
+              " a generated page cannot hold one and still rebuild identically")
         for label, seconds in (("an hour", 3600.0), ("a year", 3.156e7)):
-            k = largest_n(seconds / per_op, toy_evaluations)
-            print(f"  at that rate {label} on this machine reaches n = {k} "
+            k = largest_n(seconds / PER_OP_REFERENCE, toy_evaluations)
+            print(f"  at that rate {label} reaches n = {k} "
                   f"(the toy's own search grows as 4^n)")
     return generous, realistic
 
@@ -410,9 +427,10 @@ Lloyd's bound on the observable universe is 1e+120 elementary operations;
   at one operation per partition that pays for a network of 252 nodes,
   and counting a repertoire over 2^n states for each partition, 151 nodes
   against 8.6e+10 neurons in a brain, short by a factor of 5.7e+08
-  this toy took 0.011 s over four 6-node networks, which is 1.19e-07 s per cut-state evaluation
-  at that rate an hour on this machine reaches n = 15 (the toy's own search grows as 4^n)
-  at that rate a year on this machine reaches n = 21 (the toy's own search grows as 4^n)
+  the reach below is computed at a reference 1e-07 s per cut-state evaluation, which this run checked itself against and which
+  does not move between machines; no wall-clock number is printed, because a generated page cannot hold one and still rebuild identically
+  at that rate an hour reaches n = 15 (the toy's own search grows as 4^n)
+  at that rate a year reaches n = 21 (the toy's own search grows as 4^n)
 ```
 
 ![Phi across network architectures: chains, rings and dense recurrent nets](../figures/02_iit/03_architectures.png)

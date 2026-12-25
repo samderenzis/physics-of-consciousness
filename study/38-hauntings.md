@@ -8,7 +8,7 @@ The traditions around hauntings carry physical claims, and physical claims can b
 
 Four results came out of the arithmetic, and three of them were not what was expected.
 
-First, **neither tradition screens anything.** A 1 cm film of seawater attenuates a megahertz field by 0.39 dB, and a tenfold cut would need 51.8 cm of it, which is a bucket rather than a sprinkle (toy 01). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 02). If either practice works, screening is not how.
+First, **neither tradition screens anything, though not for the reason this study first gave.** The arithmetic here was wrong until 25 December 2026 and is corrected in place. Counting only what the water absorbs, a 1 cm film of seawater takes 0.39 dB off a megahertz field. Counting the reflection at its surface, which is the larger term and was missing, the same unbroken film takes 20.36 dB, so a continuous sheet of brine *would* screen that band. What the practice is not is a continuous sheet: a flicked droplet film of 0.1 mm gives 0.78 dB, and drops land in corners rather than over walls, so a field goes round them as it goes through a window. The conclusion survives and the reason for it changes, from thickness to coverage (toy 01). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 02). If either practice works, screening is not how.
 
 Second, **the two traditions predict opposite effects** under the mechanism that would otherwise fit best. Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air, while smoke *removes* small ions. So if a fragile coherent pattern is destroyed by free charges, salt water should work and smoke should make things worse. If both work, that mechanism is out. Two folk practices sitting side by side turn into a discriminating experiment, and that is the most useful thing in this section (toy 02).
 
@@ -20,8 +20,8 @@ Fourth, **the torch is not a knife edge.** Closing a 10 µm contact against a li
 
 Salt is the whole physical content of "salt water, not water": seawater conducts 100 times better than tap water, so its skin depth is 10 times shorter. Beyond that the substance is ordinary, and three things follow that the practice itself does not predict.
 
-- **Foil should work better.** Aluminium foil's skin depth at 1 MHz is 2,646 times shorter than seawater's, so a sheet of kitchen foil screens what a bucket of brine screens. Foil is the control the practice has never been tested against.
-- **Fresh water should work a tenth as well,** not not at all, since the ratio is 10 and not infinity.
+- **Foil should work better.** Aluminium foil's skin depth at 1 MHz is 2,646 times shorter than seawater's, and a sheet of it is continuous where a sprinkle is not, so kitchen foil screens what a bucket of brine screens. Foil is the control the practice has never been tested against.
+- **Fresh water should work measurably, not not at all.** Its skin depth is ten times seawater's, so a droplet film attenuates 96 times less than brine, while an unbroken 1 cm sheet, where reflection dominates, attenuates only 26 times less. Either way the prediction is a graded difference and not an on-or-off one, which is what a blind comparison would show. This read "a tenth as well" until 25 December 2026, which was the ratio of skin depths rather than of attenuations.
 - **The protection should lapse when the corner dries.** Dried sodium chloride is an insulator; it conducts only dissolved or molten. A sprinkled corner stops conducting as soon as the water goes.
 
 What a conductor cannot touch at any thickness: a magnetic field below a kilohertz, which needs mu-metal; gravity or any scalar coupled to mass; a neutrino, which 170 m of seawater barely affects; and a quantum outcome, which is not a field in the room for a conductor to act on. Of the six channels in the interface table, a conductor blocks one well, and it is the megahertz band that no account of hauntings proposes.
@@ -42,7 +42,7 @@ Five mechanisms could connect a room's electrical state to a leak, and they pred
 
 | Mechanism | What it needs | Salt water | Smoke | What it predicts |
 |---|---|---|---|---|
-| screening | a conductor many skin depths thick | no, 0.39 dB | no, air stays at 10⁻¹⁴ S/m | dead on arithmetic |
+| screening | a continuous conductor, thick enough and without gaps | no, 0.78 dB for a droplet film, though 20.36 dB for an unbroken 1 cm sheet | no, air stays at 10⁻¹⁴ S/m | dead on coverage rather than on thickness |
 | loss of coherence | free charges to scatter off | yes, strongly | the wrong way, it removes ions | the two traditions disagree |
 | an energy sink | somewhere to drain to | yes, if earthed | no | the effect tracks the earthing |
 | detuning | a shift in the room's resonance | slightly | slightly | the effect tracks position, not amount |
@@ -172,7 +172,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 ### Predictions and falsifiers
 
-- **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 01).
+- **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter and a sheet has no gaps. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 01).
 - **[S]** **Dried salt should stop working.** Sodium chloride conducts only dissolved. Falsified as a screening account if a dried corner protects as well as a wet one (**Derived here**, toy 01).
 - **[S]** **Salt and smoke must disagree.** Seawater raises free charge by 1.2 × 10¹⁷ and smoke lowers the air's ion count tenfold, so a coherence account predicts opposite effects. Falsified, as a coherence account, if both traditions work in the same direction in the seven-arm design (**Derived here**, toy 02).
 - **[S]** **A thin spot has sharp edges.** A tunnelling leak falls by 4.2 × 10⁻¹⁸ over 20 cm on a 1 cm decay length. Falsified if a map of reports to the nearest 10 cm shows a smooth gradient across a room rather than hard edges (**Derived here**, toy 03).
@@ -185,7 +185,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 ### Evidence for
 
-- **Derived here.** **[E]** A 1 cm film of seawater attenuates by 0.39 dB at 1 MHz and a tenfold cut needs 51.8 cm, so screening is arithmetically excluded as the mechanism of the salt-water practice (toy 01).
+- **Derived here.** **[E]** A flicked droplet film of seawater, 0.1 mm thick, attenuates by 0.78 dB at 1 MHz, while an unbroken 1 cm sheet of the same water attenuates by 20.36 dB once the reflection at its surface is counted. So screening is excluded as the mechanism of the salt-water practice by the sprinkle's thinness and its gaps, not by anything about brine (toy 01).
 - **Derived here.** **[E]** Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air while smoke lowers the air's ion count, so the two traditions are opposites on the axis a coherence mechanism cares about (toy 02).
 - **Peer-reviewed.** **[E]** According to PubMed, an hour of medicinal smoke cut airborne bacterial counts by over 94 %, with the effect holding 24 hours in a closed room, using a wood and herb mixture that was not sage or sweetgrass (Nautiyal, Chauhan & Nene 2007).
 - **Replicated.** **[E]** A double-blind replication of the magnetic-field apparatus found no relation between the field and reported experiences, and found suggestibility predicted them instead (Granqvist et al. 2005).
@@ -206,7 +206,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
-| F2 energy conservation, kept exactly: the thrown cup is priced at 1.031 J and every candidate source is asked to supply it from somewhere real | Bent by any account that lets the energy appear | A measurable failure of the energy budget in a room, which nobody reports |
+| F3 energy conservation and the Landauer bound, kept exactly: the thrown cup is priced at 1.031 J and every candidate source is asked to supply it from somewhere real | Bent by any account that lets the energy appear | A measurable failure of the energy budget in a room, which nobody reports |
 | F3 the second law, kept: the demon route pays its bill in information at $k_BT\ln 2$ a bit | Bent by any account that draws heat out without paying | The 3.6 × 10²⁰ bits that make the route impractical rather than impossible |
 | F1 to F6 in the receiver route, which changes nothing physical in the room | Bent by any route that moves an object or marks skin | Section 37's coupling ladder prices that bend, and the top rungs are excluded |
 | F5 Born-rule statistics, kept wherever the account acts as a bias at a threshold | Bent by any account acting through the quantum-outcome channel | That channel's own falsifier, a departure from Born statistics |
@@ -249,6 +249,9 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, quick_flag, savefig, toy_title  # noqa: E402
 
 MU0 = 4e-7 * np.pi
+EPS0 = 8.8541878128e-12
+ETA0 = np.sqrt(MU0 / EPS0)        # the impedance of free space, 376.7 ohms
+DROPLET_M = 1e-4                  # a flicked droplet's film, 0.1 mm, generous
 
 # Conductivity in siemens per metre, from standard tables.
 MEDIA = (
@@ -285,7 +288,28 @@ def skin_depth(sigma, f):
 
 
 def attenuation_db(thickness, sigma, f):
+    """Absorption inside the conductor alone, ignoring both interfaces."""
     return 20.0 * (thickness / skin_depth(sigma, f)) * np.log10(np.e)
+
+
+def slab_loss_db(thickness, sigma, f):
+    """Transmission loss through an unbroken slab in air, interfaces included.
+
+    Absorption is only one of the two terms. A wave meeting a conductor is
+    mostly reflected at the first face, because the impedance mismatch is
+    enormous, and the standard slab formula carries that term and the internal
+    reflections with it. Leaving it out, which this toy did before 25 December
+    2026, understates a continuous film by more than fifty times.
+    """
+    omega = 2.0 * np.pi * f
+    gamma = np.sqrt(1j * omega * MU0 * (sigma + 1j * omega * EPS0))
+    eta = np.sqrt(1j * omega * MU0 / (sigma + 1j * omega * EPS0))
+    r = (eta - ETA0) / (eta + ETA0)
+    t12 = 2.0 * eta / (eta + ETA0)
+    t23 = 2.0 * ETA0 / (eta + ETA0)
+    phase = np.exp(-gamma * thickness)
+    t = t12 * t23 * phase / (1.0 - (r ** 2) * phase ** 2)
+    return float(-20.0 * np.log10(abs(t)))
 
 
 def inventory_block():
@@ -301,14 +325,30 @@ def inventory_block():
     print(f"  better than tap water, so its skin depth is {np.sqrt(ratio):.0f} times shorter.")
     print("  That ratio is the whole physical content of 'salt water, not water'.")
     print()
-    print("  Two facts the practice does not predict and cannot survive:")
+    print("  What a film does, counted properly. Absorption inside the water is")
+    print("  only one of the two terms, and it is the smaller one: most of a wave")
+    print("  meeting a conductor is turned back at the surface.")
     film = 0.01
     db = attenuation_db(film, 5.0, 1e6)
-    print(f"    a {film * 100:.0f} cm film of seawater attenuates by {db:.2f} dB at 1 MHz,")
-    print("      and flicked droplets are a hundred times thinner than that")
+    slab = slab_loss_db(film, 5.0, 1e6)
+    drop = slab_loss_db(DROPLET_M, 5.0, 1e6)
+    print(f"    absorption alone through a {film * 100:.0f} cm film   {db:12.2f} dB")
+    print(f"    the whole unbroken slab, interfaces included {slab:8.2f} dB")
+    print(f"    so reflection carries {slab - db:.2f} dB of it, {slab / db:.0f} times the absorption")
+    print()
+    print("  That is the correction this toy needed, and it cuts against the")
+    print("  section's old wording: an unbroken sheet of brine is not a feeble")
+    print("  shield at a megahertz. It clears a tenfold cut on its own.")
+    print()
+    print("  What the practice does is still not that, for two reasons it cannot")
+    print("  escape, and the second is the one that does the work:")
+    print(f"    a {DROPLET_M * 1e3:.1f} mm droplet film gives {drop:.2f} dB, because reflection")
+    print("      needs a continuous surface and thinness eats the rest")
+    print("    flicked drops cover corners, not walls, and a shield with gaps is")
+    print("      not a shield: a field goes round it, as it does through a window")
     print("    dried salt is an insulator, so once the water evaporates the corner")
     print("      stops conducting altogether, and the protection should lapse")
-    return ratio, db
+    return ratio, db, slab, drop
 
 
 def channel_block():
@@ -330,32 +370,37 @@ def channel_block():
     return touched
 
 
-def verdict_block(db):
+def verdict_block(drop):
     """What this leaves of the idea."""
     print()
     print("Where that leaves it")
     print()
-    print("  If salt water does something, screening is not how, and three")
-    print("  predictions follow that the practice itself would not make:")
+    print("  Coverage and continuity decide this, not conductivity, and that is")
+    print("  a sharper claim than the one this toy made before: a bucket of brine")
+    print("  poured over a wall would screen a megahertz field, and the practice")
+    print("  is not that. Three predictions follow that the practice itself would")
+    print("  not make:")
     thinner = skin_depth(5.0, 1e6) / skin_depth(3.5e7, 1e6)
     print(f"    1. kitchen foil should work better, being {thinner:,.0f} times thinner")
-    print("       than a film of the same attenuation")
-    print("    2. fresh water should work a tenth as well, not not at all")
+    print("       than a film of the same absorption, and continuous besides")
+    thin = slab_loss_db(DROPLET_M, 5.0, 1e6) / slab_loss_db(DROPLET_M, 0.05, 1e6)
+    thick = slab_loss_db(0.01, 5.0, 1e6) / slab_loss_db(0.01, 0.05, 1e6)
+    print(f"    2. fresh water should work measurably, not not at all: a droplet film\n       gives {thin:,.0f} times less than brine and an unbroken 1 cm sheet {thick:.0f} times less")
     print("    3. the protection should lapse when the corner dries")
     print()
-    print(f"  Not one of the three has been tested, and a {db:.2f} dB film is the")
-    print("  reason to test them: the mechanism everyone assumes is ruled out by")
-    print("  arithmetic alone, so if the practice works it works by something")
-    print("  else, and the something else has its own signature.")
+    print(f"  Not one of the three has been tested, and a {drop:.2f} dB droplet film")
+    print("  is the reason to test them: whatever the practice does, a sprinkle")
+    print("  does not screen, so if it works it works by something else, and the")
+    print("  something else has its own signature.")
     return 3
 
 
 def main(quick=False):
     print(toy_title(__file__))
     print()
-    ratio, db = inventory_block()
+    ratio, db, slab, drop = inventory_block()
     touched = channel_block()
-    predictions = verdict_block(db)
+    predictions = verdict_block(drop)
 
     freqs = np.logspace(1, 9, 200 if not quick else 40)
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(10.4, 4.2))
@@ -370,21 +415,29 @@ def main(quick=False):
     ax.grid(alpha=0.3, which="both")
 
     thick = np.logspace(-4, 0, 200 if not quick else 40)
-    for label, sigma in (("seawater", 5.0), ("tap water", 0.05)):
-        bx.loglog(thick * 100, attenuation_db(thick, sigma, 1e6), lw=1.8, label=label)
+    bx.loglog(thick * 100, [slab_loss_db(t, 5.0, 1e6) for t in thick], lw=1.8,
+              label="seawater, interfaces included")
+    bx.loglog(thick * 100, attenuation_db(thick, 5.0, 1e6), lw=1.8, ls="--",
+              label="seawater, absorption only")
+    bx.loglog(thick * 100, attenuation_db(thick, 0.05, 1e6), lw=1.4,
+              label="tap water, absorption only")
+    bx.axvline(DROPLET_M * 100, ls="-.", lw=1.2, color="0.35",
+               label="a flicked droplet film")
     bx.axhline(20.0, ls=":", lw=1.4, color="0.5", label="20 dB, a tenfold cut")
     bx.set_xlabel("thickness of the film (cm)")
-    bx.set_ylabel("attenuation at 1 MHz (dB)")
-    bx.set_title("How thick a film would have to be")
-    bx.legend(fontsize=8)
+    bx.set_ylabel("transmission loss at 1 MHz (dB)")
+    bx.set_title("Reflection carries a continuous film, not absorption")
+    bx.legend(fontsize=7)
     bx.grid(alpha=0.3, which="both")
     savefig(fig, __file__)
 
     needed = 20.0 / (20.0 * np.log10(np.e)) * skin_depth(5.0, 1e6)
     print()
-    print(f"[figure] a tenfold cut at 1 MHz needs {needed * 100:.1f} cm of seawater,"
-          f" which is a bucket and not a sprinkle")
-    return ratio, db, touched, predictions, needed
+    print(f"[figure] on absorption alone a tenfold cut would need {needed * 100:.1f} cm of")
+    print(f"         seawater; counted properly an unbroken {0.01 * 100:.0f} cm film already gives")
+    print(f"         {slab:.2f} dB, and a sprinkle gives {drop:.2f} dB, which is the figure that")
+    print("         bears on the practice")
+    return ratio, db, touched, predictions, needed, slab, drop
 
 
 if __name__ == "__main__":
@@ -411,9 +464,23 @@ What is actually in the bowl
   better than tap water, so its skin depth is 10 times shorter.
   That ratio is the whole physical content of 'salt water, not water'.
 
-  Two facts the practice does not predict and cannot survive:
-    a 1 cm film of seawater attenuates by 0.39 dB at 1 MHz,
-      and flicked droplets are a hundred times thinner than that
+  What a film does, counted properly. Absorption inside the water is
+  only one of the two terms, and it is the smaller one: most of a wave
+  meeting a conductor is turned back at the surface.
+    absorption alone through a 1 cm film           0.39 dB
+    the whole unbroken slab, interfaces included    20.36 dB
+    so reflection carries 19.97 dB of it, 53 times the absorption
+
+  That is the correction this toy needed, and it cuts against the
+  section's old wording: an unbroken sheet of brine is not a feeble
+  shield at a megahertz. It clears a tenfold cut on its own.
+
+  What the practice does is still not that, for two reasons it cannot
+  escape, and the second is the one that does the work:
+    a 0.1 mm droplet film gives 0.78 dB, because reflection
+      needs a continuous surface and thinness eats the rest
+    flicked drops cover corners, not walls, and a shield with gaps is
+      not a shield: a field goes round it, as it does through a window
     dried salt is an insulator, so once the water evaporates the corner
       stops conducting altogether, and the protection should lapse
 
@@ -439,24 +506,31 @@ What a conductor could and could not block
 
 Where that leaves it
 
-  If salt water does something, screening is not how, and three
-  predictions follow that the practice itself would not make:
+  Coverage and continuity decide this, not conductivity, and that is
+  a sharper claim than the one this toy made before: a bucket of brine
+  poured over a wall would screen a megahertz field, and the practice
+  is not that. Three predictions follow that the practice itself would
+  not make:
     1. kitchen foil should work better, being 2,646 times thinner
-       than a film of the same attenuation
-    2. fresh water should work a tenth as well, not not at all
+       than a film of the same absorption, and continuous besides
+    2. fresh water should work measurably, not not at all: a droplet film
+       gives 96 times less than brine and an unbroken 1 cm sheet 26 times less
     3. the protection should lapse when the corner dries
 
-  Not one of the three has been tested, and a 0.39 dB film is the
-  reason to test them: the mechanism everyone assumes is ruled out by
-  arithmetic alone, so if the practice works it works by something
-  else, and the something else has its own signature.
+  Not one of the three has been tested, and a 0.78 dB droplet film
+  is the reason to test them: whatever the practice does, a sprinkle
+  does not screen, so if it works it works by something else, and the
+  something else has its own signature.
 
-[figure] a tenfold cut at 1 MHz needs 51.8 cm of seawater, which is a bucket and not a sprinkle
+[figure] on absorption alone a tenfold cut would need 51.8 cm of
+         seawater; counted properly an unbroken 1 cm film already gives
+         20.36 dB, and a sprinkle gives 0.78 dB, which is the figure that
+         bears on the practice
 ```
 
 ![What salt water is, and what it is not](../figures/38_hauntings/01_salt_water.png)
 
-*Limits:* Prices screening and nothing else. If salt water works by anything other than screening, none of this arithmetic applies, and the toy's own conclusion is that screening is excluded, so it prices a mechanism it then rules out. The conductivity of room air is an order of magnitude from tables, not a measurement of any particular room.
+*Limits:* Prices screening and nothing else. If salt water works by anything other than screening, none of this arithmetic applies, and the toy's own conclusion is that screening is excluded, so it prices a mechanism it then rules out. The conductivity of room air is an order of magnitude from tables, not a measurement of any particular room. The slab figure assumes a plane wave at normal incidence on a flat unbroken sheet, which is the best case for a shield and so the conservative choice here; a real corner is none of those things, and the droplet figure treats a sprinkle as a continuous film of its own thickness, which also flatters it. Neither figure models the gaps between droplets, which is the effect the conclusion now rests on, and nothing here prices a field diffracting round a partial shield.
 
 </details>
 
@@ -488,7 +562,7 @@ CHARGES_SEAWATER = 6e25        # per m3, dissociated sodium and chloride
 # Each mechanism, what it needs, and what it predicts for salt and for smoke.
 MECHANISMS = (
     ("screening", "a conductor many skin depths thick",
-     "salt: no (a film is 0.4 dB)", "smoke: no (air stays 1e-14 S/m)",
+     "salt: no (a droplet film is 0.8 dB)", "smoke: no (air stays 1e-14 S/m)",
      "both fail on arithmetic alone"),
     ("loss of coherence", "many free charges to scatter off",
      "salt: yes, strongly", "smoke: the WRONG WAY, it removes ions",
@@ -556,7 +630,7 @@ def design_block():
     rows = (
         ("salt water, earthed", "coherence, sink", "effect"),
         ("salt water, insulated", "coherence only", "effect, weaker"),
-        ("fresh water, earthed", "sink only", "a tenth of the effect"),
+        ("fresh water, earthed", "sink only", "a weaker effect, not none"),
         ("kitchen foil, earthed", "screening, sink", "the strongest effect"),
         ("sage smoke", "receiver only", "effect on people, none on recorders"),
         ("unscented smoke", "receiver, no scent", "separates scent from smoke"),
@@ -634,7 +708,7 @@ Five ways it could work, and what each predicts
 
   screening
     needs:      a conductor many skin depths thick
-    salt: no (a film is 0.4 dB)
+    salt: no (a droplet film is 0.8 dB)
     smoke: no (air stays 1e-14 S/m)
     predicts:   both fail on arithmetic alone
   loss of coherence
@@ -669,7 +743,7 @@ The design that tells them apart
   condition                mechanisms it allows     what it should give
   salt water, earthed      coherence, sink          effect
   salt water, insulated    coherence only           effect, weaker
-  fresh water, earthed     sink only                a tenth of the effect
+  fresh water, earthed     sink only                a weaker effect, not none
   kitchen foil, earthed    screening, sink          the strongest effect
   sage smoke               receiver only            effect on people, none on recorders
   unscented smoke          receiver, no scent       separates scent from smoke

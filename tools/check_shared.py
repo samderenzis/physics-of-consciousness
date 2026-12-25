@@ -18,6 +18,7 @@ itself. This gate reads docs/source/shared.tsv and checks two things.
 Run: python3 tools/check_shared.py
 """
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -27,6 +28,46 @@ SECTIONS = SRC / "sections"
 # The write-up of what a review settled quotes the figure it replaced, which is
 # the point of keeping it, so the retired-value scan skips that one page.
 EXEMPT = {"95_open_checks.md"}
+
+# The corrections record does the same job for figures retired since publication:
+# every row quotes the figure it replaced, so a reader holding the old number can
+# recognise it. The whole page is not exempt, only that section of it.
+CORRECTIONS_HEADING = "### Corrections"
+
+
+def without_corrections(text):
+    """The page with its corrections record removed, for the retired-value scan."""
+    at = text.find(CORRECTIONS_HEADING)
+    if at == -1:
+        return text
+    rest = text.find("\n### ", at + len(CORRECTIONS_HEADING))
+    return text[:at] + ("" if rest == -1 else text[rest:])
+
+# A correction stated in place has to quote the figure it replaced, or a reader
+# who holds the old number has no way to recognise it. Those sentences name the
+# date the figure was retired, and only those are allowed to carry it: the test
+# is the sentence and not the page, so a retired figure anywhere else still
+# fails. Added 25 December 2026, when the audit began recording corrections in
+# the sections that own them rather than only in the open checks.
+CORRECTION = re.compile(
+    r"(until|before|as of|on)\s+\d{1,2}\s+[A-Z][a-z]+\s+20\d\d", re.I)
+WINDOW = 400
+
+
+def occurrences(text, needle):
+    """Every index at which `needle` appears."""
+    out, i = [], text.find(needle)
+    while i != -1:
+        out.append(i)
+        i = text.find(needle, i + 1)
+    return out
+
+
+def is_correction_note(text, index, length):
+    """Is this occurrence inside a sentence that says the figure was corrected?"""
+    start = max(0, index - WINDOW)
+    end = min(len(text), index + length + WINDOW)
+    return bool(CORRECTION.search(text[start:end]))
 
 
 def load():
@@ -96,10 +137,14 @@ def main():
                     f" ({r['meaning']})")
         for bad in r["retired"]:
             for name, t in pages.items():
-                if bad in t:
+                scanned = without_corrections(t)
+                for hit in occurrences(scanned, bad):
+                    if is_correction_note(scanned, hit, len(bad)):
+                        continue
                     problems.append(
                         f"{r['key']}: {name} states the retired value {bad!r};"
                         f" the figure is {r['value']!r}")
+                    break
     print(f"Shared quantities: {len(rows)}, section statements checked: {checked},"
           f" pages scanned for retired values: {len(pages)}")
     if problems:

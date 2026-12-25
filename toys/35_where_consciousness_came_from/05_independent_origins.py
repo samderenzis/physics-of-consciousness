@@ -30,8 +30,10 @@ no losses, so one origin wins only when
 
     1 + L c_loss  <  3 c_gain,     break-even  c_loss / c_gain = 2 / L,
 
-for L lineages that would have had to lose it. The toy sweeps L and prints the
-break-even. At the usual count of bilaterian phyla a loss has to be more than
+for L lineages that would have had to lose it. The three claimed lineages sit
+in three phyla (chordates, molluscs, arthropods), so L is the number of
+bilaterian phyla less three. The toy sweeps L and prints the break-even. At the
+usual count a loss has to be more than
 an order of magnitude easier than a gain before one origin is the cheaper
 story. Nobody can measure that ratio, which is why this is argued rather than
 settled, and the toy says so rather than picking a side.
@@ -58,6 +60,9 @@ MULTICELLULARITY_MA = 800.0         # Sperling and Stockey 2018
 CLAIMED = ("vertebrates", "cephalopods", "insects")
 BILATERIAN_PHYLA = 28               # the usual count, which the phylum concept sets
 PHYLA_RANGE = (20, 34)              # the span across treatments
+CLAIMED_PHYLA = ("chordates", "molluscs", "arthropods")
+LOST = BILATERIAN_PHYLA - len(CLAIMED_PHYLA)          # phyla nobody claims
+LOST_RANGE = tuple(n - len(CLAIMED_PHYLA) for n in PHYLA_RANGE)
 
 
 def break_even(lineages):
@@ -95,19 +100,21 @@ def parsimony_block():
     print("\n  lineages that must lose it   break-even loss/gain   "
           "how much easier a loss must be")
     rows = []
-    for lineages in (5, 10, BILATERIAN_PHYLA, PHYLA_RANGE[1]):
+    for lineages in (5, 10, LOST, LOST_RANGE[1]):
         ratio = break_even(lineages)
         rows.append((lineages, ratio))
         print(f"  {lineages:26}   {ratio:19.3f}   {1.0 / ratio:24.1f} x")
         assert abs(cost_one_origin(lineages, ratio) - cost_many_origins()) < 1e-9
-    print(f"\n  at the usual {BILATERIAN_PHYLA} bilaterian phyla, losing it has to be "
-          f"{1.0 / break_even(BILATERIAN_PHYLA):.0f} times")
+    print(f"\n  the usual {BILATERIAN_PHYLA} bilaterian phyla less the {len(CLAIMED_PHYLA)} claimed "
+          f"leaves {LOST}, so losing it has to be {1.0 / break_even(LOST):.1f} times")
     print("  easier than gaining it before one origin is the cheaper story, and")
     print("  no measurement of that ratio exists, which is why this is argued")
     print(f"  the count itself is not firm either: {PHYLA_RANGE[0]} to "
-          f"{PHYLA_RANGE[1]} across treatments, which moves the")
-    print(f"  break-even from {break_even(PHYLA_RANGE[0]):.3f} to "
-          f"{break_even(PHYLA_RANGE[1]):.3f}")
+          f"{PHYLA_RANGE[1]} phyla across treatments, which moves the")
+    print(f"  break-even from {break_even(LOST_RANGE[0]):.3f} to "
+          f"{break_even(LOST_RANGE[1]):.3f}")
+    print("  and it could go either way from there: one early loss can cover several")
+    print("  phyla, and a claimed phylum has members nobody claims, such as clams")
     return rows
 
 
@@ -134,10 +141,10 @@ def figure():
     lineages = np.arange(2, 36)
     ax.plot(lineages, [break_even(n) for n in lineages], color="C0", lw=2,
             label="break-even loss/gain")
-    ax.axvspan(PHYLA_RANGE[0], PHYLA_RANGE[1], color="C7", alpha=0.2,
-               label="bilaterian phyla, across treatments")
-    ax.axvline(BILATERIAN_PHYLA, color="C1", ls="--", lw=1,
-               label=f"the usual count, {BILATERIAN_PHYLA}")
+    ax.axvspan(LOST_RANGE[0], LOST_RANGE[1], color="C7", alpha=0.2,
+               label="unclaimed phyla, across treatments")
+    ax.axvline(LOST, color="C1", ls="--", lw=1,
+               label=f"the usual count, {LOST}")
     ax.set_yscale("log")
     ax.set_xlabel("lineages that would have to lose it")
     ax.set_ylabel("loss cost / gain cost at break-even")
@@ -145,12 +152,12 @@ def figure():
     ax.legend(fontsize=8)
 
     ratios = np.logspace(-2.2, 0.3, 200)
-    one = [cost_one_origin(BILATERIAN_PHYLA, r) for r in ratios]
+    one = [cost_one_origin(LOST, r) for r in ratios]
     bx.loglog(ratios, one, color="C0", lw=2, label="one origin")
     bx.axhline(cost_many_origins(), color="C3", ls="--", lw=2,
                label=f"{len(CLAIMED)} origins")
     bx.axvline(break_even(BILATERIAN_PHYLA), color="C1", ls=":", lw=1.5,
-               label=f"break-even, {break_even(BILATERIAN_PHYLA):.3f}")
+               label=f"break-even, {break_even(LOST):.3f}")
     bx.set_xlabel("loss cost / gain cost")
     bx.set_ylabel("total cost, in gains")
     bx.set_title("where the cheaper story changes")

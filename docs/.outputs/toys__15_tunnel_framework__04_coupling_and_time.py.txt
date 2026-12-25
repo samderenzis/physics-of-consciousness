@@ -1,3 +1,21 @@
 throat opens when kappa < 0.6: at t = 3.6 s after arrest; b reaches 0.77 by 10 s and 1.00 by 40 s
 passage from rho = -5 to +5: clock time 20.0 s, subjective time 26.5 s (x1.3)
 peak time stretch at the throat: x2.3
+looming, with the throat opening as P3 says it does:
+  the frozen calculation of toy 15.3 gives d alpha / dt = v b / (rho^2 + b^2),
+  capped at v / b. Here b is growing too, so the rate is
+    (b rho_dot - rho b_dot) / (rho^2 + b^2),
+  which matches the numerical derivative to 2.5e-07 rad/s once the opening
+  transient is past.
+  AT THE OPENING THERE IS NO CAP AT ALL. P3 opens the throat as
+  b = b0 sqrt(1 - kappa/kappa_c), so at the moment it opens b_dot diverges like
+  1/sqrt(t - t_onset), and with rho still far away the rate goes with it. The
+  peak measured over the whole approach is therefore set by the time step and
+  not by the physics, and no figure for it is printed here for that reason:
+  halving the step raises it every time, which is what a divergence looks like
+  on a grid. What the framework predicts at onset is a flash, not a cap.
+  After the first half second the rate is capped, and the cap is v / b at
+  passage (32.9 deg/s here), not v / b0 (28.6 deg/s): the ratio is 1.00.
+  Both halves are corrections of 25 December 2026. Toy 15.3's cap was derived
+  with b held fixed and the section quoted it as a prediction of the coupled
+  model, which it is not.

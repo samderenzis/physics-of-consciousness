@@ -43,6 +43,32 @@ def passage(b0=1.0, kappa_c=0.6, ell=1.0, v=0.5, dt=0.002, tmax=80.0):
     return onset, clock, subjective, 1 / N[mask].min()
 
 
+def peak_looming_opening(b0, kappa_c=0.6, v=0.5, dt=0.002, tmax=80.0):
+    """Peak looming when the throat opens as kappa falls, against the frozen cap v/b0.
+
+    Added 25 December 2026. The frozen result below holds b fixed, which the
+    framework does not: b grows while the viewpoint approaches, so the rate
+    carries a second term and its peak is set by the radius at passage.
+    """
+    t = np.arange(0, tmax, dt)
+    kappa = np.exp(-t / TAU_O2)
+    b = b0 * np.sqrt(np.clip(1 - kappa / kappa_c, 0, None))
+    if not (b > 0).any():
+        return np.nan, np.nan
+    onset = t[np.argmax(b > 0)]
+    rho = np.where(t >= onset, -5 + v * (t - onset), -5)
+    alpha = np.arctan2(b, np.maximum(-rho, 0.0))
+    rate = np.gradient(alpha, t)
+    # The opening itself diverges (b_dot goes as 1/sqrt(t - onset)), so a peak taken
+    # over the whole approach is a property of the grid. Only the settled rate, after
+    # the throat has opened, is a physical cap, and it is a cap at v / b(passage).
+    settled = (t > onset + 0.5) & (rho < 0)
+    if not settled.any():
+        return np.nan, np.nan
+    b_pass = b[np.argmin(np.abs(rho))]
+    return rate[settled].max() / (v / b0), rate[settled].max() / (v / b_pass)
+
+
 def peak_looming(v, b):
     """Peak of d alpha / dt over an approach at speed v to a throat of radius b (toy 15.3), deg/s."""
     rho = np.linspace(-50 * b, 0, 20001)
@@ -67,6 +93,19 @@ def main():
     print("2. Peak looming rate, as v and b vary")
     print(f"   peak / (v / b) ranges {ratio.min():.4f} to {ratio.max():.4f} over v, b in 0.25..4: "
           "the cap v / b holds for every value; its size in deg/s scales as v / b")
+
+    print("2b. The same, once the throat is allowed to open as P3 says it does")
+    print("    At the moment of opening there is no cap: b = b0 sqrt(1 - kappa/kappa_c)")
+    print("    makes b_dot diverge, so the rate does too, and any peak over the whole")
+    print("    approach is set by the time step. These are the settled rates, measured")
+    print("    after the first half second, which are the physical ones.")
+    print("    b0     settled / (v / b0)   settled / (v / b at passage)")
+    for b0 in b0s:
+        frozen, at_pass = peak_looming_opening(b0)
+        print(f"    {b0:5.2f}   {frozen:18.2f}   {at_pass:28.2f}")
+    print("    so the quotable cap is v / b(passage) and not v / b0, and even that holds")
+    print("    only after the opening: for b0 = 4 the throat is still growing during the")
+    print("    approach and the settled rate runs above it (corrected 25 December 2026)")
 
     ells = np.array([0.25, 0.5, 1.0, 2.0, 4.0])
     stretch = np.array([[passage(b0=b, ell=e)[2] / passage(b0=b, ell=e)[1] for e in ells] for b in b0s])

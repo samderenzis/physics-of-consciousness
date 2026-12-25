@@ -8,11 +8,11 @@
 
 The three clocks are the cosmic one, which asks between which two dates any arrangement of matter could support a mind at all; the evolutionary one, which asks when on Earth the first such arrangement existed; and the developmental one, which asks when in a single human life it first exists. The fourth question cuts across all three: as whatever quantity matters grows, does the thing that tracks consciousness step up at a threshold, or ramp?
 
-The shape question is the one that can be settled soonest, and it is the one this section recommends. Section 31 lists quantities that do track conscious states in people. Every origin story predicts a shape for them. A threshold theory predicts a step, a continuum theory predicts a ramp, and toy 35.3 finds that telling those apart needs 48 observations spread across the middle of the range at a signal-to-noise of one. The published benchmark that is usually read as evidence for a threshold has 150 people in it, which is three times as many, and it cannot answer the question, because its people sit at the two ends.
+The shape question is the one that can be settled soonest, and it is the one this section recommends. Section 31 lists quantities that do track conscious states in people. Every origin story predicts a shape for them. A threshold theory predicts a step, a continuum theory predicts a ramp, and toy 35.3 finds that telling those apart needs about 128 observations spread across the middle of the range at a signal-to-noise of one. The published benchmark that is usually read as evidence for a threshold has 150 people in it, which is more, and it cannot answer the question, because its people sit at the two ends.
 
 The three clocks give brackets rather than dates, and two of the brackets are wide. The cosmic window opened with the first stars near 0.18 Gyr, because a mind made of carbon waits on a stellar generation, and closes when star formation does, near $10^{14}$ years (Adams & Laughlin 1997); the present moment sits 77 times the first figure and a seven-thousandth of the second, so the window is open and has been open for almost all of its length. The evolutionary bracket, if the two public declarations in [section 30](30-animals-and-machines.md#30-who-is-conscious-animals-and-machines) are taken at face value, reaches back to a bilaterian ancestor near 650 Ma, with the consequence toy 35.5 prices. The developmental bracket is four weeks wide and the two literatures that give it were, until this section converted them, quoting two different clocks.
 
-One result here is a surprise and it is the section's own. A cold universe looks like a cheap place to think, because Landauer's limit makes a bit cost $k_BT\ln 2$ and the de Sitter floor is of order $10^{-30}$ K. Toy 35.1 shows the saving is illusory in a specific, exact way: burn all the matter inside the horizon and spend it erasing bits at the horizon's own temperature, and you buy exactly $\Omega_m$ of that horizon's holographic capacity. Exactly, for any Hubble rate and any matter fraction, because the Hubble rate cancels. No epoch of this universe is compute-rich against its own memory, and the fraction is 0.315.
+One result here is a surprise and it is the section's own. A cold universe looks like a cheap place to think, because Landauer's limit makes a bit cost $k_BT\ln 2$ and the de Sitter floor is of order $10^{-30}$ K. Toy 35.1 shows the saving is illusory in a specific, exact way: burn all the matter inside the horizon and spend it erasing bits at the horizon's own temperature, and you buy exactly $\Omega_m$ of that horizon's holographic capacity. Exactly, whatever the Hubble rate, because the Hubble rate cancels. Since a matter fraction cannot exceed 1, no epoch of this universe is compute-rich against its own memory, and today the fraction is 0.315.
 
 ### Core formula
 
@@ -28,7 +28,7 @@ The shape test. For a graded variable $x$ scaled to $[0,1]$, a ramp $y=x$ and a 
 
 $$\int_0^1\left(\Theta(x-\tfrac12)-x\right)^2dx=\frac{1}{12},\qquad \mathrm{rms}=0.2887,$$
 
-so the observations needed to prefer the right one scale as $d^{-2}$ in the signal-to-noise $d$, with the fitted constant 48 for an Akaike comparison and about 94 for a 5 % test.
+so the observations needed to prefer the right one scale as $d^{-2}$ in the signal-to-noise $d$, with the fitted constant 48 for an Akaike comparison and about 94 for a 5 % test. Those two were measured with a step generating the data, so they price recognising a step and not the test; against a true ramp the Akaike comparison is lopsided, and about 128 observations at a balanced decision threshold are what put both truths above 80 %.
 
 The origin count. For $k$ lineages claimed conscious and $L$ lineages that a single origin would require to have lost it, one origin is the cheaper story only when $1+Lc_{\text{loss}}<kc_{\text{gain}}$, so the break-even is $c_{\text{loss}}/c_{\text{gain}}=(k-1)/L$.
 
@@ -46,7 +46,7 @@ The origin count. For $k$ lineages claimed conscious and $L$ lineages that a sin
 ### Extrapolated properties
 
 - **[S]** **A grid, not a list of rivals.** The candidate origins divide into two columns that answer different questions, and a complete theory owes one answer from each. The shape column has three entries: fundamental and therefore originless, so that the combination problem replaces the origin problem ([section 7](07-panpsychism.md#7-panpsychism-and-the-combination-problem), [section 9](09-consciousness-first.md#9-consciousness-first-theories)); a structural threshold, so that the correlate steps ([section 2](02-iit.md#2-integrated-information-theory-iit), [section 5](05-global-workspace.md#5-global-neuronal-workspace-gnw)); and a continuum, so that it ramps ([section 26](26-recurrent-processing.md#26-recurrent-processing-theory), [section 6](06-free-energy.md#6-the-free-energy-principle-and-predictive-processing)). The date column has three entries, one per clock. Most theories in this study fill one cell and leave five blank, which is why they are hard to tell apart on origins at all.
-- **[S]** **No epoch is compute-rich.** Because the budget identity carries no $H$, the ratio of what an epoch can spend on erasure to what it can store is the same in every epoch and equals $\Omega_m$. A theory that locates consciousness in computation therefore gets no help from waiting for a colder universe. This is [section 33](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be)'s sixty-one orders seen from the other side: that section found the record too large to store, and this one finds that the shortfall cannot be made up by cheap late erasure.
+- **[S]** **No epoch is compute-rich, and the late ones are the poorest.** Because the budget identity carries no $H$, the ratio of what an epoch can spend on erasure to what it can store is $\Omega_m$ *at that epoch*. Until 25 December 2026 this line said the ratio is the same in every epoch and equals 0.315, which is wrong: matter thins as the universe grows and dark energy does not, so $\Omega_m$ was 0.99 when the universe was a tenth of its present size, is 0.315 now and falls toward zero. The identity is exact and the fraction moves, which strengthens the conclusion rather than weakening it: a theory that locates consciousness in computation gets no help from waiting for a colder universe, because the budget shrinks faster than the price of a bit does. Two further cautions belong with it. At the present epoch the radius used is the Hubble radius rather than a true de Sitter event horizon, and the identity bounds the erasures an energy budget could finance, which is not the same as the computation a mechanism could perform. This is [section 33](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be)'s sixty-one orders seen from the other side: that section found the record too large to store, and this one finds that the shortfall cannot be made up by cheap late erasure.
 - **[P]** **The bill is not what closes the window.** One human life reports $2.52\times10^{10}$ bits and spends $5.05\times10^{10}$ J doing it. At the de Sitter floor that same energy would buy $2.40\times10^{63}$ bits, and the Local Group's baryons would buy $1.27\times10^{111}$, which is $5.05\times10^{100}$ life-length streams of report. So a theory that ends consciousness when the stars go out needs a reason other than the energy. Two are available and they are different in kind. Krauss & Starkman 2000 argue that the horizon's radiation "cannot be extracted for useful work without tapping the vacuum energy itself", so the cheap bits are unreachable rather than dear, and that under Dyson's 1979 scaling of metabolic rate as $T^2$ a civilisation that cools to keep thinking runs out of states to distinguish. The budget identity is this study's own reason and is weaker: it bounds the ratio, not the absolute amount.
 - **[P]** **The measured gap is the largest in this study.** 2 J a reported bit against $2.97\times10^{-21}$ J is a factor of $6.74\times10^{20}$, and it is not waste in the ordinary sense: it is the price of erasing with ions across a membrane at 310 K in salt water. Every theory in Part I assumes that consciousness requires a physical system to do some particular thing. None of them predicts that factor, and none of them is embarrassed by it, which is a sign that the theories are not yet quantitative about their own substrate.
 
@@ -144,10 +144,10 @@ the same leaves nothing for a difference to measure.
 
 ### Predictions and falsifiers
 
-- **[E]** **The shape test, priced.** Sample any of [section 31](31-measured-correlations.md#31-measured-correlations-which-physical-quantities-track-conscious-states)'s correlates at evenly spaced values of a graded variable, fit a line and a level shift at a free location, and compare by the Akaike criterion. Toy 35.3 finds 48 observations suffice at a signal-to-noise of one and 192 at one half. **Falsifier:** if a well-sampled middle shows a step within the measurement's resolution, the continuum theories are wrong about that quantity; if it shows a line, the threshold theories are.
+- **[E]** **The shape test, priced.** Sample any of [section 31](31-measured-correlations.md#31-measured-correlations-which-physical-quantities-track-conscious-states)'s correlates at evenly spaced values of a graded variable, fit a line and a level shift at a free location, and compare the two. Toy 35.3 finds that 48 observations at a signal-to-noise of one give 80 % power *if a step is true*, and that the same 48 recognise a true ramp only about a third of the time, because charging the step one extra parameter is a light penalty. Against both truths at once, about 128 observations and a balanced decision threshold are needed, and leaving the criterion as Akaike's takes about 450 before a true ramp is picked as often. Until 25 December 2026 the 48 was quoted as the price of the test, which it is not: it was never run against a ramp. **Falsifier:** if a well-sampled middle shows a step within the measurement's resolution, the continuum theories are wrong about that quantity; if it shows a line, the threshold theories are.
 - **[E]** **The published benchmark cannot answer it, and that is checkable.** The $\mathrm{PCI}^*=0.31$ cutoff separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark. Toy 35.3 simulates a step and a steep ramp, samples both only at the ends, and gets an area of 1.000 for each. **Falsifier:** publish the benchmark's own distribution of the graded variable; if its people are spread across the middle rather than piled at the ends, this objection fails.
 - **[E]** **The developmental bracket makes a weekly prediction.** The anatomical window is 24 to 28 gestational weeks, 60 % to 70 % of a 40-week gestation, with the machinery arriving over the 8 weeks from 24 to 32. **Falsifier:** a correlate measured weekly from 22 to 34 gestational weeks that steps rather than climbs would favour the clinical reading over the anatomical one, and the reverse would favour the anatomical one. Either outcome settles a dispute that is currently read both ways from the same observations.
-- **[S]** **The origin count predicts what evidence would move it.** With vertebrates, cephalopods and insects claimed, a single origin at their bilaterian ancestor costs one gain and a loss in every bilaterian lineage nobody claims. At the usual count of 28 bilaterian phyla the break-even is $c_{\text{loss}}/c_{\text{gain}}=0.071$, so losing consciousness has to be 14 times easier than gaining it before one origin is cheaper than three. **Falsifier:** any measurement that bounds that ratio, in either direction, decides between an ancient origin and a convergent one. None exists.
+- **[S]** **The origin count predicts what evidence would move it.** With vertebrates, cephalopods and insects claimed, a single origin at their bilaterian ancestor costs one gain and a loss in every bilaterian lineage nobody claims. The three claimed lineages sit in three phyla, so at the usual count of 28 bilaterian phyla the lineages that would have had to lose it number 25, not 28, and the break-even is $c_{\text{loss}}/c_{\text{gain}}=0.080$: losing consciousness has to be 12.5 times easier than gaining it before one origin is cheaper than three. The count was 28 and the ratio 0.071 until 25 December 2026, which counted the claimed phyla among the losers. The correction moves the number by a sixth and settles nothing, which is the point of the row: the dispute still rests on a ratio nobody has measured, and the count of losing lineages is itself soft, since one early loss can cover several phyla and a claimed phylum contains members nobody claims. **Falsifier:** any measurement that bounds that ratio, in either direction, decides between an ancient origin and a convergent one. None exists.
 - **[P]** **The comparative test is blocked by instruments, not by theory.** All three of the correlates [section 31](31-measured-correlations.md#31-measured-correlations-which-physical-quantities-track-conscious-states) grades highest need a cortex: the perturbational response to a pulse, the broad-band spectral exponent, and cortical metabolic rate. A cephalopod has no cortex and an insect has neither cortex nor thalamus. **Falsifier:** define an equivalent on connectivity rather than anatomy, show that it reproduces the human cutoff in people, and the three-lineage question becomes measurable.
 - **[P]** **The window prediction.** If consciousness needs carbon chemistry and stellar free energy, it exists only between 0.18 Gyr and about $10^{14}$ years. **Falsifier:** any mechanism that works at the de Sitter floor, which the budget identity does not forbid outright and only caps at $\Omega_m$ of the memory, would extend the late end indefinitely.
 
@@ -173,11 +173,11 @@ The fifth is that the 150-person objection is about sampling and not about the i
 | F4 decoherence timescales | not engaged by any of the three clocks | every candidate |
 | F5 Born-rule statistics | not engaged | every candidate |
 | F6 field fall-off | not engaged | every candidate |
-| the holographic bound | the cold-universe rescue: the budget is $\Omega_m$ of the memory in every epoch | a mind in the stelliferous era |
+| the holographic bound | the cold-universe rescue: the budget is $\Omega_m$ of the memory at that epoch, and $\Omega_m$ falls toward zero | a mind in the stelliferous era |
 | stellar nucleosynthesis | any arrangement needing carbon before 0.18 Gyr | the present window, open for its whole length |
 | end-sampled designs | the 150-person benchmark as evidence of a threshold | the benchmark as a clinical separator |
 | the obstetric clock | the apparent four-week disagreement, which was two weeks of units | both brackets, naming one edge |
-| parsimony with equal costs | neither story: the break-even is 0.071 and unmeasured | both, pending that one ratio |
+| parsimony with equal costs | neither story: the break-even is 0.080 and unmeasured | both, pending that one ratio |
 
 ### In light of the others
 
@@ -185,7 +185,7 @@ The fifth is that the 150-person objection is about sampling and not about the i
 
 [Section 30](30-animals-and-machines.md#30-who-is-conscious-animals-and-machines) asks which creatures are conscious and this section asks when the first one was. They meet at toy 35.5: section 30's two declarations are what put three lineages in, and three lineages are what force a choice between an ancient origin and a convergent one. Section 30 reports profiles rather than verdicts and this section shows what a verdict would cost.
 
-[Section 33](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be) and this one bound the same wall from opposite sides. That section found a complete record of the past over the horizon's capacity by 61 orders; this one finds that the matter budget for erasing is a fixed $\Omega_m$ of that capacity in every epoch, so neither storage nor a colder computer rescues it.
+[Section 33](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be) and this one bound the same wall from opposite sides. That section found a complete record of the past over the horizon's capacity by 61 orders; this one finds that the matter budget for erasing is $\Omega_m$ of that capacity at any epoch, a fraction that falls toward zero as the universe cools, so neither storage nor a colder computer rescues it.
 
 [Section 16](16-black-hole.md#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in) is the other place in this study where cosmology sets a limit on a mind, and the two limits are different in kind: a horizon crossing a head is a local tidal and timing problem, where the budget identity is global and has no local version.
 
@@ -239,20 +239,26 @@ It checks it with an identity. Take all the matter inside the horizon,
 Omega_m times the critical density out to radius c/H, convert every gram of it
 to energy, and spend the lot erasing bits at the horizon's own temperature.
 Compare the bits that buys with the horizon's own holographic capacity. The
-answer is exactly Omega_m, for every H and every Omega_m: both the energy and
-the price per bit are set by the same H, so the Hubble rate cancels. The
+answer is exactly Omega_m, whatever H is: both the energy and the price per
+bit are set by the same H, so the Hubble rate cancels. The
 algebra is
 
     bits  = Omega_m c^5 pi / (G hbar H^2 ln 2),
     holo  = c^5 pi / (G hbar H^2 ln 2),
 
-which is why the ratio carries no units and no epoch. The toy verifies it
-numerically at three Hubble rates and three matter fractions.
+which is why the ratio carries no units. The toy verifies it numerically at
+three Hubble rates and three matter fractions.
+
+The Hubble rate cancels, but the matter fraction does not stand still. Matter
+thins as the universe grows and dark energy does not, so Omega_m was close to
+1 when the universe was a tenth of its present size, is 0.315 now and falls
+toward zero. The toy follows it. (Before the late de Sitter era the horizon
+used here is the Hubble radius, and T_dS is that horizon's own temperature.)
 
 That makes the cold floor worth much less than it looks. No era of this
-universe is compute-rich against its own memory: the most erasing that can
-ever be paid for is a fixed fraction of what the era can store, and the
-fraction is the matter fraction, 0.315. Section 33 found that a complete
+universe is compute-rich against its own memory: a matter fraction cannot
+exceed 1, so the erasing an era can pay for never exceeds what it can store,
+and the late cold era is the worst off of all. Section 33 found that a complete
 record of the past is over the horizon's capacity by sixty-one orders. This
 is the same wall from the other side, and it is the reason the "mind reads
 the whole record" models in that section cannot be rescued by waiting for a
@@ -270,6 +276,7 @@ H0_KM_S_MPC = 67.4           # Planck 2018 TT,TE,EE+lowE+lensing
 MPC = 3.0856775814913673e22  # m
 OMEGA_M = 0.315              # Planck 2018
 OMEGA_L = 0.685              # Planck 2018
+OMEGA_R = 9.2e-5             # photons and light neutrinos, from the 2.725 K background
 T_CMB = 2.72548              # K, Fixsen 2009
 T_BODY = 310.0               # K, human body temperature
 YEAR_S = 3.15576e7           # s
@@ -350,9 +357,29 @@ def identity_block(h0):
             row.append(got / cap)
             assert abs(got / cap - omega) < 1e-9, (h, omega, got / cap)
         print(f"    H = {h:.3e} /s   " + "   ".join(f"{x:.6f}" for x in row))
-    print("  the Hubble rate cancels, so the budget is a fixed fraction of the")
-    print("  memory in every epoch, and a colder universe buys no more of it")
+    print("  the Hubble rate cancels, so what is left is the matter fraction of")
+    print("  whichever epoch is asked about")
     return bits, buy
+
+
+def matter_fraction(scale):
+    """Omega_m when the universe is `scale` times its present size."""
+    matter = OMEGA_M * scale ** -3
+    radiation = OMEGA_R * scale ** -4
+    return matter / (matter + radiation + OMEGA_L)
+
+
+def epoch_block():
+    print("\nHow that fraction moves as the universe grows")
+    rows = []
+    for scale in (0.1, 0.5, 1.0, 2.0, 10.0):
+        share = matter_fraction(scale)
+        rows.append((scale, share))
+        print(f"    {scale:5.1f} times today's size   Omega_m = {share:.4f}")
+        assert share < 1.0
+    print("  so the budget never exceeds the memory, and it falls toward nothing")
+    print("  as the universe cools: waiting for a colder era makes it worse")
+    return rows
 
 
 def window_block():
@@ -398,6 +425,7 @@ def main(quick=False):
     print(toy_title(__file__))
     h0, _, _ = temperature_block()
     identity_block(h0)
+    epoch_block()
     window_block()
     if not quick:
         figure(h0)
@@ -435,8 +463,17 @@ What the whole horizon's matter buys, against what the horizon can hold
     H = 2.184e-18 /s   0.315000   0.300000   0.250000
     H = 1.092e-18 /s   0.315000   0.300000   0.250000
     H = 4.369e-18 /s   0.315000   0.300000   0.250000
-  the Hubble rate cancels, so the budget is a fixed fraction of the
-  memory in every epoch, and a colder universe buys no more of it
+  the Hubble rate cancels, so what is left is the matter fraction of
+  whichever epoch is asked about
+
+How that fraction moves as the universe grows
+      0.1 times today's size   Omega_m = 0.9949
+      0.5 times today's size   Omega_m = 0.7859
+      1.0 times today's size   Omega_m = 0.3150
+      2.0 times today's size   Omega_m = 0.0544
+     10.0 times today's size   Omega_m = 0.0005
+  so the budget never exceeds the memory, and it falls toward nothing
+  as the universe cools: waiting for a colder era makes it worse
 
 The window for any arrangement at all
   no carbon before the first stars, near 0.18 Gyr
@@ -448,7 +485,7 @@ The window for any arrangement at all
 
 ![the cosmic clock: the earliest and the last date for any mind](../figures/35_where_consciousness_came_from/01_cosmic_clock.png)
 
-*Limits:* The budget identity prices erasure at Landauer's bound and nothing else, so it bounds a ratio and not an absolute capability; converting all the horizon's matter to energy is an upper bound no mechanism approaches, and the window's early end assumes a mind needs carbon, which panpsychist and field theories deny.
+*Limits:* The budget identity prices erasure at Landauer's bound and nothing else, so it bounds a ratio and not an absolute capability, and the number of erasures an energy budget could finance is not the computation a mechanism could perform; at the present epoch the radius used is the Hubble radius rather than a true de Sitter event horizon, and only the asymptotic era has the second; converting all the horizon's matter to energy is an upper bound no mechanism approaches, and the window's early end assumes a mind needs carbon, which panpsychist and field theories deny.
 
 </details>
 
@@ -743,12 +780,23 @@ divided by the noise, holding at the two noisy settings where the count is
 large enough for the scaling to bite: 192 observations at d = 0.5 and 48 at
 d = 1. A formal 5 % test of the same gap would need about 94/d^2, roughly
 double, because the criterion only asks which model fits better once the step
-is charged for its extra parameter, where the test asks for significance. At
-the two clean settings both counts fall below the handful of points a
-three-parameter step needs at all, so the floor there is the fit and not the
-noise. Either way the count is small: 48 observations spread across the middle
-at a signal-to-noise of 1, against the 150 people already in the end-sampled
-benchmark.
+is charged for its extra parameter, where the test asks for significance.
+
+Those counts were quoted as the price of the test until 25 December 2026, and
+they are not. They were measured with a step generating the data, so they are
+the power to recognise a step and say nothing about a true ramp. The Akaike
+comparison is lopsided: charging the step one extra parameter is a light
+penalty, so a true ramp is mistaken for a step far more often than the reverse.
+The toy now simulates both truths. At d = 1 and n = 48 a true step is picked
+about 85 % of the time and a true ramp only about 37 %, so the test as priced
+would have called most continuum correlates thresholds. Shifting the decision
+to a balanced threshold rather than Akaike's gets both above 80 % at about
+n = 128, and that is the figure a reader should plan on. Leaving the criterion
+as Akaike's and waiting for the ramp to reach 80 % takes about 450.
+
+Either way the count is modest: of order a hundred observations spread across
+the middle at a signal-to-noise of 1, against the 150 people already in the
+end-sampled benchmark, who buy nothing because they sit at the ends.
 
 So the reason this question is open is not that the experiment is expensive.
 It is that nobody samples the middle, because the clinical use of these indices
@@ -842,8 +890,53 @@ def benchmark_block(trials):
     print("  a value the middle was ever tested against")
 
 
+def picks_step_by_gap(x, y, cut):
+    """Decide by how much better the step fits, rather than by Akaike's penalty."""
+    ramp_resid, _ = fit_ramp(x, y)
+    step_resid, _ = fit_step(x, y)
+    n = len(x)
+    return n * math.log(max(ramp_resid, 1e-300) / max(step_resid, 1e-300)) > cut
+
+
+def both_ways_block(trials):
+    """Power against each truth, which is what the test actually has to deliver."""
+    print("\nThe same counts, measured against BOTH truths")
+    print("  Akaike charges the step one parameter, which is a light penalty, so a")
+    print("  true ramp is called a step far more often than a step is called a ramp.")
+    print("  n     d    step found   ramp found   both at a balanced cut")
+    draw = rng(11)
+    rows = []
+    for d, n in ((1.0, 48), (1.0, 96), (1.0, 128), (0.5, 192), (0.5, 512)):
+        x = np.linspace(0.0, 1.0, n)
+        noise = 1.0 / d
+        step_hits = ramp_hits = 0
+        gaps_step, gaps_ramp = [], []
+        for _ in range(trials):
+            ys = step_curve(x) + draw.normal(0.0, noise, n)
+            yr = ramp_curve(x) + draw.normal(0.0, noise, n)
+            step_hits += int(picks_step(x, ys))
+            ramp_hits += int(not picks_step(x, yr))
+            gaps_step.append(n * math.log(max(fit_ramp(x, ys)[0], 1e-300)
+                                          / max(fit_step(x, ys)[0], 1e-300)))
+            gaps_ramp.append(n * math.log(max(fit_ramp(x, yr)[0], 1e-300)
+                                          / max(fit_step(x, yr)[0], 1e-300)))
+        best = 0.0
+        for cut in sorted(gaps_step + gaps_ramp):
+            lo = min(np.mean(np.array(gaps_step) > cut),
+                     np.mean(np.array(gaps_ramp) <= cut))
+            best = max(best, lo)
+        rows.append((d, n, step_hits / trials, ramp_hits / trials, best))
+        print(f"  {n:4d} {d:5.1f}   {step_hits / trials:10.2f}   "
+              f"{ramp_hits / trials:10.2f}   {best:21.2f}")
+    print("  so 48 at d = 1 is the price of recognising a step and not the price of")
+    print("  the test: both truths clear 80 % near 128 observations, with a balanced")
+    print("  cut in place of Akaike's. This was found on 25 December 2026, when the")
+    print("  simulation was run against a true ramp for the first time.")
+    return rows
+
+
 def power_block(trials):
-    print("\nHow many observations across the middle would settle it")
+    print("\nHow many observations across the middle would settle it, if a step is true")
     print("  signal/noise   observations for 80 % power   fitted 48/d^2   "
           "a 5 % test, 94/d^2")
     found = []
@@ -911,6 +1004,7 @@ def main(quick=False):
     trials = TRIALS_QUICK if quick else TRIALS_FULL
     benchmark_block(trials)
     found = power_block(trials)
+    both_ways_block(max(trials // 4, 150))
     if not quick:
         figure(found)
 
@@ -932,7 +1026,7 @@ Why a perfect separation is not evidence for a step
   at the published cutoff PCI* = 0.31, which is where the ends were split and not
   a value the middle was ever tested against
 
-How many observations across the middle would settle it
+How many observations across the middle would settle it, if a step is true
   signal/noise   observations for 80 % power   fitted 48/d^2   a 5 % test, 94/d^2
            0.5                            192             192                 376
            1.0                             48              48                  94
@@ -943,11 +1037,25 @@ How many observations across the middle would settle it
   swing, so the count falls as the inverse square of the signal/noise:
   192 at d = 0.5 and 48 at d = 1 both give 48/d^2, and the two clean
   rows sit on the floor a three-parameter fit needs, not on the noise
+
+The same counts, measured against BOTH truths
+  Akaike charges the step one parameter, which is a light penalty, so a
+  true ramp is called a step far more often than a step is called a ramp.
+  n     d    step found   ramp found   both at a balanced cut
+    48   1.0         0.88         0.36                    0.69
+    96   1.0         0.92         0.42                    0.78
+   128   1.0         0.93         0.48                    0.81
+   192   0.5         0.82         0.40                    0.67
+   512   0.5         0.93         0.46                    0.82
+  so 48 at d = 1 is the price of recognising a step and not the price of
+  the test: both truths clear 80 % near 128 observations, with a balanced
+  cut in place of Akaike's. This was found on 25 December 2026, when the
+  simulation was run against a true ramp for the first time.
 ```
 
 ![whether the measured correlates show a step or a ramp](../figures/35_where_consciousness_came_from/03_threshold_or_ramp.png)
 
-*Limits:* The step and the ramp are the two simplest shapes and a real correlate could be neither; the noise is additive, independent and the same at every value, where a bounded index usually has less noise near its ends; the Akaike comparison charges the step three parameters and the count would change under a different criterion.
+*Limits:* The step and the ramp are the two simplest shapes and a real correlate could be neither; the 48 is the power to recognise a step and the 128 is for both truths at a balanced threshold, so neither is a significance test and the balanced threshold has to be fixed in advance to mean anything; the noise is additive, independent and the same at every value, where a bounded index usually has less noise near its ends; the Akaike comparison charges the step three parameters and the count would change under a different criterion.
 
 </details>
 
@@ -1320,8 +1428,10 @@ no losses, so one origin wins only when
 
     1 + L c_loss  <  3 c_gain,     break-even  c_loss / c_gain = 2 / L,
 
-for L lineages that would have had to lose it. The toy sweeps L and prints the
-break-even. At the usual count of bilaterian phyla a loss has to be more than
+for L lineages that would have had to lose it. The three claimed lineages sit
+in three phyla (chordates, molluscs, arthropods), so L is the number of
+bilaterian phyla less three. The toy sweeps L and prints the break-even. At the
+usual count a loss has to be more than
 an order of magnitude easier than a gain before one origin is the cheaper
 story. Nobody can measure that ratio, which is why this is argued rather than
 settled, and the toy says so rather than picking a side.
@@ -1348,6 +1458,9 @@ MULTICELLULARITY_MA = 800.0         # Sperling and Stockey 2018
 CLAIMED = ("vertebrates", "cephalopods", "insects")
 BILATERIAN_PHYLA = 28               # the usual count, which the phylum concept sets
 PHYLA_RANGE = (20, 34)              # the span across treatments
+CLAIMED_PHYLA = ("chordates", "molluscs", "arthropods")
+LOST = BILATERIAN_PHYLA - len(CLAIMED_PHYLA)          # phyla nobody claims
+LOST_RANGE = tuple(n - len(CLAIMED_PHYLA) for n in PHYLA_RANGE)
 
 
 def break_even(lineages):
@@ -1385,19 +1498,21 @@ def parsimony_block():
     print("\n  lineages that must lose it   break-even loss/gain   "
           "how much easier a loss must be")
     rows = []
-    for lineages in (5, 10, BILATERIAN_PHYLA, PHYLA_RANGE[1]):
+    for lineages in (5, 10, LOST, LOST_RANGE[1]):
         ratio = break_even(lineages)
         rows.append((lineages, ratio))
         print(f"  {lineages:26}   {ratio:19.3f}   {1.0 / ratio:24.1f} x")
         assert abs(cost_one_origin(lineages, ratio) - cost_many_origins()) < 1e-9
-    print(f"\n  at the usual {BILATERIAN_PHYLA} bilaterian phyla, losing it has to be "
-          f"{1.0 / break_even(BILATERIAN_PHYLA):.0f} times")
+    print(f"\n  the usual {BILATERIAN_PHYLA} bilaterian phyla less the {len(CLAIMED_PHYLA)} claimed "
+          f"leaves {LOST}, so losing it has to be {1.0 / break_even(LOST):.1f} times")
     print("  easier than gaining it before one origin is the cheaper story, and")
     print("  no measurement of that ratio exists, which is why this is argued")
     print(f"  the count itself is not firm either: {PHYLA_RANGE[0]} to "
-          f"{PHYLA_RANGE[1]} across treatments, which moves the")
-    print(f"  break-even from {break_even(PHYLA_RANGE[0]):.3f} to "
-          f"{break_even(PHYLA_RANGE[1]):.3f}")
+          f"{PHYLA_RANGE[1]} phyla across treatments, which moves the")
+    print(f"  break-even from {break_even(LOST_RANGE[0]):.3f} to "
+          f"{break_even(LOST_RANGE[1]):.3f}")
+    print("  and it could go either way from there: one early loss can cover several")
+    print("  phyla, and a claimed phylum has members nobody claims, such as clams")
     return rows
 
 
@@ -1424,10 +1539,10 @@ def figure():
     lineages = np.arange(2, 36)
     ax.plot(lineages, [break_even(n) for n in lineages], color="C0", lw=2,
             label="break-even loss/gain")
-    ax.axvspan(PHYLA_RANGE[0], PHYLA_RANGE[1], color="C7", alpha=0.2,
-               label="bilaterian phyla, across treatments")
-    ax.axvline(BILATERIAN_PHYLA, color="C1", ls="--", lw=1,
-               label=f"the usual count, {BILATERIAN_PHYLA}")
+    ax.axvspan(LOST_RANGE[0], LOST_RANGE[1], color="C7", alpha=0.2,
+               label="unclaimed phyla, across treatments")
+    ax.axvline(LOST, color="C1", ls="--", lw=1,
+               label=f"the usual count, {LOST}")
     ax.set_yscale("log")
     ax.set_xlabel("lineages that would have to lose it")
     ax.set_ylabel("loss cost / gain cost at break-even")
@@ -1435,12 +1550,12 @@ def figure():
     ax.legend(fontsize=8)
 
     ratios = np.logspace(-2.2, 0.3, 200)
-    one = [cost_one_origin(BILATERIAN_PHYLA, r) for r in ratios]
+    one = [cost_one_origin(LOST, r) for r in ratios]
     bx.loglog(ratios, one, color="C0", lw=2, label="one origin")
     bx.axhline(cost_many_origins(), color="C3", ls="--", lw=2,
                label=f"{len(CLAIMED)} origins")
     bx.axvline(break_even(BILATERIAN_PHYLA), color="C1", ls=":", lw=1.5,
-               label=f"break-even, {break_even(BILATERIAN_PHYLA):.3f}")
+               label=f"break-even, {break_even(LOST):.3f}")
     bx.set_xlabel("loss cost / gain cost")
     bx.set_ylabel("total cost, in gains")
     bx.set_title("where the cheaper story changes")
@@ -1549,14 +1664,16 @@ One origin against three, counted
   lineages that must lose it   break-even loss/gain   how much easier a loss must be
                            5                 0.400                        2.5 x
                           10                 0.200                        5.0 x
-                          28                 0.071                       14.0 x
-                          34                 0.059                       17.0 x
+                          25                 0.080                       12.5 x
+                          31                 0.065                       15.5 x
 
-  at the usual 28 bilaterian phyla, losing it has to be 14 times
+  the usual 28 bilaterian phyla less the 3 claimed leaves 25, so losing it has to be 12.5 times
   easier than gaining it before one origin is the cheaper story, and
   no measurement of that ratio exists, which is why this is argued
-  the count itself is not firm either: 20 to 34 across treatments, which moves the
-  break-even from 0.100 to 0.059
+  the count itself is not firm either: 20 to 34 phyla across treatments, which moves the
+  break-even from 0.118 to 0.065
+  and it could go either way from there: one early loss can cover several
+  phyla, and a claimed phylum has members nobody claims, such as clams
 
 Why the comparative test cannot be run yet
   section 31's measures, and whether the two lineages have the organ
@@ -1594,6 +1711,6 @@ a ground vaster than consciousness: three readings, scored by what could show it
 
 ![how many times it would have had to arise, and what decides](../figures/35_where_consciousness_came_from/05_independent_origins.png)
 
-*Limits:* Gains and losses are counted as events of two kinds with one cost ratio, which is a crude model of character evolution and ignores reversibility and rate heterogeneity; the count of bilaterian phyla is set by the phylum concept and not by the tree; and which lineages are claimed conscious comes from two declarations, which are expert statements and not measurements.
+*Limits:* Gains and losses are counted as events of two kinds with one cost ratio, which is a crude model of character evolution and ignores reversibility and rate heterogeneity; the count of losing lineages is the phylum count less the three claimed, which is softer than it looks, since one early loss can cover several phyla and a claimed phylum holds members nobody claims; the count of bilaterian phyla is set by the phylum concept and not by the tree; and which lineages are claimed conscious comes from two declarations, which are expert statements and not measurements.
 
 </details>

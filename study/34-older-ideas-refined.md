@@ -69,7 +69,7 @@ where $\Delta t$ is the postsynaptic spike time minus the presynaptic one and $\
 - **Derived here.** **[P]** **The foil strengthened the component that matters most.** The normal component, aligned with pyramidal apical dendrites, is not removed at all. It is at 195 per cent of its no-foil value at 20 µm and 113 per cent at 1.00 mm, because field lines have to meet a conductor at a right angle. The gold-to-grey-matter conductivity ratio is $1.5\times10^{8}$ to $4.5\times10^{8}$, so the foil was a fine conductor; being a fine conductor is not the same as being a cage.
 - **Proposed here.** **[P]** **So the experiment refuted the surface version only.** A field account that puts the work at any depth below 0.17 mm predicts exactly what Lashley saw. The refined claim, which section 4 makes, states a depth, a component and a threshold, and is therefore open to a test the theory has never had: a conductor spanning the full cortical thickness rather than a foil on the pia. That is the same shielding logic section 22 applies to a telepathic carrier, and the threshold it has to cross is section 4's measured 1 mV/mm, which is a property of tissue.
 - **Derived here.** **[P]** **No window but the Gaussian reaches the uncertainty floor.** Toy 3 measures the joint product for six window shapes. The Gaussian sits on the floor of 0.5 to within $10^{-16}$; a raised cosine is 1.03 times above it, a triangle 1.10, a Lorentzian 1.40, an exponential 1.42, and a boxcar has no finite bandwidth at all, its width growing as the square root of the grid resolution. A cell with a sharp receptive-field border is not a slightly worse Gabor atom; it is off the scale.
-- **Derived here.** **[P]** **A localised code cannot tile at the critical rate.** Toy 3's frame test finds the Gabor system singular at one atom per sample, conditioning $2.4\times10^{34}$, well conditioned at four, and perfect at sixteen. So a cortex using localised atoms has to carry several times more channels than the bare count, and the measured expansion from nerve to cortex clears that requirement with orders to spare. A hologram needs no expansion, because a delocalised atom tiles at the critical rate without trouble.
+- **Derived here.** **[P]** **A localised code cannot tile at the critical rate.** Toy 3's frame test finds the Gabor system singular at one atom per sample, well conditioned at four, and perfect at sixteen. Until 25 December 2026 this line gave the singular case's conditioning as $2.4\times10^{34}$, which is not a figure anyone should quote: a singular matrix has no finite conditioning, the printed value is whatever smallest singular value the machine's arithmetic produced, and a rebuild on another machine moved it to $4.7\times10^{33}$ from identical input. What the test establishes is a singularity, against 6.47 at two atoms per sample and 1.09 at four, and those two are stable. So a cortex using localised atoms has to carry several times more channels than the bare count, and the measured expansion from nerve to cortex clears that requirement with orders to spare. A hologram needs no expansion, because a delocalised atom tiles at the critical rate without trouble.
 - **Derived here.** **[P]** **Eccles's interaction is free, by ten orders.** Toy 4 charges the bias at Landauer's bound as if it were information written into the brain. Moving a release probability from 0.25 to 0.26 is $3.8\times10^{-4}$ bits; across $1.5\times10^{14}$ synapses at 4 Hz that is $2.3\times10^{11}$ bits a second, or $6.8\times10^{-10}$ W at 310 K, which is $3.4\times10^{-11}$ of the brain's 20 W. The textbook objection to interactionism has no force.
 - **Derived here.** **[P]** **Hebb's rule as written has no fixed point.** Toy 5 runs both rules on the same spike trains. With nothing locked to the postsynaptic cell, the rule as Hebb stated it still grows, and its gain scales with the running time by a factor of 2.00 when the time is doubled, which is what having no fixed point means. The measured rule settles instead: over the same doubling it moves by a factor of 0.99, falling from a starting weight of 0.35 to 0.084 with nothing locked and climbing to 0.665 at four fifths locked, never past 1. Its two halves nearly cancel on uncorrelated spikes, and that cancellation is the stability the original lacked.
 - **Derived here.** **[P]** **The 20 ms window is a distance.** At the slowest measured conduction velocity in section 5, 1.31 m/s, the window reaches 2.6 cm, which is 15 per cent of a brain's length. At the fastest, 12.92 m/s, it reaches 25.8 cm, or 1.5 brain lengths. So which pairs of regions can learn by timing at all is set by how fast the axon between them conducts, and the two measured extremes differ by a factor of ten.
@@ -751,11 +751,20 @@ def frame_block(size=64, sigma=2.5):
         ratio = (sv.max() / max(sv.min(), 1e-300)) ** 2
         red = len(atoms) / size
         rows.append((red, ratio))
-        print(f"{f'{a} by {b}':>18s} {red:16.0f} {ratio:14.3g}")
+        shown = "singular (> 1e10)" if ratio > 1e10 else f"{ratio:.3g}"
+        print(f"{f'{a} by {b}':>18s} {red:16.0f} {shown:>14s}")
     crit = rows[0][1]
-    print(f"  at one atom per point the system is singular, conditioning {crit:.2g}, which means")
+    print("  at one atom per point the system is singular, which means")
     print("  that no stable reconstruction exists: a well-localized atom cannot tile space and")
     print("  frequency at the critical rate, and the computation shows it without being told")
+    print("  The singular row deliberately prints no value, and this is a correction of")
+    print("  25 December 2026. A singular matrix has no finite conditioning, so any number")
+    print("  printed there reports the smallest singular value the machine's arithmetic")
+    print("  happened to produce: the run that built version 1.0.0 printed 2.4e+34 and the")
+    print("  next rebuild printed 4.7e+33 from identical input, a factor of 5 apart. The")
+    print("  study quoted the first of those to two significant figures. Printing a")
+    print("  threshold instead keeps this toy's output the same on every machine, which")
+    print("  the build's own drift check needs and did not have.")
     print(f"  two atoms per point brings it to {rows[1][1]:.2f} and four to {rows[2][1]:.3f}")
     print("  so a Gabor code has to carry several times more channels than the bare count")
     assert crit > 1e10, "the critical lattice should come out singular"
@@ -851,14 +860,22 @@ a hard-edged receptive field has no finite bandwidth at all
 
 how many atoms a localized code needs, on a grid of 64 points
            spacing  atoms per point   conditioning
-            8 by 8                1       2.42e+34
+            8 by 8                1 singular (> 1e10)
             8 by 4                2           6.47
             4 by 4                4           1.09
             4 by 2                8           1.09
             2 by 2               16              1
-  at one atom per point the system is singular, conditioning 2.4e+34, which means
+  at one atom per point the system is singular, which means
   that no stable reconstruction exists: a well-localized atom cannot tile space and
   frequency at the critical rate, and the computation shows it without being told
+  The singular row deliberately prints no value, and this is a correction of
+  25 December 2026. A singular matrix has no finite conditioning, so any number
+  printed there reports the smallest singular value the machine's arithmetic
+  happened to produce: the run that built version 1.0.0 printed 2.4e+34 and the
+  next rebuild printed 4.7e+33 from identical input, a factor of 5 apart. The
+  study quoted the first of those to two significant figures. Printing a
+  threshold instead keeps this toy's output the same on every machine, which
+  the build's own drift check needs and did not have.
   two atoms per point brings it to 6.47 and four to 1.089
   so a Gabor code has to carry several times more channels than the bare count
 
@@ -883,7 +900,7 @@ what each version predicts, and which one the anatomy and the clinic match
 
 ![Pribram's hologram, refined to the Gabor code that was measured](../figures/34_older_ideas_refined/03_pribram_hologram_to_gabor.png)
 
-*Limits:* The frame test is one-dimensional on a 64-point grid and stands in for a two-dimensional cortical code, so the redundancy of four is this grid's number and not the cortex's, though the singularity at the critical rate is a theorem; the expansion factor mixes macaque V1 neuron counts with human optic nerve axon counts, so it is read as an order of magnitude only
+*Limits:* The conditioning printed for the critical lattice is not a figure: the matrix is singular, so the value reports the machine's own floating-point floor and differed by a factor of 5 between the run that built version 1.0.0 and the next rebuild. Only its order of magnitude, and the stable 6.47 and 1.09 beside it, mean anything. The frame test is one-dimensional on a 64-point grid and stands in for a two-dimensional cortical code, so the redundancy of four is this grid's number and not the cortex's, though the singularity at the critical rate is a theorem; the expansion factor mixes macaque V1 neuron counts with human optic nerve axon counts, so it is read as an order of magnitude only
 
 </details>
 

@@ -52,12 +52,14 @@ Sorting the claims this way produces consequences none of them states on its own
   recorder's electronics, which a cage does block. Both cannot be the same channel. Either
   the viewing claim is not electromagnetic, in which case the cage result was never
   evidence for anything, or the voice claim is not what it says.
-- **Salt water is a weak shield, and that is checkable.** At 1 MHz the skin depth of
-  seawater is 22.5 cm and of fresh tap water 2.25 m, a factor of ten, while kitchen foil is
-  85 µm. So if a sprinkle of salt water changes anything, screening is not how: a 1 cm film
-  attenuates by 0.4 dB, which is nothing, and a few flicked droplets are thousands of times
-  thinner. A conductor that actually screens is foil, and foil is the control the folk
-  practice has never been tested against (section 38, toy 2).
+- **A sprinkle of salt water is a weak shield, and that is checkable.** At 1 MHz the skin
+  depth of seawater is 22.5 cm and of fresh tap water 2.25 m, a factor of ten, while kitchen
+  foil is 85 µm. The thing that screens a continuous film is not its absorption but the
+  reflection at its surface: an unbroken 1 cm sheet of brine takes 20.36 dB off a megahertz
+  field, where its absorption alone would take 0.39 dB. A flicked droplet film of 0.1 mm
+  takes 0.78 dB, and droplets leave gaps a field goes round, so if a sprinkle changes
+  anything, screening is not how. A conductor that actually screens is foil, and foil is the
+  control the folk practice has never been tested against (section 38, toy 1).
 - **A channel that blocks must also detect.** Anything a conductor stops is acting
   electromagnetically, and anything acting electromagnetically can be picked up by an
   antenna. So "no instrument can see it" and "salt water stops it" cannot both hold, which

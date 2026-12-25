@@ -28,20 +28,26 @@ It checks it with an identity. Take all the matter inside the horizon,
 Omega_m times the critical density out to radius c/H, convert every gram of it
 to energy, and spend the lot erasing bits at the horizon's own temperature.
 Compare the bits that buys with the horizon's own holographic capacity. The
-answer is exactly Omega_m, for every H and every Omega_m: both the energy and
-the price per bit are set by the same H, so the Hubble rate cancels. The
+answer is exactly Omega_m, whatever H is: both the energy and the price per
+bit are set by the same H, so the Hubble rate cancels. The
 algebra is
 
     bits  = Omega_m c^5 pi / (G hbar H^2 ln 2),
     holo  = c^5 pi / (G hbar H^2 ln 2),
 
-which is why the ratio carries no units and no epoch. The toy verifies it
-numerically at three Hubble rates and three matter fractions.
+which is why the ratio carries no units. The toy verifies it numerically at
+three Hubble rates and three matter fractions.
+
+The Hubble rate cancels, but the matter fraction does not stand still. Matter
+thins as the universe grows and dark energy does not, so Omega_m was close to
+1 when the universe was a tenth of its present size, is 0.315 now and falls
+toward zero. The toy follows it. (Before the late de Sitter era the horizon
+used here is the Hubble radius, and T_dS is that horizon's own temperature.)
 
 That makes the cold floor worth much less than it looks. No era of this
-universe is compute-rich against its own memory: the most erasing that can
-ever be paid for is a fixed fraction of what the era can store, and the
-fraction is the matter fraction, 0.315. Section 33 found that a complete
+universe is compute-rich against its own memory: a matter fraction cannot
+exceed 1, so the erasing an era can pay for never exceeds what it can store,
+and the late cold era is the worst off of all. Section 33 found that a complete
 record of the past is over the horizon's capacity by sixty-one orders. This
 is the same wall from the other side, and it is the reason the "mind reads
 the whole record" models in that section cannot be rescued by waiting for a
@@ -59,6 +65,7 @@ H0_KM_S_MPC = 67.4           # Planck 2018 TT,TE,EE+lowE+lensing
 MPC = 3.0856775814913673e22  # m
 OMEGA_M = 0.315              # Planck 2018
 OMEGA_L = 0.685              # Planck 2018
+OMEGA_R = 9.2e-5             # photons and light neutrinos, from the 2.725 K background
 T_CMB = 2.72548              # K, Fixsen 2009
 T_BODY = 310.0               # K, human body temperature
 YEAR_S = 3.15576e7           # s
@@ -139,9 +146,29 @@ def identity_block(h0):
             row.append(got / cap)
             assert abs(got / cap - omega) < 1e-9, (h, omega, got / cap)
         print(f"    H = {h:.3e} /s   " + "   ".join(f"{x:.6f}" for x in row))
-    print("  the Hubble rate cancels, so the budget is a fixed fraction of the")
-    print("  memory in every epoch, and a colder universe buys no more of it")
+    print("  the Hubble rate cancels, so what is left is the matter fraction of")
+    print("  whichever epoch is asked about")
     return bits, buy
+
+
+def matter_fraction(scale):
+    """Omega_m when the universe is `scale` times its present size."""
+    matter = OMEGA_M * scale ** -3
+    radiation = OMEGA_R * scale ** -4
+    return matter / (matter + radiation + OMEGA_L)
+
+
+def epoch_block():
+    print("\nHow that fraction moves as the universe grows")
+    rows = []
+    for scale in (0.1, 0.5, 1.0, 2.0, 10.0):
+        share = matter_fraction(scale)
+        rows.append((scale, share))
+        print(f"    {scale:5.1f} times today's size   Omega_m = {share:.4f}")
+        assert share < 1.0
+    print("  so the budget never exceeds the memory, and it falls toward nothing")
+    print("  as the universe cools: waiting for a colder era makes it worse")
+    return rows
 
 
 def window_block():
@@ -187,6 +214,7 @@ def main(quick=False):
     print(toy_title(__file__))
     h0, _, _ = temperature_block()
     identity_block(h0)
+    epoch_block()
     window_block()
     if not quick:
         figure(h0)

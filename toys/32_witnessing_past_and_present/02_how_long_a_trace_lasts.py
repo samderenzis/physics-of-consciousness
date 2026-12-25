@@ -24,18 +24,36 @@ and an error of relative size eps0 reaches order one after
 
 collisions. Taking the smallest perturbation anyone would call physical, the
 gravitational pull of one electron at the edge of the observable universe,
-gives eps0, and n comes out near 50. At air's collision rate that is a few
+gives eps0, and n comes out near 60. At air's collision rate that is a few
 nanoseconds.
+
+What that perturbation is took a correction on 25 December 2026. The toy used
+the electron's acceleration itself, which is wrong in a way that flatters the
+argument: a source that far away pulls every molecule in the room almost
+equally, and a common acceleration moves the gas as one body without
+disturbing any collision. What scrambles a collision is the *difference* in
+pull across the gap the molecules travel, the tidal term
+
+    a_tidal = 2 G m l / R^3,
+
+which is smaller than the common pull by 2l/R, about 3e-34. Fifteen more
+collisions cover that, because the amplification is exponential, so the clock
+moves from 6.5 ns to about 8.6 ns and the conclusion is untouched. The lesson
+is the one the audit kept finding: an error that makes the case look stronger
+is the one to look for first.
 
 Second, how big the record is. An event that dumps heat Q into surroundings at
 temperature T raises their entropy by Q/T, which in bits is
 
     bits = Q / (T k_B ln 2).
 
-That is the number of yes-or-no facts the environment now holds about the
-event, by Landauer's own exchange rate. The two numbers together say the
-record exists, is enormous, and is spread across many-body correlations within
-nanoseconds.
+That is a ceiling on the number of yes-or-no facts the environment could hold
+about the event, by Landauer's own exchange rate, and not the number it does
+hold: entropy counts microstates consistent with a macrostate, while what a
+reader would need is the mutual information between the event and the room,
+which this toy does not compute. The two numbers together say the ceiling is
+enormous and that whatever is under it is spread across many-body correlations
+within nanoseconds.
 
 What survives instead is the coarse fact, held in many redundant copies, which
 is what quantum Darwinism describes and why witnesses agree (section 18). The
@@ -73,8 +91,22 @@ def mean_speed(T=T_ROOM, m=M_N2):
 
 
 def electron_pull(R=R_UNIVERSE):
-    """Gravitational acceleration from one electron at distance R. Units: m/s^2."""
+    """Gravitational acceleration from one electron at distance R. Units: m/s^2.
+
+    This is the common pull on the whole room, which scrambles nothing: it is
+    kept only to show how much smaller the tidal term below is.
+    """
     return G * M_ELECTRON / R ** 2
+
+
+def electron_tide(separation, R=R_UNIVERSE):
+    """Difference in that pull across a separation. Units: m/s^2.
+
+    The leading term of G m / (R - s)^2 - G m / R^2 is 2 G m s / R^3, and this
+    is the quantity that disturbs a collision, because a uniform acceleration
+    does not.
+    """
+    return 2.0 * G * M_ELECTRON * separation / R ** 3
 
 
 def collisions_to_forget(eps0, amplification):
@@ -100,18 +132,24 @@ def main(quick=False):
         "the derived mean free path must agree with the textbook value"
 
     A = l_derived / D_N2
-    a = electron_pull()
+    a_common = electron_pull()
+    a = electron_tide(l_derived)
     dx = 0.5 * a * tau ** 2
     eps0 = dx / D_N2
     n = collisions_to_forget(eps0, A)
+    n_common = collisions_to_forget(0.5 * a_common * tau ** 2 / D_N2, A)
     print("\nHow fast the fine record scrambles")
     print(f"  amplification per collision  A = l / d       {A:.0f}")
-    print(f"  pull of one electron at {R_UNIVERSE:.2e} m      {a:.2e} m/s^2")
-    print(f"  its displacement in one collision time        {dx:.2e} m")
+    print(f"  common pull of one electron at {R_UNIVERSE:.2e} m {a_common:.2e} m/s^2")
+    print(f"  the tidal part of it across one free path     {a:.2e} m/s^2")
+    print(f"  smaller by 2 l / R                            {2 * l_derived / R_UNIVERSE:.1e}")
+    print(f"  tidal displacement in one collision time      {dx:.2e} m")
     print(f"  as a fraction of a molecular diameter         {eps0:.2e}")
     print(f"  collisions until that fraction reaches one    {n:.0f}")
     print(f"  which takes                                   {n * tau * 1e9:.1f} ns")
-    assert 30 < n < 70, "the collision count should land near fifty"
+    print(f"  (the common pull, which scrambles nothing, would give {n_common:.0f}")
+    print(f"   collisions and {n_common * tau * 1e9:.1f} ns: this toy used it until 25 December 2026)")
+    assert 45 < n < 80, "the collision count should land near sixty"
     back = eps0 * A ** n
     assert abs(np.log10(back)) < 0.1, "the amplified error must come out of order one"
     print(f"  checking: {eps0:.2e} times {A:.0f}^{n:.0f} = {back:.3f}, of order one as required")
@@ -129,13 +167,19 @@ def main(quick=False):
 
     Q = CANDLE_POWER * CANDLE_SECONDS
     bits = bits_of_record(Q, T_ROOM)
-    print(f"\nHow big the record is")
+    print(f"\nHow big the record could be at most")
     print(f"  one second of a {CANDLE_POWER:.0f} W candle flame delivers       {Q:.0f} J")
     print(f"  entropy to a {T_ROOM:.0f} K environment                  {Q / T_ROOM:.4f} J/K")
     print(f"  the same in bits                               {bits:.2e}")
     print("  a visual scene a person could report is about   10^6 to 10^7 bits")
-    print(f"  so the environment holds about {bits / 1e7:.0e} times as much as the report needs,")
-    print("  and the difficulty is not quantity but access")
+    print(f"  so the room's entropy is about {bits / 1e7:.0e} times the report's size.")
+    print("  What that is NOT, and this toy said otherwise until 25 December 2026, is")
+    print("  the number of facts the room holds about the candle. Thermodynamic")
+    print("  entropy counts the microstates consistent with the room's macrostate; the")
+    print("  information about the candle is the mutual information between candle and")
+    print("  room, and nothing here computes it. The entropy is a ceiling on that")
+    print("  number and no more, which is still worth having, because the ceiling is")
+    print("  enormous and the access problem is what actually binds.")
 
     print("\nThe two kinds of record, side by side:")
     print(f"  fine microstate of the air in the room      unreadable after"
@@ -167,8 +211,8 @@ def main(quick=False):
     bx.loglog(powers, bits_of_record(powers * 1.0, T_ROOM), 'k-', lw=1.5)
     bx.axhspan(1e6, 1e7, color="tab:orange", alpha=0.3, label="bits in a reportable scene")
     bx.set_xlabel("power of the event (W, for one second)")
-    bx.set_ylabel("bits of record left in the surroundings")
-    bx.set_title("The record is vastly larger than the report")
+    bx.set_ylabel("entropy added, in bits: a ceiling on the record")
+    bx.set_title("The ceiling is vastly larger than the report")
     bx.legend(fontsize=8)
     bx.grid(True, which="both", alpha=0.3)
     savefig(fig, __file__)

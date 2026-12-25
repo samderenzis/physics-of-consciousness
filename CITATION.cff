@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  This is an unreviewed working draft and will change. If you cite it, give the
+  version and the build date, and check the Corrections page before quoting any
+  figure from an earlier version.
+title: "Physics and the origin of consciousness: a working study"
+abstract: >-
+  An exploratory study of what established physics can and cannot say about where
+  consciousness comes from. Thirty-nine sections, each isolating one idea, giving
+  it its strongest version, working out what would have to be true for it to hold
+  and what stands against it, with 195 runnable Python programs. Every claim
+  carries a label saying whether it is established, contested, speculative, or
+  proposed here, and every figure is either cited or computed by a program in the
+  repository. Not peer reviewed.
+type: software
+authors:
+  - family-names: DeRenzis
+    given-names: Sam
+version: 1.2.0
+date-released: "2026-12-25"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/samderenzis/physics-of-consciousness"
+keywords:
+  - consciousness
+  - physics
+  - integrated information theory
+  - quantum biology
+  - decoherence
+  - near-death experience
+  - anomalous cognition

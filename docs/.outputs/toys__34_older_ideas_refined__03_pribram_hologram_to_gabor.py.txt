@@ -25,14 +25,22 @@ a hard-edged receptive field has no finite bandwidth at all
 
 how many atoms a localized code needs, on a grid of 64 points
            spacing  atoms per point   conditioning
-            8 by 8                1       2.42e+34
+            8 by 8                1 singular (> 1e10)
             8 by 4                2           6.47
             4 by 4                4           1.09
             4 by 2                8           1.09
             2 by 2               16              1
-  at one atom per point the system is singular, conditioning 2.4e+34, which means
+  at one atom per point the system is singular, which means
   that no stable reconstruction exists: a well-localized atom cannot tile space and
   frequency at the critical rate, and the computation shows it without being told
+  The singular row deliberately prints no value, and this is a correction of
+  25 December 2026. A singular matrix has no finite conditioning, so any number
+  printed there reports the smallest singular value the machine's arithmetic
+  happened to produce: the run that built version 1.0.0 printed 2.4e+34 and the
+  next rebuild printed 4.7e+33 from identical input, a factor of 5 apart. The
+  study quoted the first of those to two significant figures. Printing a
+  threshold instead keeps this toy's output the same on every machine, which
+  the build's own drift check needs and did not have.
   two atoms per point brings it to 6.47 and four to 1.089
   so a Gabor code has to carry several times more channels than the bare count
 

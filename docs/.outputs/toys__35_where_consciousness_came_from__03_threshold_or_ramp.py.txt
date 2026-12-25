@@ -8,7 +8,7 @@ Why a perfect separation is not evidence for a step
   at the published cutoff PCI* = 0.31, which is where the ends were split and not
   a value the middle was ever tested against
 
-How many observations across the middle would settle it
+How many observations across the middle would settle it, if a step is true
   signal/noise   observations for 80 % power   fitted 48/d^2   a 5 % test, 94/d^2
            0.5                            192             192                 376
            1.0                             48              48                  94
@@ -19,3 +19,17 @@ How many observations across the middle would settle it
   swing, so the count falls as the inverse square of the signal/noise:
   192 at d = 0.5 and 48 at d = 1 both give 48/d^2, and the two clean
   rows sit on the floor a three-parameter fit needs, not on the noise
+
+The same counts, measured against BOTH truths
+  Akaike charges the step one parameter, which is a light penalty, so a
+  true ramp is called a step far more often than a step is called a ramp.
+  n     d    step found   ramp found   both at a balanced cut
+    48   1.0         0.88         0.36                    0.69
+    96   1.0         0.92         0.42                    0.78
+   128   1.0         0.93         0.48                    0.81
+   192   0.5         0.82         0.40                    0.67
+   512   0.5         0.93         0.46                    0.82
+  so 48 at d = 1 is the price of recognising a step and not the price of
+  the test: both truths clear 80 % near 128 observations, with a balanced
+  cut in place of Akaike's. This was found on 25 December 2026, when the
+  simulation was run against a true ramp for the first time.

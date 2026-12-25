@@ -95,7 +95,7 @@ def main(quick=False):
         print(f"    {label:18s}                   {t * 1e9:.0f} ns")
 
     print("\nThe three clocks of a record in a room, all within a factor of ten:")
-    print(f"  fine microstate scrambles (toy 32.2)     6.5 ns")
+    print(f"  fine microstate scrambles (toy 32.2)     8.6 ns")
     print(f"  light field falls to 1/e                 {tau * 1e9:.1f} ns")
     print(f"  light field falls to a millionth         {tau * np.log(1e6) * 1e9:.0f} ns")
     print("  light of any Earth scene has left Earth  43 ms (section 18)")
@@ -123,7 +123,7 @@ def main(quick=False):
     taus = np.array([light_lifetime(albedo=a)[0] for a in albedos])
     ax.plot(albedos, taus * 1e9, 'k-', lw=1.5)
     ax.axvline(ALBEDO, color="tab:blue", ls=":", lw=1, label=f"albedo {ALBEDO:.2f}")
-    ax.axhline(6.5, color="tab:red", ls="--", lw=1, label="gas scrambling, 6.5 ns")
+    ax.axhline(8.6, color="tab:red", ls="--", lw=1, label="gas scrambling, 8.6 ns")
     ax.set_xlabel("wall albedo")
     ax.set_ylabel("light-field time constant (ns)")
     ax.set_title("Even a bright room forgets in tens of nanoseconds")

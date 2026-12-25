@@ -85,7 +85,7 @@ Two of those differences have no method behind them yet, and the table says so i
 
 The filter and the slice disagree about the simplest thing anyone could measure. If loosening opens a valve, every dimension of an altered experience should rise together as the dose rises: more vividness **and** more clarity **and** more sense of reality. If loosening turns a slice, some should fall as others rise, because the cut is the same width whichever way it is turned.
 
-So the sign of the correlation between two phenomenology dimensions, across a dose range, decides between them. The sizing is unusually cheap, because the two pictures predict opposite signs rather than different magnitudes:
+So the relation between two phenomenology dimensions, across a dose range, decides between them, and the sizing is unusually cheap, because the two pictures predict opposite signs rather than different magnitudes:
 
 | The size of the relation | Against a null of no relation | To tell a trade-off from a rise |
 |---|---|---|
@@ -93,9 +93,13 @@ So the sign of the correlation between two phenomenology dimensions, across a do
 | \|r\| = 0.2 | 288 subjects | 75 subjects |
 | \|r\| = 0.1 | 1,164 subjects | 294 subjects |
 
-Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power. Published psychedelic and near-death phenomenology datasets are already far larger than that, and most of them record several dimensions on the same people. So the oldest idea in this area has a decisive test against its nearest rival that could be settled from data already collected, by correlating two columns.
+Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power.
 
-That is the same shape as the result in [section 34](#34-older-ideas-of-mind-refined-into-something-testable): the filter idea has been argued over for a century and nobody has run the arithmetic on what would separate it from the alternatives. Here the separation costs a correlation.
+**It has to be the right correlation, and until 25 December 2026 this section named the wrong one.** The claim here was that the sign of the raw correlation between two dimensions decides it. It does not. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\operatorname{Var}(I) - \operatorname{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 04).
+
+The repair is an analysis change rather than a bigger study: measure overall intensity as its own item, partial it out, and correlate what is left. One control costs one degree of freedom, so 34 subjects becomes 35, 75 becomes 76 and 294 becomes 295. What it costs instead is the claim made next. This is no longer a test anyone can run on two columns of a dataset already collected, because a third column has to be in it, and a study that recorded vividness and clarity without recording overall intensity cannot answer the question however many people it has. So the cheapest test in this section stays cheap and stops being free.
+
+That is the same shape as the result in [section 34](#34-older-ideas-of-mind-refined-into-something-testable): the filter idea has been argued over for a century and nobody has run the arithmetic on what would separate it from the alternatives. Here the separation costs a partial correlation and one extra question on the rating form.
 
 #### What this does not settle
 
@@ -111,7 +115,7 @@ None of the six is excluded by anything in this section, and that is the honest 
 
 ### Predictions and falsifiers
 
-- **[S]** **The collective route.** A per-observer effect of one per cent of a standard deviation, summed over 116,790 observers at one-sided $\alpha=0.005$ with 80 % power, is detectable; the same effect in any single observer is not. Falsified if a sample of that size, drawn and analysed as the two-site protocols of sections 13 and 22 specify, finds nothing at any effect size above 0.002 standard deviations (**Derived here**, toy 05).
+- **[S]** **The collective route.** A per-observer effect of one per cent of a standard deviation, summed over 116,790 observers at one-sided $\alpha=0.005$ with 80 % power, is detectable; the same effect in any single observer is not. Falsified if a sample of that size, drawn and analysed as the two-site protocols of sections 13 and 22 specify, finds nothing at an effect size of 0.01 standard deviations, which is what that sample is powered for; a null there leaves an upper bound of about 0.0075, and ruling out 0.002 needs 2,919,742 observers, which the toy's own table gives. Until 25 December 2026 this falsifier named 0.002 against the 116,790, contradicting that table by a factor of 25 in sample size (**Derived here**, toy 05).
 - **[S]** **The loop route.** Return a person to their starting psychological state by two different paths and look for a residue that depends on which path was taken, as a Berry phase does. Falsified if 47 sittings show no residue at half a within-person standard deviation, which bounds the residue below that; a residue smaller than a twentieth needs 4,672 sittings and is out of reach (**Derived here**, toy 05).
 - **[S]** **The bandwidth version of the filter.** If the narrowing is what a loosening loosens, a state reported as richer should raise the reportable rate. A tenth more takes 74 trials to detect. Falsified by a null at that size in any altered state, and so far nobody has run it (**Derived here**, toy 04).
 - **[P]** **The dilution version owes two numbers.** State a true scale and a volume and this picture predicts a deviation from the inverse-square law at a stated distance, which 38.6 µm already bounds. Falsified in its $n=2$, 1 TeV form by the torsion balance. Unfalsifiable from $n=3$ up, and that is reported as a defect rather than a defence (**Derived here**, toy 01).

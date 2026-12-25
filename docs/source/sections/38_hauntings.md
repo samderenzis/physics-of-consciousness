@@ -8,7 +8,7 @@ The traditions around hauntings carry physical claims, and physical claims can b
 
 Four results came out of the arithmetic, and three of them were not what was expected.
 
-First, **neither tradition screens anything.** A 1 cm film of seawater attenuates a megahertz field by 0.39 dB, and a tenfold cut would need 51.8 cm of it, which is a bucket rather than a sprinkle (toy 01). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 02). If either practice works, screening is not how.
+First, **neither tradition screens anything, though not for the reason this study first gave.** The arithmetic here was wrong until 25 December 2026 and is corrected in place. Counting only what the water absorbs, a 1 cm film of seawater takes 0.39 dB off a megahertz field. Counting the reflection at its surface, which is the larger term and was missing, the same unbroken film takes 20.36 dB, so a continuous sheet of brine *would* screen that band. What the practice is not is a continuous sheet: a flicked droplet film of 0.1 mm gives 0.78 dB, and drops land in corners rather than over walls, so a field goes round them as it goes through a window. The conclusion survives and the reason for it changes, from thickness to coverage (toy 01). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 02). If either practice works, screening is not how.
 
 Second, **the two traditions predict opposite effects** under the mechanism that would otherwise fit best. Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air, while smoke *removes* small ions. So if a fragile coherent pattern is destroyed by free charges, salt water should work and smoke should make things worse. If both work, that mechanism is out. Two folk practices sitting side by side turn into a discriminating experiment, and that is the most useful thing in this section (toy 02).
 
@@ -20,8 +20,8 @@ Fourth, **the torch is not a knife edge.** Closing a 10 µm contact against a li
 
 Salt is the whole physical content of "salt water, not water": seawater conducts 100 times better than tap water, so its skin depth is 10 times shorter. Beyond that the substance is ordinary, and three things follow that the practice itself does not predict.
 
-- **Foil should work better.** Aluminium foil's skin depth at 1 MHz is 2,646 times shorter than seawater's, so a sheet of kitchen foil screens what a bucket of brine screens. Foil is the control the practice has never been tested against.
-- **Fresh water should work a tenth as well,** not not at all, since the ratio is 10 and not infinity.
+- **Foil should work better.** Aluminium foil's skin depth at 1 MHz is 2,646 times shorter than seawater's, and a sheet of it is continuous where a sprinkle is not, so kitchen foil screens what a bucket of brine screens. Foil is the control the practice has never been tested against.
+- **Fresh water should work measurably, not not at all.** Its skin depth is ten times seawater's, so a droplet film attenuates 96 times less than brine, while an unbroken 1 cm sheet, where reflection dominates, attenuates only 26 times less. Either way the prediction is a graded difference and not an on-or-off one, which is what a blind comparison would show. This read "a tenth as well" until 25 December 2026, which was the ratio of skin depths rather than of attenuations.
 - **The protection should lapse when the corner dries.** Dried sodium chloride is an insulator; it conducts only dissolved or molten. A sprinkled corner stops conducting as soon as the water goes.
 
 What a conductor cannot touch at any thickness: a magnetic field below a kilohertz, which needs mu-metal; gravity or any scalar coupled to mass; a neutrino, which 170 m of seawater barely affects; and a quantum outcome, which is not a field in the room for a conductor to act on. Of the six channels in the interface table, a conductor blocks one well, and it is the megahertz band that no account of hauntings proposes.
@@ -42,7 +42,7 @@ Five mechanisms could connect a room's electrical state to a leak, and they pred
 
 | Mechanism | What it needs | Salt water | Smoke | What it predicts |
 |---|---|---|---|---|
-| screening | a conductor many skin depths thick | no, 0.39 dB | no, air stays at 10⁻¹⁴ S/m | dead on arithmetic |
+| screening | a continuous conductor, thick enough and without gaps | no, 0.78 dB for a droplet film, though 20.36 dB for an unbroken 1 cm sheet | no, air stays at 10⁻¹⁴ S/m | dead on coverage rather than on thickness |
 | loss of coherence | free charges to scatter off | yes, strongly | the wrong way, it removes ions | the two traditions disagree |
 | an energy sink | somewhere to drain to | yes, if earthed | no | the effect tracks the earthing |
 | detuning | a shift in the room's resonance | slightly | slightly | the effect tracks position, not amount |
@@ -172,7 +172,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 ### Predictions and falsifiers
 
-- **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 01).
+- **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter and a sheet has no gaps. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 01).
 - **[S]** **Dried salt should stop working.** Sodium chloride conducts only dissolved. Falsified as a screening account if a dried corner protects as well as a wet one (**Derived here**, toy 01).
 - **[S]** **Salt and smoke must disagree.** Seawater raises free charge by 1.2 × 10¹⁷ and smoke lowers the air's ion count tenfold, so a coherence account predicts opposite effects. Falsified, as a coherence account, if both traditions work in the same direction in the seven-arm design (**Derived here**, toy 02).
 - **[S]** **A thin spot has sharp edges.** A tunnelling leak falls by 4.2 × 10⁻¹⁸ over 20 cm on a 1 cm decay length. Falsified if a map of reports to the nearest 10 cm shows a smooth gradient across a room rather than hard edges (**Derived here**, toy 03).
@@ -185,7 +185,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 ### Evidence for
 
-- **Derived here.** **[E]** A 1 cm film of seawater attenuates by 0.39 dB at 1 MHz and a tenfold cut needs 51.8 cm, so screening is arithmetically excluded as the mechanism of the salt-water practice (toy 01).
+- **Derived here.** **[E]** A flicked droplet film of seawater, 0.1 mm thick, attenuates by 0.78 dB at 1 MHz, while an unbroken 1 cm sheet of the same water attenuates by 20.36 dB once the reflection at its surface is counted. So screening is excluded as the mechanism of the salt-water practice by the sprinkle's thinness and its gaps, not by anything about brine (toy 01).
 - **Derived here.** **[E]** Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air while smoke lowers the air's ion count, so the two traditions are opposites on the axis a coherence mechanism cares about (toy 02).
 - **Peer-reviewed.** **[E]** According to PubMed, an hour of medicinal smoke cut airborne bacterial counts by over 94 %, with the effect holding 24 hours in a closed room, using a wood and herb mixture that was not sage or sweetgrass (Nautiyal, Chauhan & Nene 2007).
 - **Replicated.** **[E]** A double-blind replication of the magnetic-field apparatus found no relation between the field and reported experiences, and found suggestibility predicted them instead (Granqvist et al. 2005).
@@ -206,7 +206,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
-| F2 energy conservation, kept exactly: the thrown cup is priced at 1.031 J and every candidate source is asked to supply it from somewhere real | Bent by any account that lets the energy appear | A measurable failure of the energy budget in a room, which nobody reports |
+| F3 energy conservation and the Landauer bound, kept exactly: the thrown cup is priced at 1.031 J and every candidate source is asked to supply it from somewhere real | Bent by any account that lets the energy appear | A measurable failure of the energy budget in a room, which nobody reports |
 | F3 the second law, kept: the demon route pays its bill in information at $k_BT\ln 2$ a bit | Bent by any account that draws heat out without paying | The 3.6 × 10²⁰ bits that make the route impractical rather than impossible |
 | F1 to F6 in the receiver route, which changes nothing physical in the room | Bent by any route that moves an object or marks skin | Section 37's coupling ladder prices that bend, and the top rungs are excluded |
 | F5 Born-rule statistics, kept wherever the account acts as a bias at a threshold | Bent by any account acting through the quantum-outcome channel | That channel's own falsifier, a departure from Born statistics |

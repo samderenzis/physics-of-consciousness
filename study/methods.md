@@ -32,7 +32,7 @@ The **evidence grade** says what kind of record stands behind it, and it is the 
 
 Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 262 graded lines, 152 of them in the evidence lists, and 7 lines reporting an absence, with 61 sources graded in both places. Those four numbers were counted by hand until 18 December, when the total proved six too high; a test now holds the sentence to the gate's own tally, so it cannot drift again. It has already caught the sentence four times since, on 22 December, when four rounds added graded lines and sources. The gate has had two blind spots of its own, both found by watching the cross-check fail to rise when a source was added to both places. It could not see a surname of fewer than three letters, fixed on 18 December, and it read only a bullet’s first physical line, so every citation past the first wrap was invisible, fixed the same day. Neither had hidden a disagreement, and the second brought four more sources under the check. The gate pairs a source by surname and year, and until 18 December it could not see a surname of fewer than three letters, so sources such as Hu et al. (2020) were passing unchecked; it now matches those in the two forms a citation takes, and no disagreement was hiding behind them.
 
-The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: an established measurement, peer reviewed, never repeated, and load-bearing for sections 1 to 6.
+The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 to 6, and labelled Contested since 25 December 2026 because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
 
 ### What a verify mark means
 
@@ -99,7 +99,7 @@ plans with their sample sizes priced.
 
 A long document contradicts itself one rewrite at a time. A figure is corrected
 in the section that owns it and left standing in the section that borrowed it,
-and nothing in the prose shows that the two no longer agree. 103 quantities
+and nothing in the prose shows that the two no longer agree. 104 quantities
 in this study are stated in more than one place, or are a measured constant that
 several sections price their arguments against, so they are kept in one file,
 `docs/source/shared.tsv`, with the sections that state each one. A second gate, `tools/check_claim_sources.py`, holds the other end of the same problem: every author-year citation in the claims table has to appear in the sources list, and every reference to a toy, 628 of them across these pages, has to point at a toy that is on disk. It also reports the sources list's own entries that nothing else in the study names, which is how four citations missing from the prose were found. A third, `tools/check_limits_figures.py`, does the same for the per-toy limits notes: every toy has to have one, and a figure a note quotes that its toy does not hold is reported for reading. That found a percentage stated from the wrong base, where two notes described one gap as 14.5 per cent in both directions.
@@ -119,7 +119,7 @@ file was written and then widened, and they are listed in
 |---|---|---|
 | 10 bits | what a person can report, per second (Zheng & Meister 2025) | 13, 32, 35 |
 | 39.15 | speech rate in bits a second (Coupe et al. 2019) | 33 |
-| 0.0178 | information per forced-choice trial at h=0.32, k=4 | 13, 22, 32 |
+| 0.0178 | information per forced-choice trial at h=0.32, k=4, assuming errors spread evenly over the decoys | 13, 22, 32 |
 | 465 | trials an arm, one-sided alpha 0.005, 80 per cent power | 13, 32 |
 | 592 | trials an arm once one threshold covers four arms | 32 |
 | 966 | trials a side to tell two hit rates apart | 32 |
@@ -163,14 +163,15 @@ file was written and then widened, and they are listed in
 | 5,460 | years between distinguishable states at that bound | 22 |
 | 1.066 | bits a second the antipodal ceiling field carries in 100 Hz | 22 |
 | 96.45 | times the published effect's required field exceeds the antipodal ceiling | 13, 22 |
-| 0.315 | the matter fraction, which is also the share of a horizon's memory its matter can erase | 35 |
+| 0.315 | the matter fraction today, which is also the share of today's horizon memory its matter can erase | 35 |
 | 2.198 | the asymptotic de Sitter temperature in units of 10^-30 K | 35 |
 | 2.103 | the Landauer cost of a bit at that floor, in units of 10^-53 J | 35 |
 | 2 J | what the brain spends for each bit it can report | 35 |
 | 6.74 | times 10^20 that the brain's cost per reported bit exceeds Landauer at 310 K | 35 |
-| 48 observations | needed across the middle to prefer a step or a ramp at a signal-to-noise of one | 35 |
+| 128 observations | needed across the middle to put both a true step and a true ramp above 80 per cent at a signal-to-noise of one | 35 |
+| 48 observations | needed across the middle to recognise a true step at a signal-to-noise of one, which is not the price of the test | 35 |
 | two weeks | by which gestational age runs ahead of postovulatory age | 35 |
-| 0.071 | the loss-to-gain cost ratio at which one origin becomes cheaper than three | 35 |
+| 0.080 | the loss-to-gain cost ratio at which one origin becomes cheaper than three | 35 |
 | 7,253 | times the present age of the universe at which star formation has essentially ceased | 35 |
 | 4.558 | the single factor between Li et al.'s measured and calculated xenon rows | 31 |
 | 0.641 | the isoflurane LORR ED50 the conversion implies, in per cent | 31 |

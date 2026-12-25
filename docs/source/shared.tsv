@@ -1,7 +1,7 @@
 key	value	meaning	sections	retired
 report_rate	10 bits	what a person can report, per second (Zheng & Meister 2025)	13 32 35	
 speech_rate	39.15	speech rate in bits a second (Coupe et al. 2019)	33	
-ganzfeld_info	0.0178	information per forced-choice trial at h=0.32, k=4	13 22 32	0.018 bits per trial
+ganzfeld_info	0.0178	information per forced-choice trial at h=0.32, k=4, assuming errors spread evenly over the decoys	13 22 32	0.018 bits per trial
 power_one_arm	465	trials an arm, one-sided alpha 0.005, 80 per cent power	13 32	470 trials|464 trials
 power_family	592	trials an arm once one threshold covers four arms	32	591 an arm
 power_two_arms	966	trials a side to tell two hit rates apart	32	
@@ -45,14 +45,15 @@ nonlinear_rate	5.803	bits a second a non-linear term below 2.4e-26 eV can carry	
 nonlinear_years	5,460	years between distinguishable states at that bound	22	
 carrier_rate	1.066	bits a second the antipodal ceiling field carries in 100 Hz	22	
 ceiling_ratio	96.45	times the published effect's required field exceeds the antipodal ceiling	13 22	96.5
-budget_fraction	0.315	the matter fraction, which is also the share of a horizon's memory its matter can erase	35	
+budget_fraction	0.315	the matter fraction today, which is also the share of today's horizon memory its matter can erase	35	
 ds_floor	2.198	the asymptotic de Sitter temperature in units of 10^-30 K	35	
 floor_bit_cost	2.103	the Landauer cost of a bit at that floor, in units of 10^-53 J	35	
 brain_per_bit	2 J	what the brain spends for each bit it can report	35	
 brain_over_floor	6.74	times 10^20 that the brain's cost per reported bit exceeds Landauer at 310 K	35	
-shape_sample	48 observations	needed across the middle to prefer a step or a ramp at a signal-to-noise of one	35	
+shape_sample	128 observations	needed across the middle to put both a true step and a true ramp above 80 per cent at a signal-to-noise of one	35	
+shape_sample_step	48 observations	needed across the middle to recognise a true step at a signal-to-noise of one, which is not the price of the test	35	
 gestational_offset	two weeks	by which gestational age runs ahead of postovulatory age	35	
-loss_break_even	0.071	the loss-to-gain cost ratio at which one origin becomes cheaper than three	35	
+loss_break_even	0.080	the loss-to-gain cost ratio at which one origin becomes cheaper than three	35	0.071
 stelliferous_ratio	7,253	times the present age of the universe at which star formation has essentially ceased	35	
 xenon_conversion	4.558	the single factor between Li et al.'s measured and calculated xenon rows	31	
 xenon_iso_potency	0.641	the isoflurane LORR ED50 the conversion implies, in per cent	31	

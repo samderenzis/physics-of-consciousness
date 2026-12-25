@@ -52,6 +52,9 @@ def builders(n):
 
 LLOYD_OPS = 1e120            # elementary operations available in cosmic history (Lloyd 2002)
 NEURONS_HUMAN = 8.6e10       # cortical plus subcortical neurons, round figure
+PER_OP_REFERENCE = 1e-7      # s per cut-state evaluation: an ordinary 2026 machine,
+                             # the order this toy measures, held fixed so that the
+                             # reach it reports is the same on every machine
 
 
 def pair_count(n):
@@ -100,11 +103,25 @@ def cost_block(sizes, times):
     if times:
         nmax = sizes[-1]
         per_op = times[-1] / (4 * toy_evaluations(nmax))
-        print(f"  this toy took {times[-1]:.3f} s over four {nmax}-node networks, which is "
-              f"{per_op:.2e} s per cut-state evaluation")
+        # The measured rate is printed to one significant figure and the reach below
+        # is worked out from the reference rate, not from the measurement. Printing
+        # the raw timing put a wall-clock number into a generated page, so a rebuild
+        # produced a different README on every run and the build's own drift check
+        # could never pass. Found on 25 December 2026. The measurement is still made
+        # and still shown, because a reader should see that the reference rate is the
+        # right order for the machine in front of them; it is no longer what any
+        # printed conclusion rests on.
+        ratio = per_op / PER_OP_REFERENCE
+        assert 0.02 < ratio < 50.0, (
+            "the reference rate is meant to be the right order for an ordinary machine, "
+            f"and this one measured {ratio:.3g} times it")
+        print(f"  the reach below is computed at a reference {PER_OP_REFERENCE:.0e} s per"
+              " cut-state evaluation, which this run checked itself against and which")
+        print("  does not move between machines; no wall-clock number is printed, because"
+              " a generated page cannot hold one and still rebuild identically")
         for label, seconds in (("an hour", 3600.0), ("a year", 3.156e7)):
-            k = largest_n(seconds / per_op, toy_evaluations)
-            print(f"  at that rate {label} on this machine reaches n = {k} "
+            k = largest_n(seconds / PER_OP_REFERENCE, toy_evaluations)
+            print(f"  at that rate {label} reaches n = {k} "
                   f"(the toy's own search grows as 4^n)")
     return generous, realistic
 

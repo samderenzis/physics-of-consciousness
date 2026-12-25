@@ -12,11 +12,19 @@ CSL_BOUND = 5.2e-13         # the measured upper bound at r_C = 1e-7 m, per seco
 ALPHA_BAND = 4.0            # Hz, the width of the alpha rhythm
 THOUGHT_RATE = 10.0         # bits a second, this study's own figure
 MEASURED_RATE = 0.0178      # bits a trial, the record's measured rate
-CUP_JOULES = 0.05           # the energy in a thrown cup, from section 38
+CUP_JOULES = 1.031          # the energy in a thrown cup, from section 38 and its toy 05
+TRIAL_SECONDS = 1800.0      # the ganzfeld protocol's nominal half-hour session
 
 
 def collapse_coupling(bound=CSL_BOUND, base=LAMBDA_CSL):
-    """How large a consciousness-dependent term the collapse bound still allows."""
+    """The coefficient of Phi_0/Phi_Ge in the bound the collapse measurement gives.
+
+    This is not a bound on kappa. The extra term scales with the integration of
+    the system measured, so a germanium experiment bounds kappa only in units of
+    Phi_0/Phi_Ge, and nobody has computed Phi for bulk germanium. Reading this
+    number as the bound itself, which this script did until 25 December 2026,
+    silently assumes a crystal sits at the reference integration.
+    """
     return bound / base - 1
 
 
@@ -41,8 +49,11 @@ def main():
     k = collapse_coupling()
     print(f"   The measured bound of {CSL_BOUND:.1e} per second against the usual "
           f"{LAMBDA_CSL:.0e}")
-    print(f"   leaves kappa at most {k:,.0f} at Phi = Phi_0, so the term is bounded rather")
-    print("   than excluded, and a system with large Phi is where it would show first.")
+    print(f"   leaves kappa at most {k:,.0f} x Phi_0/Phi_Ge, and NOT {k:,.0f}: the bound was")
+    print("   measured on germanium, the term scales with integration, and nobody has")
+    print("   computed Phi for a crystal. If it is near zero this experiment bounds the")
+    print("   term not at all, so the sampler escapes the best measurement there is,")
+    print("   which is a defect in the sampler and not a result.")
     print()
 
     print("2. The channel a fully accurate telepathy would need, in Shannon's form")
@@ -53,9 +64,14 @@ def main():
     print(f"   With B = {ALPHA_BAND:.0f} Hz and R = {THOUGHT_RATE:.0f} bits a second, the "
           f"signal must stand {snr:.2f} times its noise,")
     print(f"   which is {10 * math.log10(snr):.1f} dB and not a faint signal at all.")
-    low = required_snr(MEASURED_RATE)
-    print(f"   The record's measured {MEASURED_RATE} bits a trial corresponds to {low:.2e},")
-    print(f"   so claim and record differ by a factor of {snr / low:,.0f} in signal-to-noise.")
+    per_second = MEASURED_RATE / TRIAL_SECONDS
+    low = required_snr(per_second)
+    print(f"   The record's measured {MEASURED_RATE} bits a TRIAL is "
+          f"{per_second:.3e} bits a second")
+    print(f"   over the protocol's {TRIAL_SECONDS:.0f} s session, which is a ratio of {low:.3e}.")
+    print(f"   Claim and record differ by a factor of {snr / low:,.0f} in signal-to-noise.")
+    print("   Comparing bits a trial with bits a second, as this script did until")
+    print("   25 December 2026, gave 1,500 and understated the gap about 1,800-fold.")
     print("   Limit check: as S/N goes to zero the capacity goes to zero, as it must.")
     print()
 
@@ -75,8 +91,11 @@ def main():
         print(f"   at s = {s:.0e} W and Q_c = {CUP_JOULES} J: one release every "
               f"{secs:,.0f} s, which is {secs / 3600:.1f} hours")
     print("   Limit check: as s goes to zero the interval goes to infinity, as it must.")
-    print("   The model predicts a quiet interval set by the ratio and a size distribution")
-    print("   with many small releases and few large ones, both of which are measurable.")
+    print("   The model predicts a quiet interval set by the ratio, and events that are")
+    print(f"   all exactly {CUP_JOULES} J: a fixed threshold emptied completely has one event")
+    print("   size and no distribution at all. This page claimed many small releases and")
+    print("   a few large ones until 25 December 2026, which this equation cannot give;")
+    print("   that prediction belongs to the critical branching process of toy 38.03.")
     print()
 
     print("5. A ground that shows itself only through a coarse-graining that fails")

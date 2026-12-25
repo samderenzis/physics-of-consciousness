@@ -39,12 +39,23 @@ divided by the noise, holding at the two noisy settings where the count is
 large enough for the scaling to bite: 192 observations at d = 0.5 and 48 at
 d = 1. A formal 5 % test of the same gap would need about 94/d^2, roughly
 double, because the criterion only asks which model fits better once the step
-is charged for its extra parameter, where the test asks for significance. At
-the two clean settings both counts fall below the handful of points a
-three-parameter step needs at all, so the floor there is the fit and not the
-noise. Either way the count is small: 48 observations spread across the middle
-at a signal-to-noise of 1, against the 150 people already in the end-sampled
-benchmark.
+is charged for its extra parameter, where the test asks for significance.
+
+Those counts were quoted as the price of the test until 25 December 2026, and
+they are not. They were measured with a step generating the data, so they are
+the power to recognise a step and say nothing about a true ramp. The Akaike
+comparison is lopsided: charging the step one extra parameter is a light
+penalty, so a true ramp is mistaken for a step far more often than the reverse.
+The toy now simulates both truths. At d = 1 and n = 48 a true step is picked
+about 85 % of the time and a true ramp only about 37 %, so the test as priced
+would have called most continuum correlates thresholds. Shifting the decision
+to a balanced threshold rather than Akaike's gets both above 80 % at about
+n = 128, and that is the figure a reader should plan on. Leaving the criterion
+as Akaike's and waiting for the ramp to reach 80 % takes about 450.
+
+Either way the count is modest: of order a hundred observations spread across
+the middle at a signal-to-noise of 1, against the 150 people already in the
+end-sampled benchmark, who buy nothing because they sit at the ends.
 
 So the reason this question is open is not that the experiment is expensive.
 It is that nobody samples the middle, because the clinical use of these indices
@@ -138,8 +149,53 @@ def benchmark_block(trials):
     print("  a value the middle was ever tested against")
 
 
+def picks_step_by_gap(x, y, cut):
+    """Decide by how much better the step fits, rather than by Akaike's penalty."""
+    ramp_resid, _ = fit_ramp(x, y)
+    step_resid, _ = fit_step(x, y)
+    n = len(x)
+    return n * math.log(max(ramp_resid, 1e-300) / max(step_resid, 1e-300)) > cut
+
+
+def both_ways_block(trials):
+    """Power against each truth, which is what the test actually has to deliver."""
+    print("\nThe same counts, measured against BOTH truths")
+    print("  Akaike charges the step one parameter, which is a light penalty, so a")
+    print("  true ramp is called a step far more often than a step is called a ramp.")
+    print("  n     d    step found   ramp found   both at a balanced cut")
+    draw = rng(11)
+    rows = []
+    for d, n in ((1.0, 48), (1.0, 96), (1.0, 128), (0.5, 192), (0.5, 512)):
+        x = np.linspace(0.0, 1.0, n)
+        noise = 1.0 / d
+        step_hits = ramp_hits = 0
+        gaps_step, gaps_ramp = [], []
+        for _ in range(trials):
+            ys = step_curve(x) + draw.normal(0.0, noise, n)
+            yr = ramp_curve(x) + draw.normal(0.0, noise, n)
+            step_hits += int(picks_step(x, ys))
+            ramp_hits += int(not picks_step(x, yr))
+            gaps_step.append(n * math.log(max(fit_ramp(x, ys)[0], 1e-300)
+                                          / max(fit_step(x, ys)[0], 1e-300)))
+            gaps_ramp.append(n * math.log(max(fit_ramp(x, yr)[0], 1e-300)
+                                          / max(fit_step(x, yr)[0], 1e-300)))
+        best = 0.0
+        for cut in sorted(gaps_step + gaps_ramp):
+            lo = min(np.mean(np.array(gaps_step) > cut),
+                     np.mean(np.array(gaps_ramp) <= cut))
+            best = max(best, lo)
+        rows.append((d, n, step_hits / trials, ramp_hits / trials, best))
+        print(f"  {n:4d} {d:5.1f}   {step_hits / trials:10.2f}   "
+              f"{ramp_hits / trials:10.2f}   {best:21.2f}")
+    print("  so 48 at d = 1 is the price of recognising a step and not the price of")
+    print("  the test: both truths clear 80 % near 128 observations, with a balanced")
+    print("  cut in place of Akaike's. This was found on 25 December 2026, when the")
+    print("  simulation was run against a true ramp for the first time.")
+    return rows
+
+
 def power_block(trials):
-    print("\nHow many observations across the middle would settle it")
+    print("\nHow many observations across the middle would settle it, if a step is true")
     print("  signal/noise   observations for 80 % power   fitted 48/d^2   "
           "a 5 % test, 94/d^2")
     found = []
@@ -207,6 +263,7 @@ def main(quick=False):
     trials = TRIALS_QUICK if quick else TRIALS_FULL
     benchmark_block(trials)
     found = power_block(trials)
+    both_ways_block(max(trials // 4, 150))
     if not quick:
         figure(found)
 

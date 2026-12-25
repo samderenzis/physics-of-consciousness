@@ -157,9 +157,12 @@ instruments have not detected it.
 
 The honest response is not to drop the trait but to notice that it is now a
 quantitative claim rather than an excuse. Section 37's figure says a steering
-coupling would show as at most 8.56 µW on a brain's 20 W, which is 508 times below the
-best measurement floor anyone has put on it. That is a real bound and a real gap, and
-it names what a better measurement would have to reach.
+coupling at one per cent on every channel would show as 8.56 µW on a brain's 20 W, which is
+116,822 times below the 1 W that a careful metabolic measurement hides. The 508 this page gave
+until 25 December 2026 is the ratio for a different rung of the same ladder, the 1.97 mW of a
+98 per cent shift on every channel, and pairing it with the microwatt figure understated the gap
+by 230 times. Both are real bounds and real gaps, and together they name what a better
+measurement would have to reach: a thousandfold improvement to touch even the louder rung.
 
 ### Why it would be hard to find, with the predictions that makes
 

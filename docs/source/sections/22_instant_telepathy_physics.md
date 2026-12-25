@@ -52,13 +52,15 @@ The hypothesis has two halves, instant and at any distance, and they do differen
 
 **The loop.** A link instant in frame $S$ sends a reply that arrives, in the frame of a sender moving at speed $v$ along a link of length $L$, at
 
-$$\Delta t'=-\frac{vL}{c^2}$$
+$$\Delta t'=-\gamma\frac{vL}{c^2}$$
 
-before the moment the reply was sent in that frame. Chaining an outward instant link in one frame and a return instant link in another gives a round trip of
+before the moment the reply was sent in that frame, with $L$ measured in $S$. Chaining an outward instant link in one frame and a return instant link in another gives a round trip of
 
-$$t_{\rm return}=-\frac{vL}{c^2}+\gamma\frac{d}{c}\quad(\text{toy 22.1})$$
+$$t_{\rm return}=\frac{d}{\gamma}-\frac{vL}{c^2}\quad(\text{toy 22.1})$$
 
-where $d$ is the receiver's own processing time before replying, measured on the receiver's clock, and $\gamma=1/\sqrt{1-v^2/c^2}$. The question is sent at $t=0$, so a negative $t_{\rm return}$ means the answer arrives before the question was asked. It is negative for modest speeds: Earth to Mars at the mean distance $L=2.25\times10^{11}$ m, with $v=0.1c$ and $d=1$ s, gives $-75.0+1.005\approx-74$ s, and one light year at $0.5c$ with $d=1$ s gives about $-183$ days (Tolman's "antitelephone", 1917).
+where $d$ is the receiver's own processing time before replying, measured on the receiver's clock, and $\gamma=1/\sqrt{1-v^2/c^2}$. The question is sent at $t=0$, so a negative $t_{\rm return}$ means the answer arrives before the question was asked. It is negative for modest speeds: Earth to Mars at the mean distance $L=2.25\times10^{11}$ m, with $v=0.1c$ and $d=1$ s, gives $-75.0+0.995\approx-74$ s, and one light year at $0.5c$ with $d=1$ s gives about $-183$ days (Tolman's "antitelephone", 1917).
+
+**Both formulas were wrong until 25 December 2026 and the conclusion is unchanged.** The simultaneity shift was given without its $\gamma$, and the round trip as $-vL/c^2+\gamma d/c$, which has a $\gamma$ where it should have a $1/\gamma$ and divides a time by a speed, so it was not even dimensionally sound. The correct reply term is $d/\gamma$: the receiver takes $d$ on his own clock, has moved to $x=L+v\gamma d$ by the time he answers, and the two effects combine to $\gamma d(1-v^2/c^2)$. The old form flatters the receiver by letting his thinking time grow with $\gamma$ instead of shrinking, so it understates how easily the loop closes, and the toy now derives the arrival event by event as well as from the closed form and checks the two against each other. The case that shows the difference is a short fast link: 300,000 km at $0.9c$ with a one-second reply arrives at $-0.46$ s, where the old formula gave $+1.39$ s and reported no loop at all.
 
 **A preferred frame removes the loop.** If "instant" means instant in one cosmic frame (the obvious candidate is the rest frame of the microwave background, from which the Earth moves at about $370$ km/s), loops never close, but the signal's delay seen on Earth swings through the sidereal day:
 
@@ -72,7 +74,7 @@ $$P=\frac{\mu_0\,\omega^2Q^2}{12\pi c}$$
 
 which at 10 Hz is about $10^{-9}$ of the thermal noise power $k_BT\,B$ at body temperature in a bandwidth $B$ equal to the frequency (toy 22.3).
 
-**Information budget.** With a hit rate $h$ in a $k$-choice test, the information per trial is $I=\log_2 k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}$; section 13's ganzfeld figure $h=0.32$, $k=4$ gives 0.0178 bits per trial.
+**Information budget.** With a hit rate $h$ in a $k$-choice test, the information per trial is $I=\log_2 k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}$; section 13's ganzfeld figure $h=0.32$, $k=4$ gives 0.0178 bits per trial. That form assumes the errors are spread evenly over the decoys, so it is a floor rather than a measurement, and section 13 states what the assumption costs.
 
 - $L$: separation; $v$: relative speed; $\gamma=(1-v^2/c^2)^{-1/2}$ (the Lorentz factor; section 3 uses $\gamma$ for a collapse rate); $\mathbf u$: Earth's velocity in the preferred frame; $Q$: current dipole moment.
 

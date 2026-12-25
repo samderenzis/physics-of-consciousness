@@ -106,12 +106,31 @@ BEYOND = (
 )
 
 
-def fisher_n(r1, r0, alpha=0.005, power=0.80):
-    """Subjects needed to tell a correlation of r1 from one of r0, one-sided."""
+def fisher_n(r1, r0, alpha=0.005, power=0.80, controls=0):
+    """Subjects needed to tell a correlation of r1 from one of r0, one-sided.
+
+    `controls` is the number of variables partialled out, which costs one degree
+    of freedom each: the Fisher transform of a partial correlation uses
+    n - 3 - controls in place of n - 3.
+    """
     za = float(np.sqrt(2.0) * erfcinv(2.0 * alpha))
     zb = float(np.sqrt(2.0) * erfcinv(2.0 * (1.0 - power)))
     gap = abs(np.arctanh(r1) - np.arctanh(r0))
-    return int(np.ceil(((za + zb) / gap) ** 2 + 3.0))
+    return int(np.ceil(((za + zb) / gap) ** 2 + 3.0 + controls))
+
+
+def confounded_cov(var_intensity, var_slice):
+    """Covariance of two ratings when a common intensity rides over a trade-off.
+
+    Write vividness as I + S and clarity as I - S, with I the overall intensity
+    of the state and S the slice's trade-off. Then Cov = Var(I) - Var(S), so a
+    real trade-off shows as a positive raw correlation whenever the common term
+    is the larger of the two. The sign of the raw correlation is therefore not a
+    test of the slice at all, which is the fault corrected here on 25 December
+    2026: what has to be correlated is the residuals after intensity is taken
+    out, and that needs intensity measured.
+    """
+    return var_intensity - var_slice
 
 
 def beyond_block():
@@ -135,11 +154,30 @@ def beyond_block():
     rows = []
     for r in (0.3, 0.2, 0.1):
         n_zero, n_split = fisher_n(-r, 0.0), fisher_n(-r, r)
-        rows.append((r, n_zero, n_split))
+        rows.append((r, n_zero, n_split, fisher_n(-r, r, controls=1)))
         print(f"    at |r| = {r}: {n_zero:,} subjects against a null of no relation,"
               f" and only {n_split:,} to tell a trade-off from a rise")
     print("    Published phenomenology datasets are already larger than that, so this")
     print("    is a question for existing data rather than a new study.")
+    print()
+    print("(e) but the RAW correlation does not test the slice, and this toy said it")
+    print("    did until 25 December 2026. Write vividness as I + S and clarity as")
+    print("    I - S, with I the state's overall intensity and S the trade-off:")
+    for vi, vs in ((4.0, 1.0), (1.0, 1.0), (1.0, 4.0)):
+        cov = confounded_cov(vi, vs)
+        verdict = "positive, so a real trade-off reads as a rise" if cov > 0 else (
+            "zero, so the trade-off is invisible" if cov == 0 else
+            "negative, the only case the sign test gets right")
+        print(f"      Var(I) = {vi:.0f}, Var(S) = {vs:.0f}: Cov = {cov:+.0f}, {verdict}")
+    print("    So the sign flips with the ratio of two variances and not with the")
+    print("    truth of the picture. The repair is cheap and is an analysis change,")
+    print("    not a bigger study: measure overall intensity, partial it out, and")
+    print("    correlate the residuals. One control costs one degree of freedom, so")
+    for r, _, n_split, n_part in rows:
+        print(f"      at |r| = {r}: {n_split:,} subjects becomes {n_part:,}")
+    print("    which is why this stays the cheapest test in the section. What it is")
+    print("    no longer is a test anyone can run on two columns of an existing")
+    print("    dataset: a third column, overall intensity, has to be in it.")
     return distinct, reachable, rows
 
 

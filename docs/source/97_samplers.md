@@ -21,10 +21,20 @@ $\Phi$ is integrated information, $\Phi_0$ a reference value, $\kappa$ the coupl
 them. **Reading.** A system that is more integrated collapses its own superpositions faster.
 **Limit check.** At $\Phi = 0$ it becomes the ordinary collapse rate, as any honest extension
 must. **Where it breaks.** The germanium measurement bounds the rate at $5.2\times10^{-13}$ per
-second against the usual $10^{-16}$, which leaves $\kappa$ at most 5,199 at $\Phi = \Phi_0$. So
-the term is bounded rather than excluded, and the place to look is a system with large $\Phi$,
-which is a brain and nothing else anyone has built. This joins sections 1, 2 and 3 through a
-symbol each of them uses separately.
+second against the usual $10^{-16}$. What that buys is weaker than this page claimed until
+25 December 2026, and the correction is the interesting part. The bound a germanium experiment
+places is $\kappa \le 5{,}199\,\Phi_0/\Phi_{\rm Ge}$, not 5,199: the earlier figure assumed
+germanium sits at $\Phi = \Phi_0$, which is exactly what a crystal does not do. The whole point
+of the equation is that the extra term scales with integration, so a measurement on an
+unintegrated lump constrains it in proportion to the integration the lump has, and nobody has
+computed $\Phi$ for bulk germanium. If it is near zero the experiment bounds $\kappa$ not at all,
+which means the sampler is *unconstrained by the best measurement anyone has*, and that is a
+defect in the sampler rather than a result. The place to look is still a system with large
+$\Phi$, which is a brain and nothing else anyone has built, and section 2's own arithmetic says
+$\Phi$ for a brain cannot be computed either. So this equation currently has no measurable
+consequence in either direction, and it is kept here as a worked example of how an
+integration-dependent term escapes every experiment that is cheap to do. This joins sections 1,
+2 and 3 through a symbol each of them uses separately.
 
 ### 2. The channel a fully accurate telepathy would need
 
@@ -33,12 +43,22 @@ $$C = B\log_2\!\left(1 + \frac{S}{N}\right) \ge R$$
 $B$ is the bandwidth, $S/N$ the signal against the noise it arrives in, $R$ the rate a thought
 carries. **Reading.** Shannon's capacity has to cover the rate, whatever the carrier is.
 **Limit check.** As $S/N$ falls to zero the capacity falls to zero, as it must. **The number.**
-With the alpha rhythm's 4 Hz and this study's 10 bits a second for a thought, the signal must
+With a 4 Hz band, the width of the alpha rhythm rather than its frequency, and this study's 10 bits a second for a thought, the signal must
 stand 4.66 times its noise, which is 6.7 dB and not faint at all. The record's measured 0.0178
-bits a trial corresponds to $3.1\times10^{-3}$, so the claim and the record differ by a factor
-of about 1,500 in signal-to-noise rather than by a little. That is the sharpest form this
+bits a trial has to be put on the same clock before it can be compared, and the standard
+protocol runs one trial per half-hour session, so it is $9.89\times10^{-6}$ bits a second and
+needs a signal-to-noise ratio of $1.71\times10^{-6}$. The claim and the record therefore differ
+by a factor of about $2.7\times10^{6}$ in signal-to-noise. Until 25 December 2026 this page
+compared bits a trial with bits a second and reported a factor of 1,500, which understated the
+gap by about 1,800 times; the corrected figure is the larger one. That is the sharpest form this
 study has found of the gap between what is claimed and what is measured, and it joins sections
-13 and 22 through a quantity neither states.
+13 and 22 through a quantity neither states. **What the 4 Hz is, and is not.** It is the width
+of the alpha band, which is the bandwidth a carrier modulated inside that band would have, and
+not a bandwidth anyone has shown such a channel to possess. The gap is insensitive to the
+choice, because capacity grows only as the logarithm of the signal: at 100 Hz the required
+ratio falls from 4.66 to 0.072 and the gap is still $1.0\times10^{6}$. So the conclusion holds
+for any band a brain rhythm could plausibly supply, and the number quoted is conditional on the
+band, which this page did not say until 25 December 2026.
 
 ### 3. The two-component account, as an equation
 
@@ -59,11 +79,18 @@ $$\frac{dQ}{dt} = s, \qquad \text{release when } Q \ge Q_c, \qquad \text{then } 
 $s$ is the rate at which a store fills and $Q_c$ what it holds before letting go. **Reading.**
 A faint influence that cannot move anything directly can still load a store that later releases
 on its own. **Limit check.** As $s$ falls to zero the quiet interval goes to infinity, as it
-must. **The numbers.** Against the 0.05 J in a thrown cup, a steering rate of
-$5\times10^{-7}$ W gives one release every 27.8 hours, $5\times10^{-8}$ W every 278 hours and
-$5\times10^{-9}$ W every 2,778 hours. **What it predicts.** A quiet interval set by the ratio,
-and a size distribution with many small releases and few large ones. Both are measurable from
-timestamps alone, and section 38 records that no published case carries them.
+must. **The numbers.** Against the 1.031 J that section 38 prices for a thrown cup, a steering
+rate of $5\times10^{-7}$ W gives one release every 573 hours, $5\times10^{-8}$ W every 5,728
+hours and $5\times10^{-9}$ W every 57,278 hours, which is six and a half years. Until
+25 December 2026 this page used 0.05 J, which is section 38's figure divided by about twenty and
+belongs to no object in the study, so every interval here was that much too short. **What it
+predicts, and what it does not.** A quiet interval set by the ratio, and events that are all
+exactly $Q_c$: a fixed threshold emptied completely gives one event size and no distribution at
+all. This page claimed a heavy tail, and the equation cannot produce one. Getting many small
+releases and a few large ones takes a different model, and section 38's toy 03 uses the right
+one, a critical branching process, which is where that prediction belongs. What survives here is
+the waiting time, which is measurable from timestamps alone, and section 38 records that no
+published case carries them.
 
 ### 5. A ground that shows itself only where coarse-graining fails
 

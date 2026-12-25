@@ -124,11 +124,20 @@ def frame_block(size=64, sigma=2.5):
         ratio = (sv.max() / max(sv.min(), 1e-300)) ** 2
         red = len(atoms) / size
         rows.append((red, ratio))
-        print(f"{f'{a} by {b}':>18s} {red:16.0f} {ratio:14.3g}")
+        shown = "singular (> 1e10)" if ratio > 1e10 else f"{ratio:.3g}"
+        print(f"{f'{a} by {b}':>18s} {red:16.0f} {shown:>14s}")
     crit = rows[0][1]
-    print(f"  at one atom per point the system is singular, conditioning {crit:.2g}, which means")
+    print("  at one atom per point the system is singular, which means")
     print("  that no stable reconstruction exists: a well-localized atom cannot tile space and")
     print("  frequency at the critical rate, and the computation shows it without being told")
+    print("  The singular row deliberately prints no value, and this is a correction of")
+    print("  25 December 2026. A singular matrix has no finite conditioning, so any number")
+    print("  printed there reports the smallest singular value the machine's arithmetic")
+    print("  happened to produce: the run that built version 1.0.0 printed 2.4e+34 and the")
+    print("  next rebuild printed 4.7e+33 from identical input, a factor of 5 apart. The")
+    print("  study quoted the first of those to two significant figures. Printing a")
+    print("  threshold instead keeps this toy's output the same on every machine, which")
+    print("  the build's own drift check needs and did not have.")
     print(f"  two atoms per point brings it to {rows[1][1]:.2f} and four to {rows[2][1]:.3f}")
     print("  so a Gabor code has to carry several times more channels than the bare count")
     assert crit > 1e10, "the critical lattice should come out singular"

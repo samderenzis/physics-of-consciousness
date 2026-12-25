@@ -15,14 +15,16 @@ One origin against three, counted
   lineages that must lose it   break-even loss/gain   how much easier a loss must be
                            5                 0.400                        2.5 x
                           10                 0.200                        5.0 x
-                          28                 0.071                       14.0 x
-                          34                 0.059                       17.0 x
+                          25                 0.080                       12.5 x
+                          31                 0.065                       15.5 x
 
-  at the usual 28 bilaterian phyla, losing it has to be 14 times
+  the usual 28 bilaterian phyla less the 3 claimed leaves 25, so losing it has to be 12.5 times
   easier than gaining it before one origin is the cheaper story, and
   no measurement of that ratio exists, which is why this is argued
-  the count itself is not firm either: 20 to 34 across treatments, which moves the
-  break-even from 0.100 to 0.059
+  the count itself is not firm either: 20 to 34 phyla across treatments, which moves the
+  break-even from 0.118 to 0.065
+  and it could go either way from there: one early loss can cover several
+  phyla, and a claimed phylum has members nobody claims, such as clams
 
 Why the comparative test cannot be run yet
   section 31's measures, and whether the two lineages have the organ

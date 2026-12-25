@@ -16,7 +16,7 @@ How long those copies last in a closed room
     to a millionth                       135 ns
 
 The three clocks of a record in a room, all within a factor of ten:
-  fine microstate scrambles (toy 32.2)     6.5 ns
+  fine microstate scrambles (toy 32.2)     8.6 ns
   light field falls to 1/e                 9.8 ns
   light field falls to a millionth         135 ns
   light of any Earth scene has left Earth  43 ms (section 18)

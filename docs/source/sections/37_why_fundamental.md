@@ -250,7 +250,7 @@ $\chi \sim |t|^{-\gamma}$, with $\gamma$ between 1 and 1.75.
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
 | F1 to F6, in the forms this section endorses | Nothing in the four surviving forms, which is their attraction and their weakness | None, and so nothing bought either |
-| F2 energy conservation, kept exactly: the whole point is that the coupling is cheap enough to hide inside the brain's own error, not that energy appears | Bent only in the two excluded rungs above 1 W | Those rungs are ruled out by metabolic measurement, which is why they are listed as excluded |
+| F3 energy conservation and the Landauer bound, kept exactly: the whole point is that the coupling is cheap enough to hide inside the brain's own error, not that energy appears | Bent only in the two excluded rungs above 1 W | Those rungs are ruled out by metabolic measurement, which is why they are listed as excluded |
 | F1 no-signalling, kept by the pilot-wave form, which cannot signal by construction | Bent by any form that carries a message rather than a bias | Sections 11 and 22 price that bend; it is the same bend and the same cost |
 | F5 Born-rule statistics, kept everywhere the coupling acts as a bias at a tipping point rather than as a push | Bent by any form acting through the quantum-outcome channel of the interface table | A measurable departure from Born statistics, which is that channel's own falsifier |
 

@@ -52,13 +52,15 @@ The hypothesis has two halves, instant and at any distance, and they do differen
 
 **The loop.** A link instant in frame $S$ sends a reply that arrives, in the frame of a sender moving at speed $v$ along a link of length $L$, at
 
-$$\Delta t'=-\frac{vL}{c^2}$$
+$$\Delta t'=-\gamma\frac{vL}{c^2}$$
 
-before the moment the reply was sent in that frame. Chaining an outward instant link in one frame and a return instant link in another gives a round trip of
+before the moment the reply was sent in that frame, with $L$ measured in $S$. Chaining an outward instant link in one frame and a return instant link in another gives a round trip of
 
-$$t_{\rm return}=-\frac{vL}{c^2}+\gamma\frac{d}{c}\quad(\text{toy 22.1})$$
+$$t_{\rm return}=\frac{d}{\gamma}-\frac{vL}{c^2}\quad(\text{toy 22.1})$$
 
-where $d$ is the receiver's own processing time before replying, measured on the receiver's clock, and $\gamma=1/\sqrt{1-v^2/c^2}$. The question is sent at $t=0$, so a negative $t_{\rm return}$ means the answer arrives before the question was asked. It is negative for modest speeds: Earth to Mars at the mean distance $L=2.25\times10^{11}$ m, with $v=0.1c$ and $d=1$ s, gives $-75.0+1.005\approx-74$ s, and one light year at $0.5c$ with $d=1$ s gives about $-183$ days (Tolman's "antitelephone", 1917).
+where $d$ is the receiver's own processing time before replying, measured on the receiver's clock, and $\gamma=1/\sqrt{1-v^2/c^2}$. The question is sent at $t=0$, so a negative $t_{\rm return}$ means the answer arrives before the question was asked. It is negative for modest speeds: Earth to Mars at the mean distance $L=2.25\times10^{11}$ m, with $v=0.1c$ and $d=1$ s, gives $-75.0+0.995\approx-74$ s, and one light year at $0.5c$ with $d=1$ s gives about $-183$ days (Tolman's "antitelephone", 1917).
+
+**Both formulas were wrong until 25 December 2026 and the conclusion is unchanged.** The simultaneity shift was given without its $\gamma$, and the round trip as $-vL/c^2+\gamma d/c$, which has a $\gamma$ where it should have a $1/\gamma$ and divides a time by a speed, so it was not even dimensionally sound. The correct reply term is $d/\gamma$: the receiver takes $d$ on his own clock, has moved to $x=L+v\gamma d$ by the time he answers, and the two effects combine to $\gamma d(1-v^2/c^2)$. The old form flatters the receiver by letting his thinking time grow with $\gamma$ instead of shrinking, so it understates how easily the loop closes, and the toy now derives the arrival event by event as well as from the closed form and checks the two against each other. The case that shows the difference is a short fast link: 300,000 km at $0.9c$ with a one-second reply arrives at $-0.46$ s, where the old formula gave $+1.39$ s and reported no loop at all.
 
 **A preferred frame removes the loop.** If "instant" means instant in one cosmic frame (the obvious candidate is the rest frame of the microwave background, from which the Earth moves at about $370$ km/s), loops never close, but the signal's delay seen on Earth swings through the sidereal day:
 
@@ -72,7 +74,7 @@ $$P=\frac{\mu_0\,\omega^2Q^2}{12\pi c}$$
 
 which at 10 Hz is about $10^{-9}$ of the thermal noise power $k_BT\,B$ at body temperature in a bandwidth $B$ equal to the frequency (toy 22.3).
 
-**Information budget.** With a hit rate $h$ in a $k$-choice test, the information per trial is $I=\log_2 k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}$; section 13's ganzfeld figure $h=0.32$, $k=4$ gives 0.0178 bits per trial.
+**Information budget.** With a hit rate $h$ in a $k$-choice test, the information per trial is $I=\log_2 k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}$; section 13's ganzfeld figure $h=0.32$, $k=4$ gives 0.0178 bits per trial. That form assumes the errors are spread evenly over the decoys, so it is a floor rather than a measurement, and section 13 states what the assumption costs.
 
 - $L$: separation; $v$: relative speed; $\gamma=(1-v^2/c^2)^{-1/2}$ (the Lorentz factor; section 3 uses $\gamma$ for a collapse rate); $\mathbf u$: Earth's velocity in the preferred frame; $Q$: current dipole moment.
 
@@ -499,11 +501,16 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 Status: [Established] (labels as in the README's label table).
 
 Alice, at rest, sends a message that arrives instantly in her frame to Bob,
-a distance L away, who moves away from her at speed v. Bob answers
-instantly in his own frame. Bob's "instant" is the line t = v (x - L) / c^2
-in Alice's frame, so the answer reaches Alice at t = -v L / c^2 + gamma d,
-where d is Bob's processing time. When v L / c^2 exceeds gamma d, Alice gets
-the answer before she sent the question (Tolman's paradox, the "tachyonic
+a distance L away in her frame, who moves away from her at speed v. Bob takes
+a time d on his own clock and answers instantly in his own frame. In Alice's
+frame he answers at t = gamma d, by which time he is at x = L + v gamma d, and
+his "instant" is the line t = gamma d + v (x - L - v gamma d) / c^2. At Alice,
+x = 0, that is
+
+    t = gamma d (1 - v^2 / c^2) - v L / c^2 = d / gamma - v L / c^2.
+
+When v L / c^2 exceeds d / gamma, Alice gets the answer before she sent the
+question (Tolman's paradox, the "tachyonic
 antitelephone"). The toy prints the arrival time for a range of distances
 and speeds. Any telepathy that is instant in each sender's own frame inherits
 this loop; section 22 lists the ways out.
@@ -521,7 +528,15 @@ DAY = 86400.0
 def return_time(L, v, d=0.0):
     """Arrival time at Alice (s, Alice's frame) of Bob's instant reply; question sent at t = 0."""
     g = 1 / np.sqrt(1 - (v / C) ** 2)
-    return -v * L / C**2 + g * d
+    return d / g - v * L / C**2
+
+
+def return_time_stepwise(L, v, d=0.0):
+    """The same arrival, followed event by event instead of from the closed form."""
+    g = 1 / np.sqrt(1 - (v / C) ** 2)
+    t_reply = g * d                      # Bob's clock reads d
+    x_reply = L + v * t_reply            # and he has kept moving meanwhile
+    return t_reply - v * x_reply / C**2  # along his line of simultaneity to x = 0
 
 
 BETA_CMB = 3.6982e5 / C       # solar system through the microwave background
@@ -603,8 +618,13 @@ def main(quick=False):
     for name, L in cases:
         for beta in (0.001, 0.1, 0.5):
             t = return_time(L, beta * C, d=1.0)
+            check = return_time_stepwise(L, beta * C, d=1.0)
+            assert abs(t - check) <= 1e-9 * max(1.0, abs(t)), "the two routes must agree"
             unit, s = ("days", t / DAY) if abs(t) > DAY else ("s", t)
             print(f"{name:20s} {beta:6.3f} {s:+26.3g} {unit:>5s}")
+    near = return_time(3.0e8, 0.9 * C, d=1.0)
+    print(f"close and fast: 300,000 km at 0.9 c with a one-second reply arrives at {near:+.2f} s, so the")
+    print("loop closes there even though Bob waited a whole second before answering")
     fig, ax = plt.subplots(figsize=(6.5, 4))
     vs = np.linspace(0, 0.9, 200) * C
     for name, L in cases:
@@ -641,10 +661,10 @@ microwave-background frame reverses, so any speed those experiments still allow 
 in time in the one frame cosmology singles out (toy 22.2 for the bounds)
 distance                  v     answer arrives (Alice frame)
 Earth-Moon            0.001                     +0.999     s
-Earth-Moon            0.100                     +0.877     s
-Earth-Moon            0.500                     +0.514     s
+Earth-Moon            0.100                     +0.867     s
+Earth-Moon            0.500                     +0.225     s
 Earth-Mars (mean)     0.001                     +0.249     s
-Earth-Mars (mean)     0.100                        -74     s
+Earth-Mars (mean)     0.100                      -74.1     s
 Earth-Mars (mean)     0.500                       -374     s
 1 light-year          0.001                  -3.16e+04     s
 1 light-year          0.100                      -36.5  days
@@ -652,6 +672,8 @@ Earth-Mars (mean)     0.500                       -374     s
 Alpha Centauri        0.001                      -1.55  days
 Alpha Centauri        0.100                       -155  days
 Alpha Centauri        0.500                       -774  days
+close and fast: 300,000 km at 0.9 c with a one-second reply arrives at -0.46 s, so the
+loop closes there even though Bob waited a whole second before answering
 
 the same frame at 369.82 km/s, and the swing against two clocks
     the window itself                         52.43 us
@@ -666,7 +688,7 @@ the same frame at 369.82 km/s, and the swing against two clocks
 
 ![an instant signal plus relativity gives a message into one's own past](../figures/22_instant_telepathy_physics/01_instant_signal_loop.png)
 
-*Limits:* Special relativity only, idealised instant links; no mechanism is modelled. The order-reversal block takes the frame's velocity to lie along the baseline, which is the best case for the effect, and treats the link time as the whole crossing time, so the threshold speeds are the loosest a frame of that speed can give.
+*Limits:* Special relativity only, idealised instant links; no mechanism is modelled. The arrival is derived twice, in closed form and event by event, and the two are checked against each other, which is what caught the earlier form. The order-reversal block takes the frame's velocity to lie along the baseline, which is the best case for the effect, and treats the link time as the whole crossing time, so the threshold speeds are the loosest a frame of that speed can give.
 
 </details>
 

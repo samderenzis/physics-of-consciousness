@@ -85,7 +85,7 @@ Two of those differences have no method behind them yet, and the table says so i
 
 The filter and the slice disagree about the simplest thing anyone could measure. If loosening opens a valve, every dimension of an altered experience should rise together as the dose rises: more vividness **and** more clarity **and** more sense of reality. If loosening turns a slice, some should fall as others rise, because the cut is the same width whichever way it is turned.
 
-So the sign of the correlation between two phenomenology dimensions, across a dose range, decides between them. The sizing is unusually cheap, because the two pictures predict opposite signs rather than different magnitudes:
+So the relation between two phenomenology dimensions, across a dose range, decides between them, and the sizing is unusually cheap, because the two pictures predict opposite signs rather than different magnitudes:
 
 | The size of the relation | Against a null of no relation | To tell a trade-off from a rise |
 |---|---|---|
@@ -93,9 +93,13 @@ So the sign of the correlation between two phenomenology dimensions, across a do
 | \|r\| = 0.2 | 288 subjects | 75 subjects |
 | \|r\| = 0.1 | 1,164 subjects | 294 subjects |
 
-Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power. Published psychedelic and near-death phenomenology datasets are already far larger than that, and most of them record several dimensions on the same people. So the oldest idea in this area has a decisive test against its nearest rival that could be settled from data already collected, by correlating two columns.
+Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power.
 
-That is the same shape as the result in [section 34](34-older-ideas-refined.md#34-older-ideas-of-mind-refined-into-something-testable): the filter idea has been argued over for a century and nobody has run the arithmetic on what would separate it from the alternatives. Here the separation costs a correlation.
+**It has to be the right correlation, and until 25 December 2026 this section named the wrong one.** The claim here was that the sign of the raw correlation between two dimensions decides it. It does not. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\operatorname{Var}(I) - \operatorname{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 04).
+
+The repair is an analysis change rather than a bigger study: measure overall intensity as its own item, partial it out, and correlate what is left. One control costs one degree of freedom, so 34 subjects becomes 35, 75 becomes 76 and 294 becomes 295. What it costs instead is the claim made next. This is no longer a test anyone can run on two columns of a dataset already collected, because a third column has to be in it, and a study that recorded vividness and clarity without recording overall intensity cannot answer the question however many people it has. So the cheapest test in this section stays cheap and stops being free.
+
+That is the same shape as the result in [section 34](34-older-ideas-refined.md#34-older-ideas-of-mind-refined-into-something-testable): the filter idea has been argued over for a century and nobody has run the arithmetic on what would separate it from the alternatives. Here the separation costs a partial correlation and one extra question on the rating form.
 
 #### What this does not settle
 
@@ -111,7 +115,7 @@ None of the six is excluded by anything in this section, and that is the honest 
 
 ### Predictions and falsifiers
 
-- **[S]** **The collective route.** A per-observer effect of one per cent of a standard deviation, summed over 116,790 observers at one-sided $\alpha=0.005$ with 80 % power, is detectable; the same effect in any single observer is not. Falsified if a sample of that size, drawn and analysed as the two-site protocols of sections 13 and 22 specify, finds nothing at any effect size above 0.002 standard deviations (**Derived here**, toy 05).
+- **[S]** **The collective route.** A per-observer effect of one per cent of a standard deviation, summed over 116,790 observers at one-sided $\alpha=0.005$ with 80 % power, is detectable; the same effect in any single observer is not. Falsified if a sample of that size, drawn and analysed as the two-site protocols of sections 13 and 22 specify, finds nothing at an effect size of 0.01 standard deviations, which is what that sample is powered for; a null there leaves an upper bound of about 0.0075, and ruling out 0.002 needs 2,919,742 observers, which the toy's own table gives. Until 25 December 2026 this falsifier named 0.002 against the 116,790, contradicting that table by a factor of 25 in sample size (**Derived here**, toy 05).
 - **[S]** **The loop route.** Return a person to their starting psychological state by two different paths and look for a residue that depends on which path was taken, as a Berry phase does. Falsified if 47 sittings show no residue at half a within-person standard deviation, which bounds the residue below that; a residue smaller than a twentieth needs 4,672 sittings and is out of reach (**Derived here**, toy 05).
 - **[S]** **The bandwidth version of the filter.** If the narrowing is what a loosening loosens, a state reported as richer should raise the reportable rate. A tenth more takes 74 trials to detect. Falsified by a null at that size in any altered state, and so far nobody has run it (**Derived here**, toy 04).
 - **[P]** **The dilution version owes two numbers.** State a true scale and a volume and this picture predicts a deviation from the inverse-square law at a stated distance, which 38.6 µm already bounds. Falsified in its $n=2$, 1 TeV form by the torsion balance. Unfalsifiable from $n=3$ up, and that is reported as a defect rather than a defence (**Derived here**, toy 01).
@@ -773,12 +777,31 @@ BEYOND = (
 )
 
 
-def fisher_n(r1, r0, alpha=0.005, power=0.80):
-    """Subjects needed to tell a correlation of r1 from one of r0, one-sided."""
+def fisher_n(r1, r0, alpha=0.005, power=0.80, controls=0):
+    """Subjects needed to tell a correlation of r1 from one of r0, one-sided.
+
+    `controls` is the number of variables partialled out, which costs one degree
+    of freedom each: the Fisher transform of a partial correlation uses
+    n - 3 - controls in place of n - 3.
+    """
     za = float(np.sqrt(2.0) * erfcinv(2.0 * alpha))
     zb = float(np.sqrt(2.0) * erfcinv(2.0 * (1.0 - power)))
     gap = abs(np.arctanh(r1) - np.arctanh(r0))
-    return int(np.ceil(((za + zb) / gap) ** 2 + 3.0))
+    return int(np.ceil(((za + zb) / gap) ** 2 + 3.0 + controls))
+
+
+def confounded_cov(var_intensity, var_slice):
+    """Covariance of two ratings when a common intensity rides over a trade-off.
+
+    Write vividness as I + S and clarity as I - S, with I the overall intensity
+    of the state and S the slice's trade-off. Then Cov = Var(I) - Var(S), so a
+    real trade-off shows as a positive raw correlation whenever the common term
+    is the larger of the two. The sign of the raw correlation is therefore not a
+    test of the slice at all, which is the fault corrected here on 25 December
+    2026: what has to be correlated is the residuals after intensity is taken
+    out, and that needs intensity measured.
+    """
+    return var_intensity - var_slice
 
 
 def beyond_block():
@@ -802,11 +825,30 @@ def beyond_block():
     rows = []
     for r in (0.3, 0.2, 0.1):
         n_zero, n_split = fisher_n(-r, 0.0), fisher_n(-r, r)
-        rows.append((r, n_zero, n_split))
+        rows.append((r, n_zero, n_split, fisher_n(-r, r, controls=1)))
         print(f"    at |r| = {r}: {n_zero:,} subjects against a null of no relation,"
               f" and only {n_split:,} to tell a trade-off from a rise")
     print("    Published phenomenology datasets are already larger than that, so this")
     print("    is a question for existing data rather than a new study.")
+    print()
+    print("(e) but the RAW correlation does not test the slice, and this toy said it")
+    print("    did until 25 December 2026. Write vividness as I + S and clarity as")
+    print("    I - S, with I the state's overall intensity and S the trade-off:")
+    for vi, vs in ((4.0, 1.0), (1.0, 1.0), (1.0, 4.0)):
+        cov = confounded_cov(vi, vs)
+        verdict = "positive, so a real trade-off reads as a rise" if cov > 0 else (
+            "zero, so the trade-off is invisible" if cov == 0 else
+            "negative, the only case the sign test gets right")
+        print(f"      Var(I) = {vi:.0f}, Var(S) = {vs:.0f}: Cov = {cov:+.0f}, {verdict}")
+    print("    So the sign flips with the ratio of two variances and not with the")
+    print("    truth of the picture. The repair is cheap and is an analysis change,")
+    print("    not a bigger study: measure overall intensity, partial it out, and")
+    print("    correlate the residuals. One control costs one degree of freedom, so")
+    for r, _, n_split, n_part in rows:
+        print(f"      at |r| = {r}: {n_split:,} subjects becomes {n_part:,}")
+    print("    which is why this stays the cheapest test in the section. What it is")
+    print("    no longer is a test anyone can run on two columns of an existing")
+    print("    dataset: a third column, overall intensity, has to be in it.")
     return distinct, reachable, rows
 
 
@@ -902,13 +944,30 @@ a factor of 200,000 more, which is where the two versions part.
     Published phenomenology datasets are already larger than that, so this
     is a question for existing data rather than a new study.
 
+(e) but the RAW correlation does not test the slice, and this toy said it
+    did until 25 December 2026. Write vividness as I + S and clarity as
+    I - S, with I the state's overall intensity and S the trade-off:
+      Var(I) = 4, Var(S) = 1: Cov = +3, positive, so a real trade-off reads as a rise
+      Var(I) = 1, Var(S) = 1: Cov = +0, zero, so the trade-off is invisible
+      Var(I) = 1, Var(S) = 4: Cov = -3, negative, the only case the sign test gets right
+    So the sign flips with the ratio of two variances and not with the
+    truth of the picture. The repair is cheap and is an analysis change,
+    not a bigger study: measure overall intensity, partial it out, and
+    correlate the residuals. One control costs one degree of freedom, so
+      at |r| = 0.3: 34 subjects becomes 35
+      at |r| = 0.2: 75 subjects becomes 76
+      at |r| = 0.1: 294 subjects becomes 295
+    which is why this stays the cheapest test in the section. What it is
+    no longer is a test anyone can run on two columns of an existing
+    dataset: a third column, overall intensity, has to be in it.
+
 [figure] all 6 pictures beside the filter predict something it does not, 4 of them measurably,
          and 34 subjects would tell a trade-off from a rise
 ```
 
 ![what "less detailed here" would have to mean, and what it predicts](../figures/36_subtle_or_sampled/04_reduced_detail.png)
 
-*Limits:* The narrowing figures are measured; the loosening percentages are chosen to span the range, and no altered state has been measured for reportable rate.
+*Limits:* The narrowing figures are measured; the loosening percentages are chosen to span the range, and no altered state has been measured for reportable rate. The two-variance demonstration of the raw-correlation confound uses illustrative variances, not measured ones: it shows that the sign can flip, not how often it does in real phenomenology data. The partial-correlation sizing assumes overall intensity is measured without error, and a noisy intensity item leaves part of the shared term in the residuals, which pulls the sign back toward the raw case by an amount nothing here prices.
 
 </details>
 

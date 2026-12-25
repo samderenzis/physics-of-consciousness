@@ -1,0 +1,44 @@
+This repository is licensed in two parts, because it holds two kinds of work.
+
+CODE, which is everything under toys/, tools/ and tests/, plus run_toys.py:
+MIT, in full below.
+
+WRITING AND FIGURES, which is everything under docs/ and study/, plus README.md,
+AGENTS.md and the figures under figures/:
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+The full text is at https://creativecommons.org/licenses/by/4.0/legalcode and a
+plain-language summary at https://creativecommons.org/licenses/by/4.0/.
+In short: use it, change it and redistribute it, for any purpose including a
+commercial one, provided you credit the author, link the licence and say what you
+changed.
+
+Two things no licence here can give, and they matter more than the licence does.
+The sources this study cites are the copyright of their own publishers; nothing
+here relicenses them, and the quotations and figures taken from them stay theirs.
+And a licence says what may be copied, not what is true: this is an unreviewed
+working draft, every claim carries a status label saying how far it is supported,
+and the Corrections page lists what has already been retracted.
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Sam DeRenzis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -45,7 +45,7 @@ def main(quick=False):
         c, ev = n_minds(graph(K, m, b, gen))
         counts.append(c)
         print(f"between-community strength b = {b:.1e}: {c} separate mind(s); smallest eigenvalues "
-              + ", ".join(f"{v:.3f}" for v in ev[:5]))
+              + ", ".join(f"{abs(v) if abs(v) < 5e-4 else v:.3f}" for v in ev[:5]))
     fig, ax = plt.subplots(figsize=(6.5, 4))
     ax.semilogx(bs, counts, "o-")
     ax.invert_xaxis()

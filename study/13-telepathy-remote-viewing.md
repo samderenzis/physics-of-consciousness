@@ -20,13 +20,15 @@ $$C=B\log_2\!\Big(1+\frac{S}{N}\Big)\quad\text{bits a second}$$
 
 - $B$: bandwidth (Hz); $S$: received signal power; $N$: noise power in that band.
 
-For a physical field from a localised source, $S$ falls with distance $r$ (as $1/r^2$ or faster for the field strength, so $1/r^4$ or faster for power), and $C$ collapses. For the hypothesised channel, $S/N$ is the same at any $r$.
+For a physical field from a localised source, $S$ falls with distance $r$, and $C$ collapses. How fast depends on the zone: a radiated field falls as $1/r$ in amplitude and so $1/r^2$ in power, which is the slowest any carrier manages, while a quasistatic dipole near its source falls as $1/r^3$ in amplitude and $1/r^6$ in power. Until 25 December 2026 this sentence said $1/r^2$ or faster in amplitude for every localised field, which is wrong for the radiated case and disagreed with section 22's own $1/r$ result; the correction loosens the bound in the hypothesis's favour and changes nothing below, since the brain's field at these distances is the near-zone case and falls faster still. For the hypothesised channel, $S/N$ is the same at any $r$.
 
 **Information per forced-choice trial** with hit rate $h$ among $k$ options:
 
 $$I(h)=\log_2k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}\quad\text{bits}$$
 
 For the ganzfeld figure of $h=0.32$ with $k=4$, $I=0.0178$ bits per trial: about one bit per 56 trials (toy 13.5).
+
+**What that figure assumes, which this study did not state until 25 December 2026.** The formula treats the errors as spread evenly over the three decoys, which a hit rate alone does not establish, and the assumption is not a small one: the same 32 % hit rate with every error landing on one particular decoy carries 1.10 bits a trial rather than 0.0178, sixty times more, because a systematic confusion is itself information. So 0.0178 is the information a *symmetric* channel at that hit rate carries, and it is a floor on what the published protocols could have been measuring rather than a measurement of the channel. Nothing in this study turns the other way on it: every argument that uses the figure uses it to show how little the published effect carries, and a floor is the conservative end for that purpose. What would settle it is the confusion matrix, which the published reports do not give.
 
 ### What the hypothesis violates, property by property
 
@@ -1730,6 +1732,6 @@ which conclusions survive an unknown physics, as the author asked
 
 ![taking "tuning into a frequency" literally, and designing the decisive test](../figures/13_telepathy_remote_viewing/05_tuning_and_decisive_test.png)
 
-*Limits:* Literal resonance model with assumed width and efficiency; the decisive test is a design, not a result.
+*Limits:* Literal resonance model with assumed width and efficiency; the decisive test is a design, not a result. The information per trial assumes errors spread evenly over the decoys, so it is a floor: the same hit rate with the errors concentrated on one decoy carries sixty times more.
 
 </details>

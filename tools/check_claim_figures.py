@@ -80,14 +80,26 @@ def significant_digits(written):
 
 def agrees(written, value, found):
     """Does some figure in the output agree with this one, at its own precision?"""
+    import math
+
     digits = significant_digits(written)
     for other in found:
         if other == 0.0:
             if value == 0.0:
                 return True
             continue
-        scale = 10.0 ** (digits - 1 - int(abs(other) and __import__("math").floor(
-            __import__("math").log10(abs(other)))))
+        if value == 0.0:
+            continue
+        # Two figures orders of magnitude apart cannot agree at any precision, and
+        # scaling them to a common exponent overflows when the gap is wide enough:
+        # a claim of 2.4e34 against an output holding 1e-300 sent this to infinity
+        # and crashed the gate on 25 December 2026. Rejecting the pair up front
+        # keeps the comparison below exactly as it was for every pair that could
+        # ever have agreed.
+        gap = abs(math.log10(abs(other)) - math.log10(abs(value)))
+        if gap > digits + 1:
+            continue
+        scale = 10.0 ** (digits - 1 - math.floor(math.log10(abs(other))))
         if round(other * scale) == round(value * scale):
             return True
     return False

@@ -45,7 +45,7 @@ The mean free path of a gas molecule, from kinetic theory, which sets how fast a
 
 $$\ell = \frac{k_BT}{\sqrt{2}\,\pi d^2 P}.$$
 
-The angular amplification of one collision, $A = \ell/d$, so that an initial uncertainty $\epsilon_0$ grows as $\epsilon_n = \epsilon_0 A^n$ and the number of collisions before a record is unreadable is
+The angular amplification of one collision, $A = \ell/d$, with the initial uncertainty set by the **tidal** difference in pull across a free path, $a_{\rm tidal}=2Gm\ell/R^3$, and not by the common pull $Gm/R^2$, which moves the whole room together and disturbs no collision. So an initial uncertainty $\epsilon_0$ grows as $\epsilon_n = \epsilon_0 A^n$ and the number of collisions before a record is unreadable is
 
 $$n \simeq \frac{\ln(1/\epsilon_0)}{\ln(\ell/d)}.$$
 
@@ -63,11 +63,11 @@ The mild case still has a physical problem, and it is not the one people expect.
 
 - **[E]** **The light is effectively gone within nanoseconds, not years.** In a room 3 by 4 by 2.5 m, the mean free path between surfaces is $4V/S = 2.03$ m, one bounce takes 6.8 ns, and at an albedo of 0.5 the light field falls with a time constant of 9.8 ns, reaching a millionth of its value in 135 ns (toy 32.3). Light that escapes outward is a different matter and takes 43 ms to clear the Earth (section 18), but the light in the room is gone before a nerve impulse travels a centimetre.
 - **[E]** **What is left as photons at a distance is beyond faint.** A 100 W scene one year old delivers $1.07\times10^{-17}$ photons per second through a 7 mm pupil, one photon every $2.97\times10^{9}$ years; a century old, one every $2.97\times10^{13}$ years (toy 32.1). This agrees with toy 18.1's shell calculation and is the same point in a different coordinate.
-- **[Derived here]** **The fine record in the air is scrambled in nanoseconds.** With a mean free path of 66.8 nm against the textbook 68 nm, a mean speed of 475 m/s and a collision time of 140.7 ps, each collision amplifies an angular uncertainty by $\ell/d \approx 180$, so a perturbation the size of one electron's pull from the edge of the observable universe grows to order one in 46 collisions, which is 6.5 ns (toy 32.2). The famous figure of roughly 50 collisions has no primary source the study could find, so it is derived here instead of cited.
+- **[Derived here]** **The fine record in the air is scrambled in nanoseconds.** With a mean free path of 66.8 nm against the textbook 68 nm, a mean speed of 475 m/s and a collision time of 140.7 ps, each collision amplifies an angular uncertainty by $\ell/d \approx 180$, so a perturbation the size of the *tidal* part of one electron's pull from the edge of the observable universe grows to order one in 61 collisions, which is 8.6 ns (toy 32.2). The famous figure of roughly 50 collisions has no primary source the study could find, so it is derived here instead of cited. Until 25 December 2026 this used the electron's whole pull and got 46 collisions and 6.5 ns, which was wrong in the direction that flattered the argument: a source at that distance accelerates every molecule in the room almost equally, and a common acceleration scrambles nothing. The tidal term is smaller by $2\ell/R\approx3\times10^{-34}$, which fifteen more collisions cover, because the amplification is exponential.
 - **[E]** **But information is not destroyed, only spread.** The no-hiding theorem says that information removed from one system is found in the rest, never erased (Braunstein and Pati 2007). So the record is not gone; it is in a form no local measurement recovers. That distinction is the whole of the mild case: a reader of records does not need the information to survive, it needs the information to be *recoverable*, and those are different requirements.
-- **[Derived here]** **The coarse record is enormous and does survive.** One second of a 10 W candle leaves $3.51\times10^{21}$ bits in the $7.39\times10^{26}$ molecules of a 30 m³ room (toy 32.2), and a 0.01 m² face of a 100 W room sends out $2.48\times10^{17}$ photons a second, enough for $2.48\times10^{15}$ independent observers a second at a hundred photons each (toy 32.3). Redundancy is why ordinary records work at all, which is quantum Darwinism's point (section 18).
+- **[Derived here]** **The coarse record's ceiling is enormous, and the coarse fact does survive.** One second of a 10 W candle raises the entropy of the $7.39\times10^{26}$ molecules of a 30 m³ room by $3.51\times10^{21}$ bits (toy 32.2), which is a **ceiling** on what the room could hold about the candle and not a count of what it does hold: thermodynamic entropy counts the microstates consistent with a macrostate, where a reader would need the mutual information between candle and room, and nothing in this study computes that. Until 25 December 2026 both this line and the toy called it the number of facts the environment holds about the event, which is a conceptual error rather than an arithmetic one, and the correction costs the section nothing, because the argument runs on the access problem rather than on the quantity. and a 0.01 m² face of a 100 W room sends out $2.48\times10^{17}$ photons a second, enough for $2.48\times10^{15}$ independent observers a second at a hundred photons each (toy 32.3). Redundancy is why ordinary records work at all, which is quantum Darwinism's point (section 18).
 
-The three clocks converge, and the convergence is the finding: the fine record goes in 6.5 ns, the room's light in 9.8 ns, the room's light to a millionth in 135 ns. Any reading of a past event in a room has to be a reading of the coarse record left in matter, because the fine record and the light are both gone within nanoseconds of the event. That rules out one whole family of pictures, the ones in which the past is read from lingering light, and it rules them out by three orders of magnitude on each of three independent counts.
+The three clocks converge, and the convergence is the finding: the fine record goes in 8.6 ns, the room's light in 9.8 ns, the room's light to a millionth in 135 ns. Any reading of a past event in a room has to be a reading of the coarse record left in matter, because the fine record and the light are both gone within nanoseconds of the event. That rules out one whole family of pictures, the ones in which the past is read from lingering light, and it rules them out by three orders of magnitude on each of three independent counts.
 
 ### The information budget, and the gap it reveals
 
@@ -377,7 +377,7 @@ Section 22 works out what it would mean for a link to arrive before the sender's
 | F1 no-signalling | not engaged | violated |
 | F2 relativistic causality | not engaged | violated |
 | F3 energy and Landauer | satisfied, $10^{-18}$ J | satisfied |
-| F4 decoherence timescales | binding, 6.5 ns for fine detail | not engaged |
+| F4 decoherence timescales | binding, 8.6 ns for fine detail | not engaged |
 | F5 Born-rule statistics | not engaged | violated if content crosses |
 | F6 field fall-off | not engaged if the record is local | violated by distance independence |
 | selection of the target | binding, 357 bits, unsearchable at any neural rate | binding, 357 bits, unsearchable at any neural rate |
@@ -726,18 +726,36 @@ and an error of relative size eps0 reaches order one after
 
 collisions. Taking the smallest perturbation anyone would call physical, the
 gravitational pull of one electron at the edge of the observable universe,
-gives eps0, and n comes out near 50. At air's collision rate that is a few
+gives eps0, and n comes out near 60. At air's collision rate that is a few
 nanoseconds.
+
+What that perturbation is took a correction on 25 December 2026. The toy used
+the electron's acceleration itself, which is wrong in a way that flatters the
+argument: a source that far away pulls every molecule in the room almost
+equally, and a common acceleration moves the gas as one body without
+disturbing any collision. What scrambles a collision is the *difference* in
+pull across the gap the molecules travel, the tidal term
+
+    a_tidal = 2 G m l / R^3,
+
+which is smaller than the common pull by 2l/R, about 3e-34. Fifteen more
+collisions cover that, because the amplification is exponential, so the clock
+moves from 6.5 ns to about 8.6 ns and the conclusion is untouched. The lesson
+is the one the audit kept finding: an error that makes the case look stronger
+is the one to look for first.
 
 Second, how big the record is. An event that dumps heat Q into surroundings at
 temperature T raises their entropy by Q/T, which in bits is
 
     bits = Q / (T k_B ln 2).
 
-That is the number of yes-or-no facts the environment now holds about the
-event, by Landauer's own exchange rate. The two numbers together say the
-record exists, is enormous, and is spread across many-body correlations within
-nanoseconds.
+That is a ceiling on the number of yes-or-no facts the environment could hold
+about the event, by Landauer's own exchange rate, and not the number it does
+hold: entropy counts microstates consistent with a macrostate, while what a
+reader would need is the mutual information between the event and the room,
+which this toy does not compute. The two numbers together say the ceiling is
+enormous and that whatever is under it is spread across many-body correlations
+within nanoseconds.
 
 What survives instead is the coarse fact, held in many redundant copies, which
 is what quantum Darwinism describes and why witnesses agree (section 18). The
@@ -775,8 +793,22 @@ def mean_speed(T=T_ROOM, m=M_N2):
 
 
 def electron_pull(R=R_UNIVERSE):
-    """Gravitational acceleration from one electron at distance R. Units: m/s^2."""
+    """Gravitational acceleration from one electron at distance R. Units: m/s^2.
+
+    This is the common pull on the whole room, which scrambles nothing: it is
+    kept only to show how much smaller the tidal term below is.
+    """
     return G * M_ELECTRON / R ** 2
+
+
+def electron_tide(separation, R=R_UNIVERSE):
+    """Difference in that pull across a separation. Units: m/s^2.
+
+    The leading term of G m / (R - s)^2 - G m / R^2 is 2 G m s / R^3, and this
+    is the quantity that disturbs a collision, because a uniform acceleration
+    does not.
+    """
+    return 2.0 * G * M_ELECTRON * separation / R ** 3
 
 
 def collisions_to_forget(eps0, amplification):
@@ -802,18 +834,24 @@ def main(quick=False):
         "the derived mean free path must agree with the textbook value"
 
     A = l_derived / D_N2
-    a = electron_pull()
+    a_common = electron_pull()
+    a = electron_tide(l_derived)
     dx = 0.5 * a * tau ** 2
     eps0 = dx / D_N2
     n = collisions_to_forget(eps0, A)
+    n_common = collisions_to_forget(0.5 * a_common * tau ** 2 / D_N2, A)
     print("\nHow fast the fine record scrambles")
     print(f"  amplification per collision  A = l / d       {A:.0f}")
-    print(f"  pull of one electron at {R_UNIVERSE:.2e} m      {a:.2e} m/s^2")
-    print(f"  its displacement in one collision time        {dx:.2e} m")
+    print(f"  common pull of one electron at {R_UNIVERSE:.2e} m {a_common:.2e} m/s^2")
+    print(f"  the tidal part of it across one free path     {a:.2e} m/s^2")
+    print(f"  smaller by 2 l / R                            {2 * l_derived / R_UNIVERSE:.1e}")
+    print(f"  tidal displacement in one collision time      {dx:.2e} m")
     print(f"  as a fraction of a molecular diameter         {eps0:.2e}")
     print(f"  collisions until that fraction reaches one    {n:.0f}")
     print(f"  which takes                                   {n * tau * 1e9:.1f} ns")
-    assert 30 < n < 70, "the collision count should land near fifty"
+    print(f"  (the common pull, which scrambles nothing, would give {n_common:.0f}")
+    print(f"   collisions and {n_common * tau * 1e9:.1f} ns: this toy used it until 25 December 2026)")
+    assert 45 < n < 80, "the collision count should land near sixty"
     back = eps0 * A ** n
     assert abs(np.log10(back)) < 0.1, "the amplified error must come out of order one"
     print(f"  checking: {eps0:.2e} times {A:.0f}^{n:.0f} = {back:.3f}, of order one as required")
@@ -831,13 +869,19 @@ def main(quick=False):
 
     Q = CANDLE_POWER * CANDLE_SECONDS
     bits = bits_of_record(Q, T_ROOM)
-    print(f"\nHow big the record is")
+    print(f"\nHow big the record could be at most")
     print(f"  one second of a {CANDLE_POWER:.0f} W candle flame delivers       {Q:.0f} J")
     print(f"  entropy to a {T_ROOM:.0f} K environment                  {Q / T_ROOM:.4f} J/K")
     print(f"  the same in bits                               {bits:.2e}")
     print("  a visual scene a person could report is about   10^6 to 10^7 bits")
-    print(f"  so the environment holds about {bits / 1e7:.0e} times as much as the report needs,")
-    print("  and the difficulty is not quantity but access")
+    print(f"  so the room's entropy is about {bits / 1e7:.0e} times the report's size.")
+    print("  What that is NOT, and this toy said otherwise until 25 December 2026, is")
+    print("  the number of facts the room holds about the candle. Thermodynamic")
+    print("  entropy counts the microstates consistent with the room's macrostate; the")
+    print("  information about the candle is the mutual information between candle and")
+    print("  room, and nothing here computes it. The entropy is a ceiling on that")
+    print("  number and no more, which is still worth having, because the ceiling is")
+    print("  enormous and the access problem is what actually binds.")
 
     print("\nThe two kinds of record, side by side:")
     print(f"  fine microstate of the air in the room      unreadable after"
@@ -869,8 +913,8 @@ def main(quick=False):
     bx.loglog(powers, bits_of_record(powers * 1.0, T_ROOM), 'k-', lw=1.5)
     bx.axhspan(1e6, 1e7, color="tab:orange", alpha=0.3, label="bits in a reportable scene")
     bx.set_xlabel("power of the event (W, for one second)")
-    bx.set_ylabel("bits of record left in the surroundings")
-    bx.set_title("The record is vastly larger than the report")
+    bx.set_ylabel("entropy added, in bits: a ceiling on the record")
+    bx.set_title("The ceiling is vastly larger than the report")
     bx.legend(fontsize=8)
     bx.grid(True, which="both", alpha=0.3)
     savefig(fig, __file__)
@@ -891,15 +935,19 @@ The gas, from first principles
 
 How fast the fine record scrambles
   amplification per collision  A = l / d       180
-  pull of one electron at 4.40e+26 m      3.14e-94 m/s^2
-  its displacement in one collision time        3.11e-114 m
-  as a fraction of a molecular diameter         8.40e-105
-  collisions until that fraction reaches one    46
-  which takes                                   6.5 ns
-  checking: 8.40e-105 times 180^46 = 1.000, of order one as required
+  common pull of one electron at 4.40e+26 m 3.14e-94 m/s^2
+  the tidal part of it across one free path     9.53e-128 m/s^2
+  smaller by 2 l / R                            3.0e-34
+  tidal displacement in one collision time      9.43e-148 m
+  as a fraction of a molecular diameter         2.55e-138
+  collisions until that fraction reaches one    61
+  which takes                                   8.6 ns
+  (the common pull, which scrambles nothing, would give 46
+   collisions and 6.5 ns: this toy used it until 25 December 2026)
+  checking: 2.55e-138 times 180^61 = 1.000, of order one as required
 
 What that means. To predict or retrodict the microstate of the air in a room
-past about 6 nanoseconds, one would need the position of every electron
+past about 9 nanoseconds, one would need the position of every electron
 in the observable universe. The information is not gone: by the no-hiding
 theorem it is in the rest of the state. It is in correlations among every
 molecule that has since collided, which is a different thing from being
@@ -908,16 +956,22 @@ readable.
   molecules in a 30 m^3 room, from PV = NkT      7.39e+26
   so the number of parties to the correlation is of that order
 
-How big the record is
+How big the record could be at most
   one second of a 10 W candle flame delivers       10 J
   entropy to a 298 K environment                  0.0336 J/K
   the same in bits                               3.51e+21
   a visual scene a person could report is about   10^6 to 10^7 bits
-  so the environment holds about 4e+14 times as much as the report needs,
-  and the difficulty is not quantity but access
+  so the room's entropy is about 4e+14 times the report's size.
+  What that is NOT, and this toy said otherwise until 25 December 2026, is
+  the number of facts the room holds about the candle. Thermodynamic
+  entropy counts the microstates consistent with the room's macrostate; the
+  information about the candle is the mutual information between candle and
+  room, and nothing here computes it. The entropy is a ceiling on that
+  number and no more, which is still worth having, because the ceiling is
+  enormous and the access problem is what actually binds.
 
 The two kinds of record, side by side:
-  fine microstate of the air in the room      unreadable after 6.5 ns
+  fine microstate of the air in the room      unreadable after 8.6 ns
   coarse fact that the candle was lit        lasts as long as its carrier
   How long that is this calculation does not say: it is set by the soot, the
   spent wax, a photograph or a memory, each with its own decay, and not by the
@@ -933,7 +987,7 @@ to reach: the many-body correlations of every molecule in the room.
 
 ![how long the fine record of an event stays readable from the present](../figures/32_witnessing_past_and_present/02_how_long_a_trace_lasts.png)
 
-*Limits:* Hard-sphere kinetic theory with one collision diameter at one temperature and pressure; the amplification per collision is a ratio of lengths, not a measured Lyapunov exponent.
+*Limits:* Hard-sphere kinetic theory with one collision diameter at one temperature and pressure; the amplification per collision is a ratio of lengths, not a measured Lyapunov exponent, so the collision count inherits that assumption and is not a measurement. The tidal perturbation is taken across one mean free path, and taking it across a molecular diameter instead moves the count by one collision. The entropy figure is a ceiling on the record and not a count of it: nothing here computes the mutual information between the event and the room.
 
 </details>
 
@@ -1038,7 +1092,7 @@ def main(quick=False):
         print(f"    {label:18s}                   {t * 1e9:.0f} ns")
 
     print("\nThe three clocks of a record in a room, all within a factor of ten:")
-    print(f"  fine microstate scrambles (toy 32.2)     6.5 ns")
+    print(f"  fine microstate scrambles (toy 32.2)     8.6 ns")
     print(f"  light field falls to 1/e                 {tau * 1e9:.1f} ns")
     print(f"  light field falls to a millionth         {tau * np.log(1e6) * 1e9:.0f} ns")
     print("  light of any Earth scene has left Earth  43 ms (section 18)")
@@ -1066,7 +1120,7 @@ def main(quick=False):
     taus = np.array([light_lifetime(albedo=a)[0] for a in albedos])
     ax.plot(albedos, taus * 1e9, 'k-', lw=1.5)
     ax.axvline(ALBEDO, color="tab:blue", ls=":", lw=1, label=f"albedo {ALBEDO:.2f}")
-    ax.axhline(6.5, color="tab:red", ls="--", lw=1, label="gas scrambling, 6.5 ns")
+    ax.axhline(8.6, color="tab:red", ls="--", lw=1, label="gas scrambling, 8.6 ns")
     ax.set_xlabel("wall albedo")
     ax.set_ylabel("light-field time constant (ns)")
     ax.set_title("Even a bright room forgets in tens of nanoseconds")
@@ -1110,7 +1164,7 @@ How long those copies last in a closed room
     to a millionth                       135 ns
 
 The three clocks of a record in a room, all within a factor of ten:
-  fine microstate scrambles (toy 32.2)     6.5 ns
+  fine microstate scrambles (toy 32.2)     8.6 ns
   light field falls to 1/e                 9.8 ns
   light field falls to a millionth         135 ns
   light of any Earth scene has left Earth  43 ms (section 18)

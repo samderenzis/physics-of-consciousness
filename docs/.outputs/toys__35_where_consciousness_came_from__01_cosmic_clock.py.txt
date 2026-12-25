@@ -23,8 +23,17 @@ What the whole horizon's matter buys, against what the horizon can hold
     H = 2.184e-18 /s   0.315000   0.300000   0.250000
     H = 1.092e-18 /s   0.315000   0.300000   0.250000
     H = 4.369e-18 /s   0.315000   0.300000   0.250000
-  the Hubble rate cancels, so the budget is a fixed fraction of the
-  memory in every epoch, and a colder universe buys no more of it
+  the Hubble rate cancels, so what is left is the matter fraction of
+  whichever epoch is asked about
+
+How that fraction moves as the universe grows
+      0.1 times today's size   Omega_m = 0.9949
+      0.5 times today's size   Omega_m = 0.7859
+      1.0 times today's size   Omega_m = 0.3150
+      2.0 times today's size   Omega_m = 0.0544
+     10.0 times today's size   Omega_m = 0.0005
+  so the budget never exceeds the memory, and it falls toward nothing
+  as the universe cools: waiting for a colder era makes it worse
 
 The window for any arrangement at all
   no carbon before the first stars, near 0.18 Gyr

@@ -1342,13 +1342,34 @@ def test_the_blocks_whose_figures_the_prose_states_agree_with_their_helpers():
     assert abs(up - m.cp_upper(m.MEDIUM_REPORTED_HITS, m.MEDIUM_READINGS)) < 1e-15
     assert abs(up - 0.176) < 0.001, up
 
+    m = _load_toy("35_where_consciousness_came_from", "01_cosmic_clock.py")
+    epochs = m.epoch_block()
+    # The matter fraction is not a constant: it was near one when the universe was
+    # small and falls toward zero, so the budget identity's fraction moves with the
+    # epoch. Section 35 said it was fixed at 0.315 until 25 December 2026.
+    assert [round(share, 4) for _, share in epochs] == sorted(
+        (round(share, 4) for _, share in epochs), reverse=True)
+    assert abs(dict(epochs)[1.0] - m.OMEGA_M) < 2e-3
+    assert dict(epochs)[0.1] > 0.98 and dict(epochs)[10.0] < 0.01
+
+    m = _load_toy("35_where_consciousness_came_from", "03_threshold_or_ramp.py")
+    both = m.both_ways_block(150)
+    # Akaike's penalty on the step is light, so a true ramp is recognised far less
+    # often than a true step at the same count. 48 was quoted as the price of the
+    # test until 25 December 2026, when it was first run against a ramp.
+    step48, ramp48 = next((s, r) for d, n, s, r, _ in both if (d, n) == (1.0, 48))
+    assert step48 > 0.8 > ramp48, (step48, ramp48)
+    balanced = dict(((d, n), bal) for d, n, _, _, bal in both)
+    assert balanced[(1.0, 128)] > balanced[(1.0, 48)]
+
     m = _load_toy("35_where_consciousness_came_from", "05_independent_origins.py")
     assert m.dates_block() == m.BILATERIAN_BODY_PLAN_MA == 650
     rows = m.parsimony_block()
     for lineages, ratio in rows:
         assert abs(ratio - m.break_even(lineages)) < 1e-15
         assert abs(m.cost_one_origin(lineages, ratio) - m.cost_many_origins()) < 1e-9
-    assert abs(dict(rows)[m.BILATERIAN_PHYLA] - 0.0714) < 1e-4
+    assert abs(dict(rows)[m.LOST] - 0.080) < 1e-4
+    assert m.LOST == m.BILATERIAN_PHYLA - len(m.CLAIMED_PHYLA) == 25
 
     m = _load_toy("32_witnessing_past_and_present", "04_what_knowing_would_cost.py")
     assert abs(m.pool_block() - m.trial_bits()) < 1e-15
@@ -1931,15 +1952,24 @@ def test_the_interface_pages_skin_depths_are_right():
     assert abs(skin_depth(3.5e7, 1e6) - 8.51e-5) < 1e-6
     # Fresh water is ten times deeper, which is the factor the page quotes.
     assert round(math.sqrt(5.0 / 0.05)) == 10
-    # A 1 cm film of seawater attenuates by well under a decibel at 1 MHz.
+    # A 1 cm film of seawater absorbs well under a decibel at 1 MHz, and the
+    # interfaces carry more than fifty times that, which is the correction of
+    # 25 December 2026. The toy is the authority for both figures.
     db = 20 * (0.01 / skin_depth(5.0, 1e6)) * math.log10(math.e)
     assert 0.3 < db < 0.5
+    salt = _load_toy("38_hauntings", "01_salt_water.py")
+    assert abs(salt.attenuation_db(0.01, 5.0, 1e6) - db) < 1e-6
+    slab = salt.slab_loss_db(0.01, 5.0, 1e6)
+    drop = salt.slab_loss_db(salt.DROPLET_M, 5.0, 1e6)
+    assert abs(slab - 20.36) < 0.05, slab
+    assert abs(drop - 0.78) < 0.05, drop
+    assert slab > 20.0 > db, "an unbroken film does clear a tenfold cut"
 
     page = os.path.join(ROOT, "docs", "source", "92_interface.md")
     with open(page, encoding="utf-8") as handle:
         text = handle.read()
     for phrase in ("seawater is 22.5 cm", "fresh tap water 2.25 m",
-                   "85 µm", "attenuates by 0.4 dB"):
+                   "85 µm", "20.36 dB", "0.78 dB"):
         assert phrase in text, phrase
 
 

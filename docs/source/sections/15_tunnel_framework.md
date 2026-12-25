@@ -23,7 +23,7 @@ $$ds^2=d\rho^2+R(\rho)^2\,d\theta^2,\qquad R(\rho)=\sqrt{\rho^2+b^2}$$
 
 - $R$: circumference radius of the tube at $\rho$; its minimum, at the throat, is $b$.
 
-**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of experienced time. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
+**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. This note said experienced time until 25 December 2026, which conflicts with the toys: they advance $\rho$ by $v\,dt$ in clock time while P6 stretches experienced time by $1/N$, and the two readings are not the same motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
 
 This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\,\mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001).
 
@@ -47,7 +47,8 @@ A path with $|L|<b$ passes through the throat; one with $|L|>b$ turns back. Path
 - **[P]** **Size of the light.** A ray leaving the viewpoint at angle $\alpha$ to the axis has $L=R(\rho_0)\sin\alpha$ and reaches the far side only if $L<b$. The far region therefore fills a disc of angular radius
 $$\alpha(\rho_0)=\arcsin\frac{b}{\sqrt{\rho_0^2+b^2}}$$
 which grows from 5.7° at ten throat radii to 84.3° a tenth of a throat radius away, and fills a hemisphere at the throat (toy 15.3).
-- **[P]** **Looming rate.** $d\alpha/dt=vb/(\rho^2+b^2)$, which is **capped at $v/b$** (57.3°/s for $v=1$ throat radius per second). The cortical account (toy 14.2) predicts an uncapped, exponential acceleration.
+- **[P]** **Looming rate, with the throat held fixed.** $d\alpha/dt=vb/(\rho^2+b^2)$, which is **capped at $v/b$** (57.3°/s for $v=1$ throat radius per second). The cortical account (toy 14.2) predicts an uncapped, exponential acceleration.
+- **[P]** **But the throat is not fixed, and that removes the cap at onset.** P3 opens it as $b=b_0\sqrt{1-\kappa/\kappa_c}$, so while the viewpoint approaches, $b$ is growing and the rate carries a second term, $d\alpha/dt=(b\dot\rho-\rho\dot b)/(\rho^2+b^2)$. At the moment of opening $\dot b$ diverges like $(t-t_{\rm onset})^{-1/2}$, so the rate diverges with it: **the coupled framework predicts a flash at onset, not a cap**, and no figure for its size is quotable because a finer time step raises it without limit. Once the opening is past the rate is capped again, at $v/b$ evaluated at the radius the throat has reached by the time the viewpoint passes it, which $\kappa(t)$ fixes rather than the modeller: for $b_0$ up to 2 that is the cap exactly, and at $b_0=4$ the throat is still growing during the approach and the settled rate runs 1.57 times above it (toy 15.4 and the sweeps). Until 25 December 2026 this section quoted the frozen cap as a prediction of the coupled model. It is a prediction of toy 15.3's calculation, in which $b$ is a constant.
 - **[P]** **Onset.** The throat opens when $\kappa$ crosses $\kappa_c$: at 3.6 s after arrest in toy 15.4's illustrative oxygen curve with the placeholder $\kappa_c=0.6$, before loss of consciousness (6.4 s in toy 14.5). That order holds only for $\kappa_c>0.40$ (see the sweeps below).
 - **[P]** **Time.** In toy 15.4 a 20.0 s clock-time passage feels like 26.5 s, with a peak stretch of 2.3 times at the throat.
 
@@ -64,7 +65,8 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 
 | Claim | Holds for every value? | What the sweep shows |
 |---|---|---|
-| Looming of the light is capped at $v/b$ | Yes | Peak rate divided by $v/b$ is 1.0000 everywhere; only its size in deg/s scales with $v/b$. |
+| Looming of the light is capped at $v/b$, with $b$ frozen | Yes | Peak rate divided by $v/b$ is 1.0000 everywhere; only its size in deg/s scales with $v/b$. |
+| The same cap once the throat opens | **No** | At onset the rate diverges, so there is no cap there at all. After the opening the cap is $v/b$ at passage, exact for $b_0\le2$ and exceeded by 1.57 times at $b_0=4$. |
 | Passage feels longer than clock time | Yes | Subjective over clock time is above 1 everywhere, from 1.00 ($b_0=4$, $\ell=0.25$) to 23.4 ($b_0=0.25$, $\ell=4$). The 26.5 s against 20.0 s of toy 15.4 is one point (1.32) in that range. |
 | Peak time stretch at the throat | Shape yes, size no | Always at the throat, but from about 1.0 to 338 times. |
 | Onset before loss of consciousness | **No** | Onset is $7\,\mathrm{s}\times\ln(1/\kappa_c)$ on the toy oxygen curve, so it precedes loss of consciousness (6.4 s, toy 14.5) only if $\kappa_c>0.40$. With $\kappa_c=0.35$ it comes at 7.4 s, after. This row of the table below is a prediction only once $\kappa_c$ is measured. |
@@ -79,7 +81,7 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 | T2: tunnels from drugs or flicker without loss of coupling | same as arrest | rare | **[P]** |
 | T3: hidden-target identification | chance | chance (weak) or above chance (P7) | **[P]** |
 | T4: ring spacing | even in $\ln r$ | departs from even near the centre | **[P]** |
-| Looming of the light | accelerates without limit | capped at $v/b$ | **[P]** |
+| Looming of the light | accelerates without limit | a flash at onset, then capped at $v/b$ measured at passage | **[P]** |
 | Onset | when inhibition fails | when $\kappa<\kappa_c$; before loss of consciousness only if $\kappa_c>0.40$ (see sweeps) | **[P]** |
 | Subjective duration | no prediction | longer than clock time, peak at throat | **[P]** |
 
@@ -88,7 +90,7 @@ Toy 15.5 simulates both models and asks how many well-documented reports each te
 **What would refute it:**
 
 - **[P]** Tunnel reports from people blind from birth at a rate near zero, together with identical tunnels from drugs and flicker, would refute P2 and P3 and favour the cortical model.
-- **[P]** Retrospective reports of an uncapped, exponentially accelerating light would refute P4 and P5.
+- **[P]** Retrospective reports of an uncapped, exponentially accelerating light *after the light has appeared* would refute P4 and P5. Reports of a sudden flash at the moment the light appears would not, and are now what the coupled framework predicts, which makes the looming test narrower than this section claimed: it is a test of the rate after onset and not of the onset itself.
 - **[P]** If P7 is assumed, chance performance on hidden targets in a large prospective study would refute it.
 
 ### Evidence for

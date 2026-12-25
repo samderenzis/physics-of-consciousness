@@ -57,5 +57,22 @@ a factor of 200,000 more, which is where the two versions part.
     Published phenomenology datasets are already larger than that, so this
     is a question for existing data rather than a new study.
 
+(e) but the RAW correlation does not test the slice, and this toy said it
+    did until 25 December 2026. Write vividness as I + S and clarity as
+    I - S, with I the state's overall intensity and S the trade-off:
+      Var(I) = 4, Var(S) = 1: Cov = +3, positive, so a real trade-off reads as a rise
+      Var(I) = 1, Var(S) = 1: Cov = +0, zero, so the trade-off is invisible
+      Var(I) = 1, Var(S) = 4: Cov = -3, negative, the only case the sign test gets right
+    So the sign flips with the ratio of two variances and not with the
+    truth of the picture. The repair is cheap and is an analysis change,
+    not a bigger study: measure overall intensity, partial it out, and
+    correlate the residuals. One control costs one degree of freedom, so
+      at |r| = 0.3: 34 subjects becomes 35
+      at |r| = 0.2: 75 subjects becomes 76
+      at |r| = 0.1: 294 subjects becomes 295
+    which is why this stays the cheapest test in the section. What it is
+    no longer is a test anyone can run on two columns of an existing
+    dataset: a third column, overall intensity, has to be in it.
+
 [figure] all 6 pictures beside the filter predict something it does not, 4 of them measurably,
          and 34 subjects would tell a trade-off from a rise
