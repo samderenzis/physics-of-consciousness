@@ -73,6 +73,8 @@ checked here, and nothing was requested from any author. Until it is, section 14
 design and not a pending result, and the fastest way to raise what that section can claim is to
 obtain or digitise even a handful of such traces and run the fit.
 
+57. **Section 14 applies three magnification fits far outside the eccentricities they were fitted over.** Duncan and Boynton (2003), read in full for this study, fitted $M = 9.81\,\delta^{-0.83}$ between a most foveal stimulus at 1.5° and a most peripheral one at 12°. Toy 14.2 runs it to 90°, a factor of seven beyond its range, and uses it as one of three fits whose agreement is offered as evidence that the predicted shape does not depend on which fit is taken. Whether Horton and Hoyt's $17.3/(E+0.75)$ and Schira's $19.2/(E+0.77)$ were fitted over wider ranges has not been established, because neither paper has been read here; Horton and Hoyt is the fit the whole prediction rests on, which makes it the first thing to check. If all three stop near 12 to 20°, then the agreement between them says only that they agree where they were fitted, the late part of this section's curve is an extrapolation from all three at once, and the half-radius and last-10° figures are weaker than they look.
+
 ### Settled in the consistency pass
 
 Three sections disagreed with another section about the same quantity. Each was

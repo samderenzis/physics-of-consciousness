@@ -164,24 +164,40 @@ def sensitivity_block(half_const):
 
 def aura_block():
     """The one measured cortical wave that makes an expanding visual percept.
-    Hadjikhani et al. (2001) give 3.5 +/- 1.1 mm/min across occipital cortex."""
+    Hadjikhani et al. (2001), read in full: three subjects, five attacks."""
     print()
     print("A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):")
-    span = HH_A * np.log((E_EDGE + HH_E2) / (E_START + HH_E2))   # mm of cortex, 0.5 to 90 deg
-    print(f"  crossing {E_START} to {E_EDGE} deg spans {span:.1f} mm of cortex on the V1 fit")
-    for v, lab in ((4.6, "fast end"), (3.5, "central"), (2.4, "slow end")):
-        print(f"    at {v:3.1f} mm/min ({lab:9s}) that takes {span / v:4.1f} min")
-    lo, hi = span / 4.6, span / 2.4
-    print(f"  so the measured range gives {lo:.0f} to {hi:.0f} min to fill the field from "
-          f"{E_START} deg.")
-    print("  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it")
-    print("  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield")
-    print("  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time")
-    print("  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,")
-    print("  and the aura begins in extrastriate cortex (V3A) rather than in V1.")
-    print("  The spread alone is about 30 %, so the measurement shows a slow and roughly steady")
-    print("  wave, not a constant one. Linking wave speed to the retinotopic map in aura is")
-    print("  long-established work, so agreeing with it is no validation of this account.")
+    print("  Their figure is an AVERAGE velocity of 3.5 +/- 1.1 mm/min, measured along the")
+    print("  cortical surface from its point of origin in V3A, over three subjects and five")
+    print("  attacks. It is extrastriate in origin, not measured on the V1 map this section")
+    print("  uses, and an average over attacks is not a within-episode constancy measurement.")
+    print()
+    e_obs = 20.0        # the furthest eccentricity their published time courses reach
+    span20 = HH_A * np.log((e_obs + HH_E2) / (E_START + HH_E2))
+    span90 = HH_A * np.log((E_EDGE + HH_E2) / (E_START + HH_E2))
+    print(f"  On the V1 fit, {E_START} to {e_obs} deg spans {span20:.1f} mm of cortex and "
+          f"{E_START} to {E_EDGE} deg spans {span90:.1f} mm.")
+    print(f"  At 2.4 to 4.6 mm/min that is {span20/4.6:.0f} to {span20/2.4:.0f} min to reach "
+          f"{e_obs} deg, and {span90/4.6:.0f} to {span90/2.4:.0f} min to fill the field.")
+    print("  Their three patients' auras ran 22 to 27 min and 25 to 35 min. The paper's 5 to")
+    print("  20 min is its own generic statement about auras, not these attacks. And it does")
+    print("  not report how far in eccentricity the aura finally reached, so the durations")
+    print("  cannot be set against either figure above: the comparison that an earlier version")
+    print("  of this toy drew, between a time to fill the field and a 5-to-20-min aura, was")
+    print("  wrong in both halves. No plausibility check is claimed here.")
+    print()
+    print("  What their published data does reach is modest. The retinotopic maps are centred")
+    print(f"  at 1.5, 3.8 and 10.3 deg, with one V1 time course at about {e_obs:.0f} deg, so a")
+    print("  reanalysis would cover the early and middle curve and could not touch the half-")
+    print(f"  radius at {100 * time_fraction(E_EDGE / 2):.0f} % or the late rush.")
+    print()
+    print("  Over the range it does reach, the shapes still separate. Normalising to an")
+    print(f"  endpoint of {e_obs:.0f} deg rather than {E_EDGE:.0f}:")
+    f_log = np.log((10.0 + HH_E2) / (E_START + HH_E2)) / np.log((e_obs + HH_E2) / (E_START + HH_E2))
+    f_lin = (10.0 - E_START) / (e_obs - E_START)
+    print(f"    ln(E + {HH_E2}) linear in t puts 10 deg at {100*f_log:.1f} % of elapsed time")
+    print(f"    E linear in t          puts 10 deg at {100*f_lin:.1f} %")
+    print(f"    a separation of {100*(f_log - f_lin):.1f} points, which a handful of traces could tell apart")
     print()
     print("  The discriminating quantity is the shape, not the duration. Three rivals, to be fit")
     print("  to each subject's front eccentricity against time, with the rule fixed beforehand:")

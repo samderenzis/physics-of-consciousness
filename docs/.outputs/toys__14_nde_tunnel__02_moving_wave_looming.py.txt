@@ -67,19 +67,30 @@ What the shape rests on. Two of the three parameters are assumptions:
   before 100 %, and its fractions are not these.
 
 A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):
-  crossing 0.5 to 90.0 deg spans 74.1 mm of cortex on the V1 fit
-    at 4.6 mm/min (fast end ) that takes 16.1 min
-    at 3.5 mm/min (central  ) that takes 21.2 min
-    at 2.4 mm/min (slow end ) that takes 30.9 min
-  so the measured range gives 16 to 31 min to fill the field from 0.5 deg.
-  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it
-  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield
-  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time
-  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,
-  and the aura begins in extrastriate cortex (V3A) rather than in V1.
-  The spread alone is about 30 %, so the measurement shows a slow and roughly steady
-  wave, not a constant one. Linking wave speed to the retinotopic map in aura is
-  long-established work, so agreeing with it is no validation of this account.
+  Their figure is an AVERAGE velocity of 3.5 +/- 1.1 mm/min, measured along the
+  cortical surface from its point of origin in V3A, over three subjects and five
+  attacks. It is extrastriate in origin, not measured on the V1 map this section
+  uses, and an average over attacks is not a within-episode constancy measurement.
+
+  On the V1 fit, 0.5 to 20.0 deg spans 48.6 mm of cortex and 0.5 to 90.0 deg spans 74.1 mm.
+  At 2.4 to 4.6 mm/min that is 11 to 20 min to reach 20.0 deg, and 16 to 31 min to fill the field.
+  Their three patients' auras ran 22 to 27 min and 25 to 35 min. The paper's 5 to
+  20 min is its own generic statement about auras, not these attacks. And it does
+  not report how far in eccentricity the aura finally reached, so the durations
+  cannot be set against either figure above: the comparison that an earlier version
+  of this toy drew, between a time to fill the field and a 5-to-20-min aura, was
+  wrong in both halves. No plausibility check is claimed here.
+
+  What their published data does reach is modest. The retinotopic maps are centred
+  at 1.5, 3.8 and 10.3 deg, with one V1 time course at about 20 deg, so a
+  reanalysis would cover the early and middle curve and could not touch the half-
+  radius at 84 % or the late rush.
+
+  Over the range it does reach, the shapes still separate. Normalising to an
+  endpoint of 20 deg rather than 90:
+    ln(E + 0.75) linear in t puts 10 deg at 76.6 % of elapsed time
+    E linear in t          puts 10 deg at 48.7 %
+    a separation of 27.9 points, which a handful of traces could tell apart
 
   The discriminating quantity is the shape, not the duration. Three rivals, to be fit
   to each subject's front eccentricity against time, with the rule fixed beforehand:

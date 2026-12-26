@@ -210,6 +210,25 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.1 corrects version 1.8.0, two hours after it was published, once the two papers
+behind its new claims were read rather than searched. The correction is the plausibility check
+1.8.0 offered: it set 16 to 31 minutes to fill the visual field against "an aura runs 5 to 20
+min", and both halves were wrong. Hadjikhani et al.'s own patients had auras of 22 to 27 and 25
+to 35 minutes, the 5 to 20 being that paper's generic statement about auras rather than these
+attacks, and the paper does not report how far in eccentricity the aura finally reached, so no
+duration comparison can be drawn at all. The velocity is weaker than 1.8.0 implied too: 3.5 ±
+1.1 mm per minute is an average over three subjects and five attacks, measured from the wave's
+origin in V3A, so it is extrastriate rather than measured on the V1 map this study uses. What
+the paper does supply is the eccentricity its published data reaches, which bounds the test:
+retinotopic maps centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°, so a
+reanalysis could cover the early and middle curve and never the half-radius or the late rush.
+Over the range it does reach the shapes still separate well, 76.6 % against 48.7 % at 10°.
+Reading Duncan and Boynton confirmed their fit exactly, $M = 9.81\,\delta^{-0.83}$, and turned
+up a limit that applies to all three magnification fits at once: theirs was fitted between 1.5°
+and 12°, and toy 14.2 runs it to 90°. Open check 57 records that, and that nobody has checked
+whether the other two fits are in the same position. The lesson is the one this study keeps
+relearning: a figure taken from a search reads exactly like a figure taken from a paper.
+
 Version 1.8.0 narrows and anchors section 14's shape prediction, after an AI review round put
 three questions to it that it had not answered. What the shape rests on is now set out rather than
 assumed: the starting eccentricity has never been measured, and sweeping it from 0.1° to 2° moves

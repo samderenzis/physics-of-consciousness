@@ -34,9 +34,9 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 - **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. For $\lambda=15$ mm and cortical waves at 0.1 to 0.5 m/s a ring crosses the field in 780 to 160 ms (toy 14.2). Spreading depolarisation is far slower (about 26 min to cross), so it cannot produce the rushing.
 - **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989).
-- **[P]** **A nearer place to test the magnification step than any near-death corpus.** The condition the shape rests on, a steady cortical speed, can be examined where the wave is scanned rather than recalled. Migraine aura is a cortical wave that makes an expanding visual percept, and Hadjikhani et al. (2001) measured its progress across occipital cortex at 3.5 ± 1.1 mm per minute, congruent with the retinotopy of the percept. On the V1 fit used here, 0.5° to 90° spans 74.1 mm of cortex, so that measured range gives 16 to 31 minutes to fill the field (toy 14.2). An aura runs 5 to 20 minutes, so the agreement is to a factor of two or three and is a plausibility check rather than a confirmation: an aura is a crescent in one hemifield that mostly never reaches 90°, its duration is its own length and not a time to fill the field, the measured speed is an average along a path that crosses areas, and the aura begins in extrastriate cortex (V3A) rather than in V1. The ±1.1 is about 30 % of the figure, so what is measured is a slow and roughly steady wave, not a constant one. Linking wave speed to the retinotopic map in aura is long-established work — Dahlem and Hadjikhani (2009) recover a propagation speed of about 3 mm per minute by reverse retinotopic mapping of aura symptoms, which is this section's own method applied to another percept — so agreement with it is agreement with what is already known, and the novelty here is narrower than the method: it is the curve normalised by fraction of episode elapsed. What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen — $\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies — comparing them by AIC or cross-validated error, and counting the linear-$E$ model winning in most subjects as telling against this account. Two limits hold whatever it returns: the test reaches only as far in eccentricity as the aura goes, so a crescent stopping near 20° leaves the steep late part of the curve untested, and whether time-resolved eccentricity traces exist in reusable form has not been established here (open check 56). Even a clean result would license nothing about near-death reports directly; it would show the magnification step sound and leave the application conditional. **Proposed here.**
-
 - **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every constant cortical speed (toy 14.2). Only the magnitude of the speed cancels, and three parameters carry the result. The starting eccentricity $E_0$ has never been measured, and sweeping it from 0.1° to 2° moves the first-10° figure by 15.3 points but the half-radius by 4.9, so the half-radius is the figure to quote and the 50.2 % is not. The assumed final radius of 90° matters less, moving the half-radius by 2 points between 60° and 105°. The condition that does the work is constant speed: for $v(t)\propto t^{p}$ the cortical distance goes as $t^{p+1}$, so the half-radius fraction is $0.840^{1/(p+1)}$, which is 70.6 % for a decelerating front and 91.7 % for a strongly accelerating one. A power law is one family of speed profiles and does not exhaust them. An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 % (both model outputs of toy 14.2, not figures from the literature), a separation that narrows to about 7 points if the front accelerates strongly, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front. Every fraction here is of the interval from the front first being seen to its reaching the final radius, so an episode cut short before that has different fractions. The question is not new. Blackmore and Troscianko (1989) already asked what a tunnel theory predicts regardless of speed, and answered it for Troscianko's noise account in words: if the movement comes from the expansion of the central white area then "speed is not restricted, but the overall change in the tunnel is", so the tunnel can only go from a tiny light to a fully enveloping one. That is a range rather than a shape. What is new here, and what was not found in the literature checked for this study, is a quantitative curve: a named magnification law applied to growth over time and normalised by the fraction of the episode elapsed. Cowan's (1982) mapping gives the static correspondence between rings and cortical stripes, not a growth curve, and his only speed estimate, as Blackmore and Troscianko report it, is that tunnels fill the field "in about 2.5 msec, corresponding to a propagation velocity of 1 or 2 cm per sec" — a figure they note he gave without data or reference, and one that is internally inconsistent, since 2.5 ms at that velocity covers tens of micrometres rather than a visual field. Cowan's own paper has not been read here (open check 55). Falsifier: a reliably reconstructed expansion whose normalised shape departs materially from that curve. Any such reconstruction has to keep apart a widening tunnel, a rising apparent speed, a brightening light and movement toward a stationary one, which accounts routinely run together. **Derived here.**
+
+- **[P]** **A nearer place to test the magnification step than any near-death corpus.** The condition the shape rests on, a steady cortical speed, can be examined where the wave is scanned rather than recalled. Migraine aura is a cortical wave that makes an expanding visual percept, and Hadjikhani et al. (2001) measured its progress across occipital cortex at 3.5 ± 1.1 mm per minute, congruent with the retinotopy of the percept. That figure is an average over three subjects and five attacks, measured from the wave's point of origin in V3A, so it is extrastriate rather than measured on the V1 map this section uses, and an average across attacks says nothing about whether the speed holds steady within one. No duration check is claimed from it. Their patients' auras ran 22 to 27 and 25 to 35 minutes, the paper's "5 to 20 min" being its own generic statement rather than these attacks, and it does not report how far in eccentricity the aura finally reached, so neither figure can be set against the 11 to 20 minutes this fit gives to reach 20° or the 16 to 31 minutes to fill the field (toy 14.2). The ±1.1 is about 30 % of the figure, so what is measured is a slow and roughly steady wave, not a constant one. Linking wave speed to the retinotopic map in aura is long-established work — Dahlem and Hadjikhani (2009) recover a propagation speed of about 3 mm per minute by reverse retinotopic mapping of aura symptoms, which is this section's own method applied to another percept — so agreement with it is agreement with what is already known, and the novelty here is narrower than the method: it is the curve normalised by fraction of episode elapsed. What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen — $\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies — comparing them by AIC or cross-validated error, and counting the linear-$E$ model winning in most subjects as telling against this account. Two limits hold whatever it returns. The test reaches only as far in eccentricity as the published data goes: the retinotopic maps are centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°, so a reanalysis would cover the early and middle curve and could not touch the half-radius at 84 % or the late rush. Over the range it does reach the shapes still separate, with 10° falling at 76.6 % of elapsed time under this section's prediction against 48.7 % under constant angular speed, normalising to a 20° endpoint (toy 14.2). And whether time-resolved eccentricity traces exist in reusable form has not been established here (open check 56). Even a clean result would license nothing about near-death reports directly; it would show the magnification step sound and leave the application conditional. **Proposed here.**
 - **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
 
 ### Extrapolation: the tunnel as a real physical structure (*Speculative*)
@@ -356,24 +356,40 @@ def sensitivity_block(half_const):
 
 def aura_block():
     """The one measured cortical wave that makes an expanding visual percept.
-    Hadjikhani et al. (2001) give 3.5 +/- 1.1 mm/min across occipital cortex."""
+    Hadjikhani et al. (2001), read in full: three subjects, five attacks."""
     print()
     print("A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):")
-    span = HH_A * np.log((E_EDGE + HH_E2) / (E_START + HH_E2))   # mm of cortex, 0.5 to 90 deg
-    print(f"  crossing {E_START} to {E_EDGE} deg spans {span:.1f} mm of cortex on the V1 fit")
-    for v, lab in ((4.6, "fast end"), (3.5, "central"), (2.4, "slow end")):
-        print(f"    at {v:3.1f} mm/min ({lab:9s}) that takes {span / v:4.1f} min")
-    lo, hi = span / 4.6, span / 2.4
-    print(f"  so the measured range gives {lo:.0f} to {hi:.0f} min to fill the field from "
-          f"{E_START} deg.")
-    print("  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it")
-    print("  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield")
-    print("  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time")
-    print("  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,")
-    print("  and the aura begins in extrastriate cortex (V3A) rather than in V1.")
-    print("  The spread alone is about 30 %, so the measurement shows a slow and roughly steady")
-    print("  wave, not a constant one. Linking wave speed to the retinotopic map in aura is")
-    print("  long-established work, so agreeing with it is no validation of this account.")
+    print("  Their figure is an AVERAGE velocity of 3.5 +/- 1.1 mm/min, measured along the")
+    print("  cortical surface from its point of origin in V3A, over three subjects and five")
+    print("  attacks. It is extrastriate in origin, not measured on the V1 map this section")
+    print("  uses, and an average over attacks is not a within-episode constancy measurement.")
+    print()
+    e_obs = 20.0        # the furthest eccentricity their published time courses reach
+    span20 = HH_A * np.log((e_obs + HH_E2) / (E_START + HH_E2))
+    span90 = HH_A * np.log((E_EDGE + HH_E2) / (E_START + HH_E2))
+    print(f"  On the V1 fit, {E_START} to {e_obs} deg spans {span20:.1f} mm of cortex and "
+          f"{E_START} to {E_EDGE} deg spans {span90:.1f} mm.")
+    print(f"  At 2.4 to 4.6 mm/min that is {span20/4.6:.0f} to {span20/2.4:.0f} min to reach "
+          f"{e_obs} deg, and {span90/4.6:.0f} to {span90/2.4:.0f} min to fill the field.")
+    print("  Their three patients' auras ran 22 to 27 min and 25 to 35 min. The paper's 5 to")
+    print("  20 min is its own generic statement about auras, not these attacks. And it does")
+    print("  not report how far in eccentricity the aura finally reached, so the durations")
+    print("  cannot be set against either figure above: the comparison that an earlier version")
+    print("  of this toy drew, between a time to fill the field and a 5-to-20-min aura, was")
+    print("  wrong in both halves. No plausibility check is claimed here.")
+    print()
+    print("  What their published data does reach is modest. The retinotopic maps are centred")
+    print(f"  at 1.5, 3.8 and 10.3 deg, with one V1 time course at about {e_obs:.0f} deg, so a")
+    print("  reanalysis would cover the early and middle curve and could not touch the half-")
+    print(f"  radius at {100 * time_fraction(E_EDGE / 2):.0f} % or the late rush.")
+    print()
+    print("  Over the range it does reach, the shapes still separate. Normalising to an")
+    print(f"  endpoint of {e_obs:.0f} deg rather than {E_EDGE:.0f}:")
+    f_log = np.log((10.0 + HH_E2) / (E_START + HH_E2)) / np.log((e_obs + HH_E2) / (E_START + HH_E2))
+    f_lin = (10.0 - E_START) / (e_obs - E_START)
+    print(f"    ln(E + {HH_E2}) linear in t puts 10 deg at {100*f_log:.1f} % of elapsed time")
+    print(f"    E linear in t          puts 10 deg at {100*f_lin:.1f} %")
+    print(f"    a separation of {100*(f_log - f_lin):.1f} points, which a handful of traces could tell apart")
     print()
     print("  The discriminating quantity is the shape, not the duration. Three rivals, to be fit")
     print("  to each subject's front eccentricity against time, with the rule fixed beforehand:")
@@ -539,19 +555,30 @@ What the shape rests on. Two of the three parameters are assumptions:
   before 100 %, and its fractions are not these.
 
 A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):
-  crossing 0.5 to 90.0 deg spans 74.1 mm of cortex on the V1 fit
-    at 4.6 mm/min (fast end ) that takes 16.1 min
-    at 3.5 mm/min (central  ) that takes 21.2 min
-    at 2.4 mm/min (slow end ) that takes 30.9 min
-  so the measured range gives 16 to 31 min to fill the field from 0.5 deg.
-  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it
-  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield
-  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time
-  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,
-  and the aura begins in extrastriate cortex (V3A) rather than in V1.
-  The spread alone is about 30 %, so the measurement shows a slow and roughly steady
-  wave, not a constant one. Linking wave speed to the retinotopic map in aura is
-  long-established work, so agreeing with it is no validation of this account.
+  Their figure is an AVERAGE velocity of 3.5 +/- 1.1 mm/min, measured along the
+  cortical surface from its point of origin in V3A, over three subjects and five
+  attacks. It is extrastriate in origin, not measured on the V1 map this section
+  uses, and an average over attacks is not a within-episode constancy measurement.
+
+  On the V1 fit, 0.5 to 20.0 deg spans 48.6 mm of cortex and 0.5 to 90.0 deg spans 74.1 mm.
+  At 2.4 to 4.6 mm/min that is 11 to 20 min to reach 20.0 deg, and 16 to 31 min to fill the field.
+  Their three patients' auras ran 22 to 27 min and 25 to 35 min. The paper's 5 to
+  20 min is its own generic statement about auras, not these attacks. And it does
+  not report how far in eccentricity the aura finally reached, so the durations
+  cannot be set against either figure above: the comparison that an earlier version
+  of this toy drew, between a time to fill the field and a 5-to-20-min aura, was
+  wrong in both halves. No plausibility check is claimed here.
+
+  What their published data does reach is modest. The retinotopic maps are centred
+  at 1.5, 3.8 and 10.3 deg, with one V1 time course at about 20 deg, so a
+  reanalysis would cover the early and middle curve and could not touch the half-
+  radius at 84 % or the late rush.
+
+  Over the range it does reach, the shapes still separate. Normalising to an
+  endpoint of 20 deg rather than 90:
+    ln(E + 0.75) linear in t puts 10 deg at 76.6 % of elapsed time
+    E linear in t          puts 10 deg at 48.7 %
+    a separation of 27.9 points, which a handful of traces could tell apart
 
   The discriminating quantity is the shape, not the duration. Three rivals, to be fit
   to each subject's front eccentricity against time, with the rule fixed beforehand:
