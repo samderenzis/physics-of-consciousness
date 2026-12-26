@@ -21,17 +21,23 @@ def entropy(p):
 
 def main(quick=False):
     cs = np.linspace(0, 1, 11)
-    mis = []
+    mis, hxs, hys, hxys = [], [], [], []
     print("  c    H(X)  H(Y)  H(X,Y)  I(X;Y)")
     for c in cs:
         agree = (1 + c) / 2
         joint = np.array([[agree / 2, (1 - agree) / 2], [(1 - agree) / 2, agree / 2]])
         hx, hy, hxy = entropy(joint.sum(1)), entropy(joint.sum(0)), entropy(joint.ravel())
         mis.append(hx + hy - hxy)
+        hxs.append(hx); hys.append(hy); hxys.append(hxy)
         print(f"{c:4.1f}  {hx:5.2f} {hy:5.2f} {hxy:6.2f}  {mis[-1]:6.3f}")
     fig, ax = plt.subplots(figsize=(6, 3.5))
-    ax.plot(cs, mis, "o-")
-    ax.set(xlabel="correlation c", ylabel="I(X;Y) (bits)", title="Mutual information of two coins")
+    ax.plot(cs, hxys, "s-", color="tab:gray", lw=1.1, label="H(X, Y) joint")
+    assert np.allclose(hxs, hys), "the marginals are equal by construction"
+    ax.plot(cs, hxs, "^-", color="tab:green", lw=1.1, label="H(X) = H(Y), each 1 bit")
+    ax.plot(cs, mis, "o-", color="tab:blue", lw=1.6, label="I(X;Y) = H(X) + H(Y) - H(X,Y)")
+    ax.set(xlabel="correlation c", ylabel="bits", ylim=(-0.05, 2.2),
+           title="Entropy and mutual information of two coins")
+    ax.legend(fontsize=7, loc="lower left", bbox_to_anchor=(0.02, 0.50))
     savefig(fig, __file__)
 
 

@@ -245,7 +245,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 | 2 | [`02_tidal_brain.py`](../toys/16_black_hole/02_tidal_brain.py) | tidal stretching of a body and brain, and the time left to think. |
 | 3 | [`03_infaller_sky.py`](../toys/16_black_hole/03_infaller_sky.py) | what the falling mind sees: a tunnel only if it hovers. |
 | 4 | [`04_page_curve_scrambling.py`](../toys/16_black_hole/04_page_curve_scrambling.py) | where the brain's information goes: Page curve and scrambling. |
-| 5 | [`05_origin_views.py`](../toys/16_black_hole/05_origin_views.py) | one fall, seven origin views: what each says happens and when. |
+| 5 | [`05_origin_views.py`](../toys/16_black_hole/05_origin_views.py) | one fall, four families of origin view: what each says happens and when. |
 
 <details>
 <summary><b>Level 1: <code>01_proper_time.py</code></b> (code, output, figure)</summary>
@@ -1243,7 +1243,7 @@ Scrambling against the interior clock
 <summary><b>Level 5: <code>05_origin_views.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 5 - one fall, seven origin views: what each says happens and when.
+"""Level 5 - one fall, four families of origin view: what each says happens and when.
 Status: [Proposed here] (labels as in the README's label table).
 
 MIXED STATUS. The clocks are established physics; the mapping from each
@@ -1315,13 +1315,15 @@ def main(quick=False):
         "scrambler (parity of others)": [xor_of(1, 2, 3), xor_of(0, 2, 3), xor_of(0, 1, 3), xor_of(0, 1, 2)],
         "frozen (each node copies itself)": [copy_of(0), copy_of(1), copy_of(2), copy_of(3)],
     }
+    phis = {}
     for name, gates in nets.items():
         val, _ = phi(gates, 4)
+        phis[name] = val
         print(f"IIT toy Phi, {name:34s} {val:.3f} bits")
 
     ms = np.logspace(0, 11, 80 if quick else 300)
     L = [ledger(m) for m in ms]
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16.2, 4))
     ax[0].loglog(ms, [max(x["exp_smooth"], 1e-6) for x in L], label="brain-based, smooth horizon")
     ax[0].loglog(ms, [x["tau_in"] for x in L], "k:", lw=0.8, label="horizon to singularity")
     ax[0].axhline(0.3, color="gray", ls="--", lw=0.8, label="one moment of access (0.3 s)")
@@ -1333,6 +1335,18 @@ def main(quick=False):
     ax[1].loglog(ms, [x["t_page"] for x in L], label="Page time")
     ax[1].set(xlabel="black hole mass (Msun)", ylabel="far-observer time (s)",
               title="When information is mixed, hidden and returned")
+
+    short = {"brain-like (recurrent majority)": "brain-like\n(recurrent majority)",
+             "scrambler (parity of others)": "scrambler\n(parity of others)",
+             "frozen (each node copies itself)": "frozen\n(each copies itself)"}
+    keys = list(phis)
+    ax[2].bar([short[k] for k in keys], [phis[k] for k in keys],
+              color=["tab:blue", "tab:red", "0.7"], width=0.55)
+    for x, k in enumerate(keys):
+        ax[2].text(x, phis[k] + 0.04, f"{phis[k]:.2f}", ha="center", fontsize=9)
+    ax[2].set(ylabel="toy Phi (bits)", title="IIT cannot call a scrambling horizon unconscious")
+    ax[2].margins(y=0.18)
+    ax[2].tick_params(axis="x", labelsize=7)
     ax[1].legend(fontsize=7)
     savefig(fig, __file__)
 
@@ -1357,7 +1371,7 @@ IIT toy Phi, scrambler (parity of others)       1.838 bits
 IIT toy Phi, frozen (each node copies itself)   0.000 bits
 ```
 
-![one fall, seven origin views: what each says happens and when](../figures/16_black_hole/05_origin_views.png)
+![one fall, four families of origin view: what each says happens and when](../figures/16_black_hole/05_origin_views.png)
 
 *Limits:* Schematic timelines for each view; the views are summarised, not simulated.
 

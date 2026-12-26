@@ -43,7 +43,7 @@ def main(quick=False):
     print("Assumes E_G adds linearly over independent tubulins (an Orch OR modelling choice).")
 
     lam = np.linspace(0, 4, 400)
-    fig, ax = plt.subplots(1, 2, figsize=(10, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(14.4, 4))
     ax[0].plot(lam, e_g_sphere(1.0, 1.0, lam) / G, color="tab:blue")
     ax[0].axvline(2, ls=":", color="gray")
     ax[0].set(xlabel="displacement d / R", ylabel="E_G / (G m^2 / R)", title="Self-energy of a displaced sphere")
@@ -56,6 +56,18 @@ def main(quick=False):
     ax[1].axvline(np.log10(0.025), color="k", ls="--", label="25 ms")
     ax[1].set(xlabel="log10 tau (s), d = 2R", title="Penrose collapse time by object")
     ax[1].legend()
+
+    models = ["(a) protein as\none smooth sphere", "(b) mass in nuclei,\neach moved by its own diameter"]
+    counts = [n_smooth, n_nuc]
+    ax[2].barh(models, np.log10(counts), color=["tab:blue", "tab:green"])
+    for y, n in enumerate(counts):
+        ax[2].text(np.log10(n) / 2, y, f"{n:.1e}", ha="center", va="center",
+                   color="white", fontsize=9)
+    ax[2].annotate(f"a factor of {n_smooth / n_nuc:.0f} between the two",
+                   xy=(0.5, 0.5), xycoords="axes fraction", ha="center", fontsize=8)
+    ax[2].set(xlabel="log10 tubulins that must be superposed for tau = 25 ms",
+              title="The count depends on the mass model")
+    ax[2].tick_params(axis="y", labelsize=7)
     savefig(fig, __file__)
 
 

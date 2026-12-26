@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.6.4, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.7.0, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -1347,7 +1347,7 @@ def main(quick=False):
     print("Assumes E_G adds linearly over independent tubulins (an Orch OR modelling choice).")
 
     lam = np.linspace(0, 4, 400)
-    fig, ax = plt.subplots(1, 2, figsize=(10, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(14.4, 4))
     ax[0].plot(lam, e_g_sphere(1.0, 1.0, lam) / G, color="tab:blue")
     ax[0].axvline(2, ls=":", color="gray")
     ax[0].set(xlabel="displacement d / R", ylabel="E_G / (G m^2 / R)", title="Self-energy of a displaced sphere")
@@ -1360,6 +1360,18 @@ def main(quick=False):
     ax[1].axvline(np.log10(0.025), color="k", ls="--", label="25 ms")
     ax[1].set(xlabel="log10 tau (s), d = 2R", title="Penrose collapse time by object")
     ax[1].legend()
+
+    models = ["(a) protein as\none smooth sphere", "(b) mass in nuclei,\neach moved by its own diameter"]
+    counts = [n_smooth, n_nuc]
+    ax[2].barh(models, np.log10(counts), color=["tab:blue", "tab:green"])
+    for y, n in enumerate(counts):
+        ax[2].text(np.log10(n) / 2, y, f"{n:.1e}", ha="center", va="center",
+                   color="white", fontsize=9)
+    ax[2].annotate(f"a factor of {n_smooth / n_nuc:.0f} between the two",
+                   xy=(0.5, 0.5), xycoords="axes fraction", ha="center", fontsize=8)
+    ax[2].set(xlabel="log10 tubulins that must be superposed for tau = 25 ms",
+              title="The count depends on the mass model")
+    ax[2].tick_params(axis="y", labelsize=7)
     savefig(fig, __file__)
 
 
@@ -1727,7 +1739,7 @@ Against the [physics held fixed](#physics-held-fixed):
 |---|---|---|
 | 1 | [`01_information_basics.py`](../toys/02_iit/01_information_basics.py) | entropy and mutual information, the raw material of Phi. |
 | 2 | [`02_two_node_phi.py`](../toys/02_iit/02_two_node_phi.py) | Phi for the simplest systems: two nodes, wired four ways. |
-| 3 | [`03_architectures.py`](../toys/02_iit/03_architectures.py) | Phi across network architectures: chains, rings and dense recurrent nets. |
+| 3 | [`03_architectures.py`](../toys/02_iit/03_architectures.py) | Phi across network architectures, and what an exact Phi would cost. |
 | 4 | [`04_random_networks.py`](../toys/02_iit/04_random_networks.py) | Phi of random networks as connection density and noise change. |
 | 5 | [`05_unconscious_expander.py`](../toys/02_iit/05_unconscious_expander.py) | Aaronson's "unconscious expander" objection in miniature. |
 
@@ -1758,17 +1770,23 @@ def entropy(p):
 
 def main(quick=False):
     cs = np.linspace(0, 1, 11)
-    mis = []
+    mis, hxs, hys, hxys = [], [], [], []
     print("  c    H(X)  H(Y)  H(X,Y)  I(X;Y)")
     for c in cs:
         agree = (1 + c) / 2
         joint = np.array([[agree / 2, (1 - agree) / 2], [(1 - agree) / 2, agree / 2]])
         hx, hy, hxy = entropy(joint.sum(1)), entropy(joint.sum(0)), entropy(joint.ravel())
         mis.append(hx + hy - hxy)
+        hxs.append(hx); hys.append(hy); hxys.append(hxy)
         print(f"{c:4.1f}  {hx:5.2f} {hy:5.2f} {hxy:6.2f}  {mis[-1]:6.3f}")
     fig, ax = plt.subplots(figsize=(6, 3.5))
-    ax.plot(cs, mis, "o-")
-    ax.set(xlabel="correlation c", ylabel="I(X;Y) (bits)", title="Mutual information of two coins")
+    ax.plot(cs, hxys, "s-", color="tab:gray", lw=1.1, label="H(X, Y) joint")
+    assert np.allclose(hxs, hys), "the marginals are equal by construction"
+    ax.plot(cs, hxs, "^-", color="tab:green", lw=1.1, label="H(X) = H(Y), each 1 bit")
+    ax.plot(cs, mis, "o-", color="tab:blue", lw=1.6, label="I(X;Y) = H(X) + H(Y) - H(X,Y)")
+    ax.set(xlabel="correlation c", ylabel="bits", ylim=(-0.05, 2.2),
+           title="Entropy and mutual information of two coins")
+    ax.legend(fontsize=7, loc="lower left", bbox_to_anchor=(0.02, 0.50))
     savefig(fig, __file__)
 
 
@@ -1853,7 +1871,7 @@ XOR pair (A=B, B=A xor B)          Phi =  0.919 bits   weakest cut (0,) -> (1,)
 <summary><b>Level 3: <code>03_architectures.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - Phi across network architectures: chains, rings and dense recurrent nets.
+"""Level 3 - Phi across network architectures, and what an exact Phi would cost.
 Status: [Contested] (labels as in the README's label table).
 
 For 3 to 6 nodes it compares a feed-forward chain, a copy ring, an XOR ring
@@ -2050,7 +2068,7 @@ Lloyd's bound on the observable universe is 1e+120 elementary operations;
   at that rate a year reaches n = 21 (the toy's own search grows as 4^n)
 ```
 
-![Phi across network architectures: chains, rings and dense recurrent nets](../figures/02_iit/03_architectures.png)
+![Phi across network architectures, and what an exact Phi would cost](../figures/02_iit/03_architectures.png)
 
 *Limits:* Toy Phi on three to six nodes; rankings of large networks are not tested. The cost block counts (subset, bipartition) pairs for IIT's search and directed cuts for this toy's own measure; both are counts of evaluations, not of machine instructions, and real implementations prune. IIT 4.0 partitions differently, so the 3^n count is for a 3.0-style search. The two timing figures are measured on whichever machine built the README and will differ elsewhere.
 
@@ -3538,7 +3556,7 @@ Against the [physics held fixed](#physics-held-fixed):
 | Level | File | What it shows |
 |---|---|---|
 | 1 | [`01_bistable_unit.py`](../toys/05_global_workspace/01_bistable_unit.py) | the core of "ignition": one self-exciting population with two stable states. |
-| 2 | [`02_ignition_hysteresis.py`](../toys/05_global_workspace/02_ignition_hysteresis.py) | ignition and hysteresis: the workspace switches on late and off late. |
+| 2 | [`02_ignition_hysteresis.py`](../toys/05_global_workspace/02_ignition_hysteresis.py) | ignition and hysteresis, and whether the loop is long enough to carry them. |
 | 3 | [`03_masking_threshold.py`](../toys/05_global_workspace/03_masking_threshold.py) | visibility under masking: a sharp threshold in "seen" reports. |
 | 4 | [`04_attentional_blink.py`](../toys/05_global_workspace/04_attentional_blink.py) | the attentional blink from a workspace that holds one thing at a time. |
 | 5 | [`05_cogitate_predictions.py`](../toys/05_global_workspace/05_cogitate_predictions.py) | the two theories' preregistered predictions in the 2025 adversarial test. |
@@ -3760,7 +3778,7 @@ How precisely the threshold has to be known to recover that:
 <summary><b>Level 2: <code>02_ignition_hysteresis.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - ignition and hysteresis: the workspace switches on late and off late.
+"""Level 2 - ignition and hysteresis, and whether the loop is long enough to carry them.
 Status: [Contested] (labels as in the README's label table).
 
 Integrates tau dx/dt = -x + S(w x + I(t) - theta) while the input ramps up and
@@ -3902,7 +3920,7 @@ the block above used tau = 20 ms; 7 of 16 pairs land in 15 to 50 ms:
 the interhemispheric route costs 142 ms a loop, 7.1 times the tau used above, so it cannot be the loop that ignites
 ```
 
-![ignition and hysteresis: the workspace switches on late and off late](../figures/05_global_workspace/02_ignition_hysteresis.png)
+![ignition and hysteresis, and whether the loop is long enough to carry them](../figures/05_global_workspace/02_ignition_hysteresis.png)
 
 *Limits:* Single-population rate model; no thalamus or long-range anatomy. The loop-time block is arithmetic on measured velocities, not a simulation: the four velocities are from rabbit somatosensory cortex and are applied to human path lengths, the 1 ms synaptic delay is assumed (textbook range 0.5 to 2 ms), the path lengths are round numbers rather than tractography, and a real loop may cross more than two synapses, which would lengthen every cell in the table.
 
@@ -5973,8 +5991,7 @@ T =   310 K: lambda_th =    6.6 pm; tau at 1 nm = 1.0e-13 s, at 0.1 pm = 4.3e-10
 <summary><b>Level 4: <code>04_integration_vs_independence.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 4 - Tegmark's (2015) tension: a conscious system must be integrated
-yet independent.
+"""Level 4 - Tegmark's (2015) tension: a conscious system must be integrated yet independent.
 Status: [Speculative] (labels as in the README's label table).
 
 Two linear-Gaussian units x_A, x_B evolve as x_{t+1} = W x_t + noise, with
@@ -7742,7 +7759,8 @@ def main(quick=False):
     gen = rng(72)
     I = np.logspace(0, 3, 15)
     fig, ax = plt.subplots(figsize=(6.5, 4))
-    for name, a in [("brightness", 0.33), ("loudness", 0.67), ("electric shock", 3.5)]:
+    for (name, a), colour in zip([("brightness", 0.33), ("loudness", 0.67), ("electric shock", 3.5)],
+                                 ["tab:blue", "tab:orange", "tab:green"]):
         Itest = I if a < 1 else np.linspace(1, 3, 15)
         S = Itest**a * np.exp(gen.normal(0, 0.1, size=len(Itest)))
         # Stevens fit: log S = log k + a log I
@@ -7756,9 +7774,16 @@ def main(quick=False):
 
         print(f"{name:15s}: fitted exponent {c_st[1]:.2f} (true {a}); variance explained "
               f"Stevens {r2(np.exp(A @ c_st)):.3f}, Fechner {r2(A @ c_fe):.3f}")
-        ax.loglog(Itest, S, "o", label=f"{name} data")
-        ax.loglog(Itest, np.exp(A @ c_st), "-", lw=0.8)
-    ax.set(xlabel="stimulus intensity", ylabel="estimated magnitude", title="Stevens' power law (lines)")
+        ax.loglog(Itest, S, "o", color=colour, label=f"{name} data")
+        ax.loglog(Itest, np.exp(A @ c_st), "-", lw=1.1, color=colour)
+        fech = A @ c_fe
+        pos = fech > 0
+        ax.loglog(Itest[pos], fech[pos], "--", lw=1.1, color=colour)
+        if not pos.all():
+            print(f"{name:15s}: Fechner's fit goes non-positive below I = {Itest[~pos].max():.2f}, "
+                  f"so {(~pos).sum()} of {len(Itest)} points are off a log axis")
+    ax.set(xlabel="stimulus intensity", ylabel="estimated magnitude",
+           title="Stevens' power law (solid) against Fechner's logarithm (dashed)")
     ax.legend(fontsize=8)
     savefig(fig, __file__)
 
@@ -7771,8 +7796,11 @@ Output of `python run_toys.py 11/02 -v`:
 
 ```text
 brightness     : fitted exponent 0.34 (true 0.33); variance explained Stevens 0.987, Fechner 0.904
+brightness     : Fechner's fit goes non-positive below I = 1.00, so 1 of 15 points are off a log axis
 loudness       : fitted exponent 0.68 (true 0.67); variance explained Stevens 0.996, Fechner 0.722
+loudness       : Fechner's fit goes non-positive below I = 2.68, so 3 of 15 points are off a log axis
 electric shock : fitted exponent 3.50 (true 3.5); variance explained Stevens 0.977, Fechner 0.817
+electric shock : Fechner's fit goes non-positive below I = 1.14, so 2 of 15 points are off a log axis
 ```
 
 ![psychophysics: Fechner's logarithm versus Stevens' power law](../figures/11_abandoned_physics/02_fechner_vs_stevens.png)
@@ -12277,7 +12305,7 @@ The spectral slope reaches three sections at once. Section 19 is built on power 
 | Level | File | What it shows |
 |---|---|---|
 | 1 | [`01_pci_threshold.py`](../toys/31_measured_correlations/01_pci_threshold.py) | the perturbational complexity cutoff: what it separates and what it does not. |
-| 2 | [`02_physical_cutoffs.py`](../toys/31_measured_correlations/02_physical_cutoffs.py) | five physical quantities with measured cutoffs on consciousness. |
+| 2 | [`02_physical_cutoffs.py`](../toys/31_measured_correlations/02_physical_cutoffs.py) | of five measured cutoffs, the two that can be paired: causal structure and energy. |
 | 3 | [`03_lorentz_labyrinth.py`](../toys/31_measured_correlations/03_lorentz_labyrinth.py) | the one magnetic field known to move a sense organ, scaled down. |
 | 4 | [`04_induction_threshold.py`](../toys/31_measured_correlations/04_induction_threshold.py) | induced electric field: the one route a weak oscillating field has. |
 | 5 | [`05_effect_size_and_power.py`](../toys/31_measured_correlations/05_effect_size_and_power.py) | two large unreplicated effects, and what it would take to confirm them. |
@@ -12461,7 +12489,7 @@ also why a low PCI on its own is weaker evidence than a high one.
 <summary><b>Level 2: <code>02_physical_cutoffs.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - five physical quantities with measured cutoffs on consciousness.
+"""Level 2 - of five measured cutoffs, the two that can be paired: causal structure and energy.
 Status: [Established] for the published figures, [Conjecture] for the comparisons drawn from them.
 
 Five groups measured five different physical quantities and each found a
@@ -12903,7 +12931,7 @@ on one cohort, which is why the comparison above is labelled a conjecture.
    NOT MEASURED: neither abstract reports a knee, so this is a reading to be checked.
 ```
 
-![five physical quantities with measured cutoffs on consciousness](../figures/31_measured_correlations/02_physical_cutoffs.png)
+![of five measured cutoffs, the two that can be paired: causal structure and energy](../figures/31_measured_correlations/02_physical_cutoffs.png)
 
 *Limits:* The four quantities come from four papers; the two clinical cutoffs rest on overlapping but not identical cohorts, and the joint-rule bounds assume nothing about their overlap. The temperature comparison puts a dog's temperature coefficient against human cooling temperatures, and treats cerebral metabolism as a single quantity that cooling scales uniformly. The band on the functional share carries one published standard deviation, the silent coefficient's; the shutting-down coefficient of 4.53 is quoted in the source without one, so the band is narrower than the measurement warrants, and the two intervals are treated as independent although they come from the same laboratory and preparation.
 
@@ -18316,8 +18344,7 @@ what shared context carries, from the author's nearest experience
 <summary><b>Level 3: <code>03_power_and_bayes.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - how much data a 32 % versus 25 % effect needs, and what the
-data say.
+"""Level 3 - how much data a 32 % versus 25 % effect needs, and what the data say.
 Status: [Established] (labels as in the README's label table).
 
 Four-choice ganzfeld trials have a 25 % chance hit rate. Meta-analyses
@@ -18488,13 +18515,27 @@ def main(quick=False):
         print(f"{k}/{n} hits (32%): BF10 = {bf10(k, n, 0.25):.3g}")
     n_tp, k_tp = 37836, int(round(0.4989 * 37836))
     print(f"Transparent Psi: {k_tp}/{n_tp} = 49.89%: BF01 = {1 / bf10(k_tp, n_tp, 0.5):.3g} in favour of chance")
-    fig, ax = plt.subplots(figsize=(6.5, 4))
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.6, 4))
     ax.plot(ns, pw)
     ax.axhline(0.8, color="k", ls=":")
     ax.axvline(MW_TRIALS, color="tab:red", ls="--", lw=0.9,
                label=f"the 1999 null: {MW_TRIALS:,} trials")
-    ax.set(xlabel="number of trials", ylabel="power", title="Power to detect 32% vs 25%")
+    ax.set(xlabel="number of trials", ylabel="power", title="How much data it needs")
     ax.legend(fontsize=8)
+
+    # what the data say: evidence accumulating if the 32 % rate were real
+    bf_ns = np.unique(np.logspace(np.log10(50), np.log10(3000),
+                                  12 if quick else 30).astype(int))
+    bfs = [bf10(int(round(0.32 * n)), int(n), 0.25) for n in bf_ns]
+    bx.loglog(bf_ns, bfs, "o-", color="tab:blue", ms=4, label="a sustained 32 % rate")
+    bx.axhline(1, color="0.5", ls=":", lw=0.9)
+    bx.text(bf_ns[-1], 1.6, "no evidence either way", fontsize=7, color="0.4", ha="right")
+    bf01_tp = 1 / bf10(k_tp, n_tp, 0.5)
+    bx.axhline(1 / bf01_tp, color="tab:red", ls="--", lw=1.1,
+               label=f"Transparent Psi, {n_tp:,} trials:\nBF01 = {bf01_tp:.3g} for chance")
+    bx.set(xlabel="number of trials", ylabel="Bayes factor BF10 (for an effect)",
+           title="What the data say")
+    bx.legend(fontsize=7, loc="upper left")
     savefig(fig, __file__)
     _bound, _smallest, _need, band = ganzfeld_null_block()
     print(f"[figure] the null is silent across a band of {band * 100:.2f} points")
@@ -18538,8 +18579,7 @@ The 1999 ganzfeld null priced (30 studies, 1,198 trials, chance 25 %)
 <summary><b>Level 4: <code>04_optional_stopping_file_drawer.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 4 - how a true null can look like an effect: optional stopping and
-the file drawer.
+"""Level 4 - how a true null can look like an effect: optional stopping and the file drawer.
 Status: [Established] (labels as in the README's label table).
 
 Simulate many labs running four-choice studies where the true hit rate is
@@ -18622,8 +18662,7 @@ publish 100% of null results: 20000 studies published, pooled hit rate 25.0%
 <summary><b>Level 5: <code>05_tuning_and_decisive_test.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 5 - taking "tuning into a frequency" literally, and designing the
-decisive test.
+"""Level 5 - taking "tuning into a frequency" literally, and designing the decisive test.
 Status: [Speculative] (labels as in the README's label table).
 
 Hypothesis (as framed for this study): a receiver can pick up a sender's mental
@@ -19440,8 +19479,7 @@ noise level x16.0: bright disc reaches half brightness at  90.0 deg
 <summary><b>Level 5: <code>05_hypoxia_timeline.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 5 - a timeline of tunnel vision, tunnel imagery and loss of
-consciousness after the heart stops (illustrative model).
+"""Level 5 - a timeline of tunnel vision, tunnel imagery and loss of consciousness after the heart stops (illustrative model).
 Status: [Contested] (labels as in the README's label table).
 
 After cardiac arrest, brain oxygen falls roughly exponentially (time constant
@@ -21022,7 +21060,7 @@ def main(quick=False):
     finals = np.array(finals)
     print(f"(c) {events} null events, Stouffer z (mean over {reps} runs): every analysis fixed in advance "
           f"{finals[:, 0].mean():+.2f}; best of 4 choices in 30 % of events {finals[:, 1].mean():+.2f}")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16, 4))
     e = np.logspace(-5, -3, 30)
     ax[0].loglog(e, bits_needed(e))
     ax[0].set(xlabel="bias per bit eps", ylabel="bits needed", title="How many bits a tiny bias needs")
@@ -21031,6 +21069,21 @@ def main(quick=False):
     ax[1].axhline(0, color="k", lw=0.8)
     ax[1].set(xlabel="events", ylabel="cumulative Stouffer z", title="Null data, flexible event analysis")
     ax[1].legend()
+
+    # drift: the same hardware warm-up, read two ways
+    names = ["interleaved\n(conditions shuffled)", "blocked\n(one condition at a time)"]
+    zs_drift = [out["interleaved"], out["blocked"]]
+    ax[2].bar(names, zs_drift, color=["tab:green", "tab:red"], width=0.55)
+    for x, z in enumerate(zs_drift):
+        ax[2].text(x, z + (0.5 if z >= 0 else -0.9), f"z = {z:+.2f}", ha="center", fontsize=9)
+    ax[2].axhline(0, color="k", lw=0.8)
+    for lev in (1.96, -1.96):
+        ax[2].axhline(lev, color="0.5", ls=":", lw=0.9)
+    ax[2].text(-0.45, 2.1, "p = 0.05", fontsize=7, color="0.4", ha="left")
+    ax[2].set(ylabel="high minus low, in sigma",
+              title="The same drift, read two ways")
+    ax[2].margins(y=0.22)
+    ax[2].tick_params(axis="x", labelsize=8)
     savefig(fig, __file__)
     print()
     cost_mild, cost_fine = whitening_block()
@@ -32005,7 +32058,7 @@ Against the [physics held fixed](#physics-held-fixed):
 | 2 | [`02_tidal_brain.py`](../toys/16_black_hole/02_tidal_brain.py) | tidal stretching of a body and brain, and the time left to think. |
 | 3 | [`03_infaller_sky.py`](../toys/16_black_hole/03_infaller_sky.py) | what the falling mind sees: a tunnel only if it hovers. |
 | 4 | [`04_page_curve_scrambling.py`](../toys/16_black_hole/04_page_curve_scrambling.py) | where the brain's information goes: Page curve and scrambling. |
-| 5 | [`05_origin_views.py`](../toys/16_black_hole/05_origin_views.py) | one fall, seven origin views: what each says happens and when. |
+| 5 | [`05_origin_views.py`](../toys/16_black_hole/05_origin_views.py) | one fall, four families of origin view: what each says happens and when. |
 
 <details>
 <summary><b>Level 1: <code>01_proper_time.py</code></b> (code, output, figure)</summary>
@@ -33003,7 +33056,7 @@ Scrambling against the interior clock
 <summary><b>Level 5: <code>05_origin_views.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 5 - one fall, seven origin views: what each says happens and when.
+"""Level 5 - one fall, four families of origin view: what each says happens and when.
 Status: [Proposed here] (labels as in the README's label table).
 
 MIXED STATUS. The clocks are established physics; the mapping from each
@@ -33075,13 +33128,15 @@ def main(quick=False):
         "scrambler (parity of others)": [xor_of(1, 2, 3), xor_of(0, 2, 3), xor_of(0, 1, 3), xor_of(0, 1, 2)],
         "frozen (each node copies itself)": [copy_of(0), copy_of(1), copy_of(2), copy_of(3)],
     }
+    phis = {}
     for name, gates in nets.items():
         val, _ = phi(gates, 4)
+        phis[name] = val
         print(f"IIT toy Phi, {name:34s} {val:.3f} bits")
 
     ms = np.logspace(0, 11, 80 if quick else 300)
     L = [ledger(m) for m in ms]
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16.2, 4))
     ax[0].loglog(ms, [max(x["exp_smooth"], 1e-6) for x in L], label="brain-based, smooth horizon")
     ax[0].loglog(ms, [x["tau_in"] for x in L], "k:", lw=0.8, label="horizon to singularity")
     ax[0].axhline(0.3, color="gray", ls="--", lw=0.8, label="one moment of access (0.3 s)")
@@ -33093,6 +33148,18 @@ def main(quick=False):
     ax[1].loglog(ms, [x["t_page"] for x in L], label="Page time")
     ax[1].set(xlabel="black hole mass (Msun)", ylabel="far-observer time (s)",
               title="When information is mixed, hidden and returned")
+
+    short = {"brain-like (recurrent majority)": "brain-like\n(recurrent majority)",
+             "scrambler (parity of others)": "scrambler\n(parity of others)",
+             "frozen (each node copies itself)": "frozen\n(each copies itself)"}
+    keys = list(phis)
+    ax[2].bar([short[k] for k in keys], [phis[k] for k in keys],
+              color=["tab:blue", "tab:red", "0.7"], width=0.55)
+    for x, k in enumerate(keys):
+        ax[2].text(x, phis[k] + 0.04, f"{phis[k]:.2f}", ha="center", fontsize=9)
+    ax[2].set(ylabel="toy Phi (bits)", title="IIT cannot call a scrambling horizon unconscious")
+    ax[2].margins(y=0.18)
+    ax[2].tick_params(axis="x", labelsize=7)
     ax[1].legend(fontsize=7)
     savefig(fig, __file__)
 
@@ -33117,7 +33184,7 @@ IIT toy Phi, scrambler (parity of others)       1.838 bits
 IIT toy Phi, frozen (each node copies itself)   0.000 bits
 ```
 
-![one fall, seven origin views: what each says happens and when](../figures/16_black_hole/05_origin_views.png)
+![one fall, four families of origin view: what each says happens and when](../figures/16_black_hole/05_origin_views.png)
 
 *Limits:* Schematic timelines for each view; the views are summarised, not simulated.
 
@@ -34167,7 +34234,7 @@ Against the [physics held fixed](#physics-held-fixed):
 | 1 | [`01_cosmic_web_vs_neural_graph.py`](../toys/19_biology_meets_cosmology/01_cosmic_web_vs_neural_graph.py) | the cosmic web and a neural tissue slice as graphs, with the right null. |
 | 2 | [`02_criticality_test.py`](../toys/19_biology_meets_cosmology/02_criticality_test.py) | is it critical, or only a power law? The same test at any scale. |
 | 3 | [`03_coarse_graining_both_scales.py`](../toys/19_biology_meets_cosmology/03_coarse_graining_both_scales.py) | one renormalisation procedure, run on a neural population and on the cosmic web. |
-| 4 | [`04_dissipation_ladder.py`](../toys/19_biology_meets_cosmology/04_dissipation_ladder.py) | energy flow through stars, galaxies, bodies and brains. |
+| 4 | [`04_dissipation_ladder.py`](../toys/19_biology_meets_cosmology/04_dissipation_ladder.py) | energy flow through stars, galaxies, bodies and brains, against conscious level. |
 | 5 | [`05_capacity_and_cosmic_selection.py`](../toys/19_biology_meets_cosmology/05_capacity_and_cosmic_selection.py) | how much a brain and a universe can compute, and selection among universes. |
 
 <details>
@@ -34826,7 +34893,7 @@ a match between two exponents is only evidence of a shared fixed point if neithe
 <summary><b>Level 4: <code>04_dissipation_ladder.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 4 - energy flow through stars, galaxies, bodies and brains.
+"""Level 4 - energy flow through stars, galaxies, bodies and brains, against conscious level.
 Status: [Established] (labels as in the README's label table).
 
 ESTABLISHED THERMODYNAMICS (dissipative structures, Prigogine; free-energy
@@ -35005,7 +35072,7 @@ how far above the thermodynamic floor the brain runs (DERIVED HERE):
   and nothing here changes the use of the bound as a floor in sections 13, 19 and 22
 ```
 
-![energy flow through stars, galaxies, bodies and brains](../figures/19_biology_meets_cosmology/04_dissipation_ladder.png)
+![energy flow through stars, galaxies, bodies and brains, against conscious level](../figures/19_biology_meets_cosmology/04_dissipation_ladder.png)
 
 *Limits:* Order-of-magnitude energy rates from standard values. The thermodynamic-floor block divides a measured oxygen cost by an assumed neuron density, so its per-spike energy carries that assumption and is the whole cost of a spike including its postsynaptic effects, several times the figure usually quoted for the axonal spike alone; the oxidative yield of 478 kJ per mole of O2 is the textbook value for glucose and the measurement is rodent grey matter applied to a human 20 W budget.
 
@@ -35079,7 +35146,9 @@ def capacities():
     print(f"      brain, ~10 brain-wide cycles per second for 80 years: {cyc_brain:.1e}")
     print(f"      10 Mpc filament, at light speed over the age of the universe: {cyc_light:.0f}")
     print(f"      10 Mpc filament, at galaxy speeds (300 km/s): {cyc_dyn:.2f}")
-    return ops_u, bits_u
+    return {"ops_u": ops_u, "bits_u": bits_u, "ml_b": ml_b, "land_b": land_b,
+            "syn_b": syn_b, "life": life, "cyc_brain": cyc_brain,
+            "cyc_light": cyc_light, "cyc_dyn": cyc_dyn}
 
 
 def bh_count(p):
@@ -35102,7 +35171,7 @@ def evolve(g, gens=60, cap=400, sigma=0.02):
 
 
 def main(quick=False):
-    capacities()
+    cap = capacities()
     g = rng(1992)
     pop, hist = evolve(g, gens=30 if quick else 60)
     print("(b) cosmological natural selection on a toy black-hole landscape")
@@ -35112,7 +35181,18 @@ def main(quick=False):
     lower = np.mean(bh_count(best + 0.03 * dirs) < bh_count(best))
     print(f"    fittest universe at constants ({best[0]:.3f}, {best[1]:.3f}); "
           f"{lower:.0%} of small changes to its constants lower the count")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16.2, 4))
+    bars = [("universe,\nMargolus-Levitin,\nsince the Big Bang", cap["ops_u"], "tab:purple"),
+            ("brain ceiling,\nMargolus-Levitin,\nover 80 years", cap["ml_b"] * cap["life"], "0.6"),
+            ("brain ceiling,\nLandauer at 20 W,\nover 80 years", cap["land_b"] * cap["life"], "0.6"),
+            ("brain actual,\nsynaptic events,\nover 80 years", cap["syn_b"] * cap["life"], "tab:blue")]
+    ax[2].barh([b[0] for b in bars], [np.log10(b[1]) for b in bars],
+               color=[b[2] for b in bars])
+    for y, (_, v, _c) in enumerate(bars):
+        ax[2].text(np.log10(v) + 1.5, y, f"{v:.0e}", va="center", fontsize=8)
+    ax[2].set(xlabel="log10 operations", xlim=(0, 130),
+              title="What a brain and a universe can compute")
+    ax[2].tick_params(axis="y", labelsize=6)
     xx, yy = np.meshgrid(np.linspace(0, 1, 200), np.linspace(0, 1, 200))
     ax[0].contourf(xx, yy, bh_count(np.dstack([xx, yy])), 20, cmap="viridis")
     ax[0].plot(pop[:, 0], pop[:, 1], "w.", ms=2)
@@ -42415,6 +42495,24 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.7.0 is the figure audit. Every one of the 191 figures was read against its own
+caption, which is not a separate string but the first line of the toy's docstring, so that
+checking a figure against its caption is the same act as checking a toy against its docstring.
+Two faults came out of it. Five captions had been cut mid-sentence, because a docstring's first
+line had wrapped and the build took only the first line: a reader of the published pages saw
+"a conscious system must be integrated" and nothing more. Those are joined. Twelve more figures
+disagreed with their captions, and eleven are now fixed. Eight of the twelve were one habit: the
+toy worked out both sides of the comparison its caption named, printed both, and plotted one, so
+that the Fechner fit, the Bayes factors, the drift analysis, the entropies, the two tubulin mass
+models, the compute-capacity ledger and the IIT scores existed only in text output. Those are
+now drawn. Three captions claimed less than their figure delivered and were widened, and one
+claimed more than the toy computes: toy 16.5 said seven origin views where the toy covers four
+families, and the caption now says four. One fault is left: toy 1.5 promises a microtubule
+lattice that it has never drawn, which needs a panel built rather than a line added. Every fault
+was in sections 1 to 20; sections 21 to 39 carried none. A colour fault turned up on the way:
+in toy 11.2 each fitted line took the next series' colour rather than its own data's, so three
+fits were drawn in the wrong three colours.
+
 Version 1.6.4 adds this paragraph and nothing else. Versions 1.6.0 to 1.6.2 were developed in sequence and published together as 1.6.3, so the repository carries one release and one DOI for the four. Each is described separately below because each did a separate thing, and the record is of the work rather than of the tags.
 
 Version 1.6.3 asks of section 16 the question that no identifier check can ask: not whether a
@@ -42749,7 +42847,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.6.4, built 2026-12-26. Not peer reviewed.
+Working draft v1.7.0, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 

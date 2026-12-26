@@ -312,7 +312,8 @@ def main(quick=False):
     gen = rng(72)
     I = np.logspace(0, 3, 15)
     fig, ax = plt.subplots(figsize=(6.5, 4))
-    for name, a in [("brightness", 0.33), ("loudness", 0.67), ("electric shock", 3.5)]:
+    for (name, a), colour in zip([("brightness", 0.33), ("loudness", 0.67), ("electric shock", 3.5)],
+                                 ["tab:blue", "tab:orange", "tab:green"]):
         Itest = I if a < 1 else np.linspace(1, 3, 15)
         S = Itest**a * np.exp(gen.normal(0, 0.1, size=len(Itest)))
         # Stevens fit: log S = log k + a log I
@@ -326,9 +327,16 @@ def main(quick=False):
 
         print(f"{name:15s}: fitted exponent {c_st[1]:.2f} (true {a}); variance explained "
               f"Stevens {r2(np.exp(A @ c_st)):.3f}, Fechner {r2(A @ c_fe):.3f}")
-        ax.loglog(Itest, S, "o", label=f"{name} data")
-        ax.loglog(Itest, np.exp(A @ c_st), "-", lw=0.8)
-    ax.set(xlabel="stimulus intensity", ylabel="estimated magnitude", title="Stevens' power law (lines)")
+        ax.loglog(Itest, S, "o", color=colour, label=f"{name} data")
+        ax.loglog(Itest, np.exp(A @ c_st), "-", lw=1.1, color=colour)
+        fech = A @ c_fe
+        pos = fech > 0
+        ax.loglog(Itest[pos], fech[pos], "--", lw=1.1, color=colour)
+        if not pos.all():
+            print(f"{name:15s}: Fechner's fit goes non-positive below I = {Itest[~pos].max():.2f}, "
+                  f"so {(~pos).sum()} of {len(Itest)} points are off a log axis")
+    ax.set(xlabel="stimulus intensity", ylabel="estimated magnitude",
+           title="Stevens' power law (solid) against Fechner's logarithm (dashed)")
     ax.legend(fontsize=8)
     savefig(fig, __file__)
 
@@ -341,8 +349,11 @@ Output of `python run_toys.py 11/02 -v`:
 
 ```text
 brightness     : fitted exponent 0.34 (true 0.33); variance explained Stevens 0.987, Fechner 0.904
+brightness     : Fechner's fit goes non-positive below I = 1.00, so 1 of 15 points are off a log axis
 loudness       : fitted exponent 0.68 (true 0.67); variance explained Stevens 0.996, Fechner 0.722
+loudness       : Fechner's fit goes non-positive below I = 2.68, so 3 of 15 points are off a log axis
 electric shock : fitted exponent 3.50 (true 3.5); variance explained Stevens 0.977, Fechner 0.817
+electric shock : Fechner's fit goes non-positive below I = 1.14, so 2 of 15 points are off a log axis
 ```
 
 ![psychophysics: Fechner's logarithm versus Stevens' power law](../figures/11_abandoned_physics/02_fechner_vs_stevens.png)

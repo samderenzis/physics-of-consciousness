@@ -1,4 +1,4 @@
-"""Level 2 - ignition and hysteresis: the workspace switches on late and off late.
+"""Level 2 - ignition and hysteresis, and whether the loop is long enough to carry them.
 Status: [Contested] (labels as in the README's label table).
 
 Integrates tau dx/dt = -x + S(w x + I(t) - theta) while the input ramps up and

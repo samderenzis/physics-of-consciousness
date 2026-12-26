@@ -1,4 +1,4 @@
-"""Level 2 - five physical quantities with measured cutoffs on consciousness.
+"""Level 2 - of five measured cutoffs, the two that can be paired: causal structure and energy.
 Status: [Established] for the published figures, [Conjecture] for the comparisons drawn from them.
 
 Five groups measured five different physical quantities and each found a

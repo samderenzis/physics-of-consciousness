@@ -110,7 +110,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 |---|---|---|
 | 1 | [`01_information_basics.py`](../toys/02_iit/01_information_basics.py) | entropy and mutual information, the raw material of Phi. |
 | 2 | [`02_two_node_phi.py`](../toys/02_iit/02_two_node_phi.py) | Phi for the simplest systems: two nodes, wired four ways. |
-| 3 | [`03_architectures.py`](../toys/02_iit/03_architectures.py) | Phi across network architectures: chains, rings and dense recurrent nets. |
+| 3 | [`03_architectures.py`](../toys/02_iit/03_architectures.py) | Phi across network architectures, and what an exact Phi would cost. |
 | 4 | [`04_random_networks.py`](../toys/02_iit/04_random_networks.py) | Phi of random networks as connection density and noise change. |
 | 5 | [`05_unconscious_expander.py`](../toys/02_iit/05_unconscious_expander.py) | Aaronson's "unconscious expander" objection in miniature. |
 
@@ -141,17 +141,23 @@ def entropy(p):
 
 def main(quick=False):
     cs = np.linspace(0, 1, 11)
-    mis = []
+    mis, hxs, hys, hxys = [], [], [], []
     print("  c    H(X)  H(Y)  H(X,Y)  I(X;Y)")
     for c in cs:
         agree = (1 + c) / 2
         joint = np.array([[agree / 2, (1 - agree) / 2], [(1 - agree) / 2, agree / 2]])
         hx, hy, hxy = entropy(joint.sum(1)), entropy(joint.sum(0)), entropy(joint.ravel())
         mis.append(hx + hy - hxy)
+        hxs.append(hx); hys.append(hy); hxys.append(hxy)
         print(f"{c:4.1f}  {hx:5.2f} {hy:5.2f} {hxy:6.2f}  {mis[-1]:6.3f}")
     fig, ax = plt.subplots(figsize=(6, 3.5))
-    ax.plot(cs, mis, "o-")
-    ax.set(xlabel="correlation c", ylabel="I(X;Y) (bits)", title="Mutual information of two coins")
+    ax.plot(cs, hxys, "s-", color="tab:gray", lw=1.1, label="H(X, Y) joint")
+    assert np.allclose(hxs, hys), "the marginals are equal by construction"
+    ax.plot(cs, hxs, "^-", color="tab:green", lw=1.1, label="H(X) = H(Y), each 1 bit")
+    ax.plot(cs, mis, "o-", color="tab:blue", lw=1.6, label="I(X;Y) = H(X) + H(Y) - H(X,Y)")
+    ax.set(xlabel="correlation c", ylabel="bits", ylim=(-0.05, 2.2),
+           title="Entropy and mutual information of two coins")
+    ax.legend(fontsize=7, loc="lower left", bbox_to_anchor=(0.02, 0.50))
     savefig(fig, __file__)
 
 
@@ -236,7 +242,7 @@ XOR pair (A=B, B=A xor B)          Phi =  0.919 bits   weakest cut (0,) -> (1,)
 <summary><b>Level 3: <code>03_architectures.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - Phi across network architectures: chains, rings and dense recurrent nets.
+"""Level 3 - Phi across network architectures, and what an exact Phi would cost.
 Status: [Contested] (labels as in the README's label table).
 
 For 3 to 6 nodes it compares a feed-forward chain, a copy ring, an XOR ring
@@ -433,7 +439,7 @@ Lloyd's bound on the observable universe is 1e+120 elementary operations;
   at that rate a year reaches n = 21 (the toy's own search grows as 4^n)
 ```
 
-![Phi across network architectures: chains, rings and dense recurrent nets](../figures/02_iit/03_architectures.png)
+![Phi across network architectures, and what an exact Phi would cost](../figures/02_iit/03_architectures.png)
 
 *Limits:* Toy Phi on three to six nodes; rankings of large networks are not tested. The cost block counts (subset, bipartition) pairs for IIT's search and directed cuts for this toy's own measure; both are counts of evaluations, not of machine instructions, and real implementations prune. IIT 4.0 partitions differently, so the 3^n count is for a 3.0-style search. The two timing figures are measured on whichever machine built the README and will differ elsewhere.
 

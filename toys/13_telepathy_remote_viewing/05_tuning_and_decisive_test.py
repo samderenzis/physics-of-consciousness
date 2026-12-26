@@ -1,5 +1,4 @@
-"""Level 5 - taking "tuning into a frequency" literally, and designing the
-decisive test.
+"""Level 5 - taking "tuning into a frequency" literally, and designing the decisive test.
 Status: [Speculative] (labels as in the README's label table).
 
 Hypothesis (as framed for this study): a receiver can pick up a sender's mental

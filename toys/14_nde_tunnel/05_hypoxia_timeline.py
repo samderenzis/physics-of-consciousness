@@ -1,5 +1,4 @@
-"""Level 5 - a timeline of tunnel vision, tunnel imagery and loss of
-consciousness after the heart stops (illustrative model).
+"""Level 5 - a timeline of tunnel vision, tunnel imagery and loss of consciousness after the heart stops (illustrative model).
 Status: [Contested] (labels as in the README's label table).
 
 After cardiac arrest, brain oxygen falls roughly exponentially (time constant

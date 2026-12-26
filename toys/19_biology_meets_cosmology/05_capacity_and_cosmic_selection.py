@@ -62,7 +62,9 @@ def capacities():
     print(f"      brain, ~10 brain-wide cycles per second for 80 years: {cyc_brain:.1e}")
     print(f"      10 Mpc filament, at light speed over the age of the universe: {cyc_light:.0f}")
     print(f"      10 Mpc filament, at galaxy speeds (300 km/s): {cyc_dyn:.2f}")
-    return ops_u, bits_u
+    return {"ops_u": ops_u, "bits_u": bits_u, "ml_b": ml_b, "land_b": land_b,
+            "syn_b": syn_b, "life": life, "cyc_brain": cyc_brain,
+            "cyc_light": cyc_light, "cyc_dyn": cyc_dyn}
 
 
 def bh_count(p):
@@ -85,7 +87,7 @@ def evolve(g, gens=60, cap=400, sigma=0.02):
 
 
 def main(quick=False):
-    capacities()
+    cap = capacities()
     g = rng(1992)
     pop, hist = evolve(g, gens=30 if quick else 60)
     print("(b) cosmological natural selection on a toy black-hole landscape")
@@ -95,7 +97,18 @@ def main(quick=False):
     lower = np.mean(bh_count(best + 0.03 * dirs) < bh_count(best))
     print(f"    fittest universe at constants ({best[0]:.3f}, {best[1]:.3f}); "
           f"{lower:.0%} of small changes to its constants lower the count")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16.2, 4))
+    bars = [("universe,\nMargolus-Levitin,\nsince the Big Bang", cap["ops_u"], "tab:purple"),
+            ("brain ceiling,\nMargolus-Levitin,\nover 80 years", cap["ml_b"] * cap["life"], "0.6"),
+            ("brain ceiling,\nLandauer at 20 W,\nover 80 years", cap["land_b"] * cap["life"], "0.6"),
+            ("brain actual,\nsynaptic events,\nover 80 years", cap["syn_b"] * cap["life"], "tab:blue")]
+    ax[2].barh([b[0] for b in bars], [np.log10(b[1]) for b in bars],
+               color=[b[2] for b in bars])
+    for y, (_, v, _c) in enumerate(bars):
+        ax[2].text(np.log10(v) + 1.5, y, f"{v:.0e}", va="center", fontsize=8)
+    ax[2].set(xlabel="log10 operations", xlim=(0, 130),
+              title="What a brain and a universe can compute")
+    ax[2].tick_params(axis="y", labelsize=6)
     xx, yy = np.meshgrid(np.linspace(0, 1, 200), np.linspace(0, 1, 200))
     ax[0].contourf(xx, yy, bh_count(np.dstack([xx, yy])), 20, cmap="viridis")
     ax[0].plot(pop[:, 0], pop[:, 1], "w.", ms=2)

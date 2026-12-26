@@ -396,8 +396,7 @@ T =   310 K: lambda_th =    6.6 pm; tau at 1 nm = 1.0e-13 s, at 0.1 pm = 4.3e-10
 <summary><b>Level 4: <code>04_integration_vs_independence.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 4 - Tegmark's (2015) tension: a conscious system must be integrated
-yet independent.
+"""Level 4 - Tegmark's (2015) tension: a conscious system must be integrated yet independent.
 Status: [Speculative] (labels as in the README's label table).
 
 Two linear-Gaussian units x_A, x_B evolve as x_{t+1} = W x_t + noise, with

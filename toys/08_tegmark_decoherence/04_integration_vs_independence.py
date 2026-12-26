@@ -1,5 +1,4 @@
-"""Level 4 - Tegmark's (2015) tension: a conscious system must be integrated
-yet independent.
+"""Level 4 - Tegmark's (2015) tension: a conscious system must be integrated yet independent.
 Status: [Speculative] (labels as in the README's label table).
 
 Two linear-Gaussian units x_A, x_B evolve as x_{t+1} = W x_t + noise, with

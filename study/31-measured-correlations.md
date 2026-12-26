@@ -183,7 +183,7 @@ The spectral slope reaches three sections at once. Section 19 is built on power 
 | Level | File | What it shows |
 |---|---|---|
 | 1 | [`01_pci_threshold.py`](../toys/31_measured_correlations/01_pci_threshold.py) | the perturbational complexity cutoff: what it separates and what it does not. |
-| 2 | [`02_physical_cutoffs.py`](../toys/31_measured_correlations/02_physical_cutoffs.py) | five physical quantities with measured cutoffs on consciousness. |
+| 2 | [`02_physical_cutoffs.py`](../toys/31_measured_correlations/02_physical_cutoffs.py) | of five measured cutoffs, the two that can be paired: causal structure and energy. |
 | 3 | [`03_lorentz_labyrinth.py`](../toys/31_measured_correlations/03_lorentz_labyrinth.py) | the one magnetic field known to move a sense organ, scaled down. |
 | 4 | [`04_induction_threshold.py`](../toys/31_measured_correlations/04_induction_threshold.py) | induced electric field: the one route a weak oscillating field has. |
 | 5 | [`05_effect_size_and_power.py`](../toys/31_measured_correlations/05_effect_size_and_power.py) | two large unreplicated effects, and what it would take to confirm them. |
@@ -367,7 +367,7 @@ also why a low PCI on its own is weaker evidence than a high one.
 <summary><b>Level 2: <code>02_physical_cutoffs.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - five physical quantities with measured cutoffs on consciousness.
+"""Level 2 - of five measured cutoffs, the two that can be paired: causal structure and energy.
 Status: [Established] for the published figures, [Conjecture] for the comparisons drawn from them.
 
 Five groups measured five different physical quantities and each found a
@@ -809,7 +809,7 @@ on one cohort, which is why the comparison above is labelled a conjecture.
    NOT MEASURED: neither abstract reports a knee, so this is a reading to be checked.
 ```
 
-![five physical quantities with measured cutoffs on consciousness](../figures/31_measured_correlations/02_physical_cutoffs.png)
+![of five measured cutoffs, the two that can be paired: causal structure and energy](../figures/31_measured_correlations/02_physical_cutoffs.png)
 
 *Limits:* The four quantities come from four papers; the two clinical cutoffs rest on overlapping but not identical cohorts, and the joint-rule bounds assume nothing about their overlap. The temperature comparison puts a dog's temperature coefficient against human cooling temperatures, and treats cerebral metabolism as a single quantity that cooling scales uniformly. The band on the functional share carries one published standard deviation, the silent coefficient's; the shutting-down coefficient of 4.53 is quoted in the source without one, so the band is narrower than the measurement warrants, and the two intervals are treated as independent although they come from the same laboratory and preparation.
 

@@ -1,3 +1,6 @@
 brightness     : fitted exponent 0.34 (true 0.33); variance explained Stevens 0.987, Fechner 0.904
+brightness     : Fechner's fit goes non-positive below I = 1.00, so 1 of 15 points are off a log axis
 loudness       : fitted exponent 0.68 (true 0.67); variance explained Stevens 0.996, Fechner 0.722
+loudness       : Fechner's fit goes non-positive below I = 2.68, so 3 of 15 points are off a log axis
 electric shock : fitted exponent 3.50 (true 3.5); variance explained Stevens 0.977, Fechner 0.817
+electric shock : Fechner's fit goes non-positive below I = 1.14, so 2 of 15 points are off a log axis

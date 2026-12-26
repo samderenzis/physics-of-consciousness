@@ -755,7 +755,7 @@ def main(quick=False):
     finals = np.array(finals)
     print(f"(c) {events} null events, Stouffer z (mean over {reps} runs): every analysis fixed in advance "
           f"{finals[:, 0].mean():+.2f}; best of 4 choices in 30 % of events {finals[:, 1].mean():+.2f}")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16, 4))
     e = np.logspace(-5, -3, 30)
     ax[0].loglog(e, bits_needed(e))
     ax[0].set(xlabel="bias per bit eps", ylabel="bits needed", title="How many bits a tiny bias needs")
@@ -764,6 +764,21 @@ def main(quick=False):
     ax[1].axhline(0, color="k", lw=0.8)
     ax[1].set(xlabel="events", ylabel="cumulative Stouffer z", title="Null data, flexible event analysis")
     ax[1].legend()
+
+    # drift: the same hardware warm-up, read two ways
+    names = ["interleaved\n(conditions shuffled)", "blocked\n(one condition at a time)"]
+    zs_drift = [out["interleaved"], out["blocked"]]
+    ax[2].bar(names, zs_drift, color=["tab:green", "tab:red"], width=0.55)
+    for x, z in enumerate(zs_drift):
+        ax[2].text(x, z + (0.5 if z >= 0 else -0.9), f"z = {z:+.2f}", ha="center", fontsize=9)
+    ax[2].axhline(0, color="k", lw=0.8)
+    for lev in (1.96, -1.96):
+        ax[2].axhline(lev, color="0.5", ls=":", lw=0.9)
+    ax[2].text(-0.45, 2.1, "p = 0.05", fontsize=7, color="0.4", ha="left")
+    ax[2].set(ylabel="high minus low, in sigma",
+              title="The same drift, read two ways")
+    ax[2].margins(y=0.22)
+    ax[2].tick_params(axis="x", labelsize=8)
     savefig(fig, __file__)
     print()
     cost_mild, cost_fine = whitening_block()

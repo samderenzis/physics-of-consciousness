@@ -131,7 +131,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 | 1 | [`01_cosmic_web_vs_neural_graph.py`](../toys/19_biology_meets_cosmology/01_cosmic_web_vs_neural_graph.py) | the cosmic web and a neural tissue slice as graphs, with the right null. |
 | 2 | [`02_criticality_test.py`](../toys/19_biology_meets_cosmology/02_criticality_test.py) | is it critical, or only a power law? The same test at any scale. |
 | 3 | [`03_coarse_graining_both_scales.py`](../toys/19_biology_meets_cosmology/03_coarse_graining_both_scales.py) | one renormalisation procedure, run on a neural population and on the cosmic web. |
-| 4 | [`04_dissipation_ladder.py`](../toys/19_biology_meets_cosmology/04_dissipation_ladder.py) | energy flow through stars, galaxies, bodies and brains. |
+| 4 | [`04_dissipation_ladder.py`](../toys/19_biology_meets_cosmology/04_dissipation_ladder.py) | energy flow through stars, galaxies, bodies and brains, against conscious level. |
 | 5 | [`05_capacity_and_cosmic_selection.py`](../toys/19_biology_meets_cosmology/05_capacity_and_cosmic_selection.py) | how much a brain and a universe can compute, and selection among universes. |
 
 <details>
@@ -790,7 +790,7 @@ a match between two exponents is only evidence of a shared fixed point if neithe
 <summary><b>Level 4: <code>04_dissipation_ladder.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 4 - energy flow through stars, galaxies, bodies and brains.
+"""Level 4 - energy flow through stars, galaxies, bodies and brains, against conscious level.
 Status: [Established] (labels as in the README's label table).
 
 ESTABLISHED THERMODYNAMICS (dissipative structures, Prigogine; free-energy
@@ -969,7 +969,7 @@ how far above the thermodynamic floor the brain runs (DERIVED HERE):
   and nothing here changes the use of the bound as a floor in sections 13, 19 and 22
 ```
 
-![energy flow through stars, galaxies, bodies and brains](../figures/19_biology_meets_cosmology/04_dissipation_ladder.png)
+![energy flow through stars, galaxies, bodies and brains, against conscious level](../figures/19_biology_meets_cosmology/04_dissipation_ladder.png)
 
 *Limits:* Order-of-magnitude energy rates from standard values. The thermodynamic-floor block divides a measured oxygen cost by an assumed neuron density, so its per-spike energy carries that assumption and is the whole cost of a spike including its postsynaptic effects, several times the figure usually quoted for the axonal spike alone; the oxidative yield of 478 kJ per mole of O2 is the textbook value for glucose and the measurement is rodent grey matter applied to a human 20 W budget.
 
@@ -1043,7 +1043,9 @@ def capacities():
     print(f"      brain, ~10 brain-wide cycles per second for 80 years: {cyc_brain:.1e}")
     print(f"      10 Mpc filament, at light speed over the age of the universe: {cyc_light:.0f}")
     print(f"      10 Mpc filament, at galaxy speeds (300 km/s): {cyc_dyn:.2f}")
-    return ops_u, bits_u
+    return {"ops_u": ops_u, "bits_u": bits_u, "ml_b": ml_b, "land_b": land_b,
+            "syn_b": syn_b, "life": life, "cyc_brain": cyc_brain,
+            "cyc_light": cyc_light, "cyc_dyn": cyc_dyn}
 
 
 def bh_count(p):
@@ -1066,7 +1068,7 @@ def evolve(g, gens=60, cap=400, sigma=0.02):
 
 
 def main(quick=False):
-    capacities()
+    cap = capacities()
     g = rng(1992)
     pop, hist = evolve(g, gens=30 if quick else 60)
     print("(b) cosmological natural selection on a toy black-hole landscape")
@@ -1076,7 +1078,18 @@ def main(quick=False):
     lower = np.mean(bh_count(best + 0.03 * dirs) < bh_count(best))
     print(f"    fittest universe at constants ({best[0]:.3f}, {best[1]:.3f}); "
           f"{lower:.0%} of small changes to its constants lower the count")
-    fig, ax = plt.subplots(1, 2, figsize=(11, 4))
+    fig, ax = plt.subplots(1, 3, figsize=(16.2, 4))
+    bars = [("universe,\nMargolus-Levitin,\nsince the Big Bang", cap["ops_u"], "tab:purple"),
+            ("brain ceiling,\nMargolus-Levitin,\nover 80 years", cap["ml_b"] * cap["life"], "0.6"),
+            ("brain ceiling,\nLandauer at 20 W,\nover 80 years", cap["land_b"] * cap["life"], "0.6"),
+            ("brain actual,\nsynaptic events,\nover 80 years", cap["syn_b"] * cap["life"], "tab:blue")]
+    ax[2].barh([b[0] for b in bars], [np.log10(b[1]) for b in bars],
+               color=[b[2] for b in bars])
+    for y, (_, v, _c) in enumerate(bars):
+        ax[2].text(np.log10(v) + 1.5, y, f"{v:.0e}", va="center", fontsize=8)
+    ax[2].set(xlabel="log10 operations", xlim=(0, 130),
+              title="What a brain and a universe can compute")
+    ax[2].tick_params(axis="y", labelsize=6)
     xx, yy = np.meshgrid(np.linspace(0, 1, 200), np.linspace(0, 1, 200))
     ax[0].contourf(xx, yy, bh_count(np.dstack([xx, yy])), 20, cmap="viridis")
     ax[0].plot(pop[:, 0], pop[:, 1], "w.", ms=2)

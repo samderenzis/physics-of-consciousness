@@ -1,5 +1,4 @@
-"""Level 4 - how a true null can look like an effect: optional stopping and
-the file drawer.
+"""Level 4 - how a true null can look like an effect: optional stopping and the file drawer.
 Status: [Established] (labels as in the README's label table).
 
 Simulate many labs running four-choice studies where the true hit rate is

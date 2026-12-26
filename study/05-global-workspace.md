@@ -80,7 +80,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 | Level | File | What it shows |
 |---|---|---|
 | 1 | [`01_bistable_unit.py`](../toys/05_global_workspace/01_bistable_unit.py) | the core of "ignition": one self-exciting population with two stable states. |
-| 2 | [`02_ignition_hysteresis.py`](../toys/05_global_workspace/02_ignition_hysteresis.py) | ignition and hysteresis: the workspace switches on late and off late. |
+| 2 | [`02_ignition_hysteresis.py`](../toys/05_global_workspace/02_ignition_hysteresis.py) | ignition and hysteresis, and whether the loop is long enough to carry them. |
 | 3 | [`03_masking_threshold.py`](../toys/05_global_workspace/03_masking_threshold.py) | visibility under masking: a sharp threshold in "seen" reports. |
 | 4 | [`04_attentional_blink.py`](../toys/05_global_workspace/04_attentional_blink.py) | the attentional blink from a workspace that holds one thing at a time. |
 | 5 | [`05_cogitate_predictions.py`](../toys/05_global_workspace/05_cogitate_predictions.py) | the two theories' preregistered predictions in the 2025 adversarial test. |
@@ -302,7 +302,7 @@ How precisely the threshold has to be known to recover that:
 <summary><b>Level 2: <code>02_ignition_hysteresis.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - ignition and hysteresis: the workspace switches on late and off late.
+"""Level 2 - ignition and hysteresis, and whether the loop is long enough to carry them.
 Status: [Contested] (labels as in the README's label table).
 
 Integrates tau dx/dt = -x + S(w x + I(t) - theta) while the input ramps up and
@@ -444,7 +444,7 @@ the block above used tau = 20 ms; 7 of 16 pairs land in 15 to 50 ms:
 the interhemispheric route costs 142 ms a loop, 7.1 times the tau used above, so it cannot be the loop that ignites
 ```
 
-![ignition and hysteresis: the workspace switches on late and off late](../figures/05_global_workspace/02_ignition_hysteresis.png)
+![ignition and hysteresis, and whether the loop is long enough to carry them](../figures/05_global_workspace/02_ignition_hysteresis.png)
 
 *Limits:* Single-population rate model; no thalamus or long-range anatomy. The loop-time block is arithmetic on measured velocities, not a simulation: the four velocities are from rabbit somatosensory cortex and are applied to human path lengths, the 1 ms synaptic delay is assumed (textbook range 0.5 to 2 ms), the path lengths are round numbers rather than tractography, and a real loop may cross more than two synapses, which would lengthen every cell in the table.
 

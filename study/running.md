@@ -210,6 +210,24 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.7.0 is the figure audit. Every one of the 191 figures was read against its own
+caption, which is not a separate string but the first line of the toy's docstring, so that
+checking a figure against its caption is the same act as checking a toy against its docstring.
+Two faults came out of it. Five captions had been cut mid-sentence, because a docstring's first
+line had wrapped and the build took only the first line: a reader of the published pages saw
+"a conscious system must be integrated" and nothing more. Those are joined. Twelve more figures
+disagreed with their captions, and eleven are now fixed. Eight of the twelve were one habit: the
+toy worked out both sides of the comparison its caption named, printed both, and plotted one, so
+that the Fechner fit, the Bayes factors, the drift analysis, the entropies, the two tubulin mass
+models, the compute-capacity ledger and the IIT scores existed only in text output. Those are
+now drawn. Three captions claimed less than their figure delivered and were widened, and one
+claimed more than the toy computes: toy 16.5 said seven origin views where the toy covers four
+families, and the caption now says four. One fault is left: toy 1.5 promises a microtubule
+lattice that it has never drawn, which needs a panel built rather than a line added. Every fault
+was in sections 1 to 20; sections 21 to 39 carried none. A colour fault turned up on the way:
+in toy 11.2 each fitted line took the next series' colour rather than its own data's, so three
+fits were drawn in the wrong three colours.
+
 Version 1.6.4 adds this paragraph and nothing else. Versions 1.6.0 to 1.6.2 were developed in sequence and published together as 1.6.3, so the repository carries one release and one DOI for the four. Each is described separately below because each did a separate thing, and the record is of the work rather than of the tags.
 
 Version 1.6.3 asks of section 16 the question that no identifier check can ask: not whether a

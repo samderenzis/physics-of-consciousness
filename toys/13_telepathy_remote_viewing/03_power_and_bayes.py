@@ -1,5 +1,4 @@
-"""Level 3 - how much data a 32 % versus 25 % effect needs, and what the
-data say.
+"""Level 3 - how much data a 32 % versus 25 % effect needs, and what the data say.
 Status: [Established] (labels as in the README's label table).
 
 Four-choice ganzfeld trials have a 25 % chance hit rate. Meta-analyses
@@ -170,13 +169,27 @@ def main(quick=False):
         print(f"{k}/{n} hits (32%): BF10 = {bf10(k, n, 0.25):.3g}")
     n_tp, k_tp = 37836, int(round(0.4989 * 37836))
     print(f"Transparent Psi: {k_tp}/{n_tp} = 49.89%: BF01 = {1 / bf10(k_tp, n_tp, 0.5):.3g} in favour of chance")
-    fig, ax = plt.subplots(figsize=(6.5, 4))
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.6, 4))
     ax.plot(ns, pw)
     ax.axhline(0.8, color="k", ls=":")
     ax.axvline(MW_TRIALS, color="tab:red", ls="--", lw=0.9,
                label=f"the 1999 null: {MW_TRIALS:,} trials")
-    ax.set(xlabel="number of trials", ylabel="power", title="Power to detect 32% vs 25%")
+    ax.set(xlabel="number of trials", ylabel="power", title="How much data it needs")
     ax.legend(fontsize=8)
+
+    # what the data say: evidence accumulating if the 32 % rate were real
+    bf_ns = np.unique(np.logspace(np.log10(50), np.log10(3000),
+                                  12 if quick else 30).astype(int))
+    bfs = [bf10(int(round(0.32 * n)), int(n), 0.25) for n in bf_ns]
+    bx.loglog(bf_ns, bfs, "o-", color="tab:blue", ms=4, label="a sustained 32 % rate")
+    bx.axhline(1, color="0.5", ls=":", lw=0.9)
+    bx.text(bf_ns[-1], 1.6, "no evidence either way", fontsize=7, color="0.4", ha="right")
+    bf01_tp = 1 / bf10(k_tp, n_tp, 0.5)
+    bx.axhline(1 / bf01_tp, color="tab:red", ls="--", lw=1.1,
+               label=f"Transparent Psi, {n_tp:,} trials:\nBF01 = {bf01_tp:.3g} for chance")
+    bx.set(xlabel="number of trials", ylabel="Bayes factor BF10 (for an effect)",
+           title="What the data say")
+    bx.legend(fontsize=7, loc="upper left")
     savefig(fig, __file__)
     _bound, _smallest, _need, band = ganzfeld_null_block()
     print(f"[figure] the null is silent across a band of {band * 100:.2f} points")

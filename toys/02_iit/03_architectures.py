@@ -1,4 +1,4 @@
-"""Level 3 - Phi across network architectures: chains, rings and dense recurrent nets.
+"""Level 3 - Phi across network architectures, and what an exact Phi would cost.
 Status: [Contested] (labels as in the README's label table).
 
 For 3 to 6 nodes it compares a feed-forward chain, a copy ring, an XOR ring

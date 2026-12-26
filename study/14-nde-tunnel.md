@@ -623,8 +623,7 @@ noise level x16.0: bright disc reaches half brightness at  90.0 deg
 <summary><b>Level 5: <code>05_hypoxia_timeline.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 5 - a timeline of tunnel vision, tunnel imagery and loss of
-consciousness after the heart stops (illustrative model).
+"""Level 5 - a timeline of tunnel vision, tunnel imagery and loss of consciousness after the heart stops (illustrative model).
 Status: [Contested] (labels as in the README's label table).
 
 After cardiac arrest, brain oxygen falls roughly exponentially (time constant

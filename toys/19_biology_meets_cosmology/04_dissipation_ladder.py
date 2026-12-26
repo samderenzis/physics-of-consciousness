@@ -1,4 +1,4 @@
-"""Level 4 - energy flow through stars, galaxies, bodies and brains.
+"""Level 4 - energy flow through stars, galaxies, bodies and brains, against conscious level.
 Status: [Established] (labels as in the README's label table).
 
 ESTABLISHED THERMODYNAMICS (dissipative structures, Prigogine; free-energy

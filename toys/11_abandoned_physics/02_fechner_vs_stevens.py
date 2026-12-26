@@ -21,7 +21,8 @@ def main(quick=False):
     gen = rng(72)
     I = np.logspace(0, 3, 15)
     fig, ax = plt.subplots(figsize=(6.5, 4))
-    for name, a in [("brightness", 0.33), ("loudness", 0.67), ("electric shock", 3.5)]:
+    for (name, a), colour in zip([("brightness", 0.33), ("loudness", 0.67), ("electric shock", 3.5)],
+                                 ["tab:blue", "tab:orange", "tab:green"]):
         Itest = I if a < 1 else np.linspace(1, 3, 15)
         S = Itest**a * np.exp(gen.normal(0, 0.1, size=len(Itest)))
         # Stevens fit: log S = log k + a log I
@@ -35,9 +36,16 @@ def main(quick=False):
 
         print(f"{name:15s}: fitted exponent {c_st[1]:.2f} (true {a}); variance explained "
               f"Stevens {r2(np.exp(A @ c_st)):.3f}, Fechner {r2(A @ c_fe):.3f}")
-        ax.loglog(Itest, S, "o", label=f"{name} data")
-        ax.loglog(Itest, np.exp(A @ c_st), "-", lw=0.8)
-    ax.set(xlabel="stimulus intensity", ylabel="estimated magnitude", title="Stevens' power law (lines)")
+        ax.loglog(Itest, S, "o", color=colour, label=f"{name} data")
+        ax.loglog(Itest, np.exp(A @ c_st), "-", lw=1.1, color=colour)
+        fech = A @ c_fe
+        pos = fech > 0
+        ax.loglog(Itest[pos], fech[pos], "--", lw=1.1, color=colour)
+        if not pos.all():
+            print(f"{name:15s}: Fechner's fit goes non-positive below I = {Itest[~pos].max():.2f}, "
+                  f"so {(~pos).sum()} of {len(Itest)} points are off a log axis")
+    ax.set(xlabel="stimulus intensity", ylabel="estimated magnitude",
+           title="Stevens' power law (solid) against Fechner's logarithm (dashed)")
     ax.legend(fontsize=8)
     savefig(fig, __file__)
 
