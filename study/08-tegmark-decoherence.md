@@ -15,7 +15,7 @@ $$\tau_{\text{dec}}\approx\frac{\sqrt{m\,(k_BT)^3}}{N\,g^2\,q^4\,n}$$
 - $m$: mass of the scattering ion; $k_B T$: thermal energy; $N$: number of ions in superposition.
 - $g=1/(4\pi\varepsilon_0)$: Coulomb constant; $q$: elementary charge; $n$: density of nearby ions.
 
-With Tegmark's numbers (sodium ions, 310 K, $N=10^6$, $n=0.0002\,n_{\mathrm{H_2O}}$ with his rounded water density $n_{\mathrm{H_2O}}\approx10^{29}\,\text{m}^{-3}$, so $n\approx2\times10^{25}\,\text{m}^{-3}$) the toy gets $5\times10^{-20}$ s (toy 8.1). The true water density, $3.3\times10^{28}\,\text{m}^{-3}$, would give $n\approx6.7\times10^{24}\,\text{m}^{-3}$ and about $1.5\times10^{-19}$ s, which changes nothing below. Tegmark quotes about $10^{-20}$ s, and about $10^{-13}$ s for a microtubule kink, against $10^{-3}$ to $10^{-1}$ s (1 to 100 ms) for neural dynamics. Any superposition is fragile once its spatial separation $\Delta x$ exceeds the thermal wavelength $\lambda_{\text{th}}=\hbar/\sqrt{2mk_BT}$; beyond that the decoherence rate saturates at the total scattering rate (toy 8.3, water molecules at 4, 77 and 310 K).
+With Tegmark's numbers (sodium ions, 310 K, $N=10^6$, $n=0.0002\,n_{\mathrm{H_2O}}$ with his rounded water density $n_{\mathrm{H_2O}}\approx10^{29}\,\text{m}^{-3}$, so $n\approx2\times10^{25}\,\text{m}^{-3}$) the toy gets $5\times10^{-20}$ s (toy 8.1). The true water density, $3.3\times10^{28}\,\text{m}^{-3}$, would give $n\approx6.7\times10^{24}\,\text{m}^{-3}$ and about $1.5\times10^{-19}$ s, which changes nothing below. Tegmark quotes about $10^{-20}$ s, and about $10^{-13}$ s for a microtubule kink, against $10^{-3}$ to $10^{-1}$ s (1 to 100 ms) for neural dynamics. Any superposition is fragile once its spatial separation $\Delta x$ exceeds the thermal wavelength $\lambda_{\text{th}}=\hbar/\sqrt{2mk_BT}$; beyond that the decoherence rate saturates at the total scattering rate (toy 8.3, water molecules at 4, 77 and 310 K). That saturated rate is an input rather than a result: toy 8.3 is given $10^{13}$ collisions per second as an order-of-magnitude figure for liquid water, so the $10^{-13}$ s it reports at 1 nm is $1/\gamma$ by construction and matches Tegmark's microtubule figure because that is the number that went in. It checks the saturation picture, not that figure.
 
 The formula also fixes how the estimate answers to temperature. At fixed ion density the only temperature in it is $k_BT$, so $\tau_{\text{dec}}\propto T^{3/2}$: the Coulomb cross-section falls as $(k_BT)^{-2}$ while the thermal speed rises as $\sqrt{k_BT}$, and cooling therefore *shortens* this coherence time (toy 8.1, **Derived here**). That matters for section 31, where cooling is one of the measured cutoffs on consciousness.
 
@@ -23,7 +23,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Brains are classical at the level of neurons, so if consciousness depends on quantum states they must be specially protected; weakly coupled nuclear spins are the best candidates (section 12). Toy 8.2 shows the general mechanism: a qubit coupled to more environment spins loses coherence faster, with a Gaussian decay whose rate grows with the summed coupling.
 - **[C]** No decoherence channel in warm tissue answers to temperature steeply enough to be what cooling switches off. Tegmark's own channel gives $d\ln\tau/d\ln T=+3/2$, and a channel limited by the thermal occupation of any mode below about 6 THz gives $-1$, so the two commonest kinds pull opposite ways and both by an exponent of order one. Cooling from 37 to 17.8 °C, the measured temperature of electrocerebral silence, changes either coherence time by a factor of 1.1 while cerebral oxygen consumption falls 9.0-fold (toy 8.1, **Derived here**; the temperatures and the $Q_{10}$ values are section 31's measurements).
-- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints; until v1.3.0 this page took a forward 10 K step from the interval's midpoint instead, which overstated every $E_a$ here by about 3.3 per cent. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
+- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). Those three ratios use the central $Q_{10}$ values. Only the 13 to 7 °C value is published with a spread, $Q_{10}=2.19\pm0.59$, and carried through it gives $E_a=0.32$ to 0.71 eV and slopes of 13.3 to 28.9, so that interval's ratio runs 8.9 to 19.3 rather than sitting at 14.8; the 4.53 for 27 to 14 °C is quoted without an uncertainty. Taking every interval and that spread together the ratio runs 9 to 30: an order of magnitude or more in each one, but not the uniform 15 to 30 the central values alone suggest. A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
 - **[S]** A conscious system needs to be integrated but also partly independent of its surroundings; stronger coupling to the outside first lowers independence (toy 8.4: autonomy 1.00 to 0.79).
 - **[S]** Which subsystem counts as "the observer" depends on how one factorises the total Hilbert space. Natural splits minimise the interaction between parts (toy 8.5: the natural split has a cross-coupling of 0.05 against a random median of 0.78).
 
@@ -31,7 +31,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Any claimed quantum effect relevant to consciousness must show coherence times near neural timescales in warm tissue. Measuring such times directly would refute the objection. **Sized here:** the gap is this section's own central figure and the falsifier had not stated it. Tegmark's $10^{-13}$ to $10^{-20}$ s against 1 to 100 ms of neural dynamics is 10 orders of magnitude at the most favourable reading of both and 19 at the least, so a measurement refutes the objection only if it closes at least 10 (**Derived here**).
 - **[C]** Photosynthesis and bird navigation are the two places where quantum effects in warm biology have been claimed to matter (section 12). If either turns out to rely on coherence lasting far longer than a decoherence estimate for its own environment gives, the method behind the estimates needs revising, not only their inputs.
-- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 20 or more in temperature, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.6 to 1.2 eV that the measured $Q_{10}$ values imply. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
+- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 13 or more in temperature, which is the shallowest the measured $Q_{10}$ values allow once the one published uncertainty is carried through, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.3 to 1.1 eV those same values imply on that reading. Both thresholds stood higher, at 20 and at 0.6 to 1.2 eV, until v1.8.2: each floor came from the central $Q_{10}$ values alone, and the 0.6 was already wrong there, since the lowest of the three central energies is 0.54 eV. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
 - **[S]** The perceptronium principles predict that systems lacking any one of them (for example, a highly integrated but memory-less system) are not conscious; this is not yet testable.
 
 ### Evidence for
@@ -60,7 +60,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 **What it shares.** The integration principle with IIT (section 2). The factorization problem is section 3's observer split, and the boundary of section 6's blanket (see "Recurring unexplained structure"). Section 12's protected quantum biology (radical pairs, nuclear spins) is the search for exceptions.
 
-**What the measured cutoffs add.** Section 31 reports four physical quantities with measured cutoffs on consciousness. Temperature is the one that bears directly on this section, because a coherence time has a temperature dependence of its own and it can be compared with the measured one. The comparison runs against the quantum sections twice over: the exponents differ by a factor of 15 to 31, and the sign of the decoherence effect depends on which channel dominates, so a quantum proposal cannot say which way cooling should push it without first naming its channel and that channel's exponent. Asking for that number is a concrete demand this section can make of sections 1, 3 and 12. The brain's energy budget makes the same case from the other side. From the measured oxygen cost of a spike, one spike with its synaptic consequences is about $2\times10^{10}$ times $k_BT$ (section 19, toy 19.4), so the signals this section argues are classical are not merely above thermal noise but ten orders of magnitude above it. A proposal that puts the work in a quantum degree of freedom is therefore asking the brain to read something $10^{10}$ times fainter than what it is built to carry, which is a second, independent reason the read-out step is the hard part.
+**What the measured cutoffs add.** Section 31 reports four physical quantities with measured cutoffs on consciousness. Temperature is the one that bears directly on this section, because a coherence time has a temperature dependence of its own and it can be compared with the measured one. The comparison runs against the quantum sections twice over: the exponents differ by roughly an order of magnitude or more, 9 to 30 once the one published $Q_{10}$ uncertainty is carried through, and the sign of the decoherence effect depends on which channel dominates, so a quantum proposal cannot say which way cooling should push it without first naming its channel and that channel's exponent. Asking for that number is a concrete demand this section can make of sections 1, 3 and 12. The brain's energy budget makes the same case from the other side. From the measured oxygen cost of a spike, one spike with its synaptic consequences is about $2\times10^{10}$ times $k_BT$ (section 19, toy 19.4), so the signals this section argues are classical are not merely above thermal noise but ten orders of magnitude above it. A proposal that puts the work in a quantum degree of freedom is therefore asking the brain to read something $10^{10}$ times fainter than what it is built to carry, which is a second, independent reason the read-out step is the hard part.
 
 **Where it conflicts.** Section 1: the main objection to Orch OR, disputed by Hagan, Hameroff and Tuszynski's longer estimates. Section 3: decoherence removes the need for a conscious collapse. Section 12: Fisher's nuclear spins could escape the estimate, and Player and Hore's bound shows the question is still open.
 
@@ -111,6 +111,11 @@ exp(-Ea / kT), and its own log-log slope in temperature is Ea / kT. The toy
 converts each measured Q10 into that activation energy and that slope and
 sets them beside 3/2 and -1.
 
+The 1992 value is the only one of the three published with an uncertainty,
+and the toy carries that +/- 0.59 through to a range in Ea, in slope and in
+the ratio, because the central value alone overstates how firmly the
+comparison holds.
+
 DERIVED HERE: the two exponents, the activation energies, the Arrhenius
 slopes and every ratio below. The inputs are Tegmark's formula as the study
 quotes it and the three published Q10 values.
@@ -130,6 +135,7 @@ Q10_MEASURED = [
     ("27 to 14 C, shutting down", 4.53, 14.0, 27.0),
     ("13 to 7 C, EEG already silent", 2.19, 7.0, 13.0),
 ]
+Q10_SIGMA = 0.59                 # the 1992 interval is the only one published with an uncertainty
 
 
 def tau(N=1e6, T=310.0, m=23 * MP, n=0.0002 * 1e23 * 1e6):
@@ -208,6 +214,23 @@ def main(quick=False):
     shallowest = min(s for _, _, _, s in slopes)
     print(f"  so function's slope is {shallowest / n_coulomb:.0f} to"
           f" {steepest / n_coulomb:.0f} times the steepest decoherence slope")
+
+    _, q10_s, lo_s, hi_s = Q10_MEASURED[2]
+    ea_lo, slope_lo, _ = arrhenius(q10_s - Q10_SIGMA, lo_s, hi_s)
+    ea_hi, slope_hi, _ = arrhenius(q10_s + Q10_SIGMA, lo_s, hi_s)
+    ratio_central = [s for _, _, _, s in slopes][2] / n_coulomb
+    print(f"  those three ratios use the central Q10 values. Only the {hi_s:.0f} to {lo_s:.0f} C"
+          f" value is published with a spread, Q10 = {q10_s:.2f} +/- {Q10_SIGMA:.2f}:")
+    print(f"    Ea = {ea_lo:.2f} to {ea_hi:.2f} eV, slope = {slope_lo:.1f} to {slope_hi:.1f},"
+          f" ratio = {slope_lo / n_coulomb:.1f} to {slope_hi / n_coulomb:.1f}"
+          f" against {ratio_central:.1f} at the central value")
+    eas_all = [e for _, _, e, _ in slopes] + [ea_lo, ea_hi]
+    ratios_all = [s / n_coulomb for _, _, _, s in slopes] + [slope_lo / n_coulomb,
+                                                             slope_hi / n_coulomb]
+    print(f"  across every interval and that spread: ratio {min(ratios_all):.0f} to"
+          f" {max(ratios_all):.0f}, Ea {min(eas_all):.2f} to {max(eas_all):.2f} eV")
+    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, below the 20 this"
+          f" section's falsifier asked a decoherence channel to reach")
     drop = metabolic_drop()
     print(f"  37 C -> 17.8 C: cerebral oxygen consumption falls {drop:.1f}-fold"
           f" (to {100 / drop:.0f} % of normal)")
@@ -261,6 +284,10 @@ how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
   Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.12 eV, d ln rate / d ln T = 44.3 at 20.5 C
   Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.54 eV, d ln rate / d ln T = 22.2 at 10.0 C
   so function's slope is 15 to 30 times the steepest decoherence slope
+  those three ratios use the central Q10 values. Only the 13 to 7 C value is published with a spread, Q10 = 2.19 +/- 0.59:
+    Ea = 0.32 to 0.71 eV, slope = 13.3 to 28.9, ratio = 8.9 to 19.3 against 14.8 at the central value
+  across every interval and that spread: ratio 9 to 30, Ea 0.32 to 1.12 eV
+  at the low end of that spread the slope is 13.3, below the 20 this section's falsifier asked a decoherence channel to reach
   37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
   against a factor of 1.10 in either coherence time
   kT itself is 0.027 eV, so every decoherence slope here
@@ -345,6 +372,14 @@ is the thermal de Broglie wavelength of the environment particles (Joos &
 Zeh 1985; Schlosshauer 2007). The toy plots tau = 1/rate for water
 molecules at 4, 77 and 310 K and marks the ~1 nm to 25 nm separations relevant
 to tubulin and microtubules.
+
+The saturated rate is an input, not a result. gamma = 1e13 per second is an
+order-of-magnitude figure for collisions in liquid water, so the 1e-13 s this
+toy reports at 1 nm is 1/gamma by construction, and it agrees with Tegmark's
+1e-13 s for a microtubule kink because that is the number that went in. It
+checks the saturation picture, not that figure. The 4 K and 77 K curves are
+not liquid-water temperatures either; they show only how the rate scales with
+lambda_th.
 """
 import os
 import sys
@@ -368,6 +403,11 @@ def main(quick=False):
         ax.loglog(dx, 1 / r, label=f"T = {T:.0f} K (lambda_th = {lam*1e12:.0f} pm)")
         print(f"T = {T:5.0f} K: lambda_th = {lam*1e12:6.1f} pm; tau at 1 nm = {1/rate(1e-9, T, gamma)[0]:.1e} s, "
               f"at 0.1 pm = {1/rate(1e-13, T, gamma)[0]:.1e} s")
+    lam310 = HBAR / np.sqrt(2 * 18 * U * KB * 310.0)
+    print(f"at 310 K a 1 nm separation is {1e-9 / lam310:.0f} times lambda_th, so the rate has")
+    print(f"saturated and tau = 1 / gamma = {1 / gamma0:.0e} s exactly. gamma = {gamma0:.0e} per second")
+    print("is an order-of-magnitude input, so agreement with Tegmark's 1e-13 s for a microtubule")
+    print("kink is by construction: this checks the saturation picture, not that figure.")
     ax.axvspan(1e-9, 2.5e-8, color="orange", alpha=0.2, label="tubulin to microtubule scale")
     ax.set(xlabel="superposition separation dx (m)", ylabel="decoherence time (s)", title="Scattering decoherence")
     ax.legend(fontsize=8)
@@ -384,6 +424,10 @@ Output of `python run_toys.py 08/03 -v`:
 T =     4 K: lambda_th =   58.0 pm; tau at 1 nm = 8.8e-13 s, at 0.1 pm = 3.0e-07 s
 T =    77 K: lambda_th =   13.2 pm; tau at 1 nm = 2.0e-13 s, at 0.1 pm = 3.5e-09 s
 T =   310 K: lambda_th =    6.6 pm; tau at 1 nm = 1.0e-13 s, at 0.1 pm = 4.3e-10 s
+at 310 K a 1 nm separation is 152 times lambda_th, so the rate has
+saturated and tau = 1 / gamma = 1e-13 s exactly. gamma = 1e+13 per second
+is an order-of-magnitude input, so agreement with Tegmark's 1e-13 s for a microtubule
+kink is by construction: this checks the saturation picture, not that figure.
 ```
 
 ![decoherence rate versus superposition size and temperature](../figures/08_tegmark_decoherence/03_scattering_vs_separation.png)

@@ -12,6 +12,10 @@ how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
   Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.12 eV, d ln rate / d ln T = 44.3 at 20.5 C
   Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.54 eV, d ln rate / d ln T = 22.2 at 10.0 C
   so function's slope is 15 to 30 times the steepest decoherence slope
+  those three ratios use the central Q10 values. Only the 13 to 7 C value is published with a spread, Q10 = 2.19 +/- 0.59:
+    Ea = 0.32 to 0.71 eV, slope = 13.3 to 28.9, ratio = 8.9 to 19.3 against 14.8 at the central value
+  across every interval and that spread: ratio 9 to 30, Ea 0.32 to 1.12 eV
+  at the low end of that spread the slope is 13.3, below the 20 this section's falsifier asked a decoherence channel to reach
   37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
   against a factor of 1.10 in either coherence time
   kT itself is 0.027 eV, so every decoherence slope here

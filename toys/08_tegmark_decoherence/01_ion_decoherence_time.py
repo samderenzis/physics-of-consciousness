@@ -31,6 +31,11 @@ exp(-Ea / kT), and its own log-log slope in temperature is Ea / kT. The toy
 converts each measured Q10 into that activation energy and that slope and
 sets them beside 3/2 and -1.
 
+The 1992 value is the only one of the three published with an uncertainty,
+and the toy carries that +/- 0.59 through to a range in Ea, in slope and in
+the ratio, because the central value alone overstates how firmly the
+comparison holds.
+
 DERIVED HERE: the two exponents, the activation energies, the Arrhenius
 slopes and every ratio below. The inputs are Tegmark's formula as the study
 quotes it and the three published Q10 values.
@@ -50,6 +55,7 @@ Q10_MEASURED = [
     ("27 to 14 C, shutting down", 4.53, 14.0, 27.0),
     ("13 to 7 C, EEG already silent", 2.19, 7.0, 13.0),
 ]
+Q10_SIGMA = 0.59                 # the 1992 interval is the only one published with an uncertainty
 
 
 def tau(N=1e6, T=310.0, m=23 * MP, n=0.0002 * 1e23 * 1e6):
@@ -128,6 +134,23 @@ def main(quick=False):
     shallowest = min(s for _, _, _, s in slopes)
     print(f"  so function's slope is {shallowest / n_coulomb:.0f} to"
           f" {steepest / n_coulomb:.0f} times the steepest decoherence slope")
+
+    _, q10_s, lo_s, hi_s = Q10_MEASURED[2]
+    ea_lo, slope_lo, _ = arrhenius(q10_s - Q10_SIGMA, lo_s, hi_s)
+    ea_hi, slope_hi, _ = arrhenius(q10_s + Q10_SIGMA, lo_s, hi_s)
+    ratio_central = [s for _, _, _, s in slopes][2] / n_coulomb
+    print(f"  those three ratios use the central Q10 values. Only the {hi_s:.0f} to {lo_s:.0f} C"
+          f" value is published with a spread, Q10 = {q10_s:.2f} +/- {Q10_SIGMA:.2f}:")
+    print(f"    Ea = {ea_lo:.2f} to {ea_hi:.2f} eV, slope = {slope_lo:.1f} to {slope_hi:.1f},"
+          f" ratio = {slope_lo / n_coulomb:.1f} to {slope_hi / n_coulomb:.1f}"
+          f" against {ratio_central:.1f} at the central value")
+    eas_all = [e for _, _, e, _ in slopes] + [ea_lo, ea_hi]
+    ratios_all = [s / n_coulomb for _, _, _, s in slopes] + [slope_lo / n_coulomb,
+                                                             slope_hi / n_coulomb]
+    print(f"  across every interval and that spread: ratio {min(ratios_all):.0f} to"
+          f" {max(ratios_all):.0f}, Ea {min(eas_all):.2f} to {max(eas_all):.2f} eV")
+    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, below the 20 this"
+          f" section's falsifier asked a decoherence channel to reach")
     drop = metabolic_drop()
     print(f"  37 C -> 17.8 C: cerebral oxygen consumption falls {drop:.1f}-fold"
           f" (to {100 / drop:.0f} % of normal)")

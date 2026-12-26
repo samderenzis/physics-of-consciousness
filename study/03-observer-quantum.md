@@ -28,9 +28,9 @@ For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states
 - **[S]** If collapse rate grows with $\Delta\Phi$, brains would collapse their own superpositions almost instantly, freezing transitions between experiences through the Zeno effect (toys 3.4-3.5). Chalmers and McQueen note that this makes the simplest versions of their model fail.
 - **[S]** In QBism there is no observer-independent quantum state; every state belongs to an agent. Consciousness is presupposed rather than explained.
 
-### What it shares with the telepathy sections, and what the pair predicts [S]
+### What it shares with the telepathy sections [S]
 
-This section and section 22 both rest on the same measured quantity without saying so: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds any extra interference term at a hundredth of the two-path term (Sinha et al. 2010), and that one number constrains both areas at once. An observer-based collapse that lets a mind influence which outcome occurs must keep its influence under that bound, and section 22 prices how large a bias a usable channel would need. Put together, the pair says something neither says alone: if minds bias outcomes at all, the bias available to them is smaller than the bias a channel carrying thought would require, so an observer-collapse mechanism cannot be the carrier for the telepathy sections even if it is real. The joint falsifier is a tighter multi-path measurement, because the two areas move together as that bound moves, and nothing else in either section does.
+This section and section 22 both touch the same measured constraint: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds the normalised three-path term below a hundredth of the two-path term (Sinha et al. 2010; $\kappa=0.0034\pm0.0038$ on the attenuated-laser run, read in full for this study). Until v1.8.2 this subsection read that one number as constraining both areas at once, concluded that an observer-collapse mechanism could not be the carrier for the telepathy sections, and offered a tighter multi-path measurement as the joint falsifier. None of that follows. The Sorkin parameter bounds one specific kind of departure, multi-path interference, and is an approximate measure of Born-rule violation rather than a general one, so it does not bound a mind biasing which outcome occurs: a bias that produced no extra interference would leave $\kappa$ untouched. What the two sections share is a suggestive overlap and not a joint limit. A joint falsifier would need an experiment that bounds outcome bias itself, and neither section cites one.
 
 ### Predictions and falsifiers
 
@@ -190,6 +190,22 @@ def reduced_first(psi, n):
     return m @ m.conj().T
 
 
+def reduced(psi, n, keep):
+    """Reduced density matrix on the qubits listed in keep."""
+    t = psi.reshape([2] * n)
+    traced = tuple(i for i in range(n) if i not in keep)
+    r = np.tensordot(t, t.conj(), axes=(traced, traced))
+    return r.reshape(2**len(keep), 2**len(keep))
+
+
+def vn_bits(rho):
+    """von Neumann entropy in bits."""
+    w = np.linalg.eigvalsh(rho)
+    w = w[w > 1e-12]
+    s = -(w * np.log2(w)).sum()
+    return float(s) if s > 0 else 0.0
+
+
 def main(quick=False):
     a, b = np.sqrt(0.7), np.sqrt(0.3)
     psi = np.kron(np.kron([a, b], [1, 0]), [1, 0]).astype(complex)  # system, apparatus, observer
@@ -201,10 +217,18 @@ def main(quick=False):
     stages.append(("observer entangled", psi))
     for label, state in stages:
         rho = reduced_first(state, n)
-        purity_total = abs(np.vdot(state, state))**2
+        s_sys = vn_bits(reduced(state, n, (0,)))
+        s_app = vn_bits(reduced(state, n, (1,)))
+        s_pair = vn_bits(reduced(state, n, (0, 1)))
         print(f"{label:24s} system rho = [[{rho[0,0].real:.2f}, {abs(rho[0,1]):.2f}], "
-              f"[{abs(rho[1,0]):.2f}, {rho[1,1].real:.2f}]]   whole chain still pure: {purity_total:.2f}")
+              f"[{abs(rho[1,0]):.2f}, {rho[1,1].real:.2f}]]   S(system) = {s_sys:.2f} bits"
+              f"   I(system;apparatus) = {s_sys + s_app - s_pair:.2f} bits")
     print("P(0) for the system is 0.70 at every stage; only the off-diagonal coherence moves outward.")
+    print("S(system) goes from 0 to 0.88 bits when the apparatus entangles, and stays there.")
+    print("I(system;apparatus) falls from 1.76 to 0.88 bits when the observer entangles: the")
+    print("coherence has moved outward and only the classical correlation is left behind.")
+    print("Until v1.8.2 this toy printed the whole chain's purity here. That is |<psi|psi>|^2,")
+    print("which is 1 for any normalised state, so it read as a result and was an identity.")
 
 
 if __name__ == "__main__":
@@ -214,10 +238,15 @@ if __name__ == "__main__":
 Output of `python run_toys.py 03/02 -v`:
 
 ```text
-before any measurement   system rho = [[0.70, 0.46], [0.46, 0.30]]   whole chain still pure: 1.00
-apparatus entangled      system rho = [[0.70, 0.00], [0.00, 0.30]]   whole chain still pure: 1.00
-observer entangled       system rho = [[0.70, 0.00], [0.00, 0.30]]   whole chain still pure: 1.00
+before any measurement   system rho = [[0.70, 0.46], [0.46, 0.30]]   S(system) = 0.00 bits   I(system;apparatus) = 0.00 bits
+apparatus entangled      system rho = [[0.70, 0.00], [0.00, 0.30]]   S(system) = 0.88 bits   I(system;apparatus) = 1.76 bits
+observer entangled       system rho = [[0.70, 0.00], [0.00, 0.30]]   S(system) = 0.88 bits   I(system;apparatus) = 0.88 bits
 P(0) for the system is 0.70 at every stage; only the off-diagonal coherence moves outward.
+S(system) goes from 0 to 0.88 bits when the apparatus entangles, and stays there.
+I(system;apparatus) falls from 1.76 to 0.88 bits when the observer entangles: the
+coherence has moved outward and only the classical correlation is left behind.
+Until v1.8.2 this toy printed the whole chain's purity here. That is |<psi|psi>|^2,
+which is 1 for any normalised state, so it read as a result and was an identity.
 ```
 
 *Limits:* Ideal unitary chain with no environment; the cut's placement is a choice the toy cannot decide.
@@ -259,6 +288,10 @@ def main(quick=False):
     hits_c = (gen.random(n) < p_collapse).mean()
     print(f"Wigner's '+' rate, friend unitary : {hits_u:.3f} (theory {p_unitary:.2f})")
     print(f"Wigner's '+' rate, friend collapses: {hits_c:.3f} (theory {p_collapse:.2f})")
+    print("The unitary rate is an identity, not a measurement: the unitary lab state IS the '+'")
+    print("state, so p = |<+|+>|^2 = 1 for any normalised state, and sampling against 1 cannot")
+    print("return anything else. The collapse arm is a real draw: p = <+|rho|+> = 0.50 and the")
+    print("sampled rate differs from it. Only the second arm shows the toy computing anything.")
     fig, ax = plt.subplots(figsize=(5, 3.5))
     ax.bar(["friend unitary", "friend collapses"], [hits_u, hits_c], color=["tab:blue", "tab:red"])
     ax.set(ylabel="P(Wigner sees '+')", ylim=(0, 1.05), title="Wigner's friend")
@@ -274,6 +307,10 @@ Output of `python run_toys.py 03/03 -v`:
 ```text
 Wigner's '+' rate, friend unitary : 1.000 (theory 1.00)
 Wigner's '+' rate, friend collapses: 0.493 (theory 0.50)
+The unitary rate is an identity, not a measurement: the unitary lab state IS the '+'
+state, so p = |<+|+>|^2 = 1 for any normalised state, and sampling against 1 cannot
+return anything else. The collapse arm is a real draw: p = <+|rho|+> = 0.50 and the
+sampled rate differs from it. Only the second arm shows the toy computing anything.
 ```
 
 ![Wigner's friend: where the two stories make different predictions](../figures/03_observer_quantum/03_wigners_friend.png)

@@ -1,3 +1,7 @@
 T =     4 K: lambda_th =   58.0 pm; tau at 1 nm = 8.8e-13 s, at 0.1 pm = 3.0e-07 s
 T =    77 K: lambda_th =   13.2 pm; tau at 1 nm = 2.0e-13 s, at 0.1 pm = 3.5e-09 s
 T =   310 K: lambda_th =    6.6 pm; tau at 1 nm = 1.0e-13 s, at 0.1 pm = 4.3e-10 s
+at 310 K a 1 nm separation is 152 times lambda_th, so the rate has
+saturated and tau = 1 / gamma = 1e-13 s exactly. gamma = 1e+13 per second
+is an order-of-magnitude input, so agreement with Tegmark's 1e-13 s for a microtubule
+kink is by construction: this checks the saturation picture, not that figure.

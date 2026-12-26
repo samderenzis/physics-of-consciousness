@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.8.1, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.8.2, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -756,7 +756,7 @@ matter](#8-tegmark-decoherence-numbers-and-consciousness-as-a-state-of-matter).
 
 - **[E]** Any claimed quantum effect relevant to consciousness must show coherence times near neural timescales in warm tissue. Measuring such times directly would refute the objection. **Sized here:** the gap is this section's own central figure and the falsifier had not stated it. Tegmark's $10^{-13}$ to $10^{-20}$ s against 1 to 100 ms of neural dynamics is 10 orders of magnitude at the most favourable reading of both and 19 at the least, so a measurement refutes the objection only if it closes at least 10 (**Derived here**).
 - **[C]** Photosynthesis and bird navigation are the two places where quantum effects in warm biology have been claimed to matter (section 12). If either turns out to rely on coherence lasting far longer than a decoherence estimate for its own environment gives, the method behind the estimates needs revising, not only their inputs.
-- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 20 or more in temperature, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.6 to 1.2 eV that the measured $Q_{10}$ values imply. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
+- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 13 or more in temperature, which is the shallowest the measured $Q_{10}$ values allow once the one published uncertainty is carried through, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.3 to 1.1 eV those same values imply on that reading. Both thresholds stood higher, at 20 and at 0.6 to 1.2 eV, until v1.8.2: each floor came from the central $Q_{10}$ values alone, and the 0.6 was already wrong there, since the lowest of the three central energies is 0.54 eV. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
 - **[S]** The perceptronium principles predict that systems lacking any one of them (for example, a highly integrated but memory-less system) are not conscious; this is not yet testable.
 
 ### 6. Prediction and free energy
@@ -1686,7 +1686,7 @@ Two things follow for this study. The overestimation fault is the reason a part-
 - The same study found no sustained content-specific synchronisation between posterior areas, which IIT had predicted (Cogitate Consortium 2025). The word doing the work is "sustained": gamma connectivity between object-selective sites and V1/V2 was found, and was the most prominent band, but it was brief.
 - **How much that null is worth.** It is the weakest of the test's two headline nulls. For the posterior synchrony the paper reports $\mathrm{BF}_{01}$ from 1.15 to 4.9, which from even odds puts the null between 53.5 % and 83.1 %, so at its weakest end it is close to a coin, against at least 75 % for the prefrontal offset null that section 5 reports, where $\mathrm{BF}_{01}>3$ held at every one of 655 electrodes. The offset null therefore carries at least 2.61 times the weight of the weakest synchrony null, and "Cogitate challenged both" is true without the two being equally challenged (toy 5.5, **Derived here**).
 - **Most of the effect the test found already met the prediction on the shortest trials.** The synchrony that was measured lasted up to 0.75 s, and the three stimulus durations were 0.5, 1.0 and 1.5 s. On the 0.5 s trials an effect lasting 0.75 s covers the whole experience, which is what IIT asked for; only the 1.0 and 1.5 s trials fall short, by 0.25 and 0.75 s. So two of the three durations can bear on the prediction, and a design meant to test "as long as the experience" needs every stimulus longer than the effect it is looking for (toy 5.5, **Derived here**).
-- In September 2023, 124 researchers signed an open letter calling IIT pseudoscience, mainly because its core claims about consciousness in simple systems cannot be tested (reported in Nature, 20 September 2023).
+- In September 2023, 124 researchers signed an open letter calling IIT pseudoscience, mainly because its core claims about consciousness in simple systems cannot be tested (IIT-Concerned 2023, *The Integrated Information Theory of Consciousness as Pseudoscience*, doi:10.31234/osf.io/zsr78; reported in *Nature*, 20 September 2023). Until v1.8.2 this study cited only the news report, although the letter itself carries a DOI and is the primary document.
 - $\Phi$ is very costly to compute exactly, so the theory cannot be checked directly on brains. The cost is set out above: the search grows as $3^n$, and Lloyd's bound on the computational capacity of the observable universe is exhausted at about 151 nodes (toy 2.3, **Derived here**). This is the hardest form of the complaint, because it does not depend on how the calculus is implemented.
 - Its predictions for simple grids and parity networks strike many as absurd (Aaronson 2014).
 - **The unfolding argument.** Any recurrent system can be "unfolded" into a feed-forward one with identical input-output behaviour but $\Phi=0$. Hanson & Walker (2021, arXiv:2006.07390) built such pairs as table-top digital circuits and argue that IIT is already falsified at the level of finite-state automata and unfalsifiable at the level of combinatorial state automata.
@@ -2239,9 +2239,9 @@ For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states
 - **[S]** If collapse rate grows with $\Delta\Phi$, brains would collapse their own superpositions almost instantly, freezing transitions between experiences through the Zeno effect (toys 3.4-3.5). Chalmers and McQueen note that this makes the simplest versions of their model fail.
 - **[S]** In QBism there is no observer-independent quantum state; every state belongs to an agent. Consciousness is presupposed rather than explained.
 
-### What it shares with the telepathy sections, and what the pair predicts [S]
+### What it shares with the telepathy sections [S]
 
-This section and section 22 both rest on the same measured quantity without saying so: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds any extra interference term at a hundredth of the two-path term (Sinha et al. 2010), and that one number constrains both areas at once. An observer-based collapse that lets a mind influence which outcome occurs must keep its influence under that bound, and section 22 prices how large a bias a usable channel would need. Put together, the pair says something neither says alone: if minds bias outcomes at all, the bias available to them is smaller than the bias a channel carrying thought would require, so an observer-collapse mechanism cannot be the carrier for the telepathy sections even if it is real. The joint falsifier is a tighter multi-path measurement, because the two areas move together as that bound moves, and nothing else in either section does.
+This section and section 22 both touch the same measured constraint: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds the normalised three-path term below a hundredth of the two-path term (Sinha et al. 2010; $\kappa=0.0034\pm0.0038$ on the attenuated-laser run, read in full for this study). Until v1.8.2 this subsection read that one number as constraining both areas at once, concluded that an observer-collapse mechanism could not be the carrier for the telepathy sections, and offered a tighter multi-path measurement as the joint falsifier. None of that follows. The Sorkin parameter bounds one specific kind of departure, multi-path interference, and is an approximate measure of Born-rule violation rather than a general one, so it does not bound a mind biasing which outcome occurs: a bias that produced no extra interference would leave $\kappa$ untouched. What the two sections share is a suggestive overlap and not a joint limit. A joint falsifier would need an experiment that bounds outcome bias itself, and neither section cites one.
 
 ### Predictions and falsifiers
 
@@ -2401,6 +2401,22 @@ def reduced_first(psi, n):
     return m @ m.conj().T
 
 
+def reduced(psi, n, keep):
+    """Reduced density matrix on the qubits listed in keep."""
+    t = psi.reshape([2] * n)
+    traced = tuple(i for i in range(n) if i not in keep)
+    r = np.tensordot(t, t.conj(), axes=(traced, traced))
+    return r.reshape(2**len(keep), 2**len(keep))
+
+
+def vn_bits(rho):
+    """von Neumann entropy in bits."""
+    w = np.linalg.eigvalsh(rho)
+    w = w[w > 1e-12]
+    s = -(w * np.log2(w)).sum()
+    return float(s) if s > 0 else 0.0
+
+
 def main(quick=False):
     a, b = np.sqrt(0.7), np.sqrt(0.3)
     psi = np.kron(np.kron([a, b], [1, 0]), [1, 0]).astype(complex)  # system, apparatus, observer
@@ -2412,10 +2428,18 @@ def main(quick=False):
     stages.append(("observer entangled", psi))
     for label, state in stages:
         rho = reduced_first(state, n)
-        purity_total = abs(np.vdot(state, state))**2
+        s_sys = vn_bits(reduced(state, n, (0,)))
+        s_app = vn_bits(reduced(state, n, (1,)))
+        s_pair = vn_bits(reduced(state, n, (0, 1)))
         print(f"{label:24s} system rho = [[{rho[0,0].real:.2f}, {abs(rho[0,1]):.2f}], "
-              f"[{abs(rho[1,0]):.2f}, {rho[1,1].real:.2f}]]   whole chain still pure: {purity_total:.2f}")
+              f"[{abs(rho[1,0]):.2f}, {rho[1,1].real:.2f}]]   S(system) = {s_sys:.2f} bits"
+              f"   I(system;apparatus) = {s_sys + s_app - s_pair:.2f} bits")
     print("P(0) for the system is 0.70 at every stage; only the off-diagonal coherence moves outward.")
+    print("S(system) goes from 0 to 0.88 bits when the apparatus entangles, and stays there.")
+    print("I(system;apparatus) falls from 1.76 to 0.88 bits when the observer entangles: the")
+    print("coherence has moved outward and only the classical correlation is left behind.")
+    print("Until v1.8.2 this toy printed the whole chain's purity here. That is |<psi|psi>|^2,")
+    print("which is 1 for any normalised state, so it read as a result and was an identity.")
 
 
 if __name__ == "__main__":
@@ -2425,10 +2449,15 @@ if __name__ == "__main__":
 Output of `python run_toys.py 03/02 -v`:
 
 ```text
-before any measurement   system rho = [[0.70, 0.46], [0.46, 0.30]]   whole chain still pure: 1.00
-apparatus entangled      system rho = [[0.70, 0.00], [0.00, 0.30]]   whole chain still pure: 1.00
-observer entangled       system rho = [[0.70, 0.00], [0.00, 0.30]]   whole chain still pure: 1.00
+before any measurement   system rho = [[0.70, 0.46], [0.46, 0.30]]   S(system) = 0.00 bits   I(system;apparatus) = 0.00 bits
+apparatus entangled      system rho = [[0.70, 0.00], [0.00, 0.30]]   S(system) = 0.88 bits   I(system;apparatus) = 1.76 bits
+observer entangled       system rho = [[0.70, 0.00], [0.00, 0.30]]   S(system) = 0.88 bits   I(system;apparatus) = 0.88 bits
 P(0) for the system is 0.70 at every stage; only the off-diagonal coherence moves outward.
+S(system) goes from 0 to 0.88 bits when the apparatus entangles, and stays there.
+I(system;apparatus) falls from 1.76 to 0.88 bits when the observer entangles: the
+coherence has moved outward and only the classical correlation is left behind.
+Until v1.8.2 this toy printed the whole chain's purity here. That is |<psi|psi>|^2,
+which is 1 for any normalised state, so it read as a result and was an identity.
 ```
 
 *Limits:* Ideal unitary chain with no environment; the cut's placement is a choice the toy cannot decide.
@@ -2470,6 +2499,10 @@ def main(quick=False):
     hits_c = (gen.random(n) < p_collapse).mean()
     print(f"Wigner's '+' rate, friend unitary : {hits_u:.3f} (theory {p_unitary:.2f})")
     print(f"Wigner's '+' rate, friend collapses: {hits_c:.3f} (theory {p_collapse:.2f})")
+    print("The unitary rate is an identity, not a measurement: the unitary lab state IS the '+'")
+    print("state, so p = |<+|+>|^2 = 1 for any normalised state, and sampling against 1 cannot")
+    print("return anything else. The collapse arm is a real draw: p = <+|rho|+> = 0.50 and the")
+    print("sampled rate differs from it. Only the second arm shows the toy computing anything.")
     fig, ax = plt.subplots(figsize=(5, 3.5))
     ax.bar(["friend unitary", "friend collapses"], [hits_u, hits_c], color=["tab:blue", "tab:red"])
     ax.set(ylabel="P(Wigner sees '+')", ylim=(0, 1.05), title="Wigner's friend")
@@ -2485,6 +2518,10 @@ Output of `python run_toys.py 03/03 -v`:
 ```text
 Wigner's '+' rate, friend unitary : 1.000 (theory 1.00)
 Wigner's '+' rate, friend collapses: 0.493 (theory 0.50)
+The unitary rate is an identity, not a measurement: the unitary lab state IS the '+'
+state, so p = |<+|+>|^2 = 1 for any normalised state, and sampling against 1 cannot
+return anything else. The collapse arm is a real draw: p = <+|rho|+> = 0.50 and the
+sampled rate differs from it. Only the second arm shows the toy computing anything.
 ```
 
 ![Wigner's friend: where the two stories make different predictions](../figures/03_observer_quantum/03_wigners_friend.png)
@@ -5610,7 +5647,7 @@ $$\tau_{\text{dec}}\approx\frac{\sqrt{m\,(k_BT)^3}}{N\,g^2\,q^4\,n}$$
 - $m$: mass of the scattering ion; $k_B T$: thermal energy; $N$: number of ions in superposition.
 - $g=1/(4\pi\varepsilon_0)$: Coulomb constant; $q$: elementary charge; $n$: density of nearby ions.
 
-With Tegmark's numbers (sodium ions, 310 K, $N=10^6$, $n=0.0002\,n_{\mathrm{H_2O}}$ with his rounded water density $n_{\mathrm{H_2O}}\approx10^{29}\,\text{m}^{-3}$, so $n\approx2\times10^{25}\,\text{m}^{-3}$) the toy gets $5\times10^{-20}$ s (toy 8.1). The true water density, $3.3\times10^{28}\,\text{m}^{-3}$, would give $n\approx6.7\times10^{24}\,\text{m}^{-3}$ and about $1.5\times10^{-19}$ s, which changes nothing below. Tegmark quotes about $10^{-20}$ s, and about $10^{-13}$ s for a microtubule kink, against $10^{-3}$ to $10^{-1}$ s (1 to 100 ms) for neural dynamics. Any superposition is fragile once its spatial separation $\Delta x$ exceeds the thermal wavelength $\lambda_{\text{th}}=\hbar/\sqrt{2mk_BT}$; beyond that the decoherence rate saturates at the total scattering rate (toy 8.3, water molecules at 4, 77 and 310 K).
+With Tegmark's numbers (sodium ions, 310 K, $N=10^6$, $n=0.0002\,n_{\mathrm{H_2O}}$ with his rounded water density $n_{\mathrm{H_2O}}\approx10^{29}\,\text{m}^{-3}$, so $n\approx2\times10^{25}\,\text{m}^{-3}$) the toy gets $5\times10^{-20}$ s (toy 8.1). The true water density, $3.3\times10^{28}\,\text{m}^{-3}$, would give $n\approx6.7\times10^{24}\,\text{m}^{-3}$ and about $1.5\times10^{-19}$ s, which changes nothing below. Tegmark quotes about $10^{-20}$ s, and about $10^{-13}$ s for a microtubule kink, against $10^{-3}$ to $10^{-1}$ s (1 to 100 ms) for neural dynamics. Any superposition is fragile once its spatial separation $\Delta x$ exceeds the thermal wavelength $\lambda_{\text{th}}=\hbar/\sqrt{2mk_BT}$; beyond that the decoherence rate saturates at the total scattering rate (toy 8.3, water molecules at 4, 77 and 310 K). That saturated rate is an input rather than a result: toy 8.3 is given $10^{13}$ collisions per second as an order-of-magnitude figure for liquid water, so the $10^{-13}$ s it reports at 1 nm is $1/\gamma$ by construction and matches Tegmark's microtubule figure because that is the number that went in. It checks the saturation picture, not that figure.
 
 The formula also fixes how the estimate answers to temperature. At fixed ion density the only temperature in it is $k_BT$, so $\tau_{\text{dec}}\propto T^{3/2}$: the Coulomb cross-section falls as $(k_BT)^{-2}$ while the thermal speed rises as $\sqrt{k_BT}$, and cooling therefore *shortens* this coherence time (toy 8.1, **Derived here**). That matters for section 31, where cooling is one of the measured cutoffs on consciousness.
 
@@ -5618,7 +5655,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Brains are classical at the level of neurons, so if consciousness depends on quantum states they must be specially protected; weakly coupled nuclear spins are the best candidates (section 12). Toy 8.2 shows the general mechanism: a qubit coupled to more environment spins loses coherence faster, with a Gaussian decay whose rate grows with the summed coupling.
 - **[C]** No decoherence channel in warm tissue answers to temperature steeply enough to be what cooling switches off. Tegmark's own channel gives $d\ln\tau/d\ln T=+3/2$, and a channel limited by the thermal occupation of any mode below about 6 THz gives $-1$, so the two commonest kinds pull opposite ways and both by an exponent of order one. Cooling from 37 to 17.8 °C, the measured temperature of electrocerebral silence, changes either coherence time by a factor of 1.1 while cerebral oxygen consumption falls 9.0-fold (toy 8.1, **Derived here**; the temperatures and the $Q_{10}$ values are section 31's measurements).
-- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints; until v1.3.0 this page took a forward 10 K step from the interval's midpoint instead, which overstated every $E_a$ here by about 3.3 per cent. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
+- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). Those three ratios use the central $Q_{10}$ values. Only the 13 to 7 °C value is published with a spread, $Q_{10}=2.19\pm0.59$, and carried through it gives $E_a=0.32$ to 0.71 eV and slopes of 13.3 to 28.9, so that interval's ratio runs 8.9 to 19.3 rather than sitting at 14.8; the 4.53 for 27 to 14 °C is quoted without an uncertainty. Taking every interval and that spread together the ratio runs 9 to 30: an order of magnitude or more in each one, but not the uniform 15 to 30 the central values alone suggest. A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
 - **[S]** A conscious system needs to be integrated but also partly independent of its surroundings; stronger coupling to the outside first lowers independence (toy 8.4: autonomy 1.00 to 0.79).
 - **[S]** Which subsystem counts as "the observer" depends on how one factorises the total Hilbert space. Natural splits minimise the interaction between parts (toy 8.5: the natural split has a cross-coupling of 0.05 against a random median of 0.78).
 
@@ -5626,7 +5663,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Any claimed quantum effect relevant to consciousness must show coherence times near neural timescales in warm tissue. Measuring such times directly would refute the objection. **Sized here:** the gap is this section's own central figure and the falsifier had not stated it. Tegmark's $10^{-13}$ to $10^{-20}$ s against 1 to 100 ms of neural dynamics is 10 orders of magnitude at the most favourable reading of both and 19 at the least, so a measurement refutes the objection only if it closes at least 10 (**Derived here**).
 - **[C]** Photosynthesis and bird navigation are the two places where quantum effects in warm biology have been claimed to matter (section 12). If either turns out to rely on coherence lasting far longer than a decoherence estimate for its own environment gives, the method behind the estimates needs revising, not only their inputs.
-- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 20 or more in temperature, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.6 to 1.2 eV that the measured $Q_{10}$ values imply. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
+- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 13 or more in temperature, which is the shallowest the measured $Q_{10}$ values allow once the one published uncertainty is carried through, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.3 to 1.1 eV those same values imply on that reading. Both thresholds stood higher, at 20 and at 0.6 to 1.2 eV, until v1.8.2: each floor came from the central $Q_{10}$ values alone, and the 0.6 was already wrong there, since the lowest of the three central energies is 0.54 eV. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
 - **[S]** The perceptronium principles predict that systems lacking any one of them (for example, a highly integrated but memory-less system) are not conscious; this is not yet testable.
 
 ### Evidence for
@@ -5655,7 +5692,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **What it shares.** The integration principle with IIT (section 2). The factorization problem is section 3's observer split, and the boundary of section 6's blanket (see "Recurring unexplained structure"). Section 12's protected quantum biology (radical pairs, nuclear spins) is the search for exceptions.
 
-**What the measured cutoffs add.** Section 31 reports four physical quantities with measured cutoffs on consciousness. Temperature is the one that bears directly on this section, because a coherence time has a temperature dependence of its own and it can be compared with the measured one. The comparison runs against the quantum sections twice over: the exponents differ by a factor of 15 to 31, and the sign of the decoherence effect depends on which channel dominates, so a quantum proposal cannot say which way cooling should push it without first naming its channel and that channel's exponent. Asking for that number is a concrete demand this section can make of sections 1, 3 and 12. The brain's energy budget makes the same case from the other side. From the measured oxygen cost of a spike, one spike with its synaptic consequences is about $2\times10^{10}$ times $k_BT$ (section 19, toy 19.4), so the signals this section argues are classical are not merely above thermal noise but ten orders of magnitude above it. A proposal that puts the work in a quantum degree of freedom is therefore asking the brain to read something $10^{10}$ times fainter than what it is built to carry, which is a second, independent reason the read-out step is the hard part.
+**What the measured cutoffs add.** Section 31 reports four physical quantities with measured cutoffs on consciousness. Temperature is the one that bears directly on this section, because a coherence time has a temperature dependence of its own and it can be compared with the measured one. The comparison runs against the quantum sections twice over: the exponents differ by roughly an order of magnitude or more, 9 to 30 once the one published $Q_{10}$ uncertainty is carried through, and the sign of the decoherence effect depends on which channel dominates, so a quantum proposal cannot say which way cooling should push it without first naming its channel and that channel's exponent. Asking for that number is a concrete demand this section can make of sections 1, 3 and 12. The brain's energy budget makes the same case from the other side. From the measured oxygen cost of a spike, one spike with its synaptic consequences is about $2\times10^{10}$ times $k_BT$ (section 19, toy 19.4), so the signals this section argues are classical are not merely above thermal noise but ten orders of magnitude above it. A proposal that puts the work in a quantum degree of freedom is therefore asking the brain to read something $10^{10}$ times fainter than what it is built to carry, which is a second, independent reason the read-out step is the hard part.
 
 **Where it conflicts.** Section 1: the main objection to Orch OR, disputed by Hagan, Hameroff and Tuszynski's longer estimates. Section 3: decoherence removes the need for a conscious collapse. Section 12: Fisher's nuclear spins could escape the estimate, and Player and Hore's bound shows the question is still open.
 
@@ -5706,6 +5743,11 @@ exp(-Ea / kT), and its own log-log slope in temperature is Ea / kT. The toy
 converts each measured Q10 into that activation energy and that slope and
 sets them beside 3/2 and -1.
 
+The 1992 value is the only one of the three published with an uncertainty,
+and the toy carries that +/- 0.59 through to a range in Ea, in slope and in
+the ratio, because the central value alone overstates how firmly the
+comparison holds.
+
 DERIVED HERE: the two exponents, the activation energies, the Arrhenius
 slopes and every ratio below. The inputs are Tegmark's formula as the study
 quotes it and the three published Q10 values.
@@ -5725,6 +5767,7 @@ Q10_MEASURED = [
     ("27 to 14 C, shutting down", 4.53, 14.0, 27.0),
     ("13 to 7 C, EEG already silent", 2.19, 7.0, 13.0),
 ]
+Q10_SIGMA = 0.59                 # the 1992 interval is the only one published with an uncertainty
 
 
 def tau(N=1e6, T=310.0, m=23 * MP, n=0.0002 * 1e23 * 1e6):
@@ -5803,6 +5846,23 @@ def main(quick=False):
     shallowest = min(s for _, _, _, s in slopes)
     print(f"  so function's slope is {shallowest / n_coulomb:.0f} to"
           f" {steepest / n_coulomb:.0f} times the steepest decoherence slope")
+
+    _, q10_s, lo_s, hi_s = Q10_MEASURED[2]
+    ea_lo, slope_lo, _ = arrhenius(q10_s - Q10_SIGMA, lo_s, hi_s)
+    ea_hi, slope_hi, _ = arrhenius(q10_s + Q10_SIGMA, lo_s, hi_s)
+    ratio_central = [s for _, _, _, s in slopes][2] / n_coulomb
+    print(f"  those three ratios use the central Q10 values. Only the {hi_s:.0f} to {lo_s:.0f} C"
+          f" value is published with a spread, Q10 = {q10_s:.2f} +/- {Q10_SIGMA:.2f}:")
+    print(f"    Ea = {ea_lo:.2f} to {ea_hi:.2f} eV, slope = {slope_lo:.1f} to {slope_hi:.1f},"
+          f" ratio = {slope_lo / n_coulomb:.1f} to {slope_hi / n_coulomb:.1f}"
+          f" against {ratio_central:.1f} at the central value")
+    eas_all = [e for _, _, e, _ in slopes] + [ea_lo, ea_hi]
+    ratios_all = [s / n_coulomb for _, _, _, s in slopes] + [slope_lo / n_coulomb,
+                                                             slope_hi / n_coulomb]
+    print(f"  across every interval and that spread: ratio {min(ratios_all):.0f} to"
+          f" {max(ratios_all):.0f}, Ea {min(eas_all):.2f} to {max(eas_all):.2f} eV")
+    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, below the 20 this"
+          f" section's falsifier asked a decoherence channel to reach")
     drop = metabolic_drop()
     print(f"  37 C -> 17.8 C: cerebral oxygen consumption falls {drop:.1f}-fold"
           f" (to {100 / drop:.0f} % of normal)")
@@ -5856,6 +5916,10 @@ how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
   Q10 = 4.53 (27 to 14 C, shutting down): Ea = 1.12 eV, d ln rate / d ln T = 44.3 at 20.5 C
   Q10 = 2.19 (13 to 7 C, EEG already silent): Ea = 0.54 eV, d ln rate / d ln T = 22.2 at 10.0 C
   so function's slope is 15 to 30 times the steepest decoherence slope
+  those three ratios use the central Q10 values. Only the 13 to 7 C value is published with a spread, Q10 = 2.19 +/- 0.59:
+    Ea = 0.32 to 0.71 eV, slope = 13.3 to 28.9, ratio = 8.9 to 19.3 against 14.8 at the central value
+  across every interval and that spread: ratio 9 to 30, Ea 0.32 to 1.12 eV
+  at the low end of that spread the slope is 13.3, below the 20 this section's falsifier asked a decoherence channel to reach
   37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
   against a factor of 1.10 in either coherence time
   kT itself is 0.027 eV, so every decoherence slope here
@@ -5940,6 +6004,14 @@ is the thermal de Broglie wavelength of the environment particles (Joos &
 Zeh 1985; Schlosshauer 2007). The toy plots tau = 1/rate for water
 molecules at 4, 77 and 310 K and marks the ~1 nm to 25 nm separations relevant
 to tubulin and microtubules.
+
+The saturated rate is an input, not a result. gamma = 1e13 per second is an
+order-of-magnitude figure for collisions in liquid water, so the 1e-13 s this
+toy reports at 1 nm is 1/gamma by construction, and it agrees with Tegmark's
+1e-13 s for a microtubule kink because that is the number that went in. It
+checks the saturation picture, not that figure. The 4 K and 77 K curves are
+not liquid-water temperatures either; they show only how the rate scales with
+lambda_th.
 """
 import os
 import sys
@@ -5963,6 +6035,11 @@ def main(quick=False):
         ax.loglog(dx, 1 / r, label=f"T = {T:.0f} K (lambda_th = {lam*1e12:.0f} pm)")
         print(f"T = {T:5.0f} K: lambda_th = {lam*1e12:6.1f} pm; tau at 1 nm = {1/rate(1e-9, T, gamma)[0]:.1e} s, "
               f"at 0.1 pm = {1/rate(1e-13, T, gamma)[0]:.1e} s")
+    lam310 = HBAR / np.sqrt(2 * 18 * U * KB * 310.0)
+    print(f"at 310 K a 1 nm separation is {1e-9 / lam310:.0f} times lambda_th, so the rate has")
+    print(f"saturated and tau = 1 / gamma = {1 / gamma0:.0e} s exactly. gamma = {gamma0:.0e} per second")
+    print("is an order-of-magnitude input, so agreement with Tegmark's 1e-13 s for a microtubule")
+    print("kink is by construction: this checks the saturation picture, not that figure.")
     ax.axvspan(1e-9, 2.5e-8, color="orange", alpha=0.2, label="tubulin to microtubule scale")
     ax.set(xlabel="superposition separation dx (m)", ylabel="decoherence time (s)", title="Scattering decoherence")
     ax.legend(fontsize=8)
@@ -5979,6 +6056,10 @@ Output of `python run_toys.py 08/03 -v`:
 T =     4 K: lambda_th =   58.0 pm; tau at 1 nm = 8.8e-13 s, at 0.1 pm = 3.0e-07 s
 T =    77 K: lambda_th =   13.2 pm; tau at 1 nm = 2.0e-13 s, at 0.1 pm = 3.5e-09 s
 T =   310 K: lambda_th =    6.6 pm; tau at 1 nm = 1.0e-13 s, at 0.1 pm = 4.3e-10 s
+at 310 K a 1 nm separation is 152 times lambda_th, so the rate has
+saturated and tau = 1 / gamma = 1e-13 s exactly. gamma = 1e+13 per second
+is an order-of-magnitude input, so agreement with Tegmark's 1e-13 s for a microtubule
+kink is by construction: this checks the saturation picture, not that figure.
 ```
 
 ![decoherence rate versus superposition size and temperature](../figures/08_tegmark_decoherence/03_scattering_vs_separation.png)
@@ -40896,7 +40977,7 @@ The pass above went through arXiv. A second pass went through the journal litera
 
 - **Radical pairs moved from one claim to a programme.** Nuclear spin now has measured effects on tubulin polymerization in vitro, on superoxide in regenerating planarians, where the model's non-obvious prediction was tested and held, and on pigment cells in a vertebrate, where the response needed light and eyes as the bird compass does (section 12). None of these is a measurement on a conscious state. What they change is the status of the mechanism: it is no longer a single compass in a single animal.
 - **Consciousness gained a quantity that tracks experience rather than responsiveness.** The resting EEG's aperiodic slope steepens when consciousness goes and stays put under ketamine, which leaves people unresponsive but with experience to report (section 31). Every other quantity in this study measures responsiveness and then argues about what it means.
-- **Temperature turned out to settle an old argument.** The temperature coefficients of cerebral metabolism have been in the anaesthesia literature since 1991, and setting them beside the temperature dependence of a coherence time answers section 8's question against the quantum sections more sharply than the decoherence times themselves do, because the exponents differ by a factor of 15 to 31 rather than by a size (sections 8 and 31).
+- **Temperature turned out to settle an old argument.** The temperature coefficients of cerebral metabolism have been in the anaesthesia literature since 1991, and setting them beside the temperature dependence of a coherence time answers section 8's question against the quantum sections more sharply than the decoherence times themselves do, because the exponents differ by roughly an order of magnitude or more, 9 to 30 once the one published $Q_{10}$ uncertainty is carried through, rather than by a size (sections 8 and 31).
 
 The pattern in all three is the same. The useful results were not new theories. They were measurements of how an ordinary physical quantity behaves, made by people who were not asking about consciousness.
 
@@ -40990,7 +41071,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 30 | Planarian memory persists through head regrowth as savings, meaning faster relearning rather than recall | Shomrat & Levin 2013 | **[E]** | Peer-reviewed | Where memory sits in tissue, which is a biology question |
 | 30 | Three of six claimed animal anomalies rest on a record with a measured baseline rate, and every case with a quantitative record has an ordinary account or a live mechanism question inside ordinary science | derived here, toy 30.1 | **[S]** | Derived here | What the class of animal clues has in common |
 | 8 | At fixed ion density Tegmark's own estimate scales as $T^{3/2}$, so cooling shortens that coherence time, while a channel limited by a mode's thermal occupation scales as $1/T$ and cooling lengthens it; over the 19.2 K from 37 °C to electrocerebral silence either changes by a factor of 1.1 | Toy 8.1, from the formula the section quotes | **[C]** | Derived here | The study's case that cooling does not act on coherence, which is the sharpest thing section 8 says to sections 1, 3 and 12 |
-| 8 | The three measured $Q_{10}$ values for cerebral oxygen consumption correspond to activation energies of 0.54, 0.64 and 1.12 eV and to log-log slopes in temperature of 22.2, 24.5 and 44.3, 15 to 30 times the steepest decoherence slope above | Toy 8.1, from Michenfelder & Milde 1991 and 1992 | **[C]** | Derived here | The identification of the temperature dependence of consciousness with enzyme chemistry rather than coherence |
+| 8 | The three measured $Q_{10}$ values for cerebral oxygen consumption correspond to activation energies of 0.54, 0.64 and 1.12 eV and to log-log slopes in temperature of 22.2, 24.5 and 44.3, 15 to 30 times the steepest decoherence slope above; only the 13 to 7 °C value is published with an uncertainty, whose $\pm0.59$ gives 0.32 to 0.71 eV, slopes of 13.3 to 28.9 and a ratio of 8.9 to 19.3, so across every interval the ratio runs 9 to 30 | Toy 8.1, from Michenfelder & Milde 1991 and 1992 | **[C]** | Derived here | The identification of the temperature dependence of consciousness with enzyme chemistry rather than coherence |
 | 8 | A measurement refutes the decoherence objection only if it closes at least 10 orders of magnitude, the gap between Tegmark's 10^{-13} to 10^{-20} s and 1 to 100 ms of neural dynamics | derived here from Tegmark 2000 | **[E]** | Derived here | What the central objection of sections 1, 3 and 8 would take to answer |
 | 31 | The resting EEG's broad-band spectral exponent steepened on loss of consciousness under xenon and propofol in every subject, while ketamine, which left experience reportable, kept a wakefulness-like broad-band decay and flattened only the 20 to 40 Hz part | Colombo et al. 2019 | **[E]** | Peer-reviewed | Section 31's seventh quantity, and the only one here that tracks reportable experience rather than responsiveness. Five subjects per agent |
 | 31 | The aperiodic exponent at steady state is 2.07 under propofol and 2.37 under sevoflurane, $p=0.039$ | Shen et al. 2026 | **[E]** | Peer-reviewed | The only numerical exponents the study quotes; the 0.30 between them is a factor of 2 per decade of frequency |
@@ -41818,6 +41899,10 @@ design and not a pending result, and the fastest way to raise what that section 
 obtain or digitise even a handful of such traces and run the fit.
 
 57. **Section 14 applies three magnification fits far outside the eccentricities they were fitted over.** Duncan and Boynton (2003), read in full for this study, fitted $M = 9.81\,\delta^{-0.83}$ between a most foveal stimulus at 1.5° and a most peripheral one at 12°. Toy 14.2 runs it to 90°, a factor of seven beyond its range, and uses it as one of three fits whose agreement is offered as evidence that the predicted shape does not depend on which fit is taken. Whether Horton and Hoyt's $17.3/(E+0.75)$ and Schira's $19.2/(E+0.77)$ were fitted over wider ranges has not been established, because neither paper has been read here; Horton and Hoyt is the fit the whole prediction rests on, which makes it the first thing to check. If all three stop near 12 to 20°, then the agreement between them says only that they agree where they were fitted, the late part of this section's curve is an extrapolation from all three at once, and the half-radius and last-10° figures are weaker than they look.
+
+58. **The 60 fs for electronic coherence in a photosynthetic protein has not been read from the paper.** Section 8's Replicated line states that photon-echo spectra of the same protein at room temperature in water showed electronic coherence decaying in about 60 fs, citing Duan et al. (2017). That paper's entry in the sources list carries a title, journal, pages and DOI and no reading note, so the figure entered this study from a search result rather than from the paper, which is the route that produced all four of the corrections recorded in version 1.8.1. It carries more weight than its size suggests. Sixty femtoseconds is $6\times10^{-14}$ s and Tegmark's microtubule estimate is $10^{-13}$ s, so a measurement in warm biology and an estimate for warm biology sit within a factor of two of each other, and since version 1.8.2 recorded that toy 8.3's agreement with the microtubule figure is by construction, this comparison is the only independent check on that figure the section has left. Until someone reads the paper, the section states the figure and this check records that nobody here has confirmed it, or confirmed that 60 fs is the quantity the paper reports rather than one of several timescales it distinguishes.
+
+59. **No gate can tell a computed figure from an identity.** Version 1.8.2 found three toys printing a number that is true by construction and reads as a result: toy 8.3's $10^{-13}$ s at 1 nm, which is $1/\gamma$ for the scattering rate the toy is handed; toy 3.2's "whole chain still pure", which is $|\langle\psi|\psi\rangle|^2$ and so 1 for any normalised state; and toy 3.3's unitary-friend rate of 1.000, which is $|\langle+|+\rangle|^2$ because the unitary lab state is the state being projected onto. All three passed every gate, and they had to: a gate here holds a figure to the toy that computes it, and in each case the figure and the program agreed exactly. What none of them can ask is whether the program computed anything. The three were found by reading, and nothing guarantees the reading was exhaustive; 192 other toys have not been examined for it. A partial gate looks possible for the narrowest form, a printed quantity whose value does not change when the toy's inputs are perturbed, and that would have caught all three. Until something like it exists, the honest statement is that this study has found three and does not know how many remain.
 
 ### Settled in the consistency pass
 
@@ -42692,6 +42777,49 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.2 corrects three things in section 8, all of them found by carrying one published
+uncertainty through arithmetic the page had done on central values alone. Michenfelder and Milde's
+1992 $Q_{10}$ is reported as $2.19\pm0.59$, and it is the only one of the three published with a
+spread. Carried through, it moves that interval's activation energy from 0.54 eV to a range of 0.32
+to 0.71 eV and its Arrhenius slope from 22.2 to a range of 13.3 to 28.9. Two figures on the page
+rested on the central values and had to move with it. The exponent ratio was stated as 15 to 31,
+where the three central values reach only 29.6 and the spread takes the floor to 8.9; the synthesis
+page and the claims table carried the same figure and now carry the corrected one. And the
+falsifier's two thresholds, an exponent of 20 and an activation energy of 0.6 to 1.2 eV, were both
+set at the central values; the 0.6 was already wrong before any uncertainty was considered, because
+the lowest of the three central energies is 0.54 eV. Both are now stated at the shallowest the
+measurements allow, 13 and 0.3 to 1.1 eV, which makes the falsifier easier to meet and this
+section's claim weaker than it was.
+
+The third correction is of a different kind and is the one worth reading. Toy 8.3 reports a
+decoherence time of $10^{-13}$ s for a 1 nm superposition in water, and section 8 set it beside
+Tegmark's $10^{-13}$ s for a microtubule kink. At 1 nm the separation is 152 times the thermal
+wavelength, so the rate has saturated and the toy is reporting $1/\gamma$ for the $10^{13}$
+collisions per second it is handed as an order-of-magnitude figure for liquid water. The agreement
+is by construction. No computed value changes; what changes is that the page no longer reads as
+though the toy had confirmed the figure independently. Both toys now print the limit alongside the
+result, which is where a reader meets it.
+
+Sections 2 and 3 were reviewed in the same round. Section 3 loses a claim. It had read the
+three-slit bound on multi-path interference as constraining section 22's telepathy channel as
+well, concluded from the pair that an observer-collapse mechanism could not be that channel's
+carrier, and offered a tighter multi-path measurement as the joint falsifier for both. The
+Sorkin parameter does not bound outcome bias: a mind that biased which outcome occurs without
+producing extra interference would leave $\kappa$ untouched. The overlap is suggestive and the
+rest is withdrawn, which leaves the two sections without a joint falsifier and says so. Section 2
+gains a citation rather than loses a claim: the 2023 open letter calling IIT pseudoscience has a
+DOI of its own, and this study had been citing only the *Nature* report of it.
+
+Two more toys printed a number that was true by construction, which with toy 8.3 makes three in
+one round and a pattern worth naming. Toy 3.2 printed the whole chain's purity at each stage;
+that is $|\langle\psi|\psi\rangle|^2$, which is 1 for any normalised state, and it now prints the
+system's entropy and its mutual information with the apparatus instead, where the fall from 1.76
+to 0.88 bits is the coherence moving outward. Toy 3.3 reports Wigner's '+' rate with a unitary
+friend as 1.000 against a theory of 1.00, but the unitary lab state is the '+' state, so the
+probability is $|\langle+|+\rangle|^2$ and the sampling cannot return anything else; its collapse
+arm, 0.493 against 0.50, is a real draw, and the toy now says which is which. No gate catches
+this, because in each case the figure and the program agreed.
+
 Version 1.8.1 corrects version 1.8.0, two hours after it was published, once the two papers
 behind its new claims were read rather than searched. The correction is the plausibility check
 1.8.0 offered: it set 16 to 31 minutes to fill the visual field against "an aura runs 5 to 20
@@ -43018,7 +43146,12 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
 | 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
 | Sources, Umbricht 2000 (1.6.2) | Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers | Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. The DOI, journal, volume and pages were right and the title belonged to a different Umbricht paper, the 2002 one in *Biological Psychiatry* | Survives: the figures the study quotes, 27 and 21 per cent in 20 volunteers, are the ketamine paper's, which is the one the DOI names |
-
+| 8, the exponent ratio | The exponents differ by a factor of 15 to 31 | 15 to 30 at the central $Q_{10}$ values, and 9 to 30 once the one published uncertainty is carried through. 31 was never reachable: the steepest of the three ratios is 29.6 | Survives as an order of magnitude or more in every interval, and stops being uniform |
+| 8, the falsifier's two thresholds | A decoherence channel needs an effective exponent of 20 or more, and the measured $Q_{10}$ values imply 0.6 to 1.2 eV | 13 or more, and 0.3 to 1.1 eV. Both floors came from the central values alone; the 13 to 7 °C value is published as $2.19\pm0.59$, and at its low end the slope is 13.3 and the energy 0.32 eV | Survives, and the falsifier is easier to meet than the page claimed. The 0.6 was already wrong at the central values, where the lowest energy is 0.54 eV |
+| 8, the saturated scattering rate | Toy 8.3 reports $10^{-13}$ s at 1 nm, set beside Tegmark's $10^{-13}$ s for a microtubule kink | The same figure, but at 1 nm the separation is 152 times the thermal wavelength, so the rate has saturated and the toy is reporting $1/\gamma$ for the $10^{13}$ per second it is given as an order-of-magnitude input | Survives as a consistency check on the saturation picture. It was never an independent estimate of the microtubule figure, and the page no longer reads as though it were |
+| 3, the shared bound with the telepathy sections | The three-slit bound constrains both areas at once, so an observer-collapse mechanism cannot be the telepathy carrier, and a tighter multi-path measurement is the joint falsifier | The Sorkin parameter bounds multi-path interference, which is one kind of Born-rule departure, not outcome bias. A mind biasing which outcome occurs without extra interference leaves $\kappa$ untouched | Does not survive as a joint limit. The overlap is suggestive, the conclusion about the carrier is withdrawn, and no joint falsifier is cited |
+| Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
+| Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -43083,7 +43216,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.8.1, built 2026-12-26. Not peer reviewed.
+Working draft v1.8.2, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -43133,6 +43266,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Aaronson, S. (2014). "Why I am not an integrated information theorist." Blog post, Shtetl-Optimized.
 - Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature* 642. Read for this study in the open-access copy at PubMed Central (PMC12137136, PMID 40307561); the figures quoted in sections 2 and 5 come from its results and methods, including the 237 included participants, the 31 iEEG patients behind the 655 prefrontal electrodes, the Bayes factors, and the note that the optimisation and replication split used for MEG and fMRI was not used for the iEEG data.
 - Open letter on IIT, reported in *Nature* news, 20 September 2023.
+- IIT-Concerned (Fleming, S. M., Frith, C. and others) (2023). The Integrated Information Theory of Consciousness as Pseudoscience. PsyArXiv preprint. doi:10.31234/osf.io/zsr78. The DOI was resolved for this study and the title and authorship line above are the registry's; the preprint itself has not been read here, and the count of 124 signatories is taken from the *Nature* report of 20 September 2023.
 - Hanson, J. R. & Walker, S. I. (2021). Formalizing falsification for theories of consciousness across computational hierarchies. *Neuroscience of Consciousness* niab014. arXiv:2006.07390. Published version: doi:10.1093/nc/niab014.
 - Barrett, A. B., Milinkovic, B., Mediano, P. A. M., Rosas, F. E., Bor, D., Barnett, L. & Seth, A. K. (2026). Integrated information theory: the good, the bad and the misunderstood. arXiv:2604.11482 [preprint].
 

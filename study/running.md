@@ -210,6 +210,49 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.2 corrects three things in section 8, all of them found by carrying one published
+uncertainty through arithmetic the page had done on central values alone. Michenfelder and Milde's
+1992 $Q_{10}$ is reported as $2.19\pm0.59$, and it is the only one of the three published with a
+spread. Carried through, it moves that interval's activation energy from 0.54 eV to a range of 0.32
+to 0.71 eV and its Arrhenius slope from 22.2 to a range of 13.3 to 28.9. Two figures on the page
+rested on the central values and had to move with it. The exponent ratio was stated as 15 to 31,
+where the three central values reach only 29.6 and the spread takes the floor to 8.9; the synthesis
+page and the claims table carried the same figure and now carry the corrected one. And the
+falsifier's two thresholds, an exponent of 20 and an activation energy of 0.6 to 1.2 eV, were both
+set at the central values; the 0.6 was already wrong before any uncertainty was considered, because
+the lowest of the three central energies is 0.54 eV. Both are now stated at the shallowest the
+measurements allow, 13 and 0.3 to 1.1 eV, which makes the falsifier easier to meet and this
+section's claim weaker than it was.
+
+The third correction is of a different kind and is the one worth reading. Toy 8.3 reports a
+decoherence time of $10^{-13}$ s for a 1 nm superposition in water, and section 8 set it beside
+Tegmark's $10^{-13}$ s for a microtubule kink. At 1 nm the separation is 152 times the thermal
+wavelength, so the rate has saturated and the toy is reporting $1/\gamma$ for the $10^{13}$
+collisions per second it is handed as an order-of-magnitude figure for liquid water. The agreement
+is by construction. No computed value changes; what changes is that the page no longer reads as
+though the toy had confirmed the figure independently. Both toys now print the limit alongside the
+result, which is where a reader meets it.
+
+Sections 2 and 3 were reviewed in the same round. Section 3 loses a claim. It had read the
+three-slit bound on multi-path interference as constraining section 22's telepathy channel as
+well, concluded from the pair that an observer-collapse mechanism could not be that channel's
+carrier, and offered a tighter multi-path measurement as the joint falsifier for both. The
+Sorkin parameter does not bound outcome bias: a mind that biased which outcome occurs without
+producing extra interference would leave $\kappa$ untouched. The overlap is suggestive and the
+rest is withdrawn, which leaves the two sections without a joint falsifier and says so. Section 2
+gains a citation rather than loses a claim: the 2023 open letter calling IIT pseudoscience has a
+DOI of its own, and this study had been citing only the *Nature* report of it.
+
+Two more toys printed a number that was true by construction, which with toy 8.3 makes three in
+one round and a pattern worth naming. Toy 3.2 printed the whole chain's purity at each stage;
+that is $|\langle\psi|\psi\rangle|^2$, which is 1 for any normalised state, and it now prints the
+system's entropy and its mutual information with the apparatus instead, where the fall from 1.76
+to 0.88 bits is the coherence moving outward. Toy 3.3 reports Wigner's '+' rate with a unitary
+friend as 1.000 against a theory of 1.00, but the unitary lab state is the '+' state, so the
+probability is $|\langle+|+\rangle|^2$ and the sampling cannot return anything else; its collapse
+arm, 0.493 against 0.50, is a real draw, and the toy now says which is which. No gate catches
+this, because in each case the figure and the program agreed.
+
 Version 1.8.1 corrects version 1.8.0, two hours after it was published, once the two papers
 behind its new claims were read rather than searched. The correction is the plausibility check
 1.8.0 offered: it set 16 to 31 minutes to fill the visual field against "an aura runs 5 to 20
@@ -536,7 +579,12 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
 | 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
 | Sources, Umbricht 2000 (1.6.2) | Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers | Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. The DOI, journal, volume and pages were right and the title belonged to a different Umbricht paper, the 2002 one in *Biological Psychiatry* | Survives: the figures the study quotes, 27 and 21 per cent in 20 volunteers, are the ketamine paper's, which is the one the DOI names |
-
+| 8, the exponent ratio | The exponents differ by a factor of 15 to 31 | 15 to 30 at the central $Q_{10}$ values, and 9 to 30 once the one published uncertainty is carried through. 31 was never reachable: the steepest of the three ratios is 29.6 | Survives as an order of magnitude or more in every interval, and stops being uniform |
+| 8, the falsifier's two thresholds | A decoherence channel needs an effective exponent of 20 or more, and the measured $Q_{10}$ values imply 0.6 to 1.2 eV | 13 or more, and 0.3 to 1.1 eV. Both floors came from the central values alone; the 13 to 7 °C value is published as $2.19\pm0.59$, and at its low end the slope is 13.3 and the energy 0.32 eV | Survives, and the falsifier is easier to meet than the page claimed. The 0.6 was already wrong at the central values, where the lowest energy is 0.54 eV |
+| 8, the saturated scattering rate | Toy 8.3 reports $10^{-13}$ s at 1 nm, set beside Tegmark's $10^{-13}$ s for a microtubule kink | The same figure, but at 1 nm the separation is 152 times the thermal wavelength, so the rate has saturated and the toy is reporting $1/\gamma$ for the $10^{13}$ per second it is given as an order-of-magnitude input | Survives as a consistency check on the saturation picture. It was never an independent estimate of the microtubule figure, and the page no longer reads as though it were |
+| 3, the shared bound with the telepathy sections | The three-slit bound constrains both areas at once, so an observer-collapse mechanism cannot be the telepathy carrier, and a tighter multi-path measurement is the joint falsifier | The Sorkin parameter bounds multi-path interference, which is one kind of Born-rule departure, not outcome bias. A mind biasing which outcome occurs without extra interference leaves $\kappa$ untouched | Does not survive as a joint limit. The overlap is suggestive, the conclusion about the carrier is withdrawn, and no joint falsifier is cited |
+| Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
+| Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from

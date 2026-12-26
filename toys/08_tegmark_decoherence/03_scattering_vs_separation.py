@@ -9,6 +9,14 @@ is the thermal de Broglie wavelength of the environment particles (Joos &
 Zeh 1985; Schlosshauer 2007). The toy plots tau = 1/rate for water
 molecules at 4, 77 and 310 K and marks the ~1 nm to 25 nm separations relevant
 to tubulin and microtubules.
+
+The saturated rate is an input, not a result. gamma = 1e13 per second is an
+order-of-magnitude figure for collisions in liquid water, so the 1e-13 s this
+toy reports at 1 nm is 1/gamma by construction, and it agrees with Tegmark's
+1e-13 s for a microtubule kink because that is the number that went in. It
+checks the saturation picture, not that figure. The 4 K and 77 K curves are
+not liquid-water temperatures either; they show only how the rate scales with
+lambda_th.
 """
 import os
 import sys
@@ -32,6 +40,11 @@ def main(quick=False):
         ax.loglog(dx, 1 / r, label=f"T = {T:.0f} K (lambda_th = {lam*1e12:.0f} pm)")
         print(f"T = {T:5.0f} K: lambda_th = {lam*1e12:6.1f} pm; tau at 1 nm = {1/rate(1e-9, T, gamma)[0]:.1e} s, "
               f"at 0.1 pm = {1/rate(1e-13, T, gamma)[0]:.1e} s")
+    lam310 = HBAR / np.sqrt(2 * 18 * U * KB * 310.0)
+    print(f"at 310 K a 1 nm separation is {1e-9 / lam310:.0f} times lambda_th, so the rate has")
+    print(f"saturated and tau = 1 / gamma = {1 / gamma0:.0e} s exactly. gamma = {gamma0:.0e} per second")
+    print("is an order-of-magnitude input, so agreement with Tegmark's 1e-13 s for a microtubule")
+    print("kink is by construction: this checks the saturation picture, not that figure.")
     ax.axvspan(1e-9, 2.5e-8, color="orange", alpha=0.2, label="tubulin to microtubule scale")
     ax.set(xlabel="superposition separation dx (m)", ylabel="decoherence time (s)", title="Scattering decoherence")
     ax.legend(fontsize=8)

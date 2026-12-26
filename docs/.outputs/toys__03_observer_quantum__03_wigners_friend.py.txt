@@ -1,2 +1,6 @@
 Wigner's '+' rate, friend unitary : 1.000 (theory 1.00)
 Wigner's '+' rate, friend collapses: 0.493 (theory 0.50)
+The unitary rate is an identity, not a measurement: the unitary lab state IS the '+'
+state, so p = |<+|+>|^2 = 1 for any normalised state, and sampling against 1 cannot
+return anything else. The collapse arm is a real draw: p = <+|rho|+> = 0.50 and the
+sampled rate differs from it. Only the second arm shows the toy computing anything.
