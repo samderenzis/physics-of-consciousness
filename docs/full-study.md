@@ -1,8 +1,8 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.4.3, built 2026-12-25.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.4.4, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25642966.svg)](https://doi.org/10.5281/zenodo.25642966)
+[![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
 **Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-one sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, and one on where consciousness came from. Part II tests nine anomalous claims against physics, and Part III builds nine constructions of its own: the eighth asks whether consciousness is faint here or strong where it resides, and the ninth asks why anyone should take it as fundamental at all and what kind of thing it would be. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 195 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
@@ -42165,6 +42165,13 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.4.4 corrects the DOI that 1.4.3 added. Zenodo mints two kinds: a version DOI for each
+release, and a concept DOI that always resolves to the latest. The number shown on Zenodo's
+repository page is the latest version's, so that is the one that went into the badge, and it
+would have frozen the badge on version 1.4.2 while every later release moved past it. The badge
+now carries the concept DOI and Zenodo's own dynamic image, which is what their badge panel
+hands out and why it is worth reading rather than copying the number off the page.
+
 Version 1.4.3 adds the DOI. The deposit exists from 1.4.2 onward, and the identifier now appears
 in the three places a reader meets it: the badge at the top, the block anyone citing this will
 copy, and `CITATION.cff`, which is what GitHub's "Cite this repository" button reads. The gate
@@ -42301,12 +42308,13 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.4.3, built 2026-12-25. Not peer reviewed.
-https://doi.org/10.5281/zenodo.25642966
+Working draft v1.4.4, built 2026-12-26. Not peer reviewed.
+https://doi.org/10.5281/zenodo.25642965
 ```
 
-The archive is at <https://doi.org/10.5281/zenodo.25642966>, which resolves to the deposit Zenodo holds for this
-repository. `CITATION.cff` in the repository root carries the same details in the format GitHub
+The archive is at <https://doi.org/10.5281/zenodo.25642965>. That is the concept DOI, which always resolves to the
+latest version; each release also has a version DOI of its own, which is what to quote if you need
+to point at one exact build. `CITATION.cff` in the repository root carries the same details in the format GitHub
 reads, so the "Cite this repository" button gives a reference with the version and the DOI in it.
 
 ### Licence

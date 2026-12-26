@@ -1,8 +1,21 @@
-# Handoff note, v1.4.3
+# Handoff note, v1.4.4
 
 Working note for whoever picks this up next, human or AI. Not part of the study; not
 built from `docs/source/`. The study's own account of what changed is in
 `docs/source/98_running.md` under "Corrections", which is the authoritative list.
+
+## v1.4.4, the right DOI
+
+Zenodo mints two kinds, and 1.4.3 used the wrong one. Each release gets a **version DOI**; the
+deposit as a whole gets a **concept DOI** that always resolves to the latest version. The number
+Zenodo shows on its repository page is the latest version's, so copying it off that page, which
+is what 1.4.3 did, would have frozen the badge on v1.4.2 while every later release moved past it.
+
+The concept DOI is **10.5281/zenodo.25642965**, and it is in the badge, the cite block and
+`CITATION.cff`. The badge image is now Zenodo's own dynamic one
+(`https://zenodo.org/badge/github/1509565270.svg`), which shows the current version without
+anything here being edited. The right place to get all of this is Zenodo's DOI Badge panel, not
+the number on the repository list.
 
 ## v1.4.3, the DOI
 
