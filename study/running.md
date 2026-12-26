@@ -210,6 +210,8 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.6.4 adds this paragraph and nothing else. Versions 1.6.0 to 1.6.2 were developed in sequence and published together as 1.6.3, so the repository carries one release and one DOI for the four. Each is described separately below because each did a separate thing, and the record is of the work rather than of the tags.
+
 Version 1.6.3 asks of section 16 the question that no identifier check can ask: not whether a
 citation resolves, but whether the paper says what the section says it says. Three did not.
 
