@@ -34,6 +34,7 @@ python tools/check_section_citations.py  # every author-year citation in a secti
                                    # resolves to a line in the sources list
 python tools/check_source_provenance.py  # every source entry that states a figure
 python tools/check_dead_sources.py       # every source entry is cited somewhere
+python tools/check_bound_attribution.py  # a bound credited to a named experiment is in the sources
                                    # says whether the paper was read in full, in
                                    # abstract, or not at all
 python tools/find_unregistered_figures.py  # reports distinctive figures two sections share that the registry does not hold
@@ -209,6 +210,26 @@ ampersand, and for a count, saying what is counted.
 The pattern across these last three faults is one pattern. A check that reads the source cannot
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
+
+Version 1.8.3 closes a hole that every gate had passed over. Section 1 reported the XENONnT
+bound on the Diósi-Penrose smearing length as $R_0>4.9\times10^{-10}$ m at 90 % confidence and
+credited it to XENONnT, and the sources list held no entry for XENONnT at all. The number is
+correct: the paper is the XENON Collaboration's, *Physical Review Letters* 136(12), 120201,
+and its full text gives that limit and a 95 % limit of $R_0>4.5\times10^{-10}$ m, both of which
+now appear here with the citation. The reason no gate complained is that every citation gate in
+this study looks for an Author-Year pattern, and a bare experiment or collaboration name is not
+one. `check_bound_attribution.py` now reads the shape that carries the fault, a name sitting
+beside a confidence level, and requires the name to appear in the sources. Across all 39 sections
+it finds two such attributions and, before this version, one of them was unsupported.
+
+Two things about the review that produced this. It asked for the 2026 Curceanu preprint,
+arXiv:2610.35608, to be struck as unverified; the paper is real, the study cites it correctly,
+and it stays. And the DOI it supplied for the XENONnT paper did not resolve, because APS now
+issues short random DOIs and this one is 10.1103/2jm3-4976 rather than the constructible
+`PhysRevLett.136.120201`. The sources entry records that, so the next person to check it does not
+repeat the search. The scratch file `.audit/figs.json`, a frozen copy of every toy's docstring
+written during the figure audit and committed by accident in v1.8.2, is removed; it had no
+generator and no gate, and three of its entries were already stale. The audit's log stays.
 
 Version 1.8.2 corrects three things in section 8, all of them found by carrying one published
 uncertainty through arithmetic the page had done on central values alone. Michenfelder and Milde's
@@ -585,6 +606,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 3, the shared bound with the telepathy sections | The three-slit bound constrains both areas at once, so an observer-collapse mechanism cannot be the telepathy carrier, and a tighter multi-path measurement is the joint falsifier | The Sorkin parameter bounds multi-path interference, which is one kind of Born-rule departure, not outcome bias. A mind biasing which outcome occurs without extra interference leaves $\kappa$ untouched | Does not survive as a joint limit. The overlap is suggestive, the conclusion about the carrier is withdrawn, and no joint falsifier is cited |
 | Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
 | Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
+| 1, the XENONnT bound | $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), with no entry for XENONnT anywhere in the sources list | The same figure, now read from the paper's own full text and cited: XENON Collaboration 2026, *Physical Review Letters* 136(12), 120201. The 95 % limit, $R_0>4.5\times10^{-10}$ m, is given beside it | Survives, and was correct all along. What was missing was any way for a reader to check it, which is the part a study of this kind cannot be missing |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from

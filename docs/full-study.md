@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.8.2, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.8.3, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -1212,7 +1212,7 @@ For one conscious moment of 25 ms the formula needs $E_G = \hbar/0.025\ \text{s}
 ### Criticism
 
 - **Decoherence.** Tegmark (2000) estimated $10^{-13}$ s for superpositions of microtubule states, against the $10^{-3}$ to $10^{-1}$ s of neural dynamics. Hagan, Hameroff & Tuszynski (2002) argued for $10^{-5}$ to $10^{-4}$ s with screening (figures as reported by Gassab et al., arXiv:2501.03241). A 2026 preprint argues that a bath with memory lengthens decoherence times, but it still finds neuronal superpositions irrelevant (Dewan 2026, arXiv:2601.07689 [preprint]; see section 8). Either way the window is short (toy 1.4; section 8).
-- **The collapse itself is under pressure.** The 2021 Gran Sasso result, strengthened by the Majorana Demonstrator (2022) and XENONnT, excludes the parameter-free Markovian Diósi-Penrose model ($R_0\sim5\times10^{-12}$ m). It does not rule out Penrose's lifetime criterion $\tau\approx\hbar/E_G$ independently of a dynamics, nor coloured-noise, dissipative or other modified gravity-related collapse theories (Donadi et al. 2021, arXiv:2111.13490; Majorana Collaboration 2022; and, if its analysis holds, the 2026 preprint of Curceanu et al., arXiv:2610.35608 [preprint]). The bounds on the smearing length now stand at $R_0>0.54\times10^{-10}$ m (Gran Sasso, 95 %) and $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %). For Orch OR this means the formula of this section survives, but the specific dynamics that would make it testable are under heavy pressure.
+- **The collapse itself is under pressure.** The 2021 Gran Sasso result, strengthened by the Majorana Demonstrator (2022) and XENONnT, excludes the parameter-free Markovian Diósi-Penrose model ($R_0\sim5\times10^{-12}$ m). It does not rule out Penrose's lifetime criterion $\tau\approx\hbar/E_G$ independently of a dynamics, nor coloured-noise, dissipative or other modified gravity-related collapse theories (Donadi et al. 2021, arXiv:2111.13490; Majorana Collaboration 2022; XENON Collaboration 2026; and, if its analysis holds, the 2026 preprint of Curceanu et al., arXiv:2610.35608 [preprint]). The bounds on the smearing length now stand at $R_0>0.54\times10^{-10}$ m (Gran Sasso, 95 %) and $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), or $R_0>4.5\times10^{-10}$ m at 95 %. Until v1.8.3 the XENONnT figure stood here with no entry in the sources list at all, which no gate caught because a bare experiment name is not an Author-Year citation; `check_bound_attribution.py` now looks for exactly that shape. For Orch OR this means the formula of this section survives, but the specific dynamics that would make it testable are under heavy pressure.
 - **The explanatory gap remains.** Even if collapses happen in microtubules, the theory does not say why a given collapse has the content it has.
 - **The Gödel argument** that minds are non-computable has been heavily criticised by logicians who examined it; Feferman (1995) found technical errors in it and called the debate "dead-end dialectics".
 
@@ -41904,6 +41904,8 @@ obtain or digitise even a handful of such traces and run the fit.
 
 59. **No gate can tell a computed figure from an identity.** Version 1.8.2 found three toys printing a number that is true by construction and reads as a result: toy 8.3's $10^{-13}$ s at 1 nm, which is $1/\gamma$ for the scattering rate the toy is handed; toy 3.2's "whole chain still pure", which is $|\langle\psi|\psi\rangle|^2$ and so 1 for any normalised state; and toy 3.3's unitary-friend rate of 1.000, which is $|\langle+|+\rangle|^2$ because the unitary lab state is the state being projected onto. All three passed every gate, and they had to: a gate here holds a figure to the toy that computes it, and in each case the figure and the program agreed exactly. What none of them can ask is whether the program computed anything. The three were found by reading, and nothing guarantees the reading was exhaustive; 192 other toys have not been examined for it. A partial gate looks possible for the narrowest form, a printed quantity whose value does not change when the toy's inputs are perturbed, and that would have caught all three. Until something like it exists, the honest statement is that this study has found three and does not know how many remain.
 
+60. **Section 1 may credit Gassab et al. with tests the paper does not propose.** The Evidence-for bullet says their 2025 quantum-information review proposes time-resolved spectroscopy of microtubule superradiance and interference experiments to detect excitons. A reviewer reading the same paper reports instead that it centres on the Posner model and gives preliminary calculations on entanglement preservation in Posner clusters, and asked that the attribution be checked before it is restated. The citation itself is sound, with both the arXiv identifier and the published *Entropy* DOI resolved, so what is in doubt is not whether the paper exists but whether it says what this study has it saying. Nobody here has read it. It is open access, so the check costs one reading.
+
 ### Settled in the consistency pass
 
 Three sections disagreed with another section about the same quantity. Each was
@@ -42601,6 +42603,7 @@ python tools/check_section_citations.py  # every author-year citation in a secti
                                    # resolves to a line in the sources list
 python tools/check_source_provenance.py  # every source entry that states a figure
 python tools/check_dead_sources.py       # every source entry is cited somewhere
+python tools/check_bound_attribution.py  # a bound credited to a named experiment is in the sources
                                    # says whether the paper was read in full, in
                                    # abstract, or not at all
 python tools/find_unregistered_figures.py  # reports distinctive figures two sections share that the registry does not hold
@@ -42776,6 +42779,26 @@ ampersand, and for a count, saying what is counted.
 The pattern across these last three faults is one pattern. A check that reads the source cannot
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
+
+Version 1.8.3 closes a hole that every gate had passed over. Section 1 reported the XENONnT
+bound on the Diósi-Penrose smearing length as $R_0>4.9\times10^{-10}$ m at 90 % confidence and
+credited it to XENONnT, and the sources list held no entry for XENONnT at all. The number is
+correct: the paper is the XENON Collaboration's, *Physical Review Letters* 136(12), 120201,
+and its full text gives that limit and a 95 % limit of $R_0>4.5\times10^{-10}$ m, both of which
+now appear here with the citation. The reason no gate complained is that every citation gate in
+this study looks for an Author-Year pattern, and a bare experiment or collaboration name is not
+one. `check_bound_attribution.py` now reads the shape that carries the fault, a name sitting
+beside a confidence level, and requires the name to appear in the sources. Across all 39 sections
+it finds two such attributions and, before this version, one of them was unsupported.
+
+Two things about the review that produced this. It asked for the 2026 Curceanu preprint,
+arXiv:2610.35608, to be struck as unverified; the paper is real, the study cites it correctly,
+and it stays. And the DOI it supplied for the XENONnT paper did not resolve, because APS now
+issues short random DOIs and this one is 10.1103/2jm3-4976 rather than the constructible
+`PhysRevLett.136.120201`. The sources entry records that, so the next person to check it does not
+repeat the search. The scratch file `.audit/figs.json`, a frozen copy of every toy's docstring
+written during the figure audit and committed by accident in v1.8.2, is removed; it had no
+generator and no gate, and three of its entries were already stale. The audit's log stays.
 
 Version 1.8.2 corrects three things in section 8, all of them found by carrying one published
 uncertainty through arithmetic the page had done on central values alone. Michenfelder and Milde's
@@ -43152,6 +43175,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 3, the shared bound with the telepathy sections | The three-slit bound constrains both areas at once, so an observer-collapse mechanism cannot be the telepathy carrier, and a tighter multi-path measurement is the joint falsifier | The Sorkin parameter bounds multi-path interference, which is one kind of Born-rule departure, not outcome bias. A mind biasing which outcome occurs without extra interference leaves $\kappa$ untouched | Does not survive as a joint limit. The overlap is suggestive, the conclusion about the carrier is withdrawn, and no joint falsifier is cited |
 | Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
 | Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
+| 1, the XENONnT bound | $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), with no entry for XENONnT anywhere in the sources list | The same figure, now read from the paper's own full text and cited: XENON Collaboration 2026, *Physical Review Letters* 136(12), 120201. The 95 % limit, $R_0>4.5\times10^{-10}$ m, is given beside it | Survives, and was correct all along. What was missing was any way for a reader to check it, which is the part a study of this kind cannot be missing |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -43216,7 +43240,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.8.2, built 2026-12-26. Not peer reviewed.
+Working draft v1.8.3, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -43252,6 +43276,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Hagan, S., Hameroff, S. & Tuszynski, J. (2002). Quantum computation in brain microtubules: decoherence and biological feasibility. *Physical Review E* 65(6), 061901.
 - Donadi, S., Piscicchia, K., Curceanu, C., Diósi, L., Laubenstein, M. & Bassi, A. (2021). Underground test of gravity-related wave function collapse. *Nature Physics* 17, 74–78. arXiv:2111.13490. Main text and methods read in full: a 375 cm³ high-purity germanium detector at Gran Sasso, about 62 days of data from 2014 to 2015, bounding $R_0 > 0.54\times10^{-10}$ m with probability 0.95, three orders stronger than previous bounds; the abstract states that this "rules out the natural parameter-free version of the Diósi-Penrose model", while leaving a free $R_0$ or modified dynamics open. Published version: doi:10.1038/s41567-020-1008-4.
 - Majorana Collaboration (Arnquist, I. J. et al.) (2022). Search for spontaneous radiation from wave function collapse in the Majorana Demonstrator. *Physical Review Letters* 129, 080401.
+- XENON Collaboration (Aprile, E. et al.) (2026). Challenging spontaneous quantum collapse with the XENONnT dark matter detector. *Physical Review Letters* 136(12), 120201. doi:10.1103/2jm3-4976. arXiv:2506.05507. The DOI is the short form APS now issues, not the older `PhysRevLett.136.120201` pattern, which does not resolve. Bounds read from the preprint's full text: the Diósi-Penrose limit is $R_0>4.9\times10^{-10}$ m at 90 % C.L. and $R_0>4.5\times10^{-10}$ m at 95 % C.L., given in the results discussion and again in the summary; the abstract puts the improvement on previous DP constraints at a factor of five. Cited in the text as XENONnT.
 - Curceanu, C., Bortolotti, N., Diósi, L., Manti, S. & Piscicchia, K. (2026). Did the Gran Sasso experiment rule out the Diósi-Penrose theory? Musing on the 2021 result and the present experimental status. arXiv:2610.35608 [preprint].
 - Khan, S. et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro* 11(8), ENEURO.0291-24.2024. doi:10.1523/ENEURO.0291-24.2024
 - Babcock, N. S., Montes-Cabrera, G., Oberhofer, K. E., Chergui, M., Celardo, G. L. & Kurian, P. (2024). Ultraviolet superradiance from mega-networks of tryptophan in biological architectures. *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936 (read in full through PubMed Central, PMC11075083; preprint arXiv:2302.01469).

@@ -55,6 +55,7 @@ jobs:
           python tools/check_section_citations.py
           python tools/check_source_provenance.py
           python tools/check_dead_sources.py
+          python tools/check_bound_attribution.py
       - name: Reports, which never fail the build
         run: |
           python tools/check_evidence_overlap.py || true
