@@ -181,3 +181,81 @@ def test_two_different_dois_are_caught(sandbox):
     (source / "00_header.md").write_text(f"badge {doi}\n", encoding="utf-8")
     (source / "98_running.md").write_text("cite 10.5281/zenodo.99999999\n", encoding="utf-8")
     assert gate.main() == 1
+
+
+# --- what GitHub actually renders: tables ---
+#
+# The corrections table carried a blank line in the middle of it, and the claims
+# registry carried five. A markdown table ends at the first blank line, so every row
+# below one of those breaks reached the reader as a paragraph of pipe characters:
+# 247 of the registry's 351 rows, on the published page, for as long as it existed.
+# The source was valid markdown, the build reproduced it exactly and every gate
+# passed. These tests put each shape back and require the gate to catch it.
+
+def load_table_gate():
+    spec = importlib.util.spec_from_file_location(
+        "check_table_rendering", os.path.join(ROOT, "tools", "check_table_rendering.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def table_pages(tmp_path):
+    gate = load_table_gate()
+    (tmp_path / "sections").mkdir()
+    gate.SRC = str(tmp_path)
+    gate.ROOT = str(tmp_path)
+    return gate, tmp_path
+
+
+GOOD = "| Where | It said |\n|---|---|\n| 4, the floor | the noise floor |\n"
+
+
+def test_a_whole_table_passes(table_pages):
+    gate, folder = table_pages
+    write(folder, GOOD)
+    assert gate.main() == 0
+
+
+def test_a_blank_line_inside_a_table_is_caught(table_pages):
+    gate, folder = table_pages
+    write(folder, GOOD + "\n| 8, the conversion | an endpoint |\n")
+    assert gate.main() == 1
+
+
+def test_rows_with_no_header_are_caught(table_pages):
+    gate, folder = table_pages
+    write(folder, "Some prose about the parallels.\n\n| Cosmic selection | 19.5 |\n")
+    assert gate.main() == 1
+
+
+def test_a_separator_where_the_header_belongs_is_caught(table_pages):
+    gate, folder = table_pages
+    write(folder, "|---|---|\n| 4, the floor | the noise floor |\n")
+    assert gate.main() == 1
+
+
+def test_an_escaped_pipe_is_not_a_cell_break(table_pages):
+    """Section 36 writes an absolute value as \\|r\\| inside a cell."""
+    gate, folder = table_pages
+    write(folder, "| The size | Against a null |\n|---|---|\n| \\|r\\| = 0.3 | 125 subjects |\n")
+    assert gate.main() == 0
+
+
+def test_a_dropped_column_is_caught(table_pages):
+    gate, folder = table_pages
+    write(folder, "| Where | It said | It says now |\n|---|---|---|\n| 4, the floor | only two |\n")
+    assert gate.main() == 1
+
+
+def test_mathematics_may_carry_a_pipe(table_pages):
+    gate, folder = table_pages
+    write(folder, "| Horizons | What it is |\n|---|---|\n"
+                  "| blanket | $\\mu\\perp\\eta\\mid b$ | and a stray pipe | here |\n")
+    assert gate.main() == 0
+
+
+def test_the_real_repository_tables_pass():
+    """Not a sandbox: the actual sources, as GitHub will receive them."""
+    assert load_table_gate().main() == 0

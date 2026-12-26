@@ -109,7 +109,7 @@ tracing. Treat 1.0.0 as the start of the record. From here each change raises th
 plain steps, and the header of every page carries the version it was built from alongside the
 date, so a quotation can be tied to a version.
 
-Version 1.2.0 corrects twenty-five faults in the study and three in its own checking machinery.
+Version 1.2.0 corrects twenty-four faults in the study and three in its own checking machinery.
 They were found over two rounds, on 24 and 25 December 2026, by recomputing the worst-affected
 pages from scratch and putting the same questions to two AI reviews, which is what the audit
 was: no human specialist has reviewed any of this. Version 1.1.0 was never published, because
@@ -210,6 +210,50 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.5.0 corrects a second rendering fault, of the same kind as the first and larger. A
+markdown table ends at the first blank line. The claims registry carried five blank lines inside
+one table of 351 rows, left there to group the rows by section while the file was being written,
+and the corrections table carried one. Everything below a break has no header above it, so GitHub
+stopped treating those rows as a table and printed them as paragraphs with every pipe character
+showing: 247 of the registry's 351 rows, and the last 6 corrections, which are the rows a reader
+checking a quoted figure would reach for first. The sources were valid markdown, the build
+reproduced them exactly, and all 21 gates passed.
+
+That is the second time a page was published that no check here could see. A twenty-second gate,
+`tools/check_table_rendering.py`, now reads every run of table rows in the sources, 122 tables in
+all, and requires each to begin with a header and a separator; it also holds a row's cells to the
+header's count, which catches a dropped column, and exempts rows carrying mathematics from that
+count because a formula may legitimately contain a pipe.
+
+Section 30's indicator audit was sized on a chance agreement of one third, which is correct only
+when both scoring teams spread their marks evenly across the three levels. Expected agreement is
+the sum of the two teams' marginal proportions multiplied level by level, and real raters are not
+even. The section now says so, and toy 30.1 prints what the assumption is worth: the same floor
+of $\kappa=0.40$ at the same one-sided $\alpha=0.005$ and 80 % power needs 38 items under even
+marks, 58 under 60/25/15 and 132 under 80/10/10. The falsifier asks for three systems, or 48
+items, which clears the even-marginal figure and falls short of the uneven one, so an audit has
+to take its marginals from its own pilot rather than assume the 38. The published 38 is not
+withdrawn; it is now stated on the condition it always rested on.
+
+Three symbols gained the units they were missing. Section 3's collapse rate is in s$^{-1}$, the
+difference in integrated information in bits, and the free parameter in s$^{-1}$ bit$^{-2}$.
+Sections 16 and 19 both wrote $\beta$ and neither defined it, for two quantities that are not the
+same: in 16 it is a thermal time, $\hbar/k_BT_H$, in seconds, and in 19 an inverse temperature,
+$1/k_BT$, in J$^{-1}$. Section 19's now carries a subscript so the two do not collide in the
+combined document.
+
+Three smaller faults go with them. Section 96 said three sources could not be read and listed
+four. Section 92 said anything reaching ordinary matter does so through one of its four channels,
+which the weak interaction contradicts; it reaches matter too, and the claim is now the one that
+holds, which is about range and cross-section rather than about the list being exhaustive.
+Sections 37, 38 and 39 wrote their status line unbolded where the other 36 bold it, which is the
+inconsistency that broke a transclusion earlier in this audit.
+
+The count on this page is corrected as well. It said version 1.2.0 corrected twenty-five faults
+and that each one is listed below; the table lists twenty-four. The table is the record, so the
+prose now matches it. Whether a twenty-fifth was found and never tabulated cannot be settled from
+what is here, and saying so is better than carrying a number nothing supports.
+
 Version 1.4.4 corrects the DOI that 1.4.3 added. Zenodo mints two kinds: a version DOI for each
 release, and a concept DOI that always resolves to the latest. The number shown on Zenodo's
 repository page is the latest version's, so that is the one that went into the badge, and it
@@ -243,7 +287,7 @@ scratch and put the same questions to two AI reviews, and corrected in version 1
 round of that audit went after the equations written for this study rather than its arithmetic,
 which is why the entries below it are mostly about what a model demonstrates rather than about a
 number: four of them are cases where the prose claimed something the equation does not produce.
-The third and fourth rounds, corrected in version 1.3.0, are the last sixteen rows.
+The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows ending with the Arrhenius conversion. Anything below that was corrected later, and the version that corrected it is named in the row.
 
 | Where | It said | It says now | Conclusion |
 |---|---|---|---|
@@ -281,13 +325,15 @@ The third and fourth rounds, corrected in version 1.3.0, are the last sixteen ro
 | 1, the Khan replication | A replication needs 46 per group, or 441 on the other reading of the eight rats | Neither. The experiment was within-subject, eight rats measured before and after, so an independent-groups interval sizes the wrong design, and a paired size cannot be recovered from a reported $d$ alone | Does not survive: the published result fixes no replication size, and the page now says so |
 | 36, the dilution radius | Two hidden dimensions at 1 TeV need $R = 2.41$ mm | 0.47 mm. Section 23 defines $M_{\rm Pl}$ as the reduced Planck mass and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens: the measurable dilution picture is excluded by more, not less |
 | 11, the denser cap | Holding an effect of $d=0.3$ goes from 78 subjects to 272 | 135 to 372. $(z/d)^2$ is the size at which the expected statistic lands on the threshold, which is 50 per cent power, and the rest of the study uses 80 | Survives: the factor is 2.8 rather than 3.5 |
-
 | 91, two claims rows | Section 1 needs 46 per group or 441; section 20's bilking arm takes 1,060 sessions | The sections had already been corrected and these rows had not followed them | Survives: the rows now say what their sections say |
 | 30, rounding | 2,591 an arm printed as 2,590, and three arms as 7,771 | A sample size rounds up, and every arm has to reach the minimum, so three arms is three times the rounded arm and not the rounded total | Survives: the figures move by one and two |
 | 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the *thermal* floor. This page's own next bullet says the floor a neuron clears is higher, so the field is below the floor by about forty times on the kinder reading of the channel-noise figure | Does not survive as stated: the position is weaker than the page claimed, not merely uncomfortable |
 | 94, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
 | 95, open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
 | 8, the Arrhenius conversion | Ea = 0.56, 0.66 and 1.16 eV, slopes 23.0, 25.3 and 45.9 | 0.54, 0.64 and 1.12 eV, slopes 22.2, 24.5 and 44.3. A Q10 measured over an interval fixes Ea from its endpoints; a forward 10 K step from the midpoint overstates it by 3.3 per cent | Survives, and barely moves: metabolism still answers to temperature 15 to 30 times more steeply than any decoherence channel |
+| 30, the chance agreement (1.5.0) | 16 indicators on a three-level scale, so chance agreement is one third | One third only where both teams mark the three levels evenly. Expected agreement is the two teams' marginals multiplied level by level and summed, so 60/25/15 takes 58 items for the same floor and 80/10/10 takes 132, against 38 for even marks (toy 30.1) | Survives on the condition it always rested on: the 38 is not withdrawn, and it is no longer stated as though the scale fixed it |
+| 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
+| 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
 
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**

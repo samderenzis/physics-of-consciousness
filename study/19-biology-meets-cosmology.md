@@ -26,12 +26,12 @@ A parallel passes as a shared mechanism only if all four hold:
 | Network statistics | $\langle k\rangle$, $C=\dfrac{\text{triangles at }i}{k_i(k_i-1)/2}$, $C_{\rm ER}=\langle k\rangle/n$ | 19.1 |
 | Criticality | $P(S)\propto S^{-\tau},\ P(T)\propto T^{-\alpha},\ \langle S\rangle(T)\propto T^{\gamma},\ \gamma=\dfrac{\alpha-1}{\tau-1}$ | 19.2 |
 | Renormalisation | $\mathrm{Var}\Big(\sum_{i\in K}x_i\Big)\propto K^{\tilde\alpha}$, $\ 1\le\tilde\alpha\le2$ | 19.3 |
-| Dissipation | $\Phi_m=P/m$; $\ \ln\dfrac{\pi(\mathrm{I}\to\mathrm{II})}{\pi(\mathrm{II}\to\mathrm{I})}+\Delta s_{\rm int}\le\beta\langle Q\rangle$ | 19.4 |
+| Dissipation | $\Phi_m=P/m$; $\ \ln\dfrac{\pi(\mathrm{I}\to\mathrm{II})}{\pi(\mathrm{II}\to\mathrm{I})}+\Delta s_{\rm int}\le\beta_{\rm th}\langle Q\rangle$ | 19.4 |
 | Computing limits | $\dot N_{\rm ops}\le\dfrac{2E}{\pi\hbar}$, $\ E_{\rm erase}\ge k_BT\ln2$ | 19.5 |
-
-**The symbols, in plain words.** $\langle k\rangle$ is the average number of links a node has and $C$ the fraction of a node's neighbours that are themselves linked; $\tau$ and $\alpha$ are the slopes of avalanche size and duration, with $\gamma$ the slope relating one to the other; $\tilde\alpha$ is how the variance of a block of $K$ pooled units grows with $K$; $\Phi_m$ is power per unit mass; $\dot N_{\rm ops}$ is operations a second and $E$ the energy available to them.
 | Cosmic selection | offspring universes $\propto N_{\rm BH}(\text{constants})$ | 19.5 |
 | Horizons and blankets | $S_{\rm dS}=\dfrac{\pi c^5}{G\hbar H^2}$; Markov blanket: $\mu\perp\eta\mid b$ | text |
+
+**The symbols, in plain words.** $\langle k\rangle$ is the average number of links a node has and $C$ the fraction of a node's neighbours that are themselves linked; $\tau$ and $\alpha$ are the slopes of avalanche size and duration, with $\gamma$ the slope relating one to the other; $\tilde\alpha$ is how the variance of a block of $K$ pooled units grows with $K$; $\Phi_m$ is power per unit mass; $\dot N_{\rm ops}$ is operations a second and $E$ the energy available to them; $\beta_{\rm th}=1/k_BT$ is the inverse temperature, in J$^{-1}$, against $\langle Q\rangle$ the average heat in J, and it carries the subscript because section 16 writes $\beta$ for a thermal time, $\hbar/k_BT_H$, measured in seconds.
 
 ### The eight parallels, one by one
 

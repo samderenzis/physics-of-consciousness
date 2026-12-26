@@ -356,27 +356,86 @@ def main():
         sys.exit(1)
 
 
-PLAYGROUND = """## What this is
+PLAYGROUND = """## What this study asks
 
-An exploratory repository, written with AI, examining the possible origins and
-properties of consciousness, and what it would ultimately mean.
+What can established physics say about where consciousness comes from, and what can
+it not say? Thirty-nine sections take one idea each, from Orch OR and integrated
+information through the electromagnetic field theories and on to near-death reports,
+telepathy and hauntings. Each gives its idea the strongest form it has, works out what
+would have to be physically true for it to hold, and names the observation that would
+prove it wrong.
 
-It is a workbench, one idea to a page. Nothing here is taken too seriously and nothing
-is dismissed out of hand. Each page picks up a single claim, gives it its strongest
-version, works out what would have to be true for it to hold, then says what stands
-against it and why, and carries five small Python programs that show both sides.
+It is written with AI assistance. It is a working draft, it is not peer reviewed, and
+no human specialist has read it. It does not claim to have settled anything. What it
+offers is narrower: every figure in it is printed by a program you can run, every claim
+says how well it is supported, and every figure the study has had to withdraw is still
+on the page next to what it used to say.
 
-Some of the ideas are textbook physics. Some have no evidence either way. A few were
-worked out here and nobody has tested them. Every claim says which it is, because
-that is what makes the rest worth reading.
+![Six renderings of the near-death tunnel, one per candidate explanation, with a chart of how the bright region changes as the observer moves inward](figures/17_tunnel_physics_comparison/05_side_by_side_and_looming.png)
 
-One thing to keep in mind before you start: all of this is judged by the physics we
-have now, and some of it may need physics nobody has developed yet. Where a conclusion
-rests on a particular carrier, the study says so. [Keep in mind](study/keep-in-mind.md)
-explains how to read those tags in a few lines, and [When physics had to catch
-up](study/when-physics-had-to-catch-up.md) tells ten stories from the history of
-physics, half of which turned out to be real and half of which dissolved, and leaves
-the comparison to you.
+*Six candidate explanations of the near-death tunnel, each rendered from its own optics,
+and the trait that divides them: does the bright region grow as the observer moves in,
+as the reports describe, or shrink? Three shrink, which rules them out on that trait
+alone. The cortical front and the wormhole both grow, and have to be separated on other
+traits. The reports are established as reports and the optics of each structure is
+established physics; the scoring and the comparison are this study's own work and open
+to rescoring ([section 17](study/tunnel-physics-comparison.md)).*
+
+## One argument, from the equation to the falsifier
+
+The cemi field theory holds that the brain's electromagnetic field is where conscious
+information lives. That requires the field to be strong enough to affect the firing of
+the neurons producing it. The brain's own field runs at about 1 mV/mm.
+
+Johnson-Nyquist noise across a 100 megohm membrane in a 100 Hz band at 310 K comes to
+13.1 microvolts, and the gradient whose drop across a 10 micrometre soma equals that is
+1.31 mV/mm. So the field is already at the thermal floor rather than above it.
+
+But the thermal floor is not the floor that matters. Channel noise runs about three
+orders of magnitude above it (Faisal, Selen and Wolpert 2008), and the review does not
+say whether that figure compares variances or amplitudes. The first reading puts the
+real floor near 41 mV/mm, the second near 1.31 V/mm. The study prints both, because the
+source will not settle it, and the conclusion survives either way: the endogenous field
+is below the floor, by about forty times on the kinder reading.
+
+The falsifier is stated so it can fail: an intracerebral measurement in a living human
+showing a conventional stimulation protocol reaching 1 mV/mm after all
+([section 4](study/cemi-field.md)).
+
+## What it has got wrong
+
+Forty-three figures have been withdrawn and corrected so far. Each is listed with what
+it said, what it says now, and whether the conclusion it was supporting survived, so a
+reader who quoted an earlier version can find out. Three of them:
+
+| Where | It said | It says now | Conclusion |
+|---|---|---|---|
+| 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.47 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens |
+| 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the thermal floor, which is the wrong floor, and the field is below the real one | Does not survive as stated |
+| 94, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
+
+Every gate in this repository passed every one of these. That is the useful fact about
+them, and the [Limitations](study/limitations.md) now say what it means: a gate holds a
+number in the prose to the program that computes it, and cannot tell whether the physics
+in the program is right.
+
+## How it is held together
+
+[Corrections](study/running.md#corrections) is the full record. The rest of the
+machinery is there to make the work checkable, not to make it true.
+
+| | |
+|---|---|
+| 39 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
+| 195 runnable programs | every figure and every number in the study is printed by one of them |
+| 961 labelled claims | Established, Contested, Speculative, or Proposed here |
+| 22 automated checks | run on every push, with a rebuild that fails if any byte of the built pages differs |
+| 43 published corrections | with the figure each one replaced |
+
+None of that establishes that anything here is correct. It establishes that the figures
+match the programs, that the pages match their sources, and that the record of what
+changed is complete. Whether the physics is right is a separate question, and an open
+one: no specialist has reviewed this.
 
 ## Where to start
 

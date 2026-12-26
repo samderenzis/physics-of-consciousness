@@ -141,7 +141,7 @@ be](37-why-fundamental.md#37-why-fundamental-at-all-and-what-it-would-be).
 
 **Canonical panel, from [37. Why fundamental at all, and what it would be](37-why-fundamental.md#37-why-fundamental-at-all-and-what-it-would-be).** Its status and its falsifiers, in that section's own words:
 
-Status: Speculative. Nothing in this section is established. It is the argument
+**Status: Speculative.** Nothing in this section is established. It is the argument
 behind the idea, and the shapes the idea could take, each labelled and each
 priced where a price can be put on it.
 

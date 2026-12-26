@@ -1,6 +1,6 @@
 ## 39. What people were told
 
-Status: Speculative throughout, and every report here is recorded as a report. This section asks a narrower question than section 14: not what a near-death experience is, but what was conveyed in one, and whether the record can answer that.
+**Status: Speculative throughout, and every report here is recorded as a report.** This section asks a narrower question than section 14: not what a near-death experience is, but what was conveyed in one, and whether the record can answer that.
 
 ### Plain summary
 

@@ -13,8 +13,11 @@ one of them is what it says it is.
 
 ### The four channels
 
-There are not many. Anything that reaches ordinary matter does so through one of these, and
-each has a signature that is not a matter of opinion.
+There are not many. The weak interaction reaches ordinary matter as well, but its range is
+nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a
+room; set it aside and anything that could reach ordinary matter over the distances and at
+the energies these claims need does so through one of the four below, each with a signature
+that is not a matter of opinion.
 
 | Channel | How it reaches matter | What blocks it | What it cannot do |
 |---|---|---|---|

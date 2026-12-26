@@ -1,6 +1,6 @@
 ## 38. Hauntings, taken apart
 
-Status: Speculative throughout, and the reported features are recorded as reports. This section takes the claims apart one at a time and prices each, because every one of them involves a room, a device or an object, and all three can be measured.
+**Status: Speculative throughout, and the reported features are recorded as reports.** This section takes the claims apart one at a time and prices each, because every one of them involves a room, a device or an object, and all three can be measured.
 
 ### Plain summary
 

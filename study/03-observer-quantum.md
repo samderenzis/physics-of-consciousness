@@ -18,7 +18,7 @@ $$\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\gamma\,(\sigma_z\rho\,\sigma_z-\rho
 
 - $P(H_i)$, $P(D_j\mid H_i)$: the agent's probabilities for the reference outcomes and for $D$ given each.
 - $\rho$, $H$: density matrix and Hamiltonian; $\sigma_z$: the operator that distinguishes the two conscious states.
-- $\gamma$: collapse rate; $\Delta\Phi$: difference in integrated information between the branches; $\lambda$: free parameter.
+- $\gamma$: collapse rate, in s$^{-1}$; $\Delta\Phi$: difference in integrated information between the branches, in bits; $\lambda$: free parameter, in s$^{-1}$ bit$^{-2}$. The bit is a convention here rather than a physical dimension, in the way a second is: it is carried in the notation so that the units of $\lambda$ record which measure of integrated information was used. Normalising $\Delta\Phi$ against a stated reference would make $\lambda$ a plain rate, at the cost of a second free scale, so it is not done here.
 
 For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states slow down (quantum Zeno effect). The coherence decays at $2\gamma$, so each transition occurs at rate $W=\Omega^2/4\gamma$ in the rate equation $\dot p=W(1-2p)$, and the population difference decays at $2W=\Omega^2/2\gamma$. Toy 3.5 measures it: with $\gamma=16$ the system first reaches 25 % occupation at $t=22.2$, against the analytic $\ln2/2W=2\gamma\ln2/\Omega^2=22.2$. The estimate fails when $\gamma$ is not large ($\gamma=0.25$ would give 0.35 against a simulated 1.16), so the toy prints it only for $\gamma\ge2\Omega$.
 

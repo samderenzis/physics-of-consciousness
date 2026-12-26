@@ -37,6 +37,14 @@ The asymmetry in cost is the part worth stating: finding an effect in one arm ta
 trials, while showing two arms agree within five points takes 2591 an arm, which is
 5.6 times as many. A null across arms proves nothing without that margin, and
 no study in this literature states one.
+reliability: items to clear kappa = 0.40 at one-sided alpha = 0.005 and 80 % power
+  both raters mark                chance agreement    items
+  even across the three levels    0.333               38
+  mildly uneven, 50/30/20         0.380               45
+  uneven, 60/25/15                0.445               58
+  heavily skewed, 80/10/10        0.660               132
+  the even case is the 38 the section states; the skewed case needs 132, 3.5 times as many
+  the three-level scale fixes none of this: the raters' marginals do
 per-theory scores (0 to 1), never pooled:
   adult human                       : recurrent processing 1.00, global workspace 1.00, higher-order 1.00, attention schema 1.00, predictive processing 1.00, agency and embodiment 1.00, affect 1.00, integrated information 1.00
   octopus                           : recurrent processing 1.00, global workspace 0.62, higher-order 0.50, attention schema 0.50, predictive processing 0.50, agency and embodiment 1.00, affect 1.00, integrated information 1.00

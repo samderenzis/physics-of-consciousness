@@ -196,10 +196,65 @@ def earthquake_baseline_block(ordinary=0.05):
     return rows
 
 
+# --- reliability: what the audit costs once the raters are not even ---------
+#
+# The audit is sized from Cohen's kappa against a chance agreement of one third,
+# which is a property of the raters, not of the scale. Expected agreement is the
+# sum over levels of the two raters' marginal proportions multiplied together,
+# and it reaches one third only when both spread their marks evenly. These
+# marginals are illustrative: no audit of this kind has been run, so there are
+# none to take from one.
+
+KAPPA_FLOOR = 0.40
+KAPPA_ALPHA = 0.005
+KAPPA_POWER = 0.80
+MARGINALS = [
+    ("even across the three levels", (1 / 3, 1 / 3, 1 / 3)),
+    ("mildly uneven, 50/30/20", (0.50, 0.30, 0.20)),
+    ("uneven, 60/25/15", (0.60, 0.25, 0.15)),
+    ("heavily skewed, 80/10/10", (0.80, 0.10, 0.10)),
+]
+
+
+def normal_quantile(p):
+    return float(np.sqrt(2) * erfcinv(2 * (1 - p)))
+
+
+def chance_agreement(p, q=None):
+    """Expected agreement for two raters with marginals p and q."""
+    q = p if q is None else q
+    return float(sum(pi * qi for pi, qi in zip(p, q)))
+
+
+def kappa_items(p_e, kappa=KAPPA_FLOOR, alpha=KAPPA_ALPHA, power=KAPPA_POWER):
+    """Items needed to tell kappa from chance, on the approximation used above."""
+    p_1 = p_e + kappa * (1 - p_e)
+    num = (normal_quantile(1 - alpha) * np.sqrt(p_e * (1 - p_e))
+           + normal_quantile(power) * np.sqrt(p_1 * (1 - p_1)))
+    return int(np.ceil((num / (p_1 - p_e)) ** 2))
+
+
+def kappa_marginals_block():
+    rows = []
+    print(f"reliability: items to clear kappa = {KAPPA_FLOOR:.2f} at one-sided "
+          f"alpha = {KAPPA_ALPHA:.3f} and {round(KAPPA_POWER * 100)} % power")
+    print(f"  {'both raters mark':<32s}{'chance agreement':<20s}items")
+    for label, p in MARGINALS:
+        p_e = chance_agreement(p)
+        n = kappa_items(p_e)
+        rows.append((label, p_e, n))
+        print(f"  {label:<32s}{p_e:<20.3f}{n}")
+    base, worst = rows[0][2], rows[-1][2]
+    print(f"  the even case is the {base} the section states; the skewed case needs "
+          f"{worst}, {worst / base:.1f} times as many")
+    print("  the three-level scale fixes none of this: the raters' marginals do")
+
+
 def main(quick=False):
     assert all(len(v) == len(INDICATORS) for v in SYSTEMS.values())
     counting_block()
     cross_species_block()
+    kappa_marginals_block()
     sc = theory_scores()
     ths = list(THEORIES)
     short = [t.split(" (")[0] for t in ths]

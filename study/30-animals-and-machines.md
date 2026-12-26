@@ -96,7 +96,7 @@ That gives the fundamental-consciousness hypothesis a sharper statement than it 
 
 - **[E]** Behaviour cannot settle recurrence-based verdicts: any recurrent network run for a fixed number of steps can be unfolded into a feed-forward one with the same input-output behaviour (Doerig et al. 2019). In toy 30.2 a three-node loop and its unfolded copy agree on all 8 starting states, with $\Phi=0.919$ bits for the loop and 0 for the copy (study's small $\Phi$ measure). A theory that ties consciousness to recurrence must rest on something other than behaviour.
 - **[P]** Precaution depends on choices no theory supplies: in toy 30.5, at a cost-to-harm ratio of 0.1, the share of theory weightings that call for care for the recurrent agent is 100 % if the indicator score is read as a credence and 14 % if a system must have nearly all of a theory's indicators. A framework that cannot state its mapping from indicators to credence cannot give a verdict.
-- **[P]** **Indicator audits are repeatable, and the audit has to be large enough to say so.** Two independent teams scoring the same animal or architecture against the same indicator list should agree. Low agreement would show the indicators are not yet well enough defined to use, but low has to be given a number and the audit sized to reach it. The list above holds 16 indicators on a three-level scale, so chance agreement is one third. Scoring one system gives 16 items, where at the study's usual one-sided $\alpha=0.005$ with 80 % power the smallest agreement that can be told from chance is $\kappa=0.62$: a single-system audit can show substantial agreement and cannot tell moderate agreement from none, so its silence means nothing either way. Putting the floor at $\kappa=0.40$ takes 38 scored items, three systems at 16 indicators each, and at $\kappa=0.60$ one system is enough. The falsifier, stated so it can fail, is three systems scored blind by two teams with $\kappa<0.40$ (**Derived here**).
+- **[P]** **Indicator audits are repeatable, and the audit has to be large enough to say so.** Two independent teams scoring the same animal or architecture against the same indicator list should agree. Low agreement would show the indicators are not yet well enough defined to use, but low has to be given a number and the audit sized to reach it. The list above holds 16 indicators on a three-level scale. Chance agreement is $P_e=\sum_i p_iq_i$ over the two teams' marginal proportions, which is one third only when both spread their scores evenly across the three levels, so every figure that follows is stated on that condition. Scoring one system gives 16 items, where at the study's usual one-sided $\alpha=0.005$ with 80 % power the smallest agreement that can be told from chance is $\kappa=0.62$: a single-system audit can show substantial agreement and cannot tell moderate agreement from none, so its silence means nothing either way. Putting the floor at $\kappa=0.40$ takes 38 scored items, three systems at 16 indicators each, and at $\kappa=0.60$ one system is enough. Uneven marginals raise that cost steeply: teams marking 60/25/15 across the three levels need 58 items for the same floor and teams marking 80/10/10 need 132, three and a half times the even-marginal figure (toy 30.1). The falsifier below asks for three systems, or 48 items, which clears the even-marginal 38 but falls short of the 58 that moderately uneven marginals would need. No audit of this kind has been run, so there are no measured marginals to size from, and a real audit has to take them from its own pilot rather than assume the 38. The falsifier, stated so it can fail, is three systems scored blind by two teams with $\kappa<0.40$ (**Derived here**).
 
 ### Evidence for
 
@@ -343,10 +343,65 @@ def earthquake_baseline_block(ordinary=0.05):
     return rows
 
 
+# --- reliability: what the audit costs once the raters are not even ---------
+#
+# The audit is sized from Cohen's kappa against a chance agreement of one third,
+# which is a property of the raters, not of the scale. Expected agreement is the
+# sum over levels of the two raters' marginal proportions multiplied together,
+# and it reaches one third only when both spread their marks evenly. These
+# marginals are illustrative: no audit of this kind has been run, so there are
+# none to take from one.
+
+KAPPA_FLOOR = 0.40
+KAPPA_ALPHA = 0.005
+KAPPA_POWER = 0.80
+MARGINALS = [
+    ("even across the three levels", (1 / 3, 1 / 3, 1 / 3)),
+    ("mildly uneven, 50/30/20", (0.50, 0.30, 0.20)),
+    ("uneven, 60/25/15", (0.60, 0.25, 0.15)),
+    ("heavily skewed, 80/10/10", (0.80, 0.10, 0.10)),
+]
+
+
+def normal_quantile(p):
+    return float(np.sqrt(2) * erfcinv(2 * (1 - p)))
+
+
+def chance_agreement(p, q=None):
+    """Expected agreement for two raters with marginals p and q."""
+    q = p if q is None else q
+    return float(sum(pi * qi for pi, qi in zip(p, q)))
+
+
+def kappa_items(p_e, kappa=KAPPA_FLOOR, alpha=KAPPA_ALPHA, power=KAPPA_POWER):
+    """Items needed to tell kappa from chance, on the approximation used above."""
+    p_1 = p_e + kappa * (1 - p_e)
+    num = (normal_quantile(1 - alpha) * np.sqrt(p_e * (1 - p_e))
+           + normal_quantile(power) * np.sqrt(p_1 * (1 - p_1)))
+    return int(np.ceil((num / (p_1 - p_e)) ** 2))
+
+
+def kappa_marginals_block():
+    rows = []
+    print(f"reliability: items to clear kappa = {KAPPA_FLOOR:.2f} at one-sided "
+          f"alpha = {KAPPA_ALPHA:.3f} and {round(KAPPA_POWER * 100)} % power")
+    print(f"  {'both raters mark':<32s}{'chance agreement':<20s}items")
+    for label, p in MARGINALS:
+        p_e = chance_agreement(p)
+        n = kappa_items(p_e)
+        rows.append((label, p_e, n))
+        print(f"  {label:<32s}{p_e:<20.3f}{n}")
+    base, worst = rows[0][2], rows[-1][2]
+    print(f"  the even case is the {base} the section states; the skewed case needs "
+          f"{worst}, {worst / base:.1f} times as many")
+    print("  the three-level scale fixes none of this: the raters' marginals do")
+
+
 def main(quick=False):
     assert all(len(v) == len(INDICATORS) for v in SYSTEMS.values())
     counting_block()
     cross_species_block()
+    kappa_marginals_block()
     sc = theory_scores()
     ths = list(THEORIES)
     short = [t.split(" (")[0] for t in ths]
@@ -416,6 +471,14 @@ The asymmetry in cost is the part worth stating: finding an effect in one arm ta
 trials, while showing two arms agree within five points takes 2591 an arm, which is
 5.6 times as many. A null across arms proves nothing without that margin, and
 no study in this literature states one.
+reliability: items to clear kappa = 0.40 at one-sided alpha = 0.005 and 80 % power
+  both raters mark                chance agreement    items
+  even across the three levels    0.333               38
+  mildly uneven, 50/30/20         0.380               45
+  uneven, 60/25/15                0.445               58
+  heavily skewed, 80/10/10        0.660               132
+  the even case is the 38 the section states; the skewed case needs 132, 3.5 times as many
+  the three-level scale fixes none of this: the raters' marginals do
 per-theory scores (0 to 1), never pooled:
   adult human                       : recurrent processing 1.00, global workspace 1.00, higher-order 1.00, attention schema 1.00, predictive processing 1.00, agency and embodiment 1.00, affect 1.00, integrated information 1.00
   octopus                           : recurrent processing 1.00, global workspace 0.62, higher-order 0.50, attention schema 0.50, predictive processing 0.50, agency and embodiment 1.00, affect 1.00, integrated information 1.00
@@ -454,7 +517,7 @@ claimed animal anomalies, by what their own record can support:
 
 ![an indicator matrix: what each theory looks for, system by system](../figures/30_animals_and_machines/01_indicator_matrix.png)
 
-*Limits:* Indicator values are illustrative entries for generic kinds of system, not assessments of any species or deployed AI product. The neuron counts are quoted as ratios to the human figure, taken from each paper's own abstract, so nothing here rests on an absolute count this study has not read at its source; the absolute figures are in Sources. Only abstracts and records were read, through PubMed, so the stereological uncertainties, which for whole-brain counts are usually several per cent, are not carried. The elephant's whole-brain ratio and the whale's cortical ratio come from different papers and different animals, and neither reports the other's quantity, so the table has gaps rather than a full matrix. The cross-species costs assume independent trials at the study's standard effect size and treat the animal arm as though it reported like a human, which no protocol has shown; the equivalence figures are the standard two-one-sided-test sample size and inherit its approximation for proportions.
+*Limits:* Indicator values are illustrative entries for generic kinds of system, not assessments of any species or deployed AI product. The neuron counts are quoted as ratios to the human figure, taken from each paper's own abstract, so nothing here rests on an absolute count this study has not read at its source; the absolute figures are in Sources. Only abstracts and records were read, through PubMed, so the stereological uncertainties, which for whole-brain counts are usually several per cent, are not carried. The elephant's whole-brain ratio and the whale's cortical ratio come from different papers and different animals, and neither reports the other's quantity, so the table has gaps rather than a full matrix. The cross-species costs assume independent trials at the study's standard effect size and treat the animal arm as though it reported like a human, which no protocol has shown; the equivalence figures are the standard two-one-sided-test sample size and inherit its approximation for proportions. The reliability marginals are illustrative in the same way: no indicator audit of this kind has been run, so there are no rater marginals to take from one, and the three uneven cases span a plausible range rather than predicting it. That sizing uses the same normal approximation as the equivalence rows, treating agreement as one proportion against chance; it is not a full Cohen's kappa power calculation, which would simulate both raters' assignments, and it gives the two raters one shared set of marginals rather than letting them differ.
 
 </details>
 

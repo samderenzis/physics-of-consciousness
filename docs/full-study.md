@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.4.4, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.5.0, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -803,7 +803,7 @@ be](#37-why-fundamental-at-all-and-what-it-would-be).
 
 **Canonical panel, from [37. Why fundamental at all, and what it would be](#37-why-fundamental-at-all-and-what-it-would-be).** Its status and its falsifiers, in that section's own words:
 
-Status: Speculative. Nothing in this section is established. It is the argument
+**Status: Speculative.** Nothing in this section is established. It is the argument
 behind the idea, and the shapes the idea could take, each labelled and each
 priced where a price can be put on it.
 
@@ -2211,7 +2211,7 @@ $$\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\gamma\,(\sigma_z\rho\,\sigma_z-\rho
 
 - $P(H_i)$, $P(D_j\mid H_i)$: the agent's probabilities for the reference outcomes and for $D$ given each.
 - $\rho$, $H$: density matrix and Hamiltonian; $\sigma_z$: the operator that distinguishes the two conscious states.
-- $\gamma$: collapse rate; $\Delta\Phi$: difference in integrated information between the branches; $\lambda$: free parameter.
+- $\gamma$: collapse rate, in s$^{-1}$; $\Delta\Phi$: difference in integrated information between the branches, in bits; $\lambda$: free parameter, in s$^{-1}$ bit$^{-2}$. The bit is a convention here rather than a physical dimension, in the way a second is: it is carried in the notation so that the units of $\lambda$ record which measure of integrated information was used. Normalising $\Delta\Phi$ against a stated reference would make $\lambda$ a plain rate, at the cost of a second free scale, so it is not done here.
 
 For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states slow down (quantum Zeno effect). The coherence decays at $2\gamma$, so each transition occurs at rate $W=\Omega^2/4\gamma$ in the rate equation $\dot p=W(1-2p)$, and the population difference decays at $2W=\Omega^2/2\gamma$. Toy 3.5 measures it: with $\gamma=16$ the system first reaches 25 % occupation at $t=22.2$, against the analytic $\ln2/2W=2\gamma\ln2/\Omega^2=22.2$. The estimate fails when $\gamma$ is not large ($\gamma=0.25$ would give 0.35 against a simulated 1.16), so the toy prints it only for $\gamma\ge2\Omega$.
 
@@ -11343,7 +11343,7 @@ That gives the fundamental-consciousness hypothesis a sharper statement than it 
 
 - **[E]** Behaviour cannot settle recurrence-based verdicts: any recurrent network run for a fixed number of steps can be unfolded into a feed-forward one with the same input-output behaviour (Doerig et al. 2019). In toy 30.2 a three-node loop and its unfolded copy agree on all 8 starting states, with $\Phi=0.919$ bits for the loop and 0 for the copy (study's small $\Phi$ measure). A theory that ties consciousness to recurrence must rest on something other than behaviour.
 - **[P]** Precaution depends on choices no theory supplies: in toy 30.5, at a cost-to-harm ratio of 0.1, the share of theory weightings that call for care for the recurrent agent is 100 % if the indicator score is read as a credence and 14 % if a system must have nearly all of a theory's indicators. A framework that cannot state its mapping from indicators to credence cannot give a verdict.
-- **[P]** **Indicator audits are repeatable, and the audit has to be large enough to say so.** Two independent teams scoring the same animal or architecture against the same indicator list should agree. Low agreement would show the indicators are not yet well enough defined to use, but low has to be given a number and the audit sized to reach it. The list above holds 16 indicators on a three-level scale, so chance agreement is one third. Scoring one system gives 16 items, where at the study's usual one-sided $\alpha=0.005$ with 80 % power the smallest agreement that can be told from chance is $\kappa=0.62$: a single-system audit can show substantial agreement and cannot tell moderate agreement from none, so its silence means nothing either way. Putting the floor at $\kappa=0.40$ takes 38 scored items, three systems at 16 indicators each, and at $\kappa=0.60$ one system is enough. The falsifier, stated so it can fail, is three systems scored blind by two teams with $\kappa<0.40$ (**Derived here**).
+- **[P]** **Indicator audits are repeatable, and the audit has to be large enough to say so.** Two independent teams scoring the same animal or architecture against the same indicator list should agree. Low agreement would show the indicators are not yet well enough defined to use, but low has to be given a number and the audit sized to reach it. The list above holds 16 indicators on a three-level scale. Chance agreement is $P_e=\sum_i p_iq_i$ over the two teams' marginal proportions, which is one third only when both spread their scores evenly across the three levels, so every figure that follows is stated on that condition. Scoring one system gives 16 items, where at the study's usual one-sided $\alpha=0.005$ with 80 % power the smallest agreement that can be told from chance is $\kappa=0.62$: a single-system audit can show substantial agreement and cannot tell moderate agreement from none, so its silence means nothing either way. Putting the floor at $\kappa=0.40$ takes 38 scored items, three systems at 16 indicators each, and at $\kappa=0.60$ one system is enough. Uneven marginals raise that cost steeply: teams marking 60/25/15 across the three levels need 58 items for the same floor and teams marking 80/10/10 need 132, three and a half times the even-marginal figure (toy 30.1). The falsifier below asks for three systems, or 48 items, which clears the even-marginal 38 but falls short of the 58 that moderately uneven marginals would need. No audit of this kind has been run, so there are no measured marginals to size from, and a real audit has to take them from its own pilot rather than assume the 38. The falsifier, stated so it can fail, is three systems scored blind by two teams with $\kappa<0.40$ (**Derived here**).
 
 ### Evidence for
 
@@ -11590,10 +11590,65 @@ def earthquake_baseline_block(ordinary=0.05):
     return rows
 
 
+# --- reliability: what the audit costs once the raters are not even ---------
+#
+# The audit is sized from Cohen's kappa against a chance agreement of one third,
+# which is a property of the raters, not of the scale. Expected agreement is the
+# sum over levels of the two raters' marginal proportions multiplied together,
+# and it reaches one third only when both spread their marks evenly. These
+# marginals are illustrative: no audit of this kind has been run, so there are
+# none to take from one.
+
+KAPPA_FLOOR = 0.40
+KAPPA_ALPHA = 0.005
+KAPPA_POWER = 0.80
+MARGINALS = [
+    ("even across the three levels", (1 / 3, 1 / 3, 1 / 3)),
+    ("mildly uneven, 50/30/20", (0.50, 0.30, 0.20)),
+    ("uneven, 60/25/15", (0.60, 0.25, 0.15)),
+    ("heavily skewed, 80/10/10", (0.80, 0.10, 0.10)),
+]
+
+
+def normal_quantile(p):
+    return float(np.sqrt(2) * erfcinv(2 * (1 - p)))
+
+
+def chance_agreement(p, q=None):
+    """Expected agreement for two raters with marginals p and q."""
+    q = p if q is None else q
+    return float(sum(pi * qi for pi, qi in zip(p, q)))
+
+
+def kappa_items(p_e, kappa=KAPPA_FLOOR, alpha=KAPPA_ALPHA, power=KAPPA_POWER):
+    """Items needed to tell kappa from chance, on the approximation used above."""
+    p_1 = p_e + kappa * (1 - p_e)
+    num = (normal_quantile(1 - alpha) * np.sqrt(p_e * (1 - p_e))
+           + normal_quantile(power) * np.sqrt(p_1 * (1 - p_1)))
+    return int(np.ceil((num / (p_1 - p_e)) ** 2))
+
+
+def kappa_marginals_block():
+    rows = []
+    print(f"reliability: items to clear kappa = {KAPPA_FLOOR:.2f} at one-sided "
+          f"alpha = {KAPPA_ALPHA:.3f} and {round(KAPPA_POWER * 100)} % power")
+    print(f"  {'both raters mark':<32s}{'chance agreement':<20s}items")
+    for label, p in MARGINALS:
+        p_e = chance_agreement(p)
+        n = kappa_items(p_e)
+        rows.append((label, p_e, n))
+        print(f"  {label:<32s}{p_e:<20.3f}{n}")
+    base, worst = rows[0][2], rows[-1][2]
+    print(f"  the even case is the {base} the section states; the skewed case needs "
+          f"{worst}, {worst / base:.1f} times as many")
+    print("  the three-level scale fixes none of this: the raters' marginals do")
+
+
 def main(quick=False):
     assert all(len(v) == len(INDICATORS) for v in SYSTEMS.values())
     counting_block()
     cross_species_block()
+    kappa_marginals_block()
     sc = theory_scores()
     ths = list(THEORIES)
     short = [t.split(" (")[0] for t in ths]
@@ -11663,6 +11718,14 @@ The asymmetry in cost is the part worth stating: finding an effect in one arm ta
 trials, while showing two arms agree within five points takes 2591 an arm, which is
 5.6 times as many. A null across arms proves nothing without that margin, and
 no study in this literature states one.
+reliability: items to clear kappa = 0.40 at one-sided alpha = 0.005 and 80 % power
+  both raters mark                chance agreement    items
+  even across the three levels    0.333               38
+  mildly uneven, 50/30/20         0.380               45
+  uneven, 60/25/15                0.445               58
+  heavily skewed, 80/10/10        0.660               132
+  the even case is the 38 the section states; the skewed case needs 132, 3.5 times as many
+  the three-level scale fixes none of this: the raters' marginals do
 per-theory scores (0 to 1), never pooled:
   adult human                       : recurrent processing 1.00, global workspace 1.00, higher-order 1.00, attention schema 1.00, predictive processing 1.00, agency and embodiment 1.00, affect 1.00, integrated information 1.00
   octopus                           : recurrent processing 1.00, global workspace 0.62, higher-order 0.50, attention schema 0.50, predictive processing 0.50, agency and embodiment 1.00, affect 1.00, integrated information 1.00
@@ -11701,7 +11764,7 @@ claimed animal anomalies, by what their own record can support:
 
 ![an indicator matrix: what each theory looks for, system by system](../figures/30_animals_and_machines/01_indicator_matrix.png)
 
-*Limits:* Indicator values are illustrative entries for generic kinds of system, not assessments of any species or deployed AI product. The neuron counts are quoted as ratios to the human figure, taken from each paper's own abstract, so nothing here rests on an absolute count this study has not read at its source; the absolute figures are in Sources. Only abstracts and records were read, through PubMed, so the stereological uncertainties, which for whole-brain counts are usually several per cent, are not carried. The elephant's whole-brain ratio and the whale's cortical ratio come from different papers and different animals, and neither reports the other's quantity, so the table has gaps rather than a full matrix. The cross-species costs assume independent trials at the study's standard effect size and treat the animal arm as though it reported like a human, which no protocol has shown; the equivalence figures are the standard two-one-sided-test sample size and inherit its approximation for proportions.
+*Limits:* Indicator values are illustrative entries for generic kinds of system, not assessments of any species or deployed AI product. The neuron counts are quoted as ratios to the human figure, taken from each paper's own abstract, so nothing here rests on an absolute count this study has not read at its source; the absolute figures are in Sources. Only abstracts and records were read, through PubMed, so the stereological uncertainties, which for whole-brain counts are usually several per cent, are not carried. The elephant's whole-brain ratio and the whale's cortical ratio come from different papers and different animals, and neither reports the other's quantity, so the table has gaps rather than a full matrix. The cross-species costs assume independent trials at the study's standard effect size and treat the animal arm as though it reported like a human, which no protocol has shown; the equivalence figures are the standard two-one-sided-test sample size and inherit its approximation for proportions. The reliability marginals are illustrative in the same way: no indicator audit of this kind has been run, so there are no rater marginals to take from one, and the three uneven cases span a plausible range rather than predicting it. That sizing uses the same normal approximation as the equivalence rows, treating agreement as one proportion against chance; it is not a full Cohen's kappa power calculation, which would simulate both raters' assignments, and it gives the two raters one shared set of marginals rather than letting them differ.
 
 </details>
 
@@ -27704,7 +27767,7 @@ what keeping the microwave background costs a universe with other principles
 
 ## 38. Hauntings, taken apart
 
-Status: Speculative throughout, and the reported features are recorded as reports. This section takes the claims apart one at a time and prices each, because every one of them involves a room, a device or an object, and all three can be measured.
+**Status: Speculative throughout, and the reported features are recorded as reports.** This section takes the claims apart one at a time and prices each, because every one of them involves a room, a device or an object, and all three can be measured.
 
 ### Plain summary
 
@@ -29580,7 +29643,7 @@ Can one coupling do both? What section 33 settled on, against this section
 
 ## 39. What people were told
 
-Status: Speculative throughout, and every report here is recorded as a report. This section asks a narrower question than section 14: not what a near-death experience is, but what was conveyed in one, and whether the record can answer that.
+**Status: Speculative throughout, and every report here is recorded as a report.** This section asks a narrower question than section 14: not what a near-death experience is, but what was conveyed in one, and whether the record can answer that.
 
 ### Plain summary
 
@@ -31564,7 +31627,7 @@ Bekenstein bound on the information any brain can hold (radius $R$, energy $E$):
 
 - **[C]** **Where the bits go (unitary views).** Information that falls into an old hole (past its Page time) is returned by a few extra quanta of radiation once scrambled, as if the hole were a mirror (Hayden & Preskill 2007, arXiv:0708.4025). In toy 16.4 a 1-qubit "diary" is decodable after 3 new qubits from an old hole but only after 6 of 7 from a young one. The infaller's information is not lost on these views; it is stored in a form nobody could read for $10^{69}$ years or more.
 
-- **[C]** **The hole cannot finish mixing a mind in before the mind is gone, at any mass.** The fast-scrambling time is $t_{\rm scr}=(\beta/2\pi)\ln S$ (Sekino & Susskind 2008, arXiv:0808.2096) and the longest the interior lasts is $\tau_{\max}=\pi GM/c^3$, so their ratio is $(4/\pi)\ln S$ with every dimensional quantity cancelled: in units of $r_s/c$ the interior lasts $\pi/2=1.571$ and scrambling takes $2\ln S$. Toy 16.4 confirms the identity to one part in $10^{16}$ at four masses. It is 232 for a 10 $M_\odot$ hole, 265 for Sagittarius A*, 283 for M87* and 289 for TON 618, and it only grows, because $\ln S$ grows as $2\ln M$. The two clocks differ, $t_{\rm scr}$ being read far away and $\tau_{\max}$ by the infaller, so the ratio is not an invariant; each is the natural clock for its own side. **Derived here.** Read on the distant clock the scrambling itself is quick: 36 ms for a 10 $M_\odot$ hole, about an eighth of one conscious moment, 4.9 hours for Sagittarius A*, 330 days for M87* and 9.4 years for TON 618.
+- **[C]** **The hole cannot finish mixing a mind in before the mind is gone, at any mass.** The fast-scrambling time is $t_{\rm scr}=(\beta/2\pi)\ln S$, where $\beta=\hbar/k_BT_H$ is the thermal time in seconds (Sekino & Susskind 2008, arXiv:0808.2096) and the longest the interior lasts is $\tau_{\max}=\pi GM/c^3$, so their ratio is $(4/\pi)\ln S$ with every dimensional quantity cancelled: in units of $r_s/c$ the interior lasts $\pi/2=1.571$ and scrambling takes $2\ln S$. Toy 16.4 confirms the identity to one part in $10^{16}$ at four masses. It is 232 for a 10 $M_\odot$ hole, 265 for Sagittarius A*, 283 for M87* and 289 for TON 618, and it only grows, because $\ln S$ grows as $2\ln M$. The two clocks differ, $t_{\rm scr}$ being read far away and $\tau_{\max}$ by the infaller, so the ratio is not an invariant; each is the natural clock for its own side. **Derived here.** Read on the distant clock the scrambling itself is quick: 36 ms for a 10 $M_\odot$ hole, about an eighth of one conscious moment, 4.9 hours for Sagittarius A*, 330 days for M87* and 9.4 years for TON 618.
 
 ### The horizon pictures
 
@@ -33814,12 +33877,12 @@ A parallel passes as a shared mechanism only if all four hold:
 | Network statistics | $\langle k\rangle$, $C=\dfrac{\text{triangles at }i}{k_i(k_i-1)/2}$, $C_{\rm ER}=\langle k\rangle/n$ | 19.1 |
 | Criticality | $P(S)\propto S^{-\tau},\ P(T)\propto T^{-\alpha},\ \langle S\rangle(T)\propto T^{\gamma},\ \gamma=\dfrac{\alpha-1}{\tau-1}$ | 19.2 |
 | Renormalisation | $\mathrm{Var}\Big(\sum_{i\in K}x_i\Big)\propto K^{\tilde\alpha}$, $\ 1\le\tilde\alpha\le2$ | 19.3 |
-| Dissipation | $\Phi_m=P/m$; $\ \ln\dfrac{\pi(\mathrm{I}\to\mathrm{II})}{\pi(\mathrm{II}\to\mathrm{I})}+\Delta s_{\rm int}\le\beta\langle Q\rangle$ | 19.4 |
+| Dissipation | $\Phi_m=P/m$; $\ \ln\dfrac{\pi(\mathrm{I}\to\mathrm{II})}{\pi(\mathrm{II}\to\mathrm{I})}+\Delta s_{\rm int}\le\beta_{\rm th}\langle Q\rangle$ | 19.4 |
 | Computing limits | $\dot N_{\rm ops}\le\dfrac{2E}{\pi\hbar}$, $\ E_{\rm erase}\ge k_BT\ln2$ | 19.5 |
-
-**The symbols, in plain words.** $\langle k\rangle$ is the average number of links a node has and $C$ the fraction of a node's neighbours that are themselves linked; $\tau$ and $\alpha$ are the slopes of avalanche size and duration, with $\gamma$ the slope relating one to the other; $\tilde\alpha$ is how the variance of a block of $K$ pooled units grows with $K$; $\Phi_m$ is power per unit mass; $\dot N_{\rm ops}$ is operations a second and $E$ the energy available to them.
 | Cosmic selection | offspring universes $\propto N_{\rm BH}(\text{constants})$ | 19.5 |
 | Horizons and blankets | $S_{\rm dS}=\dfrac{\pi c^5}{G\hbar H^2}$; Markov blanket: $\mu\perp\eta\mid b$ | text |
+
+**The symbols, in plain words.** $\langle k\rangle$ is the average number of links a node has and $C$ the fraction of a node's neighbours that are themselves linked; $\tau$ and $\alpha$ are the slopes of avalanche size and duration, with $\gamma$ the slope relating one to the other; $\tilde\alpha$ is how the variance of a block of $K$ pooled units grows with $K$; $\Phi_m$ is power per unit mass; $\dot N_{\rm ops}$ is operations a second and $E$ the energy available to them; $\beta_{\rm th}=1/k_BT$ is the inverse temperature, in J$^{-1}$, against $\langle Q\rangle$ the average heat in J, and it carries the subscript because section 16 writes $\beta$ for a thermal time, $\hbar/k_BT_H$, measured in seconds.
 
 ### The eight parallels, one by one
 
@@ -38382,7 +38445,7 @@ cheapest, and 2 cannot be priced at all.
 
 ## 37. Why fundamental at all, and what it would be
 
-Status: Speculative. Nothing in this section is established. It is the argument
+**Status: Speculative.** Nothing in this section is established. It is the argument
 behind the idea, and the shapes the idea could take, each labelled and each
 priced where a price can be put on it.
 
@@ -40518,7 +40581,6 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 5 | With tau = 20 ms, igniting in 100, 300 and 500 ms needs the drive 13.7 %, 2.7 % and 1.1 % above the fold, so the whole reported range of access latencies sits under 14 % of threshold | toy 5.1 | **[E]** | Derived here | Section 5's finding that a workspace producing the textbook 300 ms must be tuned close to its own threshold, which GNW does not explain. Every latency in milliseconds scales with the chosen tau; the percentages do not |
 | 5 | Across the 100 to 500 ms window the fitted exponent is -0.634, and a threshold mis-set by 1 % moves it anywhere from -0.82 to -0.33 | toy 5.1 | **[E]** | Derived here | The precision requirement in section 5's falsifier, and its warning that an exponent fitted against raw intensity is biased |
 | 5 | In 4445 intracranial sites the 300 ms fronto-parietal response appeared only for events linked to an overt motor response, while a faster, poorly selective global spread reached those sites at about 200 ms | Noy et al. (2015) | **[C]** | Peer-reviewed | Nothing in this study depends on it; it is recorded because it bears against section 5's own 300 ms ignition claim. Abstract-only read |
-
 | 22 | A static local field in three space dimensions cannot be distance independent for any mass or coupling: the massless Yukawa limit is exactly $1/r$, giving a potential ratio of 7.848e-08 and an intensity ratio of 6.159e-15 between the Earth's diameter and a metre | toy 22.3 | **[E]** | Derived here | The field readings in the candidate table, and the conclusion that only a mechanism in which nothing travels fits the hypothesis |
 | 22 | Reading a carrier at the antipodes as well as at a metre costs 1.62e+14 times the power, which from a 20 W brain is 3.25e+15 W | toy 22.3 | **[E]** | Derived here | The energy argument against every carrier reading; it is an upper bound on the cost, since it scales the whole brain budget |
 | 22 | A 1 ns coincidence window on an 18 km baseline bounds a frame-dependent influence above 984 $c$ with the frame's velocity along the baseline at $\beta=10^{-3}$, and above 60,000 $c$ at the two moments a day the projection vanishes | toy 22.2 | **[E]** | Derived here | It brackets the published bounds of $>10^4\,c$ and $1.38\times10^4\,c$, which is the check on the derivation |
@@ -40532,18 +40594,15 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 22 | Priced against that scaling from the measured effect sizes, the claimed effects ask brain matter to sit between 0.14 and 9.3 per cent out of quantum equilibrium, the strongest claim needing 9.3 per cent | toy 22.3 | **[S]** | Derived here | That the surviving route carries a measurable requirement rather than a vague one |
 | 22 | Non-equilibrium is a property of the particles rather than their arrangement, so matter nine per cent out of equilibrium would show that departure in any experiment using the same elements, and none does | toy 22.3 | **[S]** | Derived here | That the route needs a property of brain matter that brain matter cannot have privately, which is a test needing no human subject |
 | 22 | The sidereal relationship was replicated in fresh data but its peak moved from 13:30 to 08:30 of local sidereal time, and the correlation between geomagnetic activity and 6,000 free-response trials was not significant | SPR Psi Encyclopedia on Ryan (secondary) | **[C]** | Expert statement | That the timing arm has no hour to aim at, which removes its one advantage over the separation arm |
-
 | 22 | A link of speed $V$ arrives before it left in any frame moving faster than $c/V$ along the baseline, so 369.82 km/s reverses anything above 811 $c$ and 30 km/s anything above 9993 $c$ | toy 22.1 | **[E]** | Derived here | Section 22: every speed the published bounds still allow is backwards in time in the microwave-background frame |
 | 22 | The weak force reaches 2.5e-18 m and the residual strong force 1.4e-15 m, from the carriers' rest energies alone | toy 22.3 | **[E]** | Derived here | Section 22: neither force leaves a nucleus, so only electromagnetism and gravity are candidates at all |
 | 22 | Shifting 1 g of fluid inside a head changes the gravitational pull at a metre by 6.7e-14 m/s$^2$, which is 7e-15 of the receiver's own weight | toy 22.3 | **[E]** | Derived here | Section 22: gravity reaches but cannot be read, which is the other half of the carrier argument |
 | 22 | Erasing a bit at body temperature costs 2.967e-21 J, so a 20 W brain could clear 6.74e+21 bits a second | toy 22.3 | **[E]** | Derived here | Section 22: the reported 0.0178 bits per trial is about 23 orders of magnitude inside the thermodynamic ceiling, so energy is the wrong objection |
 | 22 | A force spreading into $n$ extra dimensions falls as $1/r^{1+n}$, taking the metre-to-antipodes ratio from 7.8e-08 at $n=0$ to 4.8e-22 at $n=2$ | toy 22.3 | **[E]** | Derived here | Section 22: extra dimensions make distance independence harder, not easier |
-
 | 22 | A link arriving a time $L$ before the sender's own awareness closes a causal loop with an ordinary light-speed reply out to $cL/2$: 29,979 km at 200 ms and 52,464 km at 350 ms, both larger than the Earth | toy 22.4 | **[E]** | Derived here | Section 22: a pre-formation link makes the ordering test a laboratory experiment needing no exotic return channel |
 | 22 | Resolving the 52.4 microsecond sidereal swing needs 4.83e+06 trials against a 30 ms button press and 1.34e+05 against a 5 ms EEG marker, but one trial with a nanosecond detector | toy 22.5 | **[E]** | Derived here | Section 22: the timing arm cannot be run with a person in the chain, which is why its bounds come from quantum optics |
 | 22 | An excess falling as $1/r^n$ costs $r^{2n}$ times as many trials, so a $1/r^2$ excess costs 1e+04 times as many at 10 m | toy 22.5 | **[E]** | Derived here | Section 22: the separation arm is cheap to extend and decisive either way |
 | 22 | The gap between the EEG ramp's onset and the reported urge is about 350 ms, and imaging decodes a choice as much as 7 to 10 s earlier at about 60 % accuracy | Libet et al. (1983); Soon et al. (2008) | **[E]** | Peer-reviewed | Section 22: it sets the lead a pre-formation link would have, and section 20 weighs whether the ramp's onset is real |
-
 | 22 | Twenty trials at a planned bilking rate of 0.5 separate Deutsch's rule from post-selection at one chance in a million, because each predicts an unbroken run of one outcome | toy 22.4 | **[E]** | Derived here | Section 22: Protocol C's sample size, and the reason the ordering arm is the cheapest of the three |
 | 22 | Protocol A needs 1,106 trials per cell at two-sided alpha 0.005 to separate the null, the carrier and the shared mode, and 1,754 to separate the shared mode from the preferred-frame reading | toy 22.5 | **[E]** | Derived here | Section 22: the separation and shielding series is affordable at 8,848 trials for the main design |
 | 22 | Pooling the EEG timing arm across 50 pairs brings it to 2,684 trials each, but pooling assumes every pair shows the same effect | toy 22.5 | **[E]** | Derived here | Section 22: why Protocol B stays unrunnable until Protocol A settles whether the pairing matters |
@@ -40630,7 +40689,6 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 33 | Of twenty judgements across five invented universes and four background features each, 13 come free to inflation too, 4 are borrowed from the photon-baryon fluid, 1 is bought with a parameter and 2 refuse the tilt | toy 33.2 | **[S]** | Derived here | That none of the five is a success for its new principles, and that the tilt is the feature none gets free |
 | 33 | Each of the five invented universes is separated by a measurement that already exists: the temperature climb with redshift, the bound on departures from Gaussianity, the large-angle correlation function and the polarization alignments | toy 33.2; Planck VI, VII, IX | **[S]** | Derived here | That the exercise is already decided by data rather than waiting on a future experiment |
 | 33 | The two invented universes that depart furthest from standard physics, a readout with no history and a link without causal contact, are the two that put an observer in doubt on the author's own four requirements | toy 33.2 | **[S]** | Derived here | That a universe loose enough to explain the phenomena may be too loose to hold anyone who could have them |
-
 | 3 | Bong et al. (2020) showed that three assumptions (no superdeterminism, locality and absoluteness of observed events) jointly imply inequalities that quantum mechanics violates, and observed violations in a small photonic experiment | Bong et al. (2020) | **[E]** | Peer-reviewed | Section 3: that the observer-dependence of quantum theory is a measured constraint and not only an interpretive dispute |
 | 15 | Subjective over clock time is above 1 everywhere in the parameter sweep, from 1.00 ($b_0=4$, $\ell=0.25$) to 23.4 ($b_0=0.25$, $\ell=4$) | tools/sweep_section15.py | **[P]** | Derived here | Section 15: that the framework predicts a longer-feeling passage for every parameter choice, so the prediction cannot be tuned away |
 | 17 | Hovering above a horizon scores highest (10 of 18), then the inner horizon and the cortical map (9 each), then the wormhole and high speed (8), and 17 of the 104 possible one-point changes unseat or tie the top structure | toy 17.1 | **[P]** | Derived here | Section 17: the ranking of the candidate structures, and the claim that it is robust rather than an artefact of one cell |
@@ -40788,8 +40846,11 @@ one of them is what it says it is.
 
 ### The four channels
 
-There are not many. Anything that reaches ordinary matter does so through one of these, and
-each has a signature that is not a matter of opinion.
+There are not many. The weak interaction reaches ordinary matter as well, but its range is
+nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a
+room; set it aside and anything that could reach ordinary matter over the distances and at
+the energies these claims need does so through one of the four below, each with a signature
+that is not a matter of opinion.
 
 | Channel | How it reaches matter | What blocks it | What it cannot do |
 |---|---|---|---|
@@ -41713,7 +41774,7 @@ produced it and no further.
 
 **The pool-size argument leans on two meta-analyses this study could not read in full.** Section 32's finding that the published pool sizes cannot separate the two readings of the channel rests on counts and test statistics quoted from Storm and colleagues (2017), whose appendix table of individual studies was out of reach, and on the abstract of Storm, Tressoldi and Di Risio (2012), whose full text was not reached. Both are peer-reviewed specialist journals. The derivation that follows from those numbers stands on its own and is checked in toy 32.4, but the numbers themselves have not been traced to the individual studies, and one of the paper's own printed statistics does not reproduce from its own counts, which open check 22 records.
 
-**Three sources could not be read, though every detail taken from them is now confirmed elsewhere or derived here.** Moore's own table, the two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper are behind paywalls or not indexed; what the study reports from each, and what confirmed it, is set out in [Open checks before publishing](#open-checks-before-publishing). No claim in the study now rests on a detail that was taken from background knowledge and never checked.
+**Four sources could not be read, though every detail taken from them is now confirmed elsewhere or derived here.** Moore's own table, the two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper are behind paywalls or not indexed; what the study reports from each, and what confirmed it, is set out in [Open checks before publishing](#open-checks-before-publishing). No claim in the study now rests on a detail that was taken from background knowledge and never checked.
 
 **Behavioural throughput is used as a stand-in for the content of an experience.** Section 13
 asks what rate telepathy would need to be the thing people mean by it, and answers with the
@@ -42064,7 +42125,7 @@ tracing. Treat 1.0.0 as the start of the record. From here each change raises th
 plain steps, and the header of every page carries the version it was built from alongside the
 date, so a quotation can be tied to a version.
 
-Version 1.2.0 corrects twenty-five faults in the study and three in its own checking machinery.
+Version 1.2.0 corrects twenty-four faults in the study and three in its own checking machinery.
 They were found over two rounds, on 24 and 25 December 2026, by recomputing the worst-affected
 pages from scratch and putting the same questions to two AI reviews, which is what the audit
 was: no human specialist has reviewed any of this. Version 1.1.0 was never published, because
@@ -42165,6 +42226,50 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.5.0 corrects a second rendering fault, of the same kind as the first and larger. A
+markdown table ends at the first blank line. The claims registry carried five blank lines inside
+one table of 351 rows, left there to group the rows by section while the file was being written,
+and the corrections table carried one. Everything below a break has no header above it, so GitHub
+stopped treating those rows as a table and printed them as paragraphs with every pipe character
+showing: 247 of the registry's 351 rows, and the last 6 corrections, which are the rows a reader
+checking a quoted figure would reach for first. The sources were valid markdown, the build
+reproduced them exactly, and all 21 gates passed.
+
+That is the second time a page was published that no check here could see. A twenty-second gate,
+`tools/check_table_rendering.py`, now reads every run of table rows in the sources, 122 tables in
+all, and requires each to begin with a header and a separator; it also holds a row's cells to the
+header's count, which catches a dropped column, and exempts rows carrying mathematics from that
+count because a formula may legitimately contain a pipe.
+
+Section 30's indicator audit was sized on a chance agreement of one third, which is correct only
+when both scoring teams spread their marks evenly across the three levels. Expected agreement is
+the sum of the two teams' marginal proportions multiplied level by level, and real raters are not
+even. The section now says so, and toy 30.1 prints what the assumption is worth: the same floor
+of $\kappa=0.40$ at the same one-sided $\alpha=0.005$ and 80 % power needs 38 items under even
+marks, 58 under 60/25/15 and 132 under 80/10/10. The falsifier asks for three systems, or 48
+items, which clears the even-marginal figure and falls short of the uneven one, so an audit has
+to take its marginals from its own pilot rather than assume the 38. The published 38 is not
+withdrawn; it is now stated on the condition it always rested on.
+
+Three symbols gained the units they were missing. Section 3's collapse rate is in s$^{-1}$, the
+difference in integrated information in bits, and the free parameter in s$^{-1}$ bit$^{-2}$.
+Sections 16 and 19 both wrote $\beta$ and neither defined it, for two quantities that are not the
+same: in 16 it is a thermal time, $\hbar/k_BT_H$, in seconds, and in 19 an inverse temperature,
+$1/k_BT$, in J$^{-1}$. Section 19's now carries a subscript so the two do not collide in the
+combined document.
+
+Three smaller faults go with them. Section 96 said three sources could not be read and listed
+four. Section 92 said anything reaching ordinary matter does so through one of its four channels,
+which the weak interaction contradicts; it reaches matter too, and the claim is now the one that
+holds, which is about range and cross-section rather than about the list being exhaustive.
+Sections 37, 38 and 39 wrote their status line unbolded where the other 36 bold it, which is the
+inconsistency that broke a transclusion earlier in this audit.
+
+The count on this page is corrected as well. It said version 1.2.0 corrected twenty-five faults
+and that each one is listed below; the table lists twenty-four. The table is the record, so the
+prose now matches it. Whether a twenty-fifth was found and never tabulated cannot be settled from
+what is here, and saying so is better than carrying a number nothing supports.
+
 Version 1.4.4 corrects the DOI that 1.4.3 added. Zenodo mints two kinds: a version DOI for each
 release, and a concept DOI that always resolves to the latest. The number shown on Zenodo's
 repository page is the latest version's, so that is the one that went into the badge, and it
@@ -42198,7 +42303,7 @@ scratch and put the same questions to two AI reviews, and corrected in version 1
 round of that audit went after the equations written for this study rather than its arithmetic,
 which is why the entries below it are mostly about what a model demonstrates rather than about a
 number: four of them are cases where the prose claimed something the equation does not produce.
-The third and fourth rounds, corrected in version 1.3.0, are the last sixteen rows.
+The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows ending with the Arrhenius conversion. Anything below that was corrected later, and the version that corrected it is named in the row.
 
 | Where | It said | It says now | Conclusion |
 |---|---|---|---|
@@ -42236,13 +42341,15 @@ The third and fourth rounds, corrected in version 1.3.0, are the last sixteen ro
 | 1, the Khan replication | A replication needs 46 per group, or 441 on the other reading of the eight rats | Neither. The experiment was within-subject, eight rats measured before and after, so an independent-groups interval sizes the wrong design, and a paired size cannot be recovered from a reported $d$ alone | Does not survive: the published result fixes no replication size, and the page now says so |
 | 36, the dilution radius | Two hidden dimensions at 1 TeV need $R = 2.41$ mm | 0.47 mm. Section 23 defines $M_{\rm Pl}$ as the reduced Planck mass and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens: the measurable dilution picture is excluded by more, not less |
 | 11, the denser cap | Holding an effect of $d=0.3$ goes from 78 subjects to 272 | 135 to 372. $(z/d)^2$ is the size at which the expected statistic lands on the threshold, which is 50 per cent power, and the rest of the study uses 80 | Survives: the factor is 2.8 rather than 3.5 |
-
 | 91, two claims rows | Section 1 needs 46 per group or 441; section 20's bilking arm takes 1,060 sessions | The sections had already been corrected and these rows had not followed them | Survives: the rows now say what their sections say |
 | 30, rounding | 2,591 an arm printed as 2,590, and three arms as 7,771 | A sample size rounds up, and every arm has to reach the minimum, so three arms is three times the rounded arm and not the rounded total | Survives: the figures move by one and two |
 | 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the *thermal* floor. This page's own next bullet says the floor a neuron clears is higher, so the field is below the floor by about forty times on the kinder reading of the channel-noise figure | Does not survive as stated: the position is weaker than the page claimed, not merely uncomfortable |
 | 94, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
 | 95, open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
 | 8, the Arrhenius conversion | Ea = 0.56, 0.66 and 1.16 eV, slopes 23.0, 25.3 and 45.9 | 0.54, 0.64 and 1.12 eV, slopes 22.2, 24.5 and 44.3. A Q10 measured over an interval fixes Ea from its endpoints; a forward 10 K step from the midpoint overstates it by 3.3 per cent | Survives, and barely moves: metabolism still answers to temperature 15 to 30 times more steeply than any decoherence channel |
+| 30, the chance agreement (1.5.0) | 16 indicators on a three-level scale, so chance agreement is one third | One third only where both teams mark the three levels evenly. Expected agreement is the two teams' marginals multiplied level by level and summed, so 60/25/15 takes 58 items for the same floor and 80/10/10 takes 132, against 38 for even marks (toy 30.1) | Survives on the condition it always rested on: the 38 is not withdrawn, and it is no longer stated as though the scale fixed it |
+| 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
+| 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
 
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
@@ -42308,7 +42415,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.4.4, built 2026-12-26. Not peer reviewed.
+Working draft v1.5.0, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
