@@ -210,6 +210,26 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.0 narrows and anchors section 14's shape prediction, after an AI review round put
+three questions to it that it had not answered. What the shape rests on is now set out rather than
+assumed: the starting eccentricity has never been measured, and sweeping it from 0.1° to 2° moves
+the first-10° figure by 15.3 points against 4.9 for the half-radius, so the half-radius is the
+figure to quote and the 50.2 % is not; the assumed final radius of 90° moves the half-radius by
+about 2 points between 60° and 105°; and only the magnitude of the wave speed cancels, not its
+constancy, so for a speed going as $t^{p}$ the half-radius fraction is $0.840^{1/(p+1)}$, which is
+70.6 % for a decelerating front and 91.7 % for a strongly accelerating one, closing most of the gap
+to the throat. The priority claim is also narrowed. Blackmore and Troscianko (1989) had already
+asked what a tunnel theory predicts regardless of speed and answered it in words for Troscianko's
+noise account, which is a range rather than a shape; what is new here is the quantitative curve,
+and that paper has now been read rather than cited from a search. Reading it corrected this study
+twice: Drab coded felt movement speed for 67 of his cases, so the claim that he recorded no rate
+was wrong and is now stated properly, and the only published speed estimate for the tunnel,
+Cowan's, is internally inconsistent by about three orders of magnitude, which open check 55 records.
+Finally the section now proposes a test in a place where the wave is scanned rather than recalled:
+migraine aura, whose cortical progression has been measured, with three rival shapes and the
+decision rule fixed in advance. That test is a design, and open check 56 records that nobody has
+established whether the data to run it exists in reusable form.
+
 Version 1.7.0 is the figure audit. Every one of the 191 figures was read against its own
 caption, which is not a separate string but the first line of the toy's docstring, so that
 checking a figure against its caption is the same act as checking a toy against its docstring.

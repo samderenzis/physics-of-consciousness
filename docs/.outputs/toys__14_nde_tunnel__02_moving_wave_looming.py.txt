@@ -26,5 +26,70 @@ Both candidates accelerate, so acceleration separates nothing:
   so a report of watching a tunnel widen over much of the episode favours the
   cortical front, and one of a sudden opening at the end favours the throat
 
+What the shape rests on. Two of the three parameters are assumptions:
+
+  (a) the starting eccentricity E0, which nobody has measured
+      E0 (deg)      first 10 deg   half radius at
+      0.10                 54.3%            85.3%
+      0.25                 52.7%            84.8%
+      0.50                 50.2%            84.0%   <- used here
+      0.75                 48.0%            83.3%
+      1.00                 46.0%            82.7%
+      1.50                 42.3%            81.5%
+      2.00                 39.0%            80.4%
+      the first-10 deg figure moves 15.3 points across that range and the half-radius 4.9
+      so the half-radius is the figure to quote and the first-10 deg figure is not
+
+  (b) the final radius, taken as 90 deg here
+      E_edge (deg)  first 10 deg   half radius at
+      60                   55.4%            82.5%
+      75                   52.4%            83.4%
+      90                   50.2%            84.0%
+      105                  48.5%            84.5%
+      the half-radius barely moves; the first-10 deg figure moves with it too
+
+  (c) a CONSTANT cortical speed, which is the condition the whole result rests on.
+      Only the magnitude of the speed cancels. If the front moves as v(t) ~ t^p the
+      cortical distance goes as t^(p+1), so the half-radius fraction is
+      0.840 ^ (1/(p+1)), which needs no code to check:
+      v(t)                      p   half radius at
+      decelerating           -0.5            70.6%
+      constant                0.0            84.0%
+      accelerating            0.5            89.0%
+      strongly accelerating   1.0            91.7%
+      a strongly accelerating front reaches 91.7 %, which is most of the way to the
+      throat's figure, so the discrimination weakens as the front accelerates.
+      A power law in time is one family and does not exhaust the possibilities: a
+      front that starts fast and stalls would behave differently again.
+
+  Every fraction above is of the interval from the front first being seen to its
+  reaching the final radius. An episode cut short by loss of consciousness ends
+  before 100 %, and its fractions are not these.
+
+A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):
+  crossing 0.5 to 90.0 deg spans 74.1 mm of cortex on the V1 fit
+    at 4.6 mm/min (fast end ) that takes 16.1 min
+    at 3.5 mm/min (central  ) that takes 21.2 min
+    at 2.4 mm/min (slow end ) that takes 30.9 min
+  so the measured range gives 16 to 31 min to fill the field from 0.5 deg.
+  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it
+  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield
+  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time
+  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,
+  and the aura begins in extrastriate cortex (V3A) rather than in V1.
+  The spread alone is about 30 %, so the measurement shows a slow and roughly steady
+  wave, not a constant one. Linking wave speed to the retinotopic map in aura is
+  long-established work, so agreeing with it is no validation of this account.
+
+  The discriminating quantity is the shape, not the duration. Three rivals, to be fit
+  to each subject's front eccentricity against time, with the rule fixed beforehand:
+    M1  ln(E + 0.75) linear in t          this section's prediction
+    M2  E linear in t                     the percept at constant angular speed
+    M3  ln(E + 0.75) ~ t^(p+1), p free    a wave whose own speed varies
+  Compare by AIC or cross-validated error. M2 winning in most subjects tells against
+  this account; M3 is there so that a failure of M1 can be told apart from a varying
+  speed rather than confounded with it.
+
 [figure] the shape is speed-free: the first 10 deg take 50.2 % of the
-         episode and the last 10 deg 2.7 %, at every cortical speed
+         episode and the last 10 deg 2.7 %, at every CONSTANT cortical
+         speed; only the magnitude cancels, and the half-radius is the figure to quote

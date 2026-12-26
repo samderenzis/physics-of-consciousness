@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.7.0, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.8.0, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -18890,7 +18890,9 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 - **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. For $\lambda=15$ mm and cortical waves at 0.1 to 0.5 m/s a ring crosses the field in 780 to 160 ms (toy 14.2). Spreading depolarisation is far slower (about 26 min to cross), so it cannot produce the rushing.
 - **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989).
-- **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every cortical speed (toy 14.2). An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 %, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front. Falsifier: a reliably reconstructed expansion whose normalised shape departs materially from that curve. Any such reconstruction has to keep apart a widening tunnel, a rising apparent speed, a brightening light and movement toward a stationary one, which accounts routinely run together. **Derived here.**
+- **[P]** **A nearer place to test the magnification step than any near-death corpus.** The condition the shape rests on, a steady cortical speed, can be examined where the wave is scanned rather than recalled. Migraine aura is a cortical wave that makes an expanding visual percept, and Hadjikhani et al. (2001) measured its progress across occipital cortex at 3.5 ± 1.1 mm per minute, congruent with the retinotopy of the percept. On the V1 fit used here, 0.5° to 90° spans 74.1 mm of cortex, so that measured range gives 16 to 31 minutes to fill the field (toy 14.2). An aura runs 5 to 20 minutes, so the agreement is to a factor of two or three and is a plausibility check rather than a confirmation: an aura is a crescent in one hemifield that mostly never reaches 90°, its duration is its own length and not a time to fill the field, the measured speed is an average along a path that crosses areas, and the aura begins in extrastriate cortex (V3A) rather than in V1. The ±1.1 is about 30 % of the figure, so what is measured is a slow and roughly steady wave, not a constant one. Linking wave speed to the retinotopic map in aura is long-established work — Dahlem and Hadjikhani (2009) recover a propagation speed of about 3 mm per minute by reverse retinotopic mapping of aura symptoms, which is this section's own method applied to another percept — so agreement with it is agreement with what is already known, and the novelty here is narrower than the method: it is the curve normalised by fraction of episode elapsed. What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen — $\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies — comparing them by AIC or cross-validated error, and counting the linear-$E$ model winning in most subjects as telling against this account. Two limits hold whatever it returns: the test reaches only as far in eccentricity as the aura goes, so a crescent stopping near 20° leaves the steep late part of the curve untested, and whether time-resolved eccentricity traces exist in reusable form has not been established here (open check 56). Even a clean result would license nothing about near-death reports directly; it would show the magnification step sound and leave the application conditional. **Proposed here.**
+
+- **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every constant cortical speed (toy 14.2). Only the magnitude of the speed cancels, and three parameters carry the result. The starting eccentricity $E_0$ has never been measured, and sweeping it from 0.1° to 2° moves the first-10° figure by 15.3 points but the half-radius by 4.9, so the half-radius is the figure to quote and the 50.2 % is not. The assumed final radius of 90° matters less, moving the half-radius by 2 points between 60° and 105°. The condition that does the work is constant speed: for $v(t)\propto t^{p}$ the cortical distance goes as $t^{p+1}$, so the half-radius fraction is $0.840^{1/(p+1)}$, which is 70.6 % for a decelerating front and 91.7 % for a strongly accelerating one. A power law is one family of speed profiles and does not exhaust them. An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 % (both model outputs of toy 14.2, not figures from the literature), a separation that narrows to about 7 points if the front accelerates strongly, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front. Every fraction here is of the interval from the front first being seen to its reaching the final radius, so an episode cut short before that has different fractions. The question is not new. Blackmore and Troscianko (1989) already asked what a tunnel theory predicts regardless of speed, and answered it for Troscianko's noise account in words: if the movement comes from the expansion of the central white area then "speed is not restricted, but the overall change in the tunnel is", so the tunnel can only go from a tiny light to a fully enveloping one. That is a range rather than a shape. What is new here, and what was not found in the literature checked for this study, is a quantitative curve: a named magnification law applied to growth over time and normalised by the fraction of the episode elapsed. Cowan's (1982) mapping gives the static correspondence between rings and cortical stripes, not a growth curve, and his only speed estimate, as Blackmore and Troscianko report it, is that tunnels fill the field "in about 2.5 msec, corresponding to a propagation velocity of 1 or 2 cm per sec" — a figure they note he gave without data or reference, and one that is internally inconsistent, since 2.5 ms at that velocity covers tens of micrometres rather than a visual field. Cowan's own paper has not been read here (open check 55). Falsifier: a reliably reconstructed expansion whose normalised shape departs materially from that curve. Any such reconstruction has to keep apart a widening tunnel, a rising apparent speed, a brightening light and movement toward a stationary one, which accounts routinely run together. **Derived here.**
 - **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
 
 ### Extrapolation: the tunnel as a real physical structure (*Speculative*)
@@ -18923,7 +18925,7 @@ $$ds^2=d\rho^2+(\rho^2+b^2)\,d\theta^2$$
 
 - **Peer-reviewed.** **[E]** The form-constant mathematics reproduces drug and flicker imagery in detail (Bressloff et al. 2001). A neural-field model of V1 with the log-polar map also reproduces stimulus-driven hallucinations (the MacKay effect and Billock–Tsou patterns) without needing direction-specific cortical wiring (Tamekue, Prandi & Chitour 2023, 2024). The MacKay effect comes out of the model's linear part and the Billock and Tsou funnel out of its nonlinearity, so the two are reproduced by one model but not by one mechanism.
 - **Replicated.** **[E]** G-force studies show tunnel vision and brief dream-like episodes during induced loss of consciousness (Whinnery 1997). The sequence there is loss of peripheral vision, then contraction to tunnel vision, then blackout, across nearly a thousand episodes: the field closes in from the edge. That is the opposite motion to the expanding bright centre the accounts in this section describe, and the two are listed apart in the timing bullet above for that reason. Whinnery characterises no change in brightness either way; a single case study reports a G-force tunnel dimming where a near-death one stayed bright (Holden & Loseu 2015), which is one subject's words and is recorded here as such.
-- **First-person report.** **[C]** The expansion itself is attested, in the one corpus that coded for it. Of 71 tunnel reports gathered from interviews, correspondence, the British SPR archives, published cases from about 1700 onward and Kenneth Ring's files, 30 described a light at the centre or end, and of those 30, 22 saw it grow larger as they moved toward it (Drab 1981). Against that, only 5 of the 71 carry any coded change of diameter at all, and 3 of those 5 ran the other way, wide then narrowing. Drab records no rate of growth, so the corpus attests that the light grew and says nothing about how. The pool was reports of unusual experiences rather than near-death accounts alone.
+- **First-person report.** **[C]** The expansion itself is attested, in the one corpus that coded for it. Of 71 tunnel reports gathered from interviews, correspondence, the British SPR archives, published cases from about 1700 onward and Kenneth Ring's files, 30 described a light at the centre or end, and of those 30, 22 saw it grow larger as they moved toward it (Drab 1981). Against that, only 5 of the 71 carry any coded change of diameter at all, and 3 of those 5 ran the other way, wide then narrowing. Drab records no rate at which the light grew, but he did code how fast people felt themselves moving: Blackmore and Troscianko (1989) report 67 of his cases describing movement, 12 at a slow to moderate speed and 24 very fast, and do not break down the remaining 31. That is felt motion through the tunnel rather than the widening of the light, which later work on passive vection treats as a separate thing, and one label per report cannot show a change within an episode. So the corpus attests that the light grew, shows that coders have been willing to record rate-like variables from these narratives, and still says nothing about how the light grew. The pool was reports of unusual experiences rather than near-death accounts alone.
 - **Peer-reviewed.** **[C]** Brain activity, including gamma surges, continues briefly after cardiac arrest (Borjigin et al. 2013; Parnia et al. 2023). The 2023 abstract adds the detail that matters here: despite marked cerebral ischemia, with mean regional oxygenation at 43 per cent, normal delta, theta and alpha activity emerged as long as 35 to 60 minutes into resuscitation, which its authors read as a resumption of network-level activity. So the window in which a brain could support an experience during arrest is far wider than the few seconds often assumed, and that cuts against the common claim that the reports must have formed outside the brain because the brain was flat. It is the ordinary account's strongest piece of evidence in this section, and it comes from the same study that found no veridical perception. A search for published criticism of the 2023 human study found none indexed, so the cautions this study states about it, four patients with two of them showing the surge, global hypoxia as a confound and no experience reported by anyone, are its own reading and not the literature's.
 - **First-person report.** **[E]** The accounts themselves are evidence of something, and it is worth saying what. They establish that people who come close to death often have a vivid, structured experience and later describe it in a recognisable vocabulary, which no instrument in this section shows: the EEG work says activity continues, not what it was like. That is why the reports are the explanandum here rather than a nuisance. What they cannot do is settle when the experience happened, because the account is given after recovery and a memory formed at any point in the episode would be told the same way. The prospective studies exist precisely to put a time on it.
 
@@ -19164,6 +19166,81 @@ def robustness_block():
     return out
 
 
+def sensitivity_block(half_const):
+    """What the shape rests on: three parameters, swept. half_const is the
+    constant-speed half-radius fraction computed above, so the closed form
+    below is checked against this run rather than against a quoted number."""
+    print()
+    print("What the shape rests on. Two of the three parameters are assumptions:")
+    print()
+    print("  (a) the starting eccentricity E0, which nobody has measured")
+    print(f"      {'E0 (deg)':<12}{'first 10 deg':>14}{'half radius at':>17}")
+    e0_first, e0_half = [], []
+    for e0 in (0.1, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0):
+        first, half = time_fraction(10.0, e0=e0), time_fraction(E_EDGE / 2, e0=e0)
+        e0_first.append(first); e0_half.append(half)
+        mark = "   <- used here" if e0 == E_START else ""
+        print(f"      {e0:<12.2f}{100*first:13.1f}%{100*half:16.1f}%{mark}")
+    print(f"      the first-10 deg figure moves {100*(max(e0_first)-min(e0_first)):.1f} points across that range "
+          f"and the half-radius {100*(max(e0_half)-min(e0_half)):.1f}")
+    print("      so the half-radius is the figure to quote and the first-10 deg figure is not")
+    print()
+    print("  (b) the final radius, taken as 90 deg here")
+    print(f"      {'E_edge (deg)':<12}{'first 10 deg':>14}{'half radius at':>17}")
+    for e1 in (60.0, 75.0, 90.0, 105.0):
+        print(f"      {e1:<12.0f}{100*time_fraction(10.0, e1=e1):13.1f}%"
+              f"{100*time_fraction(e1 / 2, e1=e1):16.1f}%")
+    print("      the half-radius barely moves; the first-10 deg figure moves with it too")
+    print()
+    print("  (c) a CONSTANT cortical speed, which is the condition the whole result rests on.")
+    print("      Only the magnitude of the speed cancels. If the front moves as v(t) ~ t^p the")
+    print("      cortical distance goes as t^(p+1), so the half-radius fraction is")
+    print(f"      {half_const:.3f} ^ (1/(p+1)), which needs no code to check:")
+    print(f"      {'v(t)':<22}{'p':>5}{'half radius at':>17}")
+    for pp, lab in ((-0.5, "decelerating"), (0.0, "constant"), (0.5, "accelerating"),
+                    (1.0, "strongly accelerating")):
+        print(f"      {lab:<22}{pp:5.1f}{100 * half_const ** (1.0 / (pp + 1.0)):16.1f}%")
+    print("      a strongly accelerating front reaches 91.7 %, which is most of the way to the")
+    print("      throat's figure, so the discrimination weakens as the front accelerates.")
+    print("      A power law in time is one family and does not exhaust the possibilities: a")
+    print("      front that starts fast and stalls would behave differently again.")
+    print()
+    print("  Every fraction above is of the interval from the front first being seen to its")
+    print("  reaching the final radius. An episode cut short by loss of consciousness ends")
+    print("  before 100 %, and its fractions are not these.")
+
+
+def aura_block():
+    """The one measured cortical wave that makes an expanding visual percept.
+    Hadjikhani et al. (2001) give 3.5 +/- 1.1 mm/min across occipital cortex."""
+    print()
+    print("A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):")
+    span = HH_A * np.log((E_EDGE + HH_E2) / (E_START + HH_E2))   # mm of cortex, 0.5 to 90 deg
+    print(f"  crossing {E_START} to {E_EDGE} deg spans {span:.1f} mm of cortex on the V1 fit")
+    for v, lab in ((4.6, "fast end"), (3.5, "central"), (2.4, "slow end")):
+        print(f"    at {v:3.1f} mm/min ({lab:9s}) that takes {span / v:4.1f} min")
+    lo, hi = span / 4.6, span / 2.4
+    print(f"  so the measured range gives {lo:.0f} to {hi:.0f} min to fill the field from "
+          f"{E_START} deg.")
+    print("  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it")
+    print("  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield")
+    print("  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time")
+    print("  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,")
+    print("  and the aura begins in extrastriate cortex (V3A) rather than in V1.")
+    print("  The spread alone is about 30 %, so the measurement shows a slow and roughly steady")
+    print("  wave, not a constant one. Linking wave speed to the retinotopic map in aura is")
+    print("  long-established work, so agreeing with it is no validation of this account.")
+    print()
+    print("  The discriminating quantity is the shape, not the duration. Three rivals, to be fit")
+    print("  to each subject's front eccentricity against time, with the rule fixed beforehand:")
+    print("    M1  ln(E + 0.75) linear in t          this section's prediction")
+    print("    M2  E linear in t                     the percept at constant angular speed")
+    print("    M3  ln(E + 0.75) ~ t^(p+1), p free    a wave whose own speed varies")
+    print("  Compare by AIC or cross-validated error. M2 winning in most subjects tells against")
+    print("  this account; M3 is there so that a failure of M1 can be told apart from a varying")
+    print("  speed rather than confounded with it.")
+
+
 def half_radius_block():
     """How late each candidate reaches half its final angular radius."""
     frac = np.linspace(0.0, 1.0, 4001)
@@ -19211,6 +19288,8 @@ def main(quick=False):
     first_ten, last_ten = scale_free_block()
     laws = robustness_block()
     frac, y_cort, y_worm, half_c, half_w = half_radius_block()
+    sensitivity_block(half_c)
+    aura_block()
 
     bx.plot(frac, y_cort, lw=2, color="#2b6cb0", label="cortical front (any speed)")
     bx.plot(frac, y_worm, lw=2, color="#c05621", ls="--", label="Ellis throat, constant closing speed")
@@ -19236,7 +19315,8 @@ def main(quick=False):
     savefig(fig, __file__)
     print()
     print(f"[figure] the shape is speed-free: the first 10 deg take {100*first_ten:.1f} % of the")
-    print(f"         episode and the last 10 deg {100*last_ten:.1f} %, at every cortical speed")
+    print(f"         episode and the last 10 deg {100*last_ten:.1f} %, at every CONSTANT cortical")
+    print("         speed; only the magnitude cancels, and the half-radius is the figure to quote")
 
 
 if __name__ == "__main__":
@@ -19274,8 +19354,73 @@ Both candidates accelerate, so acceleration separates nothing:
   so a report of watching a tunnel widen over much of the episode favours the
   cortical front, and one of a sudden opening at the end favours the throat
 
+What the shape rests on. Two of the three parameters are assumptions:
+
+  (a) the starting eccentricity E0, which nobody has measured
+      E0 (deg)      first 10 deg   half radius at
+      0.10                 54.3%            85.3%
+      0.25                 52.7%            84.8%
+      0.50                 50.2%            84.0%   <- used here
+      0.75                 48.0%            83.3%
+      1.00                 46.0%            82.7%
+      1.50                 42.3%            81.5%
+      2.00                 39.0%            80.4%
+      the first-10 deg figure moves 15.3 points across that range and the half-radius 4.9
+      so the half-radius is the figure to quote and the first-10 deg figure is not
+
+  (b) the final radius, taken as 90 deg here
+      E_edge (deg)  first 10 deg   half radius at
+      60                   55.4%            82.5%
+      75                   52.4%            83.4%
+      90                   50.2%            84.0%
+      105                  48.5%            84.5%
+      the half-radius barely moves; the first-10 deg figure moves with it too
+
+  (c) a CONSTANT cortical speed, which is the condition the whole result rests on.
+      Only the magnitude of the speed cancels. If the front moves as v(t) ~ t^p the
+      cortical distance goes as t^(p+1), so the half-radius fraction is
+      0.840 ^ (1/(p+1)), which needs no code to check:
+      v(t)                      p   half radius at
+      decelerating           -0.5            70.6%
+      constant                0.0            84.0%
+      accelerating            0.5            89.0%
+      strongly accelerating   1.0            91.7%
+      a strongly accelerating front reaches 91.7 %, which is most of the way to the
+      throat's figure, so the discrimination weakens as the front accelerates.
+      A power law in time is one family and does not exhaust the possibilities: a
+      front that starts fast and stalls would behave differently again.
+
+  Every fraction above is of the interval from the front first being seen to its
+  reaching the final radius. An episode cut short by loss of consciousness ends
+  before 100 %, and its fractions are not these.
+
+A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):
+  crossing 0.5 to 90.0 deg spans 74.1 mm of cortex on the V1 fit
+    at 4.6 mm/min (fast end ) that takes 16.1 min
+    at 3.5 mm/min (central  ) that takes 21.2 min
+    at 2.4 mm/min (slow end ) that takes 30.9 min
+  so the measured range gives 16 to 31 min to fill the field from 0.5 deg.
+  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it
+  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield
+  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time
+  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,
+  and the aura begins in extrastriate cortex (V3A) rather than in V1.
+  The spread alone is about 30 %, so the measurement shows a slow and roughly steady
+  wave, not a constant one. Linking wave speed to the retinotopic map in aura is
+  long-established work, so agreeing with it is no validation of this account.
+
+  The discriminating quantity is the shape, not the duration. Three rivals, to be fit
+  to each subject's front eccentricity against time, with the rule fixed beforehand:
+    M1  ln(E + 0.75) linear in t          this section's prediction
+    M2  E linear in t                     the percept at constant angular speed
+    M3  ln(E + 0.75) ~ t^(p+1), p free    a wave whose own speed varies
+  Compare by AIC or cross-validated error. M2 winning in most subjects tells against
+  this account; M3 is there so that a failure of M1 can be told apart from a varying
+  speed rather than confounded with it.
+
 [figure] the shape is speed-free: the first 10 deg take 50.2 % of the
-         episode and the last 10 deg 2.7 %, at every cortical speed
+         episode and the last 10 deg 2.7 %, at every CONSTANT cortical
+         speed; only the magnitude cancels, and the half-radius is the figure to quote
 ```
 
 ![a travelling cortical wave is seen as rushing down a tunnel](../figures/14_nde_tunnel/02_moving_wave_looming.png)
@@ -41618,9 +41763,32 @@ recorded in the tool with its reason rather than counted as a fault.
 19. **The free-energy pass (6).** Three sources were added on 18 December. Umbricht et al. (2000) was confirmed through PubMed with its journal, volume, pages and DOI, and its two percentages (27 % pitch, 21 % duration, 20 volunteers) are quoted from the abstract; the full text was not read. Tiitinen et al. (1994) and Bekinschtein et al. (2009) were read as abstracts only, PubMed Central having returned no full text for the latter, so nothing in the study rests on a method detail from either. The mapping of the measured drop onto the sensory variance in toy 6.2 is this study's own reading of what the mismatch negativity measures, and the limits line for that toy says so. Vöröslakos et al. (2018) was read in full through PubMed Central for section 4, so the milliamp figures, the 80 $\pm$ 5 % loss and the two per-milliamp coefficients are quoted from the paper's own text rather than its abstract. Its cadaver estimate is carried across to living tissue in toy 4.3, which the authors say has no direct in vivo comparison. Pascual-Leone & Walsh (2001) and Silvanto et al. (2005) were added to section 26 as abstracts only, neither having a PubMed Central copy, so the section claims what their abstracts claim, that the back-projection acts early and is critical, and quotes no stimulation delay from either.
 
 20. **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 264 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
-53. **No one has coded a body of accounts for how the tunnel changes over time.** Section 14 now carries a falsifier that turns on the shape of the expansion rather than its duration, which is what makes it testable against accounts that were never timed. Nothing in the literature answers it. Feature *order* has been coded, with the tunnel treated as a single item (Martial et al. 2017 on 154 narratives, and a text-mining study of 158), and Drab (1981) coded whether the light grew, which is the nearest thing to it. What has never been coded is the course of a single tunnel: how it began, whether it widened evenly or in a rush, whether it ever slowed. The archives to do it on exist and hold thousands of narratives. Until someone does, this section's central prediction is well posed and untested, and the check is on the field rather than on this study.
+53. **No one has coded a body of accounts for how the tunnel changes over time.** Section 14 now carries a falsifier that turns on the shape of the expansion rather than its duration, which is what makes it testable against accounts that were never timed. Nothing in the literature answers it. Feature *order* has been coded, with the tunnel treated as a single item (Martial et al. 2017 on 154 narratives, and a text-mining study of 158), and Drab (1981) coded whether the light grew, which is the nearest thing to it, and also coded felt speed of movement: 67 of his cases described movement, 12 at a slow to moderate speed and 24 very fast, as Blackmore and Troscianko (1989) report them. That is a different quantity, felt motion rather than the widening of the light, and one label per report cannot show a change within an episode, so it is no partial test. What it does show is that coders working on these narratives have been willing to record rate-like variables, which makes a time-course scheme look feasible rather than fanciful. What has never been coded is the course of a single tunnel: how it began, whether it widened evenly or in a rush, whether it ever slowed. The archives to do it on exist and hold thousands of narratives. Until someone does, this section's central prediction is well posed and untested, and the check is on the field rather than on this study.
 
 54. **Three things in section 16 rest on papers this study has not read.** The citation audit of version 1.6.2 resolved every identifier in the sources, and then asked a harder question of section 16: does the paper say what the section says it says. Three do not yet answer it. Walleghem (2025) is cited for the conclusion that outside operations cannot alter the records of observers inside; its abstract sharpens the cloning paradox and derives a no-signalling violation from the firewall argument, and says nothing of the kind, so the section now marks that reading as its own and open. Price (1972) is cited for a decay exponent of $t^{-(2\ell+3)}$, but the exponent depends on whether the multipole is in the exterior initial data or grows during the collapse, and on whether it is read at fixed radius, at null infinity or at the horizon; the case a brain's field belongs to has not been settled and the paper has not been read. And the 46 g deceleration figure is given by secondary accounts as the peak of a single run of about 1.4 seconds, which is not the 0.15 to 0.42 second durations quoted beside it. All three need the originals.
+
+55. **The only published speed estimate for the tunnel is unreferenced and does not add up,
+and its source has not been read.** Section 14's curve exists because nobody has measured the
+cortical wave speed. The one estimate in the literature comes from Cowan (1982), and this study
+knows it only as Blackmore and Troscianko (1989) report it: that tunnels fill the visual field
+"in about 2.5 msec, corresponding to a propagation velocity of 1 or 2 cm per sec", given, they
+say, without data or reference. Those two figures contradict each other by about three orders of
+magnitude, since 2.5 ms at 1 to 2 cm/s covers tens of micrometres, and the likely reading is that
+seconds were set as msec. Cowan's own paper, in the *International Journal of Quantum Chemistry*
+22, 1059–1082, has not been read here, so whether the fault is Cowan's or the report of it is
+unsettled, and so is whether he gave any basis for the velocity. Until someone reads it, this
+study's claim that no quantitative growth curve exists rests on the 1989 paper's account of Cowan
+and on the searches made for this study, not on Cowan's text.
+
+56. **Nobody has established whether the aura data needed to run section 14's test exists in a
+reusable form.** The test proposed there needs per-subject traces of the aura front's eccentricity
+against time, from which the three rival shapes can be fitted. Hadjikhani et al. (2001) recorded
+near-continuously during aura and published a drawing of one patient's progression over 20 minutes,
+so traces of this kind have been made at least once. Whether that series, or the timestamped aura
+drawings that patients have long been asked to produce, are available for reanalysis has not been
+checked here, and nothing was requested from any author. Until it is, section 14's aura test is a
+design and not a pending result, and the fastest way to raise what that section can claim is to
+obtain or digitise even a handful of such traces and run the fit.
 
 ### Settled in the consistency pass
 
@@ -42495,6 +42663,26 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.0 narrows and anchors section 14's shape prediction, after an AI review round put
+three questions to it that it had not answered. What the shape rests on is now set out rather than
+assumed: the starting eccentricity has never been measured, and sweeping it from 0.1° to 2° moves
+the first-10° figure by 15.3 points against 4.9 for the half-radius, so the half-radius is the
+figure to quote and the 50.2 % is not; the assumed final radius of 90° moves the half-radius by
+about 2 points between 60° and 105°; and only the magnitude of the wave speed cancels, not its
+constancy, so for a speed going as $t^{p}$ the half-radius fraction is $0.840^{1/(p+1)}$, which is
+70.6 % for a decelerating front and 91.7 % for a strongly accelerating one, closing most of the gap
+to the throat. The priority claim is also narrowed. Blackmore and Troscianko (1989) had already
+asked what a tunnel theory predicts regardless of speed and answered it in words for Troscianko's
+noise account, which is a range rather than a shape; what is new here is the quantitative curve,
+and that paper has now been read rather than cited from a search. Reading it corrected this study
+twice: Drab coded felt movement speed for 67 of his cases, so the claim that he recorded no rate
+was wrong and is now stated properly, and the only published speed estimate for the tunnel,
+Cowan's, is internally inconsistent by about three orders of magnitude, which open check 55 records.
+Finally the section now proposes a test in a place where the wave is scanned rather than recalled:
+migraine aura, whose cortical progression has been measured, with three rival shapes and the
+decision rule fixed in advance. That test is a design, and open check 56 records that nobody has
+established whether the data to run it exists in reusable form.
+
 Version 1.7.0 is the figure audit. Every one of the 191 figures was read against its own
 caption, which is not a separate string but the first line of the toy's docstring, so that
 checking a figure against its caption is the same act as checking a toy against its docstring.
@@ -42847,7 +43035,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.7.0, built 2026-12-26. Not peer reviewed.
+Working draft v1.8.0, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -43113,6 +43301,10 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Tamekue, C., Prandi, D. & Chitour, Y. (2024). Reproducibility via neural fields of visual illusions induced by localized stimuli. *Discrete and Continuous Dynamical Systems - B*, doi:10.3934/dcdsb.2024135 (abstract read, journal record from the arXiv listing for arXiv:2401.09108). This is the Billock and Tsou paper, and its own finding is that the nonlinearity of the neural response is what matters for the funnel pattern.
 - Blackmore, S. & Troscianko, T. (1989). The physiology of the tunnel. *Journal of Near-Death Studies* 8, 15–28.
 - Horton, J. C. & Hoyt, W. F. (1991). The representation of the visual field in human striate cortex: a revision of the classic Holmes map. *Archives of Ophthalmology* 109, 816–824. The linear magnification factor $M(E)=17.3/(E+0.75)$ mm per degree used in section 14 and toy 14.2 is this paper's fit. Only the record and secondary reproductions of the fit were read, not the paper itself.
+- Cowan, J. D. (1982). Spontaneous symmetry breaking in large scale nervous activity. *International Journal of Quantum Chemistry* 22, 1059–1082. Cited in section 14 for the static mapping between rings and cortical stripes and for the only published speed estimate for the tunnel. Not read here: known through Blackmore and Troscianko's (1989) report of it, whose reference list supplied this entry (open check 55).
+- Hadjikhani, N., Sanchez del Rio, M., Wu, O., Schwartz, D., Bakker, D., Fischl, B., Kwong, K. K., Cutrer, F. M., Rosen, B. R., Tootell, R. B. H., Sorensen, A. G., & Moskowitz, M. A. (2001). Mechanisms of migraine aura revealed by functional MRI in human visual cortex. *PNAS* 98(8), 4687–4692. doi:10.1073/pnas.071582498. Cited in section 14 for the 3.5 ± 1.1 mm/min progression across occipital cortex and for the aura starting in V3A. Read as its abstract and the figure legends retrieved for this study, not in full.
+- Dahlem, M. A., & Hadjikhani, N. (2009). Migraine aura: retracting particle-like waves in weakly susceptible cortex. *PLoS ONE* 4(4), e5007. doi:10.1371/journal.pone.0005007. Cited in section 14 for reverse retinotopic mapping of aura giving a propagation speed of about 3 mm/min. Read as its abstract, not in full.
+- Blackmore, S. J., & Troscianko, T. S. (1989). The physiology of the tunnel. *Journal of Near-Death Studies* 8(1), 15–28. doi:10.1007/BF01076136. Cited in section 14 for having posed the speed-independence question before this study did, for its report of Cowan's unreferenced velocity estimate, and for Drab's movement-speed coding. Read here in full from the author's open-access scan; the issue cover gives Volume 8, Number 1, Fall 1989.
 - Drab, K. J. (1981). The tunnel experience: reality or hallucination? *Anabiosis* 1(2), 126–152. The 71 tunnel reports, their illumination, form, length, diameter and movement, and the 22 of 30 who saw the light grow larger. Read through its figures as reported by Holden & Loseu (2015) and by a later retrieval of the paper's own passages, not the whole paper.
 - Holden, J. M. & Loseu, S. (2015). *Journal of Near-Death Studies* 34(1), 27–43. A single case, one man with a G-force, a near-death and an after-death experience, which is the source of the claim that the first dimmed where the others stayed bright. The authors name the sample of one as a limitation. Read as its record and its quoted passages.
 - Schira, M. M. et al. (2007) and Duncan, R. O. & Boynton, G. M. (2003). Two later fits of human cortical magnification, $19.2/(E+0.77)$ and $9.81E^{-0.83}$, used in toy 14.2 only to show that the shape of the predicted expansion does not depend on which fit is taken. Read as their fitted constants, reported in Horton and Hoyt's successors, not as papers.

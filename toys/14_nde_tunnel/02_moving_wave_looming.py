@@ -118,6 +118,81 @@ def robustness_block():
     return out
 
 
+def sensitivity_block(half_const):
+    """What the shape rests on: three parameters, swept. half_const is the
+    constant-speed half-radius fraction computed above, so the closed form
+    below is checked against this run rather than against a quoted number."""
+    print()
+    print("What the shape rests on. Two of the three parameters are assumptions:")
+    print()
+    print("  (a) the starting eccentricity E0, which nobody has measured")
+    print(f"      {'E0 (deg)':<12}{'first 10 deg':>14}{'half radius at':>17}")
+    e0_first, e0_half = [], []
+    for e0 in (0.1, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0):
+        first, half = time_fraction(10.0, e0=e0), time_fraction(E_EDGE / 2, e0=e0)
+        e0_first.append(first); e0_half.append(half)
+        mark = "   <- used here" if e0 == E_START else ""
+        print(f"      {e0:<12.2f}{100*first:13.1f}%{100*half:16.1f}%{mark}")
+    print(f"      the first-10 deg figure moves {100*(max(e0_first)-min(e0_first)):.1f} points across that range "
+          f"and the half-radius {100*(max(e0_half)-min(e0_half)):.1f}")
+    print("      so the half-radius is the figure to quote and the first-10 deg figure is not")
+    print()
+    print("  (b) the final radius, taken as 90 deg here")
+    print(f"      {'E_edge (deg)':<12}{'first 10 deg':>14}{'half radius at':>17}")
+    for e1 in (60.0, 75.0, 90.0, 105.0):
+        print(f"      {e1:<12.0f}{100*time_fraction(10.0, e1=e1):13.1f}%"
+              f"{100*time_fraction(e1 / 2, e1=e1):16.1f}%")
+    print("      the half-radius barely moves; the first-10 deg figure moves with it too")
+    print()
+    print("  (c) a CONSTANT cortical speed, which is the condition the whole result rests on.")
+    print("      Only the magnitude of the speed cancels. If the front moves as v(t) ~ t^p the")
+    print("      cortical distance goes as t^(p+1), so the half-radius fraction is")
+    print(f"      {half_const:.3f} ^ (1/(p+1)), which needs no code to check:")
+    print(f"      {'v(t)':<22}{'p':>5}{'half radius at':>17}")
+    for pp, lab in ((-0.5, "decelerating"), (0.0, "constant"), (0.5, "accelerating"),
+                    (1.0, "strongly accelerating")):
+        print(f"      {lab:<22}{pp:5.1f}{100 * half_const ** (1.0 / (pp + 1.0)):16.1f}%")
+    print("      a strongly accelerating front reaches 91.7 %, which is most of the way to the")
+    print("      throat's figure, so the discrimination weakens as the front accelerates.")
+    print("      A power law in time is one family and does not exhaust the possibilities: a")
+    print("      front that starts fast and stalls would behave differently again.")
+    print()
+    print("  Every fraction above is of the interval from the front first being seen to its")
+    print("  reaching the final radius. An episode cut short by loss of consciousness ends")
+    print("  before 100 %, and its fractions are not these.")
+
+
+def aura_block():
+    """The one measured cortical wave that makes an expanding visual percept.
+    Hadjikhani et al. (2001) give 3.5 +/- 1.1 mm/min across occipital cortex."""
+    print()
+    print("A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):")
+    span = HH_A * np.log((E_EDGE + HH_E2) / (E_START + HH_E2))   # mm of cortex, 0.5 to 90 deg
+    print(f"  crossing {E_START} to {E_EDGE} deg spans {span:.1f} mm of cortex on the V1 fit")
+    for v, lab in ((4.6, "fast end"), (3.5, "central"), (2.4, "slow end")):
+        print(f"    at {v:3.1f} mm/min ({lab:9s}) that takes {span / v:4.1f} min")
+    lo, hi = span / 4.6, span / 2.4
+    print(f"  so the measured range gives {lo:.0f} to {hi:.0f} min to fill the field from "
+          f"{E_START} deg.")
+    print("  An aura runs 5 to 20 min, so this agrees only to a factor of two or three, and it")
+    print("  is a plausibility check, not a confirmation: an aura is a crescent in one hemifield")
+    print("  that mostly never reaches 90 deg, its 5 to 20 min is its own length and not a time")
+    print("  to fill the field, the 3.5 +/- 1.1 is an average along a path that crosses areas,")
+    print("  and the aura begins in extrastriate cortex (V3A) rather than in V1.")
+    print("  The spread alone is about 30 %, so the measurement shows a slow and roughly steady")
+    print("  wave, not a constant one. Linking wave speed to the retinotopic map in aura is")
+    print("  long-established work, so agreeing with it is no validation of this account.")
+    print()
+    print("  The discriminating quantity is the shape, not the duration. Three rivals, to be fit")
+    print("  to each subject's front eccentricity against time, with the rule fixed beforehand:")
+    print("    M1  ln(E + 0.75) linear in t          this section's prediction")
+    print("    M2  E linear in t                     the percept at constant angular speed")
+    print("    M3  ln(E + 0.75) ~ t^(p+1), p free    a wave whose own speed varies")
+    print("  Compare by AIC or cross-validated error. M2 winning in most subjects tells against")
+    print("  this account; M3 is there so that a failure of M1 can be told apart from a varying")
+    print("  speed rather than confounded with it.")
+
+
 def half_radius_block():
     """How late each candidate reaches half its final angular radius."""
     frac = np.linspace(0.0, 1.0, 4001)
@@ -165,6 +240,8 @@ def main(quick=False):
     first_ten, last_ten = scale_free_block()
     laws = robustness_block()
     frac, y_cort, y_worm, half_c, half_w = half_radius_block()
+    sensitivity_block(half_c)
+    aura_block()
 
     bx.plot(frac, y_cort, lw=2, color="#2b6cb0", label="cortical front (any speed)")
     bx.plot(frac, y_worm, lw=2, color="#c05621", ls="--", label="Ellis throat, constant closing speed")
@@ -190,7 +267,8 @@ def main(quick=False):
     savefig(fig, __file__)
     print()
     print(f"[figure] the shape is speed-free: the first 10 deg take {100*first_ten:.1f} % of the")
-    print(f"         episode and the last 10 deg {100*last_ten:.1f} %, at every cortical speed")
+    print(f"         episode and the last 10 deg {100*last_ten:.1f} %, at every CONSTANT cortical")
+    print("         speed; only the magnitude cancels, and the half-radius is the figure to quote")
 
 
 if __name__ == "__main__":

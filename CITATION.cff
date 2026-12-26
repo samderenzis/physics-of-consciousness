@@ -16,7 +16,7 @@ type: software
 authors:
   - family-names: DeRenzis
     given-names: Sam
-version: 1.7.0
+version: 1.8.0
 doi: "10.5281/zenodo.25642965"
 date-released: "2026-12-25"
 license:
