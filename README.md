@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.8.3, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
+**Working draft v1.8.4, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -19,15 +19,18 @@ offers is narrower: every figure in it is printed by a program you can run, ever
 says how well it is supported, and every figure the study has had to withdraw is still
 on the page next to what it used to say.
 
-![Six renderings of the near-death tunnel, one per candidate explanation, with a chart of how the bright region changes as the observer moves inward](figures/17_tunnel_physics_comparison/05_side_by_side_and_looming.png)
+![Six renderings of candidate tunnel structures, five of them scored, with a chart of how the bright region changes as the observer moves inward](figures/17_tunnel_physics_comparison/05_side_by_side_and_looming.png)
 
-*Six candidate explanations of the near-death tunnel, each rendered from its own optics,
-and the trait that divides them: does the bright region grow as the observer moves in,
-as the reports describe, or shrink? Three shrink, which rules them out on that trait
-alone. The cortical front and the wormhole both grow, and have to be separated on other
-traits. The reports are established as reports and the optics of each structure is
-established physics; the scoring and the comparison are this study's own work and open
-to rescoring ([section 17](study/tunnel-physics-comparison.md)).*
+*Six renderings of candidate tunnel structures, each from its own optics, and the trait
+that divides them: does the bright region grow as the observer moves in, or shrink? Five
+are scored; the photon ring is a second view of the black hole rather than a candidate of
+its own. Three shrink, which rules them out if the light does grow. The cortical front and
+the wormhole both grow, and have to be separated on other traits. That conditional carries
+the weight here. One corpus has ever coded the trait: Drab (1981), where 22 of the 30
+tunnel cases that mentioned a light said it grew larger, in a sample that was not
+NDE-specific and that this study has read second-hand. The optics of each structure is
+established physics; the scoring, the comparison and the reading of the reports are this
+study's own work and open to rescoring ([section 17](study/tunnel-physics-comparison.md)).*
 
 ## One argument, from the equation to the falsifier
 

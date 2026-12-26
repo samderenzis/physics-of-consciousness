@@ -211,6 +211,34 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.4 weakens the study's most striking figure, which is the one on its front page.
+
+That figure sets six renderings of candidate tunnel structures beside a chart of whether each
+one's bright region grows or shrinks as the observer moves in, and rules three of them out
+because the reports say the light grows. Asked how well that is supported, the answer is one
+source. Drab (1981) coded it: of his 30 tunnel cases that mentioned a light, 22 said it grew
+larger. The sample was drawn from interviews, correspondence, archives and published cases from
+about 1700 onward and was not NDE-specific, and this study has those figures second-hand. The
+caption said "as the reports describe", which stands for a body of evidence that does not exist.
+It now says what it rests on, and the three exclusions are stated as conditional on it.
+
+The caption was also wrong about its own contents. It called the six panels six candidate
+explanations, one each. Five are scored; the sixth, the photon ring, is a second view of the
+black hole already shown hovering. That stood on the front page through every version that
+carried the figure.
+
+Three papers from Lerner and colleagues and one from Martial and colleagues enter the sources.
+Lerner's group has coded 108 visual spaces from 47 people, 28 of them tunnels, and reports felt
+self-motion in all but one, almost always passive, along with a link between a space's geometry
+and its remembered colour. That is the first systematic coding of tunnel traits since Drab, and
+nothing in the record of either paper says whether it codes change in the light's size. Open
+check 61 turns on that question. Martial and colleagues' review is cited for a point the table
+needed stated rather than left implied: REM intrusion, temporal-lobe and NMDA accounts make no
+claim about tunnel geometry, so they are absent from the comparison because they do not address
+what it tests, not because they lost on it. Colour and passive self-motion are recorded as traits
+the matrix does not score, and open check 62 says why they were not added: scoring them needs a
+judgement per structure that nobody here has made.
+
 Version 1.8.3 closes a hole that every gate had passed over. Section 1 reported the XENONnT
 bound on the Diósi-Penrose smearing length as $R_0>4.9\times10^{-10}$ m at 90 % confidence and
 credited it to XENONnT, and the sources list held no entry for XENONnT at all. The number is
@@ -607,6 +635,8 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
 | Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
 | 1, the XENONnT bound | $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), with no entry for XENONnT anywhere in the sources list | The same figure, now read from the paper's own full text and cited: XENON Collaboration 2026, *Physical Review Letters* 136(12), 120201. The 95 % limit, $R_0>4.5\times10^{-10}$ m, is given beside it | Survives, and was correct all along. What was missing was any way for a reader to check it, which is the part a study of this kind cannot be missing |
+| README figure and 17, the looming test | The bright region grows as the observer moves in, as the reports describe, so three candidates are ruled out | The same comparison, now stated as conditional on the growth trait, with the weight behind that trait given where the claim is made: Drab (1981) alone coded it, 22 of 30, in a sample that was not NDE-specific and that this study has read second-hand | Survives as a conditional. "As the reports describe" did not: it stood for one source and read as a settled body of evidence |
+| README figure caption | Six candidate explanations, one per rendering | Six renderings of five scored candidates; the photon ring is a second view of the black hole rather than a candidate of its own | Survives. The count was wrong on the study's own front page, and in the one figure most readers will see |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from

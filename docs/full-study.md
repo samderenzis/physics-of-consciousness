@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.8.3, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.8.4, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -19838,7 +19838,7 @@ CPR at 12 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) a
 
 People who report an NDE tunnel describe a fairly fixed set of traits. Physics has several structures that produce something tunnel-like for an observer: a wormhole throat, the view from just above a black hole, the forward crowding of light at high speed, lensing rings, and, on the neural side, the log-polar map from retina to visual cortex and the narrowing of vision when blood flow fails. This section scores nine traits against nine structures, renders what each structure would look like, and asks which fit best and which traits nothing fits.
 
-The short answer: several structures give **a dark field with a bright disc**, but only two make the light **grow** as you go in, as the reports describe: a traversable wormhole approached from outside, and a wave of excitation spreading across the visual cortex. Every gravitational or high-speed tunnel narrows as it strengthens. **Sounds** and the **life review** are matched fully by nothing in the list; they need memory and auditory mechanisms, not geometry. **A point of no return**, **time distortion** and **a place beyond** are given fully only by spacetime structures, which no purely visual-cortex account supplies.
+The short answer: several structures give **a dark field with a bright disc**, but only two make the light **grow** as you go in, which is what the one corpus that coded the trait reports (Drab 1981, 22 of 30 light-reporters; see the weight this carries below): a traversable wormhole approached from outside, and a wave of excitation spreading across the visual cortex. Every gravitational or high-speed tunnel narrows as it strengthens. **Sounds** and the **life review** are matched fully by nothing in the list; they need memory and auditory mechanisms, not geometry. **A point of no return**, **time distortion** and **a place beyond** are given fully only by spacetime structures, which no purely visual-cortex account supplies.
 
 ### The checklist and the structures
 
@@ -19876,11 +19876,13 @@ Sources for the cells: S2, S3 and S5 from section 16 and Hamilton & Polhemus (20
 ### Extrapolated properties: what the table shows
 
 - **[P]** **Best single matches.** Hovering above a horizon scores highest (10), then the inner horizon and the cortical map (9 each), then the wormhole and high speed (8). The ranking is fairly robust: 17 of the 104 possible one-point changes unseat or tie the top structure (toy 17.1).
-- **[P]** **The looming test splits them.** The reports say the light grows as you go in. Rendered side by side (toy 17.5), the bright region grows only for the wormhole (9.5° to 90°) and the cortical front (4.5° to 90°). It **shrinks** for hovering (90° to 4.7°), high speed (half-brightness cone 180° to 2.5°) and tunnel vision. The high-scoring gravitational and kinematic tunnels therefore describe a sequence that runs the wrong way: they match the look of a tunnel but not the experience of travelling down it.
+- **[P]** **The looming test splits them, conditionally.** Drab (1981) is the only corpus that has coded whether the light grows, and 22 of his 30 light-reporting tunnel cases said it did. That is one source, from a sample that was not NDE-specific, read here second-hand. Everything in this bullet is conditional on it. Rendered side by side (toy 17.5), the bright region grows only for the wormhole (9.5° to 90°) and the cortical front (4.5° to 90°). It **shrinks** for hovering (90° to 4.7°), high speed (half-brightness cone 180° to 2.5°) and tunnel vision. The high-scoring gravitational and kinematic tunnels therefore describe a sequence that runs the wrong way: they match the look of a tunnel but not the experience of travelling down it.
 - **[P]** **Time runs the wrong way too.** Reports of "a lifetime in seconds" need more experienced time than clock time. Gravitational and speed dilation do the opposite: the traveller's clock runs slow, so the outside world seems to rush. In a static gravitational field you are pulled toward where clocks run slow, so **being pulled and having time stretch cannot both come from one static geometry**. **Derived here.**
 - **[P]** **Traits nothing matches fully:** sounds (R5) and the life review (R7). The nearest life-review analogue, the inner horizon, shows the outside universe's future, not the observer's past. Both traits point to auditory and memory systems, not to geometry.
 - **[P]** **Traits only spacetime gives:** time distortion (R6), a point of no return (R8) and a place beyond (R9). The cortical map gives none of them. **Traits only the cortex gives:** none at full strength that spacetime lacks; the cortex wins on combining R1 to R4 with the right looming direction.
 - **[P]** **Best pair:** the cortical map plus the inner horizon covers 15 of 18 points; the cortical map plus a throat (the combination section 15 already uses) covers 12, missing the point of no return.
+- **[E]** **What the newest coding adds, and what it does not.** Lerner and colleagues have coded 108 visual spaces from 47 people, 28 of them tunnels (2026, doi:10.64898/2026.11.26.769601 [preprint]). Felt self-motion appears in all but one tunnel and is almost always passive, being carried or pulled rather than swimming forward. A companion paper ties a space's geometry to its remembered colour, tunnels coming out colourless against the colour of wide arches (*Frontiers in Psychology* 2026). Neither trait is scored in the matrix above, and both would separate structures that the present traits do not. Nothing in the record of either paper says whether they coded change in the light's size, which is the trait this section's test turns on, so the newest and best-coded corpus does not yet replace Drab's 1981 figures.
+- **[E]** **What is not in this comparison, and why.** The leading neuroscientific accounts of near-death experience make no claim about the geometry of the tunnel. REM-sleep intrusion, temporal-lobe and limbic activation, and NMDA or ketamine models all bear on who has these experiences and on their content, not on whether a bright region grows or shrinks as the experiencer moves toward it (Martial et al. 2025 for the current synthesis). They are absent from the table because the table scores one thing they do not address, not because they have been weighed and found wanting.
 - **[P]** **Ring spacing distinguishes them.** Spacetime structures stack thin rings at an edge, each 0.043 times the last (photon sphere or throat), so only one or two would ever be visible. The cortical map gives rings evenly spaced in $\ln r$ across the whole field (ratio 2.85 for toy 17.4's wavenumber). Reports of several evenly spaced rings favour the cortex.
 
 ### Implications for the tunnel framework (section 15)
@@ -41906,6 +41908,12 @@ obtain or digitise even a handful of such traces and run the fit.
 
 60. **Section 1 may credit Gassab et al. with tests the paper does not propose.** The Evidence-for bullet says their 2025 quantum-information review proposes time-resolved spectroscopy of microtubule superradiance and interference experiments to detect excitons. A reviewer reading the same paper reports instead that it centres on the Posner model and gives preliminary calculations on entanglement preservation in Posner clusters, and asked that the attribution be checked before it is restated. The citation itself is sound, with both the arXiv identifier and the published *Entropy* DOI resolved, so what is in doubt is not whether the paper exists but whether it says what this study has it saying. Nobody here has read it. It is open access, so the check costs one reading.
 
+61. **The trait the comparison turns on rests on one 1981 source, read second-hand.** Section 17 and the README figure both divide the candidates by whether the bright region grows as the experiencer moves in. Drab (1981) is the only corpus known here to have coded it: 22 of the 30 tunnel cases that mentioned a light said it grew larger. That sample was gathered from interviews, correspondence, archives and published cases and was not NDE-specific, and this study has the figures through Holden and Loseu (2015) and a retrieval of Drab's own passages rather than from the paper itself. Two things would settle how much weight the trait can carry: reading Drab in the original, and finding whether Lerner and colleagues' corpus, which has coded 28 tunnels on other traits, codes change in the light's size. If it does not, nobody has coded this trait in forty-five years and the figure on the front page of this study rests on one source.
+
+62. **Colour and passive self-motion are not scored.** Lerner and colleagues report that tunnels are remembered as colourless where wide arches are remembered in colour, and that felt self-motion appears in all but one of 28 tunnels and is almost always passive. Both are traits the comparison in section 17 could score across its nine structures, and neither is in the matrix. Scoring them means a judgement for each structure about what it predicts for colour and for the experienced mode of motion, which nobody here has made; adding them without that judgement would put numbers in the table that no one stands behind.
+
+63. **The cortical-noise prediction has not been tested against cortical blindness.** Any account that puts the tunnel in the retinotopic map of visual cortex predicts that someone with a destroyed visual cortex should not have one. A reviewer attributes the observation that this is untested to Blackmore and Troscianko (1989), which this study has read in full, but the point was not recorded at the time of that reading and has not been checked back against the paper. The prediction stands either way and is the sharpest test the cortical family has, because it does not need anyone to code a trait.
+
 ### Settled in the consistency pass
 
 Three sections disagreed with another section about the same quantity. Each was
@@ -42780,6 +42788,34 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.8.4 weakens the study's most striking figure, which is the one on its front page.
+
+That figure sets six renderings of candidate tunnel structures beside a chart of whether each
+one's bright region grows or shrinks as the observer moves in, and rules three of them out
+because the reports say the light grows. Asked how well that is supported, the answer is one
+source. Drab (1981) coded it: of his 30 tunnel cases that mentioned a light, 22 said it grew
+larger. The sample was drawn from interviews, correspondence, archives and published cases from
+about 1700 onward and was not NDE-specific, and this study has those figures second-hand. The
+caption said "as the reports describe", which stands for a body of evidence that does not exist.
+It now says what it rests on, and the three exclusions are stated as conditional on it.
+
+The caption was also wrong about its own contents. It called the six panels six candidate
+explanations, one each. Five are scored; the sixth, the photon ring, is a second view of the
+black hole already shown hovering. That stood on the front page through every version that
+carried the figure.
+
+Three papers from Lerner and colleagues and one from Martial and colleagues enter the sources.
+Lerner's group has coded 108 visual spaces from 47 people, 28 of them tunnels, and reports felt
+self-motion in all but one, almost always passive, along with a link between a space's geometry
+and its remembered colour. That is the first systematic coding of tunnel traits since Drab, and
+nothing in the record of either paper says whether it codes change in the light's size. Open
+check 61 turns on that question. Martial and colleagues' review is cited for a point the table
+needed stated rather than left implied: REM intrusion, temporal-lobe and NMDA accounts make no
+claim about tunnel geometry, so they are absent from the comparison because they do not address
+what it tests, not because they lost on it. Colour and passive self-motion are recorded as traits
+the matrix does not score, and open check 62 says why they were not added: scoring them needs a
+judgement per structure that nobody here has made.
+
 Version 1.8.3 closes a hole that every gate had passed over. Section 1 reported the XENONnT
 bound on the Diósi-Penrose smearing length as $R_0>4.9\times10^{-10}$ m at 90 % confidence and
 credited it to XENONnT, and the sources list held no entry for XENONnT at all. The number is
@@ -43176,6 +43212,8 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
 | Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
 | 1, the XENONnT bound | $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), with no entry for XENONnT anywhere in the sources list | The same figure, now read from the paper's own full text and cited: XENON Collaboration 2026, *Physical Review Letters* 136(12), 120201. The 95 % limit, $R_0>4.5\times10^{-10}$ m, is given beside it | Survives, and was correct all along. What was missing was any way for a reader to check it, which is the part a study of this kind cannot be missing |
+| README figure and 17, the looming test | The bright region grows as the observer moves in, as the reports describe, so three candidates are ruled out | The same comparison, now stated as conditional on the growth trait, with the weight behind that trait given where the claim is made: Drab (1981) alone coded it, 22 of 30, in a sample that was not NDE-specific and that this study has read second-hand | Survives as a conditional. "As the reports describe" did not: it stood for one source and read as a settled body of evidence |
+| README figure caption | Six candidate explanations, one per rendering | Six renderings of five scored candidates; the photon ring is a second view of the black hole rather than a candidate of its own | Survives. The count was wrong on the study's own front page, and in the one figure most readers will see |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -43240,7 +43278,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.8.3, built 2026-12-26. Not peer reviewed.
+Working draft v1.8.4, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -43512,6 +43550,10 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Hadjikhani, N., Sanchez del Rio, M., Wu, O., Schwartz, D., Bakker, D., Fischl, B., Kwong, K. K., Cutrer, F. M., Rosen, B. R., Tootell, R. B. H., Sorensen, A. G., & Moskowitz, M. A. (2001). Mechanisms of migraine aura revealed by functional MRI in human visual cortex. *PNAS* 98(8), 4687–4692. doi:10.1073/pnas.071582498. Cited in section 14 for the 3.5 ± 1.1 mm/min progression across occipital cortex and for the aura starting in V3A. Read in full. The velocity is an average over three subjects and five attacks, measured from the V3A origin; the patients' auras ran 22 to 27 and 25 to 35 minutes; the retinotopic maps are centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°.
 - Dahlem, M. A., & Hadjikhani, N. (2009). Migraine aura: retracting particle-like waves in weakly susceptible cortex. *PLoS ONE* 4(4), e5007. doi:10.1371/journal.pone.0005007. Cited in section 14 for reverse retinotopic mapping of aura giving a propagation speed of about 3 mm/min. Read as its abstract, not in full.
 - Blackmore, S. J., & Troscianko, T. S. (1989). The physiology of the tunnel. *Journal of Near-Death Studies* 8(1), 15–28. doi:10.1007/BF01076136. Cited in section 14 for having posed the speed-independence question before this study did, for its report of Cowan's unreferenced velocity estimate, and for Drab's movement-speed coding. Read here in full from the author's open-access scan; the issue cover gives Volume 8, Number 1, Fall 1989.
+- Lerner, F., Rocha dos Santos, M. & Tahar, M. (2026). Non-ordinary visual spaces, self-motion and sense of agency in near-death experiences. doi:10.64898/2026.11.26.769601 [preprint]. Cited in section 17 for the first systematic coding of tunnel traits since Drab: 108 visual spaces from 47 people, 28 of them tunnels, with felt self-motion in all but one and the motion almost always passive, being carried or pulled. Record resolved; read here as its record and press coverage, not its full text, and it is not known whether it codes change in the light's size.
+- Lerner, F., dos Santos, M. & Tahar, M. (2026). The perceptual geometry and chromaticity of near-death experience spaces. *Frontiers in Psychology*. doi:10.3389/fpsyg.2026.1760389. Cited in section 17 for the link between a space's geometry and its remembered colour, tunnels being reported as colourless against the colour of wide arches, from 50 participants. Record resolved; read here as its record and press coverage, not its full text.
+- Lerner, F., Tahar, M. & Shafir, T. (2025). Architecture of near-death experience spaces. doi:10.1101/2025.10.17.682526 [preprint]. The earlier study of the same group, cited with the two above as the body of work that now codes tunnel traits. Record resolved; not read here.
+- Martial, C., Fritz, P., Gosseries, O., Bonhomme, V., Kondziella, D., Nelson, K. & Lejeune, N. (2025). A neuroscientific model of near-death experiences. *Nature Reviews Neurology* 21(6), 297-311. doi:10.1038/s41582-025-01072-z. Cited in section 17 for the accounts of near-death experience that make no claim about the geometry of the tunnel, so do not compete on the trait this section tests. Read here as its record and abstract, not its full text.
 - Drab, K. J. (1981). The tunnel experience: reality or hallucination? *Anabiosis* 1(2), 126–152. The 71 tunnel reports, their illumination, form, length, diameter and movement, and the 22 of 30 who saw the light grow larger. Read through its figures as reported by Holden & Loseu (2015) and by a later retrieval of the paper's own passages, not the whole paper.
 - Holden, J. M. & Loseu, S. (2015). *Journal of Near-Death Studies* 34(1), 27–43. A single case, one man with a G-force, a near-death and an after-death experience, which is the source of the claim that the first dimmed where the others stayed bright. The authors name the sample of one as a limitation. Read as its record and its quoted passages.
 - Duncan, R. O. & Boynton, G. M. (2003). Cortical magnification within human primary visual cortex correlates with acuity thresholds. *Neuron* 38, 659–671. Read in full. Its power-law fit is confirmed here as $M = 9.81\,\delta^{-0.83}$, averaged across ten observers, and it was fitted between a most foveal stimulus at 1.5° and a most peripheral one at 12°, so toy 14.2 applies it well outside the range it was fitted over (open check 57).
