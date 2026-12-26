@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.5.0, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.6.3, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -968,7 +968,7 @@ The **evidence grade** says what kind of record stands behind it, and it is the 
 | **Expert statement** | A signed declaration or consensus statement by named researchers, not a measurement. |
 | **First-person report** | Something a person reports having noticed, their own or another's. It can establish that an experience was had and what it was like, and it is often the first notice anyone takes of a thing worth measuring. It cannot by itself choose between explanations of that experience, because memory reorganises around what happened next and near misses go unrecorded. A report made before the outcome was known, dated, with its confidence and its misses, carries more than one made after. |
 
-Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 262 graded lines, 152 of them in the evidence lists, and 7 lines reporting an absence, with 61 sources graded in both places. Those four numbers were counted by hand until 18 December, when the total proved six too high; a test now holds the sentence to the gate's own tally, so it cannot drift again. It has already caught the sentence four times since, on 22 December, when four rounds added graded lines and sources. The gate has had two blind spots of its own, both found by watching the cross-check fail to rise when a source was added to both places. It could not see a surname of fewer than three letters, fixed on 18 December, and it read only a bullet’s first physical line, so every citation past the first wrap was invisible, fixed the same day. Neither had hidden a disagreement, and the second brought four more sources under the check. The gate pairs a source by surname and year, and until 18 December it could not see a surname of fewer than three letters, so sources such as Hu et al. (2020) were passing unchecked; it now matches those in the two forms a citation takes, and no disagreement was hiding behind them.
+Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 264 graded lines, 153 of them in the evidence lists, and 7 lines reporting an absence, with 61 sources graded in both places. Those four numbers were counted by hand until 18 December, when the total proved six too high; a test now holds the sentence to the gate's own tally, so it cannot drift again. It has already caught the sentence four times since, on 22 December, when four rounds added graded lines and sources. The gate has had two blind spots of its own, both found by watching the cross-check fail to rise when a source was added to both places. It could not see a surname of fewer than three letters, fixed on 18 December, and it read only a bullet’s first physical line, so every citation past the first wrap was invisible, fixed the same day. Neither had hidden a disagreement, and the second brought four more sources under the check. The gate pairs a source by surname and year, and until 18 December it could not see a surname of fewer than three letters, so sources such as Hu et al. (2020) were passing unchecked; it now matches those in the two forms a citation takes, and no disagreement was hiding behind them.
 
 The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 to 6, and labelled Contested since 25 December 2026 because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
 
@@ -1084,7 +1084,7 @@ file was written and then widened, and they are listed in
 | 1.4 kg | the brain's mass, used in every bound on it | 16, 22, 32, 33 |
 | 0.3 s | how long conscious access takes | 05, 16, 20, 31 |
 | 100 Hz | a neuron's own bandwidth | 04, 13, 22 |
-| 310 K | body temperature, for every thermal figure | 04, 08 |
+| 310 K | body temperature, for every thermal figure; 37 C is 310.15 K and the study rounds to 310 throughout, which moves no figure here | 04, 08 |
 | 1.84 bits | the 4-node XOR ring on the toy measure, against PyPhi | 02, 16 |
 | 32 % | the hit rate the ganzfeld meta-analyses report | 13, 18, 20, 22, 32 |
 | 49.89 % | the Transparent Psi Project's result | 13, 18, 20 |
@@ -5699,7 +5699,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, KB, QE, EPS0, MP  # noqa: E402
 
 KB_EV = 8.617333262e-5           # eV / K, CODATA
-T_BODY = 310.15                  # 37 C
+T_BODY = 310.0  # K, body temperature, the shared value
 T_SILENT = 290.95                # 17.8 C, electrocerebral silence (Stecker 2001)
 # (Q10, low C, high C) as measured, with the interval each one covers
 Q10_MEASURED = [
@@ -18851,6 +18851,7 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 - **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. For $\lambda=15$ mm and cortical waves at 0.1 to 0.5 m/s a ring crosses the field in 780 to 160 ms (toy 14.2). Spreading depolarisation is far slower (about 26 min to cross), so it cannot produce the rushing.
 - **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989).
+- **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every cortical speed (toy 14.2). An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 %, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front. Falsifier: a reliably reconstructed expansion whose normalised shape departs materially from that curve. Any such reconstruction has to keep apart a widening tunnel, a rising apparent speed, a brightening light and movement toward a stationary one, which accounts routinely run together. **Derived here.**
 - **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
 
 ### Extrapolation: the tunnel as a real physical structure (*Speculative*)
@@ -18882,7 +18883,8 @@ $$ds^2=d\rho^2+(\rho^2+b^2)\,d\theta^2$$
 ### Evidence for
 
 - **Peer-reviewed.** **[E]** The form-constant mathematics reproduces drug and flicker imagery in detail (Bressloff et al. 2001). A neural-field model of V1 with the log-polar map also reproduces stimulus-driven hallucinations (the MacKay effect and Billock–Tsou patterns) without needing direction-specific cortical wiring (Tamekue, Prandi & Chitour 2023, 2024). The MacKay effect comes out of the model's linear part and the Billock and Tsou funnel out of its nonlinearity, so the two are reproduced by one model but not by one mechanism.
-- **Replicated.** **[E]** G-force studies show tunnel vision and brief dream-like episodes during induced loss of consciousness (Whinnery 1997).
+- **Replicated.** **[E]** G-force studies show tunnel vision and brief dream-like episodes during induced loss of consciousness (Whinnery 1997). The sequence there is loss of peripheral vision, then contraction to tunnel vision, then blackout, across nearly a thousand episodes: the field closes in from the edge. That is the opposite motion to the expanding bright centre the accounts in this section describe, and the two are listed apart in the timing bullet above for that reason. Whinnery characterises no change in brightness either way; a single case study reports a G-force tunnel dimming where a near-death one stayed bright (Holden & Loseu 2015), which is one subject's words and is recorded here as such.
+- **First-person report.** **[C]** The expansion itself is attested, in the one corpus that coded for it. Of 71 tunnel reports gathered from interviews, correspondence, the British SPR archives, published cases from about 1700 onward and Kenneth Ring's files, 30 described a light at the centre or end, and of those 30, 22 saw it grow larger as they moved toward it (Drab 1981). Against that, only 5 of the 71 carry any coded change of diameter at all, and 3 of those 5 ran the other way, wide then narrowing. Drab records no rate of growth, so the corpus attests that the light grew and says nothing about how. The pool was reports of unusual experiences rather than near-death accounts alone.
 - **Peer-reviewed.** **[C]** Brain activity, including gamma surges, continues briefly after cardiac arrest (Borjigin et al. 2013; Parnia et al. 2023). The 2023 abstract adds the detail that matters here: despite marked cerebral ischemia, with mean regional oxygenation at 43 per cent, normal delta, theta and alpha activity emerged as long as 35 to 60 minutes into resuscitation, which its authors read as a resumption of network-level activity. So the window in which a brain could support an experience during arrest is far wider than the few seconds often assumed, and that cuts against the common claim that the reports must have formed outside the brain because the brain was flat. It is the ordinary account's strongest piece of evidence in this section, and it comes from the same study that found no veridical perception. A search for published criticism of the 2023 human study found none indexed, so the cautions this study states about it, four patients with two of them showing the surge, global hypoxia as a confound and no experience reported by anyone, are its own reading and not the literature's.
 - **First-person report.** **[E]** The accounts themselves are evidence of something, and it is worth saying what. They establish that people who come close to death often have a vivid, structured experience and later describe it in a recognisable vocabulary, which no instrument in this section shows: the EEG work says activity continues, not what it was like. That is why the reports are the explanandum here rather than a nuisance. What they cannot do is settle when the experience happened, because the account is given after recovery and a memory formed at any point in the episode would be told the same way. The prospective studies exist precisely to put a time on it.
 
@@ -19014,6 +19016,26 @@ through a tube. The toy computes ring radii, apparent speed and the time a
 ring takes to cross the field, for cortical speeds typical of spreading
 activity (0.1-0.5 m/s for travelling waves; spreading depolarisation is
 much slower, mm per minute), with lambda ~ 15 mm.
+
+The second half of the toy asks what survives when the speed is unknown,
+which is the usual case: no account times its own tunnel. Written against
+the measured magnification factor of Horton and Hoyt (1991),
+M(E) = 17.3/(E + 0.75) mm per degree, a front moving outward at constant
+cortical speed gives
+
+    E(t) = (E0 + 0.75) exp(v t / 17.3) - 0.75
+
+and the *shape* of that expansion, plotted against fraction of elapsed time
+rather than against seconds, does not depend on v at all. The cortical speed
+cancels. That matters because it is the one prediction here that a report
+can be tested against without a stopwatch.
+
+A geometric approach is set beside it. For an Ellis throat of radius b0 seen
+from proper radial distance s, the throat subtends arctan(b0/s), and an
+observer closing at constant speed also sees an accelerating expansion:
+d(alpha)/dt and its second derivative are both positive all the way in. So
+acceleration alone separates nothing. What separates them is how late the
+rush comes, and on that the two differ sharply.
 """
 import os
 import sys
@@ -19021,11 +19043,119 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
+# Horton and Hoyt (1991): linear cortical magnification, mm of V1 per degree
+HH_A, HH_E2 = 17.3, 0.75
+E_START, E_EDGE = 0.5, 90.0     # degrees, matching the panel on the left
+
+
+def eccentricity(t, v, e0=E_START):
+    """Eccentricity of an outward front at constant cortical speed v (mm/s)."""
+    return (e0 + HH_E2) * np.exp(v * t / HH_A) - HH_E2
+
+
+def crossing_time(v, e0=E_START, e1=E_EDGE):
+    """Seconds for that front to go from e0 to e1."""
+    return HH_A / v * np.log((e1 + HH_E2) / (e0 + HH_E2))
+
+
+def time_fraction(e, e0=E_START, e1=E_EDGE):
+    """Share of the whole crossing already spent on reaching eccentricity e.
+
+    The speed cancels, so this is a property of the magnification law alone.
+    """
+    return np.log((e + HH_E2) / (e0 + HH_E2)) / np.log((e1 + HH_E2) / (e0 + HH_E2))
+
+
+def throat_angle(s, b0=1.0):
+    """Angular radius of an Ellis throat of radius b0 at proper distance s."""
+    return np.degrees(np.arctan2(b0, s))
+
+
+def scale_free_block():
+    """What the shape of the expansion says when the speed is unknown."""
+    first_ten = time_fraction(10.0)
+    last_ten = 1.0 - time_fraction(80.0)
+    print()
+    print("Shape of the expansion, with the cortical speed unknown:")
+    print(f"  reaching the first 10 deg takes {100 * first_ten:.1f} % of the whole crossing")
+    print(f"  the last 10 deg take {100 * last_ten:.1f} %")
+    for v in (2.0, 5.0, 12.0):
+        print(f"    at v = {v:4.1f} mm/s the crossing is {crossing_time(v):6.2f} s, "
+              f"and those shares are unchanged")
+    print("  the speed cancels: the shape is a property of the magnification law")
+    return first_ten, last_ten
+
+
+# other published magnification fits, to see whether the shape depends on the law
+OTHER_LAWS = [
+    ("Schira 2007, 19.2/(E+0.77)", "log", (0.77,)),
+    ("Duncan & Boynton 2003, 9.81 E^-0.83", "power", (0.83,)),
+]
+
+
+def frac_log(e, e2, e0=E_START, e1=E_EDGE):
+    """Share of the crossing spent reaching e, for M = a/(E+e2).
+
+    The leading constant cancels in the ratio, so it is not an argument: only the
+    offset e2 shapes the curve.
+    """
+    return np.log((e + e2) / (e0 + e2)) / np.log((e1 + e2) / (e0 + e2))
+
+
+def frac_power(e, b, e0=E_START, e1=E_EDGE):
+    """The same, for M = a E^-b, where x grows as E^(1-b) and so E as t^(1/(1-b))."""
+    q = 1.0 - b
+    return (e ** q - e0 ** q) / (e1 ** q - e0 ** q)
+
+
+def robustness_block():
+    """Does the shape survive a change of magnification law?"""
+    print()
+    print("The same shape under other published magnification fits:")
+    print(f"  {'law':<38}{'first 10 deg':>14}{'last 10 deg':>13}{'half radius at':>16}")
+    rows = [("Horton & Hoyt 1991, 17.3/(E+0.75)", "log", (HH_E2,))] + OTHER_LAWS
+    out = []
+    for label, kind, args in rows:
+        f = frac_log if kind == "log" else frac_power
+        first, last, half = f(10.0, *args), 1 - f(80.0, *args), f(E_EDGE / 2, *args)
+        out.append((label, kind, args, half))
+        print(f"  {label:<38}{100*first:13.1f}%{100*last:12.1f}%{100*half:15.1f}%")
+    print("  a power law and two log forms give the same long slow start and late rush,")
+    print("  so the prediction does not rest on any one fit")
+    return out
+
+
+def half_radius_block():
+    """How late each candidate reaches half its final angular radius."""
+    frac = np.linspace(0.0, 1.0, 4001)
+
+    # cortical: eccentricity against fraction of elapsed time
+    e_cort = (E_START + HH_E2) * ((E_EDGE + HH_E2) / (E_START + HH_E2)) ** frac - HH_E2
+    y_cort = e_cort / E_EDGE
+
+    # Ellis throat: same angular span, constant closing speed, own total time
+    b0 = 1.0
+    s_start = b0 / np.tan(np.radians(E_START))
+    s_end = b0 / np.tan(np.radians(E_EDGE))
+    y_worm = throat_angle(s_start + (s_end - s_start) * frac, b0) / E_EDGE
+
+    half_c = frac[np.argmin(np.abs(y_cort - 0.5))]
+    half_w = frac[np.argmin(np.abs(y_worm - 0.5))]
+    gap = np.max(np.abs(y_cort - y_worm))
+    print()
+    print("Both candidates accelerate, so acceleration separates nothing:")
+    print(f"  the cortical front reaches half its final radius at {100 * half_c:.1f} % of the way through")
+    print(f"  the Ellis throat reaches half its final radius at {100 * half_w:.1f} %")
+    print(f"  the normalised curves differ by at most {gap:.2f} of the final radius")
+    print("  so a report of watching a tunnel widen over much of the episode favours the")
+    print("  cortical front, and one of a sudden opening at the end favours the throat")
+    return frac, y_cort, y_worm, half_c, half_w
+
 
 def main(quick=False):
     lam = 0.015                     # m of cortex per e-fold of eccentricity (illustrative)
     r0, r_edge = 0.5, 90.0          # degrees: foveal start, edge of field
-    fig, ax = plt.subplots(figsize=(6.5, 4))
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.6, 4.2))
     for v in [0.1, 0.3, 0.5]:
         T = lam / v * np.log(r_edge / r0)
         t = np.linspace(0, T, 300)
@@ -19038,7 +19168,36 @@ def main(quick=False):
     print(f"spreading depolarisation (~3 mm/min): crossing takes {lam / v_sd * np.log(r_edge / r0) / 60:.0f} min")
     ax.set(xlabel="time (ms)", ylabel="ring eccentricity (deg)", title="Constant cortical speed = accelerating tunnel")
     ax.legend()
+
+    first_ten, last_ten = scale_free_block()
+    laws = robustness_block()
+    frac, y_cort, y_worm, half_c, half_w = half_radius_block()
+
+    bx.plot(frac, y_cort, lw=2, color="#2b6cb0", label="cortical front (any speed)")
+    bx.plot(frac, y_worm, lw=2, color="#c05621", ls="--", label="Ellis throat, constant closing speed")
+    q = 1.0 - OTHER_LAWS[1][2][0]
+    e_pow = (E_START**q + (E_EDGE**q - E_START**q) * frac) ** (1.0 / q)
+    bx.plot(frac, e_pow / E_EDGE, lw=1.2, color="#2b6cb0", alpha=0.45, ls=":",
+            label="cortical, Duncan & Boynton fit")
+    bx.axhline(0.5, color="0.6", lw=0.8)
+    for x, c in ((half_c, "#2b6cb0"), (half_w, "#c05621")):
+        bx.plot([x], [0.5], "o", ms=5, color=c, zorder=3)
+    bx.annotate(f"half radius at {100*half_c:.0f} %", xy=(half_c, 0.5), xytext=(-104, 24),
+                textcoords="offset points", fontsize=8, color="#2b6cb0",
+                arrowprops=dict(arrowstyle="-", lw=0.6, color="#2b6cb0"))
+    bx.annotate(f"and at {100*half_w:.0f} %", xy=(half_w, 0.5), xytext=(-58, -30),
+                textcoords="offset points", fontsize=8, color="#742a2a",
+                arrowprops=dict(arrowstyle="-", lw=0.6, color="#c05621"))
+    bx.set(xlabel="fraction of the episode elapsed", ylabel="angular radius / final radius",
+           title="Shape, with the speed divided out", xlim=(0, 1), ylim=(0, 1.02))
+    bx.legend(loc="upper left", fontsize=8)
+    bx.grid(alpha=0.3)
+
+    fig.tight_layout()
     savefig(fig, __file__)
+    print()
+    print(f"[figure] the shape is speed-free: the first 10 deg take {100*first_ten:.1f} % of the")
+    print(f"         episode and the last 10 deg {100*last_ten:.1f} %, at every cortical speed")
 
 
 if __name__ == "__main__":
@@ -19052,11 +19211,37 @@ cortical speed 0.1 m/s: ring crosses 0.5 -> 90 deg in 779 ms; apparent speed ris
 cortical speed 0.3 m/s: ring crosses 0.5 -> 90 deg in 260 ms; apparent speed rises from 10 to 1784 deg/s
 cortical speed 0.5 m/s: ring crosses 0.5 -> 90 deg in 156 ms; apparent speed rises from 17 to 2974 deg/s
 spreading depolarisation (~3 mm/min): crossing takes 26 min
+
+Shape of the expansion, with the cortical speed unknown:
+  reaching the first 10 deg takes 50.2 % of the whole crossing
+  the last 10 deg take 2.7 %
+    at v =  2.0 mm/s the crossing is  37.06 s, and those shares are unchanged
+    at v =  5.0 mm/s the crossing is  14.83 s, and those shares are unchanged
+    at v = 12.0 mm/s the crossing is   6.18 s, and those shares are unchanged
+  the speed cancels: the shape is a property of the magnification law
+
+The same shape under other published magnification fits:
+  law                                     first 10 deg  last 10 deg  half radius at
+  Horton & Hoyt 1991, 17.3/(E+0.75)              50.2%         2.7%           84.0%
+  Schira 2007, 19.2/(E+0.77)                     50.1%         2.7%           84.0%
+  Duncan & Boynton 2003, 9.81 E^-0.83            46.8%         3.4%           81.0%
+  a power law and two log forms give the same long slow start and late rush,
+  so the prediction does not rest on any one fit
+
+Both candidates accelerate, so acceleration separates nothing:
+  the cortical front reaches half its final radius at 84.0 % of the way through
+  the Ellis throat reaches half its final radius at 99.1 %
+  the normalised curves differ by at most 0.70 of the final radius
+  so a report of watching a tunnel widen over much of the episode favours the
+  cortical front, and one of a sudden opening at the end favours the throat
+
+[figure] the shape is speed-free: the first 10 deg take 50.2 % of the
+         episode and the last 10 deg 2.7 %, at every cortical speed
 ```
 
 ![a travelling cortical wave is seen as rushing down a tunnel](../figures/14_nde_tunnel/02_moving_wave_looming.png)
 
-*Limits:* Prescribed travelling wave; no neural dynamics.
+*Limits:* Prescribed travelling wave; no neural dynamics. The left panel keeps the illustrative 15 mm per e-fold of eccentricity; the right panel uses the measured Horton and Hoyt (1991) factor instead, and the two differ near the fovea because that factor carries the 0.75 degree offset. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
 
 </details>
 
@@ -31669,7 +31854,7 @@ Each view's predictions for experience, information and persistence are set out 
 
 **4. Field theories (CEMI, section 4).**
 - **[P]** *Experience:* the brain's field works normally inside until the brain is damaged.
-- **[E]** *Outside:* by Price's law each multipole $\ell$ of a field falling into a hole dies away as $t^{-(2\ell+3)}$ (Price 1972). The brain's field structure fades from the outside view within a few hundred $r_s/c$ (25 ms for 10 $M_\odot$, about six months for M87*, toy 16.5). Only total charge, mass and spin survive (the no-hair theorems).
+- **[C]** *Outside:* by Price's law each multipole $\ell$ of a field falling into a hole dies away as a power of time, and this section has used $t^{-(2\ell+3)}$ (Price 1972). That exponent is not one number for every case: an $\ell$-pole already present in the exterior initial data and one that grows during the collapse decay at different rates, and the rate also differs between a fixed radius outside, future null infinity and the horizon. Which case a brain's field carried inward belongs to has not been settled here, and the paper has not been read (open check 54). The order of magnitude below does not turn on it, but the exponent as stated may be the wrong one. The brain's field structure fades from the outside view within a few hundred $r_s/c$ (25 ms for 10 $M_\odot$, about six months for M87*, toy 16.5). Only total charge, mass and spin survive (the no-hair theorems).
 - **[P]** *Persistence:* none; the pattern that CEMI identifies with experience is not kept by the hole.
 
 **5. Consciousness-first, idealism and panpsychism (sections 7, 9).**
@@ -31680,7 +31865,7 @@ Each view's predictions for experience, information and persistence are set out 
 **6. Awareness versus consciousness (section 10).**
 - **[P]** After the crossing, no report can ever reach the outside. The black hole is the **ultimate no-report paradigm**: whatever the infaller is aware of is permanently inaccessible to anyone outside, so outside observers can never gather access evidence about the infaller's phenomenal state. **Proposed here.**
 - **[P]** Inside, awareness (access, report to oneself, memory) works until the tidal finale. Since the finale is shorter than one moment of access, the last phenomenal content, if any, may never be accessed.
-- **[S]** A recent observer-theoretic no-go result fits this split: combining Wigner's-friend scenarios with Hayden–Preskill cloning, Walleghem (2025, arXiv:2507.05369) argues that, if unitarity holds, operations outside cannot alter the records of observers inside. Interior experiences stay the infaller's own.
+- **[S]** A recent observer-theoretic argument bears on this split. Combining Wigner's-friend scenarios with Hayden–Preskill cloning, Walleghem (2025, arXiv:2507.05369) sharpens the cloning paradox, closes a loophole in it and derives a no-signalling violation from the firewall argument. **Proposed here:** read alongside the rest of this section, that points the same way as the split above, operations outside leaving the records of observers inside alone. That reading is this study's and not the paper's stated result; only the abstract has been read here, so whether its body supports the reading is open (open check 54).
 
 **7. The tunnel framework (sections 14, 15).**
 - **[P]** *A physical tunnel exists here, for hoverers.* An observer held just above the horizon (by rockets, not free fall) sees a shrinking, blueshifted bright disc overhead, which matches the dark field and bright disc of NDE reports (toy 16.3), though the disc shrinks as the hoverer descends, the opposite of the growing light reported (section 17, trait R3), and no hole large enough to hold a body there exists, as the bullet above prices it. A free-faller sees no tunnel and, near the end, a ring.
@@ -31783,14 +31968,14 @@ The consciousness claims cannot be tested directly; the physics they rest on can
 - **Peer-reviewed.** **[C]** Gravitational entropy calculations now reproduce a Page curve, which supports unitary evaporation and the "information returns" answer (Penington 2020, arXiv:1905.08255; Almheiri, Engelhardt, Marolf & Maxfield 2019, arXiv:1905.08762; review Almheiri et al. 2021, arXiv:2006.06872).
 - **Peer-reviewed.** **[E]** Hayden–Preskill and fast-scrambling results give the returned-information picture a quantitative form (toy 16.4; arXiv:0708.4025, 0808.2096).
 - **Preprint.** **[S]** Walleghem (2025, arXiv:2507.05369) gives an observer-based argument that the interior experiences of infallers cannot be altered from outside, if unitarity holds.
-- **Expert statement.** **[E]** The 46 g tolerance figure and the 0.15 to 0.42 s run durations come from NASA's *History of Research in Space Biology and Biodynamics*, part IV, reporting the Holloman and Edwards deceleration programme; Stapp's own papers (1955, 1957) are listed there and were not read for this study (open check 29).
+- **Expert statement.** **[C]** The 46 g figure and the 0.15 to 0.42 s run durations come from NASA's *History of Research in Space Biology and Biodynamics*, part IV, reporting the Holloman and Edwards deceleration programme. Secondary accounts give 46.2 g as the *peak* of Stapp's December 1954 run, over a slowdown of about 1.4 s, which is not the quoted duration range; how the peak and those durations fit together has not been established here, and the figure is a peak survived once by one man, not a general human tolerance (open check 54); Stapp's own papers (1955, 1957) are listed there and were not read for this study (open check 29).
 - **Textbook.** **[E]** The hovering acceleration, the Tolman factor and the Unruh relation behind the 1.18 µm layer are standard relativity, recomputed in toy 16.3; the identity $\rho=\hbar c/(2\pi k_BT)$ is the Unruh formula rearranged and carries no new physics.
 
 ### Criticism
 
 - **Untestable at the core.** No outside observer can ever receive evidence of the infaller's experience, so the comparison between origin views is conceptual. This section ranks views by consistency, not by data.
 - **The physics is unsettled.** Complementarity, firewalls, islands and fuzzballs disagree on the one point that matters most here: whether anything happens at the horizon. The island results are computed mostly in two-dimensional and anti-de Sitter models, not in our universe.
-- **The thresholds now come from the injury literature, with their spread.** Earlier drafts used three illustrative values (1 g, 30 g, 10 kPa) marked **Placeholder**. The two injury values are replaced by Lagrangian strain thresholds measured in vivo on the guinea pig optic nerve (Bain and Meaney 2000: 0.13 conservative, 0.18 optimal and 0.28 liberal for electrophysiological impairment; 0.14, 0.21 and 0.34 for morphological damage), converted to a tidal gradient with the shear modulus of human brain tissue (Budday et al. 2017: 0.4 to 1.4 kPa, so $E=3G$ is 1.2 to 4.2 kPa). That modulus range is the dominant uncertainty: it puts the first-impairment gradient between 53 and 187 s$^{-2}$ against 120 s$^{-2}$ at the midpoint, and every time quoted scales as $1/\sqrt{k}$, so the 61 ms could be 44 to 92 ms. Two gaps remain: neither paper measures a brain in free fall, and the brain is modelled as a free column of tissue 15 cm long rather than an organ in a skull (settled in the fourth review; was open check 6).
+- **The thresholds now come from the injury literature, with their spread.** Earlier drafts used three illustrative values (1 g, 30 g, 10 kPa) marked **Placeholder**. The two injury values are replaced by Lagrangian strain thresholds measured in vivo on the guinea pig optic nerve (Bain and Meaney 2000: 0.13 conservative, 0.18 optimal and 0.28 liberal for electrophysiological impairment; 0.14, 0.21 and 0.34 for morphological damage), converted to a tidal gradient with the shear modulus of human brain tissue (Budday et al. 2017: 0.4 to 1.4 kPa, so $E=3G$ is 1.2 to 4.2 kPa; at a Poisson's ratio of 0.45 rather than the incompressible limit it is 2.9$G$, 3.3 per cent lower, which the quoted spread already covers). Two things that transfer assumes should be said plainly. The strains were not measured in the injured animals but inferred from a separate calibration of displacement against stretch, and they come from one tissue in one species under dynamic stretch, where a tidal load is slow; the Budday figure is a fitted hyperelastic parameter rather than a relaxed modulus for slow loading, and brain tissue is viscoelastic, so neither number is the one a slow load really wants. That modulus range is the dominant uncertainty: it puts the first-impairment gradient between 53 and 187 s$^{-2}$ against 120 s$^{-2}$ at the midpoint, and every time quoted scales as $1/\sqrt{k}$, so the 61 ms could be 44 to 92 ms. Two gaps remain: neither paper measures a brain in free fall, and the brain is modelled as a free column of tissue 15 cm long rather than an organ in a skull (settled in the fourth review; was open check 6).
 - **Real holes rotate.** Kerr black holes have an inner (Cauchy) horizon where the classical interior is expected to break down. For a fall along the spin axis, toy 16.1 now gives the proper time between the two horizons: for M87* it is 11.9 h at no spin, 12.7 h at $a=0.5$, 7.5 h at $a=0.9$ and 1.1 h at $a=0.998$. Modest spin barely changes the Schwarzschild numbers; near-maximal spin cuts the trusted interior time about tenfold. Falls off the axis are not computed.
 - **Several mappings are new here.** The IIT, free-energy, awareness and tunnel readings are this study's extrapolations and have not been put forward by those theories' authors.
 - **Hawking radiation cannot start yet.** Every astrophysical hole is colder than the cosmic microwave background, so it is currently growing, not evaporating; the Page times here assume an empty future universe.
@@ -34695,7 +34880,7 @@ O2_PER_SPIKE_RATE = 145.0        # mL O2 / 100 g grey matter / h per 1 spike/neu
 MOLAR_VOLUME = 22414.0           # mL per mol, ideal gas at STP
 J_PER_MOL_O2 = 4.78e5            # J per mol O2 oxidising glucose
 NEURONS_PER_G = (5.0e7, 1.0e8)   # rodent grey matter, assumed range
-T_BODY = 310.15                  # K, 37 C
+T_BODY = 310.0  # K, body temperature, the shared value
 P_BRAIN = 20.0                   # W, as in the ladder above
 W_PER_KG_TO_CGS = 1e4                                   # 1 W/kg = 1e7 erg/s / 1e3 g
 
@@ -41352,7 +41537,11 @@ recorded in the tool with its reason rather than counted as a fault.
 18. **The telepathy-physics pass (22).** Eight sources were added on 17 December 2026 for the distance-independence and speculative-framework work. Five were read in full: Salart et al. (2008) through arXiv:0808.3316, Yin et al. (2013) through arXiv:1303.0614, Touboul et al. (2022) through arXiv:2209.15487, Planck Collaboration (2020) through arXiv:1807.06205, and Abrams & Lloyd (1998). Three were not. Weinberg (1989) and Gisin (1990) are cited from the reference list of arXiv:quant-ph/0012041 and the papers themselves were not opened, so what they are claimed to show rests on Polchinski (1991), which was read. Bollinger et al. (1991) was read in two scanned copies in which the exponent of the binding-energy fraction is garbled; the eV figure was confirmed only by recomputing it against the readable 5.8 pHz. A reader who needs that fraction should get a clean copy of the proceedings. The area-by-area pass added one more: Cirel'son (1980) was confirmed from the publisher's record only, and its abstract does not state the $2\sqrt2$ value, so the value in section 22 rests on toy 24.3's own computation and not on the paper. Four more were added on 17 December 2026 for the shielding and separation work. Puthoff (1996) was read in full from the open copy, and its seawater-shielding line is a one-clause summary with no trials, depth or attenuation behind it. NBS Handbook 100 (1966) and PSS-78 were read for the two constants and both are defining standards. Puthoff & Targ (1976) was not read: the CIA reading room, which holds the scanned copy, is unreachable from here, and IEEE Xplore was not open either, so the two quoted phrases come from the NASA Technical Reports Server record for the paper and the volume and page range are unconfirmed. Anyone preparing this for submission should get the journal copy and check both the pagination and that the abstract reads as quoted. Two more on 17 December 2026 for the precision-bounds table. Lee et al. (2020) was read through arXiv:2002.11761 and the three figures quoted are its own words; the journal reference in this study's list predates that read and was not rechecked against the published paper. Garriga & Tanaka (2000) was read as an abstract only, which gives no explicit correction formula, so the brane-world argument here is a scaling argument and says so. Three rows of that table are marked as having no bound the search found, which is a claim about the search and not about the literature.
 19. **The free-energy pass (6).** Three sources were added on 18 December. Umbricht et al. (2000) was confirmed through PubMed with its journal, volume, pages and DOI, and its two percentages (27 % pitch, 21 % duration, 20 volunteers) are quoted from the abstract; the full text was not read. Tiitinen et al. (1994) and Bekinschtein et al. (2009) were read as abstracts only, PubMed Central having returned no full text for the latter, so nothing in the study rests on a method detail from either. The mapping of the measured drop onto the sensory variance in toy 6.2 is this study's own reading of what the mismatch negativity measures, and the limits line for that toy says so. Vöröslakos et al. (2018) was read in full through PubMed Central for section 4, so the milliamp figures, the 80 $\pm$ 5 % loss and the two per-milliamp coefficients are quoted from the paper's own text rather than its abstract. Its cadaver estimate is carried across to living tissue in toy 4.3, which the authors say has no direct in vivo comparison. Pascual-Leone & Walsh (2001) and Silvanto et al. (2005) were added to section 26 as abstracts only, neither having a PubMed Central copy, so the section claims what their abstracts claim, that the back-projection acts early and is critical, and quotes no stimulation delay from either.
 
-20. **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 262 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
+20. **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 264 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
+53. **No one has coded a body of accounts for how the tunnel changes over time.** Section 14 now carries a falsifier that turns on the shape of the expansion rather than its duration, which is what makes it testable against accounts that were never timed. Nothing in the literature answers it. Feature *order* has been coded, with the tunnel treated as a single item (Martial et al. 2017 on 154 narratives, and a text-mining study of 158), and Drab (1981) coded whether the light grew, which is the nearest thing to it. What has never been coded is the course of a single tunnel: how it began, whether it widened evenly or in a rush, whether it ever slowed. The archives to do it on exist and hold thousands of narratives. Until someone does, this section's central prediction is well posed and untested, and the check is on the field rather than on this study.
+
+54. **Three things in section 16 rest on papers this study has not read.** The citation audit of version 1.6.2 resolved every identifier in the sources, and then asked a harder question of section 16: does the paper say what the section says it says. Three do not yet answer it. Walleghem (2025) is cited for the conclusion that outside operations cannot alter the records of observers inside; its abstract sharpens the cloning paradox and derives a no-signalling violation from the firewall argument, and says nothing of the kind, so the section now marks that reading as its own and open. Price (1972) is cited for a decay exponent of $t^{-(2\ell+3)}$, but the exponent depends on whether the multipole is in the exterior initial data or grows during the collapse, and on whether it is read at fixed radius, at null infinity or at the horizon; the case a brain's field belongs to has not been settled and the paper has not been read. And the 46 g deceleration figure is given by secondary accounts as the peak of a single run of about 1.4 seconds, which is not the 0.15 to 0.42 second durations quoted beside it. All three need the originals.
+
 ### Settled in the consistency pass
 
 Three sections disagreed with another section about the same quantity. Each was
@@ -42226,6 +42415,148 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.6.3 asks of section 16 the question that no identifier check can ask: not whether a
+citation resolves, but whether the paper says what the section says it says. Three did not.
+
+Walleghem (2025) was cited for the conclusion that, if unitarity holds, operations outside
+cannot alter the records of observers inside. The paper sharpens the black hole cloning
+paradox, closes a loophole in it and derives a no-signalling violation from the firewall
+argument. It states nothing of the kind. The reading may still follow from its body, which has
+not been read here, so the section now marks it as this study's reading rather than the paper's
+result.
+
+Price (1972) was cited for a decay exponent of $t^{-(2\ell+3)}$, as though that were one number.
+It is not. An $\ell$-pole already present in the exterior initial data and one that grows during
+the collapse decay at different rates, and the rate differs again between a fixed radius
+outside, future null infinity and the horizon. Which case a brain's infalling field belongs to
+was never settled, and the paper has not been read. That claim was **Established** and is now
+**Contested**, with the ambiguity written into it. The order of magnitude it supports does not
+turn on the exponent, which is the only reason the error was harmless.
+
+The 46 g deceleration figure was carried as an **Established** tolerance. Secondary accounts
+give 46.2 g as the peak of Stapp's single run of December 1954, over a slowdown of about 1.4
+seconds, which is not the 0.15 to 0.42 second durations printed beside it. It is a peak survived
+once by one man. Now **Contested**, and labelled as a peak rather than a limit.
+
+The injury chain keeps its numbers and now states what it assumes. The strains of Bain and
+Meaney (2000) were not measured in the injured animals but inferred from a separate calibration
+of displacement against stretch, and they come from one tissue in one species under dynamic
+stretch, where a tidal load is slow. The modulus of Budday et al. (2017) is a fitted
+hyperelastic parameter, not the relaxed modulus a slow load on viscoelastic tissue wants. Both
+are still the best numbers available and both are now qualified where they are used.
+
+Two things survived the audit. The mass-independence of the final interval holds: near the
+singularity the tidal scale is $2/(9\tau^2)$ in the remaining proper time, with no mass in it, so
+a fixed strain threshold is crossed a fixed time before the end whatever the hole weighs. And
+LeMaitre and Perche (2026) exists and is cited for what it actually shows, a learning agent
+rebuilding causal structure from probe data; an outside search failed to find it where this
+study's own identifier check had already resolved it.
+
+Open check 54 records all three unread papers together, because they share one shape: the
+citation is right, the attribution is not checked, and no gate here can tell the difference.
+
+Version 1.6.2 comes out of a review of the study's own citations and equations, and adds a
+twenty-third gate.
+
+Every identifier in the sources was resolved at its registry: 175 DOIs and 83 arXiv numbers.
+None is fabricated, none fails to resolve, and none has been retracted. Five things were wrong.
+The entry for Umbricht et al. (2000) carried the title of a different paper by the same group,
+the 2002 one in *Biological Psychiatry*, on a DOI whose journal, volume and pages were all
+correct; an earlier pass had confirmed those four fields and not the title. Three cited papers
+carry published corrections that this study had not noticed, and each entry now names the
+correction and says it has not been read. And 41 of the 83 preprints have since appeared in
+journals, so each of those entries now carries its published DOI; one of them is Sekino and
+Susskind, which section 16's scrambling bound rests on.
+
+The core equations were then checked for dimensional consistency, eighteen of them across the
+physics-heavy sections, and all eighteen hold, the two $\beta$ definitions that 1.6.0 added
+among them. That check has a ceiling worth stating: the reduced-Planck-mass fault corrected in
+1.3.0 was dimensionally perfect and still wrong, so dimensional soundness is a floor and not a
+result.
+
+What the equation pass did find was in the constants. `docs/source/shared.tsv` exists so that a
+quantity more than one section uses has one value, and it declares body temperature as 310 K
+"for every thermal figure", naming sections 04 and 08. Section 08's own toy ran at 310.15 K,
+and so did section 19's, while eleven other toys ran at 310. No printed figure moved, which is
+why it survived: the pages agreed with the toys, every gate passed, and the registry disagreed
+with two of them in silence. `check_shared.py` reads the toys only for retired figures in
+docstrings, so nothing had ever held a toy's constants to the registry at all.
+
+A twenty-third gate, `tools/check_shared_constants.py`, now does, and the two toys are at 310.
+The registry says in its own note that 37 C is 310.15 K and that the study rounds throughout,
+so that nobody corrects it back. The gate has a real weakness, stated in its own docstring: it
+knows the toys' spellings for a shared quantity only because they are listed in it by hand, so
+a toy that invents a new name escapes until someone adds it.
+
+Version 1.6.1 tests the prediction 1.6.0 made, against the evidence and against itself, and
+leaves it standing in a narrower form.
+
+The shape does not rest on one magnification fit. Toy 14.2 now runs the same calculation under
+Schira (2007) and under Duncan and Boynton (2003), the second a power law rather than a log
+form: the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three
+fits, and half the final radius is reached at 84.0, 84.0 and 81.0 per cent, against 99.1 for a
+throat approached at constant speed. A different functional form moves the figures and leaves
+the separation.
+
+The expansion is attested, thinly. Drab (1981) is the one corpus that coded for it: of 71 tunnel
+reports, 30 described a light at the centre or end, and 22 of those 30 saw it grow larger while
+moving toward it. Against that, only 5 of the 71 carry any coded change of diameter, and 3 of
+those 5 ran the other way. No rate of growth is recorded anywhere in it.
+
+Two things that looked like trouble are smaller than they looked. The report that a G-force
+tunnel dims where a near-death one stays bright is a single case study, and its authors say so.
+Whinnery's own work, on nearly a thousand episodes, characterises no brightness change in either
+direction. What Whinnery does establish is the sequence - peripheral loss, contraction to tunnel
+vision, blackout - and that is the field closing in from the edge, which is the opposite motion
+to the expanding centre this section describes. Section 14 now says so where it cites him, in
+place of leaving the two to be read as one phenomenon.
+
+The claim that experiencers see objects outside the tunnel with no peripheral loss, which would
+be a real difficulty for a cortical account, carries no case count and no citation where it is
+made. It is recorded here as an argument rather than as evidence, and the section is unchanged
+on its account.
+
+Open check 53 is new, and it is a check on the field rather than on this study. Nobody has coded
+a body of accounts for how a tunnel changes over its course. Feature order has been coded, with
+the tunnel as a single item, and Drab coded whether the light grew. The course of one tunnel -
+how it began, whether it widened evenly or in a rush, whether it ever slowed - has not been
+coded by anyone, on archives that hold thousands of narratives. The prediction 1.6.0 published
+is therefore well posed and untested, and saying which of those two it is matters more than
+either.
+
+Version 1.6.0 adds a prediction to section 14 rather than correcting anything. The cortical
+account of the tunnel has always said that a front crossing V1 at constant speed is seen as an
+expanding ring, and toy 14.2 has always drawn it. What it had not said is that the *shape* of
+that expansion carries no free parameter. Written against the measured magnification factor of
+Horton and Hoyt (1991), the angular radius goes as $(E_0+0.75)e^{vt/17.3}-0.75$, and plotted
+against fraction of elapsed time rather than against seconds the cortical speed cancels
+exactly. Reaching the first 10 degrees takes 50.2 per cent of the episode and the last 10
+degrees take 2.7 per cent, at every speed.
+
+That matters because every other test this section could face needs a duration, and no account
+times its own tunnel. This one does not. It is the first claim here that witness testimony can
+be set against without a stopwatch.
+
+The first form of it was wrong and an outside review caught it. The expansion was posed with
+the front running inward from the periphery, which makes eccentricity fall, so the model
+predicted a shrinking boundary where every account describes a growing one. Toy 14.2 was never
+wrong, having always started at the fovea and run outward; the error was in the restatement,
+not in the code. The second form was wrong too, in the opposite direction: it claimed that
+acceleration distinguishes the cortical front from a traversable throat. It does not. For an
+Ellis throat approached at constant speed both the first and second derivatives of the angular
+radius stay positive the whole way in, so acceleration separates nothing. What separates them
+is how late the rush comes, the cortical front reaching half its final radius 84 per cent of
+the way through the episode and the throat at 99, and that is what the falsifier now says.
+
+The limits entry says what the result rests on: that magnification law, a constant cortical
+speed, the stated start and end eccentricities, an Ellis curve that is a geometric boundary
+with no ray tracing or illumination model behind it, and the assumption that disinhibition
+reads as brightness, which is a claim about perception and not a result. Horton and Hoyt (1991)
+is cited from its record and secondary reproductions of its fit; the paper itself was not read.
+
+The graded-claim count moves from 262 to 263 with the new claim, and the two pages that state
+it were both caught by `tools/check_self_counts.py` rather than by anyone noticing.
+
 Version 1.5.0 corrects a second rendering fault, of the same kind as the first and larger. A
 markdown table ends at the first blank line. The claims registry carried five blank lines inside
 one table of 351 rows, left there to group the rows by section while the file was being written,
@@ -42350,6 +42681,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 30, the chance agreement (1.5.0) | 16 indicators on a three-level scale, so chance agreement is one third | One third only where both teams mark the three levels evenly. Expected agreement is the two teams' marginals multiplied level by level and summed, so 60/25/15 takes 58 items for the same floor and 80/10/10 takes 132, against 38 for even marks (toy 30.1) | Survives on the condition it always rested on: the 38 is not withdrawn, and it is no longer stated as though the scale fixed it |
 | 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
 | 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
+| Sources, Umbricht 2000 (1.6.2) | Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers | Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. The DOI, journal, volume and pages were right and the title belonged to a different Umbricht paper, the 2002 one in *Biological Psychiatry* | Survives: the figures the study quotes, 27 and 21 per cent in 20 volunteers, are the ketamine paper's, which is the one the DOI names |
 
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
@@ -42415,7 +42747,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.5.0, built 2026-12-26. Not peer reviewed.
+Working draft v1.6.3, built 2026-12-26. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -42449,12 +42781,12 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Penrose, R. (1996). On gravity's role in quantum state reduction. *General Relativity and Gravitation* 28(5), 581–600. doi:10.1007/BF02105068.
 - Tegmark, M. (2000). Importance of quantum decoherence in brain processes. *Physical Review E* 61, 4194. arXiv:quant-ph/9907009.
 - Hagan, S., Hameroff, S. & Tuszynski, J. (2002). Quantum computation in brain microtubules: decoherence and biological feasibility. *Physical Review E* 65(6), 061901.
-- Donadi, S., Piscicchia, K., Curceanu, C., Diósi, L., Laubenstein, M. & Bassi, A. (2021). Underground test of gravity-related wave function collapse. *Nature Physics* 17, 74–78. arXiv:2111.13490. Main text and methods read in full: a 375 cm³ high-purity germanium detector at Gran Sasso, about 62 days of data from 2014 to 2015, bounding $R_0 > 0.54\times10^{-10}$ m with probability 0.95, three orders stronger than previous bounds; the abstract states that this "rules out the natural parameter-free version of the Diósi-Penrose model", while leaving a free $R_0$ or modified dynamics open.
+- Donadi, S., Piscicchia, K., Curceanu, C., Diósi, L., Laubenstein, M. & Bassi, A. (2021). Underground test of gravity-related wave function collapse. *Nature Physics* 17, 74–78. arXiv:2111.13490. Main text and methods read in full: a 375 cm³ high-purity germanium detector at Gran Sasso, about 62 days of data from 2014 to 2015, bounding $R_0 > 0.54\times10^{-10}$ m with probability 0.95, three orders stronger than previous bounds; the abstract states that this "rules out the natural parameter-free version of the Diósi-Penrose model", while leaving a free $R_0$ or modified dynamics open. Published version: doi:10.1038/s41567-020-1008-4.
 - Majorana Collaboration (Arnquist, I. J. et al.) (2022). Search for spontaneous radiation from wave function collapse in the Majorana Demonstrator. *Physical Review Letters* 129, 080401.
 - Curceanu, C., Bortolotti, N., Diósi, L., Manti, S. & Piscicchia, K. (2026). Did the Gran Sasso experiment rule out the Diósi-Penrose theory? Musing on the 2021 result and the present experimental status. arXiv:2610.35608 [preprint].
 - Khan, S. et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. *eNeuro* 11(8), ENEURO.0291-24.2024. doi:10.1523/ENEURO.0291-24.2024
 - Babcock, N. S., Montes-Cabrera, G., Oberhofer, K. E., Chergui, M., Celardo, G. L. & Kurian, P. (2024). Ultraviolet superradiance from mega-networks of tryptophan in biological architectures. *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936 (read in full through PubMed Central, PMC11075083; preprint arXiv:2302.01469).
-- Gassab, L., Pusuluk, O., Cattaneo, M. & Müstecaplıoğlu, Ö. E. (2025). Quantum models of consciousness from a quantum information science perspective. arXiv:2501.03241; *Entropy* 27, 243 (2025).
+- Gassab, L., Pusuluk, O., Cattaneo, M. & Müstecaplıoğlu, Ö. E. (2025). Quantum models of consciousness from a quantum information science perspective. arXiv:2501.03241; *Entropy* 27, 243 (2025). Published version: doi:10.3390/e27030243.
 - Dewan, R. (2026). Finite-memory extension of Tegmark's decoherence bound in biological media. arXiv:2601.07689 [preprint] (single author).
 - Feferman, S. (1995). Penrose's Gödelian argument. *Psyche* 2(7).
 
@@ -42465,7 +42797,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Aaronson, S. (2014). "Why I am not an integrated information theorist." Blog post, Shtetl-Optimized.
 - Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature* 642. Read for this study in the open-access copy at PubMed Central (PMC12137136, PMID 40307561); the figures quoted in sections 2 and 5 come from its results and methods, including the 237 included participants, the 31 iEEG patients behind the 655 prefrontal electrodes, the Bayes factors, and the note that the optimisation and replication split used for MEG and fMRI was not used for the iEEG data.
 - Open letter on IIT, reported in *Nature* news, 20 September 2023.
-- Hanson, J. R. & Walker, S. I. (2021). Formalizing falsification for theories of consciousness across computational hierarchies. *Neuroscience of Consciousness* niab014. arXiv:2006.07390.
+- Hanson, J. R. & Walker, S. I. (2021). Formalizing falsification for theories of consciousness across computational hierarchies. *Neuroscience of Consciousness* niab014. arXiv:2006.07390. Published version: doi:10.1093/nc/niab014.
 - Barrett, A. B., Milinkovic, B., Mediano, P. A. M., Rosas, F. E., Bor, D., Barnett, L. & Seth, A. K. (2026). Integrated information theory: the good, the bad and the misunderstood. arXiv:2604.11482 [preprint].
 
 - Lloyd, S. (2002), as in section 19, for the bound on the operations available in cosmic history.
@@ -42507,7 +42839,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Dehaene, S. & Changeux, J.-P. (2011). Experimental and theoretical approaches to conscious processing. *Neuron* 70(2), 200–227.
 - Tsuchiya, N., Wilke, M., Frässle, S. & Lamme, V. A. F. (2015). No-report paradigms: extracting the true neural correlates of consciousness. *Trends in Cognitive Sciences* 19(12), 757–770.
 - Cogitate Consortium (2025), as in section 2.
-- Tagliazucchi, E. (2017). The signatures of conscious access and phenomenology are consistent with large-scale brain communication at criticality. arXiv:1709.00050.
+- Tagliazucchi, E. (2017). The signatures of conscious access and phenomenology are consistent with large-scale brain communication at criticality. arXiv:1709.00050. Published version: doi:10.1016/j.concog.2017.08.008.
 - Sergent, C. & Dehaene, S. (2004). Is consciousness a gradual phenomenon? Evidence for an all-or-none bifurcation during the attentional blink. *Psychological Science* 15(11), 720–728. doi:10.1111/j.0956-7976.2004.00748.x.
 - Del Cul, A., Baillet, S. & Dehaene, S. (2007). Brain dynamics underlying the nonlinear threshold for access to consciousness. *PLoS Biology* 5(10), e260. doi:10.1371/journal.pbio.0050260.
 - Frässle, S., Sommer, J., Jansen, A., Naber, M. & Einhäuser, W. (2014). Binocular rivalry: frontal activity relates to introspection and action but not to perception. *Journal of Neuroscience* 34(5), 1738–1747. doi:10.1523/JNEUROSCI.4403-13.2014.
@@ -42521,10 +42853,10 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Hohwy, J. (2013). *The Predictive Mind*. Oxford University Press.
 - Seth, A. (2021). *Being You: A New Science of Consciousness*. Faber & Faber.
 - Garrido, M. I., Kilner, J. M., Stephan, K. E. & Friston, K. J. (2009). The mismatch negativity: a review of underlying mechanisms. *Clinical Neurophysiology* 120(3), 453–463. doi:10.1016/j.clinph.2008.11.029.
-- Umbricht, D., Koller, R., Vollenweider, F. X. & Schmid, L. (2000). Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers. *Archives of General Psychiatry* 57(12), 1139–1147. doi:10.1001/archpsyc.57.12.1139
+- Umbricht, D., Schmid, L., Koller, R., Vollenweider, F. X., Hell, D. & Javitt, D. C. (2000). Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. *Archives of General Psychiatry* 57(12), 1139–1147. doi:10.1001/archpsyc.57.12.1139
 - Tiitinen, H., May, P., Reinikainen, K. & Näätänen, R. (1994). Attentive novelty detection in humans is governed by pre-attentive sensory memory. *Nature* 372(6501), 90–92. doi:10.1038/372090a0 (abstract read)
 - Bekinschtein, T. A., Dehaene, S., Rohaut, B., Tadel, F., Cohen, L. & Naccache, L. (2009). Neural signature of the conscious processing of auditory regularities. *Proceedings of the National Academy of Sciences* 106(5), 1672–1677. doi:10.1073/pnas.0809667106 (abstract read; PMC returned no full text)
-- Aguilera, M., Millidge, B., Tschantz, A. & Buckley, C. L. (2022). How particular is the physics of the free energy principle? *Physics of Life Reviews*. arXiv:2105.11203.
+- Aguilera, M., Millidge, B., Tschantz, A. & Buckley, C. L. (2022). How particular is the physics of the free energy principle? *Physics of Life Reviews*. arXiv:2105.11203. Published version: doi:10.1016/j.plrev.2021.11.001.
 - Heins, C. & Da Costa, L. (2022). Sparse coupling and Markov blankets: a comment on "How particular is the physics of the free energy principle?" by Aguilera, Millidge, Tschantz and Buckley. *Physics of Life Reviews*, doi:10.1016/j.plrev.2022.06.001. arXiv:2205.10190 (abstract read).
 
 **7. Panpsychism**
@@ -42537,7 +42869,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 
 **8. Tegmark**
 - Tegmark, M. (2000), as in section 1.
-- Tegmark, M. (2015). Consciousness as a state of matter. *Chaos, Solitons & Fractals* 76, 238–270. arXiv:1401.1219.
+- Tegmark, M. (2015). Consciousness as a state of matter. *Chaos, Solitons & Fractals* 76, 238–270. arXiv:1401.1219. Published version: doi:10.1016/j.chaos.2015.03.014.
 - Joos, E. & Zeh, H. D. (1985). The emergence of classical properties through interaction with the environment. *Zeitschrift für Physik B* 59, 223.
 - Schlosshauer, M. (2007). *Decoherence and the Quantum-to-Classical Transition*. Springer.
 - Engel, G. S. et al. (2007). Evidence for wavelike energy transfer through quantum coherence in photosynthetic systems. *Nature* 446, 782–786. doi:10.1038/nature05678.
@@ -42613,8 +42945,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Ryu, S. & Takayanagi, T. (2006). Holographic derivation of entanglement entropy from AdS/CFT. *Physical Review Letters* 96, 181602.
 - Van Raamsdonk, M. (2010). Building up spacetime with quantum entanglement. *General Relativity and Gravitation* 42(10), 2323–2329.
 - Penington, G. (2020). Entanglement wedge reconstruction and the information paradox. *Journal of High Energy Physics* 09, 002. arXiv:1905.08255 (May 2019).
-- Almheiri, A., Engelhardt, N., Marolf, D. & Maxfield, H. (2019). The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole. *Journal of High Energy Physics* 12, 063. arXiv:1905.08762.
-- Maldacena, J. & Susskind, L. (2013). Cool horizons for entangled black holes. *Fortschritte der Physik* 61, 781. arXiv:1306.0533.
+- Almheiri, A., Engelhardt, N., Marolf, D. & Maxfield, H. (2019). The entropy of bulk quantum fields and the entanglement wedge of an evaporating black hole. *Journal of High Energy Physics* 12, 063. arXiv:1905.08762. Published version: doi:10.1007/JHEP12(2019)063.
+- Maldacena, J. & Susskind, L. (2013). Cool horizons for entangled black holes. *Fortschritte der Physik* 61, 781. arXiv:1306.0533. Published version: doi:10.1002/prop.201300020.
 - Rovelli, C. (1996). Relational quantum mechanics. *International Journal of Theoretical Physics* 35, 1637.
 - Timmel, C. R., Till, U., Brocklehurst, B., McLauchlan, K. A. & Hore, P. J. (1998). Effects of weak magnetic fields on free radical recombination reactions. *Molecular Physics* 95(1), 71–89.
 - Smith, J., Zadeh-Haghighi, H., Salahub, D. & Simon, C. (2021). Radical pairs may play a role in xenon-induced general anesthesia. *Scientific Reports* 11(1), 6287. doi:10.1038/s41598-021-85673-w. Abstract read: a model, not an experiment. It proposes that the xenon nuclear spin influences the recombination of a naturally occurring radical pair and reports that the model reproduces the isotopic dependence Li et al. (2018) measured in mice. The full text was not read, so this study does not state which radical pair the model assumes.
@@ -42623,7 +42955,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Zadeh-Haghighi, H., Bertolesi, G. E., McFarlane, S. & Simon, C. (2026). Magnetosensitivity of amphibian morphological pigmentation is light and eye dependent and consistent with the radical pair mechanism. *Science Advances* 12(50), eaek3185. doi:10.1126/sciadv.aek3185. Abstract read: weak fields modulated the number of perioptic melanophores in *Xenopus laevis* tadpoles in a field-strength-dependent way, the response required light and intact eyes, and the dependence was quantitatively consistent with a radical-pair model. No numbers are given in the abstract. The full text was not read.
 - Hore, P. J. & Mouritsen, H. (2016). The radical-pair mechanism of magnetoreception. *Annual Review of Biophysics* 45, 299–344.
 - Ritz, T., Thalau, P., Phillips, J. B., Wiltschko, R. & Wiltschko, W. (2004). Resonance effects indicate a radical-pair mechanism for avian magnetic compass. *Nature* 429, 177–180.
-- Bose, S. et al. (2017). Spin entanglement witness for quantum gravity. *Physical Review Letters* 119, 240401. arXiv:1707.06050.
+- Bose, S. et al. (2017). Spin entanglement witness for quantum gravity. *Physical Review Letters* 119, 240401. arXiv:1707.06050. Published version: doi:10.1103/PhysRevLett.119.240401.
 - Bose, S., Mazumdar, A., Toroš, M. et al. (2026). White paper: 1-10 Hz matter-wave interferometer to test the spin entanglement witness for quantum gravity. arXiv:2610.07422 [preprint].
 - Marletto, C. & Vedral, V. (2017). Gravitationally induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity. *Physical Review Letters* 119, 240402.
 - Fisher, M. P. A. (2015). Quantum cognition: the possibility of processing with nuclear spins in the brain. *Annals of Physics* 362, 593–602. arXiv:1508.05929.
@@ -42633,7 +42965,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Bem, D. J. & Honorton, C. (1994). Does psi exist? Replicable evidence for an anomalous process of information transfer. *Psychological Bulletin* 115(1), 4–18. doi:10.1037/0033-2909.115.1.4.
 - Milton, J. & Wiseman, R. (1999). Does psi exist? Lack of replication of an anomalous process of information transfer. *Psychological Bulletin* 125, 387–391.
 - Tressoldi, P. E. & Storm, L. (2024). Stage 2 Registered Report: anomalous perception in a Ganzfeld condition, a meta-analysis of more than 40 years investigation. *F1000Research* 10, 234. doi:10.12688/f1000research.51746.4. (Abstract read through PubMed; PMC11134153. Studies 1974 to 2020, overall effect size about 0.08, 0.04 to 0.12; selected participants almost three times unselected; telepathy-simulating tasks twice guessing tasks.)
-- Storm, L., Tressoldi, P. E. & Di Risio, L. (2010). Meta-analysis of free-response studies, 1992–2008: assessing the noise reduction model in parapsychology. *Psychological Bulletin* 136(4), 471–485. According to PubMed, abstract read in full and verified against what this study states: 29 ganzfeld studies from 1997 to 2008 gave a mean effect size of 0.142 with Stouffer Z = 5.48 and p = 2.13e-8; 16 non-ganzfeld noise-reduction studies gave 0.110 with Z = 3.35; 14 standard free-response studies gave -0.029; the ganzfeld mean was significantly higher than the standard free-response mean but not higher than the non-ganzfeld noise-reduction mean; and selected participants outperformed unselected ones only in the ganzfeld condition. PubMed records two published corrections to this paper, in *Psychological Bulletin* 136(5), 893 and 141(2), 403, and the abstract carries a corrected comparison inline ([DOI](https://doi.org/10.1037/a0019457)).
+- Storm, L., Tressoldi, P. E. & Di Risio, L. (2010). Meta-analysis of free-response studies, 1992–2008: assessing the noise reduction model in parapsychology. *Psychological Bulletin* 136(4), 471–485. According to PubMed, abstract read in full and verified against what this study states: 29 ganzfeld studies from 1997 to 2008 gave a mean effect size of 0.142 with Stouffer Z = 5.48 and p = 2.13e-8; 16 non-ganzfeld noise-reduction studies gave 0.110 with Z = 3.35; 14 standard free-response studies gave -0.029; the ganzfeld mean was significantly higher than the standard free-response mean but not higher than the non-ganzfeld noise-reduction mean; and selected participants outperformed unselected ones only in the ganzfeld condition. PubMed records two published corrections to this paper, in *Psychological Bulletin* 136(5), 893 and 141(2), 403, and the abstract carries a corrected comparison inline ([DOI](https://doi.org/10.1037/a0019457)). The record carries two publisher corrections, 10.1037/a0020840 and 10.1037/bul0000008, which this study has not read.
 - Targ, R. & Puthoff, H. (1974). Information transmission under conditions of sensory shielding. *Nature* 251, 602-607. doi: [10.1038/251602a0](https://doi.org/10.1038/251602a0). The shielded-room study. Its own journal's editorial declined to endorse it.
 - Marks, D. & Kammann, R. (1978). Information transmission in remote viewing experiments. *Nature* 274, 680–681.
 - Utts, J. (1995). An assessment of the evidence for psychic functioning. *Journal of Parapsychology* 59(4), 289–320; also *Journal of Scientific Exploration* 10(1), 3–30 (1996) Read here in [the author's own copy](https://www.ics.uci.edu/~jutts/air), which carries the table of effect sizes that section 32 uses: 770 sessions at SRI with an effect size of 0.209, 455 at SAIC at 0.230, and six selected viewers contributing 196 sessions at 0.385. The quoted judgements on training and senders are hers: that "neither practice nor a variety of training techniques consistently worked to improve remote viewing ability", that "it appears that it is easier to find than to train good remote viewers", and that "senders do not appear to be necessary at all".
@@ -42641,7 +42973,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Mumford, M. D., Rose, A. M. & Goslin, D. A. (1995). *An Evaluation of Remote Viewing: Research and Applications*. American Institutes for Research. (The two evaluations above were written for this report.)
 - Bem, D. J. (2011). Feeling the future. *Journal of Personality and Social Psychology* 100, 407–425.
 - Ritchie, S. J., Wiseman, R. & French, C. C. (2012). Failing the future: three unsuccessful attempts to replicate Bem's "retroactive facilitation of recall" effect. *PLoS ONE* 7, e33423.
-- Kekecs, Z. et al. (2023). Raising the value of research studies in psychological science by increasing the credibility of research reports: the Transparent Psi Project. *Royal Society Open Science* 10, 191375. doi: [10.1098/rsos.191375](https://doi.org/10.1098/rsos.191375). Not read here; its headline figures were verified in the issues pass against Table 1 of the follow-up project's own full text (Walleczek et al. 2025), which gives the Transparent Psi Project at 49.89 %, 99.75 % confidence interval 49.1 to 50.7, in 37,836 erotic trials, one-sided. The participant count of 2,115 that sections 13 and 18 state comes from a search result and is not verified at either paper.
+- Kekecs, Z. et al. (2023). Raising the value of research studies in psychological science by increasing the credibility of research reports: the Transparent Psi Project. *Royal Society Open Science* 10, 191375. doi: [10.1098/rsos.191375](https://doi.org/10.1098/rsos.191375). Not read here; its headline figures were verified in the issues pass against Table 1 of the follow-up project's own full text (Walleczek et al. 2025), which gives the Transparent Psi Project at 49.89 %, 99.75 % confidence interval 49.1 to 50.7, in 37,836 erotic trials, one-sided. The participant count of 2,115 that sections 13 and 18 state comes from a search result and is not verified at either paper. The record carries a publisher correction, 10.1098/rsos.231080, which this study has not read.
 - Valentini, A. (1991). Signal-locality, uncertainty, and the subquantum H-theorem. I. *Physics Letters A* 156(1–2), 5–11. doi:10.1016/0375-9601(91)90116-P. Part II: *Physics Letters A* 158 (1991).
 - Atmanspacher, H., Römer, H. & Walach, H. (2002). Weak quantum theory: complementarity and entanglement in physics and beyond. *Foundations of Physics* 32(3), 379–406. doi:10.1023/A:1014809312397.
 - Lucadou, W. von, Römer, H. & Walach, H. (2007). Synchronistic phenomena as entanglement correlations in generalized quantum theory. *Journal of Consciousness Studies* 14(4), 50–74.
@@ -42657,7 +42989,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Tang, J., LeBel, A., Jain, S. & Huth, A. G. (2023). Semantic reconstruction of continuous language from non-invasive brain recordings. *Nature Neuroscience* 26(5), 858-866. doi:10.1038/s41593-023-01304-9. [Record and abstract read; the finding that subject cooperation is required both to train and to apply the decoder is stated in the abstract, according to PubMed.]
 - Horikawa, T., Tamaki, M., Miyawaki, Y. & Kamitani, Y. (2013). Neural decoding of visual imagery during sleep. *Science* 340(6132), 639-642. doi:10.1126/science.1234330. [Record and abstract read; cited for decoders trained on that same person's waking perception, according to PubMed.]
 - Ganis, G., Rosenfeld, J. P., Meixner, J., Kievit, R. A. & Schendan, H. E. (2011). Lying in the scanner: covert countermeasures disrupt deception detection by functional magnetic resonance imaging. *NeuroImage* 55(1), 312-319. doi:10.1016/j.neuroimage.2010.11.025. [Record and abstract read; the 100% and 33% single-participant accuracies are stated in the abstract, according to PubMed.]
-- Farah, M. J., Hutchinson, J. B., Phelps, E. A. & Wagner, A. D. (2014). Functional MRI-based lie detection: scientific and societal challenges. *Nature Reviews Neuroscience* 15(2), 123-131. doi:10.1038/nrn3665. [Record and abstract read; cited only for the state of the field and its legal standing, not for any number. A correction was published at *Nat Rev Neurosci* 15(4), 278.]
+- Farah, M. J., Hutchinson, J. B., Phelps, E. A. & Wagner, A. D. (2014). Functional MRI-based lie detection: scientific and societal challenges. *Nature Reviews Neuroscience* 15(2), 123-131. doi:10.1038/nrn3665. [Record and abstract read; cited only for the state of the field and its legal standing, not for any number. A correction was published at *Nat Rev Neurosci* 15(4), 278.] The record carries an erratum, 10.1038/nrn3702, which this study has not read.
 - Slotnick, S. D. & Schacter, D. L. (2004). A sensory signature that distinguishes true from false memories. *Nature Neuroscience* 7(6), 664-672. doi: [10.1038/nn1252](https://doi.org/10.1038/nn1252). [Record and abstract read; the signature in early visual cortex and the statement that it may not be accessible to conscious awareness are both in the abstract, according to PubMed. The authors' further analyses suggested the early-visual difference reflected repetition priming, which open check 36 records as the limit on borrowing it.]
 - Anderson, M. C. & Green, C. (2001). Suppressing unwanted memories by executive control. *Nature* 410(6826), 366-369. doi:10.1038/35066572. [Record and abstract read, according to PubMed.]
 - von Hippel, W. & Trivers, R. (2011). The evolution and psychology of self-deception. *Behavioral and Brain Sciences* 34(1), 1-16, with commentary to p. 56. doi:10.1017/S0140525X10001354. [Record and abstract read; a target article, cited as an argument and not as a measurement, according to PubMed.]
@@ -42676,16 +43008,21 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Schwartz, E. L. (1977). Spatial mapping in the primate sensory projection. *Biological Cybernetics* 25, 181–194.
 - Ermentrout, G. B. & Cowan, J. D. (1979). A mathematical theory of visual hallucination patterns. *Biological Cybernetics* 34, 137–150.
 - Bressloff, P. C., Cowan, J. D., Golubitsky, M., Thomas, P. J. & Wiener, M. C. (2001). Geometric visual hallucinations, Euclidean symmetry and the functional architecture of striate cortex. *Philosophical Transactions of the Royal Society B* 356, 299–330.
-- Tamekue, C., Prandi, D. & Chitour, Y. (2022). Reproducing sensory induced hallucinations via neural fields. arXiv:2207.03901 [preprint]. No journal version is listed on arXiv. The same results appear in two published papers, which is what the sections cite:
+- Tamekue, C., Prandi, D. & Chitour, Y. (2022). Reproducing sensory induced hallucinations via neural fields. arXiv:2207.03901 [preprint]. No journal version is listed on arXiv. The same results appear in two published papers, which is what the sections cite: Published version: doi:10.1109/icip46576.2022.9898022.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2023). Cortical origins of MacKay-type visual illusions: a case for the non-linearity. *IFAC-PapersOnLine* 56(2), doi:10.1016/j.ifacol.2023.10.1613 (conference proceedings, so reviewed but lighter than a journal paper; abstract read, journal record from the arXiv listing for arXiv:2212.04827). This is the MacKay-effect paper, and its own finding is that the MacKay effect is essentially linear.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2024). Reproducibility via neural fields of visual illusions induced by localized stimuli. *Discrete and Continuous Dynamical Systems - B*, doi:10.3934/dcdsb.2024135 (abstract read, journal record from the arXiv listing for arXiv:2401.09108). This is the Billock and Tsou paper, and its own finding is that the nonlinearity of the neural response is what matters for the funnel pattern.
 - Blackmore, S. & Troscianko, T. (1989). The physiology of the tunnel. *Journal of Near-Death Studies* 8, 15–28.
+- Horton, J. C. & Hoyt, W. F. (1991). The representation of the visual field in human striate cortex: a revision of the classic Holmes map. *Archives of Ophthalmology* 109, 816–824. The linear magnification factor $M(E)=17.3/(E+0.75)$ mm per degree used in section 14 and toy 14.2 is this paper's fit. Only the record and secondary reproductions of the fit were read, not the paper itself.
+- Drab, K. J. (1981). The tunnel experience: reality or hallucination? *Anabiosis* 1(2), 126–152. The 71 tunnel reports, their illumination, form, length, diameter and movement, and the 22 of 30 who saw the light grow larger. Read through its figures as reported by Holden & Loseu (2015) and by a later retrieval of the paper's own passages, not the whole paper.
+- Holden, J. M. & Loseu, S. (2015). *Journal of Near-Death Studies* 34(1), 27–43. A single case, one man with a G-force, a near-death and an after-death experience, which is the source of the claim that the first dimmed where the others stayed bright. The authors name the sample of one as a limitation. Read as its record and its quoted passages.
+- Schira, M. M. et al. (2007) and Duncan, R. O. & Boynton, G. M. (2003). Two later fits of human cortical magnification, $19.2/(E+0.77)$ and $9.81E^{-0.83}$, used in toy 14.2 only to show that the shape of the predicted expansion does not depend on which fit is taken. Read as their fitted constants, reported in Horton and Hoyt's successors, not as papers.
+- Martial, C. et al. (2017). 154 near-death narratives coded for the order of their features, cited in section 14 and open check 53 for what has and has not been coded. Read as its record.
 - Whinnery, J. E. (1997). Psychophysiologic correlates of unconsciousness and near-death experiences. *Journal of Near-Death Studies* 15(4), 231–258.
 - Ring, K. & Cooper, S. (1997). Near-death and out-of-body experiences in the blind: a study of apparent eyeless vision. *Journal of Near-Death Studies* 16(2), 101–147.
 - Einstein, A. & Rosen, N. (1935). The particle problem in the general theory of relativity. *Physical Review* 48, 73.
 - Morris, M. S. & Thorne, K. S. (1988). Wormholes in spacetime and their use for interstellar travel. *American Journal of Physics* 56, 395.
-- Gao, P., Jafferis, D. L. & Wall, A. C. (2017). Traversable wormholes via a double trace deformation. *JHEP* 2017(12), 151. arXiv:1608.05687 (August 2016).
-- Freivogel, B., Galante, D. A., Nikolakopoulou, D. & Rotundo, A. (2019). Traversable wormholes in AdS and bounds on information transfer. arXiv:1907.13140.
+- Gao, P., Jafferis, D. L. & Wall, A. C. (2017). Traversable wormholes via a double trace deformation. *JHEP* 2017(12), 151. arXiv:1608.05687 (August 2016). Published version: doi:10.1007/JHEP12(2017)151.
+- Freivogel, B., Galante, D. A., Nikolakopoulou, D. & Rotundo, A. (2019). Traversable wormholes in AdS and bounds on information transfer. arXiv:1907.13140. Published version: doi:10.1007/JHEP01(2020)050.
 
 **15. Proposed tunnel framework**
 - Ellis, H. G. (1973). Ether flow through a drainhole: a particle model in general relativity. *Journal of Mathematical Physics* 14(1), 104–118.
@@ -42697,26 +43034,26 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Bekenstein, J. D. (1973). Black holes and entropy. *Physical Review D* 7(8), 2333–2346. Bound on information: Bekenstein (1981), *Physical Review D* 23(2), 287–298.
 - Price, R. H. (1972). Nonspherical perturbations of relativistic gravitational collapse. I. Scalar and gravitational perturbations. *Physical Review D* 5(10), 2419–2438.
 - LIGO, Virgo and KAGRA Collaborations (2026). GWTC-4.0: Tests of General Relativity. III. Tests of the remnants. arXiv:2603.19021 [preprint].
-- Lewis, G. F. & Kwan, J. (2007). No way back: maximizing survival time below the Schwarzschild event horizon. *Publications of the Astronomical Society of Australia* 24, 46. arXiv:0705.1029.
-- Hamilton, A. J. S. & Polhemus, G. (2010). Stereoscopic visualization in curved spacetime: seeing deep inside a black hole. *New Journal of Physics* 12, 123027. arXiv:1012.4043.
+- Lewis, G. F. & Kwan, J. (2007). No way back: maximizing survival time below the Schwarzschild event horizon. *Publications of the Astronomical Society of Australia* 24, 46. arXiv:0705.1029. Published version: doi:10.1071/AS07012.
+- Hamilton, A. J. S. & Polhemus, G. (2010). Stereoscopic visualization in curved spacetime: seeing deep inside a black hole. *New Journal of Physics* 12, 123027. arXiv:1012.4043. Published version: doi:10.1088/1367-2630/12/12/123027.
 - Susskind, L., Thorlacius, L. & Uglum, J. (1993). The stretched horizon and black hole complementarity. *Physical Review D* 48, 3743. arXiv:hep-th/9306069.
 - Page (1993), Maldacena & Susskind (2013), Penington (2020) and Almheiri, Engelhardt, Marolf & Maxfield (2019), as in section 12.
 - Page, D. N. (1976). Particle emission rates from a black hole: massless particles from an uncharged, nonrotating hole. *Physical Review D* 13, 198.
-- Page, D. N. (2013). Time dependence of Hawking radiation entropy. *Journal of Cosmology and Astroparticle Physics* 09, 028. arXiv:1301.4995.
-- Hayden, P. & Preskill, J. (2007). Black holes as mirrors: quantum information in random subsystems. *JHEP* 0709:120. arXiv:0708.4025.
-- Sekino, Y. & Susskind, L. (2008). Fast scramblers. *JHEP* 0810:065. arXiv:0808.2096.
-- Almheiri, A., Marolf, D., Polchinski, J. & Sully, J. (2013). Black holes: complementarity or firewalls? *JHEP* 2013(2), 62. arXiv:1207.3123 (July 2012).
+- Page, D. N. (2013). Time dependence of Hawking radiation entropy. *Journal of Cosmology and Astroparticle Physics* 09, 028. arXiv:1301.4995. Published version: doi:10.1088/1475-7516/2013/09/028.
+- Hayden, P. & Preskill, J. (2007). Black holes as mirrors: quantum information in random subsystems. *JHEP* 0709:120. arXiv:0708.4025. Published version: doi:10.1088/1126-6708/2007/09/120.
+- Sekino, Y. & Susskind, L. (2008). Fast scramblers. *JHEP* 0810:065. arXiv:0808.2096. Published version: doi:10.1088/1126-6708/2008/10/065.
+- Almheiri, A., Marolf, D., Polchinski, J. & Sully, J. (2013). Black holes: complementarity or firewalls? *JHEP* 2013(2), 62. arXiv:1207.3123 (July 2012). Published version: doi:10.1007/JHEP02(2013)062.
 - Mathur, S. D. (2005). The fuzzball proposal for black holes: an elementary review. *Fortschritte der Physik* 53, 793. arXiv:hep-th/0502050.
-- Almheiri, A., Hartman, T., Maldacena, J., Shaghoulian, E. & Tajdini, A. (2021). The entropy of Hawking radiation. *Reviews of Modern Physics* 93, 035002. arXiv:2006.06872 (June 2020).
+- Almheiri, A., Hartman, T., Maldacena, J., Shaghoulian, E. & Tajdini, A. (2021). The entropy of Hawking radiation. *Reviews of Modern Physics* 93, 035002. arXiv:2006.06872 (June 2020). Published version: doi:10.1103/RevModPhys.93.035002.
 - Walleghem, L. (2025). Wigner's friend's black hole adventure: an argument for complementarity? arXiv:2507.05369.
 - Penrose, R. (2010). *Cycles of Time: An Extraordinary New View of the Universe*. Bodley Head; ch. 3.4 on information loss in black holes (as cited by Eckstein, M. (2023), Conformal cyclic cosmology, gravitational entropy and quantum information, *General Relativity and Gravitation* 55, 26).
-- Abedi, J., Dykaar, H. & Afshordi, N. (2017). Echoes from the abyss. *Physical Review D* 96, 082004. arXiv:1612.00266.
-- Cardoso, V. & Pani, P. (2019). Testing the nature of dark compact objects: a status report. *Living Reviews in Relativity* 22, 4. arXiv:1904.05363.
-- Event Horizon Telescope Collaboration (2019). First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole. *ApJL* 875, L1. arXiv:1906.11238.
+- Abedi, J., Dykaar, H. & Afshordi, N. (2017). Echoes from the abyss. *Physical Review D* 96, 082004. arXiv:1612.00266. Published version: doi:10.1103/PhysRevD.96.082004.
+- Cardoso, V. & Pani, P. (2019). Testing the nature of dark compact objects: a status report. *Living Reviews in Relativity* 22, 4. arXiv:1904.05363. Published version: doi:10.1007/s41114-019-0020-4.
+- Event Horizon Telescope Collaboration (2019). First M87 Event Horizon Telescope results. I. The shadow of the supermassive black hole. *ApJL* 875, L1. arXiv:1906.11238. Published version: doi:10.3847/2041-8213/ab0ec7.
 - NASA (n.d.). *History of Research in Space Biology and Biodynamics*, part IV, on the Air Force deceleration programme: "forces up to roughly 46 g's at 500 g's per second rate of onset", human runs lasting ".15 to .42 second". Primary papers listed there and not read here: Stapp, J. P. (1955), Effects of mechanical force on living tissues I, *Journal of Aviation Medicine* 26, 273; Stapp, J. P. (1957), Human tolerance to deceleration, *American Journal of Surgery* 93, 739.
 - Shemmer, O., Netzer, H., Maiolino, R., Oliva, E., Croom, S., Corbett, E. & di Fabrizio, L. (2004). Near-infrared spectroscopy of high-redshift active galactic nuclei. I. A metallicity-accretion rate relationship. *ApJ* 614, 547. arXiv:astro-ph/0406559. Cited here only for its warning that C IV line widths "may be unreliable and can give spurious masses" for individual sources, which is the usual basis for the largest quoted black hole masses.
 
-- Touboul, P., Métris, G., Rodrigues, M., Bergé, J. et al. (2022). MICROSCOPE mission: final results of the test of the equivalence principle. *Physical Review Letters* 129(12), 121102. arXiv:2209.15487.
+- Touboul, P., Métris, G., Rodrigues, M., Bergé, J. et al. (2022). MICROSCOPE mission: final results of the test of the equivalence principle. *Physical Review Letters* 129(12), 121102. arXiv:2209.15487. Published version: doi:10.1103/PhysRevLett.129.121102.
 - Bain, A. C. & Meaney, D. F. (2000). Tissue-level thresholds for axonal damage in an experimental model of central nervous system white matter injury. *Journal of Biomechanical Engineering* 122(6), 615–622. doi:10.1115/1.1324667. The source of the strain thresholds in section 16 and toy 16.2. In vivo stretch of the adult male guinea pig optic nerve, 70 animals at seven displacements, with logistic regression and ROC curves; Lagrangian strain thresholds of 0.14 conservative, 0.21 optimal and 0.34 liberal for morphological damage, and 0.13, 0.18 and 0.28 for electrophysiological impairment. Abstract read; the figures above are the authors' own, quoted from it.
 - Budday, S., Sommer, G., Birkl, C., Langkammer, C., Haybaeck, J., Kohnert, J., Bauer, M., Paulsen, F., Steinmann, P., Kuhl, E. & Holzapfel, G. A. (2017). Mechanical characterization of human brain tissue. *Acta Biomaterialia* 48, 319–340. doi:10.1016/j.actbio.2016.10.036 (e-pub 27 October 2016). The source of the brain's elastic modulus in toy 16.2: shear, compression and tension on the same human specimen, fitted with a modified one-term Ogden model giving a shear modulus of 0.4 to 1.4 kPa. Abstract read. The step from shear modulus to Young's modulus, $E=3G$ for an incompressible solid, is this study's own and is stated in the toy.
 - Misner, C. W., Thorne, K. S. & Wheeler, J. A. (1973). *Gravitation*. W. H. Freeman. Listed for context only. The study had cited it for the late-time luminosity of a collapsing body, $L\propto e^{-t/(3\sqrt3\,GM/c^3)}$, but could not confirm the section or equation; section 16 now derives that rate from the circular null orbit instead (toy 16.1), so nothing here rests on this book.
@@ -42728,7 +43065,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Morris & Thorne (1988), Gao, Jafferis & Wall (2017), as in section 14.
 
 **17. NDE tunnel against known physics**
-- Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science Advances* 6, eaaz1310. arXiv:1907.04329.
+- Johnson, M. D. et al. (2020). Universal interferometric signatures of a black hole's photon ring. *Science Advances* 6, eaaz1310. arXiv:1907.04329. Published version: doi:10.1126/sciadv.aaz1310.
 - Whinnery (1997), as in section 14.
 - McKinley, J. M. & Doherty, P. (1979). In search of the "starbow": the appearance of the starfield from a relativistic spaceship. *American Journal of Physics* 47(4), 309–315.
 - Hamilton & Polhemus (2010), Ermentrout & Cowan (1979), Bressloff et al. (2001), Blackmore & Troscianko (1989), Tamekue et al. (2022) and Cai et al. (2023), as in sections 14 to 16.
@@ -42737,15 +43074,15 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Minkowski, H. (1908). Raum und Zeit. Lecture, Cologne; in *The Principle of Relativity* (Dover, 1952).
 - Putnam, H. (1967). Time and physical geometry. *Journal of Philosophy* 64, 240–247.
 - Page, D. N. & Wootters, W. K. (1983). Evolution without evolution: dynamics described by stationary observables. *Physical Review D* 27, 2885.
-- Moreva, E. et al. (2014). Time from quantum entanglement: an experimental illustration. *Physical Review A* 89, 052122. arXiv:1310.4691.
-- Giacomini, F., Castro-Ruiz, E. & Brukner, Č. (2019). Quantum mechanics and the covariance of physical laws in quantum reference frames. *Nature Communications* 10, 494. arXiv:1712.07207.
+- Moreva, E. et al. (2014). Time from quantum entanglement: an experimental illustration. *Physical Review A* 89, 052122. arXiv:1310.4691. Published version: doi:10.1103/PhysRevA.89.052122.
+- Giacomini, F., Castro-Ruiz, E. & Brukner, Č. (2019). Quantum mechanics and the covariance of physical laws in quantum reference frames. *Nature Communications* 10, 494. arXiv:1712.07207. Published version: doi:10.1038/s41467-018-08155-0.
 - Bohm, D. (1980). *Wholeness and the Implicate Order*. Routledge.
 - Wheeler & Feynman (1945) and Cramer (1986), as in section 11; Targ & Puthoff (1974), Marks & Kammann (1978) and Milton & Wiseman (1999), as in section 13; Parnia et al. (2014), as in section 14.
 - Aharonov, Y., Bergmann, P. G. & Lebowitz, J. L. (1964). Time symmetry in the quantum process of measurement. *Physical Review* 134, B1410.
 - Aharonov, Y., Albert, D. Z. & Vaidman, L. (1988). How the result of a measurement of a component of the spin of a spin-1/2 particle can turn out to be 100. *Physical Review Letters* 60, 1351.
 - Cleve, R., Gottesman, D. & Lo, H.-K. (1999). How to share a quantum secret. *Physical Review Letters* 83, 648.
-- Almheiri, A., Dong, X. & Harlow, D. (2015). Bulk locality and quantum error correction in AdS/CFT. *JHEP* 04, 163. arXiv:1411.7041.
-- Zurek, W. H. (2009). Quantum Darwinism. *Nature Physics* 5, 181–188. arXiv:0903.5082.
+- Almheiri, A., Dong, X. & Harlow, D. (2015). Bulk locality and quantum error correction in AdS/CFT. *JHEP* 04, 163. arXiv:1411.7041. Published version: doi:10.1007/JHEP04(2015)163.
+- Zurek, W. H. (2009). Quantum Darwinism. *Nature Physics* 5, 181–188. arXiv:0903.5082. Published version: doi:10.1038/nphys1202.
 - Pearson, J. (2019). The human imagination: the cognitive neuroscience of visual mental imagery. *Nature Reviews Neuroscience* 20, 624–634.
 - Tart, C. T., Puthoff, H. E. & Targ, R. (1980). Information transmission in remote viewing experiments. *Nature* 284, 191.
 - Hyman, R. (1977). Cold reading: how to convince strangers that you know all about them. *The Zetetic* 1(2), 18–37.
@@ -42763,28 +43100,28 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Vazza, F. & Feletti, A. (2020). The quantitative comparison between the neuronal network and the cosmic web. *Frontiers in Physics* 8, 525731.
 - Beggs, J. M. & Plenz, D. (2003). Neuronal avalanches in neocortical circuits. *Journal of Neuroscience* 23, 11167–11177.
 - Sethna, J. P., Dahmen, K. A. & Myers, C. R. (2001). Crackling noise. *Nature* 410, 242–250. arXiv:cond-mat/0102091.
-- Touboul, J. & Destexhe, A. (2017). Power-law statistics and universal scaling in the absence of criticality. *Physical Review E* 95, 012413. arXiv:1503.08033.
+- Touboul, J. & Destexhe, A. (2017). Power-law statistics and universal scaling in the absence of criticality. *Physical Review E* 95, 012413. arXiv:1503.08033. Published version: doi:10.1103/PhysRevE.95.012413.
 - Fontenele, A. J., de Vasconcelos, N. A. P., Feliciano, T., Aguiar, L. A. A., Soares-Cunha, C., Coimbra, B., Dalla Porta, L., Ribeiro, S., Rodrigues, A. J., Sousa, N., Carelli, P. V. & Copelli, M. (2019). Criticality between cortical states. *Physical Review Letters* 122, 208101. doi:10.1103/PhysRevLett.122.208101. Read as its PubMed record and abstract (PMID 31172737); the full text was not read, so the exponent values and the slope of the linear relation are taken from the abstract's statements only, which give the direction of the result and not the numbers.
 - Carvalho, T. T. A., Fontenele, A. J., Girardi-Schappo, M., Feliciano, T., Aguiar, L. A. A., Silva, T. P. L., de Vasconcelos, N. A. P., Carelli, P. V. & Copelli, M. (2020). Subsampled directed-percolation models explain scaling relations experimentally observed in the brain. *Frontiers in Neural Circuits* 14, 576727. doi:10.3389/fncir.2020.576727. Read as its PubMed record and abstract (PMID 33519388); the full text was not read. The abstract states that subsampling the model and adjusting the time bin are sufficient to change the apparent exponents, which is the claim used here.
 - Rybarsch, M. & Bornholdt, S. (2014). Avalanches in self-organized critical neural networks: a minimal model for the neural SOC universality class. *PLoS ONE* 9, e93090. doi:10.1371/journal.pone.0093090. Read as its PubMed record and abstract (PMID 24743324); the full text was not read. Cited only for the point that a scaling relation between exponents, and not a single exponent, is what fixes a universality class.
 - Planck Collaboration (2020). Planck 2018 results VI: cosmological parameters. *Astronomy & Astrophysics* 641, A6. arXiv:1807.06209.
 - Meshulam, L., Gauthier, J. L., Brody, C. D., Tank, D. W. & Bialek, W. (2019). Coarse graining, fixed points, and scaling in a large population of neurons. *Physical Review Letters* 123, 178103. arXiv:1812.11904.
 - Stringer, C., Pachitariu, M., Steinmetz, N., Carandini, M. & Harris, K. D. (2019). High-dimensional geometry of population responses in visual cortex. *Nature* 571, 361–365.
-- Carrasco, J. J. M., Hertzberg, M. P. & Senatore, L. (2012). The effective field theory of cosmological large scale structures. *JHEP* 09, 082. arXiv:1206.2926.
+- Carrasco, J. J. M., Hertzberg, M. P. & Senatore, L. (2012). The effective field theory of cosmological large scale structures. *JHEP* 09, 082. arXiv:1206.2926. Published version: doi:10.1007/JHEP09(2012)082.
 - Prigogine, I. & Nicolis, G. (1977). *Self-Organization in Nonequilibrium Systems*. Wiley.
 - Attwell, D. & Laughlin, S. B. (2001). An energy budget for signaling in the grey matter of the brain. *Journal of Cerebral Blood Flow and Metabolism* 21, 1133–1145. doi:10.1097/00004647-200110000-00001. Read as its PubMed record and abstract (PMID 11598490). The abstract gives the budget shares (action potentials 47 %, postsynaptic effects of glutamate 34 %, resting potential 13 %, glutamate recycling 3 %) and the figure used in toy 19.4, that one extra action potential per cortical neuron per second raises oxygen consumption by 145 mL per 100 g of grey matter per hour. Rodent brain; the full text was not read.
 - Lennie, P. (2003). The cost of cortical computation. *Current Biology* 13, 493–497. doi:10.1016/s0960-9822(03)00135-0. Read as its PubMed record and abstract (PMID 12646132). Cited for the abstract's conclusion that the cost of a single spike is high enough to limit the number of neurons substantially active at once, possibly to fewer than 1 %. The full text was not read.
-- England, J. L. (2013). Statistical physics of self-replication. *Journal of Chemical Physics* 139, 121923. arXiv:1209.1179.
+- England, J. L. (2013). Statistical physics of self-replication. *Journal of Chemical Physics* 139, 121923. arXiv:1209.1179. Published version: doi:10.1063/1.4818538.
 - Chaisson, E. J. (2001). *Cosmic Evolution: The Rise of Complexity in Nature*. Harvard University Press.
 - Chaisson, E. J. (2014). The natural science underlying big history. *The Scientific World Journal* 2014, 384912. doi:10.1155/2014/384912.
 - Alkire, M. T. et al. (1995). Cerebral metabolism during propofol anesthesia in humans studied with positron emission tomography. *Anesthesiology* 82(2), 393–403.
 - Maquet, P. et al. (1990). Cerebral glucose utilization during sleep-wake cycle in man determined by positron emission tomography and [18F]2-fluoro-2-deoxy-D-glucose method. *Brain Research* 513(1), 136–143.
 - Laureys, S., Owen, A. M. & Schiff, N. D. (2004). Brain function in coma, vegetative state, and related disorders. *Lancet Neurology* 3(9), 537–546. doi:10.1016/S1474-4422(04)00852-X.
 - Friston, K. (2019). A free energy principle for a particular physics. arXiv:1906.10184.
-- Fields, C., Friston, K., Glazebrook, J. F. & Levin, M. (2022). A free energy principle for generic quantum systems. *Progress in Biophysics and Molecular Biology* 173, 36–59. arXiv:2112.15242.
+- Fields, C., Friston, K., Glazebrook, J. F. & Levin, M. (2022). A free energy principle for generic quantum systems. *Progress in Biophysics and Molecular Biology* 173, 36–59. arXiv:2112.15242. Published version: doi:10.1016/j.pbiomolbio.2022.05.006.
 - Gibbons, G. W. & Hawking, S. W. (1977). Cosmological event horizons, thermodynamics, and particle creation. *Physical Review D* 15, 2738.
 - Smolin, L. (1992). Did the universe evolve? *Classical and Quantum Gravity* 9, 173–191; Smolin, L. (1997). *The Life of the Cosmos*. Oxford University Press.
-- Brown, G. E., Lee, C.-H. & Rho, M. (2008). Kaon condensation, black holes and cosmological natural selection. *Physical Review Letters* 101, 091101. arXiv:0802.2997.
+- Brown, G. E., Lee, C.-H. & Rho, M. (2008). Kaon condensation, black holes and cosmological natural selection. *Physical Review Letters* 101, 091101. arXiv:0802.2997. Published version: doi:10.1103/PhysRevLett.101.091101.
 - Demorest, P. B. et al. (2010). A two-solar-mass neutron star measured using Shapiro delay. *Nature* 467, 1081–1083; Antoniadis, J. et al. (2013). A massive pulsar in a compact relativistic binary. *Science* 340, 1233232.
 - Lloyd, S. (2002). Computational capacity of the universe. *Physical Review Letters* 88, 237901. arXiv:quant-ph/0110141.
 - Margolus, N. & Levitin, L. B. (1998). The maximum speed of dynamical evolution. *Physica D* 120, 188–195. arXiv:quant-ph/9710043.
@@ -42826,7 +43163,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Guerrer, G. (2017). Consciousness-related interactions in a double-slit optical system. *OSF Preprints*. doi:10.31219/osf.io/zsgwp.
 - Radin, D. & Delorme, A. (2022). Psychophysical effects on an interference pattern in a double-slit optical system: an exploratory analysis of variance. *Journal of Anomalous Experience and Cognition* 2(2). doi:10.31156/jaex.24054.
 - Hiley, B. J., on the algebraic form of Bohm's implicate order (hierarchy of Clifford algebras, states as minimal left ideals). Not read here, and recorded from a search as the reason the layered reading is counted as having mathematics rather than only a picture.
-- Konopka, T., Markopoulou, F. & Severini, S. (2008). Quantum graphity, arXiv:0801.0861. Not read here, and recorded from a search as the one construction in which space emerges from a graph of non-spatial degrees of freedom. Cited in the text as quantum graphity.
+- Konopka, T., Markopoulou, F. & Severini, S. (2008). Quantum graphity, arXiv:0801.0861. Not read here, and recorded from a search as the one construction in which space emerges from a graph of non-spatial degrees of freedom. Cited in the text as quantum graphity. Published version: doi:10.1103/PhysRevD.77.104029.
 - Atmanspacher, H. (2020). Dual-aspect monism and the Pauli-Jung conjecture, *Open Philosophy* 3. Not read here, and recorded from a search as the closest published formal statement of a neutral base with mental and physical aspects.
 - Goff, P., on phenomenal bonding, and Coleman, S., on panqualityism, with Chalmers' objection to each. None read here, and recorded from a search as the state of the combination problem, which that literature names as open.
 - Sierra, M. & Berrios, G. E. (2000). The Cambridge Depersonalization Scale: a new instrument for the measurement of depersonalization. *Psychiatry Research* 93(2), 153-164. According to PubMed, abstract read in full: 35 patients with DSM-IV depersonalization disorder, 22 with anxiety disorders and 20 with temporal lobe epilepsy; the scale separated the depersonalization group from the others, correlated 0.80 with the dissociation scale's depersonalization subscale at P = 0.0007, and reported Cronbach alpha 0.89 and split-half reliability 0.92 ([DOI](https://doi.org/10.1016/s0165-1781(00)00100-1)).
@@ -42840,7 +43177,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Matveyev, Y. (2010). Symbolic computation and digital philosophy in early Ashkenazic Kabbalah. *Judaic Logic*. Not read here, and recorded from a search as the nearest thing to a formal treatment: it reads medieval techniques as graph theory, generative grammars and finite state automata, which is mathematics rather than physics.
 - Ryan, A. & Spottiswoode, S. J. P., as reported in the Society for Psychical Research's Psi Encyclopedia entry on Adrian Ryan (read here; the primary source is a chapter in *Extrasensory Perception: Support, Skepticism and Science*, vol. 1, eds. May & Marwaha, Praeger, not reachable from here, so these figures are secondary). The sidereal relationship was "replicated in fresh data, but the peaks of maximal effect size occurred at different sidereal times (from 13:30 hours to 08:30 hours)", and the overall correlation between geomagnetic activity and 6,000 free-response trials "was not significant", the relationship being "complex and unreliable".
 - Tinsley, J. N., Molodtsov, M. I., Prevedel, R., Wartmann, D., Espigulé-Pons, J., Lauwers, M. & Vaziri, A. (2016). Direct detection of a single photon by humans. *Nature Communications* 7, 12172. doi:10.1038/ncomms12172. PMC4960318, full text read through PubMed Central: correct responses at $0.516\pm0.010$ over 2,420 post-selected single-photon trials from about 30,000 ($P=0.0545$), rising to $0.60\pm0.03$ on 242 high-confidence trials ($P=0.0010$); the paper also reports a priming effect in which an earlier photon raises detection probability for seconds, and notes that the visual system's roughly nine orders of dynamic range are mediated by light-dependent gain modulation.
-- Sinha, U., Couteau, C., Jennewein, T., Laflamme, R. & Weihs, G. (2010). Ruling out multi-order interference in quantum mechanics. *Science* 329, 418–421. arXiv:1007.4193. Preprint read in full: the normalised three-path term $\kappa$ measured as $0.0073\pm0.0018$ with a laser and power meter, $0.0034\pm0.0038$ with an attenuated laser, and $0.0064\pm0.0119$ with a heralded single-photon source, bounding three-path interference below one hundredth of the expected two-path term.
+- Sinha, U., Couteau, C., Jennewein, T., Laflamme, R. & Weihs, G. (2010). Ruling out multi-order interference in quantum mechanics. *Science* 329, 418–421. arXiv:1007.4193. Preprint read in full: the normalised three-path term $\kappa$ measured as $0.0073\pm0.0018$ with a laser and power meter, $0.0034\pm0.0038$ with an attenuated laser, and $0.0064\pm0.0119$ with a heralded single-photon source, bounding three-path interference below one hundredth of the expected two-path term. Published version: doi:10.1126/science.1190545.
 - Wahbeh, H., Radin, D., Yount, G., Woodley of Menie, M. A., Sarraf, M. A. & Karpuj, M. V. (2021). Genetics of psychic ability: a pilot case-control exome sequencing study. *Explore* 18(3), 264–271. doi: [10.1016/j.explore.2021.02.014](https://doi.org/10.1016/j.explore.2021.02.014). Read as the PubMed record; the design, the counts and the authors' own interpretation are quoted from its abstract. The paper reports no statistical test of the variant, so the Fisher exact figures in the synthesis and in toy 20.1 are derived here from the counts it gives.
 - Roe, C. A. & Hitchman, G. (2011). Testing the theory of morphic resonance using recognition for Chinese symbols: a failure to replicate. *Journal of the Society for Psychical Research* 75(4), 211–224. Read as the Heriot-Watt research-portal record, which carries the abstract but no DOI; the paper itself was not read. Robbins and Roe (2010), the study it fails to replicate, was not read either (check 41).
 - Sheldrake's morphic resonance is cited as a proposal rather than to a particular text, since the synthesis prices its form and not any one statement of it.
@@ -42852,24 +43189,24 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Tegmark, M. (2003). Parallel universes. *Scientific American* 288(5), 40–51.
 - Polchinski, J. (1991). Weinberg's nonlinear quantum mechanics and the Einstein-Podolsky-Rosen paradox. *Physical Review Letters* 66, 397–400.
 - Bousso, R. & Polchinski, J. (2000). Quantization of four-form fluxes and dynamical neutralization of the cosmological constant. *JHEP* 06, 006. arXiv:hep-th/0004134.
-- Feeney, S. M., Johnson, M. C., Mortlock, D. J. & Peiris, H. V. (2011). First observational tests of eternal inflation. *Physical Review Letters* 107(7), 071301. arXiv:1012.1995.
+- Feeney, S. M., Johnson, M. C., Mortlock, D. J. & Peiris, H. V. (2011). First observational tests of eternal inflation. *Physical Review Letters* 107(7), 071301. arXiv:1012.1995. Published version: doi:10.1103/PhysRevLett.107.071301.
 - Martel, H., Shapiro, P. R. & Weinberg, S. (1998). Likely values of the cosmological constant. *Astrophysical Journal* 492(1), 29–40. doi:10.1086/305016.
 
 **22. Instant telepathy: what physics would need**
 
 - Deutsch, D. (1991). Quantum mechanics near closed timelike lines. *Physical Review D* 44, 3197–3217.
-- Lloyd, S., Maccone, L., Garcia-Patron, R., Giovannetti, V., Shikano, Y., Pirandola, S., Rozema, L. A., Darabi, A., Soudagar, Y., Shalm, L. K. & Steinberg, A. M. (2011). Closed timelike curves via postselection: theory and experimental test of consistency. *Physical Review Letters* 106, 040403. arXiv:1005.2219.
+- Lloyd, S., Maccone, L., Garcia-Patron, R., Giovannetti, V., Shikano, Y., Pirandola, S., Rozema, L. A., Darabi, A., Soudagar, Y., Shalm, L. K. & Steinberg, A. M. (2011). Closed timelike curves via postselection: theory and experimental test of consistency. *Physical Review Letters* 106, 040403. arXiv:1005.2219. Published version: doi:10.1103/PhysRevLett.106.040403.
 - Salart, D., Baas, A., Branciard, C., Gisin, N. & Zbinden, H. (2008). Testing the speed of "spooky action at a distance". *Nature* 454, 861–864.
 - Bancal, J.-D., Pironio, S., Acín, A., Liang, Y.-C., Scarani, V. & Gisin, N. (2012). Quantum non-locality based on finite-speed causal influences leads to superluminal signalling. *Nature Physics* 8(12), 867–870. doi:10.1038/nphys2460.
 - Hämäläinen et al. (1993), as in section 13.
-- Yin, J., Cao, Y., Yong, H.-L., Ren, J.-G. et al. (2013). Bounding the speed of 'spooky action at a distance'. arXiv:1303.0614. Preprint; no journal reference given in it.
+- Yin, J., Cao, Y., Yong, H.-L., Ren, J.-G. et al. (2013). Bounding the speed of 'spooky action at a distance'. arXiv:1303.0614. Preprint; no journal reference given in it. Published version: doi:10.1103/PhysRevLett.110.260407.
 - Pawłowski, M., Paterek, T., Kaszlikowski, D., Scarani, V., Winter, A. & Zukowski, M. (2009). Information causality as a physical principle. *Nature* 461(7267), 1101-1104. doi:10.1038/nature08400.
 - van Dam, W. (2013). Implausible consequences of superstrong nonlocality. *Natural Computing* 12, 9-12. doi:10.1007/s11047-012-9353-6.
 - Weinberg, S. (1989). Testing quantum mechanics. *Annals of Physics* 194(2), 336-386. Cited from the reference list of arXiv:quant-ph/0012041; the paper itself was not read.
 - Gisin, N. (1990). Weinberg's non-local scalar field is a constant of motion. *Physics Letters A* 143, 1. Cited from the same reference list; the paper itself was not read.
 - Abrams, D. S. & Lloyd, S. (1998). Nonlinear quantum mechanics implies polynomial-time solution for NP-complete and #P problems. *Physical Review Letters* 81, 3992. doi:10.1103/PhysRevLett.81.3992.
 - Bollinger, J. J., Heinzen, D. J., Itano, W. M., Gilbert, S. L. & Wineland, D. J. (1991). Atomic physics tests of nonlinear quantum mechanics. In *Atomic Physics 12* (AIP), 461-480.
-- Planck Collaboration (2020). Planck 2018 results I: overview and the cosmological legacy of Planck. *Astronomy & Astrophysics* 641, A1. arXiv:1807.06205.
+- Planck Collaboration (2020). Planck 2018 results I: overview and the cosmological legacy of Planck. *Astronomy & Astrophysics* 641, A1. arXiv:1807.06205. Published version: doi:10.1051/0004-6361/201833880.
 - U.S. Department of Defense (2020). *Global Positioning System Standard Positioning Service Performance Standard*, 5th edition, April 2020. Section 3.4.4 and Table 3.4-4 assert a 95 % global average UTC offset error of 40 ns or less; read through the gps.gov copy, whose text extraction did not reach the table itself, so the 40 ns figure here is the one the 2019 performance analysis quotes as the standard it tests against.
 - Applied Research Laboratories, The University of Texas at Austin (2020). *An Analysis of Global Positioning System (GPS) Standard Positioning Service Performance for 2019*, Technical Report TR-SGL-20-02, 14 May 2020. Section 3.2.8 and Table 3.6 report monthly 95th-percentile global average UTC offset errors from 1.149 ns (January) to 2.198 ns (June), against the standard's 40 ns.
 - Mills, D., Martin, J. (Ed.), Burbank, J. & Kasch, W. (2010). *Network Time Protocol Version 4: Protocol and Algorithms Specification*. RFC 5905, June 2010. The abstract claims a potential accuracy of tens of microseconds on fast local networks and the introduction gives a few hundred microseconds for typical secondary servers and clients there; neither states an accuracy for the public Internet. Cited in the text as RFC 5905.
@@ -42880,7 +43217,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Cirel'son, B. S. (1980). Quantum generalizations of Bell's inequality. *Letters in Mathematical Physics* 4, 93-100. doi:10.1007/BF00417500. Confirmed from the publisher's record; the paper itself was not read, and the $2\sqrt2$ value is derived in toy 24.3 rather than taken from it.
 - Clauser et al. (1969), as in section 24.
 - Libet et al. (1983), Soon et al. (2008), Schurger, Sitt & Dehaene (2012) and Dalkvist, Westerlund & Bierman (2002), as in section 20.
-- Valentini (1991) and Tolman (1917) are listed under section 13; Polchinski (1991) under section 21; Touboul et al. (2022) under section 16; Morris & Thorne (1988) under section 14; Maldacena (1998) under section 23 and Maldacena & Susskind (2013) under section 12; Randall & Sundrum (1999) and Lee et al. (2020) under section 23, the second read through arXiv:2002.11761 for the bounds quoted here.
+- Valentini (1991) and Tolman (1917) are listed under section 13; Polchinski (1991) under section 21; Touboul et al. (2022) under section 16; Morris & Thorne (1988) under section 14; Maldacena (1998) under section 23 and Maldacena & Susskind (2013) under section 12; Randall & Sundrum (1999) and Lee et al. (2020) under section 23, the second read through arXiv:2002.11761 for the bounds quoted here. Published version: doi:10.1103/PhysRevLett.124.101101.
 - Hu, W., Lawson, M., Budker, D., Figueroa, N. L., Jackson Kimball, D. F., Mills, A. P. & Voigt, C. (2020). A network of precision gravimeters as a detector of matter with feeble nongravitational coupling. *European Physical Journal D*. doi:10.1140/epjd/e2020-10069-8. arXiv:1912.01900. [The preprint was read for the instrument figure used here, the $10^{-3}\ \mathrm{nm\,s^{-2}}$ resolution its section 4 quotes as the manufacturer's specification for an observatory superconducting gravimeter. That is a specification quoted in a paper, not a measurement the paper makes, and this study uses it only as the scale of what such an instrument resolves. The journal was identified from the DOI registered on the arXiv record; the publisher's own page was not opened.]
 
 **23. Higher dimensions**
@@ -43018,7 +43355,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Franks, N. P. & Lieb, W. R. (1994). Molecular and cellular mechanisms of general anaesthesia. *Nature* 367(6464), 607–614. doi:10.1038/367607a0. Abstract read: a review, cited here only for its conclusion that anaesthetics act directly on proteins rather than on lipids.
 - Colombo, M. A., Napolitani, M., Boly, M., Gosseries, O., Casarotto, S., Rosanova, M., Brichant, J.-F., Boveroux, P., Rex, S., Laureys, S., Massimini, M., Chieregato, A. & Sarasso, S. (2019). The spectral exponent of the resting EEG indexes the presence of consciousness during unresponsiveness induced by propofol, xenon, and ketamine. *NeuroImage* 189, 631–644. doi:10.1016/j.neuroimage.2019.01.024. Abstract read: three groups of five healthy participants, one agent each, dosed to Ramsay 6; the broad-band exponent fitted over 1–40 Hz with sub-bands 1–20 and 20–40 Hz; the presence of experience settled by delayed subjective report. The abstract gives the direction of every effect and says the exponent was highly correlated with the perturbational complexity index, but no numerical exponent and no correlation coefficient, so this study quotes none. The full text was not read.
 - Shen, P., Da, M. & Shen, Z. (2026). Divergent periodic and aperiodic EEG signatures of propofol versus sevoflurane anesthesia: a comparative neurophysiological study. *Frontiers in Medicine* 13, 1794626. doi:10.3389/fmed.2026.1794626. Abstract read: a retrospective analysis of 44 patients from an open-access clinical database, 27 on propofol and 17 on sevoflurane, during the pharmacological steady state; aperiodic exponents of 2.07 and 2.37 respectively, $p=0.039$. The abstract does not say over which frequency band the exponent was fitted, so the conversions this study derives from the difference are stated per decade of frequency, which does not depend on the band. The full text was not read.
-- Dang, H. B., Maloof, A. C. & Romalis, M. V. (2009). Ultra-high sensitivity magnetic field and magnetization measurements with an atomic magnetometer. arXiv:0910.2206. The copy read carries no journal reference, and the 160 aT/√Hz figure at 40 Hz is quoted from its abstract and gradiometer section.
+- Dang, H. B., Maloof, A. C. & Romalis, M. V. (2009). Ultra-high sensitivity magnetic field and magnetization measurements with an atomic magnetometer. arXiv:0910.2206. The copy read carries no journal reference, and the 160 aT/√Hz figure at 40 Hz is quoted from its abstract and gradiometer section. Published version: doi:10.1063/1.3491215.
 - Hämäläinen et al. (1993), as in section 13, for the field amplitudes and the thermal-noise limit.
 - Lempel & Ziv (1976) is listed under section 29.
 - Casali et al. (2013), the first version of the complexity index, is listed under section 2.

@@ -42,7 +42,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, KB, QE, EPS0, MP  # noqa: E402
 
 KB_EV = 8.617333262e-5           # eV / K, CODATA
-T_BODY = 310.15                  # 37 C
+T_BODY = 310.0  # K, body temperature, the shared value
 T_SILENT = 290.95                # 17.8 C, electrocerebral silence (Stecker 2001)
 # (Q10, low C, high C) as measured, with the interval each one covers
 Q10_MEASURED = [

@@ -2,3 +2,29 @@ cortical speed 0.1 m/s: ring crosses 0.5 -> 90 deg in 779 ms; apparent speed ris
 cortical speed 0.3 m/s: ring crosses 0.5 -> 90 deg in 260 ms; apparent speed rises from 10 to 1784 deg/s
 cortical speed 0.5 m/s: ring crosses 0.5 -> 90 deg in 156 ms; apparent speed rises from 17 to 2974 deg/s
 spreading depolarisation (~3 mm/min): crossing takes 26 min
+
+Shape of the expansion, with the cortical speed unknown:
+  reaching the first 10 deg takes 50.2 % of the whole crossing
+  the last 10 deg take 2.7 %
+    at v =  2.0 mm/s the crossing is  37.06 s, and those shares are unchanged
+    at v =  5.0 mm/s the crossing is  14.83 s, and those shares are unchanged
+    at v = 12.0 mm/s the crossing is   6.18 s, and those shares are unchanged
+  the speed cancels: the shape is a property of the magnification law
+
+The same shape under other published magnification fits:
+  law                                     first 10 deg  last 10 deg  half radius at
+  Horton & Hoyt 1991, 17.3/(E+0.75)              50.2%         2.7%           84.0%
+  Schira 2007, 19.2/(E+0.77)                     50.1%         2.7%           84.0%
+  Duncan & Boynton 2003, 9.81 E^-0.83            46.8%         3.4%           81.0%
+  a power law and two log forms give the same long slow start and late rush,
+  so the prediction does not rest on any one fit
+
+Both candidates accelerate, so acceleration separates nothing:
+  the cortical front reaches half its final radius at 84.0 % of the way through
+  the Ellis throat reaches half its final radius at 99.1 %
+  the normalised curves differ by at most 0.70 of the final radius
+  so a report of watching a tunnel widen over much of the episode favours the
+  cortical front, and one of a sudden opening at the end favours the throat
+
+[figure] the shape is speed-free: the first 10 deg take 50.2 % of the
+         episode and the last 10 deg 2.7 %, at every cortical speed

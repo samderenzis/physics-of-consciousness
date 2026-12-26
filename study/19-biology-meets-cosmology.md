@@ -844,7 +844,7 @@ O2_PER_SPIKE_RATE = 145.0        # mL O2 / 100 g grey matter / h per 1 spike/neu
 MOLAR_VOLUME = 22414.0           # mL per mol, ideal gas at STP
 J_PER_MOL_O2 = 4.78e5            # J per mol O2 oxidising glucose
 NEURONS_PER_G = (5.0e7, 1.0e8)   # rodent grey matter, assumed range
-T_BODY = 310.15                  # K, 37 C
+T_BODY = 310.0  # K, body temperature, the shared value
 P_BRAIN = 20.0                   # W, as in the ladder above
 W_PER_KG_TO_CGS = 1e4                                   # 1 W/kg = 1e7 erg/s / 1e3 g
 

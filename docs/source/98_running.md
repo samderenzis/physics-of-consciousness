@@ -210,6 +210,148 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.6.3 asks of section 16 the question that no identifier check can ask: not whether a
+citation resolves, but whether the paper says what the section says it says. Three did not.
+
+Walleghem (2025) was cited for the conclusion that, if unitarity holds, operations outside
+cannot alter the records of observers inside. The paper sharpens the black hole cloning
+paradox, closes a loophole in it and derives a no-signalling violation from the firewall
+argument. It states nothing of the kind. The reading may still follow from its body, which has
+not been read here, so the section now marks it as this study's reading rather than the paper's
+result.
+
+Price (1972) was cited for a decay exponent of $t^{-(2\ell+3)}$, as though that were one number.
+It is not. An $\ell$-pole already present in the exterior initial data and one that grows during
+the collapse decay at different rates, and the rate differs again between a fixed radius
+outside, future null infinity and the horizon. Which case a brain's infalling field belongs to
+was never settled, and the paper has not been read. That claim was **Established** and is now
+**Contested**, with the ambiguity written into it. The order of magnitude it supports does not
+turn on the exponent, which is the only reason the error was harmless.
+
+The 46 g deceleration figure was carried as an **Established** tolerance. Secondary accounts
+give 46.2 g as the peak of Stapp's single run of December 1954, over a slowdown of about 1.4
+seconds, which is not the 0.15 to 0.42 second durations printed beside it. It is a peak survived
+once by one man. Now **Contested**, and labelled as a peak rather than a limit.
+
+The injury chain keeps its numbers and now states what it assumes. The strains of Bain and
+Meaney (2000) were not measured in the injured animals but inferred from a separate calibration
+of displacement against stretch, and they come from one tissue in one species under dynamic
+stretch, where a tidal load is slow. The modulus of Budday et al. (2017) is a fitted
+hyperelastic parameter, not the relaxed modulus a slow load on viscoelastic tissue wants. Both
+are still the best numbers available and both are now qualified where they are used.
+
+Two things survived the audit. The mass-independence of the final interval holds: near the
+singularity the tidal scale is $2/(9\tau^2)$ in the remaining proper time, with no mass in it, so
+a fixed strain threshold is crossed a fixed time before the end whatever the hole weighs. And
+LeMaitre and Perche (2026) exists and is cited for what it actually shows, a learning agent
+rebuilding causal structure from probe data; an outside search failed to find it where this
+study's own identifier check had already resolved it.
+
+Open check 54 records all three unread papers together, because they share one shape: the
+citation is right, the attribution is not checked, and no gate here can tell the difference.
+
+Version 1.6.2 comes out of a review of the study's own citations and equations, and adds a
+twenty-third gate.
+
+Every identifier in the sources was resolved at its registry: 175 DOIs and 83 arXiv numbers.
+None is fabricated, none fails to resolve, and none has been retracted. Five things were wrong.
+The entry for Umbricht et al. (2000) carried the title of a different paper by the same group,
+the 2002 one in *Biological Psychiatry*, on a DOI whose journal, volume and pages were all
+correct; an earlier pass had confirmed those four fields and not the title. Three cited papers
+carry published corrections that this study had not noticed, and each entry now names the
+correction and says it has not been read. And 41 of the 83 preprints have since appeared in
+journals, so each of those entries now carries its published DOI; one of them is Sekino and
+Susskind, which section 16's scrambling bound rests on.
+
+The core equations were then checked for dimensional consistency, eighteen of them across the
+physics-heavy sections, and all eighteen hold, the two $\beta$ definitions that 1.6.0 added
+among them. That check has a ceiling worth stating: the reduced-Planck-mass fault corrected in
+1.3.0 was dimensionally perfect and still wrong, so dimensional soundness is a floor and not a
+result.
+
+What the equation pass did find was in the constants. `docs/source/shared.tsv` exists so that a
+quantity more than one section uses has one value, and it declares body temperature as 310 K
+"for every thermal figure", naming sections 04 and 08. Section 08's own toy ran at 310.15 K,
+and so did section 19's, while eleven other toys ran at 310. No printed figure moved, which is
+why it survived: the pages agreed with the toys, every gate passed, and the registry disagreed
+with two of them in silence. `check_shared.py` reads the toys only for retired figures in
+docstrings, so nothing had ever held a toy's constants to the registry at all.
+
+A twenty-third gate, `tools/check_shared_constants.py`, now does, and the two toys are at 310.
+The registry says in its own note that 37 C is 310.15 K and that the study rounds throughout,
+so that nobody corrects it back. The gate has a real weakness, stated in its own docstring: it
+knows the toys' spellings for a shared quantity only because they are listed in it by hand, so
+a toy that invents a new name escapes until someone adds it.
+
+Version 1.6.1 tests the prediction 1.6.0 made, against the evidence and against itself, and
+leaves it standing in a narrower form.
+
+The shape does not rest on one magnification fit. Toy 14.2 now runs the same calculation under
+Schira (2007) and under Duncan and Boynton (2003), the second a power law rather than a log
+form: the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three
+fits, and half the final radius is reached at 84.0, 84.0 and 81.0 per cent, against 99.1 for a
+throat approached at constant speed. A different functional form moves the figures and leaves
+the separation.
+
+The expansion is attested, thinly. Drab (1981) is the one corpus that coded for it: of 71 tunnel
+reports, 30 described a light at the centre or end, and 22 of those 30 saw it grow larger while
+moving toward it. Against that, only 5 of the 71 carry any coded change of diameter, and 3 of
+those 5 ran the other way. No rate of growth is recorded anywhere in it.
+
+Two things that looked like trouble are smaller than they looked. The report that a G-force
+tunnel dims where a near-death one stays bright is a single case study, and its authors say so.
+Whinnery's own work, on nearly a thousand episodes, characterises no brightness change in either
+direction. What Whinnery does establish is the sequence - peripheral loss, contraction to tunnel
+vision, blackout - and that is the field closing in from the edge, which is the opposite motion
+to the expanding centre this section describes. Section 14 now says so where it cites him, in
+place of leaving the two to be read as one phenomenon.
+
+The claim that experiencers see objects outside the tunnel with no peripheral loss, which would
+be a real difficulty for a cortical account, carries no case count and no citation where it is
+made. It is recorded here as an argument rather than as evidence, and the section is unchanged
+on its account.
+
+Open check 53 is new, and it is a check on the field rather than on this study. Nobody has coded
+a body of accounts for how a tunnel changes over its course. Feature order has been coded, with
+the tunnel as a single item, and Drab coded whether the light grew. The course of one tunnel -
+how it began, whether it widened evenly or in a rush, whether it ever slowed - has not been
+coded by anyone, on archives that hold thousands of narratives. The prediction 1.6.0 published
+is therefore well posed and untested, and saying which of those two it is matters more than
+either.
+
+Version 1.6.0 adds a prediction to section 14 rather than correcting anything. The cortical
+account of the tunnel has always said that a front crossing V1 at constant speed is seen as an
+expanding ring, and toy 14.2 has always drawn it. What it had not said is that the *shape* of
+that expansion carries no free parameter. Written against the measured magnification factor of
+Horton and Hoyt (1991), the angular radius goes as $(E_0+0.75)e^{vt/17.3}-0.75$, and plotted
+against fraction of elapsed time rather than against seconds the cortical speed cancels
+exactly. Reaching the first 10 degrees takes 50.2 per cent of the episode and the last 10
+degrees take 2.7 per cent, at every speed.
+
+That matters because every other test this section could face needs a duration, and no account
+times its own tunnel. This one does not. It is the first claim here that witness testimony can
+be set against without a stopwatch.
+
+The first form of it was wrong and an outside review caught it. The expansion was posed with
+the front running inward from the periphery, which makes eccentricity fall, so the model
+predicted a shrinking boundary where every account describes a growing one. Toy 14.2 was never
+wrong, having always started at the fovea and run outward; the error was in the restatement,
+not in the code. The second form was wrong too, in the opposite direction: it claimed that
+acceleration distinguishes the cortical front from a traversable throat. It does not. For an
+Ellis throat approached at constant speed both the first and second derivatives of the angular
+radius stay positive the whole way in, so acceleration separates nothing. What separates them
+is how late the rush comes, the cortical front reaching half its final radius 84 per cent of
+the way through the episode and the throat at 99, and that is what the falsifier now says.
+
+The limits entry says what the result rests on: that magnification law, a constant cortical
+speed, the stated start and end eccentricities, an Ellis curve that is a geometric boundary
+with no ray tracing or illumination model behind it, and the assumption that disinhibition
+reads as brightness, which is a claim about perception and not a result. Horton and Hoyt (1991)
+is cited from its record and secondary reproductions of its fit; the paper itself was not read.
+
+The graded-claim count moves from 262 to 263 with the new claim, and the two pages that state
+it were both caught by `tools/check_self_counts.py` rather than by anyone noticing.
+
 Version 1.5.0 corrects a second rendering fault, of the same kind as the first and larger. A
 markdown table ends at the first blank line. The claims registry carried five blank lines inside
 one table of 351 rows, left there to group the rows by section while the file was being written,
@@ -334,6 +476,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 30, the chance agreement (1.5.0) | 16 indicators on a three-level scale, so chance agreement is one third | One third only where both teams mark the three levels evenly. Expected agreement is the two teams' marginals multiplied level by level and summed, so 60/25/15 takes 58 items for the same floor and 80/10/10 takes 132, against 38 for even marks (toy 30.1) | Survives on the condition it always rested on: the 38 is not withdrawn, and it is no longer stated as though the scale fixed it |
 | 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
 | 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
+| Sources, Umbricht 2000 (1.6.2) | Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers | Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. The DOI, journal, volume and pages were right and the title belonged to a different Umbricht paper, the 2002 one in *Biological Psychiatry* | Survives: the figures the study quotes, 27 and 21 per cent in 20 volunteers, are the ketamine paper's, which is the one the DOI names |
 
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**

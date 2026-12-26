@@ -259,3 +259,64 @@ def test_mathematics_may_carry_a_pipe(table_pages):
 def test_the_real_repository_tables_pass():
     """Not a sandbox: the actual sources, as GitHub will receive them."""
     assert load_table_gate().main() == 0
+
+
+# --- toy constants against the shared registry ---
+#
+# shared.tsv declared body temperature as 310 K "for every thermal figure" and named
+# sections 04 and 08. Section 08's own toy ran at 310.15, and so did section 19's, while
+# eleven others ran at 310. No figure moved, every gate passed, and the registry
+# disagreed with two toys in silence. These tests put that shape back.
+
+def load_const_gate():
+    spec = importlib.util.spec_from_file_location(
+        "check_shared_constants", os.path.join(ROOT, "tools", "check_shared_constants.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def toy_tree(tmp_path):
+    gate = load_const_gate()
+    (tmp_path / "docs" / "source").mkdir(parents=True)
+    (tmp_path / "toys" / "08_x").mkdir(parents=True)
+    (tmp_path / "docs" / "source" / "shared.tsv").write_text(
+        "key\tvalue\tmeaning\tsections\tretired\nbody_temp\t310 K\tbody temperature\t04 08\t\n",
+        encoding="utf-8")
+    gate.ROOT = str(tmp_path)
+    gate.SHARED = str(tmp_path / "docs" / "source" / "shared.tsv")
+    return gate, tmp_path
+
+
+def write_toy(folder, body):
+    (folder / "toys" / "08_x" / "01_t.py").write_text(body + "\n", encoding="utf-8")
+
+
+def test_a_matching_constant_passes(toy_tree):
+    gate, folder = toy_tree
+    write_toy(folder, "T_BODY = 310.0  # K")
+    assert gate.main() == 0
+
+
+def test_a_constant_that_disagrees_with_the_registry_is_caught(toy_tree):
+    gate, folder = toy_tree
+    write_toy(folder, "T_BODY = 310.15  # 37 C")
+    assert gate.main() == 1
+
+
+def test_a_constant_the_registry_does_not_name_is_ignored(toy_tree):
+    gate, folder = toy_tree
+    write_toy(folder, "SOME_OTHER = 42.0")
+    assert gate.main() == 0
+
+
+def test_rounding_within_a_part_in_ten_thousand_passes(toy_tree):
+    gate, folder = toy_tree
+    write_toy(folder, "T_BODY = 310.01")
+    assert gate.main() == 0
+
+
+def test_the_real_repository_constants_agree():
+    """Not a sandbox: the actual toys against the actual registry."""
+    assert load_const_gate().main() == 0

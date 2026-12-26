@@ -28,7 +28,7 @@ gamma_freq	40 Hz	the gamma band the field arguments are priced at	01 13 22 31
 brain_mass	1.4 kg	the brain's mass, used in every bound on it	16 22 32 33	
 access_time	0.3 s	how long conscious access takes	05 16 20 31	
 neuron_band	100 Hz	a neuron's own bandwidth	04 13 22	
-body_temp	310 K	body temperature, for every thermal figure	04 08	
+body_temp	310 K	body temperature, for every thermal figure; 37 C is 310.15 K and the study rounds to 310 throughout, which moves no figure here	04 08	
 xor_ring_phi	1.84 bits	the 4-node XOR ring on the toy measure, against PyPhi	02 16	
 ganzfeld_hit	32 %	the hit rate the ganzfeld meta-analyses report	13 18 20 22 32	
 transparent_psi	49.89 %	the Transparent Psi Project's result	13 18 20	

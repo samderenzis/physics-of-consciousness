@@ -36,6 +36,7 @@ jobs:
           python tools/check_zenodo.py
           python tools/check_math_rendering.py
           python tools/check_table_rendering.py
+          python tools/check_shared_constants.py
           python tools/check_labels.py
           python tools/check_grades.py
           python tools/check_verify.py --reconcile

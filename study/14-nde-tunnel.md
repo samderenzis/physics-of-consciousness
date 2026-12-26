@@ -34,6 +34,7 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 - **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. For $\lambda=15$ mm and cortical waves at 0.1 to 0.5 m/s a ring crosses the field in 780 to 160 ms (toy 14.2). Spreading depolarisation is far slower (about 26 min to cross), so it cannot produce the rushing.
 - **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989).
+- **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every cortical speed (toy 14.2). An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 %, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front. Falsifier: a reliably reconstructed expansion whose normalised shape departs materially from that curve. Any such reconstruction has to keep apart a widening tunnel, a rising apparent speed, a brightening light and movement toward a stationary one, which accounts routinely run together. **Derived here.**
 - **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
 
 ### Extrapolation: the tunnel as a real physical structure (*Speculative*)
@@ -65,7 +66,8 @@ $$ds^2=d\rho^2+(\rho^2+b^2)\,d\theta^2$$
 ### Evidence for
 
 - **Peer-reviewed.** **[E]** The form-constant mathematics reproduces drug and flicker imagery in detail (Bressloff et al. 2001). A neural-field model of V1 with the log-polar map also reproduces stimulus-driven hallucinations (the MacKay effect and Billock–Tsou patterns) without needing direction-specific cortical wiring (Tamekue, Prandi & Chitour 2023, 2024). The MacKay effect comes out of the model's linear part and the Billock and Tsou funnel out of its nonlinearity, so the two are reproduced by one model but not by one mechanism.
-- **Replicated.** **[E]** G-force studies show tunnel vision and brief dream-like episodes during induced loss of consciousness (Whinnery 1997).
+- **Replicated.** **[E]** G-force studies show tunnel vision and brief dream-like episodes during induced loss of consciousness (Whinnery 1997). The sequence there is loss of peripheral vision, then contraction to tunnel vision, then blackout, across nearly a thousand episodes: the field closes in from the edge. That is the opposite motion to the expanding bright centre the accounts in this section describe, and the two are listed apart in the timing bullet above for that reason. Whinnery characterises no change in brightness either way; a single case study reports a G-force tunnel dimming where a near-death one stayed bright (Holden & Loseu 2015), which is one subject's words and is recorded here as such.
+- **First-person report.** **[C]** The expansion itself is attested, in the one corpus that coded for it. Of 71 tunnel reports gathered from interviews, correspondence, the British SPR archives, published cases from about 1700 onward and Kenneth Ring's files, 30 described a light at the centre or end, and of those 30, 22 saw it grow larger as they moved toward it (Drab 1981). Against that, only 5 of the 71 carry any coded change of diameter at all, and 3 of those 5 ran the other way, wide then narrowing. Drab records no rate of growth, so the corpus attests that the light grew and says nothing about how. The pool was reports of unusual experiences rather than near-death accounts alone.
 - **Peer-reviewed.** **[C]** Brain activity, including gamma surges, continues briefly after cardiac arrest (Borjigin et al. 2013; Parnia et al. 2023). The 2023 abstract adds the detail that matters here: despite marked cerebral ischemia, with mean regional oxygenation at 43 per cent, normal delta, theta and alpha activity emerged as long as 35 to 60 minutes into resuscitation, which its authors read as a resumption of network-level activity. So the window in which a brain could support an experience during arrest is far wider than the few seconds often assumed, and that cuts against the common claim that the reports must have formed outside the brain because the brain was flat. It is the ordinary account's strongest piece of evidence in this section, and it comes from the same study that found no veridical perception. A search for published criticism of the 2023 human study found none indexed, so the cautions this study states about it, four patients with two of them showing the surge, global hypoxia as a confound and no experience reported by anyone, are its own reading and not the literature's.
 - **First-person report.** **[E]** The accounts themselves are evidence of something, and it is worth saying what. They establish that people who come close to death often have a vivid, structured experience and later describe it in a recognisable vocabulary, which no instrument in this section shows: the EEG work says activity continues, not what it was like. That is why the reports are the explanandum here rather than a nuisance. What they cannot do is settle when the experience happened, because the account is given after recovery and a memory formed at any point in the episode would be told the same way. The prospective studies exist precisely to put a time on it.
 
@@ -197,6 +199,26 @@ through a tube. The toy computes ring radii, apparent speed and the time a
 ring takes to cross the field, for cortical speeds typical of spreading
 activity (0.1-0.5 m/s for travelling waves; spreading depolarisation is
 much slower, mm per minute), with lambda ~ 15 mm.
+
+The second half of the toy asks what survives when the speed is unknown,
+which is the usual case: no account times its own tunnel. Written against
+the measured magnification factor of Horton and Hoyt (1991),
+M(E) = 17.3/(E + 0.75) mm per degree, a front moving outward at constant
+cortical speed gives
+
+    E(t) = (E0 + 0.75) exp(v t / 17.3) - 0.75
+
+and the *shape* of that expansion, plotted against fraction of elapsed time
+rather than against seconds, does not depend on v at all. The cortical speed
+cancels. That matters because it is the one prediction here that a report
+can be tested against without a stopwatch.
+
+A geometric approach is set beside it. For an Ellis throat of radius b0 seen
+from proper radial distance s, the throat subtends arctan(b0/s), and an
+observer closing at constant speed also sees an accelerating expansion:
+d(alpha)/dt and its second derivative are both positive all the way in. So
+acceleration alone separates nothing. What separates them is how late the
+rush comes, and on that the two differ sharply.
 """
 import os
 import sys
@@ -204,11 +226,119 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
+# Horton and Hoyt (1991): linear cortical magnification, mm of V1 per degree
+HH_A, HH_E2 = 17.3, 0.75
+E_START, E_EDGE = 0.5, 90.0     # degrees, matching the panel on the left
+
+
+def eccentricity(t, v, e0=E_START):
+    """Eccentricity of an outward front at constant cortical speed v (mm/s)."""
+    return (e0 + HH_E2) * np.exp(v * t / HH_A) - HH_E2
+
+
+def crossing_time(v, e0=E_START, e1=E_EDGE):
+    """Seconds for that front to go from e0 to e1."""
+    return HH_A / v * np.log((e1 + HH_E2) / (e0 + HH_E2))
+
+
+def time_fraction(e, e0=E_START, e1=E_EDGE):
+    """Share of the whole crossing already spent on reaching eccentricity e.
+
+    The speed cancels, so this is a property of the magnification law alone.
+    """
+    return np.log((e + HH_E2) / (e0 + HH_E2)) / np.log((e1 + HH_E2) / (e0 + HH_E2))
+
+
+def throat_angle(s, b0=1.0):
+    """Angular radius of an Ellis throat of radius b0 at proper distance s."""
+    return np.degrees(np.arctan2(b0, s))
+
+
+def scale_free_block():
+    """What the shape of the expansion says when the speed is unknown."""
+    first_ten = time_fraction(10.0)
+    last_ten = 1.0 - time_fraction(80.0)
+    print()
+    print("Shape of the expansion, with the cortical speed unknown:")
+    print(f"  reaching the first 10 deg takes {100 * first_ten:.1f} % of the whole crossing")
+    print(f"  the last 10 deg take {100 * last_ten:.1f} %")
+    for v in (2.0, 5.0, 12.0):
+        print(f"    at v = {v:4.1f} mm/s the crossing is {crossing_time(v):6.2f} s, "
+              f"and those shares are unchanged")
+    print("  the speed cancels: the shape is a property of the magnification law")
+    return first_ten, last_ten
+
+
+# other published magnification fits, to see whether the shape depends on the law
+OTHER_LAWS = [
+    ("Schira 2007, 19.2/(E+0.77)", "log", (0.77,)),
+    ("Duncan & Boynton 2003, 9.81 E^-0.83", "power", (0.83,)),
+]
+
+
+def frac_log(e, e2, e0=E_START, e1=E_EDGE):
+    """Share of the crossing spent reaching e, for M = a/(E+e2).
+
+    The leading constant cancels in the ratio, so it is not an argument: only the
+    offset e2 shapes the curve.
+    """
+    return np.log((e + e2) / (e0 + e2)) / np.log((e1 + e2) / (e0 + e2))
+
+
+def frac_power(e, b, e0=E_START, e1=E_EDGE):
+    """The same, for M = a E^-b, where x grows as E^(1-b) and so E as t^(1/(1-b))."""
+    q = 1.0 - b
+    return (e ** q - e0 ** q) / (e1 ** q - e0 ** q)
+
+
+def robustness_block():
+    """Does the shape survive a change of magnification law?"""
+    print()
+    print("The same shape under other published magnification fits:")
+    print(f"  {'law':<38}{'first 10 deg':>14}{'last 10 deg':>13}{'half radius at':>16}")
+    rows = [("Horton & Hoyt 1991, 17.3/(E+0.75)", "log", (HH_E2,))] + OTHER_LAWS
+    out = []
+    for label, kind, args in rows:
+        f = frac_log if kind == "log" else frac_power
+        first, last, half = f(10.0, *args), 1 - f(80.0, *args), f(E_EDGE / 2, *args)
+        out.append((label, kind, args, half))
+        print(f"  {label:<38}{100*first:13.1f}%{100*last:12.1f}%{100*half:15.1f}%")
+    print("  a power law and two log forms give the same long slow start and late rush,")
+    print("  so the prediction does not rest on any one fit")
+    return out
+
+
+def half_radius_block():
+    """How late each candidate reaches half its final angular radius."""
+    frac = np.linspace(0.0, 1.0, 4001)
+
+    # cortical: eccentricity against fraction of elapsed time
+    e_cort = (E_START + HH_E2) * ((E_EDGE + HH_E2) / (E_START + HH_E2)) ** frac - HH_E2
+    y_cort = e_cort / E_EDGE
+
+    # Ellis throat: same angular span, constant closing speed, own total time
+    b0 = 1.0
+    s_start = b0 / np.tan(np.radians(E_START))
+    s_end = b0 / np.tan(np.radians(E_EDGE))
+    y_worm = throat_angle(s_start + (s_end - s_start) * frac, b0) / E_EDGE
+
+    half_c = frac[np.argmin(np.abs(y_cort - 0.5))]
+    half_w = frac[np.argmin(np.abs(y_worm - 0.5))]
+    gap = np.max(np.abs(y_cort - y_worm))
+    print()
+    print("Both candidates accelerate, so acceleration separates nothing:")
+    print(f"  the cortical front reaches half its final radius at {100 * half_c:.1f} % of the way through")
+    print(f"  the Ellis throat reaches half its final radius at {100 * half_w:.1f} %")
+    print(f"  the normalised curves differ by at most {gap:.2f} of the final radius")
+    print("  so a report of watching a tunnel widen over much of the episode favours the")
+    print("  cortical front, and one of a sudden opening at the end favours the throat")
+    return frac, y_cort, y_worm, half_c, half_w
+
 
 def main(quick=False):
     lam = 0.015                     # m of cortex per e-fold of eccentricity (illustrative)
     r0, r_edge = 0.5, 90.0          # degrees: foveal start, edge of field
-    fig, ax = plt.subplots(figsize=(6.5, 4))
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.6, 4.2))
     for v in [0.1, 0.3, 0.5]:
         T = lam / v * np.log(r_edge / r0)
         t = np.linspace(0, T, 300)
@@ -221,7 +351,36 @@ def main(quick=False):
     print(f"spreading depolarisation (~3 mm/min): crossing takes {lam / v_sd * np.log(r_edge / r0) / 60:.0f} min")
     ax.set(xlabel="time (ms)", ylabel="ring eccentricity (deg)", title="Constant cortical speed = accelerating tunnel")
     ax.legend()
+
+    first_ten, last_ten = scale_free_block()
+    laws = robustness_block()
+    frac, y_cort, y_worm, half_c, half_w = half_radius_block()
+
+    bx.plot(frac, y_cort, lw=2, color="#2b6cb0", label="cortical front (any speed)")
+    bx.plot(frac, y_worm, lw=2, color="#c05621", ls="--", label="Ellis throat, constant closing speed")
+    q = 1.0 - OTHER_LAWS[1][2][0]
+    e_pow = (E_START**q + (E_EDGE**q - E_START**q) * frac) ** (1.0 / q)
+    bx.plot(frac, e_pow / E_EDGE, lw=1.2, color="#2b6cb0", alpha=0.45, ls=":",
+            label="cortical, Duncan & Boynton fit")
+    bx.axhline(0.5, color="0.6", lw=0.8)
+    for x, c in ((half_c, "#2b6cb0"), (half_w, "#c05621")):
+        bx.plot([x], [0.5], "o", ms=5, color=c, zorder=3)
+    bx.annotate(f"half radius at {100*half_c:.0f} %", xy=(half_c, 0.5), xytext=(-104, 24),
+                textcoords="offset points", fontsize=8, color="#2b6cb0",
+                arrowprops=dict(arrowstyle="-", lw=0.6, color="#2b6cb0"))
+    bx.annotate(f"and at {100*half_w:.0f} %", xy=(half_w, 0.5), xytext=(-58, -30),
+                textcoords="offset points", fontsize=8, color="#742a2a",
+                arrowprops=dict(arrowstyle="-", lw=0.6, color="#c05621"))
+    bx.set(xlabel="fraction of the episode elapsed", ylabel="angular radius / final radius",
+           title="Shape, with the speed divided out", xlim=(0, 1), ylim=(0, 1.02))
+    bx.legend(loc="upper left", fontsize=8)
+    bx.grid(alpha=0.3)
+
+    fig.tight_layout()
     savefig(fig, __file__)
+    print()
+    print(f"[figure] the shape is speed-free: the first 10 deg take {100*first_ten:.1f} % of the")
+    print(f"         episode and the last 10 deg {100*last_ten:.1f} %, at every cortical speed")
 
 
 if __name__ == "__main__":
@@ -235,11 +394,37 @@ cortical speed 0.1 m/s: ring crosses 0.5 -> 90 deg in 779 ms; apparent speed ris
 cortical speed 0.3 m/s: ring crosses 0.5 -> 90 deg in 260 ms; apparent speed rises from 10 to 1784 deg/s
 cortical speed 0.5 m/s: ring crosses 0.5 -> 90 deg in 156 ms; apparent speed rises from 17 to 2974 deg/s
 spreading depolarisation (~3 mm/min): crossing takes 26 min
+
+Shape of the expansion, with the cortical speed unknown:
+  reaching the first 10 deg takes 50.2 % of the whole crossing
+  the last 10 deg take 2.7 %
+    at v =  2.0 mm/s the crossing is  37.06 s, and those shares are unchanged
+    at v =  5.0 mm/s the crossing is  14.83 s, and those shares are unchanged
+    at v = 12.0 mm/s the crossing is   6.18 s, and those shares are unchanged
+  the speed cancels: the shape is a property of the magnification law
+
+The same shape under other published magnification fits:
+  law                                     first 10 deg  last 10 deg  half radius at
+  Horton & Hoyt 1991, 17.3/(E+0.75)              50.2%         2.7%           84.0%
+  Schira 2007, 19.2/(E+0.77)                     50.1%         2.7%           84.0%
+  Duncan & Boynton 2003, 9.81 E^-0.83            46.8%         3.4%           81.0%
+  a power law and two log forms give the same long slow start and late rush,
+  so the prediction does not rest on any one fit
+
+Both candidates accelerate, so acceleration separates nothing:
+  the cortical front reaches half its final radius at 84.0 % of the way through
+  the Ellis throat reaches half its final radius at 99.1 %
+  the normalised curves differ by at most 0.70 of the final radius
+  so a report of watching a tunnel widen over much of the episode favours the
+  cortical front, and one of a sudden opening at the end favours the throat
+
+[figure] the shape is speed-free: the first 10 deg take 50.2 % of the
+         episode and the last 10 deg 2.7 %, at every cortical speed
 ```
 
 ![a travelling cortical wave is seen as rushing down a tunnel](../figures/14_nde_tunnel/02_moving_wave_looming.png)
 
-*Limits:* Prescribed travelling wave; no neural dynamics.
+*Limits:* Prescribed travelling wave; no neural dynamics. The left panel keeps the illustrative 15 mm per e-fold of eccentricity; the right panel uses the measured Horton and Hoyt (1991) factor instead, and the two differ near the fovea because that factor carries the 0.75 degree offset. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
 
 </details>
 
