@@ -28,7 +28,7 @@
 
 **1. Walk round the colours.** The known part is the ruler $g$ of colour differences, and how an arrow is carried over ground that isn't flat **[E]**. The angle it has turned by on coming home adds up the curving $K$ inside the ring:
 
-$$\underbrace{\Omega=\iint K\,dA}_{\text{known}}\qquad\Omega_{\text{judged}}=\underbrace{w}_{\text{new}}\,\Omega .$$
+$$\underbrace{\Omega=\iint K\ dA}_{\text{known}}\qquad\Omega_{\text{judged}}=\underbrace{w}_{\text{new}}\ \Omega .$$
 
 The new term $w$ is 1 when people judge freely and 0 when they judge by opposite words. **Worked:** on four rings of rising colourfulness, the industry's formula for colour difference turns the arrow 26 degrees against the walk, 49 with it, 10 against it and 76 against it. One stretch of the formula, for pale reds and greens, makes it swing like that. Without that stretch it turns 37, 56, 80 and 90, all against the walk.
 
@@ -40,7 +40,7 @@ $x$ is the strength of one link against the wandering. If all of one mind's link
 
 **3. A world that leans toward being noticed.** The known part is the quantum rule for chances **[E]**. The new term is the pull $\chi$ of being noticed:
 
-$$p_i=\frac{\overbrace{|c_i|^2}^{\text{known}}\;\overbrace{e^{\chi a_i}}^{\text{new}}}{\sum_j|c_j|^2e^{\chi a_j}},\qquad a_i=1\text{ if somebody will notice outcome }i,\text{ or else }0 .$$
+$$p_i=\frac{\overbrace{|c_i|^2}^{\text{known}}\ \overbrace{e^{\chi a_i}}^{\text{new}}}{\sum_j|c_j|^2e^{\chi a_j}},\qquad a_i=1\text{ if somebody will notice outcome }i,\text{ or else }0 .$$
 
 **4. The finished book.** The known part is luck. The new term is a small lean $e$ toward what somebody will see, and a lottery magnifies it, because $k$ balls have to match **[P]**:
 

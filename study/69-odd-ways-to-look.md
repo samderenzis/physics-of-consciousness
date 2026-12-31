@@ -26,7 +26,7 @@ Seven tools were borrowed from people who count animals, catch copied exams, stu
 
 **Depth only (the dull rival in three tests).** Person $i$ says yes to feature $j$ with chance $p_{ij}=1/(1+e^{-(\theta_i-b_j)})$, where $\theta_i$ is how much that person reports and $b_j$ how rare the feature is. Someone two steps above a feature says yes 88 % of the time.
 
-**Aftershocks.** The rate of episodes is $\lambda(t)=\mu(t)+\sum_{t_k\lt t}K\,(t-t_k+c)^{-p}$: a background $\mu$ that changes with the stay and the hour, plus a fading push from each earlier episode.
+**Aftershocks.** The rate of episodes is $\lambda(t)=\mu(t)+\sum_{t_k\lt t}K\ (t-t_k+c)^{-p}$: a background $\mu$ that changes with the stay and the hour, plus a fading push from each earlier episode.
 
 ### Results
 

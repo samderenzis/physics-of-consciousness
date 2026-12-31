@@ -16,7 +16,7 @@ Two formulas carry most of the analysis.
 
 **Shannon–Hartley capacity** of any channel:
 
-$$C=B\log_2\!\Big(1+\frac{S}{N}\Big)\quad\text{bits a second}$$
+$$C=B\log_2\Big(1+\frac{S}{N}\Big)\quad\text{bits a second}$$
 
 - $B$: bandwidth (Hz); $S$: received signal power; $N$: noise power in that band.
 
@@ -36,7 +36,7 @@ For the ganzfeld figure of $h=0.32$ with $k=4$, $I=0.0178$ bits per trial: about
 2. **[E]** **Relativity and causality.** "Real time at any distance" means faster than light. In special relativity, a signal that is instantaneous in one frame arrives before it was sent in another, which allows messages to one's own past (the "tachyonic antitelephone", Tolman 1917). Escaping this needs a preferred frame of reference, which no experiment has detected. If a 2026 no-go theorem, so far a single unreviewed preprint, holds, it makes the trade-off precise: any extension of relativity to faster-than-light frames must give up at least one of correlations between sender and receiver, frame-independent probabilities, free choice of inputs in every frame, or the ban on faster-than-light signalling (Sen, Salzger & Vilasini 2026, arXiv:2610.00494 [preprint]). The conclusion of this item does not depend on it: Tolman's argument alone already requires a preferred frame. A telepathy hypothesis that keeps real-time, distance-free transmission must say which one it gives up. Section 62 works this through at real distances: light takes 42 ms across the Earth and 8.3 minutes from the Sun, "now" for a distant target differs between ordinary observers by hours at Proxima Centauri, and remote viewing the Sun gives a timing test that separates "as it is now" from "as its light left".
 3. **[E]** **Inverse-square fall-off and energy.** Every known field from a local source spreads out. Toy 13.2 takes the brain's real magnetic signal (a 10 nA·m current dipole) and a generous $1/r^2$ fall-off: against a quiet 1 pT/√Hz background, capacity drops below 1 bit/s beyond 3.5 cm; with a perfect shielded SQUID receiver at 1 fT/√Hz, beyond about 1.1 m. A channel at constant strength across any distance either draws on a new energy source or is not carried by a field in space at all.
 4. **[E]** **Receiver-only means information without a transmitter.** In physics, information is physical: receiving it needs a physical change at the receiver caused by something that came from the source (Landauer's principle sets a minimum energy cost, $k_BT\ln2$ per erased bit). A receiver that "tunes in" without the sender emitting anything would be reading a record that exists independently of both, which is closer to a hidden shared structure than to a signal.
-5. **[E]** **"Frequency".** In physics a frequency belongs to an oscillation of something. The brain's rhythms (about 1 to 100 Hz) are real, but at 10 Hz an electromagnetic wave has a wavelength of 30,000 km, so a head is a hopeless antenna; the fields stay in the near zone and fall as $1/r^3$ or faster. The Schumann resonances of the Earth–ionosphere cavity (about 7.8 Hz) overlap brain rhythms in frequency, which is sometimes cited as a carrier, but at the scalp the brain's own field is only 2 to 20 times weaker than the Schumann field, and falling as $1/r^3$ it is orders of magnitude too weak beyond a few centimetres to modulate them measurably (field strengths: neuromagnetic signals typically 50 to 500 fT, Hämäläinen et al. 1993; Schumann magnetic fields of order 1 pT, Price 2016). "Frequency" in the hypothesis therefore has to mean something new: a property of a mental state that two minds can match, which toy 13.5 models as a resonance curve $h(\Delta f)=0.25+0.75\,\eta\,e^{-\Delta f^2/2\sigma^2}$.
+5. **[E]** **"Frequency".** In physics a frequency belongs to an oscillation of something. The brain's rhythms (about 1 to 100 Hz) are real, but at 10 Hz an electromagnetic wave has a wavelength of 30,000 km, so a head is a hopeless antenna; the fields stay in the near zone and fall as $1/r^3$ or faster. The Schumann resonances of the Earth–ionosphere cavity (about 7.8 Hz) overlap brain rhythms in frequency, which is sometimes cited as a carrier, but at the scalp the brain's own field is only 2 to 20 times weaker than the Schumann field, and falling as $1/r^3$ it is orders of magnitude too weak beyond a few centimetres to modulate them measurably (field strengths: neuromagnetic signals typically 50 to 500 fT, Hämäläinen et al. 1993; Schumann magnetic fields of order 1 pT, Price 2016). "Frequency" in the hypothesis therefore has to mean something new: a property of a mental state that two minds can match, which toy 13.5 models as a resonance curve $h(\Delta f)=0.25+0.75\ \eta\ e^{-\Delta f^2/2\sigma^2}$.
 
 ### Frameworks that could accommodate it
 
@@ -159,7 +159,7 @@ one has been measured.
 - **Peer-reviewed.** **[E]** Human behavioural throughput is about 10 bits
   per second, and across eleven tasks from memorising binary digits to
   recognising objects it runs from 4.9 to 50 bits a second, while the
-  senses take in around 10$^9$ bits a second (Zheng & Meister 2025, a
+  senses take in around $10^9$ bits a second (Zheng & Meister 2025, a
   *Neuron* review of roughly a century of measurements, according to
   PubMed). The individual figures are that review's, from primary studies
   this study has not read; open check 24 records that.
@@ -180,14 +180,14 @@ one has been measured.
   demand does (toy 13.2).
 - **Derived here.** **[C]** Sharing experience as it feels, rather than its
   reportable content, fails for a different reason again. Through one
-  neuron's 100 Hz band, 10$^9$ bits a second would ask for a signal-to-noise
-  ratio of 10$^{3{,}010{,}300}$. Driving a neuron at 100 mV/mm, the scale of a
+  neuron's 100 Hz band, $10^9$ bits a second would ask for a signal-to-noise
+  ratio of $10^{3{,}010{,}300}$. Driving a neuron at 100 mV/mm, the scale of a
   magnetic stimulation pulse, buys only 1,329 bits a second, because
   capacity grows as the logarithm of power and only linearly with bandwidth.
   It would take about 750,000 neurons addressed independently (toy 13.2).
 - **Derived here.** **[C]** A distant field cannot address them
-  independently. At 40 Hz the wavelength is 7.5 $\times$ 10$^6$ m, so across
-  a 0.2 m head the phase turns by 1.7 $\times$ 10$^{-7}$ radians and the field
+  independently. At 40 Hz the wavelength is $7.5\times10^6$ m, so across
+  a 0.2 m head the phase turns by $1.7\times10^{-7}$ radians and the field
   is uniform to one part in six million. Every neuron sees the same signal,
   so the whole head is one channel however much power arrives. Falsifier:
   show a carrier whose wavelength is short enough to vary across a head and
@@ -256,8 +256,8 @@ says there is something there to find.
   rate calculation never asks for. The early and late visual areas are
   about 4 cm apart, so the reader has to tell two places in one head apart
   rather than merely hear the head. At antipodal range that separation
-  subtends 3.15 $\times$ 10$^{-9}$ radians, and at the 40 Hz carrier the
-  aperture needed to resolve it is 2.9 $\times$ 10$^{15}$ m: 19,400 times
+  subtends $3.15\times10^{-9}$ radians, and at the 40 Hz carrier the
+  aperture needed to resolve it is $2.9\times10^{15}$ m: 19,400 times
   the Earth-Sun distance, about a third of a light year. An aperture the
   size of the Earth resolves 9,114 km at that range, 230 million times
   coarser than the separation it must resolve (toy 13.2).

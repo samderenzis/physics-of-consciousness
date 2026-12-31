@@ -58,7 +58,7 @@ Known physics says $\varepsilon=0$ for a target drawn after the answer. Everythi
 
 **What each route says about $\varepsilon$.** Let $S$ be 1 if the viewer is later shown the picture and 0 if not, $t$ the wait and $d$ the distance.
 
-$$\varepsilon_{\text{future eyes}}=\varepsilon_0\,S\,e^{-t/\tau},\qquad \varepsilon_{\text{author's level}}=\varepsilon_0\ \text{ for every } S,\,t,\,d .$$
+$$\varepsilon_{\text{future eyes}}=\varepsilon_0\ S\ e^{-t/\tau},\qquad \varepsilon_{\text{author's level}}=\varepsilon_0\ \text{ for every } S,\ t,\ d .$$
 
 **In the brain.** If the nudge has size $s$ and the noise is $\sigma$, then $p=\Phi(s/2\sigma)$, where $\Phi$ is the running total of the normal curve and not section 2's integrated information. Being right 55 % of the time needs a nudge of only a quarter of the noise. Quiet can help only by lowering $\sigma$.
 

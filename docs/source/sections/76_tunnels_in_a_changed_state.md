@@ -17,7 +17,7 @@ One question to people who have been there would tell them apart: *"While the li
 
 **The squeezed link.** Lines $D$ from the sliver to the whole take the cheapest form for an energy per volume
 
-$$U(D)=\begin{cases}c\,|D| & |D|\le c\\ \tfrac12D^2+\tfrac12c^2 & |D|>c\end{cases}\qquad\Rightarrow\qquad a=\sqrt{\frac{\Phi}{\pi c}}$$
+$$U(D)=c\ |D|\quad\text{if }|D|\le c,\qquad U(D)=\tfrac12D^2+\tfrac12c^2\quad\text{if }|D|>c,\qquad\Rightarrow\qquad a=\sqrt{\frac{\Phi}{\pi c}}$$
 
 - $\Phi$: number of lines; $c$: how much the stuff dislikes them; $a$: radius of the tube. The toy finds 1.91 where the sum gives 2.00.
 

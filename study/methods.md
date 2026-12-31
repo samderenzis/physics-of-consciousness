@@ -131,7 +131,7 @@ file was written and then widened, and they are listed in
 | 1 mV/mm | the measured field that changes spiking | 04, 13, 22 |
 | 0.11 mV/mm | a neuron's own thermal noise as a field, at the measured CA1 coupling | 04 |
 | 0.12 | mV a field of 1 mV/mm moves a CA1 soma (Bikson et al. 2004) | 04 |
-| 0.48$ mm | size of two hidden dimensions at a true scale of 1 TeV | 36 |
+| $0.48$ mm | size of two hidden dimensions at a true scale of 1 TeV | 36 |
 | 0.268 | mV/mm the everyday claim needs at 10 bits a second | 13 |
 | 3,815 | times the laboratory claim sits under the detection floor | 13, 22 |
 | 98,600 | times distance independence fails the everyday claim | 13 |
@@ -141,7 +141,7 @@ file was written and then widened, and they are listed in
 | 1,724 | trials in the false-memory arm | 32, 33 |
 | 245 trials | trials to settle the pool-size curve at 64 choices | 32, 33 |
 | 0.67 | nanoseconds for the horizon to cross a head | 16 |
-| 1.8\times10^4 | bits a half-hour session can report | 16, 32 |
+| $1.8\times10^4$ | bits a half-hour session can report | 16, 32 |
 | 369.82 | the solar system's speed through the CMB in km/s (Planck 2020) | 22, 33, 62 |
 | 25 ms | one gamma cycle, the study's unit of a conscious moment | 01, 05, 16, 21, 31 |
 | 40 Hz | the gamma band the field arguments are priced at | 01, 13, 22, 31, 62 |
@@ -155,7 +155,7 @@ file was written and then widened, and they are listed in
 | 12,742 km | the antipodal baseline | 62 |
 | 42.5 ms | light delay across the Earth | 22, 62 |
 | 52.4 | microseconds two frames disagree by, antipodal | 22, 33, 62 |
-| 2.9\times10^{42} | the Bekenstein ceiling on a brain, in bits | 16 |
+| $2.9\times10^{42}$ | the Bekenstein ceiling on a brain, in bits | 16 |
 | 74.1 | the preferred-frame offset on Salart's 18 km baseline, in ns | 22 |
 | 4.83 | trials to resolve the swing against a 30 ms button press | 62 |
 | 1.34 | trials to resolve the swing against a 5 ms EEG marker | 62 |
@@ -210,11 +210,11 @@ file was written and then widened, and they are listed in
 | 0.919 | phi in bits of the XOR triad and the copy pair under the exclusion rule | 02, 07, 30 |
 | 1.12 eV | the upper activation energy for cerebral oxygen consumption, the lower being 0.54 | 08, 31 |
 | 1.01 | the radius in units of r_s where outside clocks run ten times fast | 16, 17 |
-| 8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
-| 2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |
-| 67.4$ km/s/Mpc | Planck 2018's Hubble constant, the TT,TE,EE+lowE+lensing value | 33, 35 |
-| 2.4\times10^{-20} | the bound in eV on a non-linear term in quantum mechanics (Bollinger et al. 1991) | 22, 33 |
-| 5.42\times10^{53}$ tries | the tries a square-root search over the 357-bit address space needs | 32, 33 |
+| $8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
+| $2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |
+| $67.4$ km/s/Mpc | Planck 2018's Hubble constant, the TT,TE,EE+lowE+lensing value | 33, 35 |
+| $2.4\times10^{-20}$ | the bound in eV on a non-linear term in quantum mechanics (Bollinger et al. 1991) | 22, 33 |
+| $5.42\times10^{53}$ tries | the tries a square-root search over the 357-bit address space needs | 32, 33 |
 | 151 | nodes a repertoire-per-partition accounting of phi allows in a lifetime of computing | 02, 19 |
 | 252 nodes | nodes a single-cost-per-partition accounting of phi allows in a lifetime of computing | 02, 19 |
 | 13.8 | the age of the universe in Gyr, written as billion years in section 19 | 19, 32 |

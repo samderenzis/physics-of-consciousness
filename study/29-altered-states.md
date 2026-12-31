@@ -16,11 +16,11 @@ Altered states are the closest thing consciousness science has to an experiment 
 
 ### Core formula
 
-**Lempel–Ziv complexity.** Binarise a signal's amplitude envelope at its median and count the distinct phrases $c(n)$ found by the LZ76 parser (Lempel & Ziv 1976); normalise by the value for a random string, $C=c(n)\,\log_2 n/n$.
+**Lempel–Ziv complexity.** Binarise a signal's amplitude envelope at its median and count the distinct phrases $c(n)$ found by the LZ76 parser (Lempel & Ziv 1976); normalise by the value for a random string, $C=c(n)\ \log_2 n/n$.
 
 **REBUS.** A Gaussian belief update weights prior and evidence by their precisions,
 
-$$\mu_{\rm post}=\frac{\pi_{\rm prior}\,\mu_{\rm prior}+\pi_{\rm data}\,x}{\pi_{\rm prior}+\pi_{\rm data}}$$
+$$\mu_{\rm post}=\frac{\pi_{\rm prior}\ \mu_{\rm prior}+\pi_{\rm data}\ x}{\pi_{\rm prior}+\pi_{\rm data}}$$
 
 and REBUS says psychedelics lower $\pi_{\rm prior}$ at the top of the hierarchy.
 

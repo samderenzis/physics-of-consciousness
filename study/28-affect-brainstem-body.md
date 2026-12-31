@@ -12,7 +12,7 @@ Mark Solms and Karl Friston joined this to the free-energy principle (section 6)
 
 Free energy is approximated by the precision-weighted error on homeostatic variables $v_i$ with set points $\mu_i$ and precisions $\pi_i$:
 
-$$F=\tfrac12\sum_i \pi_i\,(v_i-\mu_i)^2,\qquad V=-\frac{dF}{dt}$$
+$$F=\tfrac12\sum_i \pi_i\ (v_i-\mu_i)^2,\qquad V=-\frac{dF}{dt}$$
 
 - $V$ is valence: positive when $F$ is falling, negative when it is rising (Joffily & Coricelli 2013 define emotional valence as the rate of change of free energy).
 - Feeling as precision-weighted interoceptive error: in a predictive coder each channel's weight is its Kalman gain $K=P/(P+R)$, with steady-state prior variance $P=\big(Q+\sqrt{Q^2+4QR}\big)/2$ for a channel with drift variance $Q$ and sensory noise $R$. When the body becomes less predictable ($Q$ rises), more of the updating goes to body signals.

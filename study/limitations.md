@@ -113,7 +113,7 @@ The rows are there to help a reader find the physics, not to settle what Aristot
 Whitehead meant.
 
 **A nuclear spin bound is not a bound on every channel.** Section 22 reads Bollinger and
-colleagues' limit on a non-linear term in the $^9$Be$^+$ nuclear spin Hamiltonian as a
+colleagues' limit on a non-linear term in the ⁹Be⁺ nuclear spin Hamiltonian as a
 ceiling on what a signalling extension of quantum mechanics could carry. That step assumes
 the term the spectroscopy bounds is the term that would carry a message. A theory with a
 non-linearity that leaves nuclear spins alone would escape the bound entirely, and no

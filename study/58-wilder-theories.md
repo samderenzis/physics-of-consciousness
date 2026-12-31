@@ -12,7 +12,7 @@ The best of them is the walk round the colours (theory 7). It is about the shape
 
 Several of these are one idea in different clothes: go round a loop and see what is left over.
 
-$$\text{leftover}=\oint\omega=\iint K\,dA$$
+$$\text{leftover}=\oint\omega=\iint K\ dA$$
 
 - $\omega$: the rule for carrying something along the path; $K$: how curved, or how unbalanced, the ground is inside it. For colours (7) the leftover is an angle, for rhythms (8) a whole number of turns, for a day (14) a mood.
 - **[E]** The mathematics is standard. **[P]** Reading each as a part of experience is not.
@@ -23,7 +23,7 @@ $$\text{leftover}=\oint\omega=\iint K\,dA$$
 
 **Formula.** With $g$ the metric of colour difference and $K$ its curvature,
 
-$$\Delta\alpha=\oint\omega=\iint K\,dA$$
+$$\Delta\alpha=\oint\omega=\iint K\ dA$$
 
 $\Delta\alpha$ is the angle the arrow has turned, $\omega$ the rule for carrying it, and the right side the total curvature inside the loop.
 
@@ -81,7 +81,7 @@ $\phi$ is the phase of the rhythm along a closed loop of places. Changing $n$ ne
 
 **Formula.**
 
-$$R=\tfrac12\,v\,\tau_\text{own}$$
+$$R=\tfrac12\ v\ \tau_\text{own}$$
 
 $v$ is the speed of the link and $\tau_\text{own}\approx0.3$ s.
 
@@ -103,7 +103,7 @@ $v$ is the speed of the link and $\tau_\text{own}\approx0.3$ s.
 
 **Formula.** The most turns a loop can keep in step, for a drive of $\mathcal A$ in units of kT per lap (Barato and Seifert 2017, a conjecture then and proved since by Ohga, Ito and Kolchinsky 2023), gives
 
-$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal A\,kT\ge 4\pi^2n\,kT,\qquad 39.5\,kT\ \text{at}\ n=1$$
+$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal A\ kT\ge 4\pi^2n\ kT,\qquad 39.5\ kT\ \text{at}\ n=1$$
 
 **A number.** Toy 58.5: a loop that keeps its beat for a single turn costs at least $1.7\times10^{-19}$ J a lap at body heat, about two molecules of the cell's fuel. One that keeps it for ten turns costs ten times as much on every lap. At rest the number is exactly zero.
 
@@ -143,7 +143,7 @@ $$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal 
 
 **Formula.** The farthest a signal sent at time $t$ can ever get:
 
-$$R(t)=a(t)\int_t^\infty\frac{c\,dt'}{a(t')},\qquad N_\text{rooms}=\Big(\frac{R_\text{patch}(t)}{R(t)}\Big)^3$$
+$$R(t)=a(t)\int_t^\infty\frac{c\ dt'}{a(t')},\qquad N_\text{rooms}=\Big(\frac{R_\text{patch}(t)}{R(t)}\Big)^3$$
 
 $a(t)$ is the size of the universe and $R_\text{patch}$ the radius of what we can see today, carried back and forward in time.
 
@@ -185,7 +185,7 @@ $$P=\sum_{k>n/2}\binom nk p^k(1-p)^{n-k}$$
 
 **Formula.**
 
-$$V=-\frac{dF}{dt}+\mathbf f\cdot\frac{d\mathbf v}{dt},\qquad \oint V\,dt=\iint(\nabla\times\mathbf f)\,dA$$
+$$V=-\frac{dF}{dt}+\mathbf f\cdot\frac{d\mathbf v}{dt},\qquad \oint V\ dt=\iint(\nabla\times\mathbf f)\ dA$$
 
 $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mathbf f$ the added turning part, in the units of $F$. With the $\mathbf f$ of section 56, $\tfrac r2(-v_2,v_1)$, the leftover is $r$ times the area the day encloses on the map of needs.
 
@@ -204,7 +204,7 @@ $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mat
 
 **The idea.** Knowing that you know loses a little each time. Self-awareness is a ladder where each rung is a picture of the one below, and the picture fades.
 
-**Formula.** $d'_k=d'\,M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward and $k$ the rung.
+**Formula.** $d'_k=d'\ M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward and $k$ the rung.
 
 **A number.** Toy 56.5: keeping 80 % a rung, a clear perception reaches guessing in 6.2 rungs. At 50 % it is 2 rungs and at 90 % 13.
 

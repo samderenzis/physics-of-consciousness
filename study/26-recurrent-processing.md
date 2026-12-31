@@ -12,7 +12,7 @@ So RPT draws the line where section 10 draws it: experience without access is po
 
 The toys use rate models with conduction delays. In toy 26.2 a V1 target channel $r$, a mask channel $m$ and a higher area $h$ obey
 
-$$\tau\,\dot r=-r+\tanh\!\big[\max\big(0,\;s(t)+g\,h(t-d)-k_{\rm m}\,m(t)\big)\big],\qquad \tau_h\,\dot h=-h+r(t-d)$$
+$$\tau\ \dot r=-r+\tanh\big[\max\big(0,\ s(t)+g\ h(t-d)-k_{\rm m}\ m(t)\big)\big],\qquad \tau_h\ \dot h=-h+r(t-d)$$
 
 - $s(t)$: the 20 ms target; $m$ follows the mask input with time constant $\tau$; $\tau=10$ ms, $\tau_h=30$ ms, delay $d=10$ ms each way, feedback gain $g=1.6$, mask inhibition $k_{\rm m}=4$ (chosen, not fitted).
 - With $g=0$ the model is feedforward only. With $g>0$ the late part of the response is sustained by the loop through $h$; visibility is read from the loop's peak through a sigmoid.

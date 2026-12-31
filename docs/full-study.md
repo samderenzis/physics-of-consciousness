@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.15.1, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.15.2, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -750,7 +750,7 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 18 | Spacetime and located views | Established physics; mappings proposed here; viewing not supported by blind tests so far | $\rho_S(r)$, $A_w$, rank-order hits | the blind two-arm protocol of section 18 | Replicated physics; viewing claims not replicated in blind tests |
 | 19 | Biology meets cosmology | Established methods; most parallels surface likeness; two shared mechanisms | $\tilde\alpha$, $\Phi_m$, signal crossings | exponents from untuned data at both scales | One peer-reviewed comparison; avalanches replicated |
 | 21 | One mind, many universes | Speculative; coherent only as one source with separate streams | reception weight $w_i$, $\Phi(A\cup B)$, $N_U$ | reception rule against Born statistics and our $\Lambda$ | No evidence; per-branch reception already ruled out |
-| 23 | Higher dimensions, down and up | Extra dimensions established as theory, not detected; link to mind proposed here | $M_{\rm Pl}^2\sim M_*^{n+2}R^n$, $f(\rho)$, network dimension $d$ | short-range gravity; network dimension across conscious states | No extra dimension found; high topological dimension in brain networks |
+| 23 | Higher dimensions, down and up | Extra dimensions established as theory, not detected; link to mind proposed here | $M_{\rm Pl}^2\sim M_\ast^{n+2}R^n$, $f(\rho)$, network dimension $d$ | short-range gravity; network dimension across conscious states | No extra dimension found; high topological dimension in brain networks |
 | 24 | Hidden properties partly observed | Physics cases established; Russellian reading philosophical | residual coupling $\varepsilon$, CHSH $S$, embedding $m$ | shared residuals; report dimension; $S>2$ for paired reports | None for coupled hidden properties; idle version untestable |
 | 36 | Subtle or sampled | Speculative | cancellation of a shared signal | trade-off or rise, 35 subjects | Textbook physics; no data on minds |
 | 37 | Why fundamental at all | Speculative | 8.56 µW to nudge every channel | a coupling that follows power, in a cell culture | Derived here |
@@ -789,7 +789,7 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 79 | Play: time and fate | Play | $F(f)=f$ | none needed | Known theorems and toys |
 | 80 | Play: who am I? | Play | a pull home of one half | a rhythm that hides the ghost | Known theorems and toys |
 | 81 | Play: what crowds know | Play | 0.312 together, one half each | words nobody meant, on a real board | Known puzzles and toys |
-| 82 | Play: strange worlds | Play | $S\,T\,S^{-1}=T^{-1}$ | infants and mirrors | Known rules and toys |
+| 82 | Play: strange worlds | Play | $S\ T\ S^{-1}=T^{-1}$ | infants and mirrors | Known rules and toys |
 
 ## Find your idea
 
@@ -1670,7 +1670,7 @@ file was written and then widened, and they are listed in
 | 1 mV/mm | the measured field that changes spiking | 04, 13, 22 |
 | 0.11 mV/mm | a neuron's own thermal noise as a field, at the measured CA1 coupling | 04 |
 | 0.12 | mV a field of 1 mV/mm moves a CA1 soma (Bikson et al. 2004) | 04 |
-| 0.48$ mm | size of two hidden dimensions at a true scale of 1 TeV | 36 |
+| $0.48$ mm | size of two hidden dimensions at a true scale of 1 TeV | 36 |
 | 0.268 | mV/mm the everyday claim needs at 10 bits a second | 13 |
 | 3,815 | times the laboratory claim sits under the detection floor | 13, 22 |
 | 98,600 | times distance independence fails the everyday claim | 13 |
@@ -1680,7 +1680,7 @@ file was written and then widened, and they are listed in
 | 1,724 | trials in the false-memory arm | 32, 33 |
 | 245 trials | trials to settle the pool-size curve at 64 choices | 32, 33 |
 | 0.67 | nanoseconds for the horizon to cross a head | 16 |
-| 1.8\times10^4 | bits a half-hour session can report | 16, 32 |
+| $1.8\times10^4$ | bits a half-hour session can report | 16, 32 |
 | 369.82 | the solar system's speed through the CMB in km/s (Planck 2020) | 22, 33, 62 |
 | 25 ms | one gamma cycle, the study's unit of a conscious moment | 01, 05, 16, 21, 31 |
 | 40 Hz | the gamma band the field arguments are priced at | 01, 13, 22, 31, 62 |
@@ -1694,7 +1694,7 @@ file was written and then widened, and they are listed in
 | 12,742 km | the antipodal baseline | 62 |
 | 42.5 ms | light delay across the Earth | 22, 62 |
 | 52.4 | microseconds two frames disagree by, antipodal | 22, 33, 62 |
-| 2.9\times10^{42} | the Bekenstein ceiling on a brain, in bits | 16 |
+| $2.9\times10^{42}$ | the Bekenstein ceiling on a brain, in bits | 16 |
 | 74.1 | the preferred-frame offset on Salart's 18 km baseline, in ns | 22 |
 | 4.83 | trials to resolve the swing against a 30 ms button press | 62 |
 | 1.34 | trials to resolve the swing against a 5 ms EEG marker | 62 |
@@ -1749,11 +1749,11 @@ file was written and then widened, and they are listed in
 | 0.919 | phi in bits of the XOR triad and the copy pair under the exclusion rule | 02, 07, 30 |
 | 1.12 eV | the upper activation energy for cerebral oxygen consumption, the lower being 0.54 | 08, 31 |
 | 1.01 | the radius in units of r_s where outside clocks run ten times fast | 16, 17 |
-| 8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
-| 2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |
-| 67.4$ km/s/Mpc | Planck 2018's Hubble constant, the TT,TE,EE+lowE+lensing value | 33, 35 |
-| 2.4\times10^{-20} | the bound in eV on a non-linear term in quantum mechanics (Bollinger et al. 1991) | 22, 33 |
-| 5.42\times10^{53}$ tries | the tries a square-root search over the 357-bit address space needs | 32, 33 |
+| $8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
+| $2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |
+| $67.4$ km/s/Mpc | Planck 2018's Hubble constant, the TT,TE,EE+lowE+lensing value | 33, 35 |
+| $2.4\times10^{-20}$ | the bound in eV on a non-linear term in quantum mechanics (Bollinger et al. 1991) | 22, 33 |
+| $5.42\times10^{53}$ tries | the tries a square-root search over the 357-bit address space needs | 32, 33 |
 | 151 | nodes a repertoire-per-partition accounting of phi allows in a lifetime of computing | 02, 19 |
 | 252 nodes | nodes a single-cost-per-partition accounting of phi allows in a lifetime of computing | 02, 19 |
 | 13.8 | the age of the universe in Gyr, written as billion years in section 19 | 19, 32 |
@@ -2261,7 +2261,7 @@ Giulio Tononi's IIT starts from what experience is like (it exists for itself, i
 
 This study uses a transparent version of the measure (Balduzzi & Tononi 2008; full IIT 3.0 and 4.0 are computed with the PyPhi package; see the cross-check below). For binary elements with noisy logic gates, a directed cut $A\to B$ replaces every input from $A$ into $B$ by noise, and
 
-$$\varphi(A\to B) = \frac{1}{2^n}\sum_{s}\ \sum_{i\in B} D_{\mathrm{KL}}\!\left(p_i(\cdot\mid s)\,\big\|\,p_i^{A\to B}(\cdot\mid s)\right),\qquad \Phi = \varphi\big(\mathrm{MIP}\big)$$
+$$\varphi(A\to B) = \frac{1}{2^n}\sum_{s}\ \sum_{i\in B} D_{\mathrm{KL}}\left(p_i(\cdot\mid s)\ \big\Vert\ p_i^{A\to B}(\cdot\mid s)\right),\qquad \Phi = \varphi\big(\mathrm{MIP}\big)$$
 
 $$\mathrm{MIP} = \arg\min_{A\to B}\ \frac{\varphi(A\to B)}{\min(\lvert A\rvert,\lvert B\rvert)}$$
 
@@ -2306,7 +2306,7 @@ Two things follow for this study. The overestimation fault is the reason a part-
 ### Criticism
 
 - The same study found no sustained content-specific synchronisation between posterior areas, which IIT had predicted (Cogitate Consortium 2025). The word doing the work is "sustained": gamma connectivity between object-selective sites and V1/V2 was found, and was the most prominent band, but it was brief.
-- **How much that null is worth.** It is the weaker of the test's two headline nulls. For the posterior synchrony the paper reports $\mathrm{BF}_{01}$ from 1.15 to 4.9, which from even odds puts the null between 53.5 % and 83.1 %, so at its weakest end it is close to a coin, against at least 75 % for the prefrontal offset null that section 5 reports, where $\mathrm{BF}_{01}>3$ held at every one of 655 electrodes. The offset null's Bayes factor is therefore at least 2.61 times the weakest synchrony null's, and "Cogitate challenged both" is true without the two being equally challenged (toy 5.5, **Derived here**).
+- **How much that null is worth.** It is the weaker of the test's two headline nulls. For the posterior synchrony the paper reports $\mathrm{BF}_ {01}$ from 1.15 to 4.9, which from even odds puts the null between 53.5 % and 83.1 %, so at its weakest end it is close to a coin, against at least 75 % for the prefrontal offset null that section 5 reports, where $\mathrm{BF}_ {01}>3$ held at every one of 655 electrodes. The offset null's Bayes factor is therefore at least 2.61 times the weakest synchrony null's, and "Cogitate challenged both" is true without the two being equally challenged (toy 5.5, **Derived here**).
 - **On the shortest trials the brief synchrony was already long enough.** The synchrony that was measured lasted up to 0.75 s, and the three stimulus durations were 0.5, 1.0 and 1.5 s. On the 0.5 s trials an effect lasting 0.75 s covers the whole experience, which is what IIT asked for; only the 1.0 and 1.5 s trials fall short, by 0.25 and 0.75 s. So two of the three durations can bear on the prediction, and a design meant to test "as long as the experience" needs every stimulus longer than the effect it is looking for (toy 5.5, **Derived here**).
 - In September 2023, 124 researchers signed an open letter calling IIT pseudoscience, mainly because its core claims about consciousness in simple systems cannot be tested (IIT-Concerned 2023, *The Integrated Information Theory of Consciousness as Pseudoscience*, doi:10.31234/osf.io/zsr78; reported in *Nature*, 20 September 2023).
 - $\Phi$ is very costly to compute exactly, so the theory cannot be checked directly on brains. The cost is set out above: the search grows as $3^n$, and Lloyd's bound on the computational capacity of the observable universe is exhausted at about 151 nodes (toy 2.3, **Derived here**). This is the hardest form of the complaint for an exact, exhaustive search. A cleverer exact method or a good estimate would escape it, and none has been shown to work on brains.
@@ -2343,7 +2343,7 @@ The toy measure was compared with PyPhi 1.2.0, the PyPI release of the reference
 
 **What this section left out.** Two consequences of the theory's own rules.
 
-- **A mind needs real chance.** In the newest form a mechanism's information is the smaller of two things: how many alternatives it had, and how firmly it picks one. A system that could not have done otherwise scores zero (Mayner, Marshall & Tononi 2025, arXiv:2510.03881 [preprint], read through a reading tool). For a noisy ring of $n$ cells, each right with probability $\eta$, the score is $\min(2\eta^n\log_2 2\eta,\,-n\log_2\eta)$ (Tanabe 2026, abstract read). It falls to nothing when the ring is perfect. A clockwork brain would be a dark one. This study's own simplified $\varphi$ does not have that property.
+- **A mind needs real chance.** In the newest form a mechanism's information is the smaller of two things: how many alternatives it had, and how firmly it picks one. A system that could not have done otherwise scores zero (Mayner, Marshall & Tononi 2025, arXiv:2510.03881 [preprint], read through a reading tool). For a noisy ring of $n$ cells, each right with probability $\eta$, the score is $\min(2\eta^n\log_2 2\eta,\ -n\log_2\eta)$ (Tanabe 2026, abstract read). It falls to nothing when the ring is perfect. A clockwork brain would be a dark one. This study's own simplified $\varphi$ does not have that property.
 - **Nothing keeps the subject the same.** The rule picks the winning set afresh at every instant. Percy and Gómez-Emilsson (2025, *Entropy*) ask what happens to the self as the winner moves around the brain, and call it the dynamic entity evolution problem.
 
 **Newer results.**
@@ -2868,15 +2868,15 @@ Quantum mechanics predicts the probabilities of measurement outcomes with extrao
 
 The Born rule gives outcome probabilities, and QBism rewrites it as a constraint linking an agent's expectations for an actual measurement $D$ to those for a reference measurement $H$ (a symmetric informationally complete measurement in dimension $d$):
 
-$$P(D_j)=\sum_{i=1}^{d^2}\Big[(d+1)\,P(H_i)-\frac{1}{d}\Big]\,P(D_j\mid H_i)$$
+$$P(D_j)=\sum_{i=1}^{d^2}\Big[(d+1)\ P(H_i)-\frac{1}{d}\Big]\ P(D_j\mid H_i)$$
 
 The consciousness-weighted collapse model used in toy 3.5 adds dephasing in the basis of "conscious states":
 
-$$\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\gamma\,(\sigma_z\rho\,\sigma_z-\rho),\qquad \gamma=\lambda\,(\Delta\Phi)^2$$
+$$\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\gamma\ (\sigma_z\rho\ \sigma_z-\rho),\qquad \gamma=\lambda\ (\Delta\Phi)^2$$
 
 - $P(H_i)$, $P(D_j\mid H_i)$: the agent's probabilities for the reference outcomes and for $D$ given each.
 - $\rho$, $H$: density matrix and Hamiltonian; $\sigma_z$: the operator that distinguishes the two conscious states.
-- $\gamma$: collapse rate, in s$^{-1}$; $\Delta\Phi$: difference in integrated information between the branches, in bits; $\lambda$: free parameter, in s$^{-1}$ bit$^{-2}$. The bit is a convention here rather than a physical dimension, in the way a second is: it is carried in the notation so that the units of $\lambda$ record which measure of integrated information was used. Normalising $\Delta\Phi$ against a stated reference would make $\lambda$ a plain rate, at the cost of a second free scale, so it is not done here.
+- $\gamma$: collapse rate, in s⁻¹; $\Delta\Phi$: difference in integrated information between the branches, in bits; $\lambda$: free parameter, in s⁻¹ bit⁻². The bit is a convention here rather than a physical dimension, in the way a second is: it is carried in the notation so that the units of $\lambda$ record which measure of integrated information was used. Normalising $\Delta\Phi$ against a stated reference would make $\lambda$ a plain rate, at the cost of a second free scale, so it is not done here.
 
 For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states slow down (quantum Zeno effect). The coherence decays at $2\gamma$, so each transition occurs at rate $W=\Omega^2/4\gamma$ in the rate equation $\dot p=W(1-2p)$, and the population difference decays at $2W=\Omega^2/2\gamma$. Toy 3.5 measures it: with $\gamma=16$ the system first reaches 25 % occupation at $t=22.2$, against the analytic $\ln2/2W=2\gamma\ln2/\Omega^2=22.2$. The estimate fails when $\gamma$ is not large ($\gamma=0.25$ would give 0.35 against a simulated 1.16), so the toy prints it only for $\gamma\ge2\Omega$.
 
@@ -3353,7 +3353,7 @@ $$\mathbf E(\mathbf r)=\frac{1}{4\pi\sigma}\sum_k\frac{3(\mathbf p_k\cdot\hat{\m
 
 and the amplitude of $N$ oscillating sources with phases $\phi_k$,
 
-$$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ \begin{cases}N & \text{synchronous}\\ \sqrt N & \text{random phases}\end{cases}$$
+$$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ N\quad\text{(synchronous)}\qquad\text{or}\qquad\sqrt N\quad\text{(random phases)}$$
 
 - $\sigma$: tissue conductivity, 0.3 S/m for grey matter; $\mathbf p_k$: current dipole moment of neuron $k$, in A m; $r_k$: distance. A neural source is a current dipole and not a charge dipole, and putting A m into the $1/4\pi\varepsilon_0$ form does not even give V/m, so the two forms can't be swapped.
 - $A_N$: summed field amplitude; for $N=10^6$ synchrony gives a thousandfold stronger field (toy 4.1 shows the same $N$ against $\sqrt N$ scaling up to $N\approx3\times10^4$).
@@ -3430,10 +3430,10 @@ whole cell collects the field along them.
   [DOI](https://doi.org/10.1016/j.brs.2009.03.007)). All of these are slices and steady fields.
   At 50 to 60 Hz the coupling falls to about 0.4 of its steady value (Deans et al. 2007).
 - **Derived here.** **[E]** The lowest floor there is comes from Johnson-Nyquist noise across the
-  membrane's resistance, $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$. Across 100 M$\Omega$ in a 100 Hz band
-  at 310 K that is 13.1 $\mu$V, which at the CA1 coupling is a field of 0.11 mV/mm (toy 4.3). Over
-  the textbook spread of input resistance (50 to 300 M$\Omega$) and membrane bandwidth (30 to
-  300 Hz), and the $\pm$0.05 on the coupling, it runs 0.03 to 0.56 mV/mm. So a field of 1 mV/mm
+  membrane's resistance, $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$. Across 100 MΩ in a 100 Hz band
+  at 310 K that is 13.1 µV, which at the CA1 coupling is a field of 0.11 mV/mm (toy 4.3). Over
+  the textbook spread of input resistance (50 to 300 MΩ) and membrane bandwidth (30 to
+  300 Hz), and the ±0.05 on the coupling, it runs 0.03 to 0.56 mV/mm. So a field of 1 mV/mm
   is about nine times above the thermal floor, not at it.
 - **Peer-reviewed.** **[E]** Thermal noise is the floor only in principle. Channel noise, from
   the random gating of ion channels, is the dominant electrical noise in CNS neurons, and
@@ -3454,7 +3454,7 @@ whole cell collects the field along them.
 - **Derived here.** **[C]** The brain's own field is then close to one cell's noise, and which side
   it falls on depends on whose measurements are used. At the 1 mV/mm this page uses and the CA1
   coupling it moves the soma 0.12 mV, which is 3.4 times below the channel-noise figure (2.4 to
-  5.9 over the $\pm$0.05) and 1.6 to 4.5 times below the measured noise. But the field has been
+  5.9 over the ±0.05) and 1.6 to 4.5 times below the measured noise. But the field has been
   measured in the visual cortex of anaesthetised ferrets, at an average peak of 2.29 mV/mm
   (Fröhlich & McCormick 2010), and at the ferret coupling that moves the soma 0.56 mV, which is
   1.0 to 3.0 times the measured noise (toy 4.3). That is the slow oscillation, the largest rhythm
@@ -3463,7 +3463,7 @@ whole cell collects the field along them.
   field recorded from a living brain, the ferret slices began to respond between 0.25 and 0.5
   mV/mm (Fröhlich & McCormick 2010, read in full), although a constant field of 0.5 or 1 mV/mm did
   nothing in the same slices. In rat hippocampus a 50 Hz field of 1 V/m peak to peak shifted
-  spike timing in 71 % of slices and 0.5 V/m in 20 %, a shift of about 70 $\mu$V at the soma that
+  spike timing in 71 % of slices and 0.5 V/m in 20 %, a shift of about 70 µV at the soma that
   its authors describe as below the noise of a single neuron (Deans et al. 2007).
 - **Argument.** **[E]** One cell's noise is therefore a limit on one look and not a wall. The
   data-processing inequality says no later stage extracts more information than its input
@@ -3494,7 +3494,7 @@ not: it shows what beating the floor costs.
   ([DOI](https://doi.org/10.1126/science.7134985)). That is
   $5\times10^{-7}$ mV/mm, two million times below the gradient cortex needs.
 - **Derived here.** **[C]** The organ's geometry does most of the work. A 10 cm ampullary canal
-  turns 5 nV/cm into 50 nV, which is still 262 times under one cell's 13.1 $\mu$V of thermal
+  turns 5 nV/cm into 50 nV, which is still 262 times under one cell's 13.1 µV of thermal
   noise, so about 68,500 independent samples are needed. A 100 Hz band over a one-second
   response supplies 100 of them in time, leaving about 700 receptor cells to average over,
   which an ampulla has (toy 4.3).
@@ -4310,7 +4310,7 @@ Bernard Baars proposed that the mind is a theatre: many specialised processes wo
 
 The essential ingredient is a population with strong recurrent excitation, which makes it bistable:
 
-$$\tau\frac{dx}{dt}=-x+S\big(w\,x+I(t)-\theta\big),\qquad S(z)=\frac{1}{1+e^{-z/T}}$$
+$$\tau\frac{dx}{dt}=-x+S\big(w\ x+I(t)-\theta\big),\qquad S(z)=\frac{1}{1+e^{-z/T}}$$
 
 - $x$: workspace activity (0 to 1); $\tau$: time constant (20 ms in the toys).
 - $w$: recurrent weight; $I(t)$: bottom-up input from a stimulus; $\theta$: threshold; $T$: softness of the sigmoid.
@@ -4319,13 +4319,13 @@ With $w=1$, $\theta=0.5$, $T=0.08$ the system has two stable states for inputs b
 
 **Where the 20 ms comes from.** That time constant is a parameter, not a measurement, so toy 5.2 also asks what cortical anatomy gives. One recurrent loop costs two conduction times plus a synapse at each end, $t_{\text{loop}}=2L/v+2d_{\text{syn}}$. With the axonal conduction velocities measured in awake cortex by Swadlow (1990), 1.31, 2.15, 2.53 and 12.92 m/s for four classes of efferent neuron, with cortical path lengths from a 2 cm local hop to a 15 cm interhemispheric route, and with $d_{\text{syn}}=1$ ms, seven of the sixteen pairs fall between 15 and 50 ms. Tens of milliseconds is therefore not a special number: it is the ordinary consequence of axon diameters and cortical distances, and a theory that arrives at 25 ms has matched the wiring rather than predicted anything (**Recomputed here**). The arithmetic does rule one route out. Between the hemispheres at callosal velocity a loop costs 142 ms, seven times the constant used here, which agrees with the reading Ringo et al. (1994) take from fibre diameters, that the average myelinated fibre between the human temporal lobes carries a one-way delay of over 25 ms, and with their argument that time-critical work therefore stays inside one hemisphere. At these loop times the 300 ms ignition below is 6 to 17 loops.
 
-**What actually sets the 300 ms.** The loop count is not what fixes the latency, and toy 5.1 shows why. Above the upper fold the low state is gone, but the flow still has to squeeze through the bottleneck the vanished pair of fixed points left behind, so the time to reach $x=0.5$ is the exact quadrature $t=\tau\int dx\,/\,[-x+S(wx+I-\theta)]$ and it diverges as the drive falls back toward the fold. Near a fold the velocity through the bottleneck is quadratic in the distance from it, so the passage time must grow as $(I-I_c)^{-1/2}$; swept over three decades the toy fits $-0.516$ across its four closest points, against the $-1/2$ the limit requires (**Derived here**). Inverting the same quadrature turns a measured access latency into a distance from threshold: with $\tau=20$ ms, igniting in 100 ms needs the drive 13.7 % above the fold, in 300 ms 2.7 %, and in 500 ms 1.1 %. The consequence is uncomfortable for the theory rather than helpful. The whole 100 to 500 ms range of reported access latencies is a band only twelve times wide and under 14 % of the threshold itself, so a workspace that produces the textbook 300 ms is a workspace whose drive is tuned to within about a fortieth of its own threshold, and nothing in GNW says what holds it there. It also puts two of this section's mechanisms in conflict: if the loop count sets the latency, slowing conduction stretches it in proportion, while if the bottleneck sets it, the latency depends on $\tau$ and on the distance from threshold and barely on conduction at all. The falsifier below is a test of which.
+**What actually sets the 300 ms.** The loop count is not what fixes the latency, and toy 5.1 shows why. Above the upper fold the low state is gone, but the flow still has to squeeze through the bottleneck the vanished pair of fixed points left behind, so the time to reach $x=0.5$ is the exact quadrature $t=\tau\int dx\ /\ [-x+S(wx+I-\theta)]$ and it diverges as the drive falls back toward the fold. Near a fold the velocity through the bottleneck is quadratic in the distance from it, so the passage time must grow as $(I-I_c)^{-1/2}$; swept over three decades the toy fits $-0.516$ across its four closest points, against the $-1/2$ the limit requires (**Derived here**). Inverting the same quadrature turns a measured access latency into a distance from threshold: with $\tau=20$ ms, igniting in 100 ms needs the drive 13.7 % above the fold, in 300 ms 2.7 %, and in 500 ms 1.1 %. The consequence is uncomfortable for the theory rather than helpful. The whole 100 to 500 ms range of reported access latencies is a band only twelve times wide and under 14 % of the threshold itself, so a workspace that produces the textbook 300 ms is a workspace whose drive is tuned to within about a fortieth of its own threshold, and nothing in GNW says what holds it there. It also puts two of this section's mechanisms in conflict: if the loop count sets the latency, slowing conduction stretches it in proportion, while if the bottleneck sets it, the latency depends on $\tau$ and on the distance from threshold and barely on conduction at all. The falsifier below is a test of which.
 
 **What an experiment would actually measure.** Not $-1/2$. Across the window that human latencies cover, 100 to 500 ms, the fitted exponent is $-0.634$, because that window sits too far above the fold for the asymptotic law to hold (**Derived here**). Recovering even that number needs the threshold pinned: known to 0.1 % of itself the fit reads $-0.65$ to $-0.61$, known to 1 % it reads anywhere from $-0.82$ to $-0.33$, and known to 3 % it spans $-1.13$ to $-0.43$. This is the same lesson as the avalanche exponents in section 19 and the Kuramoto onset in "Recurring unexplained structure": a critical exponent fitted outside its asymptotic range, or against a mis-set threshold, is a property of the measurement before it is a property of the brain. The empirical form is old and well attested. Piéron's law, that simple reaction time falls as a power of stimulus intensity, dates from 1914, and Pins and Bonnet (1996) report that the same power law with similar exponents holds for choice reaction time as well, independently of task complexity (only the PubMed record and abstract were read, so no exponent value is quoted here). A fold-crossing workspace predicts that form. What it does not yet predict is any particular exponent, because the exponent that a fit returns depends on the window and on the threshold, and the usual practice of fitting against intensity rather than intensity above threshold guarantees a biased answer.
 
 ### Extrapolated properties
 
-- **[C]** Conscious access is all-or-none: near threshold the same stimulus is either fully seen or not seen, with little in between. In toy 5.3 the visibility curve goes from 10 % to 90 % over 25 ms of target duration, against 57 ms for a linear detector given the same input. **That comparison is worthless on its own, and the toy says so.** The linear detector's width has a closed form, $2z_{0.9}\,\sigma\,\tau/(1-c)$, which matches the sweep to 4 % and is proportional to its readout noise, so a noise of 0.068 in place of 0.15 makes it exactly as steep as the workspace and anything smaller makes it steeper. Sweeping the bistable unit's own noise over a 3.3-fold range moves its width in proportion too, to within 7 % (**Derived here**). A psychometric slope therefore compares two chosen noise levels and is not evidence for either mechanism. What does separate them is where single trials end up: matched to the same 25 ms width, 0.00 % of 4000 workspace trials finish at intermediate activity against 99.4 % of linear-detector trials. The all-or-none claim stands, but it rests on the continuous-rating studies below and not on the steepness of any curve.
+- **[C]** Conscious access is all-or-none: near threshold the same stimulus is either fully seen or not seen, with little in between. In toy 5.3 the visibility curve goes from 10 % to 90 % over 25 ms of target duration, against 57 ms for a linear detector given the same input. **That comparison is worthless on its own, and the toy says so.** The linear detector's width has a closed form, $2z_{0.9}\ \sigma\ \tau/(1-c)$, which matches the sweep to 4 % and is proportional to its readout noise, so a noise of 0.068 in place of 0.15 makes it exactly as steep as the workspace and anything smaller makes it steeper. Sweeping the bistable unit's own noise over a 3.3-fold range moves its width in proportion too, to within 7 % (**Derived here**). A psychometric slope therefore compares two chosen noise levels and is not evidence for either mechanism. What does separate them is where single trials end up: matched to the same 25 ms width, 0.00 % of 4000 workspace trials finish at intermediate activity against 99.4 % of linear-detector trials. The all-or-none claim stands, but it rests on the continuous-rating studies below and not on the steepness of any curve.
 - **[C]** Only one content can occupy the workspace at a time. A second target arriving while the first holds the workspace is missed: the attentional blink (toy 5.4, where report of the second target recovers from 0.40 to 1.00 as the lag grows past the median 330 ms episode). **The toy explains none of that shape, and says so.** The inhibition needed to hold the second target below its own fold is $I_2-I_c=0.35-0.225=0.125$, and the toy uses 0.6, nearly five times it, so the trough sits at 0.43 to 0.46 for every inhibition from 0.1 to 0.6 and the architecture's one parameter does nothing. From a 400 ms lag on the recovery limb matches the cumulative distribution of the release time to within 0.07, which is to say it is the assumption read back out, and the floor is set by the dynamical noise alone, moving from 0.22 to 0.45 as that noise goes from 0.05 to 0.30 (**Derived here**). Two chosen parameters fix the two features of the curve.
 - **[C]** Ignition should occur both when content enters the workspace (stimulus onset) and when it changes (stimulus offset).
 
@@ -5368,14 +5368,14 @@ Karl Friston's free-energy principle says that any system that keeps itself in a
 
 ### Core formula
 
-$$F(q)=\sum_s q(s)\big[\ln q(s)-\ln p(o,s)\big]=\underbrace{-\ln p(o)}_{\text{surprise}}+D_{\mathrm{KL}}\big(q(s)\,\|\,p(s\mid o)\big)\ \ge -\ln p(o)$$
+$$F(q)=\sum_s q(s)\big[\ln q(s)-\ln p(o,s)\big]=\underbrace{-\ln p(o)}_{\text{surprise}}+D_{\mathrm{KL}}\big(q(s)\ \Vert\ p(s\mid o)\big)\ \ge -\ln p(o)$$
 
 - $o$: observations; $s$: hidden states of the world; $q(s)$: the system's belief.
 - $p(o,s)$: generative model; $p(s\mid o)$: exact posterior.
 
 Because the KL term is never negative, $F$ is an upper bound on surprise and reaches it exactly when $q$ is the posterior (toy 6.1 checks this numerically: minimum $F=1.2208$ nats, equal to the surprise). For Gaussian beliefs, gradient descent on $F$ gives neural update rules driven by precision-weighted prediction errors (Bogacz 2017):
 
-$$\dot\varphi=\frac{v_p-\varphi}{\Sigma_p}+\frac{u-g(\varphi)}{\Sigma_u}\,g'(\varphi)$$
+$$\dot\varphi=\frac{v_p-\varphi}{\Sigma_p}+\frac{u-g(\varphi)}{\Sigma_u}\ g'(\varphi)$$
 
 - $\varphi$: current estimate; $v_p$, $\Sigma_p$: prior mean and variance; $u$: sensory sample; $\Sigma_u$: sensory variance; $g$: how hidden causes generate input.
 
@@ -6486,12 +6486,12 @@ Max Tegmark did two things. In 2000 he estimated how fast quantum superpositions
 
 For a neuron in a superposition of firing and not firing, the $N$ displaced ions are scattered by other ions; Tegmark's estimate (Tegmark 2000, arXiv:quant-ph/9907009, his eq. 10) is
 
-$$\tau_{\text{dec}}\approx\frac{\sqrt{m\,(k_BT)^3}}{N\,g^2\,q^4\,n}$$
+$$\tau_{\text{dec}}\approx\frac{\sqrt{m\ (k_BT)^3}}{N\ g^2\ q^4\ n}$$
 
 - $m$: mass of the scattering ion; $k_B T$: thermal energy; $N$: number of ions in superposition.
 - $g=1/(4\pi\varepsilon_0)$: Coulomb constant; $q$: elementary charge; $n$: density of nearby ions.
 
-With Tegmark's numbers (sodium ions, 310 K, $N=10^6$, $n=0.0002\,n_{\mathrm{H_2O}}$ with his rounded water density $n_{\mathrm{H_2O}}\approx10^{29}\,\text{m}^{-3}$, so $n\approx2\times10^{25}\,\text{m}^{-3}$) the toy gets $5\times10^{-20}$ s (toy 8.1). The true water density, $3.3\times10^{28}\,\text{m}^{-3}$, would give $n\approx6.7\times10^{24}\,\text{m}^{-3}$ and about $1.5\times10^{-19}$ s, which changes nothing below. Tegmark quotes about $10^{-20}$ s, and about $10^{-13}$ s for a microtubule kink, against $10^{-3}$ to $10^{-1}$ s (1 to 100 ms) for neural dynamics. Any superposition is fragile once its spatial separation $\Delta x$ exceeds the thermal wavelength $\lambda_{\text{th}}=\hbar/\sqrt{2mk_BT}$; beyond that the decoherence rate saturates at the total scattering rate (toy 8.3, water molecules at 4, 77 and 310 K). That saturated rate is an input rather than a result: toy 8.3 is given $10^{13}$ collisions per second as an order-of-magnitude figure for liquid water, so the $10^{-13}$ s it reports at 1 nm is $1/\gamma$ by construction and matches Tegmark's microtubule figure because that is the number that went in. It checks the saturation picture, not that figure.
+With Tegmark's numbers (sodium ions, 310 K, $N=10^6$, $n=0.0002\ n_{\mathrm{H_2O}}$ with his rounded water density $n_{\mathrm{H_2O}}\approx10^{29}\ \text{m}^{-3}$, so $n\approx2\times10^{25}\ \text{m}^{-3}$) the toy gets $5\times10^{-20}$ s (toy 8.1). The true water density, $3.3\times10^{28}\ \text{m}^{-3}$, would give $n\approx6.7\times10^{24}\ \text{m}^{-3}$ and about $1.5\times10^{-19}$ s, which changes nothing below. Tegmark quotes about $10^{-20}$ s, and about $10^{-13}$ s for a microtubule kink, against $10^{-3}$ to $10^{-1}$ s (1 to 100 ms) for neural dynamics. Any superposition is fragile once its spatial separation $\Delta x$ exceeds the thermal wavelength $\lambda_{\text{th}}=\hbar/\sqrt{2mk_BT}$; beyond that the decoherence rate saturates at the total scattering rate (toy 8.3, water molecules at 4, 77 and 310 K). That saturated rate is an input rather than a result: toy 8.3 is given $10^{13}$ collisions per second as an order-of-magnitude figure for liquid water, so the $10^{-13}$ s it reports at 1 nm is $1/\gamma$ by construction and matches Tegmark's microtubule figure because that is the number that went in. It checks the saturation picture, not that figure.
 
 The formula also fixes how the estimate answers to temperature. At fixed ion density the only temperature in it is $k_BT$, so $\tau_{\text{dec}}\propto T^{3/2}$: the Coulomb cross-section falls as $(k_BT)^{-2}$ while the thermal speed rises as $\sqrt{k_BT}$, and cooling therefore *shortens* this coherence time (toy 8.1, **Derived here**). That matters for section 31, where cooling is one of the measured cutoffs on consciousness.
 
@@ -6499,7 +6499,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Brains are classical at the level of neurons, so if consciousness depends on quantum states they must be specially protected; weakly coupled nuclear spins are the best candidates (section 12). Toy 8.2 shows the general mechanism: a qubit coupled to more environment spins loses coherence faster, with a Gaussian decay whose rate grows with the summed coupling.
 - **[C]** No decoherence channel in warm tissue answers to temperature steeply enough to be what cooling switches off. Tegmark's own channel gives $d\ln\tau/d\ln T=+3/2$, and a channel limited by the thermal occupation of any mode below about 6 THz gives $-1$, so the two commonest kinds pull opposite ways and both by an exponent of order one. Cooling from 37 to 17.8 °C, the measured temperature of electrocerebral silence, changes either coherence time by a factor of 1.1 while cerebral oxygen consumption falls 9.0-fold (toy 8.1, **Derived here**; the temperatures and the $Q_{10}$ values are section 31's measurements).
-- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). Those three ratios use the central $Q_{10}$ values. Only the 13 to 7 °C value is published with a spread, $Q_{10}=2.19\pm0.59$, and carried through it gives $E_a=0.32$ to 0.71 eV and slopes of 13.3 to 28.9, so that interval's ratio runs 8.9 to 19.3 rather than sitting at 14.8; the 4.53 for 27 to 14 °C is quoted without an uncertainty. Taking every interval and that spread together the ratio runs 9 to 30: an order of magnitude or more in each one, but not the uniform 15 to 30 the central values alone suggest. A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\,T_\text{low}T_\text{high}/10$ from its endpoints. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
+- **[C]** What cooling does answer to is chemistry. A rate with a measured $Q_{10}$ is an Arrhenius rate $\propto e^{-E_a/k_BT}$ whose own log-log slope in temperature is $E_a/k_BT$. The three published $Q_{10}$ values for cerebral oxygen consumption give $E_a=0.54$, 0.64 and 1.12 eV and slopes of 22.2, 24.5 and 44.3, that is 15 to 30 times the steepest decoherence slope above (toy 8.1, **Derived here**). Those three ratios use the central $Q_{10}$ values. Only the 13 to 7 °C value is published with a spread, $Q_{10}=2.19\pm0.59$, and carried through it gives $E_a=0.32$ to 0.71 eV and slopes of 13.3 to 28.9, so that interval's ratio runs 8.9 to 19.3 rather than sitting at 14.8; the 4.53 for 27 to 14 °C is quoted without an uncertainty. Taking every interval and that spread together the ratio runs 9 to 30: an order of magnitude or more in each one, but not the uniform 15 to 30 the central values alone suggest. A $Q_{10}$ reported over an interval fixes $E_a/k_B=\ln Q_{10}\ T_\text{low}T_\text{high}/10$ from its endpoints. Every decoherence slope here is the slope of an energy of order $k_BT$ itself, 0.027 eV; these are the energies of bond rearrangement.
 - **[S]** A conscious system needs to be integrated but also partly independent of its surroundings; stronger coupling to the outside first lowers independence (toy 8.4: autonomy 1.00 to 0.79).
 - **[S]** Which subsystem counts as "the observer" depends on how one factorises the total Hilbert space. Natural splits minimise the interaction between parts (toy 8.5: the natural split has a cross-coupling of 0.05 against a random median of 0.78).
 
@@ -7104,7 +7104,7 @@ These views turn the usual question around. Instead of asking how matter produce
 
 Hoffman and Prakash define a conscious agent by three Markov kernels between experiences $X$, actions $G$ and a world $W$:
 
-$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\,A\,P\ \ (\text{experience-to-experience kernel})$$
+$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\ A\ P\quad(\text{experience-to-experience kernel})$$
 
 - $P$ (perceive), $D$ (decide), $A$ (act): matrices whose rows are probability distributions.
 - The order is $DAP$ and not $PDA$: with row-stochastic kernels acting on a row vector, a distribution over experiences passes through $D$ to actions, $A$ to the world and $P$ back to experiences. $PDA$ composes to a world-to-world kernel instead, and gives $\pi=(0.519,0.481)$ with $h=0.967$, which is not what the toy computes.
@@ -7761,7 +7761,7 @@ which gave Sperling about 9 of 12 letters at no delay, against 4.5 for whole rep
 
 Erik Hoel's causal emergence uses effective information, the mutual information between a uniformly randomised cause and its effect:
 
-$$\mathrm{EI}(M)=\frac{1}{n}\sum_{i=1}^n D_{\mathrm{KL}}\!\left(M_{i\cdot}\,\big\|\,\bar M\right),\qquad \bar M=\frac{1}{n}\sum_i M_{i\cdot}$$
+$$\mathrm{EI}(M)=\frac{1}{n}\sum_{i=1}^n D_{\mathrm{KL}}\left(M_{i\cdot}\ \big\Vert\ \bar M\right),\qquad \bar M=\frac{1}{n}\sum_i M_{i\cdot}$$
 
 - $M$: transition matrix of a system at a given scale; $M_{i\cdot}$: its $i$-th row; $n$: number of states.
 
@@ -8430,8 +8430,8 @@ The toys use one formula per idea where a quantitative test exists:
 
 - Michelson–Morley expected fringe shift: $\Delta N=\dfrac{2Lv^2}{\lambda c^2}$, with $L$ the arm length, $v$ Earth's speed through the aether, $\lambda$ the wavelength. For the 1887 set-up ($L=11$ m, $\lambda=500$ nm, $v=30$ km/s) it is 0.44 fringe; the observed shift was under about 0.02, so $v<6.4$ km/s (toy 11.1; Michelson and Morley put the shift "certainly less than the twentieth part" and "probably less than the fortieth part" of the expected one).
 - Fechner versus Stevens: $S=k\ln(I/I_0)$ versus $S=kI^{\beta}$. Real magnitude estimates follow the power law better (Stevens 1957). Toy 11.2 shows only how far apart the two are: on data made from power laws, the power law fits with $R^2$ of 0.98 to 0.996 against 0.72 to 0.90 for the logarithm.
-- Dirac: $\dfrac{e^2}{4\pi\varepsilon_0 G m_p m_e}\approx2.3\times10^{39}$ and $\dfrac{c\,t_0}{r_e}\approx4.6\times10^{40}$ agree within a factor of about 20; the implied $\dot G/G=-1/t_0\approx-7\times10^{-11}$/yr is excluded by lunar laser ranging, which gives $(4\pm9)\times10^{-13}$/yr, at about 81 standard deviations (Williams, Turyshev & Boggs 2004; toy 11.3).
-- Bohmian velocity: $\mathbf v=\dfrac{\hbar}{m}\,\mathrm{Im}\dfrac{\nabla\psi}{\psi}$. Toy 11.4 runs trajectories through a double slit: their final distribution matches $|\psi|^2$ (total-variation distance 0.038) and no trajectories cross the symmetry axis.
+- Dirac: $\dfrac{e^2}{4\pi\varepsilon_0 G m_p m_e}\approx2.3\times10^{39}$ and $\dfrac{c\ t_0}{r_e}\approx4.6\times10^{40}$ agree within a factor of about 20; the implied $\dot G/G=-1/t_0\approx-7\times10^{-11}$/yr is excluded by lunar laser ranging, which gives $(4\pm9)\times10^{-13}$/yr, at about 81 standard deviations (Williams, Turyshev & Boggs 2004; toy 11.3).
+- Bohmian velocity: $\mathbf v=\dfrac{\hbar}{m}\ \mathrm{Im}\dfrac{\nabla\psi}{\psi}$. Toy 11.4 runs trajectories through a double slit: their final distribution matches $|\psi|^2$ (total-variation distance 0.038) and no trajectories cross the symmetry axis.
 - Wheeler–Feynman: $\tfrac12(R+A)+\tfrac12(R-A)=R$, with $R$ and $A$ the retarded and advanced fields; with a perfect absorber the advanced parts cancel (toy 11.5, which also shows Cramer-style transactions reproducing the Born rule).
 
 ### Extrapolated properties
@@ -9033,10 +9033,10 @@ Several active areas of physics bear on the questions in this study without bein
 
 ### Core formula
 
-- Entanglement entropy of a block of $L$ sites in a critical chain (Calabrese & Cardy 2004): $S(L)=\dfrac{c}{3}\ln\!\Big[\dfrac{N}{\pi}\sin\dfrac{\pi L}{N}\Big]+\text{const}$, with $c$ the central charge and $N$ the chain length. Toy 12.2 fits $c=1.002$ for free fermions ($c=1$ exactly).
+- Entanglement entropy of a block of $L$ sites in a critical chain (Calabrese & Cardy 2004): $S(L)=\dfrac{c}{3}\ln\Big[\dfrac{N}{\pi}\sin\dfrac{\pi L}{N}\Big]+\text{const}$, with $c$ the central charge and $N$ the chain length. Toy 12.2 fits $c=1.002$ for free fermions ($c=1$ exactly).
 - Page curve: for a random pure state of $N$ qubits, the radiation's entropy after $k$ qubits leave is close to $\min(k,N-k)$ bits (toy 12.1).
 - Radical-pair singlet yield (Timmel et al. 1998): $\Phi_S=\dfrac1M\sum_{m,n}\big|\langle m|P_S|n\rangle\big|^2\dfrac{k^2}{k^2+(\omega_m-\omega_n)^2}$, with $P_S$ the singlet projector, $|m\rangle$ eigenstates with energies $\hbar\omega_m$, $k$ the recombination rate and $M$ the number of nuclear states. Toy 12.3 finds a yield anisotropy of 0.244 with field direction.
-- BMV phase: in Bose et al.'s own notation the two branch phases, each measured against the common one, are $\Delta\phi_{RL}=\dfrac{Gm^2\tau}{\hbar}\Big(\dfrac{1}{d-\Delta x}-\dfrac{1}{d}\Big)$ and $\Delta\phi_{LR}=\dfrac{Gm^2\tau}{\hbar}\Big(\dfrac{1}{d+\Delta x}-\dfrac{1}{d}\Big)$, with $m$ the mass of each diamond, $\tau$ the time the two fall side by side, $d$ the trap separation and $\Delta x$ the superposition size; the paper's state is entangled as $\Delta\phi_{LR}+\Delta\phi_{RL}$ runs from 0 to $\pi$, and its concurrence is $|\sin[(\Delta\phi_{LR}+\Delta\phi_{RL})/2]|$. With the paper's own figures ($d=450\ \mu$m, $\Delta x=250\ \mu$m, $\tau=2.5$ s, $m=10^{-14}$ kg) the formula gives $\Delta\phi_{LR}=-0.126$ and $\Delta\phi_{RL}=+0.440$ rad and a concurrence of 0.16, against the $-0.2$ and $0.7$ rad the paper quotes (toy 12.4). The ratio $\Delta\phi_{RL}/(-\Delta\phi_{LR})$ is fixed by the geometry alone at $(d+\Delta x)/(d-\Delta x)=3.50$, and both pairs give exactly 3.50, so the geometry agrees and the gap is in the mass. The paper states that mass twice, as about $10^{-14}$ kg and as a diamond sphere of radius about 1 µm, which is $1.47\times10^{-14}$ kg; its quoted phases come out at $1.26\times10^{-14}$ kg, a sphere of radius 0.95 µm, between the two. Because $\Delta\phi\propto m^2\propto r^6$ for a sphere, a 10 % error in radius is a 77 % error in phase, so the masses have to be known to a few per cent before a measured phase can be read as gravity's (settled in the fourth review; was open check 16).
+- BMV phase: in Bose et al.'s own notation the two branch phases, each measured against the common one, are $\Delta\phi_{RL}=\dfrac{Gm^2\tau}{\hbar}\Big(\dfrac{1}{d-\Delta x}-\dfrac{1}{d}\Big)$ and $\Delta\phi_{LR}=\dfrac{Gm^2\tau}{\hbar}\Big(\dfrac{1}{d+\Delta x}-\dfrac{1}{d}\Big)$, with $m$ the mass of each diamond, $\tau$ the time the two fall side by side, $d$ the trap separation and $\Delta x$ the superposition size; the paper's state is entangled as $\Delta\phi_{LR}+\Delta\phi_{RL}$ runs from 0 to $\pi$, and its concurrence is $|\sin[(\Delta\phi_{LR}+\Delta\phi_{RL})/2]|$. With the paper's own figures ($d=450$ µm, $\Delta x=250$ µm, $\tau=2.5$ s, $m=10^{-14}$ kg) the formula gives $\Delta\phi_{LR}=-0.126$ and $\Delta\phi_{RL}=+0.440$ rad and a concurrence of 0.16, against the $-0.2$ and $0.7$ rad the paper quotes (toy 12.4). The ratio $\Delta\phi_{RL}/(-\Delta\phi_{LR})$ is fixed by the geometry alone at $(d+\Delta x)/(d-\Delta x)=3.50$, and both pairs give exactly 3.50, so the geometry agrees and the gap is in the mass. The paper states that mass twice, as about $10^{-14}$ kg and as a diamond sphere of radius about 1 µm, which is $1.47\times10^{-14}$ kg; its quoted phases come out at $1.26\times10^{-14}$ kg, a sphere of radius 0.95 µm, between the two. Because $\Delta\phi\propto m^2\propto r^6$ for a sphere, a 10 % error in radius is a 77 % error in phase, so the masses have to be known to a few per cent before a measured phase can be read as gravity's (settled in the fourth review; was open check 16).
 - Detecting a correlation $r$ at three standard deviations needs about $n\approx9/r^2$ paired trials (toy 12.5, applied to Posner-molecule release).
 
 ### Extrapolated properties
@@ -9054,8 +9054,8 @@ Several active areas of physics bear on the questions in this study without bein
 ### Evidence for
 
 - **Textbook.** **[E]** Black-hole information and entanglement entropy results are mathematically robust; the radical-pair compass has behavioural and chemical support.
-- **Peer-reviewed.** **[E]** Nuclear spin changes how microtubules assemble. Substituting the spin-carrying $^{25}$Mg for spinless magnesium isotopes altered tubulin polymerization in vitro, and the effect grew under an applied static field of 3 mT; the authors' radical-pair model reproduced the measurements quantitatively (Zadeh-Haghighi, Siguenza, Smith, Simon & Craddock 2026). This is the second isotope result in the study, after xenon in section 31, and it acts on exactly the structure section 1 needs.
-- **Peer-reviewed.** **[E]** A radical-pair model made a counter-intuitive prediction about a living animal and the prediction held. Superoxide in regenerating planarians was predicted to rise both in a near-zero field and above about 500 $\mu$T, a non-monotonic shape that no classical account offers, and measurement confirmed it; the same work found that blastema size does not follow the superoxide curve, so the chemistry and the morphology come apart (Rishabh, Vučković, Zadeh-Haghighi, Beane & Simon 2026).
+- **Peer-reviewed.** **[E]** Nuclear spin changes how microtubules assemble. Substituting the spin-carrying ²⁵Mg for spinless magnesium isotopes altered tubulin polymerization in vitro, and the effect grew under an applied static field of 3 mT; the authors' radical-pair model reproduced the measurements quantitatively (Zadeh-Haghighi, Siguenza, Smith, Simon & Craddock 2026). This is the second isotope result in the study, after xenon in section 31, and it acts on exactly the structure section 1 needs.
+- **Peer-reviewed.** **[E]** A radical-pair model made a counter-intuitive prediction about a living animal and the prediction held. Superoxide in regenerating planarians was predicted to rise both in a near-zero field and above about 500 µT, a non-monotonic shape that no classical account offers, and measurement confirmed it; the same work found that blastema size does not follow the superoxide curve, so the chemistry and the morphology come apart (Rishabh, Vučković, Zadeh-Haghighi, Beane & Simon 2026).
 - **Peer-reviewed.** **[E]** The same mechanism appears in a vertebrate. Weak fields changed the number of perioptic melanophores in *Xenopus laevis* tadpoles, with a field-strength dependence quantitatively consistent with a radical-pair model, and the response needed light and intact eyes, as the avian compass does (Zadeh-Haghighi, Bertolesi, McFarlane & Simon 2026).
 - **Peer-reviewed.** **[C]** A radical-pair model also reproduces the xenon isotope result that section 31 reports, by having the xenon nuclear spin alter the recombination of a naturally occurring radical pair (Smith, Zadeh-Haghighi, Salahub & Simon 2021). It is a model fitted to one measurement, not an independent measurement, but it is the only published mechanism that connects that result to physics anybody has measured elsewhere.
 
@@ -10077,7 +10077,7 @@ So RPT draws the line where section 10 draws it: experience without access is po
 
 The toys use rate models with conduction delays. In toy 26.2 a V1 target channel $r$, a mask channel $m$ and a higher area $h$ obey
 
-$$\tau\,\dot r=-r+\tanh\!\big[\max\big(0,\;s(t)+g\,h(t-d)-k_{\rm m}\,m(t)\big)\big],\qquad \tau_h\,\dot h=-h+r(t-d)$$
+$$\tau\ \dot r=-r+\tanh\big[\max\big(0,\ s(t)+g\ h(t-d)-k_{\rm m}\ m(t)\big)\big],\qquad \tau_h\ \dot h=-h+r(t-d)$$
 
 - $s(t)$: the 20 ms target; $m$ follows the mask input with time constant $\tau$; $\tau=10$ ms, $\tau_h=30$ ms, delay $d=10$ ms each way, feedback gain $g=1.6$, mask inhibition $k_{\rm m}=4$ (chosen, not fitted).
 - With $g=0$ the model is feedforward only. With $g>0$ the late part of the response is sustained by the loop through $h$; visibility is read from the loop's peak through a sigmoid.
@@ -10616,11 +10616,11 @@ Michael Graziano's attention schema theory (AST), set out in section 10 (toy 10.
 
 The toys model an attention schema as a Kalman filter over the controller's own attention $A_t$, read out late and noisily:
 
-$$y_t=A_{t-1-\delta}+\varepsilon_t,\quad \varepsilon_t\sim N(0,R),\qquad \hat A_{t-1}=e_t+\sum_{k=t-1-\delta}^{t-2}u_k,\qquad u_{t-1}=G\,(T_{t-1}-\hat A_{t-1})$$
+$$y_t=A_{t-1-\delta}+\varepsilon_t,\quad \varepsilon_t\sim N(0,R),\qquad \hat A_{t-1}=e_t+\sum_{k=t-1-\delta}^{t-2}u_k,\qquad u_{t-1}=G\ (T_{t-1}-\hat A_{t-1})$$
 
 - $T_t$: the target; $u_t$: the attention command with gain $G=0.5$; $\delta$: read-out delay in steps; $R$: read-out noise; attention also drifts and is captured by sudden jumps.
 - $e_t$: the schema's Kalman estimate of the delayed attention $A_{t-1-\delta}$, corrected by the read-out with gain $K=P/(P+R)$. The sum adds the commands issued since (an efference copy). Without a schema the controller steers by $y_t$ directly.
-- After a sudden capture the schema's error falls by a factor $(1-K)$ per update, so a misreport of where one attends lasts a half-time of $\Delta t\,\ln2/(-\ln(1-K))$ (toy 27.4).
+- After a sudden capture the schema's error falls by a factor $(1-K)$ per update, so a misreport of where one attends lasts a half-time of $\Delta t\ \ln2/(-\ln(1-K))$ (toy 27.4).
 
 ### Extrapolated properties
 
@@ -11161,7 +11161,7 @@ Mark Solms and Karl Friston joined this to the free-energy principle (section 6)
 
 Free energy is approximated by the precision-weighted error on homeostatic variables $v_i$ with set points $\mu_i$ and precisions $\pi_i$:
 
-$$F=\tfrac12\sum_i \pi_i\,(v_i-\mu_i)^2,\qquad V=-\frac{dF}{dt}$$
+$$F=\tfrac12\sum_i \pi_i\ (v_i-\mu_i)^2,\qquad V=-\frac{dF}{dt}$$
 
 - $V$ is valence: positive when $F$ is falling, negative when it is rising (Joffily & Coricelli 2013 define emotional valence as the rate of change of free energy).
 - Feeling as precision-weighted interoceptive error: in a predictive coder each channel's weight is its Kalman gain $K=P/(P+R)$, with steady-state prior variance $P=\big(Q+\sqrt{Q^2+4QR}\big)/2$ for a channel with drift variance $Q$ and sensory noise $R$. When the body becomes less predictable ($Q$ rises), more of the updating goes to body signals.
@@ -11720,11 +11720,11 @@ Altered states are the closest thing consciousness science has to an experiment 
 
 ### Core formula
 
-**Lempel–Ziv complexity.** Binarise a signal's amplitude envelope at its median and count the distinct phrases $c(n)$ found by the LZ76 parser (Lempel & Ziv 1976); normalise by the value for a random string, $C=c(n)\,\log_2 n/n$.
+**Lempel–Ziv complexity.** Binarise a signal's amplitude envelope at its median and count the distinct phrases $c(n)$ found by the LZ76 parser (Lempel & Ziv 1976); normalise by the value for a random string, $C=c(n)\ \log_2 n/n$.
 
 **REBUS.** A Gaussian belief update weights prior and evidence by their precisions,
 
-$$\mu_{\rm post}=\frac{\pi_{\rm prior}\,\mu_{\rm prior}+\pi_{\rm data}\,x}{\pi_{\rm prior}+\pi_{\rm data}}$$
+$$\mu_{\rm post}=\frac{\pi_{\rm prior}\ \mu_{\rm prior}+\pi_{\rm data}\ x}{\pi_{\rm prior}+\pi_{\rm data}}$$
 
 and REBUS says psychedelics lower $\pi_{\rm prior}$ at the top of the hierarchy.
 
@@ -12331,7 +12331,7 @@ An **indicator matrix** $I_{s,j}\in\lbrace 0,\tfrac12,1\rbrace$ records whether 
 
 $$S_{s,T}=\frac{1}{|J_T|}\sum_{j\in J_T} I_{s,j}$$
 
-as a **profile** across theories, never one pooled number. A pooled credence would need theory weights $w_T$: $p_s=\sum_T w_T\,S_{s,T}$. Nobody knows the $w_T$, so toy 30.4 draws them from a flat Dirichlet distribution and reports the spread of $p_s$. A precautionary rule acts when $p_s\,H>C$ (harm prevented $H$, cost of the step $C$), so the threshold is $p^*=C/H$.
+as a **profile** across theories, never one pooled number. A pooled credence would need theory weights $w_T$: $p_s=\sum_T w_T\ S_{s,T}$. Nobody knows the $w_T$, so toy 30.4 draws them from a flat Dirichlet distribution and reports the spread of $p_s$. A precautionary rule acts when $p_s\ H>C$ (harm prevented $H$, cost of the step $C$), so the threshold is $p^\ast=C/H$.
 
 The indicators come from sections 2, 5, 6 and 25 to 28: algorithmic recurrence and integrated perceptual scenes (26); parallel modules, limited workspace, broadcast and state-dependent attention (5); generative perception, metacognitive monitoring, belief-guided agency and a quality space (25); a model of one's own attention (27); predictive coding (6); goal-directed learning and a modelled body (6, 28); homeostatic valence (28); and physical causal recurrence, which IIT requires (2).
 
@@ -13205,9 +13205,9 @@ Two of the quantities here are measurements with no formula behind them, and two
 
 The perturbational complexity index compresses the cortical response to a pulse. For a binarised spatiotemporal response matrix $SS$ of $N$ sources over $T$ samples,
 
-$$\mathrm{PCI}=\frac{c_L(SS)\,\log_2(NT)}{H(SS)\,N\,T},\qquad H(SS)=-p\log_2 p-(1-p)\log_2(1-p)$$
+$$\mathrm{PCI}=\frac{c_L(SS)\ \log_2(NT)}{H(SS)\ N\ T},\qquad H(SS)=-p\log_2 p-(1-p)\log_2(1-p)$$
 
-where $c_L$ is the Lempel-Ziv complexity of the matrix read as one binary string and $p$ is the fraction of ones, so $H$ is the source entropy that normalises it (Casarotto et al. 2016; Lempel & Ziv 1976). The empirical cutoff is $\mathrm{PCI}^{*}=0.31$.
+where $c_L$ is the Lempel-Ziv complexity of the matrix read as one binary string and $p$ is the fraction of ones, so $H$ is the source entropy that normalises it (Casarotto et al. 2016; Lempel & Ziv 1976). The empirical cutoff is $\mathrm{PCI}^{\ast}=0.31$.
 
 For a magnetic field, two laws fix what is possible. A static field $B$ acting on an ionic current density $J$ along a column of length $L$ presses on the cupula with
 
@@ -13221,7 +13221,7 @@ Both are linear in $B$, which is the whole argument of toys 31.3 and 31.4: a fie
 
 A third formula is needed because this section's job is to price what would break each correlation, and a correlation is broken by a measurement, which has a size. For a two-group comparison at a two-sided $\alpha$ with power $1-\beta$, the number needed in each group is
 
-$$n=\frac{2\,(z_{\alpha/2}+z_{\beta})^{2}}{d^{2}},\qquad d=\frac{\mu_1-\mu_2}{\sigma},$$
+$$n=\frac{2\ (z_{\alpha/2}+z_{\beta})^{2}}{d^{2}},\qquad d=\frac{\mu_1-\mu_2}{\sigma},$$
 
 and for two proportions the same expression with $d$ replaced by the arcsine difference $h=2\arcsin\sqrt{p_1}-2\arcsin\sqrt{p_2}$. Where a paper reports only a difference, its group sizes and a $p$ value, $d$ runs the other way out of the same test: $t=F^{-1}_{\nu}(1-p/2)$ with $\nu=n_1+n_2-2$, then $d=t\sqrt{1/n_1+1/n_2}$, which also recovers the standard deviation the paper did not print. Every replication size quoted below is this formula at $\alpha=0.05$ and 80 % power, marked `Derived here`, and each one assumes the published $p$ came from the two-sample test it appears to be.
 
@@ -13230,7 +13230,7 @@ and for two proportions the same expression with $d$ replaced by the arcsine dif
 - **Peer-reviewed.** **[E]** The resting EEG's broad-band spectral exponent, the slope of its power spectral density once the oscillatory peaks are removed, steepened on loss of consciousness in every subject given xenon or propofol, while ketamine, which left experience reportable afterwards, kept a wakefulness-like broad-band decay and flattened only the 20 to 40 Hz part. The exponent correlated highly with the perturbational complexity index measured in the same laboratory's earlier work. Fifteen healthy volunteers, five per agent, each dosed to unresponsiveness at Ramsay 6, with the presence of experience settled by delayed report (Colombo et al. 2019).
 - **Peer-reviewed.** **[E]** Under steady-state anaesthesia the exponent itself has been measured: 2.07 under propofol in 27 patients and 2.37 under sevoflurane in 17, a difference of 0.30 at $p=0.039$, from a retrospective analysis of an open clinical database (Shen et al. 2026).
 - **Peer-reviewed.** **[E]** A metabolic floor. Cortical glucose metabolism at about 42 % of the normal rate accompanied or preceded the return of awareness, and that figure accounted for the current or imminent presence of awareness in 94 % of 131 patients with disorders of consciousness (Stender et al. 2016).
-- **Peer-reviewed.** **[E]** A complexity cutoff. $\mathrm{PCI}^{*}=0.31$ separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark whose members could report, and reached 94.7 % sensitivity, 36 of 38, in the minimally conscious state (Casarotto et al. 2016).
+- **Peer-reviewed.** **[E]** A complexity cutoff. $\mathrm{PCI}^{\ast}=0.31$ separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark whose members could report, and reached 94.7 % sensitivity, 36 of 38, in the minimally conscious state (Casarotto et al. 2016).
 - **Peer-reviewed.** **[E]** The cutoff leads the bedside diagnosis. Of 43 patients judged vegetative, 9 sat above the cutoff, and 6 of those 9 had emerged to the minimally conscious state at six months, against 5 of 21 below it: 67 % against 24 %, a factor of 2.8 (Casarotto et al. 2016; toy 31.2). The full text, read in the issues pass, adds that one of the 9 and two of the 21 had an unknown outcome, so on the known cases the figures are 6 of 8 and 5 of 19, 75 % against 26 %, a factor of 2.8 either way. The figures above are the conservative reading, which counts an unknown outcome as no emergence.
 - **Peer-reviewed.** **[C]** Nuclear spin changes anaesthetic potency. Four stable xenon isotopes of identical polarisability, 3.60 cubic angstroms, differed in the dose needed to abolish the righting reflex in mice, 80 mice in four groups of 20. Xenon alone is too weak at one atmosphere, so every measurement was made with 0.50 % isoflurane present, giving 15 ± 4 % and 16 ± 5 % for the two spin-zero isotopes against 22 ± 5 % and 23 ± 7 % for the two with nuclear spin. The figures the paper headlines, and that everyone citing it quotes, are for xenon on its own: 70 ± 4 % and 72 ± 5 % against 99 ± 5 % and 105 ± 7 % (Li et al. 2018). Those were calculated from the first row, not measured, and toy 31.5 recovers the conversion, which is one constant of 4.558 across all four isotopes and implies an isoflurane potency of 0.641 % that the literature supports. **This line is labelled Contested**, because whether the measured comparison is significant at all depends on what the paper's ± means, and the paper does not say: read as standard errors of fitted ED50 values, which is the usual convention for an ED50, the measured row stands at about 1.31 standard errors, short of the conventional bar. The measurement is real and peer reviewed, which is what the grade records; what it establishes is not settled, which is what the label now records.
 - **Peer-reviewed.** **[E]** Stabilising microtubules delays anaesthetic unconsciousness. Male rats given 0.75 mg/kg epothilone B took on average 69 s longer to lose the righting reflex under 4 % isoflurane, Cohen's d 1.9, not accounted for by repeated isoflurane exposure (Khan et al. 2024).
@@ -13269,12 +13269,12 @@ what a carrier would have to do at range. That turns on an instrument floor, so 
 floor as published, and what it leaves open.
 
 - **Peer-reviewed.** **[E]** The best atomic magnetometer in the literature reaches
-  160 aT$/\sqrt{\text{Hz}}$ at 40 Hz in a 0.45 cm$^3$ measurement volume (Dang, Maloof &
+  160 aT/√Hz at 40 Hz in a 0.45 cm³ measurement volume (Dang, Maloof &
   Romalis, arXiv:0910.2206; the copy read carries no journal reference).
 - **Textbook.** **[E]** The standard review of magnetoencephalography gives the alpha rhythm
   over the posterior head as 1 to 2 pT, evoked fields as "several tens or hundreds of
   femtoteslas", and the thermal noise of body tissue, which it calls "the ultimate limit for
-  the sensitivity of a biomagnetometer", as of order 0.1 fT$/\sqrt{\text{Hz}}$
+  the sensitivity of a biomagnetometer", as of order 0.1 fT/√Hz
   (Hämäläinen et al. 1993).
 - **Derived here.** **[E]** Those two numbers sit a factor of 1.6 apart. So the magnetic route
   is no longer limited by the instrument: what stands in the way is the subject being warm,
@@ -13306,10 +13306,10 @@ for want of a device but because the thermal floor forbids it.
 
 - **[C]** Two measurements would settle what the spectral slope is tracking. Fit the aperiodic part with a knee as well as a slope, in the same subjects, and see whether the knee moves with the state and whether the slope above it is 2: if the slope is well away from 2 and no knee appears in the band, the relaxation reading above is wrong and the exponent is something else. And test the exponent against reportable experience rather than against responsiveness, in a larger sample than five per agent, using ketamine and REM sleep as the cases where the two come apart. If the exponent tracks responsiveness after all, it loses the one property that makes it more interesting than the other six quantities here.
 
-- **[C]** The exponent's absolute value is not yet a marker, and the published statistics say how far short it falls. Shen et al. (2026) separate propofol from sevoflurane by 0.30 in the exponent at $p=0.039$ with 27 and 17 patients. Running that $p$ backwards through the two-sample test gives $t=2.13$, a standardised difference of 0.66, and a within-agent standard deviation of 0.45 that the paper does not print (`Derived here`). The spread across patients under one agent is therefore half again the difference between agents, and an exponent read off one patient classifies the agent with an area under the ROC curve of 0.68, against 1.00 for $\mathrm{PCI}^{*}$ against state in a larger cohort. A replication needs 37 per group, 74 patients. The falsifier is the cross-sectional measurement: take the exponent in patients with no baseline of their own and see whether an absolute threshold classifies state at all. If it does not, every clinical use of a fixed exponent fails while Colombo et al.'s within-subject result stands untouched, and the exponent is a paired marker only.
+- **[C]** The exponent's absolute value is not yet a marker, and the published statistics say how far short it falls. Shen et al. (2026) separate propofol from sevoflurane by 0.30 in the exponent at $p=0.039$ with 27 and 17 patients. Running that $p$ backwards through the two-sample test gives $t=2.13$, a standardised difference of 0.66, and a within-agent standard deviation of 0.45 that the paper does not print (`Derived here`). The spread across patients under one agent is therefore half again the difference between agents, and an exponent read off one patient classifies the agent with an area under the ROC curve of 0.68, against 1.00 for $\mathrm{PCI}^{\ast}$ against state in a larger cohort. A replication needs 37 per group, 74 patients. The falsifier is the cross-sectional measurement: take the exponent in patients with no baseline of their own and see whether an absolute threshold classifies state at all. If it does not, every clinical use of a fixed exponent fails while Colombo et al.'s within-subject result stands untouched, and the exponent is a paired marker only.
 - **[C]** Complexity reads the wrong way round in two places. The response to a touch is more complex asleep than awake in newborns, and turns to the adult pattern at 3 to 4 months (Rossi Sebastiano et al. 2026), and the variety of the ongoing signal rose while content fell in deep meditative absorption (Chowdhury et al. 2025). So a high score cannot yet be read as more experience in a newborn or in a trained meditator (sections 43 and 44).
 
-- **[C]** Run the two clinical cutoffs on one cohort. If they disagree more often than either errs alone, which is arithmetically possible, the two quantities track different things and at most one of them is measuring what the theories care about. **Sized here:** the metabolic floor errs on 6 % of patients and $\mathrm{PCI}^{*}$ on 5.3 %, so their disagreement has to lie between 0.7 % if one set of errors sits inside the other and 11.3 % if no patient is failed by both. Telling those two apart takes 21 patients, and showing that disagreement exceeds the worse cutoff's own error rate takes 275. The cheap version answers the question that matters, which is whether the two measurements fail on the same patients (**Derived here**).
+- **[C]** Run the two clinical cutoffs on one cohort. If they disagree more often than either errs alone, which is arithmetically possible, the two quantities track different things and at most one of them is measuring what the theories care about. **Sized here:** the metabolic floor errs on 6 % of patients and $\mathrm{PCI}^{\ast}$ on 5.3 %, so their disagreement has to lie between 0.7 % if one set of errors sits inside the other and 11.3 % if no patient is failed by both. Telling those two apart takes 21 patients, and showing that disagreement exceeds the worse cutoff's own error rate takes 275. The cheap version answers the question that matters, which is whether the two measurements fail on the same patients (**Derived here**).
 
 - **[C]** The prognostic lead is the cheapest clinical test in this section and it is one patient wide. Of 43 patients judged vegetative, 6 of the 9 above the cutoff emerged against 5 of the 21 below it, which is Fisher's exact $p=0.042$ (`Derived here`): move one patient across either cell and it is no longer significant. The arcsine difference is 0.89, so a replication needs 20 per group, 40 patients, barely more than the 30 the result rests on. If a cohort of that size finds no difference in emergence between patients above and below the cutoff, the index measures the current state and carries no information about the next six months, which is the claim that would change what happens at a bedside.
 - **[C]** An independent laboratory repeats the xenon isotope comparison, blinded to isotope, reporting the ED50 values it measures in the mixture rather than only the ones it calculates for xenon alone, and saying whether its ± are deviations or errors. No difference between the spin-zero and spin-bearing isotopes would remove the result that sections 1 and 12 lean on hardest. How big that study has to be is not settled by the published paper, and the spread is the finding: on the measured row the standardised difference is 1.31 reading the ± as a deviation and 0.29 reading it as a standard error of each fitted ED50, which is the usual convention for an ED50, so the replication needs 10 or 185 mice per group (`Derived here`, toy 31.5). The published groups of 20 are ample on the first reading and underpowered on the second. Size a replication for 185 per group and it settles the question whichever reading is right, which is still a cheap experiment, and until someone runs it the quantum sections rest on one study whose error bars cannot be read with confidence.
@@ -14889,7 +14889,7 @@ Some have never been made quantitative at all, and that is the real objection to
 
 Three of the toys share a shape: an old argument asserts that something cannot be done, and the refinement asks at what rate it could be done. Where the old argument names no rate, the comparison is between a demand and a measured capacity,
 
-$$\text{verdict} = \log_{10}\!\left(\frac{\text{demand}}{\text{measured capacity}}\right)$$
+$$\text{verdict} = \log_{10}\left(\frac{\text{demand}}{\text{measured capacity}}\right)$$
 
 and the argument survives only if the ratio is large for a reason the theory itself supplies.
 
@@ -14901,7 +14901,7 @@ up to $1/(4\pi\sigma)$, and the two components of $-\nabla\phi$ behave in opposi
 
 For Hebb's rule the refinement is the measured window itself, with the sign set by the order and the size by the current strength,
 
-$$\Delta w = \begin{cases} A_+ e^{-\Delta t/\tau}\,(1-w) & \Delta t > 0 \\ -A_- e^{\Delta t/\tau}\,w & \Delta t < 0\end{cases}$$
+$$\Delta w = A_+ e^{-\Delta t/\tau}\ (1-w)\quad\text{if }\Delta t > 0,\qquad \Delta w = -A_- e^{\Delta t/\tau}\ w\quad\text{if }\Delta t < 0$$
 
 where $\Delta t$ is the postsynaptic spike time minus the presynaptic one and $\tau \approx 20$ ms. Hebb's own rule is the case with no sign and no ceiling, and the two differ in whether a fixed point exists.
 
@@ -16598,7 +16598,7 @@ the same leaves nothing for a difference to measure.
 ### Predictions and falsifiers
 
 - **[E]** **The shape test, priced.** Section 50 adds a third shape that both would misread, a sharp start with a size that grows from zero, so a fit should offer all three. Sample any of [section 31](#31-measured-correlations-which-physical-quantities-track-conscious-states)'s correlates at evenly spaced values of a graded variable, fit a line and a level shift at a free location, and compare the two. Toy 35.3 finds that 48 observations at a signal-to-noise of one give 80 % power *if a step is true*, and that the same 48 recognise a true ramp only about a third of the time, because charging the step one extra parameter is a light penalty. Against both truths at once, about 128 observations and a balanced decision threshold are needed, and leaving the criterion as Akaike's takes about 450 before a true ramp is picked as often. So 48 is not the price of the test. **Falsifier:** if a well-sampled middle shows a step within the measurement's resolution, the continuum theories are wrong about that quantity; if it shows a line, the threshold theories are.
-- **[E]** **The published benchmark cannot answer it, and that is checkable.** The $\mathrm{PCI}^*=0.31$ cutoff separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark. Toy 35.3 simulates a step and a steep ramp, samples both only at the ends, and gets an area of 1.000 for each. **Falsifier:** publish the benchmark's own distribution of the graded variable; if its people are spread across the middle rather than piled at the ends, this objection fails.
+- **[E]** **The published benchmark cannot answer it, and that is checkable.** The $\mathrm{PCI}^\ast=0.31$ cutoff separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark. Toy 35.3 simulates a step and a steep ramp, samples both only at the ends, and gets an area of 1.000 for each. **Falsifier:** publish the benchmark's own distribution of the graded variable; if its people are spread across the middle rather than piled at the ends, this objection fails.
 - **[E]** **The developmental bracket makes a weekly prediction.** The anatomical window is 24 to 28 gestational weeks, 60 % to 70 % of a 40-week gestation, with the machinery arriving over the 8 weeks from 24 to 32. Later changes bunch at 34 to 37 weeks, when the trace stops falling silent and touch and pain part ways (section 44), so the series should run on to 44. **Falsifier:** a correlate measured weekly from 22 to 44 gestational weeks that steps rather than climbs would favour the clinical reading over the anatomical one, and the reverse would favour the anatomical one. Either outcome settles a dispute that is currently read both ways from the same observations.
 - **[S]** **The origin count predicts what evidence would move it.** With vertebrates, cephalopods and insects claimed, a single origin at their bilaterian ancestor costs one gain and a loss in every bilaterian lineage nobody claims. The three claimed lineages sit in three phyla, so at the usual count of 28 bilaterian phyla the lineages that would have had to lose it number 25, not 28, and the break-even is $c_{\text{loss}}/c_{\text{gain}}=0.080$: losing consciousness has to be 12.5 times easier than gaining it before one origin is cheaper than three. That settles nothing, which is the point of the row: the dispute rests on a ratio nobody has measured, and the count of losing lineages is itself soft, since one early loss can cover several phyla and a claimed phylum contains members nobody claims. **Falsifier:** any measurement that bounds that ratio, in either direction, decides between an ancient origin and a convergent one. None exists.
 - **[P]** **The comparative test is blocked by instruments, not by theory.** All three of the correlates [section 31](#31-measured-correlations-which-physical-quantities-track-conscious-states) grades highest need a cortex: the perturbational response to a pulse, the broad-band spectral exponent, and cortical metabolic rate. A cephalopod has no cortex and an insect has neither cortex nor thalamus. **Falsifier:** define an equivalent on connectivity rather than anatomy, show that it reproduces the human cutoff in people, and the three-lineage question becomes measurable.
@@ -16614,7 +16614,7 @@ The third is that Krauss & Starkman's own argument runs through Dyson's metaboli
 
 The fourth is that the parsimony count treats gains and losses as the same kind of event with a cost ratio, which is a crude model of character evolution. It is, and the toy makes no claim beyond the break-even. The useful output is not a number of origins but the observation that the dispute reduces to one unmeasured ratio.
 
-The fifth is that the 150-person objection is about sampling and not about the index, and that the index's clinical validity is unaffected. Agreed entirely. $\mathrm{PCI}^*$ does what it was built to do. The claim here is narrower: a design built to separate two ends is uninformative about the shape between them, and the shape is the thing that bears on origins.
+The fifth is that the 150-person objection is about sampling and not about the index, and that the index's clinical validity is unaffected. Agreed entirely. $\mathrm{PCI}^\ast$ does what it was built to do. The claim here is narrower: a design built to separate two ends is uninformative about the shape between them, and the shape is the thing that bears on origins.
 
 ### Constraint ledger
 
@@ -20656,7 +20656,7 @@ The new terms are $z$: sparks left by failed flashes; $k$: the share of the worl
 
 **New [P]: the drive keeps what failed.**
 
-$$z(t)=\sum_i s\,e^{-(t-t_i)/\lambda},\qquad I\to I+z$$
+$$z(t)=\sum_i s\ e^{-(t-t_i)/\lambda},\qquad I\to I+z$$
 
 - $s$: the spark one failed flash leaves. $\lambda$: how long it lasts. $\lambda\to0$ is the known rule.
 
@@ -21287,7 +21287,7 @@ The last is the nearest thing found so far to a formula for the author's picture
 
 ### Core formula
 
-$$\text{share}\times\text{the part's news}\;\le\;\text{the whole's news}$$
+$$\text{share}\times\text{the part's news}\ \le\ \text{the whole's news}$$
 
 In symbols it is $\mu_Ah_A\le h$, with $\mu_A$: the part's share of the whole's time, $h_A$: the part's news a step, and $h$: the whole's. It is worked out in 5.
 
@@ -21299,7 +21299,7 @@ In symbols it is $\mu_Ah_A\le h$, with $\mu_A$: the part's share of the whole's 
 
 **New [S][P]: each bit chosen takes time.**
 
-$$\tau=\frac{\hbar}{E_G}+b\,\tau_1,\qquad b=\log_2N$$
+$$\tau=\frac{\hbar}{E_G}+b\ \tau_1,\qquad b=\log_2N$$
 
 - $b$: the bits settled in this moment. $\tau_1$: a new constant, the time each bit costs. $\tau_1=0$ is Penrose's rule.
 
@@ -21315,7 +21315,7 @@ $$\tau=\frac{\hbar}{E_G}+b\,\tau_1,\qquad b=\log_2N$$
 
 **New [S][P].**
 
-$$p_i\propto|c_i|^2\,e^{\chi a_i}$$
+$$p_i\propto|c_i|^2\ e^{\chi a_i}$$
 
 - $a_i$: 1 if somebody will notice outcome $i$, else 0. $\chi$: the pull. $\chi=0$ is ordinary quantum theory.
 
@@ -21335,7 +21335,7 @@ $$p_i\propto|c_i|^2\,e^{\chi a_i}$$
 
 **New [P]: the score has a memory.**
 
-$$\text{subject}_t=\arg\max_S\;\overline{\varphi}_t(S),\qquad \overline\varphi_t=(1-\mu)\,\varphi_t+\mu\,\overline\varphi_{t-1}$$
+$$\text{subject}_t=\arg\max_S\ \overline{\varphi}_t(S),\qquad \overline\varphi_t=(1-\mu)\ \varphi_t+\mu\ \overline\varphi_{t-1}$$
 
 - $\mu$: how much of the past is kept. $\mu=0$ is the known rule.
 
@@ -21353,9 +21353,9 @@ $$\text{subject}_t=\arg\max_S\;\overline{\varphi}_t(S),\qquad \overline\varphi_t
 
 **New [S][P]: joining has a cost, and it goes with the skin.**
 
-$$\Delta G(n)=-a\,n+b\,n^{p},\qquad n^*=\Big(\frac{p\,b}{a}\Big)^{1/(1-p)}$$
+$$\Delta G(n)=-a\ n+b\ n^{p},\qquad n^\ast=\Big(\frac{p\ b}{a}\Big)^{1/(1-p)}$$
 
-- $n$: how many parts. $a$: what each part gains by being inside. $b$: what the links to the outside cost. $p$: how the skin grows with size. $n^*$: the smallest group that lasts. $b=0$ is panpsychism as usual, where any two will do.
+- $n$: how many parts. $a$: what each part gains by being inside. $b$: what the links to the outside cost. $p$: how the skin grows with size. $n^\ast$: the smallest group that lasts. $b=0$ is panpsychism as usual, where any two will do.
 
 **Number.** On the human wiring map the skin of a group of regions grows as the 0.602 power of its size, though the middle half of starting points runs from 0.44 to 0.79. If skin costs 4 times what bulk brings, the smallest lasting group has 9 parts. At 10 times it is 91, and at 100 times 29,800. Groups below the size fall apart, and those above it grow: 4 % of groups of 5 make it against 99 % of groups of 18 (toy 84.4).
 
@@ -21380,13 +21380,13 @@ It isn't rare. In 20,000 random chains the part beat the whole in 19 % (toy 84.5
 
 **What holds instead [E].** With $\mu_A$ the part's share of the whole's time, $h$ the news per step:
 
-$$\mu_A\,h_A\;\le\;h$$
+$$\mu_A\ h_A\ \le\ h$$
 
 It follows from known mathematics (Abramov's formula) and it held in all 20,000 chains, coming as close as 0.9995 of the limit.
 
 **Where the rest goes [E as mathematics].** The law can be made exact:
 
-$$h\;=\;\mu_A\,h_A\;+\;\text{news hidden in the gaps}$$
+$$h\ =\ \mu_A\ h_A\ +\ \text{news hidden in the gaps}$$
 
 The hidden part is how uncertain the way through the unseen states still is once both ends of a gap are known, averaged over the whole's steps.
 
@@ -22714,7 +22714,7 @@ Two formulas carry most of the analysis.
 
 **Shannon–Hartley capacity** of any channel:
 
-$$C=B\log_2\!\Big(1+\frac{S}{N}\Big)\quad\text{bits a second}$$
+$$C=B\log_2\Big(1+\frac{S}{N}\Big)\quad\text{bits a second}$$
 
 - $B$: bandwidth (Hz); $S$: received signal power; $N$: noise power in that band.
 
@@ -22734,7 +22734,7 @@ For the ganzfeld figure of $h=0.32$ with $k=4$, $I=0.0178$ bits per trial: about
 2. **[E]** **Relativity and causality.** "Real time at any distance" means faster than light. In special relativity, a signal that is instantaneous in one frame arrives before it was sent in another, which allows messages to one's own past (the "tachyonic antitelephone", Tolman 1917). Escaping this needs a preferred frame of reference, which no experiment has detected. If a 2026 no-go theorem, so far a single unreviewed preprint, holds, it makes the trade-off precise: any extension of relativity to faster-than-light frames must give up at least one of correlations between sender and receiver, frame-independent probabilities, free choice of inputs in every frame, or the ban on faster-than-light signalling (Sen, Salzger & Vilasini 2026, arXiv:2610.00494 [preprint]). The conclusion of this item does not depend on it: Tolman's argument alone already requires a preferred frame. A telepathy hypothesis that keeps real-time, distance-free transmission must say which one it gives up. Section 62 works this through at real distances: light takes 42 ms across the Earth and 8.3 minutes from the Sun, "now" for a distant target differs between ordinary observers by hours at Proxima Centauri, and remote viewing the Sun gives a timing test that separates "as it is now" from "as its light left".
 3. **[E]** **Inverse-square fall-off and energy.** Every known field from a local source spreads out. Toy 13.2 takes the brain's real magnetic signal (a 10 nA·m current dipole) and a generous $1/r^2$ fall-off: against a quiet 1 pT/√Hz background, capacity drops below 1 bit/s beyond 3.5 cm; with a perfect shielded SQUID receiver at 1 fT/√Hz, beyond about 1.1 m. A channel at constant strength across any distance either draws on a new energy source or is not carried by a field in space at all.
 4. **[E]** **Receiver-only means information without a transmitter.** In physics, information is physical: receiving it needs a physical change at the receiver caused by something that came from the source (Landauer's principle sets a minimum energy cost, $k_BT\ln2$ per erased bit). A receiver that "tunes in" without the sender emitting anything would be reading a record that exists independently of both, which is closer to a hidden shared structure than to a signal.
-5. **[E]** **"Frequency".** In physics a frequency belongs to an oscillation of something. The brain's rhythms (about 1 to 100 Hz) are real, but at 10 Hz an electromagnetic wave has a wavelength of 30,000 km, so a head is a hopeless antenna; the fields stay in the near zone and fall as $1/r^3$ or faster. The Schumann resonances of the Earth–ionosphere cavity (about 7.8 Hz) overlap brain rhythms in frequency, which is sometimes cited as a carrier, but at the scalp the brain's own field is only 2 to 20 times weaker than the Schumann field, and falling as $1/r^3$ it is orders of magnitude too weak beyond a few centimetres to modulate them measurably (field strengths: neuromagnetic signals typically 50 to 500 fT, Hämäläinen et al. 1993; Schumann magnetic fields of order 1 pT, Price 2016). "Frequency" in the hypothesis therefore has to mean something new: a property of a mental state that two minds can match, which toy 13.5 models as a resonance curve $h(\Delta f)=0.25+0.75\,\eta\,e^{-\Delta f^2/2\sigma^2}$.
+5. **[E]** **"Frequency".** In physics a frequency belongs to an oscillation of something. The brain's rhythms (about 1 to 100 Hz) are real, but at 10 Hz an electromagnetic wave has a wavelength of 30,000 km, so a head is a hopeless antenna; the fields stay in the near zone and fall as $1/r^3$ or faster. The Schumann resonances of the Earth–ionosphere cavity (about 7.8 Hz) overlap brain rhythms in frequency, which is sometimes cited as a carrier, but at the scalp the brain's own field is only 2 to 20 times weaker than the Schumann field, and falling as $1/r^3$ it is orders of magnitude too weak beyond a few centimetres to modulate them measurably (field strengths: neuromagnetic signals typically 50 to 500 fT, Hämäläinen et al. 1993; Schumann magnetic fields of order 1 pT, Price 2016). "Frequency" in the hypothesis therefore has to mean something new: a property of a mental state that two minds can match, which toy 13.5 models as a resonance curve $h(\Delta f)=0.25+0.75\ \eta\ e^{-\Delta f^2/2\sigma^2}$.
 
 ### Frameworks that could accommodate it
 
@@ -22857,7 +22857,7 @@ one has been measured.
 - **Peer-reviewed.** **[E]** Human behavioural throughput is about 10 bits
   per second, and across eleven tasks from memorising binary digits to
   recognising objects it runs from 4.9 to 50 bits a second, while the
-  senses take in around 10$^9$ bits a second (Zheng & Meister 2025, a
+  senses take in around $10^9$ bits a second (Zheng & Meister 2025, a
   *Neuron* review of roughly a century of measurements, according to
   PubMed). The individual figures are that review's, from primary studies
   this study has not read; open check 24 records that.
@@ -22878,14 +22878,14 @@ one has been measured.
   demand does (toy 13.2).
 - **Derived here.** **[C]** Sharing experience as it feels, rather than its
   reportable content, fails for a different reason again. Through one
-  neuron's 100 Hz band, 10$^9$ bits a second would ask for a signal-to-noise
-  ratio of 10$^{3{,}010{,}300}$. Driving a neuron at 100 mV/mm, the scale of a
+  neuron's 100 Hz band, $10^9$ bits a second would ask for a signal-to-noise
+  ratio of $10^{3{,}010{,}300}$. Driving a neuron at 100 mV/mm, the scale of a
   magnetic stimulation pulse, buys only 1,329 bits a second, because
   capacity grows as the logarithm of power and only linearly with bandwidth.
   It would take about 750,000 neurons addressed independently (toy 13.2).
 - **Derived here.** **[C]** A distant field cannot address them
-  independently. At 40 Hz the wavelength is 7.5 $\times$ 10$^6$ m, so across
-  a 0.2 m head the phase turns by 1.7 $\times$ 10$^{-7}$ radians and the field
+  independently. At 40 Hz the wavelength is $7.5\times10^6$ m, so across
+  a 0.2 m head the phase turns by $1.7\times10^{-7}$ radians and the field
   is uniform to one part in six million. Every neuron sees the same signal,
   so the whole head is one channel however much power arrives. Falsifier:
   show a carrier whose wavelength is short enough to vary across a head and
@@ -22954,8 +22954,8 @@ says there is something there to find.
   rate calculation never asks for. The early and late visual areas are
   about 4 cm apart, so the reader has to tell two places in one head apart
   rather than merely hear the head. At antipodal range that separation
-  subtends 3.15 $\times$ 10$^{-9}$ radians, and at the 40 Hz carrier the
-  aperture needed to resolve it is 2.9 $\times$ 10$^{15}$ m: 19,400 times
+  subtends $3.15\times10^{-9}$ radians, and at the 40 Hz carrier the
+  aperture needed to resolve it is $2.9\times10^{15}$ m: 19,400 times
   the Earth-Sun distance, about a third of a light year. An aperture the
   size of the Earth resolves 9,114 km at that range, 230 million times
   coarser than the separation it must resolve (toy 13.2).
@@ -24517,11 +24517,11 @@ A cortical stripe pattern $\cos(k_xx+k_yy)$ is seen as:
 
 Stripes appear when excitation beats inhibition, captured by the Swift–Hohenberg equation, the standard normal form near the instability:
 
-$$\partial_tu=r\,u-(q_0^2+\nabla^2)^2u-u^3$$
+$$\partial_tu=r\ u-(q_0^2+\nabla^2)^2u-u^3$$
 
 - $u$: deviation of activity from rest; $r$: excess of excitation over inhibition; $q_0$: preferred spatial frequency.
 
-For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with settled RMS amplitude 0.175, 0.365 and 0.483 at $r=0.05$, 0.2 and 0.4 (toy 14.3), against $\sqrt{2r/3}=0.183$, 0.365 and 0.516 for ideal straight stripes; the run at $r=0.4$ settles into stripes with defects. Near onset the pattern settles slowly (relaxation time about $1/(2r)$), so the toy runs to $t=800$ and flags any value that has not settled. The exponent fit in the synthesis (recurring structure 1) uses settled amplitudes only.
+For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with settled RMS amplitude 0.175, 0.365 and 0.483 at $r=0.05$, 0.2 and 0.4 (toy 14.3), against $\sqrt{2r/3}=0.183$, 0.365 and 0.516 for ideal straight stripes; the run at $r=0.4$ settles into stripes with defects. Near onset the pattern settles slowly (relaxation time about $\tfrac{1}{2r}$), so the toy runs to $t=800$ and flags any value that has not settled. The exponent fit in the synthesis (recurring structure 1) uses settled amplitudes only.
 
 ### Extrapolated properties (neural account)
 
@@ -24537,7 +24537,7 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 - **[P]** **A nearer place to test the magnification step than any near-death corpus.** The condition the shape rests on, a steady cortical speed, can be examined where the wave is scanned rather than recalled. Migraine aura is a cortical wave that makes an expanding visual percept, and Hadjikhani et al. (2001) measured its progress across occipital cortex at 3.5 ± 1.1 mm per minute, congruent with the retinotopy of the percept. That figure is an average over three subjects and five attacks, measured from the wave's point of origin in V3A, so it is extrastriate rather than measured on the V1 map this section uses, and an average across attacks says nothing about whether the speed holds steady within one. No duration check is claimed from it. Their patients' auras ran 22 to 27 and 25 to 35 minutes, the paper's "5 to 20 min" being its own generic statement rather than these attacks, and it does not report how far in eccentricity the aura finally reached, so neither figure can be set against the 11 to 20 minutes this fit gives to reach 20° or the 16 to 31 minutes to fill the field (toy 14.2). The ±1.1 is about 30 % of the figure, so what is measured is a slow and roughly steady wave, not a constant one.
   - **[P]** **What is already known.** Linking wave speed to the retinotopic map in aura is long-established work. Dahlem and Hadjikhani (2009) recover a propagation speed of about 3 mm per minute by reverse retinotopic mapping of aura symptoms, which is this section's own method applied to another percept, so agreement with it is agreement with what is already known, and the novelty here is narrower than the method: it is the curve normalised by fraction of episode elapsed.
-  - **[P]** **The test.** What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen ($\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies), comparing them by AIC or cross-validated error, and counting the linear-$E$ model winning in most subjects as telling against this account.
+  - **[P]** **The test.** What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen ($\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies), comparing them by AIC or cross-validated error, and counting a win for the model linear in $E$ in most subjects as telling against this account.
   - **[P]** **Its limits.** Three limits hold whatever it returns. The test reaches only as far in eccentricity as the published data goes: the retinotopic maps are centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°, so a reanalysis would cover the early and middle curve and could not touch the half-radius at 84 % or the late rush. Over the range it does reach the shapes still separate, with 10° falling at 76.6 % of elapsed time under this section's prediction against 48.7 % under constant angular speed, normalising to a 20° endpoint (toy 14.2).
   - **[P]** **Data that could serve.** Time-resolved traces do exist: Lashley (1941) timed one aura at five moments, redrawn by Dahlem and Hadjikhani (2009), Grüsser (1995) had drawings every one to two minutes, and Hansen et al. (2013) digitised more than 1,000 attacks drawn by one person over 18 years. Whether that digitised set can be had is not known (open check 56). The third limit comes with them: not every aura is a steady outward front. Hansen and colleagues report auras that start at the edge and run inward, that stop early, and that vanish and reappear elsewhere. So a test may use only auras that start near the centre, and has to say how many it left out. Even a clean result would license nothing about near-death reports directly; it would show the magnification step sound and leave the application conditional. **Proposed here.**
 - **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
@@ -24548,7 +24548,7 @@ This subsection takes the hypothesis as stated and works out what it would requi
 
 **What kind of structure.** The closest known object to a crossable tunnel is a wormhole; on section 17's full checklist it scores 8 of 18 against 10 for a view held above a horizon, but it is one of only two structures whose light grows as reported. Einstein and Rosen (1935) found a "bridge" joining two regions of a black-hole spacetime, but it pinches off too fast for anything to cross. Morris and Thorne (1988) showed that a traversable throat of radius $b$ is allowed by general relativity only if held open by "exotic" matter with negative energy density, which violates the null energy condition. Its 2D spatial slice has the metric
 
-$$ds^2=d\rho^2+(\rho^2+b^2)\,d\theta^2$$
+$$ds^2=d\rho^2+(\rho^2+b^2)\ d\theta^2$$
 
 - **[S]** $\rho$: distance along the tunnel (zero at the throat); $\theta$: angle around it; $b$: throat radius.
 
@@ -25469,9 +25469,9 @@ The short answer: several structures give **a dark field with a bright disc**, b
 
 ### Core formula: what decides each view
 
-- **Throat window** (S1, toy 17.3): angular radius $\alpha=\arcsin\!\big(b/\sqrt{\rho^2+b^2}\big)$, growing on approach with rate capped at $v/b$ (section 15).
-- **Hovering** (S2, toy 17.2, units $r_s=1$): sky disc $\sin\theta=b_c\sqrt{1-1/r}\,/\,r$, $b_c=3\sqrt3/2$, light boosted by $(1-1/r)^{-2}$ in brightness.
-- **Aberration** (S6, toy 17.2): $\cos\theta=\dfrac{\cos\theta'-\beta}{1-\beta\cos\theta'}$, brightness $\propto D^4$, $D=\big[\gamma(1-\beta\cos\theta')\big]^{-1}$; half of the peak brightness lies within $\theta'_{1/2}$ with $\cos\theta'_{1/2}=\big(1-2^{1/4}(1-\beta)\big)/\beta$.
+- **Throat window** (S1, toy 17.3): angular radius $\alpha=\arcsin\big(b/\sqrt{\rho^2+b^2}\big)$, growing on approach with rate capped at $v/b$ (section 15).
+- **Hovering** (S2, toy 17.2, units $r_s=1$): sky disc $\sin\theta=b_c\sqrt{1-1/r}\ /\ r$, $b_c=3\sqrt3/2$, light boosted by $(1-1/r)^{-2}$ in brightness.
+- **Aberration** (S6, toy 17.2): $\cos\theta=\dfrac{\cos\theta'-\beta}{1-\beta\cos\theta'}$, brightness $\propto D^4$, $D=\big[\gamma(1-\beta\cos\theta')\big]^{-1}$; half of the peak brightness lies within $\theta'_ {1/2}$ with $\cos\theta'_ {1/2}=\big(1-2^{1/4}(1-\beta)\big)/\beta$.
 - **Photon rings** (S7, toy 17.4): brightness piles up at $b\to b_c$, and successive sub-rings are demagnified by $e^{-\pi}\approx0.043$ (Johnson et al. 2020, arXiv:1907.04329). Rays that wind near the Ellis–Bronnikov throat stack ring images with the same factor $e^{-\pi}$ per half turn (linearising $\dot\rho^2=1-L^2/(\rho^2+b^2)$ at $\rho=0$; **derived here**).
 - **Cortical map** (S8, toy 17.4): $w=\ln z$; stripes of activity across V1 become rings evenly spaced in $\ln r$, with ratio $e^{2\pi/k}$ between rings for a cortical wavenumber $k$. A front moving out at constant cortical speed makes the bright region grow as $e^{w_{\rm front}}$.
 
@@ -25486,7 +25486,7 @@ Score in each cell: **2** the structure produces the trait by itself; **1** part
 | R3 grows on approach | **2** window grows, rate capped | **0** disc shrinks as you descend | **0** no central light | **0** nothing to see | **1** brightness diverges; no growing disc | **0** disc shrinks as speed rises | **1** the shadow grows as you approach | **2** a spreading front grows it exponentially | **0** the island shrinks |
 | R4 speed or pull | **0** no force at a massless throat | **2** gravity pulls; huge felt acceleration | **1** falling, but weightless until the tides | **1** gravity pulls in | **1** carried inward without choice | **2** the visual signature of speed | **0** a static view from afar | **2** expanding rings are forward optic flow | **1** happens under high g in pilots |
 | R5 sounds | **0** none | **0** none | **0** none | **0** none | **0** none | **0** none | **0** none | **1** the same disinhibition in auditory cortex, not the map | **0** none reported as typical |
-| R6 time distortion | **1** none in the Ellis metric; a Morris–Thorne redshift allows some | **2** outside clocks run 10× fast at $1.01\,r_s$ | **1** own time normal; inside time is finite | **1** as for a black hole | **2** the whole outside future arrives in finite time | **2** time dilation by $\gamma$ | **0** none for a far observer | **0** the map has no time axis | **1** confusion and dreamlets |
+| R6 time distortion | **1** none in the Ellis metric; a Morris–Thorne redshift allows some | **2** outside clocks run 10× fast at $1.01\ r_s$ | **1** own time normal; inside time is finite | **1** as for a black hole | **2** the whole outside future arrives in finite time | **2** time dilation by $\gamma$ | **0** none for a far observer | **0** the map has no time axis | **1** confusion and dreamlets |
 | R7 life review | **0** no memory content | **0** none | **0** none | **0** none | **1** a panorama of all outside events, but of the future, not one's past | **0** none | **0** none | **0** none | **0** absent in G-LOC (Whinnery 1997) |
 | R8 no return | **0** two-way passage | **2** the horizon lies just below | **2** horizon crossed unnoticed | **2** cannot be crossed | **2** unstable and, classically, lethal | **0** you can slow down | **1** the photon sphere is a critical orbit | **0** none | **0** recovers when blood flow returns |
 | R9 place beyond | **2** another region is seen and reachable | **0** the light is the sky you left | **0** none | **1** the other universe's light can be seen, never reached | **1** the idealised solution leads to new regions | **0** the ordinary forward sky | **1** shows, distorted, what lies behind the hole | **0** needs memory and imagery | **1** dreamlets of beautiful settings, family and friends |
@@ -26213,7 +26213,7 @@ The replication crisis gives the base rate. When the Open Science Collaboration 
 | Expectation model | pre-arousal $=b_0+\beta\cdot(\text{calm trials since the last arousing one})+\epsilon$ | 20.2 |
 | Quantum question equality | $p(A_yB_n)+p(A_nB_y)=p(B_yA_n)+p(B_nA_y)$, with $p(A_yB_y)=\lVert P_BP_A\psi\rVert^2$ | 20.3 |
 | Bits to detect a bias | $N\approx\Big(\dfrac{z_\alpha+z_\beta}{2\varepsilon}\Big)^2$ | 20.4 |
-| Leaky stochastic accumulator | $dx=(I-kx)\,dt+c\,dW$, act when $x\ge\theta$ | 20.5 |
+| Leaky stochastic accumulator | $dx=(I-kx)\ dt+c\ dW$, act when $x\ge\theta$ | 20.5 |
 
 **The symbols, in plain words.** $d_i$ is one study's effect size and $se_i$ its standard error, with $w_i$ the weight it gets; $p(A_yB_n)$ is the chance of answering yes to one question and no to the other in that order; $\varepsilon$ is the bias being looked for and $z_\alpha$, $z_\beta$ the thresholds for the error rates chosen; $x$ is accumulated evidence, $I$ the drive, $k$ the leak, $c$ the noise and $\theta$ the threshold at which a decision is made.
 
@@ -26224,7 +26224,7 @@ The verdict on each study is in the [summary](#summary) that follows; the eviden
 <details>
 <summary>The studies, with effect sizes, replications and toy results (about 1,500 words)</summary>
 
-**1. Feeling the future (Bem 2011).** Nine experiments with over 1,000 participants reversed standard effects in time: for example, recall seemed better for words that were practised **after** the test. The mean effect was about $d=0.22$, and eight of nine were significant. Three exact replications found nothing (Ritchie, Wiseman & French 2012), seven experiments ($N=3\,289$) replicating Bem's Experiments 8 and 9 found no effect, and a meta-analysis of all replication attempts of those experiments gave $d=0.04$ (Galak et al. 2012), and a Bayesian reanalysis argued the original evidence was weak once flexible analysis was allowed for (Wagenmakers et al. 2011). A later meta-analysis of 90 experiments from 33 labs in 14 countries reported $g=0.09$ ($z=6.40$, $p=1.2\times10^{-10}$), and $g=0.06$ for independent replications alone (Bem, Tressoldi, Rabeyron & Duggan 2015). A PET meta-regression that corrects for publication bias reduces the pooled effect from $g=0.09$ to $g=0.01$ (95 % CI $-0.04$ to $0.05$), though three other corrections leave 0.05 to 0.08. **Ordinary explanation:** toy 20.1 builds literatures of 90 studies in which the true effect is exactly zero. With all studies published and analyses fixed, the pooled effect is $-0.001$. Publication bias alone gives 0.082 with $z=6.0$; flexible analysis alone (two outcome measures and an optional outlier rule) gives 0.109; all three practices together give 0.356 with $z=16.8$ and a strong small-study asymmetry (Egger intercept 3.3). Adding ten large preregistered replications to one of those biased literatures (pooled 0.338 before they are added) makes the pooled effect "decline" to 0.090, while the replications on their own give $-0.010$. A published 0.09 is well inside what a null literature produces.
+**1. Feeling the future (Bem 2011).** Nine experiments with over 1,000 participants reversed standard effects in time: for example, recall seemed better for words that were practised **after** the test. The mean effect was about $d=0.22$, and eight of nine were significant. Three exact replications found nothing (Ritchie, Wiseman & French 2012), seven experiments ($N=3{,}289$) replicating Bem's Experiments 8 and 9 found no effect, and a meta-analysis of all replication attempts of those experiments gave $d=0.04$ (Galak et al. 2012), and a Bayesian reanalysis argued the original evidence was weak once flexible analysis was allowed for (Wagenmakers et al. 2011). A later meta-analysis of 90 experiments from 33 labs in 14 countries reported $g=0.09$ ($z=6.40$, $p=1.2\times10^{-10}$), and $g=0.06$ for independent replications alone (Bem, Tressoldi, Rabeyron & Duggan 2015). A PET meta-regression that corrects for publication bias reduces the pooled effect from $g=0.09$ to $g=0.01$ (95 % CI $-0.04$ to $0.05$), though three other corrections leave 0.05 to 0.08. **Ordinary explanation:** toy 20.1 builds literatures of 90 studies in which the true effect is exactly zero. With all studies published and analyses fixed, the pooled effect is $-0.001$. Publication bias alone gives 0.082 with $z=6.0$; flexible analysis alone (two outcome measures and an optional outlier rule) gives 0.109; all three practices together give 0.356 with $z=16.8$ and a strong small-study asymmetry (Egger intercept 3.3). Adding ten large preregistered replications to one of those biased literatures (pooled 0.338 before they are added) makes the pooled effect "decline" to 0.090, while the replications on their own give $-0.010$. A published 0.09 is well inside what a null literature produces.
 
 **2. Presentiment (physiological anticipation).** Skin conductance, heart rate or brain activity seems to differ in the seconds before an arousing picture compared with a calm one, though the order is random. A meta-analysis of 26 reports from 1978 to 2010 found $ES=0.21$ (95 % CI 0.13 to 0.29, random effects, $z=5.3$), and estimated that 87 unpublished null reports would be needed to remove it (Mossbridge, Tressoldi & Utts 2012). The authors state that the effect held in studies that checked expectation bias. **Ordinary explanation:** toy 20.2 gives a simulated participant no foresight, only a "my turn must be coming" expectation that rises with each calm picture. Two routes then produce a clean pre-stimulus effect. If a session holds a fixed number of each kind of picture, a long calm run really does make an arousing picture more likely: with $\beta=0.3$ the toy finds $d=0.063$ with all trials pooled ($z=16$). And if the analysis averages within each short session first, the effect appears even when each picture is drawn independently ($d=0.183$), from the same finite-sequence bias found in "hot hand" data (Miller & Sanjurjo 2018). Independent draws analysed by pooling or modelling the expectation give zero. **Physics if it held:** information about a random future event reaching the present.
 
@@ -27195,7 +27195,7 @@ The hypothesis has two halves, instant and at any distance, and they do differen
 
 - **[E]** **No local field in 3+1 dimensions can do it, for any mass and any coupling.** A local quadratic Lagrangian gives a static potential that is the Green's function of $(\nabla^2-m^2)$, so $V(r)\propto e^{-mr}/r$, and the massless limit is the most slowly falling case there is. Across the Earth's diameter against a one-metre baseline the potential ratio is at best $7.8\times10^{-8}$, which is exactly $1/r$, and the intensity ratio $6.2\times10^{-15}$ (toy 22.3, **Derived here**). A coupling constant multiplies both ends of a ratio and cannot change it, and a mass only makes the fall-off faster, so there is no field to be found by looking harder. This is stronger than the fall-off row above, which rules out ordinary fields: it rules out all of them.
 - **[E]** **Energy conservation closes the same door independently.** Holding the received intensity fixed from one metre out to the Earth's diameter needs the emitted power to rise by $1.6\times10^{14}$, which from a 20 W brain is $3.3\times10^{15}$ W (toy 22.3, **Derived here**). F3 therefore excludes a carrier at terrestrial range before the signal-to-noise argument in toy 22.3 is reached, and excludes it by fourteen orders of magnitude rather than marginally.
-- **[E]** **A new infinite-range force coupling to matter is already bounded.** Any such force would in general couple differently to different materials and show up as a violation of the equivalence principle. MICROSCOPE's final result bounds the Eötvös parameter for titanium against platinum to $[-1.5\pm2.3\,(\text{stat})\pm1.5\,(\text{syst})]\times10^{-15}$ (Touboul et al. 2022). That does not exclude a force coupling to something other than mass or composition, but it does mean a new long-range coupling to ordinary matter is not waiting to be noticed.
+- **[E]** **A new infinite-range force coupling to matter is already bounded.** Any such force would in general couple differently to different materials and show up as a violation of the equivalence principle. MICROSCOPE's final result bounds the Eötvös parameter for titanium against platinum to $[-1.5\pm2.3\ (\text{stat})\pm1.5\ (\text{syst})]\times10^{-15}$ (Touboul et al. 2022). That does not exclude a force coupling to something other than mass or composition, but it does mean a new long-range coupling to ordinary matter is not waiting to be noticed.
 - **[P]** **So separation is the sharpest handle an experiment has.** Every field reading predicts about $10^{14}$ times less signal power across the Earth than across a room, and every shared-mode reading predicts exactly none. No other feature of the hypothesis separates its candidate mechanisms by fourteen orders of magnitude. An experiment that runs the same protocol at one metre, at a few kilometres and at a few thousand kilometres, with the same pairs, decides between the two families whatever the hit rate turns out to be, and does so even if the effect is as small as section 13's 0.0178 bits per trial.
 - **[S]** **What is left is a mechanism in which nothing travels.** Every candidate that survives the first two points is one where distance is not a parameter of the mechanism at all: a shared mode, a preferred-frame link, a correlation, or a spacetime in which separation is not fundamental. Those are the readings the rest of this section works through, and they are speculative in every case.
 
@@ -27223,9 +27223,9 @@ about $\pm52$ µs on a baseline the width of the Earth, $\pm24.5$ µs on 6,000 k
 
 **A literal carrier.** A brain-scale current dipole $Q\approx10$ nA·m oscillating at angular frequency $\omega$ radiates
 
-$$P=\frac{\mu_0\,\omega^2Q^2}{12\pi c}$$
+$$P=\frac{\mu_0\ \omega^2Q^2}{12\pi c}$$
 
-which at 10 Hz is about $10^{-9}$ of the thermal noise power $k_BT\,B$ at body temperature in a bandwidth $B$ equal to the frequency (toy 22.3).
+which at 10 Hz is about $10^{-9}$ of the thermal noise power $k_BT\ B$ at body temperature in a bandwidth $B$ equal to the frequency (toy 22.3).
 
 **Information budget.** With a hit rate $h$ in a $k$-choice test, the information per trial is $I=\log_2 k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}$; section 13's ganzfeld figure $h=0.32$, $k=4$ gives 0.0178 bits per trial. That form assumes the errors are spread evenly over the decoys, so it is a floor rather than a measurement, and section 13 states what the assumption costs.
 
@@ -27262,7 +27262,7 @@ The literal reading cannot meet "instant, any distance" by definition: any wave 
 The table above sorts candidates by what they do. This one asks the narrower question: of the carriers known to physics, could any of them be the thing that travels? There are four answers, and the useful part is that each fails for a different reason, so the failures are informative rather than a blanket refusal (toy 22.4).
 
 - **Textbook.** **[E]** **Electromagnetic.** Ruled out by the blocks above on three counts at once: it is not instant, a cortical dipole's radiated power is about nine orders below thermal noise at the source, and the fall-off is severe. The one thing it is not ruled out by is shielding, because a thin cage does not stop a 10 Hz magnetic field, so the shielding experiments never tested it.
-- **Peer-reviewed.** **[E]** **Static gravity, which nothing shields.** This is the most interesting candidate, because no material screens it and the numbers are not absurd: a 1.4 kg brain pulls on anything a metre away with $9.3\times10^{-11}\ \mathrm{m\,s^{-2}}$, about ninety times the $10^{-12}\ \mathrm{m\,s^{-2}}$ resolution specified for an observatory superconducting gravimeter (Hu et al. 2020). It fails on the other two counts. The field goes as $1/r^2$, which is fourteen orders down at the antipodes, and a brain's mass does not move while it thinks, so there is nothing to modulate. The one carrier that cannot be shielded is the one that cannot carry a signal.
+- **Peer-reviewed.** **[E]** **Static gravity, which nothing shields.** This is the most interesting candidate, because no material screens it and the numbers are not absurd: a 1.4 kg brain pulls on anything a metre away with $9.3\times10^{-11}\ \mathrm{m\ s^{-2}}$, about ninety times the $10^{-12}\ \mathrm{m\ s^{-2}}$ resolution specified for an observatory superconducting gravimeter (Hu et al. 2020). It fails on the other two counts. The field goes as $1/r^2$, which is fourteen orders down at the antipodes, and a brain's mass does not move while it thinks, so there is nothing to modulate. The one carrier that cannot be shielded is the one that cannot carry a signal.
 - **Derived here.** **[C]** **Gravitational radiation.** Move the whole brain's mass through ten centimetres forty times a second, which no brain does, and the quadrupole formula gives $1.4\times10^{-42}$ W. Radiating one bit's worth of energy at body temperature takes $7\times10^{13}$ years, and a head a metre away intercepts a six-hundredth of it, before the receiver's absorption cross-section, which is smaller again by many orders. This one fails on power alone.
 - **Derived here.** **[C]** **Neutrinos.** The body emits about 4,400 a second, from potassium-40 decay. At a cross-section of order $10^{-48}\ \mathrm{m^2}$ and tissue's nucleon density, $1.1\times10^{19}$ must cross a head for one interaction, which is $8\times10^{7}$ years of emission before any dilution and $5\times10^{10}$ years with it. And the rate is set by radioactive decay, not by thought, so there is nothing to modulate here either. This one fails twice over.
 - **Derived here.** **[C]** **The ceiling on any new carrier at all.** Give a hypothetical carrier the brain's entire 20 W metabolic budget and let it spread isotropically with no fall-off beyond the geometric one, and a head receives 0.2 femtowatts across the Earth. That is the most generous bound available to any travelling mechanism. Against the cortical field threshold this study uses it leaves $1.066\times10^{-9}$ bits a second, far below the published effect (toy 22.5); against thermal noise alone it is about 470 times $k_BTB$ in a 100 Hz band at body temperature, so what closes this reading is the coupling a brain has to such a field and not the raw power.
@@ -27277,12 +27277,12 @@ side, because the same measured threshold bears on whether the brain's own field
 own neurons; the numbers below are that threshold applied to an arriving signal.
 
 - **Derived here.** **[C]** Take the brain's whole 20 W as though it were radiated, which is
-  some 28 orders more generous than the dipole figure above. Past 1.19 $\times$ 10$^6$ m a plane
+  some 28 orders more generous than the dipole figure above. Past $1.19\times10^6$ m a plane
   wave reading holds at 40 Hz, so of the three ranges only the antipodes qualifies. There the
-  power density is 9.8 $\times$ 10$^{-15}$ W/m$^2$, a field of 2.7 $\times$ 10$^{-6}$ mV/mm
+  power density is $9.8\times10^{-15}$ W/m², a field of $2.7\times10^{-6}$ mV/mm
   (toy 22.4).
 - **Derived here.** **[C]** Cortex responds to a gradient at 1 mV/mm, so that ceiling field is
-  368,000 times too small for it. A shark's ampullae respond at 5 $\times$ 10$^{-7}$ mV/mm, so
+  368,000 times too small for it. A shark's ampullae respond at $5\times10^{-7}$ mV/mm, so
   the same field clears the best detector biology has evolved by a factor of 5 (section 4,
   toy 22.4).
 - **[C]** So at planetary range the binding bound is the receiver and not the transmitter. The
@@ -27303,8 +27303,7 @@ own neurons; the numbers below are that threshold applied to an arriving signal.
   that the precision bounds below already constrain. The split in the table is therefore
   sharper than it looks. It is not a choice between a weak signal and an exotic mechanism. It
   is a choice between a signal with no reported receiver and a mechanism with a measured price.
-- **Derived here.** **[C]** **One channel, not many.** At 40 Hz the wavelength is 7.5
-  $\times$ 10$^6$ m, so across a 0.2 m head the phase turns by 1.7 $\times$ 10$^{-7}$
+- **Derived here.** **[C]** **One channel, not many.** At 40 Hz the wavelength is $7.5\times10^6$ m, so across a 0.2 m head the phase turns by $1.7\times10^{-7}$
   radians and the field is uniform to one part in six million. Every neuron in the head
   therefore sees the same signal, so the arriving field is a single channel whatever power
   it carries, and a neuron's own 100 Hz band caps that channel at 1,329 bits a second
@@ -27356,10 +27355,10 @@ What this leaves, then, is a single surviving route with a measurable requiremen
 
 The table above says what collides. This part says, for each area of physics, what would actually have to be given up, what comes through unharmed, and what an experiment could see. Three of the six come out of the hypothesis better than one might expect, which is worth knowing: the hypothesis is not in trouble everywhere, it is in trouble in two specific places.
 
-- **[E]** **Relativity and causality: this is where it breaks.** An instant link is not merely fast, it is backwards in time for some observers, and two of them close a loop (toy 22.1). The sharp form of that is a number: a link of speed $V$ arrives before it left in any frame moving faster than $c^2/V$ along the baseline, so the solar system's own 369.82 km/s through the microwave background reverses anything faster than 811 $c$, and the Earth's orbital 30 km/s reverses anything faster than 9993 $c$ (toy 22.1, **Derived here**). The published bounds on a nonlocal influence already sit above $10^4\,c$, so every speed those experiments still permit is backwards in time in the frame cosmology singles out. *What survives:* all of relativity's predictions, if the frame is real but hidden. *Trace:* the sidereal swing, 74.1 ns at 18 km and 52.4 $\mu$s across the Earth, which is the same quantity as the reversal threshold and has been looked for.
+- **[E]** **Relativity and causality: this is where it breaks.** An instant link is not merely fast, it is backwards in time for some observers, and two of them close a loop (toy 22.1). The sharp form of that is a number: a link of speed $V$ arrives before it left in any frame moving faster than $c^2/V$ along the baseline, so the solar system's own 369.82 km/s through the microwave background reverses anything faster than 811 $c$, and the Earth's orbital 30 km/s reverses anything faster than 9993 $c$ (toy 22.1, **Derived here**). The published bounds on a nonlocal influence already sit above $10^4\ c$, so every speed those experiments still permit is backwards in time in the frame cosmology singles out. *What survives:* all of relativity's predictions, if the frame is real but hidden. *Trace:* the sidereal swing, 74.1 ns at 18 km and 52.4 µs across the Earth, which is the same quantity as the reversal threshold and has been looked for.
 - **[E]** **Quantum no-signalling and Bell: this is where it breaks second.** Entanglement gives correlations and no message, and that is a theorem, not a limit of technique. Two separate things would have to give: the no-signalling structure, and, if the correlation is to beat what quantum theory allows, the quantum bound of $2\sqrt2=2.8284$ on the CHSH value (toy 24.3, **Derived here**; local realism caps the same quantity at 2, and its algebraic maximum is 4, so there is room above the quantum bound for a stronger correlation to occupy). The bound is Cirel'son's (1980). *What survives:* every quantum prediction below that bound, which is every one yet measured. *Trace:* a CHSH value above 2.8284 in any experiment, anywhere, with no mind involved. That is a cheap and standing test, and it has never been seen.
 - **[E]** **Thermodynamics and information: this survives.** Erasing a bit at body temperature costs $k_BT\ln2=2.967\times10^{-21}$ J, so a 20 W brain could in principle clear $6.74\times10^{21}$ bits a second, against the 0.0178 bits per trial section 13 reports (toy 22.3, **Derived here**). At one trial per half-hour session that is $9.9\times10^{-6}$ bits a second, so the claimed effect is about 27 orders of magnitude inside the thermodynamic ceiling. *What survives:* all of it. Nothing about the hypothesis is ruled out by energy or by Landauer's bound. *Trace:* none, which is the point: anyone arguing against telepathy from energy is arguing from the wrong quantity, and this study says so rather than borrowing the argument.
-- **[E]** **The known forces: this survives, and rules out every carrier.** From the carriers' masses alone, the weak force reaches $2.5\times10^{-18}$ m and the residual strong force $1.4\times10^{-15}$ m, so neither leaves a nucleus (toy 22.3, **Derived here**). Only electromagnetism and gravity reach at all, and both fall off: electromagnetism is bounded by shielding and by thermal noise (toy 22.3), and gravity by weakness, since shifting a gram of fluid inside a head changes the pull at one metre by $6.7\times10^{-14}$ m/s$^2$, which is $7\times10^{-15}$ of the receiver's own weight, and at the antipodes $4\times10^{-29}$ of it. *What survives:* the Standard Model untouched; the hypothesis simply cannot use any of it. *Trace:* a new force would show as a violation of the equivalence principle, which MICROSCOPE bounds at $\eta=[-1.5\pm2.3\,\text{(stat)}\pm1.5\,\text{(syst)}]\times10^{-15}$ (Touboul et al. 2022, **Peer-reviewed**).
+- **[E]** **The known forces: this survives, and rules out every carrier.** From the carriers' masses alone, the weak force reaches $2.5\times10^{-18}$ m and the residual strong force $1.4\times10^{-15}$ m, so neither leaves a nucleus (toy 22.3, **Derived here**). Only electromagnetism and gravity reach at all, and both fall off: electromagnetism is bounded by shielding and by thermal noise (toy 22.3), and gravity by weakness, since shifting a gram of fluid inside a head changes the pull at one metre by $6.7\times10^{-14}$ m/s², which is $7\times10^{-15}$ of the receiver's own weight, and at the antipodes $4\times10^{-29}$ of it. *What survives:* the Standard Model untouched; the hypothesis simply cannot use any of it. *Trace:* a new force would show as a violation of the equivalence principle, which MICROSCOPE bounds at $\eta=[-1.5\pm2.3\ \text{(stat)}\pm1.5\ \text{(syst)}]\times10^{-15}$ (Touboul et al. 2022, **Peer-reviewed**).
 - **[S]** **Cosmology: this survives, and the hypothesis has to choose.** If the influence is generic, it reaches past the particle horizon, between regions that have never been in causal contact, and the horizon problem would have an answer that does not need inflation. If it is confined to minds, cosmology is untouched but the framework owes an account of why minds and not plasma. The study takes no position on which, and notes only that the two readings are not interchangeable: the first is a claim about the early universe and the second is not. *Trace:* for the generic reading, the frame is fixed and measured, and the solar system's velocity through it is $369.82\pm0.11$ km/s (Planck Collaboration 2020, **Peer-reviewed**), so the timing signature is not adjustable.
 - **[E]** **Brain energy budgets: this survives.** The brain's 20 W, its per-spike cost and its measured fields are all in section 31 and none of them is strained by 0.0178 bits per trial. What the budget does rule out is the carrier reading: holding a field's strength constant out to the antipodes costs $1.62\times10^{14}$ times the power, which is $3.25\times10^{15}$ W from a 20 W brain (toy 22.3, **Derived here**). *What survives:* every measured energy figure in the study. *Trace:* none needed; the figure is arithmetic on the fall-off law.
 
@@ -27371,10 +27370,10 @@ Each of these is a published framework in physics, none was proposed with telepa
 
 - **[S]** **A shortcut through extra dimensions or a wormhole.** *How:* two brains far apart in our three dimensions could be close along a path through a bulk, so the link is short even though we are not. *Cost:* this is not actually distance independent. A shortcut has its own length and its own travel time, so the effect falls off with bulk separation, which need not track ours but is still a separation, and the framework owes an account of why bulk separation would correlate with being two people who know each other. A traversable wormhole also needs matter violating the averaged null energy condition, and the one version of the idea that rests on solid ground, the ER = EPR correspondence between entanglement and non-traversable bridges, is explicitly non-traversable and carries no signal. *Test:* measure the latency. A field predicts $L/c$, which grows with our separation; a bulk shortcut predicts a fixed non-zero latency that does not; a shared mode predicts zero. Those three are distinguishable with ordinary timing at a few thousand kilometres, where $L/c$ is tens of milliseconds.
 - **[S]** **Holographic or emergent spacetime.** *How:* if distance is not fundamental but emerges from the entanglement structure of a deeper description, then two systems can be adjacent in that description while far apart in the metric we measure, and distance independence is natural rather than anomalous. *Cost:* in the one worked example, AdS/CFT, bulk locality emerges accurately and bulk signals still respect bulk causality, so the framework as it stands reproduces the locality it would need to break. It also says nothing about minds: it offers no reason why brains should be where the emergence fails and lasers, atomic clocks and gravitational-wave detectors are where it does not. *Test:* it predicts the effect tracks the entanglement structure and not the metric, so it should be insensitive to separation and to shielding, and sensitive to anything that decoheres the pair. That makes it a shared mode for experimental purposes, and the way to tell it from one would be to find some physical operation that changes the pairing.
-- **[S]** **A signalling extension of quantum mechanics.** *How:* add a non-linear term to the evolution. Weinberg (1989) wrote such a theory; Gisin (1990) and Polchinski (1991) then showed that it lets a local operation change distant statistics, which is exactly the instant signalling the hypothesis needs. *Cost:* the price is not confined to telepathy. Abrams and Lloyd (1998) showed that a non-linearity of this kind lets a quantum computer solve NP-complete and #P problems in polynomial time, which almost nobody expects. The signalling is also generic rather than selective, so it should appear in every precision test of quantum mechanics, and those tests bound it hard: Bollinger and colleagues looked for exactly this in trapped ${}^9$Be${}^+$ and bounded a non-linear contribution to the nuclear Hamiltonian at $|c| < 2.4\times10^{-20}$ eV, which is 5.8 µHz (**Peer-reviewed**, Bollinger et al. 1991; the two figures agree at $2.4\times10^{-20}/4.1357\times10^{-15}$ eV$\cdot$s, **Recomputed here**). Its authors also give it as 4 parts in $10^{27}$ of the binding energy of one nuclear particle, 6.46 MeV, which comes to $2.6\times10^{-20}$ eV and confirms the size. *Test:* look for the non-linearity where it is easiest to see, in atomic and nuclear spectroscopy, not between people. A telepathy that needs non-linear quantum mechanics predicts a non-linearity far above those limits.
+- **[S]** **A signalling extension of quantum mechanics.** *How:* add a non-linear term to the evolution. Weinberg (1989) wrote such a theory; Gisin (1990) and Polchinski (1991) then showed that it lets a local operation change distant statistics, which is exactly the instant signalling the hypothesis needs. *Cost:* the price is not confined to telepathy. Abrams and Lloyd (1998) showed that a non-linearity of this kind lets a quantum computer solve NP-complete and #P problems in polynomial time, which almost nobody expects. The signalling is also generic rather than selective, so it should appear in every precision test of quantum mechanics, and those tests bound it hard: Bollinger and colleagues looked for exactly this in trapped ⁹Be⁺ and bounded a non-linear contribution to the nuclear Hamiltonian at $|c| < 2.4\times10^{-20}$ eV, which is 5.8 µHz (**Peer-reviewed**, Bollinger et al. 1991; the two figures agree at $2.4\times10^{-20}/4.1357\times10^{-15}$ eV·s, **Recomputed here**). Its authors also give it as 4 parts in $10^{27}$ of the binding energy of one nuclear particle, 6.46 MeV, which comes to $2.6\times10^{-20}$ eV and confirms the size. *Test:* look for the non-linearity where it is easiest to see, in atomic and nuclear spectroscopy, not between people. A telepathy that needs non-linear quantum mechanics predicts a non-linearity far above those limits.
 - **[S]** **Large extra dimensions.** *How:* a force that leaks into a bulk is often invoked when something about distance looks wrong, so it is worth checking whether it could help here. *Cost:* it makes the problem worse rather than better. A force free to spread into $n$ extra dimensions falls as $1/r^{1+n}$ at short range, so between a metre and the Earth's diameter the ratio goes from $7.8\times10^{-8}$ at $n=0$ to $4.8\times10^{-22}$ at $n=2$ (toy 22.3, **Derived here**). More dimensions mean a steeper fall-off, never a flatter one. *Test:* none is needed for this purpose, because the framework points the wrong way; section 23 treats the dimensions themselves.
 - **[S]** **The mind as a field in its own right.** *How:* if consciousness is itself a field rather than something a brain's fields carry, two minds could be two excitations of it, and the hypothesis needs no signal between brains at all. *Cost:* whatever makes it a field in the physicist's sense brings a fall-off, a propagation speed and a coupling, and the no-go above then applies to it as to any other field. What escapes the no-go is a mind that is not a field in that sense, which is option 3's shared mode, not a field. Sections 4 and 9 carry the two readings. *Test:* the same distance and shielding series, which separates anything with a fall-off from anything without one.
-- **[S]** **A preferred frame.** Covered as option 1 above, and it is the only one of these with a signature this study can state in numbers. A frame in which the signal is instant gives a sidereal swing in arrival offset of $\pm74.1$ ns on Salart's 18 km baseline and $\pm52.4$ $\mu$s across the Earth, taking the solar system's 369.82 km/s through the microwave background (toy 22.2, **Derived here**; the measured velocity is $369.82\pm0.11$ km/s, Planck Collaboration 2020). The same toy now derives the bound those experiments can place: a 1 ns coincidence window at 18 km forces any frame-dependent influence above 984 $c$ in the worst case, where the frame's velocity lies along the baseline at $\beta=10^{-3}$, and above 60,000 $c$ at the two moments a day when the projection passes through zero. The published bounds, above $10^4\,c$ (Salart et al. 2008) and $1.38\times10^4\,c$ (Yin et al. 2013), sit between those two columns, which is where a full analysis over a day should land. *Test:* the swing is the signature, and it has been looked for and not found.
+- **[S]** **A preferred frame.** Covered as option 1 above, and it is the only one of these with a signature this study can state in numbers. A frame in which the signal is instant gives a sidereal swing in arrival offset of $\pm74.1$ ns on Salart's 18 km baseline and ±52.4 µs across the Earth, taking the solar system's 369.82 km/s through the microwave background (toy 22.2, **Derived here**; the measured velocity is $369.82\pm0.11$ km/s, Planck Collaboration 2020). The same toy now derives the bound those experiments can place: a 1 ns coincidence window at 18 km forces any frame-dependent influence above 984 $c$ in the worst case, where the frame's velocity lies along the baseline at $\beta=10^{-3}$, and above 60,000 $c$ at the two moments a day when the projection passes through zero. The published bounds, above $10^4\ c$ (Salart et al. 2008) and $1.38\times10^4\ c$ (Yin et al. 2013), sit between those two columns, which is where a full analysis over a day should land. *Test:* the swing is the signature, and it has been looked for and not found.
 - **[S]** **Nonlocal hidden variables out of quantum equilibrium.** Covered as option 2 above. *Test:* the signalling would be a transient property of out-of-equilibrium matter, so it should decay as the matter equilibrates, and be absent in anything that has been in equilibrium since the early universe.
 - **[S]** **Retrocausality with a consistency rule.** Covered as option 4 above and in toy 62.1. *Test:* the two published rules disagree about what happens when someone tries to act against a message from the future, so the experiment is the attempt itself, and the rules predict different failures.
 
@@ -27388,8 +27387,8 @@ The comparison above maps each framework to a measurement. Several of those meas
 | --- | --- | --- | --- |
 | Shortcut through a bulk | an extra dimension large enough to shorten the path | toroidal radius below 30 µm, Yukawa range below 38.6 µm, from torsion-balance data between 52 µm and 3.0 mm (Lee et al. 2020) | nothing at human separations |
 | Large extra dimensions (leakage) | a force leaking into a bulk | the same paper | nothing: a leaking force would also fall faster, not slower |
-| Signalling quantum mechanics | a non-linear term in the evolution | any non-linear contribution to the $^9$Be$^+$ nuclear spin energy below $2.4\times10^{-20}$ eV, which is 5.8 µHz (Bollinger et al. 1991) | a term too small to carry a message, plus Abrams and Lloyd's computational absurdity |
-| A preferred frame | superluminal influence with a finite speed | above $10^4\,c$ from Salart et al. (2008), above $1.38\times10^4\,c$ from Yin et al. (2013) | seen from a frame moving at the Earth's $369.82$ km/s, any influence faster than $811\,c$ arrives before it left (toy 22.1) |
+| Signalling quantum mechanics | a non-linear term in the evolution | any non-linear contribution to the ⁹Be⁺ nuclear spin energy below $2.4\times10^{-20}$ eV, which is 5.8 µHz (Bollinger et al. 1991) | a term too small to carry a message, plus Abrams and Lloyd's computational absurdity |
+| A preferred frame | superluminal influence with a finite speed | above $10^4\ c$ from Salart et al. (2008), above $1.38\times10^4\ c$ from Yin et al. (2013) | seen from a frame moving at the Earth's $369.82$ km/s, any influence faster than $811\ c$ arrives before it left (toy 22.1) |
 | The mind as a field | a field that does not fall off and is not shielded | the study's own fall-off result, 1/r at best for every mass and coupling (toy 22.3) | nothing, independent of any experiment |
 | Nonlocal hidden variables | departure from quantum equilibrium | no direct laboratory bound found; by a simple estimate the departure dies away in about one crossing time, and up to some hundreds of times slower in simulations with few energy states (Towler, Russell & Valentini 2012), a picosecond or so for atoms at body heat | open, at a price: the departure would have to be renewed some $5\times10^{14}$ times in one session (section 41). Protocol A of section 62 still tests it |
 | Retrocausality with a consistency rule | a loop that closes | no direct laboratory bound found | open, and the cheapest thing to test, at 20 trials (toy 62.1) |
@@ -27399,7 +27398,7 @@ The comparison above maps each framework to a measurement. Several of those meas
 - **[E]** **A flat compact bulk gives no shortcut in the first place.** On a flat brane the straight line is already the shortest path, so an excursion into a compact dimension only adds length. A shortcut needs warping, and in a warped bulk the single available length is the AdS curvature radius, where the corrections to Newtonian gravity set in (Randall & Sundrum 1999; Garriga & Tanaka 2000), and that is bounded by the same torsion-balance null. **[S]** The study has not computed a warped-bulk travel time, so this is a scaling argument and not a derivation of one.
 - **[E]** **No gravitational-strength fifth force reaches even a millimetre.** The same paper limits any gravitational-strength Yukawa interaction to a range below 38.6 µm at 95 % confidence. That closes the "unknown field" row of the candidate table without any appeal to fall-off, shielding or energy, for forces of that strength.
 - **[S]** **Three frameworks are left standing, and only because nobody has measured them.** Nonlocal hidden variables, retrocausality and emergent spacetime carry no laboratory bound the study could find. That is not support. It is the difference between a framework that has been tested and one that has not, and two of the three have a cheap test waiting in the protocols of section 62.
-- **[C]** **The $10^4\,c$ bound in this table does not strictly cover the frame this study names.** Salart et al. (2008) and Yin et al. (2013) both state their bound under the condition that the Earth's speed in the privileged frame is below $10^{-3}c$, that is 299.79 km/s. The frame this study names throughout, the rest frame of the cosmic microwave background, puts the solar system at 369.82 km/s, which is $1.2336\times10^{-3}c$, 1.234 times that condition, and the Earth's orbit of 29.79 km/s keeps it between $1.1342\times10^{-3}c$ and $1.3330\times10^{-3}c$, so it is above the condition at every time of year. Carrying the same timing analysis to the CMB frame's own speed weakens the worst case of the day from 984 $c$ to 800 $c$, a fifth lower, for both experiments. A frame at rest with respect to the Galaxy would satisfy the condition, since the Sun orbits at about 220 km/s; the CMB frame does not. The bound stands as a strong constraint, and this study will keep citing it, but a preferred-frame model pinned to the CMB should say that its own frame sits outside the condition the published figure assumes (toy 22.2, **Derived here**).
+- **[C]** **The $10^4\ c$ bound in this table does not strictly cover the frame this study names.** Salart et al. (2008) and Yin et al. (2013) both state their bound under the condition that the Earth's speed in the privileged frame is below $10^{-3}c$, that is 299.79 km/s. The frame this study names throughout, the rest frame of the cosmic microwave background, puts the solar system at 369.82 km/s, which is $1.2336\times10^{-3}c$, 1.234 times that condition, and the Earth's orbit of 29.79 km/s keeps it between $1.1342\times10^{-3}c$ and $1.3330\times10^{-3}c$, so it is above the condition at every time of year. Carrying the same timing analysis to the CMB frame's own speed weakens the worst case of the day from 984 $c$ to 800 $c$, a fifth lower, for both experiments. A frame at rest with respect to the Galaxy would satisfy the condition, since the Sun orbits at about 220 km/s; the CMB frame does not. The bound stands as a strong constraint, and this study will keep citing it, but a preferred-frame model pinned to the CMB should say that its own frame sits outside the condition the published figure assumes (toy 22.2, **Derived here**).
 - **[P]** **The falsifier this table proposes for the study itself.** If a reader finds a published bound on any of the three open rows, the row is wrong and the section should be corrected. It is listed as open because the search did not find one, not because none exists.
 
 ### What rate each framework could carry
@@ -27441,10 +27440,10 @@ This section and the next one on the subject, [section 62](#62-testing-instant-t
 
 | Rank | The objection | Its number | What would overturn it |
 | --- | --- | --- | --- |
-| 1 | Causal order: an instant link closes a loop | no quantity at all, it is a contradiction; the loop closes anywhere on Earth for every lead in the Libet and Soon record (toy 62.2) | a preferred frame, which must then exceed $811\,c$ and leaves a sidereal timing signature (toy 22.1) |
+| 1 | Causal order: an instant link closes a loop | no quantity at all, it is a contradiction; the loop closes anywhere on Earth for every lead in the Libet and Soon record (toy 62.2) | a preferred frame, which must then exceed $811\ c$ and leaves a sidereal timing signature (toy 22.1) |
 | 2 | Fall-off: no local field is distance independent | $1/r$ at best for every mass and coupling, which is $6.2\times10^{-15}$ in intensity from a metre to the antipodes (toy 22.3) | nothing travelling at all, which means abandoning the carrier reading rather than weakening it |
-| 3 | No-signalling: entanglement cannot carry a message | exact in quantum theory; a non-linear term is bounded below $2.4\times10^{-20}$ eV in $^9$Be$^+$ (Bollinger et al. 1991) | a signalling extension, which also solves NP-complete problems in polynomial time (Abrams & Lloyd 1998) |
-| 4 | Range: no known force reaches | the weak force reaches $2.5\times10^{-18}$ m, and any gravitational-strength Yukawa under $38.6\ \mu$m (Lee et al. 2020) | a new force weaker than gravitational strength, which then cannot carry the signal either |
+| 3 | No-signalling: entanglement cannot carry a message | exact in quantum theory; a non-linear term is bounded below $2.4\times10^{-20}$ eV in ⁹Be⁺ (Bollinger et al. 1991) | a signalling extension, which also solves NP-complete problems in polynomial time (Abrams & Lloyd 1998) |
+| 4 | Range: no known force reaches | the weak force reaches $2.5\times10^{-18}$ m, and any gravitational-strength Yukawa under 38.6 µm (Lee et al. 2020) | a new force weaker than gravitational strength, which then cannot carry the signal either |
 | 5 | Shielding: a screened room makes no difference | 0.2 dB off a 10 Hz field through 0.5 mm of copper (toy 62.3), so most published nulls tested radio | a shield with a published spectrum covering 10 and 40 Hz, which nobody has reported |
 | 6 | Bandwidth: the channel is too narrow | the reported effect is 0.0178 bits a trial (section 13), which any candidate carries | nothing; the objection is already false at the claimed effect size |
 | 7 | Energy: the brain has too little | the Landauer ceiling is $6.74\times10^{21}$ bits a second at 20 W (toy 22.3), about 27 orders above what is claimed | nothing; the objection is already false by a wide margin |
@@ -28866,11 +28865,11 @@ The third row is less exotic than it sounds in daily terms and more exotic than 
 
 The photon flux through a pupil of area $A$ from a scene of radiated power $P$ at distance $r = ct$, with mean photon energy $E$:
 
-$$\Phi = \frac{P\,A}{4\pi (ct)^2\,E}.$$
+$$\Phi = \frac{P\ A}{4\pi (ct)^2\ E}.$$
 
 The mean free path of a gas molecule, from kinetic theory, which sets how fast a fine record is scrambled:
 
-$$\ell = \frac{k_BT}{\sqrt{2}\,\pi d^2 P}.$$
+$$\ell = \frac{k_BT}{\sqrt{2}\ \pi d^2 P}.$$
 
 The angular amplification of one collision, $A = \ell/d$, with the initial uncertainty set by the **tidal** difference in pull across a free path, $a_{\rm tidal}=2Gm\ell/R^3$, and not by the common pull $Gm/R^2$, which moves the whole room together and disturbs no collision. So an initial uncertainty $\epsilon_0$ grows as $\epsilon_n = \epsilon_0 A^n$ and the number of collisions before a record is unreadable is
 
@@ -28878,7 +28877,7 @@ $$n \simeq \frac{\ln(1/\epsilon_0)}{\ln(\ell/d)}.$$
 
 The bits needed to name one event out of the whole history of the observable universe, to a place within $s$ and a moment within $\delta t$:
 
-$$b = 3\log_2\!\left(\frac{2R}{s}\right) + \log_2\!\left(\frac{T}{\delta t}\right).$$
+$$b = 3\log_2\left(\frac{2R}{s}\right) + \log_2\left(\frac{T}{\delta t}\right).$$
 
 And the information a forced-choice trial carries at hit rate $h$ among $N$ targets, which is how the claim is actually measured:
 
@@ -28925,7 +28924,7 @@ settles nothing.
 - **Derived here.** **[P]** **A third reading claims the channel is basically always right, and the bandwidth argument does not touch it.** A channel that is always right delivers the scene by definition, so the orders above are not its cost; they are a statement about the measured effect size, which a full-accuracy claim simply denies. What such a claim owes instead is almost nothing. Ten four-choice trials in a row sit at one chance in 1,048,576, which is 20 bits and an afternoon's work (toy 32.4, **Derived here**). So the two readings are tested in opposite directions: the gist reading needs hundreds of trials and the published record already holds them, while the full-accuracy reading needs ten and the record holds none. **[S]** Nothing in physics forbids the second, and that is worth saying plainly, because the energy, shielding and bandwidth arguments this study spends most of its length on are arguments against a weak channel. A strong one is cheaper to test and has never been shown, so what bears on it is the record rather than the physics.
 - **Peer-reviewed.** **[E]** **Ordinary memory already carries a marker that separates a scene that was seen from one that was built.** True and false recognition of the same shape differ in early visual cortex, and the authors state that this sensory signature may not be accessible to conscious awareness (Slotnick & Schacter 2004, according to PubMed, [10.1038/nn1252](https://doi.org/10.1038/nn1252)). Section 13 uses the same result for self-deception; here it is the discriminator the witnessing claim needs, and it already exists as a method. The paper's own caveat has to travel with it: the preferential activity sat in Brodmann areas 17 and 18, and the authors' further analyses suggested it reflected repetition priming, a form of implicit memory. Priming needs a prior exposure, so whether the marker transfers to a target the viewer has never been shown is exactly what a witnessing claim asserts and cannot assume; open check 36 records it.
 - **[P]** **The witnessing claim therefore localises itself, which is what makes it testable.** Access predicts the content entering where vision is laid out in space, with that sensory signature present; construction predicts the semantic route, with the signature absent and the detail drawn from the viewer's own repertoire. The measurement is where the signal is and not how high the hit rate is, which is a different experiment from every one in this literature's record. **[P]** It is also the one measurement that would survive a modest effect size, because it asks about the few trials that hit rather than about the rate.
-- **[E]** **The one ordinary route to witnessing a past event fails on a principle, not on faintness.** The view of an event still exists as a shell of its own light, and that shell recedes at exactly $c$, so nothing can overtake it: interception needs a detector already standing where the light will pass, placed by someone who knew in advance which moment would be wanted. Yesterday's view is 173 AU out, a single photon a second from a 100 W scene asks for 27.0 km$^2$ of collector, and resolving a centimetre at that range asks for a baseline of $1.96\times10^{9}$ m, about five Earth-Moon distances; the area grows as the square of the age and the baseline only as the first power, so faintness outruns resolution (toy 32.1, **Derived here**). Those costs are what would be left after the wall, not the wall itself.
+- **[E]** **The one ordinary route to witnessing a past event fails on a principle, not on faintness.** The view of an event still exists as a shell of its own light, and that shell recedes at exactly $c$, so nothing can overtake it: interception needs a detector already standing where the light will pass, placed by someone who knew in advance which moment would be wanted. Yesterday's view is 173 AU out, a single photon a second from a 100 W scene asks for 27.0 km² of collector, and resolving a centimetre at that range asks for a baseline of $1.96\times10^{9}$ m, about five Earth-Moon distances; the area grows as the square of the age and the baseline only as the first power, so faintness outruns resolution (toy 32.1, **Derived here**). Those costs are what would be left after the wall, not the wall itself.
 - **[S]** **Every remaining route delivers a state, and a view is a projection of a state from a point.** A boundary record, a surviving local trace or a complete description of the past all give what was there, not what it looked like from anywhere in particular; turning one into a view is a rendering, and a rendering's detail comes from the renderer. So of the three routes, one is closed by relativity, one is construction under another name, and only direct access to the event itself delivers witnessing in the sense the claim means. That is where the frameworks below have to do their work, and it is why the viewpoint arm of the protocol is the cheap version of the same test: a constructed scene takes the viewer's habitual vantage, an accessed one takes the event's.
 
 
@@ -29169,7 +29168,7 @@ Section 62 works out what it would mean for a link to arrive before the sender's
 - **[S]** **The loop closes with nobody in it.** In section 62's version, a receiver who learns a sender's thought before the sender does can act on it, and the sender can then be influenced by their own unformed thought through the receiver. That loop has two minds in it and so can be policed by a consistency rule. If knowing also reaches past events with no rememberer, the loop needs no second mind: a knower could read the trace of their own later act. Any consistency condition then has to apply to a single person's history, which is a much stronger constraint than the two-party version and rules out more.
 - **[S]** **It also removes the pre-formation case's one advantage.** Section 62 notes that what crosses before a thought has formed might be the pre-conscious neural precursor rather than the experience, which is a coherent reading because a precursor is a physical event in a brain. A past event in a room is not a precursor of anything, so that reading does not transfer, and the two claims cannot be given one mechanism on those terms.
 - **[P]** **The presence arm tells them apart, and it is not the timing arm.** Section 62's two-site protocol records both people, timing the receiver's response against the sender's readiness potential. Run the same protocol with no sender at all, against a machine-generated event, and a channel that reaches events rather than minds should perform the same in both. A channel that needs a brain at the far end should fail the second. That is one experiment separating section 62's claim from this one, and neither has been run.
-- **[P]** **What resolution that arm needs, which is the question section 62 says to ask first.** It is a contrast between two hit rates, not a measurement of an interval, so it costs what the record-exists against record-destroyed comparison above costs: 966 trials a side at one-sided $\alpha=0.005$ with 80 % power (toy 32.5, **Derived here**). The marker only has to resolve the readiness potential's own 550 ms lead, which a 5 ms EEG marker does with room to spare. What it does **not** need is the 52.4 $\mu$s sidereal swing that makes section 62's Protocol B unaffordable: a 5 ms marker is 95.4 times coarser than that swing, which is why the same equipment needs $1.34\times10^{5}$ trials there and under a thousand here, a factor of 139. So this arm belongs with Protocol A and not with Protocol B, and a preregistration should say which of the two quantities it is resolving, because the same recording serves one and not the other.
+- **[P]** **What resolution that arm needs, which is the question section 62 says to ask first.** It is a contrast between two hit rates, not a measurement of an interval, so it costs what the record-exists against record-destroyed comparison above costs: 966 trials a side at one-sided $\alpha=0.005$ with 80 % power (toy 32.5, **Derived here**). The marker only has to resolve the readiness potential's own 550 ms lead, which a 5 ms EEG marker does with room to spare. What it does **not** need is the 52.4 µs sidereal swing that makes section 62's Protocol B unaffordable: a 5 ms marker is 95.4 times coarser than that swing, which is why the same equipment needs $1.34\times10^{5}$ trials there and under a thousand here, a factor of 139. So this arm belongs with Protocol A and not with Protocol B, and a preregistration should say which of the two quantities it is resolving, because the same recording serves one and not the other.
 - **[E]** **Why section 62 prices the same contrast at 1,106 and this section at 966, which is not a disagreement about the world.** Two conventions, and the study had left both unstated. Section 62's toy takes $\alpha=0.005$ two-sided, so its critical value is 2.807 where this section's is 2.576, and that alone is a factor of 1.14. The two also use different textbook forms of the two-proportion sample size: this section's puts the alternative's variance in both terms, section 62's puts the pooled null variance in the $\alpha$ term, which adds a further 0.45 % (1,101 against 1,106 at the same critical value). Neither form is wrong and the study keeps the larger figure where it plans an experiment, but a reader comparing the two sections was entitled to see the reason (toys 62.5 and 32.5, **Recomputed here**).
 
 ### Predictions and falsifiers
@@ -31415,7 +31414,7 @@ universe cools, with the ripples as the places where the one view first differed
 as what the shared view agrees on, and a weak observer-centred term for the large-scale
 oddities.
 
-- **[E]** **The uniformity is real, and it is the model's best card.** The angular acoustic scale is measured as $100\theta_*=1.0411\pm0.0003$ (Planck Collaboration 2020, paper VI, abstract read), so the sound horizon subtended 0.5965° and the particle horizon about 1.03°, which puts at most $1.2\times10^{4}$ causally disconnected patches on the last-scattering surface, every one of them at the same temperature (toy 33.2, **Derived here**). A universe that began as one shared point of view would have that for nothing. So would inflation, which is why the fact alone does not choose between them.
+- **[E]** **The uniformity is real, and it is the model's best card.** The angular acoustic scale is measured as $100\theta_\ast=1.0411\pm0.0003$ (Planck Collaboration 2020, paper VI, abstract read), so the sound horizon subtended 0.5965° and the particle horizon about 1.03°, which puts at most $1.2\times10^{4}$ causally disconnected patches on the last-scattering surface, every one of them at the same temperature (toy 33.2, **Derived here**). A universe that began as one shared point of view would have that for nothing. So would inflation, which is why the fact alone does not choose between them.
 - **[E]** **The tilt is where the model runs out of parameters.** The scalar spectral index is $n_s=0.965\pm0.004$ (Planck VI), so the departure from scale invariance is $0.035\pm0.004$, which is 8.75 standard deviations from one. A story in which the splitting of the shared view slows down predicts a red tilt, and that is the sign and nothing else, a one-in-two call. Inflation ties the same number to the slope of a potential: it spends a parameter and buys a number. **[S]** The sketch has no parameter that could set 3.5 %, and inventing one would be inventing an inflaton under another name.
 - **[E]** **Gaussianity is a tie, and ties should be reported as ties.** The local non-Gaussianity is $f_{NL}=-0.9\pm5.1$ (Planck Collaboration 2020, paper IX, abstract read through arXiv:1905.05697), bounding it to about ten either way at two sigma. Ripples made by many independent splits would be Gaussian by the central limit theorem, which looks like a hit until one notices that inflation predicts the same thing for the same reason. A measurement this tight discriminates nothing between them (toy 33.2, **Derived here**).
 - **[C]** **The acoustic peaks are borrowed, not predicted.** That the background records sound waves with peaks spaced like harmonics is a striking fit for any model built on resonance, and it is fully accounted for by the plasma physics of a photon-baryon fluid. Reading the harmonics as evidence for a model of mind is reading an explanation that is already complete.
@@ -36440,7 +36439,7 @@ Section 17's rule: **2** by itself, **1** partly, inverted or under extra assump
 
 - **[P]** **Three hold up, by one rule applied to all ten:** the light must grow, and no witness count may be contradicted. N1, N2 and N3 pass (toy 40.1). N3 passes only with two assumptions: loss in the flow, which puts the line of no return after the light, and a flow that turns round as the circulation returns, which lets people come back the same way. Without the first it is contradicted by the 20 who left by the far end and lived to say so.
 - **[P]** **The gaps of section 17 close.** N1 reaches sounds and the life review at full score and N3 combines the pull with the growing light. Best pairs: N1 with N4 covers 18 of 18 and N1 with N3 covers 17; scored harshly they cover 13 and 14, against 15 for section 17's S8 with S5, so the gain is real only if N1's two new scores survive blind rescoring.
-- **[P]** **The outward rule.** Hovering, speeding up and failing sight all narrow the light. Reversed, they are leaving a horizon, slowing down and sight returning, and all widen it. So section 17's strongest objection to the gravitational and high-speed tunnels is an objection to the direction and not to the structure. The clocks turn round as well: section 17 showed that in a static field a falling body is drawn to where clocks run slow, so pull and stretched time cannot go together. A body leaving gains time over the people left behind, by $1/\sqrt{1-r_s/r}$: 10 times from $1.01\,r_s$ (toy 40.5). Fifty years above for ten seconds below would need a start $4\times10^{-17}\,r_s$ from the horizon. What pushes the traveller out is then the missing piece, since gravity will not.
+- **[P]** **The outward rule.** Hovering, speeding up and failing sight all narrow the light. Reversed, they are leaving a horizon, slowing down and sight returning, and all widen it. So section 17's strongest objection to the gravitational and high-speed tunnels is an objection to the direction and not to the structure. The clocks turn round as well: section 17 showed that in a static field a falling body is drawn to where clocks run slow, so pull and stretched time cannot go together. A body leaving gains time over the people left behind, by $1/\sqrt{1-r_s/r}$: 10 times from $1.01\ r_s$ (toy 40.5). Fifty years above for ten seconds below would need a start $4\times10^{-17}\ r_s$ from the horizon. What pushes the traveller out is then the missing piece, since gravity will not.
 - **[P]** **Each model has its own way of opening, and it can be asked about.** With every light started at 5° and stopped at 80°, half the final size is reached after 2 % of the episode for merging drops, 35 % for the climb, 47 % for returning sight, 59 % for the lost station, 74 % for the cortical front, 91 % for a still throat, 98 % for a throat with a wind and 99 % for fog (toy 40.2). The order does not depend on the starting size between 5° and 10°.
 - **[P]** **A wall coming at nearly the speed of light does not loom.** Its light is thrown forward into a cone of width $1/\gamma$, so a bubble born 50 radii away shows as a dot of 1.15° until it arrives (toy 40.2). This removes the cosmic bubble as a model of the growing light and was not expected when the candidate was drawn up.
 - **[P]** **Fog has a smallest light.** Through an absorbing medium the bright centre is never a point: an eye with ten decades of range first sees a disc of 13.9° (toy 40.2). A light first seen as a pinpoint counts against any absorbing-medium account.
@@ -37515,11 +37514,11 @@ This study's author proposed starting from how people perceive themselves, and t
 
 **One sender among many.** With $N$ senders arriving at equal strength and the wanted one stronger by a factor $s$,
 
-$$C=B\log_2\!\Big(1+\frac{s}{N-1}\Big),\qquad s_{\rm need}=(N-1)\big(2^{C/B}-1\big)$$
+$$C=B\log_2\Big(1+\frac{s}{N-1}\Big),\qquad s_{\rm need}=(N-1)\big(2^{C/B}-1\big)$$
 
 **Tuning, derived.** Two modes with link $g$ and rhythm difference $\delta$, both in Hz, exchange on average
 
-$$\bar T=\frac{1}{2}\,\frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\,\bar T$$
+$$\bar T=\frac{1}{2}\ \frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\ \bar T$$
 
 **The exclusive bond.** For tangles $\tau$, $\ \tau_{AB}+\tau_{AC}\le\tau_{A(BC)}\le1$, so $k$ equal partners get at most $1/k$ each.
 
@@ -37543,7 +37542,7 @@ $$\bar T=\frac{1}{2}\,\frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\,\bar 
 - **[P]** **7. Exclusive bond.** One partner at a time, by the monogamy law. It meets the crowd bound outright. Bends F4 if it is entanglement, or needs a new law that copies the rule. Assuming the excess follows the square root of the tangle, sixteen senders score 26.8 % against 32 % for one. **Falsifier:** 2,003 sessions an arm showing no drop (toy 41.4).
 - **[P]** **8. Two keys.** Neither receiver alone beats luck, and the sum of their answers gives the target, as in secret sharing (Hillery, Bužek & Berthiaume 1999; section 18's M3). Every published analysis would score it as a null. Bends F2 if instant. **Falsifier:** 482 paired sessions at chance, or a rescoring of old sessions in which two receivers had one target, with the one pairing rule fixed first (toy 41.5).
 - **[S]** **9. Neither came first.** No fact about the order of the two. It removes section 22's loop by a route its five options do not list: with no order there is no backwards. A process of this kind wins the order game 85.4 % of the time against 75 % for any definite order (Oreshkov, Costa & Brukner 2012; toy 41.2). Bends the "definite order" half of F2. **Falsifier:** the order game at or below 75 %, with each room opened once.
-- **[P]** **10. Likeness instead of miles.** The link weakens with distance between states of mind, as $e^{-d/\xi}$, rather than between bodies. The crowd bound sets the price: a typical stranger must be $6.3\,\xi$ further away than the partner for the published effect and $20.2\,\xi$ for a shared thought. Close in spirit to Sheldrake's resonance, with a number that can fail. Friends' brains do respond more alike (Parkinson et al. 2018). Bends F2 and F6 and needs a coupling to arrangement (section 33). **Falsifier:** section 32's friend-against-stranger arm, 1,608 sessions an arm at a six-point gap.
+- **[P]** **10. Likeness instead of miles.** The link weakens with distance between states of mind, as $e^{-d/\xi}$, rather than between bodies. The crowd bound sets the price: a typical stranger must be $6.3\ \xi$ further away than the partner for the published effect and $20.2\ \xi$ for a shared thought. Close in spirit to Sheldrake's resonance, with a number that can fail. Friends' brains do respond more alike (Parkinson et al. 2018). Bends F2 and F6 and needs a coupling to arrangement (section 33). **Falsifier:** section 32's friend-against-stranger arm, 1,608 sessions an arm at a six-point gap.
 - **[C]** **11. Lucky moment.** Nothing is sent; the person chooses when to begin. This is the decision augmentation theory of May, Utts & Spottiswoode (1995). It gains once per start, not once per trial. Bends F2, since the moment is chosen ahead of the draw. **Falsifier:** 32 runs of 25 trials from one start separate it from a link (toy 41.1).
 - **[S]** **12. Own future (rebuilt from sections 18 and 22).** The receiver matches what they are shown later. The rebuilt version adds the sender: crossed with a no-sender arm it separates from mind to mind. Bends F2. **Falsifier:** hits that survive when nobody is ever shown the answer, 1,106 an arm.
 
@@ -38652,7 +38651,7 @@ Nothing here is a reason to trust or to ignore a feeling when safety is at stake
 
 The simplest system that tips is section 5's two stable states with a strain and some noise:
 
-$$dx = (x - x^3 + s)\,dt + \sqrt{2D}\,dW, \qquad s_{edge} = \frac{2}{3\sqrt3} \approx 0.385$$
+$$dx = (x - x^3 + s)\ dt + \sqrt{2D}\ dW, \qquad s_{edge} = \frac{2}{3\sqrt3} \approx 0.385$$
 
 - $x$: which view the mind is in; $s$: the strain pushing it toward the other view; $D$: the size of the noise; $dW$: the noise itself; $s_{edge}$: the strain at which the old view stops being stable.
 
@@ -39571,9 +39570,9 @@ Each try is right with chance $p$. Luck is $p=\tfrac12$. Before the kept-back ha
 | Theory | Formula | On the half it was built from | On the half kept back |
 |---|---|---|---|
 | The same small lift each time | $p=\tfrac12+0.044$ | +10.2 | -3.9 |
-| Rare clear moments the viewer can feel ($c$ = the viewer's confidence, 0 to 3) | $p=\tfrac12+\tfrac12\,0.32\,(c/3)^{5.2}$ | +18.6 | -5.7 |
-| A memory of the future that fades with the wait ($t$ days) | $p=\tfrac12+0.058\,e^{-t/35}$ | +10.8 | -3.5 |
-| A leak that slowly closes ($n$ = tries so far) | $p=\tfrac12+0.058\,e^{-n/4423}$ | +10.6 | +0.3 |
+| Rare clear moments the viewer can feel ($c$ = the viewer's confidence, 0 to 3) | $p=\tfrac12+\tfrac12\ 0.32\ (c/3)^{5.2}$ | +18.6 | -5.7 |
+| A memory of the future that fades with the wait ($t$ days) | $p=\tfrac12+0.058\ e^{-t/35}$ | +10.8 | -3.5 |
+| A leak that slowly closes ($n$ = tries so far) | $p=\tfrac12+0.058\ e^{-n/4423}$ | +10.6 | +0.3 |
 
 - $p$: the chance that one try is right; $c$: how sure the viewer was, 0 to 3 (33 of the 5,671 are marked a little higher, up to 4); $t$: days from the try to the answer; $n$: how many tries came before.
 - The last two columns say how much better than luck each theory predicts the results. Above zero beats luck.
@@ -40106,7 +40105,7 @@ Known physics says $\varepsilon=0$ for a target drawn after the answer. Everythi
 
 **What each route says about $\varepsilon$.** Let $S$ be 1 if the viewer is later shown the picture and 0 if not, $t$ the wait and $d$ the distance.
 
-$$\varepsilon_{\text{future eyes}}=\varepsilon_0\,S\,e^{-t/\tau},\qquad \varepsilon_{\text{author's level}}=\varepsilon_0\ \text{ for every } S,\,t,\,d .$$
+$$\varepsilon_{\text{future eyes}}=\varepsilon_0\ S\ e^{-t/\tau},\qquad \varepsilon_{\text{author's level}}=\varepsilon_0\ \text{ for every } S,\ t,\ d .$$
 
 **In the brain.** If the nudge has size $s$ and the noise is $\sigma$, then $p=\Phi(s/2\sigma)$, where $\Phi$ is the running total of the normal curve and not section 2's integrated information. Being right 55 % of the time needs a nudge of only a quarter of the noise. Quiet can help only by lowering $\sigma$.
 
@@ -40657,7 +40656,7 @@ It takes the readings that section 22 leaves standing and asks of each what an e
 
 Four short rules set every price in this section.
 
-$$N\propto r^{2n},\qquad N=\left(\frac{(z+z_\beta)\,\sigma}{A}\right)^2,\qquad r_{\rm loop}=cL,\qquad f_A=\frac{1}{\pi\mu_0\sigma_c\delta_A^2}$$
+$$N\propto r^{2n},\qquad N=\left(\frac{(z+z_\beta)\ \sigma}{A}\right)^2,\qquad r_{\rm loop}=cL,\qquad f_A=\frac{1}{\pi\mu_0\sigma_c\delta_A^2}$$
 
 - The first is distance. $N$ is the number of trials needed and $r$ the separation: an excess that falls as $1/r^n$ costs $r^{2n}$ times as many trials.
 - The second is timing. $A$ is the offset to be seen, $\sigma$ the spread of one timed answer, and $z$ and $z_\beta$ set how sure the test has to be (3 and 0.84 in toy 62.4).
@@ -40723,12 +40722,12 @@ A thought takes time to form. If a distance-independent link delivers it before 
 Section 22 leaves three signatures: no fall-off with separation, no effect of shielding, and a timing offset that swings with the sidereal day. They are not equally affordable, and the difference decides what an experiment should actually do.
 
 - **[E]** **The separation arm is cheap, and that is the hypothesis's own doing.** Trials go as one over the squared effect, so an excess falling as $1/r^n$ costs $r^{2n}$ times as many trials. Taking the count at a metre as 1, a $1/r^2$ excess costs $10^4$ times as many at 10 m and $2.6\times10^{28}$ at the antipodes, while the hypothesis predicts the same count at every separation (toy 62.4, **Derived here**). So the arm is decisive in both directions and costs nothing extra to extend: a flat series rules out every carrier reading, and a series that dies by 10 m has already ruled out the hypothesis.
-- **[E]** **The timing arm cannot be run with a person in it.** Resolving a 52.4 $\mu$s swing against per-trial jitter needs $((z+z_\beta)\sigma/A)^2$ trials, which is $4.83\times10^6$ for a 30 ms button press and $1.34\times10^5$ for a 5 ms EEG marker, against one trial for a nanosecond detector (toy 62.4, **Derived here**). The jitter that counts is the whole chain's, and wherever a person reports, the person is the slowest element, so 30 ms governs the design however good the apparatus. That is why the bounds in toy 22.2 come from quantum optics rather than from psychology. **[P]** A millisecond-grade channel with no person in it would need only about 5,400 trials, so the timing arm is worth building only without a human in the loop.
-- **[E]** **Even run perfectly, the timing arm would be the weakest measurement of that quantity in physics.** Across the Earth's 12,742 km the light delay is 42.5 ms, which is 43 samples of a 1 kHz EEG, so a two-site recording settles light speed against instant with room to spare. What it cannot do is say how instant: one sample of timing across that baseline bounds the influence speed at 42.5 $c$, and 40.4 $c$ once the frame's velocity lies along the baseline, against the $10^4\,c$ the optical experiments already report, which is 235 times stronger. The frame disagreement itself, 52.4 $\mu$s, is 19.1 times finer than one EEG sample, and ten samples across it would need 5.24 $\mu$s, or 191 kHz, so the signature calls for event timestamps and not EEG sampling at all. The speed of any such influence is an optics question, bounded since 2008, not a neuroscience question waiting on a better study (toy 22.2, **Derived here**).
-- **[E]** **The clock is never the limiting element in any of the three arms.** Each arm's requirement comes from its own quantity: Protocol A needs only that no target is drawn until the answer to the trial before it is locked, so its unit is the trial; Protocol C needs the lead less the Earth's own crossing time, which is 157.5 ms at the shortest lead in the record; Protocol B needs 5.24 $\mu$s for ten samples across the swing. The GPS Standard Positioning Service holds its broadcast to a 95 % global average UTC offset of 40 ns, and the 2019 performance analysis measured monthly 95th percentiles of 1.149 to 2.198 ns, so a GPS-held clock clears even the timing arm 131 times over (toy 62.4, **Derived here**). The $1.34\times10^{5}$ trials are the person's own 5 ms jitter and nothing else. Two cautions ride on those figures and are stated here because the sources state them: both are the broadcast's offset from UTC rather than a receiver's end-to-end error, which a laboratory has to measure for itself; and RFC 5905 quotes a few hundred microseconds for a fast local network and no accuracy at all for the public Internet, which is the network the far condition would run on, so the far condition cannot cite it and needs a receiver at each end.
+- **[E]** **The timing arm cannot be run with a person in it.** Resolving a 52.4 µs swing against per-trial jitter needs $((z+z_\beta)\sigma/A)^2$ trials, which is $4.83\times10^6$ for a 30 ms button press and $1.34\times10^5$ for a 5 ms EEG marker, against one trial for a nanosecond detector (toy 62.4, **Derived here**). The jitter that counts is the whole chain's, and wherever a person reports, the person is the slowest element, so 30 ms governs the design however good the apparatus. That is why the bounds in toy 22.2 come from quantum optics rather than from psychology. **[P]** A millisecond-grade channel with no person in it would need only about 5,400 trials, so the timing arm is worth building only without a human in the loop.
+- **[E]** **Even run perfectly, the timing arm would be the weakest measurement of that quantity in physics.** Across the Earth's 12,742 km the light delay is 42.5 ms, which is 43 samples of a 1 kHz EEG, so a two-site recording settles light speed against instant with room to spare. What it cannot do is say how instant: one sample of timing across that baseline bounds the influence speed at 42.5 $c$, and 40.4 $c$ once the frame's velocity lies along the baseline, against the $10^4\ c$ the optical experiments already report, which is 235 times stronger. The frame disagreement itself, 52.4 µs, is 19.1 times finer than one EEG sample, and ten samples across it would need 5.24 µs, or 191 kHz, so the signature calls for event timestamps and not EEG sampling at all. The speed of any such influence is an optics question, bounded since 2008, not a neuroscience question waiting on a better study (toy 22.2, **Derived here**).
+- **[E]** **The clock is never the limiting element in any of the three arms.** Each arm's requirement comes from its own quantity: Protocol A needs only that no target is drawn until the answer to the trial before it is locked, so its unit is the trial; Protocol C needs the lead less the Earth's own crossing time, which is 157.5 ms at the shortest lead in the record; Protocol B needs 5.24 µs for ten samples across the swing. The GPS Standard Positioning Service holds its broadcast to a 95 % global average UTC offset of 40 ns, and the 2019 performance analysis measured monthly 95th percentiles of 1.149 to 2.198 ns, so a GPS-held clock clears even the timing arm 131 times over (toy 62.4, **Derived here**). The $1.34\times10^{5}$ trials are the person's own 5 ms jitter and nothing else. Two cautions ride on those figures and are stated here because the sources state them: both are the broadcast's offset from UTC rather than a receiver's end-to-end error, which a laboratory has to measure for itself; and RFC 5905 quotes a few hundred microseconds for a fast local network and no accuracy at all for the public Internet, which is the network the far condition would run on, so the far condition cannot cite it and needs a receiver at each end.
 - **[E]** **"The message came first" means the same in every frame only inside $r = cL$.** Two events are time-ordered in every inertial frame only if light can get from the earlier to the later, so a message arriving a lead $L$ before the sender's thought has an observer-independent order only out to $c L$: $5.996\times10^{4}$ km at the 200 ms lead, $1.649\times10^{5}$ km at the canonical 550 ms, $2.099\times10^{6}$ km at the 7 s of the imaging study (toy 62.2, **Derived here**). Every lead in the record clears the Earth's 42.5 ms crossing time, so for two people anywhere on Earth the pre-formation claim is a statement about the world. It is the same condition the loop needs: an ordinary reply can beat the thought exactly when light can cross the gap within the lead. So wherever the bilking test can be run, its ordering is unambiguous.
 - **[C]** **The literature has already looked for the sidereal signature, and the peak will not stay put.** The claim that performance peaks near 13.5 hours of local sidereal time is the closest thing this field has to the timing signature above, and it is the reason the timing arm looks attractive. The Society for Psychical Research's own encyclopedia, a secondary source written about the authors, reports that in fresh data the relationship was replicated but "the peaks of maximal effect size occurred at different sidereal times (from 13:30 hours to 08:30 hours)". A peak that moves five hours between datasets is not a replicated peak, because for an effect tied to sidereal time the peak hour is the prediction: finding an effect at a different sidereal time is finding a different effect. So the one existing attempt at this signature does not support it, and it does not refute it either; it leaves the arm with no hour to aim at, which is worse than either, since the arm's whole advantage was knowing where to look. The same source reports that the overall correlation between geomagnetic activity and 6,000 free-response trials "was not significant" and calls that relationship "complex and unreliable", which bears on the magnetic triggers in section 38. The primary source is a book chapter not reachable here, so both figures are recorded as secondary.
-- **[S]** **Pre-formation arrival and distance independence pull against each other at range.** The two halves of the claim are usually asserted together, and beyond $cL$ they cannot both be plain statements: at the canonical 550 ms the ordering stops being frame-independent at $1.649\times10^{5}$ km, which is less than half the way to the Moon, and of the leads in the record only the imaging study's 7 s reaches the Moon's 1.282 s of light time, while nothing in it comes within a factor of 26 of Mars at closest approach (toy 62.2, **Derived here**). So a distance-independent link that arrives before the thought forms has a range inside which its own description makes sense, which is a strange property for a claim whose content is that range does not matter. **[S]** The escape is to say the order is the one a preferred frame measures. That is available, and it has a price: the pre-formation version is then not neutral between the frameworks of section 22 but requires one that picks a frame out, and those are the readings the 2008 optics bound already holds to $10^{4}\,c$.
+- **[S]** **Pre-formation arrival and distance independence pull against each other at range.** The two halves of the claim are usually asserted together, and beyond $cL$ they cannot both be plain statements: at the canonical 550 ms the ordering stops being frame-independent at $1.649\times10^{5}$ km, which is less than half the way to the Moon, and of the leads in the record only the imaging study's 7 s reaches the Moon's 1.282 s of light time, while nothing in it comes within a factor of 26 of Mars at closest approach (toy 62.2, **Derived here**). So a distance-independent link that arrives before the thought forms has a range inside which its own description makes sense, which is a strange property for a claim whose content is that range does not matter. **[S]** The escape is to say the order is the one a preferred frame measures. That is available, and it has a price: the pre-formation version is then not neutral between the frameworks of section 22 but requires one that picks a frame out, and those are the readings the 2008 optics bound already holds to $10^{4}\ c$.
 - **[E]** **The ordering check is the one a pre-formation link makes affordable.** If the link beats the sender's own awareness, the return channel can be ordinary, because the closing radius $cL$ exceeds the Earth for every lead in the record (toy 62.2, **Derived here**). An ordering test then needs no superluminal return and no exotic apparatus, only two sites, a telephone and a bilking protocol, and toy 62.1's two consistency rules predict opposite outcomes for it.
 
 **What an experimenter should take from this.** Run the separation and shielding arms behaviourally, because they are cheap and they separate the candidate mechanisms of section 22. Do not run the timing arm behaviourally at all. If the pre-formation version is the one being claimed, the ordering test becomes the most informative experiment in the whole section, and it is the only one of the three that needs nothing a university laboratory does not already have.
@@ -40747,9 +40746,9 @@ Distance independence is not a new claim in this literature. The paper that put 
 
 "Shielding makes no difference" is quoted in this literature as though a shield were a single thing that is either present or absent. It is not. Every shield used in these experiments is a conductor, and a conductor's loss depends steeply on frequency, so a shielding result is only as good as the band the shield actually covers.
 
-The loss through a conducting layer of thickness $t$ is $\exp(-t/\delta)$ in amplitude, with the skin depth $\delta = \sqrt{2/(\omega\mu_0\sigma)}$, which is $8.686\,t/\delta$ in decibels. Inverting that, a layer first reaches $A$ decibels at
+The loss through a conducting layer of thickness $t$ is $\exp(-t/\delta)$ in amplitude, with the skin depth $\delta = \sqrt{2/(\omega\mu_0\sigma)}$, which is $8.686\ t/\delta$ in decibels. Inverting that, a layer first reaches $A$ decibels at
 
-$$f_A = \frac{1}{\pi\mu_0\sigma\delta_A^2}, \qquad \delta_A = \frac{8.686\,t}{A},$$
+$$f_A = \frac{1}{\pi\mu_0\sigma\delta_A^2}, \qquad \delta_A = \frac{8.686\ t}{A},$$
 
 so the comparison between any two conducting shields depends on $\sigma t^2$ and nothing else. Toy 62.3 puts in the two shields this literature has used, with their constants taken from the defining standards: a half-millimetre copper sheet at the International Annealed Copper Standard resistivity of $1.7241\times10^{-8}\ \Omega$ m, and a hundred metres of seawater at the PSS-78 conductivity of 4.2914 S/m.
 
@@ -40785,7 +40784,7 @@ The three arms above are priced; these are the protocols themselves, in the form
 - *Negative result.* Any fall with separation at all. Since trials scale as $r^{2n}$ for an excess falling as $1/r^n$, a result that holds at a metre and dies by 10 m has already ruled out the hypothesis, and says to look for something ordinary that carries the effect.
 - *Known failure modes.* A shield that covers the wrong band, which is the failure this literature has repeated and which the measured spectrum catches; sensory leakage between adjacent rooms in the near condition, which is why the near condition also uses screening for half its sessions; optional stopping, which the fixed $n$ forbids; and the judging step, which is where section 13's record shows most of the slippage.
 
-**Protocol B: the timing arm. The recommendation is not to run it.** Resolving the 52.4 $\mu$s sidereal swing needs $1.34\times10^5$ trials against a 5 ms EEG marker and $4.83\times10^6$ against a 30 ms button press (toy 62.4, **Derived here**). The clock is not what stops it: ten samples across the 52.4 $\mu$s swing asks for 5.24 $\mu$s, or 191 kHz, which is event timestamping rather than EEG sampling and which a GPS-held clock clears 131 times over, while a fast local network falls 57 times short (toy 62.4, **Derived here**). The cost is the person. Pooling across pairs brings the EEG version to 2,684 trials each for fifty pairs, which is about seven hours of recording each, but pooling assumes every pair shows the same effect, and the tuning reading denies exactly that. **[P]** A pooled null would then be ambiguous between no effect and an effect that varies by pair, so the arm cannot be rescued by pooling without first settling whether tuning matters, which is what Protocol A's match factor tests. The honest order is therefore Protocol A first, and Protocol B only if A gives a positive result with no match dependence. The bounds that already exist on the timing signature come from quantum optics, where the jitter is nanoseconds and one trial suffices, and they are the reason the preferred-frame reading is in trouble before any human experiment runs.
+**Protocol B: the timing arm. The recommendation is not to run it.** Resolving the 52.4 µs sidereal swing needs $1.34\times10^5$ trials against a 5 ms EEG marker and $4.83\times10^6$ against a 30 ms button press (toy 62.4, **Derived here**). The clock is not what stops it: ten samples across the 52.4 µs swing asks for 5.24 µs, or 191 kHz, which is event timestamping rather than EEG sampling and which a GPS-held clock clears 131 times over, while a fast local network falls 57 times short (toy 62.4, **Derived here**). The cost is the person. Pooling across pairs brings the EEG version to 2,684 trials each for fifty pairs, which is about seven hours of recording each, but pooling assumes every pair shows the same effect, and the tuning reading denies exactly that. **[P]** A pooled null would then be ambiguous between no effect and an effect that varies by pair, so the arm cannot be rescued by pooling without first settling whether tuning matters, which is what Protocol A's match factor tests. The honest order is therefore Protocol A first, and Protocol B only if A gives a positive result with no match dependence. The bounds that already exist on the timing signature come from quantum optics, where the jitter is nanoseconds and one trial suffices, and they are the reason the preferred-frame reading is in trouble before any human experiment runs.
 
 **Protocol C: the ordering test, for the pre-formation version only.** This is the arm that costs almost nothing and decides the most.
 
@@ -41930,15 +41929,15 @@ Three bold readings, all **Speculative**.
 
 ### Core formula
 
-**How much must be left for a mind to wake.** In a memory network with everyday strength $g$, best strength $g^*$ and a share $c$ of links cut, a memory laid down with strength $s$ can be found only if
+**How much must be left for a mind to wake.** In a memory network with everyday strength $g$, best strength $g^\ast$ and a share $c$ of links cut, a memory laid down with strength $s$ can be found only if
 
-$$g\,s\,(1-c)>1$$
+$$g\ s\ (1-c)>1$$
 
-A silent mind has $g\,s\,(1-c)<1$. A clear moment raises $g$ towards $g^*$ for a while. It works as long as
+A silent mind has $g\ s\ (1-c)<1$. A clear moment raises $g$ towards $g^\ast$ for a while. It works as long as
 
-$$c<1-\frac{1}{g^*s}$$
+$$c<1-\frac{1}{g^\ast s}$$
 
-With $g^*=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent ones ($s=0.65$). The network gives 82 % and 55 %. The second falls short because strong old memories crowd out weak recent ones, which the formula leaves out. **Proposed here.** *What it buys:* a limit that a brain scan or a post-mortem could be held against.
+With $g^\ast=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent ones ($s=0.65$). The network gives 82 % and 55 %. The second falls short because strong old memories crowd out weak recent ones, which the formula leaves out. **Proposed here.** *What it buys:* a limit that a brain scan or a post-mortem could be held against.
 
 ### What would settle it
 
@@ -43807,7 +43806,7 @@ Seven tools were borrowed from people who count animals, catch copied exams, stu
 
 **Depth only (the dull rival in three tests).** Person $i$ says yes to feature $j$ with chance $p_{ij}=1/(1+e^{-(\theta_i-b_j)})$, where $\theta_i$ is how much that person reports and $b_j$ how rare the feature is. Someone two steps above a feature says yes 88 % of the time.
 
-**Aftershocks.** The rate of episodes is $\lambda(t)=\mu(t)+\sum_{t_k\lt t}K\,(t-t_k+c)^{-p}$: a background $\mu$ that changes with the stay and the hour, plus a fading push from each earlier episode.
+**Aftershocks.** The rate of episodes is $\lambda(t)=\mu(t)+\sum_{t_k\lt t}K\ (t-t_k+c)^{-p}$: a background $\mu$ that changes with the stay and the hour, plus a fading push from each earlier episode.
 
 ### Results
 
@@ -45667,7 +45666,7 @@ One question to people who have been there would tell them apart: *"While the li
 
 **The squeezed link.** Lines $D$ from the sliver to the whole take the cheapest form for an energy per volume
 
-$$U(D)=\begin{cases}c\,|D| & |D|\le c\\ \tfrac12D^2+\tfrac12c^2 & |D|>c\end{cases}\qquad\Rightarrow\qquad a=\sqrt{\frac{\Phi}{\pi c}}$$
+$$U(D)=c\ |D|\quad\text{if }|D|\le c,\qquad U(D)=\tfrac12D^2+\tfrac12c^2\quad\text{if }|D|>c,\qquad\Rightarrow\qquad a=\sqrt{\frac{\Phi}{\pi c}}$$
 
 - $\Phi$: number of lines; $c$: how much the stuff dislikes them; $a$: radius of the tube. The toy finds 1.91 where the sum gives 2.00.
 
@@ -46719,7 +46718,7 @@ clear answers. For $p=0.7$ this rough form gives 37. Counting exactly, so that t
 
 **Two readers.** If two readers agree on a share $A$ of yes-or-no marks, each is right with chance $c=\tfrac12\left(1+\sqrt{2A-1}\right)$, and a real gap $G$ looks like
 
-$$G'=(2c-1)\,G=\sqrt{2A-1}\;G.$$
+$$G'=(2c-1)\ G=\sqrt{2A-1}\ G.$$
 
 **Worked:** at $A=0.80$ a gap of 20 points looks like 15.5, and 1.7 times the people are needed.
 
@@ -47213,7 +47212,7 @@ The neural account of section 14 already contains a tunnel: the cortex represent
 
 1. **[P]** **P1 (state space).** At each moment, the spatial content of awareness is laid out on a 2D surface $\Sigma$ with coordinates $(\rho,\theta)$: $\rho$ the distance along the tunnel, $\theta$ the angle around it. The viewpoint is a point on $\Sigma$. Far from $\rho=0$, $\Sigma$ is flat, like the visual field, and its log map is the cortical cylinder of section 14, so ordinary vision is unchanged.
 2. **[P]** **P2 (coupling).** The brain holds experience to its local region with a coupling $\kappa\in[0,1]$, a physiological quantity (in the toys, the oxygen fraction from toy 14.5; in practice it could be a measure of cortical integration).
-3. **[P]** **P3 (throat).** Below a critical coupling $\kappa_c$ the surface develops a throat of radius $b(\kappa)=b_0\sqrt{\max(0,\,1-\kappa/\kappa_c)}$, the generic form near a continuous transition.
+3. **[P]** **P3 (throat).** Below a critical coupling $\kappa_c$ the surface develops a throat of radius $b(\kappa)=b_0\sqrt{\max(0,\ 1-\kappa/\kappa_c)}$, the generic form near a continuous transition.
 4. **[P]** **P4 (dynamics).** The viewpoint moves along geodesics of $\Sigma$ at constant speed $v$.
 5. **[P]** **P5 (light).** Content from the far region reaches the viewpoint along geodesics, and its flux around each circle is conserved.
 6. **[P]** **P6 (time).** Subjective time runs faster than clock time near the throat, at rate $1/N(\rho)$ with $N=R^2/(R^2+\ell^2)$.
@@ -47222,13 +47221,13 @@ An optional **strong version, P7**, adds that the far region carries information
 
 ### Core formula: metric and dynamics
 
-$$ds^2=d\rho^2+R(\rho)^2\,d\theta^2,\qquad R(\rho)=\sqrt{\rho^2+b^2}$$
+$$ds^2=d\rho^2+R(\rho)^2\ d\theta^2,\qquad R(\rho)=\sqrt{\rho^2+b^2}$$
 
 - $R$: circumference radius of the tube at $\rho$; its minimum, at the throat, is $b$.
 
-**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. That is a choice. The toys advance $\rho$ by $v\,dt$ in clock time while P6 stretches experienced time by $1/N$, and a speed in experienced time would be a different motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
+**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. That is a choice. The toys advance $\rho$ by $v\ dt$ in clock time while P6 stretches experienced time by $1/N$, and a speed in experienced time would be a different motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
 
-This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\,\mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001). The throat's own log coordinate is $x=\mathrm{asinh}(\rho/b)$. Far out it is $\ln(2\rho/b)$, the cortical map unchanged; near the throat it runs straight in $\rho$, which is why ring spacing should depart from even there (test T4).
+This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\ \mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001). The throat's own log coordinate is $x=\mathrm{asinh}(\rho/b)$. Far out it is $\ln(2\rho/b)$, the cortical map unchanged; near the throat it runs straight in $\rho$, which is why ring spacing should depart from even there (test T4).
 
 Geodesics (P4) obey the Clairaut law:
 
@@ -47272,7 +47271,7 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 | The same cap once the throat opens | **No** | At onset the rate diverges, so there is no cap there at all. After the opening the cap is $v/b$ at passage, good to 1 % for $b_0\le2$ and exceeded by 1.57 times at $b_0=4$. |
 | Passage feels longer than clock time | Yes | Subjective over clock time is above 1 everywhere, from 1.00 ($b_0=4$, $\ell=0.25$) to 23.4 ($b_0=0.25$, $\ell=4$). The 26.5 s against 20.0 s of toy 15.4 is one point (1.32) in that range. |
 | Peak time stretch at the throat | Shape yes, size no | Always at the throat, but from about 1.0 to 338 times. |
-| Onset before loss of consciousness | **No** | Onset is $7\,\mathrm{s}\times\ln(1/\kappa_c)$ on the toy oxygen curve, so it precedes loss of consciousness (6.4 s, toy 14.5) only if $\kappa_c>0.40$. With $\kappa_c=0.35$ it comes at 7.4 s, after. This row of the table below is a prediction only once $\kappa_c$ is measured. |
+| Onset before loss of consciousness | **No** | Onset is $7\ \mathrm{s}\times\ln(1/\kappa_c)$ on the toy oxygen curve, so it precedes loss of consciousness (6.4 s, toy 14.5) only if $\kappa_c>0.40$. With $\kappa_c=0.35$ it comes at 7.4 s, after. This row of the table below is a prediction only once $\kappa_c$ is measured. |
 
 ![Section 15 sensitivity sweeps](../figures/15_tunnel_framework/sensitivity_sweeps.png)
 
@@ -47298,7 +47297,7 @@ Toy 15.5 simulates both models and asks how many well-documented reports each te
 
 ### Evidence for
 
-- **[P]** The arXiv search found no paper that supports the throat directly. The closest is formal: the surface used here is a 2D slice of the massless Ellis–Bronnikov wormhole, $ds^2=-dt^2+d\rho^2+(\rho^2+b^2)\,d\Omega^2$, whose light paths are worked out in detail. For a ray passing at impact parameter $p\gg b$ the bending angle is $\tfrac{\pi}{4}(b/p)^2+\tfrac{9\pi}{64}(b/p)^4+\dots$ (Cai et al. 2023, arXiv:2302.13704). So the optics of P5 rest on standard results, and the framework predicts a specific, weak distortion of the "tunnel walls" far from the throat that the purely cortical model does not.
+- **[P]** The arXiv search found no paper that supports the throat directly. The closest is formal: the surface used here is a 2D slice of the massless Ellis–Bronnikov wormhole, $ds^2=-dt^2+d\rho^2+(\rho^2+b^2)\ d\Omega^2$, whose light paths are worked out in detail. For a ray passing at impact parameter $p\gg b$ the bending angle is $\tfrac{\pi}{4}(b/p)^2+\tfrac{9\pi}{64}(b/p)^4+\dots$ (Cai et al. 2023, arXiv:2302.13704). So the optics of P5 rest on standard results, and the framework predicts a specific, weak distortion of the "tunnel walls" far from the throat that the purely cortical model does not.
 - **[P]** None yet beyond consistency with the qualitative reports of section 14. The framework's strength is that it turns those reports into numbers that can be checked.
 
 ### Criticism
@@ -47835,7 +47834,7 @@ reports needed per test on its own (strong evidence, cortical model true):
 
 ### Plain summary
 
-Someone falls into a black hole. Two descriptions of the same event are both correct in general relativity. **The infaller** crosses the horizon without noticing anything if the hole is large, keeps thinking for a finite proper time (falling from rest far away: about 28 seconds for Sagittarius A*, about half a day for M87*; up to 2.4 times longer, $(\pi/2)\,r_s/c$, for someone who falls from rest just above the horizon), and is stretched apart by tides in the last fraction of a second before the singularity. **A distant observer** never sees the crossing: the image slows, reddens and fades at the horizon, and the information the infaller carried is, on the most widely held view, smeared over the horizon, scrambled and slowly returned in Hawking radiation over some $6\times10^{69}$ to $4\times10^{98}$ years (Page times from a 10 solar-mass hole to TON 618).
+Someone falls into a black hole. Two descriptions of the same event are both correct in general relativity. **The infaller** crosses the horizon without noticing anything if the hole is large, keeps thinking for a finite proper time (falling from rest far away: about 28 seconds for Sagittarius A*, about half a day for M87*; up to 2.4 times longer, $(\pi/2)\ r_s/c$, for someone who falls from rest just above the horizon), and is stretched apart by tides in the last fraction of a second before the singularity. **A distant observer** never sees the crossing: the image slows, reddens and fades at the horizon, and the information the infaller carried is, on the most widely held view, smeared over the horizon, scrambled and slowly returned in Hawking radiation over some $6\times10^{69}$ to $4\times10^{98}$ years (Page times from a 10 solar-mass hole to TON 618).
 
 So the question "what happens to consciousness?" splits in three: what the infaller **experiences**, where the infaller's **information** goes, and whether **anything persists**. Each origin view answers differently. Brain-based views say experience lasts exactly as long as the brain works and nothing persists but scrambled bits. Penrose's view, which ties state reduction to gravity and to genuine information loss, says the information is destroyed. IIT and field theories have to decide what counts as the conscious system at a horizon. Consciousness-first views can read the horizon as a boundary of a mind rather than its end. The physics fixes the clocks; the theories disagree about what the clocks mean.
 
@@ -47851,26 +47850,26 @@ Tides (geodesic deviation, radial free fall):
 
 $$k(r)=\frac{2GM}{r^3},\qquad \tau_{\rm left}(k)=\frac{2}{3\sqrt{k}}$$
 
-- $k$: radial stretch per metre of separation (s$^{-2}$); a squeeze of half that size acts sideways. $\tau_{\rm left}$: proper time still to run once the gradient has reached $k$, for a fall from rest far away. It does **not** depend on $M$ (derived in toy 16.2 from $\tau=\tfrac23\sqrt{r^3/2GM}$).
+- $k$: radial stretch per metre of separation (s⁻²); a squeeze of half that size acts sideways. $\tau_{\rm left}$: proper time still to run once the gradient has reached $k$, for a fall from rest far away. It does **not** depend on $M$ (derived in toy 16.2 from $\tau=\tfrac23\sqrt{r^3/2GM}$).
 
-Distant view: the infaller's light is redshifted by a factor that grows as $e^{\,t/(2r_s/c)}$, so the image freezes and fades within a few multiples of $r_s/c$.
+Distant view: the infaller's light is redshifted by a factor that grows as $e^{t/(2r_s/c)}$, so the image freezes and fades within a few multiples of $r_s/c$.
 
 Information (Hawking 1975; Bekenstein 1973; Page 1976, 1993, 2013; Sekino & Susskind 2008):
 
-$$T_H=\frac{\hbar c^3}{8\pi GMk_B},\qquad S_{BH}=\frac{4\pi GM^2}{\hbar c},\qquad t_{\rm ev}\approx0.55\times\frac{5120\,\pi G^2M^3}{\hbar c^4}\approx1.16\times10^{67}\left(\frac{M}{M_\odot}\right)^3\text{ yr},\qquad t_*\approx\frac{\beta}{2\pi}\ln S_{BH}=\frac{2r_s}{c}\ln S_{BH}$$
+$$T_H=\frac{\hbar c^3}{8\pi GMk_B},\qquad S_{BH}=\frac{4\pi GM^2}{\hbar c},\qquad t_{\rm ev}\approx0.55\times\frac{5120\ \pi G^2M^3}{\hbar c^4}\approx1.16\times10^{67}\left(\frac{M}{M_\odot}\right)^3\text{ yr},\qquad t_\ast\approx\frac{\beta}{2\pi}\ln S_{BH}=\frac{2r_s}{c}\ln S_{BH}$$
 
-- $T_H$: Hawking temperature; $S_{BH}$: Bekenstein–Hawking entropy in nats; $t_{\rm ev}$: evaporation time. The bare $5120\pi G^2M^3/\hbar c^4$ treats the hole as a perfect blackbody radiating photons only, and is good only to an order of magnitude. Page's calculation with greybody factors, for an astrophysical hole too cold to emit neutrinos or other massive particles (so photons and gravitons only), gives $8895\,M^3$ in Planck units, about 0.55 of the bare value (Page 1976; numbers from Page 2013, arXiv:1301.4995). Extra emission channels at higher temperatures shorten it further. The **Page time**, when the radiation's entanglement entropy turns over and it starts to carry information out, is about $t_{\rm ev}/2$: Page's value is $0.5381\,t_{\rm ev}$, when the hole has lost 40.25 % of its Bekenstein–Hawking entropy. That differs from the time the hole has lost half its Bekenstein–Hawking (thermodynamic) entropy, about $0.65\,t_{\rm ev}$, because the radiation carries about 1.48 times the entropy the hole loses; $t_*$: scrambling time, how fast the hole mixes what falls in, with $\beta=\hbar/k_BT_H$.
+- $T_H$: Hawking temperature; $S_{BH}$: Bekenstein–Hawking entropy in nats; $t_{\rm ev}$: evaporation time. The bare $5120\pi G^2M^3/\hbar c^4$ treats the hole as a perfect blackbody radiating photons only, and is good only to an order of magnitude. Page's calculation with greybody factors, for an astrophysical hole too cold to emit neutrinos or other massive particles (so photons and gravitons only), gives $8895\ M^3$ in Planck units, about 0.55 of the bare value (Page 1976; numbers from Page 2013, arXiv:1301.4995). Extra emission channels at higher temperatures shorten it further. The **Page time**, when the radiation's entanglement entropy turns over and it starts to carry information out, is about $t_{\rm ev}/2$: Page's value is $0.5381\ t_{\rm ev}$, when the hole has lost 40.25 % of its Bekenstein–Hawking entropy. That differs from the time the hole has lost half its Bekenstein–Hawking (thermodynamic) entropy, about $0.65\ t_{\rm ev}$, because the radiation carries about 1.48 times the entropy the hole loses; $t_\ast$: scrambling time, how fast the hole mixes what falls in, with $\beta=\hbar/k_BT_H$.
 
 Bekenstein bound on the information any brain can hold (radius $R$, energy $E$): $I\le 2\pi RE/(\hbar c\ln 2)\approx 3.6\times10^{42}$ bits for 1.4 kg in 0.1 m (toy 16.5).
 
 ### Extrapolated properties: what the numbers say about a falling mind
 
-- **[P]** **Size decides everything.** For a 10 $M_\odot$ hole, the tidal gradient reaches the strain at which nerve function is first measurably impaired at about 95 $r_s$ (85 at the best-fit threshold), far outside the horizon: the brain stops working before it crosses. Crossing with the brain still working needs a hole of about 9,300 $M_\odot$ or more (7,400 to 14,000 with the spread in tissue stiffness, section 47), and crossing without feeling the tides at all needs some $4\times10^4\,M_\odot$ (toy 16.2). **Derived here** from the thresholds below. For Sagittarius A* there are 28 s of ordinary experience inside; for M87*, about 12 hours; for TON 618, about 3 days if it has $4\times10^{10}\,M_\odot$, as toys 16.1 and 16.5 assume, and about 5 at the more often quoted $6.6\times10^{10}$.
+- **[P]** **Size decides everything.** For a 10 $M_\odot$ hole, the tidal gradient reaches the strain at which nerve function is first measurably impaired at about 95 $r_s$ (85 at the best-fit threshold), far outside the horizon: the brain stops working before it crosses. Crossing with the brain still working needs a hole of about 9,300 $M_\odot$ or more (7,400 to 14,000 with the spread in tissue stiffness, section 47), and crossing without feeling the tides at all needs some $4\times10^4\ M_\odot$ (toy 16.2). **Derived here** from the thresholds below. For Sagittarius A* there are 28 s of ordinary experience inside; for M87*, about 12 hours; for TON 618, about 3 days if it has $4\times10^{10}\ M_\odot$, as toys 16.1 and 16.5 assume, and about 5 at the more often quoted $6.6\times10^{10}$.
 - **[P]** **A universal last tenth of a second.** Whatever the mass, once the stretch is first felt (1 g across the body, a pull of 161 N at the waist, 23 % of a 70 kg body's weight, **derived here** rather than cited) about 286 ms remain. The brain's own thresholds come much later: taking Bain and Meaney's (2000) strain thresholds for white-matter injury and Budday et al.'s (2017) shear modulus for human brain tissue, the first measured loss of nerve function (Lagrangian strain 0.13) leaves 61 ms, the optimal impairment threshold (0.18) leaves 52 ms, and liberal morphological damage (0.34) leaves 38 ms, so the whole tidal finale lasts about 23 ms (toy 16.2). Conscious access takes about 0.3 s (section 5), a factor of 13 longer, so on brain-based views the damage is **never registered**. Nor is the stretching, on the broadcast view: from the first felt tide to the first loss of nerve function is 286 less 61 ms, or 225 ms, short of the 270 to 300 ms a broadcast needs. A feedback loop of about 135 ms would allow one such moment, so the two views differ here (section 47). **Proposed here.**
-- **[E]** **A tunnel only for those who hover.** An observer holding position just above the horizon sees the entire outside sky shrink into a small, blueshifted disc overhead (half-angle 14.8° and blueshift 10 at $1.01\,r_s$; 1.5° and 100 at $1.0001\,r_s$): a bright light at the end of a dark tunnel. A free-faller sees the opposite: at the horizon the sky still reaches 138° from the zenith, and near the singularity almost every image is squeezed into a band round the horizontal, a ring rather than a tunnel (toy 16.3; Hamilton & Polhemus 2010, arXiv:1012.4043).
+- **[E]** **A tunnel only for those who hover.** An observer holding position just above the horizon sees the entire outside sky shrink into a small, blueshifted disc overhead (half-angle 14.8° and blueshift 10 at $1.01\ r_s$; 1.5° and 100 at $1.0001\ r_s$): a bright light at the end of a dark tunnel. A free-faller sees the opposite: at the horizon the sky still reaches 138° from the zenith, and near the singularity almost every image is squeezed into a band round the horizontal, a ring rather than a tunnel (toy 16.3; Hamilton & Polhemus 2010, arXiv:1012.4043).
 
-- **[P]** **Nobody can be where the tunnel is.** Holding station is not free: the proper acceleration needed at $r=x\,r_s$ is $a=c^4/(4GMx^2\sqrt{1-1/x})$, so for a given tolerance the hole must be at least $M=c^4/(4Gax^2\sqrt{1-1/x})$. At the 14.8° disc, the view that actually looks like the reported tunnel, a 10 $M_\odot$ hole demands $1.5\times10^{12}$ g, and staying within the 46 g that a person is recorded as taking (NASA's *History of Research in Space Biology and Biodynamics*, part IV, for runs lasting 0.15 to 0.42 s; Stapp 1955) needs $3.3\times10^{11}\,M_\odot$. M87*, whose mass is weighed rather than inferred from line widths, is 51 times too small, and the largest masses claimed for any hole, of order $10^{11}\,M_\odot$, are still short by about 3. Even hovering at $1.5\,r_s$, where the sky still fills the whole upper hemisphere and there is no tunnel yet, needs $2.6\times10^{10}\,M_\odot$. **Derived here** (toy 16.3). So the one place in physics where a dark tunnel with a bright light at its end is a real optical fact is a place no body can occupy, in any hole known. The resemblance to the near-death reports of section 17 stays a resemblance.
-- **[E]** **The frozen image is a record, not a slowed mind.** The outside observer's view slows and fades: each photon from the infaller arrives with 100 times less energy, and the infaller's clock appears 100 times slower, every $9.2\,r_s/c$ of far-observer time ($2\ln100$, toy 16.1). The total light of a collapsing body, dominated by light that lingers near the circular photon orbit at $3\,GM/c^2$, fades more slowly: $L\propto e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\,GM)$ the rate at which that orbit is unstable, so the light falls about 100 times every $12\,r_s/c$ ($e^{24/3\sqrt3}=101$; 1.2 ms for a 10-solar-mass hole, 8.9 days for M87*). Toy 16.1 obtains $\lambda$ by finite differences from the null circular-orbit condition $(\mathrm{d}r/\mathrm{d}t)^2=f^2(1-b^2f/r^2)$, agreeing with the closed form to one part in $10^8$, so the study derives this instead of citing a textbook for it. **Derived here.** Nothing about the infaller's own experience slows; the two clocks describe different things.
+- **[P]** **Nobody can be where the tunnel is.** Holding station is not free: the proper acceleration needed at $r=x\ r_s$ is $a=c^4/(4GMx^2\sqrt{1-1/x})$, so for a given tolerance the hole must be at least $M=c^4/(4Gax^2\sqrt{1-1/x})$. At the 14.8° disc, the view that actually looks like the reported tunnel, a 10 $M_\odot$ hole demands $1.5\times10^{12}$ g, and staying within the 46 g that a person is recorded as taking (NASA's *History of Research in Space Biology and Biodynamics*, part IV, for runs lasting 0.15 to 0.42 s; Stapp 1955) needs $3.3\times10^{11}\ M_\odot$. M87*, whose mass is weighed rather than inferred from line widths, is 51 times too small, and the largest masses claimed for any hole, of order $10^{11}\ M_\odot$, are still short by about 3. Even hovering at $1.5\ r_s$, where the sky still fills the whole upper hemisphere and there is no tunnel yet, needs $2.6\times10^{10}\ M_\odot$. **Derived here** (toy 16.3). So the one place in physics where a dark tunnel with a bright light at its end is a real optical fact is a place no body can occupy, in any hole known. The resemblance to the near-death reports of section 17 stays a resemblance.
+- **[E]** **The frozen image is a record, not a slowed mind.** The outside observer's view slows and fades: each photon from the infaller arrives with 100 times less energy, and the infaller's clock appears 100 times slower, every $9.2\ r_s/c$ of far-observer time ($2\ln100$, toy 16.1). The total light of a collapsing body, dominated by light that lingers near the circular photon orbit at $3\ GM/c^2$, fades more slowly: $L\propto e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\ GM)$ the rate at which that orbit is unstable, so the light falls about 100 times every $12\ r_s/c$ ($e^{24/3\sqrt3}=101$; 1.2 ms for a 10-solar-mass hole, 8.9 days for M87*). Toy 16.1 obtains $\lambda$ by finite differences from the null circular-orbit condition $(\mathrm{d}r/\mathrm{d}t)^2=f^2(1-b^2f/r^2)$, agreeing with the closed form to one part in $10^8$, so the study derives this instead of citing a textbook for it. **Derived here.** Nothing about the infaller's own experience slows; the two clocks describe different things.
 - **[E]** **The crossing itself is too fast to be an event for a mind, and the only number here with no mass in it.** The horizon is an outgoing null surface, and a null surface sweeps past at $c$ in every frame, so the proper time between one end of a rigid span crossing and the other is its length over $c$: 0.67 ns for a head 0.2 m front to back, 6.0 ns for a body, the same for a 10 $M_\odot$ hole and for TON 618 (**derived here**, toy 16.1). A synaptic delay is 1.5 million head crossings long, a gamma cycle 37 million, workspace ignition 450 million.
 
 - **[E]** **How close a body can get before the vacuum itself is hot, and the mass cancels.** Near any horizon the physics is Rindler, so an observer at proper height $\rho$ reads the vacuum at $T=\hbar c/(2\pi k_B\rho)$ with pull $a=c^2/\rho$, and $M$ has dropped out. The layer where the vacuum is as warm as a body, 310 K, sits 1.18 µm above the horizon of a 10 $M_\odot$ hole and 1.18 µm above TON 618's: a tenth of one neuron's cell body, which is 10 to 25 µm. The layer where it carries an electronvolt, enough to break a bond, is 31 nm, about a synaptic cleft. **Derived here** (toy 16.3).
@@ -47961,9 +47960,9 @@ Each view's predictions for experience, information and persistence are set out 
 
 Section 62 asks what light speed means for "real-time" contact at ordinary distances. A black hole is the extreme case, because inside the horizon no light can get out at all. Toy 16.1 gives the numbers, for a fall from rest far away. **Established** general relativity unless marked.
 
-- **[E]** **Clocks stop sharing a rate.** A mind hovering just above the horizon ages $\sqrt{1-r_s/r}$ seconds per distant second: at $1.01\,r_s$ each of its seconds is 10 distant seconds, at $1.0001\,r_s$ it is 100. Each mind feels its own seconds as ordinary seconds (the equivalence principle: no local experiment detects the gravitational potential). Two minds linked "in real time" would have to say whose seconds the link keeps, because there is no shared rate.
+- **[E]** **Clocks stop sharing a rate.** A mind hovering just above the horizon ages $\sqrt{1-r_s/r}$ seconds per distant second: at $1.01\ r_s$ each of its seconds is 10 distant seconds, at $1.0001\ r_s$ it is 100. Each mind feels its own seconds as ordinary seconds (the equivalence principle: no local experiment detects the gravitational potential). Two minds linked "in real time" would have to say whose seconds the link keeps, because there is no shared rate.
 - **[E]** **"Now" across the horizon has no single meaning.** In Schwarzschild time, the time of the distant observer, the infaller never reaches the horizon: that time grows without limit as the infaller approaches. In Painlevé–Gullstrand time, which equals the infaller's own clock, the crossing happens at a finite moment and the interior has a "now" too. Both are valid ways to slice the same spacetime. A link tied to the first freezes, as the image does; a link tied to the second carries news out of the hole.
-- **[E]** **What the light cones allow.** Inward contact continues after the crossing: the infaller still receives outside light sent during $\Delta v=2(\tfrac56-\ln2)\,r_s/c=0.28\,r_s/c$ of outside time, while living another $\tfrac23\,r_s/c$ (about 12 s of outside events during 28 s for Sagittarius A*, 5 h during 12 h for M87*). Outward contact from inside is impossible: nothing sent from inside ever arrives anywhere outside. Real-time telepathy from inside to outside therefore needs a channel that is not bound by light cones, which is exactly the faster-than-light case of section 22 in its strongest form.
+- **[E]** **What the light cones allow.** Inward contact continues after the crossing: the infaller still receives outside light sent during $\Delta v=2(\tfrac56-\ln2)\ r_s/c=0.28\ r_s/c$ of outside time, while living another $\tfrac23\ r_s/c$ (about 12 s of outside events during 28 s for Sagittarius A*, 5 h during 12 h for M87*). Outward contact from inside is impossible: nothing sent from inside ever arrives anywhere outside. Real-time telepathy from inside to outside therefore needs a channel that is not bound by light cones, which is exactly the faster-than-light case of section 22 in its strongest form.
 
 **What an outside remote viewer would describe.** A light-bound viewer (section 62, reading 1) would describe what a telescope shows: the infaller slowing, reddening and fading at the horizon, never crossing. A viewer whose contact follows the infaller's own clock would describe the crossing and the interior, the 28 s or 12 h of experience, and the tidal end. The two descriptions differ completely, and no observation outside could ever check the second one, because no light from inside ever arrives.
 
@@ -47973,7 +47972,7 @@ Section 62 asks what light speed means for "real-time" contact at ordinary dista
 
 - **[C]** **So the horizon closes one door and leaves another.** Against an instant link it needs none of section 22's numbers, which a defender can dispute: if the link crosses, the horizon is not a horizon, and if it doesn't, it carries no message. Against a light-speed link that never fades it says nothing, and that case still rests on section 22's prices and section 62's tests.
 
-- **[P]** **A rate that did not redshift would be the signature.** Anything carried through spacetime slows with the sender's depth in a gravitational well, so a sender hovering at $1.001\,r_s$ who thinks at 10 bits a second delivers 0.32 bits a second to a distant receiver (toy 16.1). A channel with no fall-off has no reason to redshift, so the two readings differ in a quantity that is in principle measurable. In practice the Earth-scale version of that difference is $5\times10^{-9}$ bits a second between the surface and a GPS orbit, which is why this is an argument here and not an experiment.
+- **[P]** **A rate that did not redshift would be the signature.** Anything carried through spacetime slows with the sender's depth in a gravitational well, so a sender hovering at $1.001\ r_s$ who thinks at 10 bits a second delivers 0.32 bits a second to a distant receiver (toy 16.1). A channel with no fall-off has no reason to redshift, so the two readings differ in a quantity that is in principle measurable. In practice the Earth-scale version of that difference is $5\times10^{-9}$ bits a second between the surface and a GPS orbit, which is why this is an argument here and not an experiment.
 
 - **[P]** **The before-the-thought case does not survive a horizon at all.** Section 62 treats arrival before the sender's thought has formed as a tension with causal order, settled by the loop-consistency arms. Across a horizon it is not a tension: a receiver outside who learns what an infaller inside is about to think has read the interior from the exterior, which is the one thing the surface is defined to forbid. The pre-formation version is therefore the easiest of the three to rule out, and it is ruled out by geometry rather than by any measured bound.
 
@@ -48029,7 +48028,7 @@ The consciousness claims cannot be tested directly; the physics they rest on can
 - **[E]** **Shadow and horizon scale.** Event Horizon Telescope images of M87* and Sagittarius A* match the Kerr shadow size (EHT 2019, arXiv:1906.11238), supporting the clocks used here for large holes.
 - **[P]** **Internal consistency.** Any origin view that requires one global description of who is conscious where must survive complementarity: two descriptions of one infaller that no observer can compare. Views that cannot accommodate this (IIT's intrinsic-existence axiom is the main candidate) face a theoretical, not experimental, falsifier. **Proposed here.**
 - **[P]** **The universal finale.** For brain-based views the time from first feeling the tides to the end is about 290 ms for any mass, and the time from the brain's first measured impairment to the end is about 61 ms. Both hold only for a fall from rest far away, and neither can ever be checked by report. The second runs from 49 to 92 ms over the brain's measured shear modulus; the first does not depend on it.
-- **[P]** **What would overturn the tunnel verdict.** The threshold mass scales as $1/a$, so the verdict flips only if a body could hold station under about 230 g at TON 618 or 2,350 g at M87*, against the 46 g on record, or if a hole of $3\times10^{11}\,M_\odot$ turned up. The first is 5 to 51 times beyond the record, and the record is the peak of a run that lasted under two seconds and not a pull anyone held, so the real gap is wider. The second is 3 to 5 times beyond the heaviest holes claimed. That is a clear shortfall and not an enormous one (toy 16.3).
+- **[P]** **What would overturn the tunnel verdict.** The threshold mass scales as $1/a$, so the verdict flips only if a body could hold station under about 230 g at TON 618 or 2,350 g at M87*, against the 46 g on record, or if a hole of $3\times10^{11}\ M_\odot$ turned up. The first is 5 to 51 times beyond the record, and the record is the peak of a run that lasted under two seconds and not a pull anyone held, so the real gap is wider. The second is 3 to 5 times beyond the heaviest holes claimed. That is a clear shortfall and not an enormous one (toy 16.3).
 - **[E]** **A test of the parameter-free height.** $\rho=\hbar c/(2\pi k_B T)$ is the Unruh relation $T=\hbar a/(2\pi c k_B)$ rearranged, so an analogue-gravity measurement of Unruh-like radiation at a different coefficient would break it, and a confirmation at the standard coefficient leaves it as it stands. Nothing about brains is at stake in that test, only the height at which the vacuum bites.
 - **[C]** **What is at risk in the scrambling identity.** $(4/\pi)\ln S$ is algebra once $t_{\rm scr}=(\beta/2\pi)\ln S$ and $\tau_{\max}=\pi GM/c^3$ are granted, so only the fast-scrambling conjecture is exposed. A scrambling time below that bound would cut the factor; it would have to fall by more than 200 before a mind could be mixed in while still alive.
 
@@ -48046,11 +48045,11 @@ The consciousness claims cannot be tested directly; the physics they rest on can
 
 - **Untestable at the core.** No outside observer can ever receive evidence of the infaller's experience, so the comparison between origin views is conceptual. This section ranks views by consistency, not by data.
 - **The physics is unsettled.** Complementarity, firewalls, islands and fuzzballs disagree on the one point that matters most here: whether anything happens at the horizon. The island results are computed mostly in two-dimensional and anti-de Sitter models, not in our universe.
-- **The thresholds come from the injury literature, with their spread.** They are Lagrangian strain thresholds measured in vivo on the guinea pig optic nerve (Bain and Meaney 2000: 0.13 conservative, 0.18 optimal and 0.28 liberal for electrophysiological impairment; 0.14, 0.21 and 0.34 for morphological damage), converted to a tidal gradient with the shear modulus of human brain tissue (Budday et al. 2017: 0.4 to 1.4 kPa, so $E=3G$ is 1.2 to 4.2 kPa; at a Poisson's ratio of 0.45 rather than the incompressible limit it is 2.9$G$, 3.3 per cent lower, which the quoted spread already covers). Two things that transfer assumes should be said plainly. The strains were not measured in the injured animals but inferred from a separate calibration of displacement against stretch, and they come from one tissue in one species under dynamic stretch, where a tidal load is slow; the Budday figure is a fitted hyperelastic parameter rather than a relaxed modulus for slow loading, and brain tissue is viscoelastic, so neither number is the one a slow load really wants. That modulus range is the dominant uncertainty: it puts the first-impairment gradient between 53 and 187 s$^{-2}$ against 120 s$^{-2}$ at the midpoint, and every time quoted scales as $1/\sqrt{k}$, so the 61 ms could be 49 to 92 ms. Two gaps remain: neither paper measures a brain in free fall, and the brain is modelled as a free column of tissue 15 cm long rather than an organ in a skull.
+- **The thresholds come from the injury literature, with their spread.** They are Lagrangian strain thresholds measured in vivo on the guinea pig optic nerve (Bain and Meaney 2000: 0.13 conservative, 0.18 optimal and 0.28 liberal for electrophysiological impairment; 0.14, 0.21 and 0.34 for morphological damage), converted to a tidal gradient with the shear modulus of human brain tissue (Budday et al. 2017: 0.4 to 1.4 kPa, so $E=3G$ is 1.2 to 4.2 kPa; at a Poisson's ratio of 0.45 rather than the incompressible limit it is $2.9G$, 3.3 per cent lower, which the quoted spread already covers). Two things that transfer assumes should be said plainly. The strains were not measured in the injured animals but inferred from a separate calibration of displacement against stretch, and they come from one tissue in one species under dynamic stretch, where a tidal load is slow; the Budday figure is a fitted hyperelastic parameter rather than a relaxed modulus for slow loading, and brain tissue is viscoelastic, so neither number is the one a slow load really wants. That modulus range is the dominant uncertainty: it puts the first-impairment gradient between 53 and 187 s⁻² against 120 s⁻² at the midpoint, and every time quoted scales as $1/\sqrt{k}$, so the 61 ms could be 49 to 92 ms. Two gaps remain: neither paper measures a brain in free fall, and the brain is modelled as a free column of tissue 15 cm long rather than an organ in a skull.
 - **Real holes rotate.** Kerr black holes have an inner (Cauchy) horizon where the classical interior is expected to break down. For a fall along the spin axis, toy 16.1 now gives the proper time between the two horizons: for M87* it is 11.9 h at no spin, 12.7 h at $a=0.5$, 7.5 h at $a=0.9$ and 1.1 h at $a=0.998$. Modest spin barely changes the Schwarzschild numbers; near-maximal spin cuts the trusted interior time about tenfold. Falls off the axis are not computed.
 - **Several mappings are new here.** The IIT, free-energy, awareness and tunnel readings are this study's extrapolations and have not been put forward by those theories' authors.
 - **Hawking radiation cannot start yet.** Every astrophysical hole is colder than the cosmic microwave background, so it is currently growing, not evaporating; the Page times here assume an empty future universe.
-- **TON 618's mass has two published values.** Shemmer et al. (2004) give $6.6\times10^{10}\,M_\odot$ in their Table 2, from the width of the H$\beta$ line, and toys 16.3 and 16.4 use it. Ge et al. (2019) list $4.1\times10^{10}$ in theirs, and toys 16.1 and 16.5 use $4\times10^{10}$. So numbers for that hole can differ by a factor of 1.6 between toys. Both are estimates from line widths. Every conclusion here is anchored on M87* instead, whose mass is measured.
+- **TON 618's mass has two published values.** Shemmer et al. (2004) give $6.6\times10^{10}\ M_\odot$ in their Table 2, from the width of the Hβ line, and toys 16.3 and 16.4 use it. Ge et al. (2019) list $4.1\times10^{10}$ in theirs, and toys 16.1 and 16.5 use $4\times10^{10}$. So numbers for that hole can differ by a factor of 1.6 between toys. Both are estimates from line widths. Every conclusion here is anchored on M87* instead, whose mass is measured.
 
 ### Constraint ledger
 
@@ -49235,7 +49234,7 @@ The block universe of relativity (Minkowski 1908; the "eternalism" argued by Put
 ### What physics says about time, records and views
 
 - **[E]** **Block universe and eternalism (established, and debated in philosophy).** In special relativity, observers in relative motion disagree about which distant events are simultaneous, so a universal "now" has no physical content. Many physicists read this as: past, present and future events are equally real. A mind outside the block would face every event at once.
-- **[E]** **Light cones (established).** Everything that can physically affect an event $p$ lies in its past light cone $J^-(p)$. Light from a lit scene $\Delta t$ ago now sits on a shell of radius $c\,\Delta t$. Toy 18.1 puts numbers on this: across a room a pupil collects $9.4\times10^{13}$ photons per second from 100 W of visible light, at the distance of the Moon 0.006, and on the shell where light from a scene one year ago now sits, $9.5\times10^{-18}$. **The light of any past scene has left the Earth within 43 ms.** What stays on Earth are records: memories, documents, photographs, and the traces the scene left in its surroundings, which quickly become thermal noise.
+- **[E]** **Light cones (established).** Everything that can physically affect an event $p$ lies in its past light cone $J^-(p)$. Light from a lit scene $\Delta t$ ago now sits on a shell of radius $c\ \Delta t$. Toy 18.1 puts numbers on this: across a room a pupil collects $9.4\times10^{13}$ photons per second from 100 W of visible light, at the distance of the Moon 0.006, and on the shell where light from a scene one year ago now sits, $9.5\times10^{-18}$. **The light of any past scene has left the Earth within 43 ms.** What stays on Earth are records: memories, documents, photographs, and the traces the scene left in its surroundings, which quickly become thermal noise.
 - **[E]** **Holography (established optics; contested as a picture of mind).** A hologram stores a 3D scene as an interference pattern in which every patch holds the whole scene, and reconstructing from one patch gives the scene **as seen from that patch**. Bohm (1980) used this as the image for his "implicate order": the whole enfolded in every region, and the ordinary world of separate places and moments as the "explicate order" unfolded from it. Pribram used it for memory in the brain.
 - **[E]** **Holographic codes (established in quantum gravity).** In AdS/CFT, a region of the interior can be recovered from a large enough piece of the boundary but not from a small one, and the construction is a quantum error-correcting code (Almheiri, Dong & Harlow 2015, arXiv:1411.7041). Recovery is all-or-none.
 - **[C]** **Retrocausality and two-state descriptions (established formalism, contested interpretation).** Wheeler & Feynman (1945) wrote electrodynamics with waves going forward and backward in time. Cramer's transactional interpretation (1986) reads a quantum event as a handshake between an offer wave from the past and a confirmation wave from the future. Aharonov, Bergmann & Lebowitz (1964) and Aharonov, Albert & Vaidman (1988) describe a system between two measurements by two state vectors, one from each end. None of these allows a message to be sent to the past.
@@ -49247,15 +49246,15 @@ The block universe of relativity (Minkowski 1908; the "eternalism" argued by Put
 | | Mechanism | Formula | What makes the view located | Status |
 |---|---|---|---|---|
 | **M1** | Reference conditioning | $\rho_S(r)=\dfrac{\mathrm{Tr}_R\big[(\lvert r\rangle\langle r\rvert\otimes 1)\lvert\Psi\rangle\langle\Psi\rvert\big]}{p(r)}$ | a sharp reference $r$ (a clock reading, a place) | formalism established; mapping proposed here |
-| **M2** | Hologram aperture | view$(\theta;x_0,w)=\Big\lvert\displaystyle\int u(x)\,W_w(x-x_0)\,e^{ik\sin\theta\,(x-x_0)}dx\Big\rvert^2$, blur $\delta\theta\approx0.62\,\lambda/w$ | a patch at $x_0$ of width $w$ | optics established; mapping proposed here |
+| **M2** | Hologram aperture | $\text{view}(\theta;x_0,w)=\Big\lvert\displaystyle\int u(x)\ W_w(x-x_0)\ e^{ik\sin\theta\ (x-x_0)}dx\Big\rvert^2$, blur $\delta\theta\approx0.62\ \lambda/w$ | a patch at $x_0$ of width $w$ | optics established; mapping proposed here |
 | **M3** | Holographic decoding | $I(R{:}A)=0,\quad I(R{:}AB)=2\log_2 3$ | a decoder with access to enough of the record | established; mapping proposed here |
 | **M4** | Light-cone records | knowable at $p$ $\subseteq J^-(p)$; $I(S{:}\mathcal F_f)\to H(S)$ for small $f$ | a record that was made from a real vantage point | established |
-| **M5** | Two-state / retrocausal | $A_w=\dfrac{\langle\phi\rvert A\lvert\psi\rangle}{\langle\phi\vert\psi\rangle},\quad \sum_k p_k\,\mathrm{Re}\,A_w(\phi_k)=\langle\psi\rvert A\lvert\psi\rangle$ | a later event the session is tied to (feedback) | formalism established; mapping speculative |
-| **M6** | Receiver-side rendering | experience $\sim \arg\max_s\,P(\text{input}\mid s)\,P(s)$ | the brain's own format, whatever the source | established neuroscience; mapping proposed here |
+| **M5** | Two-state / retrocausal | $A_w=\dfrac{\langle\phi\rvert A\lvert\psi\rangle}{\langle\phi\vert\psi\rangle},\quad \sum_k p_k\ \mathrm{Re}\ A_w(\phi_k)=\langle\psi\rvert A\lvert\psi\rangle$ | a later event the session is tied to (feedback) | formalism established; mapping speculative |
+| **M6** | Receiver-side rendering | experience $\sim \arg\max_s\ P(\text{input}\mid s)\ P(s)$ | the brain's own format, whatever the source | established neuroscience; mapping proposed here |
 
 **M1. Reference conditioning (Page–Wootters, quantum reference frames).** A global state that never changes, $\lvert\Psi\rangle=N^{-1/2}\sum_t\lvert t\rangle_C\otimes U^t\lvert\psi_0\rangle_S$, holds the whole history at once. Conditioning on a clock reading gives one moment exactly: toy 18.2 reproduces ordinary time evolution to better than one part in $10^{12}$. A vague reference gives a blur: with a precession period of 32 ticks, the fidelity with the true moment is 0.99 for a reference 1 tick wide, 0.87 for 4 ticks, 0.65 for 8, and 0.50 (the average over all moments, which is no moment at all) for 16 or more. **Reading:** a consciousness outside time sees a located scene only if something gives it a sharp reference. **Prediction:** accuracy depends on how sharply the target is specified (exact place and time, a photograph, a person who was there), not on distance or how long ago it was.
 
-**M2. Hologram aperture (Bohm's implicate order, made concrete).** Toy 18.3 records three point sources (two far, one near) on a line "plate" and reconstructs through a patch. From a patch on the left the three appear at $+1.90°$, $+8.53°$ and $+16.69°$; from a patch on the right at $-16.69°$, $-9.47°$ and $-2.86°$, exactly where geometry says a viewer standing there would see them. The near object shifts against the far ones by 22° between the two patches: parallax. Shrinking the patch blurs **everything** together, by $0.62\,\lambda/w$ (7.2° at $w=5\lambda$, 0.44° at $80\lambda$), and never gives a sharp view of a part. **Reading:** if a timeless store is holographic, a located view comes from reading it through a small window, and the window is the viewpoint. **Prediction:** every view has one definite vantage point, including places where no one stood; two viewers given different vantage points describe different things hidden behind others; detail trades against field of view in a fixed way.
+**M2. Hologram aperture (Bohm's implicate order, made concrete).** Toy 18.3 records three point sources (two far, one near) on a line "plate" and reconstructs through a patch. From a patch on the left the three appear at $+1.90°$, $+8.53°$ and $+16.69°$; from a patch on the right at $-16.69°$, $-9.47°$ and $-2.86°$, exactly where geometry says a viewer standing there would see them. The near object shifts against the far ones by 22° between the two patches: parallax. Shrinking the patch blurs **everything** together, by $0.62\ \lambda/w$ (7.2° at $w=5\lambda$, 0.44° at $80\lambda$), and never gives a sharp view of a part. **Reading:** if a timeless store is holographic, a located view comes from reading it through a small window, and the window is the viewpoint. **Prediction:** every view has one definite vantage point, including places where no one stood; two viewers given different vantage points describe different things hidden behind others; detail trades against field of view in a fixed way.
 
 **M3. Holographic decoding (all-or-none).** In the three-qutrit code (toy 18.4), one share of the record holds exactly nothing about the message, $I(R{:}A)=0$, and any two shares hold all of it, $I(R{:}AB)=3.17$ bits, recovered with fidelity 1.000000 by an explicit unitary on two shares. **Reading:** if the past is stored the way the interior of a black hole is stored on its boundary (section 16), access would be all-or-none. **Prediction:** sessions should be bimodal, either complete and right or empty, with few half-right fragments. The published record shows mostly graded partial correspondences, which fits M3 poorly.
 
@@ -50155,7 +50154,7 @@ A parallel passes as a shared mechanism only if all four hold:
 | Cosmic selection | offspring universes $\propto N_{\rm BH}(\text{constants})$ | 19.5 |
 | Horizons and blankets | $S_{\rm dS}=\dfrac{\pi c^5}{G\hbar H^2}$; Markov blanket: $\mu\perp\eta\mid b$ | text |
 
-**The symbols, in plain words.** $\langle k\rangle$ is the average number of links a node has and $C$ the fraction of a node's neighbours that are themselves linked; $\tau$ and $\alpha$ are the slopes of avalanche size and duration, with $\gamma$ the slope relating one to the other; $\tilde\alpha$ is how the variance of a block of $K$ pooled units grows with $K$; $\Phi_m$ is power per unit mass; $\dot N_{\rm ops}$ is operations a second and $E$ the energy available to them; $\beta_{\rm th}=1/k_BT$ is the inverse temperature, in J$^{-1}$, against $\langle Q\rangle$ the average heat in J, and it carries the subscript because section 16 writes $\beta$ for a thermal time, $\hbar/k_BT_H$, measured in seconds.
+**The symbols, in plain words.** $\langle k\rangle$ is the average number of links a node has and $C$ the fraction of a node's neighbours that are themselves linked; $\tau$ and $\alpha$ are the slopes of avalanche size and duration, with $\gamma$ the slope relating one to the other; $\tilde\alpha$ is how the variance of a block of $K$ pooled units grows with $K$; $\Phi_m$ is power per unit mass; $\dot N_{\rm ops}$ is operations a second and $E$ the energy available to them; $\beta_{\rm th}=1/k_BT$ is the inverse temperature, in J⁻¹, against $\langle Q\rangle$ the average heat in J, and it carries the subscript because section 16 writes $\beta$ for a thermal time, $\hbar/k_BT_H$, measured in seconds.
 
 ### The eight parallels, one by one
 
@@ -50172,9 +50171,9 @@ Toy 19.1 repeats the construction on a Zel'dovich cosmic web, a model tissue sli
 
 **3. Renormalisation and universality.** The same coarse-graining procedure can be run on neurons and on galaxies. Meshulam et al. (2019) found that coarse-grained hippocampal activity scales with a non-trivial exponent, a sign of scale invariance in a real brain; large-scale structure is analysed with an effective field theory that is itself a renormalisation of small-scale physics (Carrasco, Hertzberg & Senatore 2012). Toy 19.3 runs one procedure on three inputs: a neural population with the $1/n$ covariance spectrum reported in visual cortex (Stringer et al. 2019) gives $\tilde\alpha=1.23$, counts in cells of a Zel'dovich web give 1.45, and independent noise gives 1.03. The cosmic value moves from 1.27 to 1.53 as the assumed initial spectrum changes from $k^{-1}$ to $k^{-3}$, so a match can be made by choice. **Verdict: shared mathematics, the right language for the question, and no evidence yet of a shared fixed point. This is the most precise test available: compute exponents from untuned data at both scales and see whether they fall in one universality class.**
 
-**4. Dissipative structures.** Prigogine showed that ordered structures can arise and persist far from equilibrium by dissipating energy, and England (2013) bounded how irreversibly a driven system can build structure by the heat it sheds. Galaxies, stars, weather, cells and brains are all dissipative structures in this sense. Chaisson's free-energy rate density, power per unit mass, rises along the sequence (toy 19.4): 0.8 erg s$^{-1}$ g$^{-1}$ for the Milky Way's stars, 1.9 for the Sun, about 75 for Earth's climate and 900 for plants (Chaisson's values), $1.4\times10^4$ for a resting human body and $1.5\times10^5$ for a human brain, the densest energy flow in the list. In total the Sun sheds $10^{25}$ times more than a brain, so if consciousness tracked energy flow it would have to be the density, not the total. Within one brain, conscious level does follow metabolic rate across most states (awake, dreaming, deep sleep, anaesthesia, vegetative state), but a generalised seizure uses more energy than waking and brings no experience. A single metabolic threshold sorts 86 % of the states in the toy. **Verdict: a real shared mechanism, but a general one. Every complex structure is dissipative; dissipation is necessary for a brain to be conscious and not sufficient.**
+**4. Dissipative structures.** Prigogine showed that ordered structures can arise and persist far from equilibrium by dissipating energy, and England (2013) bounded how irreversibly a driven system can build structure by the heat it sheds. Galaxies, stars, weather, cells and brains are all dissipative structures in this sense. Chaisson's free-energy rate density, power per unit mass, rises along the sequence (toy 19.4): 0.8 erg s⁻¹ g⁻¹ for the Milky Way's stars, 1.9 for the Sun, about 75 for Earth's climate and 900 for plants (Chaisson's values), $1.4\times10^4$ for a resting human body and $1.5\times10^5$ for a human brain, the densest energy flow in the list. In total the Sun sheds $10^{25}$ times more than a brain, so if consciousness tracked energy flow it would have to be the density, not the total. Within one brain, conscious level does follow metabolic rate across most states (awake, dreaming, deep sleep, anaesthesia, vegetative state), but a generalised seizure uses more energy than waking and brings no experience. A single metabolic threshold sorts 86 % of the states in the toy. **Verdict: a real shared mechanism, but a general one. Every complex structure is dissipative; dissipation is necessary for a brain to be conscious and not sufficient.**
 
-**How far the brain sits above the thermodynamic floor.** The same budget answers a question that recurs through this study: whether a brain is anywhere near a physical limit on handling information. Attwell and Laughlin (2001) measured that one extra action potential per cortical neuron per second raises oxygen consumption by 145 mL O$_2$ per 100 g of grey matter per hour. Oxidising glucose yields about 478 kJ per mole of O$_2$, so one spike with its synaptic consequences costs $8.6\times10^{-11}$ to $1.7\times10^{-10}$ J, for $10^8$ down to $5\times10^7$ neurons per gram. Landauer's quantum at body temperature is $k_BT\ln2=2.97\times10^{-21}$ J, or 0.0185 eV. One spike is therefore $3\times10^{10}$ to $6\times10^{10}$ times the cost of erasing one bit, and $2\times10^{10}$ times $k_BT$, so thermal noise cannot flip it (toy 19.4, **Derived here**). The brain's 20 W would pay for $7\times10^{21}$ bit erasures a second at the floor and buys about $10^{11}$ spikes a second instead. The floor is real and it is nowhere near binding. That leaves the uses of the bound in sections 13, 19 and 22 untouched, because those say only that a record costs something, and it rules out the separate claim that a brain is a thermodynamically or quantum-limited computer, which it is not by ten orders of magnitude.
+**How far the brain sits above the thermodynamic floor.** The same budget answers a question that recurs through this study: whether a brain is anywhere near a physical limit on handling information. Attwell and Laughlin (2001) measured that one extra action potential per cortical neuron per second raises oxygen consumption by 145 mL O₂ per 100 g of grey matter per hour. Oxidising glucose yields about 478 kJ per mole of O₂, so one spike with its synaptic consequences costs $8.6\times10^{-11}$ to $1.7\times10^{-10}$ J, for $10^8$ down to $5\times10^7$ neurons per gram. Landauer's quantum at body temperature is $k_BT\ln2=2.97\times10^{-21}$ J, or 0.0185 eV. One spike is therefore $3\times10^{10}$ to $6\times10^{10}$ times the cost of erasing one bit, and $2\times10^{10}$ times $k_BT$, so thermal noise cannot flip it (toy 19.4, **Derived here**). The brain's 20 W would pay for $7\times10^{21}$ bit erasures a second at the floor and buys about $10^{11}$ spikes a second instead. The floor is real and it is nowhere near binding. That leaves the uses of the bound in sections 13, 19 and 22 untouched, because those say only that a record costs something, and it rules out the separate claim that a brain is a thermodynamically or quantum-limited computer, which it is not by ten orders of magnitude.
 
 **5. The free energy principle and horizons.** Friston's free energy principle (section 6) describes any system separated from its surroundings by a Markov blanket: internal states $\mu$ are independent of external states $\eta$ given the blanket $b$, and the system behaves as if it minimised variational free energy. Fields, Friston, Glazebrook & Levin (2022, arXiv:2112.15242) showed that a generic quantum system interacting with its environment through a holographic screen satisfies a version of this principle, which links the blanket to the same kind of boundary that holography and black hole physics use (sections 16 and 18). Cosmology has its own boundary: a universe dominated by dark energy has an event horizon with entropy $S_{\rm dS}=\pi c^5/(G\hbar H^2)$, about $10^{122}$ (Gibbons & Hawking 1977). But a blanket in Friston's sense has **sensory states** through which the outside reaches in, and this horizon works one way only: light and matter can cross it going out, and nothing from beyond it ever gets back. **Verdict: a formal analogy with a real paper behind it. A shared mechanism would predict that the cosmic horizon has sensory states and does inference; it has neither in the usual cosmology.** What does survive the comparison is narrower than a blanket: a horizon and a point of view both have an edge that depends on where the viewer stands and that cannot be noticed from inside (section 49).
 
@@ -51861,7 +51860,7 @@ Consciousness may reside in a higher-dimensional space and propagate to lower di
 | Picture | Extra dimensions | What we would see | What crosses between higher and lower | Experimental status |
 |---|---|---|---|---|
 | Kaluza-Klein (1921 to 1926) | curled up, size $R$ | each field as a tower of masses $m_k=k\hbar/(Rc)$ | nothing new below energy $\hbar c/R$ | survives inside string theory; no tower seen |
-| Large extra dimensions, ADD (1998) | $n$ flat dimensions of size $R$; only gravity enters | gravity stronger than Newton's law below $R$ | gravity only | $n=2$ needs $R$ below about 40 µm (38.6 µm, Lee et al. 2020) and so $M_*\gtrsim3.5$ TeV from torsion balances alone (toy 23.2); supernova SN 1987A and neutron-star heating push it to 8.9 and 36 TeV (Hannestad & Raffelt 2003, as corrected by the authors) |
+| Large extra dimensions, ADD (1998) | $n$ flat dimensions of size $R$; only gravity enters | gravity stronger than Newton's law below $R$ | gravity only | $n=2$ needs $R$ below about 40 µm (38.6 µm, Lee et al. 2020) and so $M_\ast\gtrsim3.5$ TeV from torsion balances alone (toy 23.2); supernova SN 1987A and neutron-star heating push it to 8.9 and 36 TeV (Hannestad & Raffelt 2003, as corrected by the authors) |
 | Warped, Randall-Sundrum (1999) | one extra dimension, strongly curved | gravity localised near our brane; heavy KK gravitons | gravity only | no KK graviton found at the LHC so far |
 | Holography, AdS/CFT (1998) | the bulk is one dimension higher than its boundary | an exact equivalence: boundary physics equals bulk gravity | nothing travels: the bulk is an encoding of the boundary | established for anti-de Sitter space; our universe is not anti-de Sitter |
 
@@ -51873,17 +51872,17 @@ $$r(t)=\sqrt{R^2-v^2t^2}\quad\text{for }|vt|\lt R$$
 
 appearing from nothing and shrinking to nothing (toy 23.1). A shadow along one axis keeps at most $N^2H(q)$ of the $N^3H(p)$ bits of a voxel object, where $q=1-(1-p)^N$ is the chance a column has anything in it.
 
-**Size of large extra dimensions.** With $n$ extra dimensions of size $R$ and a true gravity scale $M_*$,
+**Size of large extra dimensions.** With $n$ extra dimensions of size $R$ and a true gravity scale $M_\ast$,
 
-$$M_{\rm Pl}^2\sim M_*^{\,n+2}R^{\,n}$$
+$$M_{\rm Pl}^2\sim M_\ast^{n+2}R^{n}$$
 
-so $M_*=1$ TeV needs $R\approx10^{12}$ m for $n=1$ (excluded by the solar system), 0.5 mm for $n=2$ (also excluded: torsion balances find Newton's law intact down to 52 µm and rule out gravitational-strength deviations with range above 38.6 µm, Lee et al. 2020, while SN 1987A and neutron-star heating put $M_*$ for $n=2$ above 8.9 and 36 TeV, Hannestad & Raffelt 2003), and 3.6 nm for $n=3$ (toy 23.2). The 1 TeV examples show how the sizes scale, not allowed values. Below $R$ gravity changes as
+so $M_\ast=1$ TeV needs $R\approx10^{12}$ m for $n=1$ (excluded by the solar system), 0.5 mm for $n=2$ (also excluded: torsion balances find Newton's law intact down to 52 µm and rule out gravitational-strength deviations with range above 38.6 µm, Lee et al. 2020, while SN 1987A and neutron-star heating put $M_\ast$ for $n=2$ above 8.9 and 36 TeV, Hannestad & Raffelt 2003), and 3.6 nm for $n=3$ (toy 23.2). The 1 TeV examples show how the sizes scale, not allowed values. Below $R$ gravity changes as
 
 $$V(r)=-\frac{GMm}{r}\left(1+\alpha e^{-r/R}\right),\qquad\alpha=\tfrac{8n}{3}\text{ for a torus (Kehagias and Sfetsos 2000)}$$
 
-**The gravity channel.** Mass $\delta M$ moving over distance $L$ at angular frequency $\omega$ changes the field at distance $r$ by about $G\,\delta M\,L/r^3$ and radiates
+**The gravity channel.** Mass $\delta M$ moving over distance $L$ at angular frequency $\omega$ changes the field at distance $r$ by about $G\ \delta M\ L/r^3$ and radiates
 
-$$P\sim\frac{G}{5c^5}\left(\delta M\,L^2\omega^3\right)^2$$
+$$P\sim\frac{G}{5c^5}\left(\delta M\ L^2\omega^3\right)^2$$
 
 **Holographic reach.** On a time slice of anti-de Sitter space drawn as the Poincaré disk, a bulk point at disk radius $\rho$ is held by a centred boundary arc only if the arc covers at least a fraction
 
@@ -51893,7 +51892,7 @@ of the boundary: half for the centre (toy 23.4).
 
 **Emergent dimension.** For a network, the number of units within $r$ steps grows as $N(r)\sim(r+\tfrac12)^{d}$, and a random walk returns with probability $P(t)\sim t^{-d_s/2}$; both read off a dimension from wiring alone (toy 23.5).
 
-- $R$: size of the extra dimensions; $n$: their number; $M_{\rm Pl}$: reduced Planck mass, $2.4\times10^{18}$ GeV; $M_*$: fundamental gravity scale; $\alpha$: strength of the short-range correction; $d$, $d_s$: growth and spectral dimension.
+- $R$: size of the extra dimensions; $n$: their number; $M_{\rm Pl}$: reduced Planck mass, $2.4\times10^{18}$ GeV; $M_\ast$: fundamental gravity scale; $\alpha$: strength of the short-range correction; $d$, $d_s$: growth and spectral dimension.
 
 ### Downward: how a higher-dimensional consciousness could reach our space, and why most routes fail
 
@@ -51908,7 +51907,7 @@ of the boundary: half for the centre (toy 23.4).
 ### Upward: what could carry consciousness from our space into a higher one
 
 1. **[S]** **Gravity or gravitons leaking off the brane.** **Why it might work:** it is the one physical channel to the bulk. **Why it fails:** a gram of blood moving over 5 cm at 10 Hz changes gravity 1 m away by $3\times10^{-15}$ m/s², about $3\times10^{-4}$ of a gravimeter's noise, and radiates $2\times10^{-54}$ W, under one bit per $10^{15}$ ages of the universe at the Landauer cost (toy 23.3). Extra dimensions do not help: at brain frequencies no KK graviton is light enough to be emitted coherently. **Predicts:** nothing measurable.
-2. **[S]** **Kaluza-Klein modes.** **Why it might work:** heavy modes are the higher-dimensional degrees of freedom. **Why it fails:** exciting them takes energy $\hbar c/R$, which for $R$ below 40 µm is above 5 meV per quantum; warm tissue can emit KK gravitons only if $R$ is above 7.4 µm, and then only thermally (random, not structured), and with gravitational strength (toy 23.2). **Predicts:** if it happened, the energy loss of supernovae and warm matter, which already constrains these models ($M_*>8.9$ TeV for $n=2$ from SN 1987A; Hannestad & Raffelt 2003).
+2. **[S]** **Kaluza-Klein modes.** **Why it might work:** heavy modes are the higher-dimensional degrees of freedom. **Why it fails:** exciting them takes energy $\hbar c/R$, which for $R$ below 40 µm is above 5 meV per quantum; warm tissue can emit KK gravitons only if $R$ is above 7.4 µm, and then only thermally (random, not structured), and with gravitational strength (toy 23.2). **Predicts:** if it happened, the energy loss of supernovae and warm matter, which already constrains these models ($M_\ast>8.9$ TeV for $n=2$ from SN 1987A; Hannestad & Raffelt 2003).
 3. **[S]** **Holographic encoding (lower boundary encoding a higher bulk).** **Why it works:** the higher space is not reached by sending anything; it exists as a pattern of entanglement among the lower system's parts. **The catch:** deep bulk points are held only by large parts of the boundary taken together. The centre needs half the boundary; in a threshold code any piece below the threshold knows exactly nothing (toy 23.4, checked by brute force). **Predicts:** if a mind were a deep bulk structure, no local region of the lower system would hold any of it; mind would be spread across, not located in, brains. That conflicts with the localisation of conscious contents in the cortex (sections 2 and 5).
 4. **[S]** **Emergence (higher structure from lower pieces).** **Why it works:** a network of units on a line becomes two- or three-dimensional just by how the units are wired (toy 23.5: growth dimensions 1.00, 1.98, 2.89 and spectral dimensions 0.99, 2.00, 3.04), and with a few random long links it has no finite dimension at all. Brain networks are wired with a topological dimension above that of the 3-D space they sit in (Bassett et al. 2010) and contain directed cliques of up to eight neurons, simplices of dimension seven, in the reconstructed microcircuit, and up to dimension four in recorded tissue (Reimann et al. 2017). **Predicts:** "higher dimensions of mind" are measurable properties of the connectome and of brain dynamics, and should change with conscious state (as integration does, section 2). Nothing leaves our space.
 
@@ -52809,7 +52808,7 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 
 | Case | What we see | What is hidden | How it was found | Lesson |
 |---|---|---|---|---|
-| **Dark matter** | gravity: rotation curves (Rubin & Ford 1970), lensing | its nature, how it is spread in detail, whether it interacts otherwise | a second channel: in the merging cluster 1E0657-558 the lensing mass peak sits 8$\sigma$ away from the baryonic mass peak (Clowe et al. 2006) | one channel fixes a projection; a second channel fixes more (toy 24.1) |
+| **Dark matter** | gravity: rotation curves (Rubin & Ford 1970), lensing | its nature, how it is spread in detail, whether it interacts otherwise | a second channel: in the merging cluster 1E0657-558 the lensing mass peak sits $8\sigma$ away from the baryonic mass peak (Clowe et al. 2006) | one channel fixes a projection; a second channel fixes more (toy 24.1) |
 | **Spin and entanglement** | single results $\pm1$ | anything classical behind the values | Bell's inequality: correlations above any local bound. The first loophole-free test measured $S=2.42\pm0.20$ against the local limit $S\le2$, in 245 trials on electron spins 1.3 km apart (Bell 1964; Hensen et al. 2015) | some properties show only in the statistics across settings (toy 24.3) |
 | **Gauge freedom** | fields, and phases around loops | the local value of the potential | nothing: it is redundancy, not a property | some "hidden" descriptions are just bookkeeping (toy 24.4; section 49 works a case for colour, where an even ring of 12 hues would keep 4.6 bits private and real hues keep none) |
 | **Aharonov-Bohm phase** | interference fringes | a flux no electron touches | the fringe shift (Aharonov & Bohm 1959; Tonomura et al. 1986) | a property can be real, invisible locally and visible around a loop (toy 24.4) |
@@ -52818,7 +52817,7 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 
 **One channel.** Rotation speed fixes only the enclosed mass:
 
-$$v(r)^2=\frac{G\,M(\lt r)}{r}$$
+$$v(r)^2=\frac{G\ M(\lt r)}{r}$$
 
 so any hidden density with the same $M(\lt r)$ fits equally well (toy 24.1).
 
@@ -52828,7 +52827,7 @@ $$\rho=\frac{\varepsilon^2}{1+\varepsilon^2}$$
 
 and detecting it at 5 % false alarm and 80 % power needs about
 
-$$n\approx\left(\frac{z_{0.975}+z_{0.8}}{\operatorname{artanh}\rho}\right)^2+3\ \propto\ \varepsilon^{-4}$$
+$$n\approx\left(\frac{z_{0.975}+z_{0.8}}{\mathrm{artanh}\ \rho}\right)^2+3\ \propto\ \varepsilon^{-4}$$
 
 paired measurements; at $\varepsilon=0$ no $n$ is enough (toy 24.2).
 
@@ -53626,9 +53625,9 @@ That is the strongest version of the idea, and it is strong. What follows is wha
 
 ### Core formula
 
-The dilution case gives the cleanest statement, because it is the one with a measured bound. For a field of true scale $M_*$ spread into $n$ hidden dimensions of size $R$, the strength seen on our slice is
+The dilution case gives the cleanest statement, because it is the one with a measured bound. For a field of true scale $M_\ast$ spread into $n$ hidden dimensions of size $R$, the strength seen on our slice is
 
-$$M_{\mathrm{Pl}}^{2} = M_{*}^{\,2+n} R^{n}, \qquad R = \frac{\hbar c}{M_{*}}\left(\frac{M_{\mathrm{Pl}}}{M_{*}}\right)^{2/n}$$
+$$M_{\mathrm{Pl}}^{2} = M_{\ast}^{2+n} R^{n}, \qquad R = \frac{\hbar c}{M_{\ast}}\left(\frac{M_{\mathrm{Pl}}}{M_{\ast}}\right)^{2/n}$$
 
 with $M_{\mathrm{Pl}}$ the reduced Planck mass, so apparent weakness is a volume effect and says nothing about the coupling. The formula is useful here for what it demands rather than what it allows: fix the apparent strength alone and $n$ is free, so any weakness can be fitted. Fix a true scale and a volume and the picture predicts a deviation at a stated distance, which is how the $n=2$ case was killed. Toy 36.1 works the sizes out: at a true scale of 1 TeV, two hidden dimensions need $R = 0.48$ mm, 12 times the 38.6 µm the torsion balance reaches, so that version is excluded. From three dimensions up the required size drops below anything a torsion balance can test. That does not make it safe. Gravity that strong would carry energy away in particle collisions, and the Large Hadron Collider has looked: true scales below 11.2 TeV for two hidden dimensions and 5.9 TeV for six are excluded (ATLAS Collaboration 2021). So every version at 1 TeV is gone, and the picture survives only by moving its true scale up ahead of each new machine.
 
@@ -53702,7 +53701,7 @@ So the relation between two phenomenology dimensions, across a dose range, decid
 
 Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power.
 
-**It has to be the right correlation.** The sign of the raw correlation between two dimensions doesn't decide it. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\operatorname{Var}(I) - \operatorname{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 36.4).
+**It has to be the right correlation.** The sign of the raw correlation between two dimensions doesn't decide it. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\mathrm{Var}(I) - \mathrm{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 36.4).
 
 The repair is an analysis change rather than a bigger study: measure overall intensity as its own item, partial it out, and correlate what is left. One control costs one degree of freedom, so 34 subjects becomes 35, 75 becomes 76 and 294 becomes 295. What it costs instead is the claim made next. This is no longer a test anyone can run on two columns of a dataset already collected, because a third column has to be in it, and a study that recorded vividness and clarity without recording overall intensity cannot answer the question however many people it has. So the cheapest test in this section stays cheap and stops being free.
 
@@ -54990,7 +54989,7 @@ The coupling ladder is the section's quantitative spine. For a bias $\delta$ in
 the open probability of a channel whose gating is a two-state switch, the work
 required is
 
-$$W = k_B T \ln\!\left(\frac{p + \delta}{1 - p - \delta} \cdot \frac{1 - p}{p}\right)$$
+$$W = k_B T \ln\left(\frac{p + \delta}{1 - p - \delta} \cdot \frac{1 - p}{p}\right)$$
 
 which for $p = 1/2$ and small $\delta$ is $W \approx 4 k_B T \delta$. Over $N$
 channels gating at rate $f$ the power is $P = N f W$. With $N = 10^{14}$,
@@ -57786,7 +57785,7 @@ Three results matter most. A horizon is a one-way street, and that makes it the 
 
 **The last question that gets an answer.** A half waiting outside at $r_{out}$ can answer a message that the falling half sends at $r_q$ only if
 
-$$\int_0^{r_q}\frac{r\,dr}{1+\sqrt r}\ \ge\ 2\,[r_*(r_{out})-r_*(r_q)],\qquad r_*(r)=r+\ln|r-1|$$
+$$\int_0^{r_q}\frac{r\ dr}{1+\sqrt r}\ \ge\ 2\ [r_\ast(r_{out})-r_\ast(r_q)],\qquad r_\ast(r)=r+\ln|r-1|$$
 
 **The last start.** A faculty that needs a time $T$ to finish must begin at least $T$ before nerves fail, 61 ms from the end:
 
@@ -57794,7 +57793,7 @@ $$t_{last}=T+61\ \text{ms}$$
 
 **Keeping step.** Two places at compactness $\phi=GM/rc^2$ and far away lose step by $s=1-\sqrt{1-2\phi}$.
 
-- $r_q$: where the question leaves; $r_{out}$: where the other half waits, both in horizon radii; $r_*$: the distance light effectively travels; $T$: how long one run of a faculty takes; $\phi$: compactness, which is one half at a horizon that does not spin; $s$: the share by which the two clocks part.
+- $r_q$: where the question leaves; $r_{out}$: where the other half waits, both in horizon radii; $r_\ast$: the distance light effectively travels; $T$: how long one run of a faculty takes; $\phi$: compactness, which is one half at a horizon that does not spin; $s$: the share by which the two clocks part.
 
 ### Working backwards from how people perceive themselves
 
@@ -57852,7 +57851,7 @@ Everything below holds for all the models. For each model only what it adds is l
 
 **4. The small hole through a head. [P]** Crosses sections 16, 8 and 28, turned the other way round.
 - **[P]** *Idea.* The only meeting of a mind and a black hole that somebody could describe afterwards is a tiny ancient hole passing through them.
-- **[E]** *Formula.* Damaged thread of radius $\frac{2GM}{v\,c_s\,\epsilon}$, with $v\approx200$ km/s, $c_s$ the speed of sound in tissue and $\epsilon=0.13$ the strain that impairs nerves; radiation dose $\frac{P\,\mu}{4vb}$ at distance $b$, with $P$ the Hawking power. Below about $5\times10^{15}$ g the glow does serious harm; above $1.4\times10^{17}$ g the shock is like a small bullet (Scherrer 2025). Between them it cuts a thread 0.04 to 1 mm wide (toy 47.4).
+- **[E]** *Formula.* Damaged thread of radius $\frac{2GM}{v\ c_s\ \epsilon}$, with $v\approx200$ km/s, $c_s$ the speed of sound in tissue and $\epsilon=0.13$ the strain that impairs nerves; radiation dose $\frac{P\ \mu}{4vb}$ at distance $b$, with $P$ the Hawking power. Below about $5\times10^{15}$ g the glow does serious harm; above $1.4\times10^{17}$ g the shock is like a small bullet (Scherrer 2025). Between them it cuts a thread 0.04 to 1 mm wide (toy 47.4).
 - **[P]** *Stages.* Approach: nothing. Passage: 0.75 µs, far too short to notice. After: possibly a flash, a lost thread of cells, a mild dose. The hole flies on having swallowed fewer atoms than one cell contains.
 - *Against it.* It will not happen. If all dark matter were such holes, the chance is of order $10^{-23}$ per head per year. The dose is an order-of-magnitude figure.
 - **[C]** *Falsifier.* If such holes do not exist the case is empty, and searches for them are running. If a fuller calculation of the glow put the dose above the shock at every mass, the survivable window would close.
@@ -58846,7 +58845,7 @@ The author's own question belongs here too: what would an emergent mind do to a 
 
 **The slow letter.** A hole of mass $M$ gives off heat at a rate that falls as $1/M^2$ at a temperature that falls as $1/M$, so its information leaves at
 
-$$\dot I\ \approx\ 41\ \text{bits/s}\times\frac{10\,M_\odot}{M}$$
+$$\dot I\ \approx\ 41\ \text{bits/s}\times\frac{10\ M_\odot}{M}$$
 
 **Memory over one whole moment.** With entropy $S$, a simple mark fades in about $2r_s/c$ and the hole acts as a whole after $\ln S$ times that, so
 
@@ -58873,7 +58872,7 @@ $$\frac{t_{memory}}{t_{moment}}\approx\frac1{\ln S}\approx0.005$$
 
 **8. The meeting inside. [S]** Crosses sections 16, 12, 21 and 22.
 - **[S]** *Idea.* If two entangled holes share an interior, two people light-years apart can each fall into their own and meet, and nobody outside can ever learn of it.
-- **[E]** *Formula.* In the exact two-sided solution both must let go within 0.0835 horizon radii of the surface at matching moments, or they never hear each other (toy 48.3). From close in they share up to $1.57\,r_s/c$: 65 s for Sgr A*, 27 hours for M87*.
+- **[E]** *Formula.* In the exact two-sided solution both must let go within 0.0835 horizon radii of the surface at matching moments, or they never hear each other (toy 48.3). From close in they share up to $1.57\ r_s/c$: 65 s for Sgr A*, 27 hours for M87*.
 - **[P]** *Stages.* Outside: strangers. Crossing: nothing. Inside: contact. End: together. Outside: two unrelated disappearances.
 - *Why it matters here.* It is the only case found in this study where contact without a sender's signal crossing the gap would break none of F1 to F6. The cost is that it can never be reported.
 - *Against it.* Ordinary holes are not such pairs, and making one would need all of a hole's radiation gathered and reworked.
@@ -60734,7 +60733,7 @@ The best lead for the rest of the study comes from how the oldest light was foun
 
 The forgetting number of a record and the share of it left:
 
-$$N=\int\Gamma(t)\,dt,\qquad m=e^{-N},$$
+$$N=\int\Gamma(t)\ dt,\qquad m=e^{-N},$$
 
 - $\Gamma$: the rate at which the carrier is randomised; $N$: how many times over it has been wiped; $m$: the share of the record left; $e$: 2.718, so each full wiping leaves about a third of what was there.
 
@@ -60766,7 +60765,7 @@ Dropped: near scale-invariance (no favoured size, predicts nothing further), aco
 ### Shared mathematics
 
 - **[P]** **Star birth and cortical avalanches.** Self-propagating star formation is directed percolation (Seiden & Schulman 1990). In a flat disc the exponents are 1.27 and 1.45, against 1.5 and 2 for far-linked networks (toy 50.4: 1.28 and 1.47, 1.50 and 1.93). A test for cosmic criticality that asks only for 3/2 and 2 would therefore reject a galaxy running the same rule, and section 19's falsifier now names both pairs. Observed triggering cannot be identified well enough to test either.
-- **[P]** **Black hole birth and section 35.** Type II critical collapse has a sharp threshold with mass growing from zero as $(p-p_*)^{0.374}$. A threshold theory therefore need not predict a step. With that truth, a step-or-ramp test at 128 observations says "step" 81 % of the time; adding the third shape recovers it 70 % of the time at 128 and 98 % at 450 (toy 50.4, noise at half the full height).
+- **[P]** **Black hole birth and section 35.** Type II critical collapse has a sharp threshold with mass growing from zero as $(p-p_\ast)^{0.374}$. A threshold theory therefore need not predict a step. With that truth, a step-or-ramp test at 128 observations says "step" 81 % of the time; adding the third shape recovers it 70 % of the time at 128 and 98 % at 450 (toy 50.4, noise at half the full height).
 
 ### Before there was structure
 
@@ -61857,7 +61856,7 @@ $$f=\tfrac12+\frac{\arcsin\sqrt q}{\pi}$$
 
 To put it on a channel: shifting a chance $p\to p(1+d)$ in a channel that moves $z$ charges equals a voltage
 
-$$\Delta V=\frac{k_BT}{ze}\,\frac{d}{1-p}$$
+$$\Delta V=\frac{k_BT}{ze}\ \frac{d}{1-p}$$
 
 With $z=12$ (Hirschberg et al. 1995), $p=1/2$ and 310 K, one per cent is 45 µV. The step from voltage to spikes uses 1.5 extra spikes a second for each mV, from the 0.061 spikes per pC measured in living rat cortex (London et al. 2010) and an assumed 25 pA per mV.
 
@@ -61868,7 +61867,7 @@ With $z=12$ (Hirschberg et al. 1995), $p=1/2$ and 310 K, one per cent is 45 µV.
 | Electron's magnetism against theory (Fan et al. 2023) | 1 part in $10^{12}$ | $10^{-12}$ | anything touching all electrons unevenly |
 | Radioactive decay through the year (Pommé et al. 2016) | 0.0006 to 0.008 % | the same | a drifting push on chance in matter |
 | People willing random machines, three laboratories (Jahn et al. 2000) | 750,000 trials of 200 bits each way | 0.015 % of the odds (95 %) | minds shifting chance in general |
-| Gravity-strength new force, whole brain on one channel | | $2\times10^{-10}\,k_BT$ | any mass-coupled force longer than 38.6 µm (section 22) |
+| Gravity-strength new force, whole brain on one channel | | $2\times10^{-10}\ k_BT$ | any mass-coupled force longer than 38.6 µm (section 22) |
 | Heat out against fuel burned, 10 people, 24 h (Seale & Rumpler 1997) | 99.8 ± 2.0 % | about 1.2 W | nothing here: section 37's push costs microwatts. It does confirm that section's "1 W" |
 | One channel, up to a million openings (McManus & Magleby 1988) | 0.1 % by counting | 0.1 % between stretches of record | a push present in dead patches of membrane. Channels also change mode unprompted, in 4 % of intervals |
 | Spike timing in slices (Mainen & Sejnowski 1995; Jolivet et al. 2006) | repeats within 1 ms; up to 75 % of spikes predicted within 2 ms | cell noise 0.19 to 0.54 mV: 4 to 12 % | a push present in unconscious tissue |
@@ -62694,18 +62693,18 @@ The first was tested on recordings of 20 people awake and under propofol, with t
 
 **What "neither" allows.** Let matter have the Lagrangian $L_0(x,\dot x)$ and add a term $L_1(x,\dot x)$ for the extra thing. The energy it adds is $\dot x\cdot\partial L_1/\partial\dot x-L_1$. Requiring zero means $L_1$ is homogeneous of degree one in $\dot x$ (Euler), and if it is smooth at rest it is linear:
 
-$$L_1=A_a(x)\,\dot x_a,\qquad f_a=F_{ab}(x)\,\dot x_b,\qquad F_{ab}=\partial_aA_b-\partial_bA_a=-F_{ba},\qquad f\cdot\dot x=0.$$
+$$L_1=A_a(x)\ \dot x_a,\qquad f_a=F_{ab}(x)\ \dot x_b,\qquad F_{ab}=\partial_aA_b-\partial_bA_a=-F_{ba},\qquad f\cdot\dot x=0.$$
 
 - $x$: everything's position, or every place's voltage; $A$: the extra thing; $F$: the steer.
 - Adding any gradient to $A$ changes nothing, so only $\oint A\cdot dx$ round closed trips is physical.
-- Momentum balances if the added term depends only on relative positions and relative speeds. Toy 52.1 uses $A\cdot\dot x=gQ(r)\sum_{i\lt j}\tfrac12\,r_{ij}\times\dot r_{ij}$, with $Q$ a detector of the whole pattern.
+- Momentum balances if the added term depends only on relative positions and relative speeds. Toy 52.1 uses $A\cdot\dot x=gQ(r)\sum_{i\lt j}\tfrac12\ r_{ij}\times\dot r_{ij}$, with $Q$ a detector of the whole pattern.
 - If $A$ itself changes in time there is a further force $-\partial A/\partial t$, which does work. **Such a thing cannot change its mind for free.** A steer that is not derived from an action escapes this and the loop result, at the price of being unlike any known basic law.
 
 **What going round leaves.** Place $i$ writes in a private code; $T_{ij}$ turns $i$'s code into $j$'s. Round a loop, $H=T_{n1}\cdots T_{23}T_{12}$. Changing every private code by $P_i$ sends $H\to P_1HP_1^{-1}$, so the angle $\theta(H)$ cannot be relabelled away, while every single $T_{ij}$ can.
 
 **The round-trip rule.** Over loops $\ell$ whose links outlast a trip,
 
-$$M=\sum_\ell |J_\ell|\,\theta(H_\ell),$$
+$$M=\sum_\ell |J_\ell|\ \theta(H_\ell),$$
 
 - $J_\ell$: net news going round loop $\ell$, forward less backward. At equilibrium every $J_\ell$ is exactly zero (detailed balance).
 
@@ -63526,7 +63525,7 @@ Written before scoring, with five guesses about the result. The rules and the re
 - **[S]** **The scattered mind.** A galaxy holds every kind of star at once, and light takes 100,000 years to cross ours. If its moment needed a dozen crossings, one moment would last 1.2 million years, and in 10 billion years it would have had about 8,300 of them. Section 58 counts one crossing and back as a moment and gets 65,000; the choice of a dozen is what differs, and neither number is measured.
 - **[S]** **The library with no reader.** If a record were enough for experience, the sky would be full of it. If it takes a reader, the sky is a library waiting for one.
 - **[S]** **One thing, many expressions.** If consciousness belongs to something already fundamental, stars may show its parts in pieces: noticing in all of them, memory in the dead ones, burning in the bright ones. A person would be where the pieces meet.
-- **[S]** **Stars that steer.** To change its speed by 10 km/s over a billion years the Sun would need a push of $M\,\Delta v/t = 6.3\times10^{17}$ N, which is half of all its light sent one way ($L/c = 1.3\times10^{18}$ N). That would be seen, and it is not.
+- **[S]** **Stars that steer.** To change its speed by 10 km/s over a billion years the Sun would need a push of $M\ \Delta v/t = 6.3\times10^{17}$ N, which is half of all its light sent one way ($L/c = 1.3\times10^{18}$ N). That would be seen, and it is not.
 
 ### Predictions and falsifiers
 
@@ -64943,7 +64942,7 @@ The new terms are not claims. They are the smallest change that turns each theor
 
 ### Core formula: the known one, with one thing added
 
-$$\text{new}(x;\,s)\ \longrightarrow\ \text{known}(x)\quad\text{as}\quad s\to0$$
+$$\text{new}(x;\ s)\ \longrightarrow\ \text{known}(x)\quad\text{as}\quad s\to0$$
 
 - $x$: whatever the theory is about; $s$: the strength of the one added thing. Where a new rule has no zero of its own, as in 2 and 6, the known rule comes back at a limit instead ($\beta\to\infty$, $M\to1$).
 - **[P]** Each of the twelve below has this form, and each gives its size as a number.
@@ -64959,7 +64958,7 @@ $$\tau\frac{dx}{dt}=-x+S(wx+I-\theta)$$
 
 **New [P]: the answer is late.** A share $b$ of the feedback has to travel, and comes back after a delay $\Delta$:
 
-$$\tau\dot x=-x+S\big(w(1-b)\,x(t)+w\,b\,x(t-\Delta)+I-\theta\big)$$
+$$\tau\dot x=-x+S\big(w(1-b)\ x(t)+w\ b\ x(t-\Delta)+I-\theta\big)$$
 
 **Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). Any flash too short to meet its own echo dies: with six tenths travelling and answers 100 ms late, a flash must last 224 ms (toy 56.2).
 
@@ -64998,7 +64997,7 @@ $$\tau=\frac{\hbar}{E_G}$$
 
 **New [P]: being joined speeds it.**
 
-$$\Gamma=\frac{E_G}{\hbar}\,(1+\kappa\,\Phi)$$
+$$\Gamma=\frac{E_G}{\hbar}\ (1+\kappa\ \Phi)$$
 
 - $\Phi$: how integrated the system is, in bits. $\kappa$: a new constant of nature, per bit.
 
@@ -65019,7 +65018,7 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 
 **New [P]: links that answer back the other way.** Let the pull be $q$ and a one-way part be $a$, so that one chases as the other flees. The pair then turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$.
 
-**Number.** Nothing at $a=q$, and $1.73\,q$ at twice.
+**Number.** Nothing at $a=q$, and $1.73\ q$ at twice.
 
 **If it is true.** Waking is the moment steering beats pulling. The full story, and the test in mice that it failed, is theory 2 in [section 57](#57-new-theories-from-crossing-the-old-ones). The mathematics is known in active matter; tying its threshold to awareness was not found elsewhere.
 
@@ -65027,14 +65026,14 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 
 **Known [E as maths].** A brain keeps its guesses close to the world by lowering
 
-$$F=\underbrace{D_{KL}[q\,\|\,p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
+$$F=\underbrace{D_{KL}[q\ \Vert\ p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
 
 - In nats. Lowering $F$ by settling: $F(t)=F_0e^{-t/\tau}$.
 - *Sharper:* changing a belief costs at least $kT$ per nat, $4.3\times10^{-21}$ J at body heat.
 
 **New [P]: felt time has a price.** Each second of experience costs $c$ nats, so a moment should last only as long as it pays:
 
-$$F_\text{total}(t)=F_0e^{-t/\tau}+c\,t\quad\Rightarrow\quad T^*=\tau\ln\frac{F_0}{c\,\tau}$$
+$$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac{F_0}{c\ \tau}$$
 
 **Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price.
 
@@ -65048,7 +65047,7 @@ $$F_\text{total}(t)=F_0e^{-t/\tau}+c\,t\quad\Rightarrow\quad T^*=\tau\ln\frac{F_
 
 **New [P]: a ladder.** Each further look inward keeps the same share:
 
-$$d'_k=d'\,M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
+$$d'_k=d'\ M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
 
 **Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9.
 
@@ -65082,7 +65081,7 @@ $$\tau_\text{dec}\approx\frac{\sqrt{m(kT)^3}}{Ng^2q^4n}\approx5\times10^{-20}\te
 
 **New [P]: a gap that protects.** If the state sits behind an energy barrier $\Delta$, as in the matter used for some quantum computers, then
 
-$$\tau=\tau_\text{dec}\,e^{\Delta/kT}$$
+$$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 **Number.** For 25 ms at body heat, $\Delta=1.09$ eV. That is about a quarter of a typical chemical bond, and 41 times the energy of heat.
 
@@ -65098,7 +65097,7 @@ $$\tau=\tau_\text{dec}\,e^{\Delta/kT}$$
 
 **New [P]: a common well.** A share $\varepsilon$ of every step is drawn from one source that all agents share:
 
-$$E'=(1-\varepsilon)E+\varepsilon\,\mathbf 1\pi^{\mathsf T}$$
+$$E'=(1-\varepsilon)E+\varepsilon\ \mathbf 1\pi^{\mathsf T}$$
 
 **Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$.
 
@@ -65126,7 +65125,7 @@ $$N(T)=\sum_ke^{-\lambda_kT}$$
 
 **New [P]: a turning part.** Let feeling also depend on which need is being met while which other one waits:
 
-$$V\,dt=-dF+\tfrac r2\,(v_1\,dv_2-v_2\,dv_1)$$
+$$V\ dt=-dF+\tfrac r2\ (v_1\ dv_2-v_2\ dv_1)$$
 
 - $v_1,v_2$: two needs, scaled to have no units. $r$: strength of the new part, in the units of $F$.
 
@@ -65796,7 +65795,7 @@ This section has the equation and theories 1 to 6, the ones closest to a test. [
 
 Let $x_i$ be how active region $i$ is.
 
-$$\frac{dx_i}{dt}=\underbrace{\sum_j W_{ij}(x_j-x_i)}_{\text{pull}}+\underbrace{a\sum_j J_{ij}x_j}_{\text{steer}}+\underbrace{I_i(t)}_{\text{world}}+\underbrace{\sqrt{2T}\,\eta_i}_{\text{noise}}$$
+$$\frac{dx_i}{dt}=\underbrace{\sum_j W_{ij}(x_j-x_i)}_{\text{pull}}+\underbrace{a\sum_j J_{ij}x_j}_{\text{steer}}+\underbrace{I_i(t)}_{\text{world}}+\underbrace{\sqrt{2T}\ \eta_i}_{\text{noise}}$$
 
 - $W_{ij}=W_{ji}$ is how strongly two regions are joined (per second). $J_{ij}=-J_{ji}$ is one-way steering, with each row adding to zero, and $a$ its strength. $I$ is news from the senses, $T$ the noise, $\eta$ random kicks.
 - With $a=0$ this is the textbook equation for things settling to agreement **[E]**. Heat spreading through a plate obeys it. The steering term is known in active matter **[E]**. Reading the pieces as parts of experience is ours.
@@ -65831,7 +65830,7 @@ Run on the real wiring map of the human brain (82 regions, toy 57.2):
 
 **Formula.** For the matrix $L$ with $L_{ii}=\sum_j W_{ij}$ and $L_{ij}=-W_{ij}$,
 
-$$L\,\mathbf 1=0,\qquad N(T)=\sum_k e^{-\lambda_k T}$$
+$$L\ \mathbf 1=0,\qquad N(T)=\sum_k e^{-\lambda_k T}$$
 
 $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the patterns, and $N(T)$ counts how many separate wholes there are to something that looks for a time $T$. For long looks $N$ is the number of joined-up pieces. For very short looks it is the number of places.
 
@@ -65860,7 +65859,7 @@ $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the p
 
 $$\Omega=\sqrt{a^2-q^2}\ \ (a>q),\qquad \Omega=0\ \ (a\le q)$$
 
-**A number.** At a steer twice the pull, $\Omega=1.73\,q$. At 0.9 it is exactly zero.
+**A number.** At a steer twice the pull, $\Omega=1.73\ q$. At 0.9 it is exactly zero.
 
 **If it is true.**
 
@@ -65901,9 +65900,9 @@ $D_\theta$ is how strongly noise kicks it. With a landmark that holds it with st
 
 **The idea.** How could a mind move matter without breaking the law of energy? Every proposal in the study pays a price here. But moving along a free setting costs **no work at all [E]**. It is the one place in physics where something can be changed and no energy is owed. If a mind ever acts on a brain, this is the only door it could use, and it is a door the brain keeps wide open.
 
-**Formula.** Work to move a setting by $\delta\theta$ is $W=(\partial E/\partial\theta)\,\delta\theta=0$. Only writing down the result costs:
+**Formula.** Work to move a setting by $\delta\theta$ is $W=(\partial E/\partial\theta)\ \delta\theta=0$. Only writing down the result costs:
 
-$$W_\text{total}\ge n\,kT\ln2$$
+$$W_\text{total}\ge n\ kT\ln2$$
 
 for $n$ bits recorded at temperature $T$.
 
@@ -66694,7 +66693,7 @@ The best of them is the walk round the colours (theory 7). It is about the shape
 
 Several of these are one idea in different clothes: go round a loop and see what is left over.
 
-$$\text{leftover}=\oint\omega=\iint K\,dA$$
+$$\text{leftover}=\oint\omega=\iint K\ dA$$
 
 - $\omega$: the rule for carrying something along the path; $K$: how curved, or how unbalanced, the ground is inside it. For colours (7) the leftover is an angle, for rhythms (8) a whole number of turns, for a day (14) a mood.
 - **[E]** The mathematics is standard. **[P]** Reading each as a part of experience is not.
@@ -66705,7 +66704,7 @@ $$\text{leftover}=\oint\omega=\iint K\,dA$$
 
 **Formula.** With $g$ the metric of colour difference and $K$ its curvature,
 
-$$\Delta\alpha=\oint\omega=\iint K\,dA$$
+$$\Delta\alpha=\oint\omega=\iint K\ dA$$
 
 $\Delta\alpha$ is the angle the arrow has turned, $\omega$ the rule for carrying it, and the right side the total curvature inside the loop.
 
@@ -66763,7 +66762,7 @@ $\phi$ is the phase of the rhythm along a closed loop of places. Changing $n$ ne
 
 **Formula.**
 
-$$R=\tfrac12\,v\,\tau_\text{own}$$
+$$R=\tfrac12\ v\ \tau_\text{own}$$
 
 $v$ is the speed of the link and $\tau_\text{own}\approx0.3$ s.
 
@@ -66785,7 +66784,7 @@ $v$ is the speed of the link and $\tau_\text{own}\approx0.3$ s.
 
 **Formula.** The most turns a loop can keep in step, for a drive of $\mathcal A$ in units of kT per lap (Barato and Seifert 2017, a conjecture then and proved since by Ohga, Ito and Kolchinsky 2023), gives
 
-$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal A\,kT\ge 4\pi^2n\,kT,\qquad 39.5\,kT\ \text{at}\ n=1$$
+$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal A\ kT\ge 4\pi^2n\ kT,\qquad 39.5\ kT\ \text{at}\ n=1$$
 
 **A number.** Toy 58.5: a loop that keeps its beat for a single turn costs at least $1.7\times10^{-19}$ J a lap at body heat, about two molecules of the cell's fuel. One that keeps it for ten turns costs ten times as much on every lap. At rest the number is exactly zero.
 
@@ -66825,7 +66824,7 @@ $$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal 
 
 **Formula.** The farthest a signal sent at time $t$ can ever get:
 
-$$R(t)=a(t)\int_t^\infty\frac{c\,dt'}{a(t')},\qquad N_\text{rooms}=\Big(\frac{R_\text{patch}(t)}{R(t)}\Big)^3$$
+$$R(t)=a(t)\int_t^\infty\frac{c\ dt'}{a(t')},\qquad N_\text{rooms}=\Big(\frac{R_\text{patch}(t)}{R(t)}\Big)^3$$
 
 $a(t)$ is the size of the universe and $R_\text{patch}$ the radius of what we can see today, carried back and forward in time.
 
@@ -66867,7 +66866,7 @@ $$P=\sum_{k>n/2}\binom nk p^k(1-p)^{n-k}$$
 
 **Formula.**
 
-$$V=-\frac{dF}{dt}+\mathbf f\cdot\frac{d\mathbf v}{dt},\qquad \oint V\,dt=\iint(\nabla\times\mathbf f)\,dA$$
+$$V=-\frac{dF}{dt}+\mathbf f\cdot\frac{d\mathbf v}{dt},\qquad \oint V\ dt=\iint(\nabla\times\mathbf f)\ dA$$
 
 $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mathbf f$ the added turning part, in the units of $F$. With the $\mathbf f$ of section 56, $\tfrac r2(-v_2,v_1)$, the leftover is $r$ times the area the day encloses on the map of needs.
 
@@ -66886,7 +66885,7 @@ $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mat
 
 **The idea.** Knowing that you know loses a little each time. Self-awareness is a ladder where each rung is a picture of the one below, and the picture fades.
 
-**Formula.** $d'_k=d'\,M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward and $k$ the rung.
+**Formula.** $d'_k=d'\ M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward and $k$ the rung.
 
 **A number.** Toy 56.5: keeping 80 % a rung, a clear perception reaches guessing in 6.2 rungs. At 50 % it is 2 rungs and at 90 % 13.
 
@@ -67839,7 +67838,7 @@ Sections 33 and 50 ask what the background says about a consciousness-first univ
 
 **Nearness made of two things.** Physics can already build distance from how strongly parts are linked. The author's idea suggests adding likeness from the inside:
 
-$$D=(1-w)\,d+w\,u$$
+$$D=(1-w)\ d+w\ u$$
 
 Here $d$ is ordinary distance, $u$ is how unlike two things are on the inside, and $w$ is the weight of the inside. With $w=0$ this is ordinary physics. In the toy, a far twin becomes "nearer" than a neighbouring stranger at $w=0.48$. If $w$ were above zero at all, people alike inside would match better than strangers, however far apart they were. This is **Proposed here**, and nothing yet says that $w$ is not exactly zero.
 
@@ -69423,9 +69422,9 @@ With everyone in, the long spans land on the line. With the teenagers left out, 
 
 **Borrowed [E].** Push a thick mix of cornstarch and water gently and it flows; hit it and it is solid. Pressure turns slippery contacts into rubbing ones, and rubbing grains jam when less crowded (Wyart and Cates 2014):
 
-$$\phi_J(\sigma)=\phi_\mu f+\phi_0(1-f),\qquad f=e^{-\sigma^*/\sigma}$$
+$$\phi_J(\sigma)=\phi_\mu f+\phi_0(1-f),\qquad f=e^{-\sigma^\ast/\sigma}$$
 
-$\phi$ is crowding, $\sigma$ the push, $\sigma^*$ the push at which rubbing starts.
+$\phi$ is crowding, $\sigma$ the push, $\sigma^\ast$ the push at which rubbing starts.
 
 **The leap [P].** How much a task makes you hold in mind is the crowding. How much is at stake is the push.
 
@@ -69465,7 +69464,7 @@ Units: time. Toy 63.4: a large injury is felt at 5 % at first and in full later.
 
 ### 5. The echo [P] (missed)
 
-**Borrowed [E].** Start many rhythms of slightly different speed together and they drift apart until nothing shows. A second kick turns the drift round and the whole comes back by itself, after the same wait again (spin echoes 1950; any crowd of rhythms, Ott and others 2008). **Leap [P].** Memory in dementia is out of step and not gone, and the sudden clear hour some people have shortly before death (Nahm and others 2012) is the echo. **Formula:** size of the return $R(2T)=R_0\,e^{-2T/T_\text{true}}$, with $R_0$ the return if nothing were truly lost and $T_\text{true}$ the time real loss takes. It can be large long after everything looks lost.
+**Borrowed [E].** Start many rhythms of slightly different speed together and they drift apart until nothing shows. A second kick turns the drift round and the whole comes back by itself, after the same wait again (spin echoes 1950; any crowd of rhythms, Ott and others 2008). **Leap [P].** Memory in dementia is out of step and not gone, and the sudden clear hour some people have shortly before death (Nahm and others 2012) is the echo. **Formula:** size of the return $R(2T)=R_0\ e^{-2T/T_\text{true}}$, with $R_0$ the return if nothing were truly lost and $T_\text{true}$ the time real loss takes. It can be large long after everything looks lost.
 
 **The test.** If a brain does this, two tones a wait $T$ apart should bring a faint third beat, at $T$ after the second, that nobody played. In two people listening to tones it did not: $p=0.22$ and $0.08$, where both had to be under 0.05. An echo a tenth the size of a normal response would have been caught.
 
@@ -70113,7 +70112,7 @@ $g$ is the number of holes. A ball has none, so the sum is 2, and it can never b
 
 **Its own formula.** With $A$ the area of the sheet and $D$ how fast it calms (m² per second),
 
-$$N(t)\approx2+\frac{A}{D\,t}$$
+$$N(t)\approx2+\frac{A}{D\ t}$$
 
 Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confusion began with 698 to 786 still points and every one ended with **exactly 2**. The signed sum was 2 at every moment of every run. The last two stopped 93 to 156 degrees apart, held by the toy's grid. On a truly smooth ball they push each other to opposite ends, and that is where "ahead and behind" comes from.
 
@@ -70137,7 +70136,7 @@ Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confu
 
 **Borrowed [E].** Ghost imaging takes a picture without a camera. Random patterns of light are thrown at a scene. A detector with a single pixel notes one number for each: how much came back. Add up the patterns, each weighted by its number, and the scene appears (Shapiro 2008):
 
-$$G(x)=\langle I(x)\,B\rangle-\langle I(x)\rangle\langle B\rangle$$
+$$G(x)=\langle I(x)\ B\rangle-\langle I(x)\rangle\langle B\rangle$$
 
 $I(x)$ is the pattern, $B$ the single number.
 
@@ -70173,7 +70172,7 @@ All plain numbers. Toy 64.2 checks it: 3,000 images give a match of 0.77 (theory
 
 **Its own formula.** With $v$ how fast contents travel, $\tau$ the time for one exchange and $a$ the reach of a nudge, the largest sheet that can be one mind is
 
-$$L_\text{one}\sim a\,e^{\,v\tau/a}$$
+$$L_\text{one}\sim a\ e^{v\tau/a}$$
 
 Units: metres, with a plain number in the exponent. This is a guess at the form, not a derivation.
 
@@ -70191,7 +70190,7 @@ Units: metres, with a plain number in the exponent. This is a guess at the form,
 
 **Borrowed [E].** In a perfect crystal a wave is everywhere at once. Make the crystal untidy and the wave stops spreading and stays in one place, with nothing pushing it (Anderson 1958). On a flat sheet its reach is
 
-$$\xi=\ell\,e^{\pi k\ell/2}$$
+$$\xi=\ell\ e^{\pi k\ell/2}$$
 
 $\ell$ is how far it goes between stumbles, and $k\ell$ how tidy the sheet is.
 
@@ -70199,7 +70198,7 @@ $\ell$ is how far it goes between stumbles, and $k\ell$ how tidy the sheet is.
 
 **Its own formula.** Boundlessness starts when the reach passes the size $L$ of the brain, at a tidiness of
 
-$$(k\ell)^*=\frac2\pi\ln\frac L\ell$$
+$$(k\ell)^\ast=\frac2\pi\ln\frac L\ell$$
 
 A plain number. For a sheet 20 cm across and stumbles every centimetre it is 1.9. Because the reach is exponential, going from 2 to 4 multiplies it by 23. So it would come suddenly.
 
@@ -70223,7 +70222,7 @@ A plain number. For a sheet 20 cm across and stumbles every centimetre it is 1.9
 
 **Borrowed [E].** Some materials carry current only on their surface, and the laws of that surface **do not add up by themselves**. Push on the edge and charge appears from nowhere:
 
-$$\frac{dQ_\text{edge}}{dt}=\frac{e^2}{h}\,V$$
+$$\frac{dQ_\text{edge}}{dt}=\frac{e^2}{h}\ V$$
 
 It is not nowhere. It flows in from the bulk below, and what one edge gains another loses (Callan and Harvey 1985). At 1 mV that is 39 billionths of an ampere. No such edge can exist without an inside. The flaw in its books is the proof that something lies beneath.
 
@@ -70917,7 +70916,7 @@ Half of the checks run on famous signs also cry wolf. A straight line on a plot 
 
 For a region of $r$ parts inside a whole, the information it shares with the rest goes as
 
-$$I(r)\propto r^{\,a},\qquad a\approx\tfrac12\ \text{(an edge)},\qquad a\approx1\ \text{(a bulk)}$$
+$$I(r)\propto r^{a},\qquad a\approx\tfrac12\ \text{(an edge)},\qquad a\approx1\ \text{(a bulk)}$$
 
 On a sheet, a region of area $r$ has an edge that goes as $r^{1/2}$. Awake, the scalp gives $a=0.31$. With each channel's rhythm kept and the links between channels destroyed it gives $0.74$. But a low exponent does not need an edge: a few signals that reach every electrode give one too (toy 65.4).
 
@@ -72017,7 +72016,7 @@ We wrote down what each view predicts before looking, kept only the places where
 
 Let $f$ be the share of experience that is there whatever the state or the person, and $g(x)$ the share that depends on $x$, which is the depth of sleep in one test and a leaning towards such experiences in another:
 
-$$R(x)=f+(1-f)\,g(x),\qquad g\to0 \text{ at the far end}.$$
+$$R(x)=f+(1-f)\ g(x),\qquad g\to0 \text{ at the far end}.$$
 
 F in its felt form says $f>0$. O and E say $f=0$. For sensed presences the far end is people low on six leanings, and their rate over the average was 0.23. In made-up data, $f=0$ gives 0.26 to 0.50 and $f=0.4$ gives 0.51 to 0.72.
 
@@ -72614,7 +72613,7 @@ If you could speak to it, it couldn't answer, because an answer is a change. It 
 
 **The even whole.** Let $\Omega$ be the source and $g$ any way of swapping, turning or moving things. Even means that nothing it is made of tells the difference:
 
-$$g\,\Omega=\Omega\quad\text{for every }g,\qquad\text{so the whole leans by}\quad\langle z\rangle_\Omega=0,$$
+$$g\ \Omega=\Omega\quad\text{for every }g,\qquad\text{so the whole leans by}\quad\langle z\rangle_\Omega=0,$$
 
 while two parts $a$ and $b$ of it can still agree or disagree:
 
@@ -72626,7 +72625,7 @@ $$P(\text{same})=\tfrac12\bigl(1+\langle z_az_b\rangle_\Omega\bigr).$$
 
 **The picture that never closes.** A thing with $n$ states has $2^n$ yes-or-no facts about itself and room for $n$ of them, a share of
 
-$$s(n)=\frac{n}{2^{n}},\qquad n\to2^{n}:\quad0,\,1,\,2,\,4,\,16,\,65{,}536,\ldots$$
+$$s(n)=\frac{n}{2^{n}},\qquad n\to2^{n}:\quad0,\ 1,\ 2,\ 4,\ 16,\ 65{,}536,\ldots$$
 
 After four steps from nothing it can hold 0.024 % of itself.
 
@@ -73427,7 +73426,7 @@ There are two versions, and they lead to different worlds. In the first, the sli
 
 **[E]** Mathematics has something to say. Take random pieces of a thing with $n$ sides. The share of the sliver in each piece is $f$ on average, and it varies by
 
-$$\text{relative spread}=\sqrt{\frac{2(n-k)}{k(n+2)}}\approx\sqrt{\frac{2}{k}},\qquad\text{and for a body of }m\text{ such pieces}\quad\sqrt{\frac{2}{k\,m}}.$$
+$$\text{relative spread}=\sqrt{\frac{2(n-k)}{k(n+2)}}\approx\sqrt{\frac{2}{k}},\qquad\text{and for a body of }m\text{ such pieces}\quad\sqrt{\frac{2}{k\ m}}.$$
 
 - **It is $k$ that decides, and not how small the share is.** With a sliver of 1 % each time, a one-sided sliver is all but missing from 18 % of tiny pieces. A thousand-sided one is missing from none, and varies by 4 % (toy 71.2).
 - **In anything you can see, luck gives a thread.** A brain or a rock of 1.4 kg has about $5\times10^{25}$ molecules, so even a one-sided sliver would be steady to about 2 parts in $10^{13}$.
@@ -73466,7 +73465,7 @@ This counts against the loosest form of the view, in which mind is a separate th
 
 If the hidden thing makes up a share $s$ of each leftover, then
 
-$$r=s,\qquad N\approx\frac{(1.645+0.842)^2}{\operatorname{arctanh}^2 s}+3 .$$
+$$r=s,\qquad N\approx\frac{(1.645+0.842)^2}{\mathrm{arctanh}^2\ s}+3 .$$
 
 A share of 10 % would show in about 617 trials, and 1 % in about 61,900 (toy 71.3). The hard part isn't the sums. Anything ordinary that touches both sides, such as a warm room or a tired day, makes the leftovers match as well, and each has to be ruled out first.
 
@@ -73551,7 +73550,7 @@ Seven yes-or-no questions were put to all eight sizes, counting the thread and t
 
 ### Core formula
 
-$$f=\frac kn,\qquad \sigma_f/f\approx\sqrt{\frac{2}{k\,m}},\qquad r=s .$$
+$$f=\frac kn,\qquad \sigma_f/f\approx\sqrt{\frac{2}{k\ m}},\qquad r=s .$$
 
 - $n$: the sides of the source. $k$: the sides of the sliver. $m$: the pieces in the body. $f$: the share. $s$: the hidden share of a leftover. $r$: how well two leftovers match. All are plain numbers.
 
@@ -74247,7 +74246,7 @@ Both agree that a tired, drugged or distracted mind has less. They differ over w
 
 ### Core formula
 
-$$\frac{dp}{dt}=-\frac{\partial V}{\partial x},\qquad\frac{dE}{dt}=\frac{\partial V}{\partial t},\qquad p(e)=\frac{g}{360}+(1-g)\,M(e)$$
+$$\frac{dp}{dt}=-\frac{\partial V}{\partial x},\qquad\frac{dE}{dt}=\frac{\partial V}{\partial t},\qquad p(e)=\frac{g}{360}+(1-g)\ M(e)$$
 
 - The first two are Noether's result for one ball on uneven ground. $V$ is the height of the ground in energy, $x$ the place and $t$ the moment. The ball's motion $p$ changes only if $V$ differs from place to place, and its energy $E$ only if $V$ differs from moment to moment. No unevenness, no loss. The third is the test, where $p(e)$ is the chance of each answer. $e$ is how far off the answer is in degrees, $g$ the share of blind guesses, and $M$ a bell curve whose width is the blur. A dimmer light widens $M$. The same light raises $g$ and leaves $M$ alone.
 
@@ -74904,7 +74903,7 @@ How would the fundamental relate to a multiverse? Sections 21, 23 and 33 already
 
 **Room for worlds.** Think of a world as one direction in a source of $n$ sides. Only $n$ directions are quite separate. If one direction may lean along another by up to $\varepsilon$ (0 is not at all, 1 is the same direction), then
 
-$$N\sim e^{\,c\,n\,\varepsilon^2},\qquad\text{and two random worlds overlap by about}\quad\frac1n .$$
+$$N\sim e^{c\ n\ \varepsilon^2},\qquad\text{and two random worlds overlap by about}\quad\frac1n .$$
 
 - The overlap on the right is the share that two worlds have in common, which is the lean multiplied by itself.
 - $c$ is a plain number that depends on how the worlds are chosen. With $\varepsilon=0.4$, a source of 60 sides holds at least 3,701 nearly separate worlds, and the number grows tenfold for about every 23 more sides (toy 73.1).
@@ -76351,7 +76350,7 @@ The amount of news is the same for every fair coin. What differs is how much of 
 
 Half-turns of a coin caught at the height it left, spinning $f$ times a second and thrown up at speed $v$:
 
-$$N=2f\,\frac{2v}{g}$$
+$$N=2f\ \frac{2v}{g}$$
 
 It shows the side it started on when $N$ is nearer an even number. At the measured 38 turns a second and 2.4 m/s, $N\approx 38$, so 2.6 % more push gives one more half-turn (toy 77.1).
 
@@ -77200,7 +77199,7 @@ So the question splits in two. What does the flip do to consciousness? And does 
 
 The report $r_t$ made by awareness after a flip $x_t$ (heads or tails, times how much it matters), with a deep state $d_t$ underneath and a return path of strength $g$:
 
-$$r_t=x_t+g\,d_{t-1}+\text{noise}$$
+$$r_t=x_t+g\ d_{t-1}+\text{noise}$$
 
 With $g=0$ the reports do not depend on $d$ at all, whichever answer is true. For a leak of size $\varepsilon$ a flip, the flips needed to see it grow as $1/(g\varepsilon)$.
 
@@ -78083,19 +78082,19 @@ $$I(b;R\mid x)=0\ \text{bits}.$$
 
 Here $I(b;R\mid x)$ is the information, in bits, that $R$ gives about $b$ once the brain is known. A thousand reports carry a thousand times zero.
 
-**Quiet form.** Section 67's name for a base that is there and is never felt on its own. The bold term is a glow that adds to every experience, $E=g(x)\,(1+\beta)$, with $E$ the strength felt and $\beta$ the share the base adds. If $\beta$ is the same for everyone, then two people compare as $E_1/E_2=g(x_1)/g(x_2)$, and $\beta$ is gone. **Worked:** with $\beta=0.10$, strengths 2 and 1 become 2.2 and 1.1, still 2 to 1. **This version makes no prediction, and this study says so plainly.**
+**Quiet form.** Section 67's name for a base that is there and is never felt on its own. The bold term is a glow that adds to every experience, $E=g(x)\ (1+\beta)$, with $E$ the strength felt and $\beta$ the share the base adds. If $\beta$ is the same for everyone, then two people compare as $E_1/E_2=g(x_1)/g(x_2)$, and $\beta$ is gone. **Worked:** with $\beta=0.10$, strengths 2 and 1 become 2.2 and 1.1, still 2 to 1. **This version makes no prediction, and this study says so plainly.**
 
 **Felt form.** Section 67's other name. Something is always felt, as a floor under everything, and it is drowned by content, as stars are by day:
 
-$$N(d)=f\,e^{-C(d)/C_0},\qquad M(d)=N(d)\,(1-d).$$
+$$N(d)=f\ e^{-C(d)/C_0},\qquad M(d)=N(d)\ (1-d).$$
 
 $d$ is depth, from 0 awake to 1 deepest; $C(d)=1-d$ is how much content there is; $f$ is the height of the floor; $C_0$ is how much content it takes to drown it; $N$ is the share who say, asked in the moment, "aware, but of nothing"; $M$ is the share who remember it. **The bold term is the crowding,** $e^{-C/C_0}$. **Worked**, with $f=0.20$ and $C_0=0.20$, both chosen: 0.13 % when awake and 20 % in the deepest state, which is 148 times more. Asked afterwards, it peaks at depth 0.80 with 1.5 %, and nobody tells it from the deepest state.
 
-**Thread that pushes.** Let $P$ be the shift in the odds of a tiny event, $n$ the number of joined parts, and $n_*$ the number in a brain. The bold term is a law of growth:
+**Thread that pushes.** Let $P$ be the shift in the odds of a tiny event, $n$ the number of joined parts, and $n_\ast$ the number in a brain. The bold term is a law of growth:
 
-$$P(n)=P_*\left(\frac{n}{n_*}\right)^{\alpha}.$$
+$$P(n)=P_\ast\left(\frac{n}{n_\ast}\right)^{\alpha}.$$
 
-$P_*=10^{-3}$ is enough to sway one close call in 100 ([section 51](#51-how-subtle-would-it-have-to-be-and-is-it-subtle-at-all)), and $\alpha$ says how fast the push grows. **Worked:** if a brain counts as its 16 billion cortical cells and $\alpha=1$, a junction with about a billion joined pairs would shift by $6\times10^{-5}$. The best comparison of two junctions allows $2\times10^{-16}$.
+$P_\ast=10^{-3}$ is enough to sway one close call in 100 ([section 51](#51-how-subtle-would-it-have-to-be-and-is-it-subtle-at-all)), and $\alpha$ says how fast the push grows. **Worked:** if a brain counts as its 16 billion cortical cells and $\alpha=1$, a junction with about a billion joined pairs would shift by $6\times10^{-5}$. The best comparison of two junctions allows $2\times10^{-16}$.
 
 **Spots.** How far one spot shares in another falls with how alike they are, multiplied part by part:
 
@@ -78105,13 +78104,13 @@ $s$ is the share, $L$ the likeness of one part and $m$ the number of parts. **Wo
 
 **Rail.** A base that shapes without pushing holds one mixture of felt qualities fixed in everybody:
 
-$$\sum_i a_i\,q_i=\text{constant}.$$
+$$\sum_i a_i\ q_i=\text{constant}.$$
 
 $q_i$ is the strength of felt quality $i$ (warmth, brightness, pain and so on, each on its own scale) and $a_i$ its weight, the same for all people. **Worked:** if people differ by 20 % on every quality and measuring adds 5 % error, the fixed mixture varies $0.05^2/(0.20^2+0.05^2)=6$ % as much as any other. Forty people are enough to find it.
 
 **Tide.** Everyone is lifted at once by one changing push $T(t)$, which averages zero and has unit size:
 
-$$p(t)=p_0+\delta\,T(t),\qquad \rho=\frac{\delta^2}{p_0(1-p_0)}.$$
+$$p(t)=p_0+\delta\ T(t),\qquad \rho=\frac{\delta^2}{p_0(1-p_0)}.$$
 
 $p_0$ is the usual chance of a choice, $\delta$ the push, and $\rho$ how alike two strangers' choices become at the same moment. **Worked:** a push of 1 in 100 on an even choice gives $\rho=0.0001/0.25=0.0004$, tiny for a pair and plain in a crowd of millions.
 
@@ -78645,25 +78644,25 @@ The passage open both ways fits the accounts badly. Of 57 people who tell the re
 
 **Finished book.** Let $\varepsilon$ be the edge over luck when a person reads a target at time $t$, measured from now:
 
-$$\varepsilon(t)=\varepsilon_0\ \text{ for past, present and future alike},\qquad \varepsilon=\varepsilon_0\,\theta(w).$$
+$$\varepsilon(t)=\varepsilon_0\ \text{ for past, present and future alike},\qquad \varepsilon=\varepsilon_0\ \theta(w).$$
 
 $w$ is the number of people who will ever look at the target, and $\theta(w)$ is 1 if $w\ge1$ and 0 if nobody ever does. **The bold term is $\theta$: a page needs some reader.** So a coin that nobody will ever see is read at luck, while one that only strangers will see is read above it. **Worked:** to show an edge of 5 points takes 618 tries for each kind of coin, and to show that two edges are the same to within half takes 6,851 each. At an edge of 1 point it takes 171,277.
 
 **Kept mark.** Let $D$ be how hard a puzzle is, in guesses, $N$ the number who have solved it, and $a$ the time since they did:
 
-$$D(N)=D_0-\kappa\,\ln\!\left(1+N\,e^{-a/\tau}\right).$$
+$$D(N)=D_0-\kappa\ \ln\left(1+N\ e^{-a/\tau}\right).$$
 
 $D_0$ is the difficulty for the first person, $\kappa$ the size of the mark and $\tau$ how long marks last. **The bold term is the fading,** $e^{-a/\tau}$. **Worked:** with $\kappa=0.03$ and a million fresh solvers, the puzzle is $0.03\times13.8=0.41$ guesses easier, and 104 new people a puzzle would show it. The idea that habits spread this way is Rupert Sheldrake's, who called it morphic resonance, and so is the credit.
 
 **Closing passage.** The opening shrinks unless the traveller props it. [Section 75](#75-tunnels-made-of-links) has a space that does this by itself:
 
-$$r(t)=q+(1-q)\,e^{-t/\tau}.$$
+$$r(t)=q+(1-q)\ e^{-t/\tau}.$$
 
-$r$ is the width, 1 at the start, and $q$ is the share one traveller holds open, **the bold term**. **Worked:** if a body needs a width of 0.2, someone who holds nothing open has $1.6\,\tau$ to get back, and someone who holds open more than 0.2 can always return. Of 40,000 made-up travellers who stay away $1.4\,\tau$ on average, 68 % get back with $q=0$ and 86 % with $q=0.15$. The rest never tell.
+$r$ is the width, 1 at the start, and $q$ is the share one traveller holds open, **the bold term**. **Worked:** if a body needs a width of 0.2, someone who holds nothing open has $1.6\ \tau$ to get back, and someone who holds open more than 0.2 can always return. Of 40,000 made-up travellers who stay away $1.4\ \tau$ on average, 68 % get back with $q=0$ and 86 % with $q=0.15$. The rest never tell.
 
 **Window.** The barrier is a surface you see through, as a fish sees the sky ([section 76](#76-tunnels-in-a-changed-state)):
 
-$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\,e^{-t/\tau}.$$
+$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\ e^{-t/\tau}.$$
 
 $\theta$ is the radius of the round light, and $n$ is how unlike the two sides are. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 11°, 24°, 40° and 56° at equal steps of $\tau$. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
 
@@ -79250,7 +79249,7 @@ where $M_0$ is the share who had it at the first telling and $r$ is how fast oth
 
 **Lines that meet (the bold one).** Let $A$ be how aware a person was, $S$ how much sense of self there was, and $C$ how much there was to be aware of. Take out what self and content account for, and call the rest $\Delta$:
 
-$$\Delta=A-(\lambda_S S+\lambda_C C),\qquad \Delta_j(x)=\Delta_0+s_j\,x\quad\text{for every road }j.$$
+$$\Delta=A-(\lambda_S S+\lambda_C C),\qquad \Delta_j(x)=\Delta_0+s_j\ x\quad\text{for every road }j.$$
 
 $\lambda_S$ and $\lambda_C$ are the ordinary exchange rates, found from people going to sleep and waking. $s_j$ is what time, memory and retelling add on road $j$. The roads are dying, a drug, deep sleep and sitting still. This is the third number of the rock chemists joined to the line of the rock daters.
 
@@ -80682,7 +80681,7 @@ The finished book, tried on billions of lottery tickets
 
 **1. Walk round the colours.** The known part is the ruler $g$ of colour differences, and how an arrow is carried over ground that isn't flat **[E]**. The angle it has turned by on coming home adds up the curving $K$ inside the ring:
 
-$$\underbrace{\Omega=\iint K\,dA}_{\text{known}}\qquad\Omega_{\text{judged}}=\underbrace{w}_{\text{new}}\,\Omega .$$
+$$\underbrace{\Omega=\iint K\ dA}_{\text{known}}\qquad\Omega_{\text{judged}}=\underbrace{w}_{\text{new}}\ \Omega .$$
 
 The new term $w$ is 1 when people judge freely and 0 when they judge by opposite words. **Worked:** on four rings of rising colourfulness, the industry's formula for colour difference turns the arrow 26 degrees against the walk, 49 with it, 10 against it and 76 against it. One stretch of the formula, for pale reds and greens, makes it swing like that. Without that stretch it turns 37, 56, 80 and 90, all against the walk.
 
@@ -80694,7 +80693,7 @@ $x$ is the strength of one link against the wandering. If all of one mind's link
 
 **3. A world that leans toward being noticed.** The known part is the quantum rule for chances **[E]**. The new term is the pull $\chi$ of being noticed:
 
-$$p_i=\frac{\overbrace{|c_i|^2}^{\text{known}}\;\overbrace{e^{\chi a_i}}^{\text{new}}}{\sum_j|c_j|^2e^{\chi a_j}},\qquad a_i=1\text{ if somebody will notice outcome }i,\text{ or else }0 .$$
+$$p_i=\frac{\overbrace{|c_i|^2}^{\text{known}}\ \overbrace{e^{\chi a_i}}^{\text{new}}}{\sum_j|c_j|^2e^{\chi a_j}},\qquad a_i=1\text{ if somebody will notice outcome }i,\text{ or else }0 .$$
 
 **4. The finished book.** The known part is luck. The new term is a small lean $e$ toward what somebody will see, and a lottery magnifies it, because $k$ balls have to match **[P]**:
 
@@ -81397,16 +81396,16 @@ If anything comes back up from the fundamental, how wide can the door still be?
 
 ### Core formula
 
-$$\underbrace{\Omega=\iint K\,dA}_{\text{known}}\qquad\underbrace{\Omega=360^\circ-\frac{dC}{d\rho}}_{\text{the same thing, by counting}}$$
+$$\underbrace{\Omega=\iint K\ dA}_{\text{known}}\qquad\underbrace{\Omega=360^\circ-\frac{dC}{d\rho}}_{\text{the same thing, by counting}}$$
 
 $\Omega$ is the turn and $K$ the curving of the ground inside the ring **[E]**. $C$ is the length of the ring in steps a person can just tell, and $\rho$ how many such steps it lies from grey. On level ground the ring gains 6.28 steps, 360 degrees' worth, for each step outward. So nobody has to carry an arrow. It is enough to compare steps.
 
 **Where the turn comes from [P].** The eye sends colour on along two dials, $x$ and $y$, roughly red against green and blue against yellow. Let each dial's smallest step grow with its own reading and, by a share $m$, with the other's:
 
-$$g=\frac{dx^2}{1+x^2+m\,y^2}+\frac{dy^2}{1+m\,x^2+y^2}$$
+$$g=\frac{dx^2}{1+x^2+m\ y^2}+\frac{dy^2}{1+m\ x^2+y^2}$$
 
 - With $m=0$ each dial minds its own business and the turn is exactly zero on every ring, however uneven the steps are.
-- With $m=1$ it is $360\,r^2/(1+r^2)$ degrees, which is 180 at $r=1$ and 288 at $r=2$.
+- With $m=1$ it is $360\ r^2/(1+r^2)$ degrees, which is 180 at $r=1$ and 288 at $r=2$.
 - So the turn is a reading of $m$: **how far one kind of colour disturbs the other.**
 
 ### What was done
@@ -84388,7 +84387,7 @@ Five worlds with one odd rule each.
 
 ### Core formula
 
-**Why two ants can undo everything.** An ant's rule $T$ can be run exactly backwards. If two ants meet so that swapping them is the same as turning time round, $S\,T\,S^{-1}=T^{-1}$, then after a meeting at step $m$
+**Why two ants can undo everything.** An ant's rule $T$ can be run exactly backwards. If two ants meet so that swapping them is the same as turning time round, $S\ T\ S^{-1}=T^{-1}$, then after a meeting at step $m$
 
 $$\text{ground at step }(m+t)=\text{ground at step }(m-t)$$
 
@@ -85421,7 +85420,7 @@ Each pair of sections is marked **+** where they share a mechanism or a claim, *
 - **13. Telepathy.** **13 and 18** + remote viewing as located views; M4 turns viewing the past into telepathy; **13 and 20** + the ganzfeld data against documented biases; **13 and 21** ± contact between streams would be telepathy; the coherent reading forbids it; **13 and 22** + the data and the information measure behind the conditional analysis, and one fall-off result read twice, as a field in 13 and as a rate in 22; **13 and 24** + any cross-person property is tested by reading 3's Bell-type design; **13 and 36** × the sampling analogue cuts against this one: the same structure that makes a part look like a sample forbids reaching the whole through it; **13 and 41** + the same effect size and information measure, with the readings separated into arms; **13 and 51** × a push on matter or chance in general, as the wider claims need, would already have been seen; **13 and 55** ± a medium's sense of another mind at work can be made by suggestion; **13 and 57** + about ten bits a second is what the price of agreement tries to explain; **13 and 59** ± the record of psychic claims, which is where the author's view is weakest; **13 and 60** + the general case, with the programme's history and a raw record added; **13 and 61** + the claims it makes testable; **13 and 62** + the effect size, and the record these designs repair; **13 and 66** ± mediums as people picking something up; even a true hit wouldn't say from whom; **13 and 81** + a group can succeed together with nothing sent, so tests of groups need care.
 - **14. NDE tunnel.** **14 and 15** ± the same log map far from the centre; whether a throat exists; **14 and 16** + the same throat from the same two sources, and both rule out crossing it; **14 and 17** + the reported traits are scored against every structure; **14 and 18** + out-of-body reports and the AWARE hidden targets are located views; **14 and 28** + bodily state shapes experience in a failing, hypoxic brain; **14 and 29** + form constants seen through the log-polar map; **14 and 20** + the readiness potential's accumulator is a threshold model like the tunnel's; **14 and 40** + one spreading front on several logarithmic maps extends the cortical account to sound and life review; **14 and 43** + one of the meditators' nine lights is a tunnel, seen by a person who was not dying; **14 and 49** + people losing side vision see no black tunnel, so failing sight alone does not draw one; **14 and 59** ± near-death reports read as a barrier; the cortical map explains the tunnel without one; **14 and 64** + the last two points of a closing sense of direction, against a brain map; **14 and 65** + a border people report is the kind of sign that could be a switch; **14 and 66** + the near-death reports are weighed there with the rest; **14 and 68** + the tunnel is told by some and admitted by few more; **14 and 69** + the order of features, out and home; **14 and 75** × space that comes apart, against a map in the brain; **14 and 76** × opposite spacing of the rings on the wall; **14 and 83** + a surge after silence would feel realer than real; **14 and 88** + the brain's own picture, as one of four the sheet can name; **14 and 89** ± a tunnel the brain can draw proves no origin and rules none out.
 - **15. Tunnel framework.** **15 and 17** ± section 17 adds P8 and test T5; P6's redshift hill against the reported pull; **15 and 29** ± lab tunnels are tests T2 and T4; tunnels without loss of coupling count against the throat; **15 and 20** + the readiness potential's accumulator is a threshold model like the framework's; **15 and 40** ± keeps the surface, throat and coupling; a flow makes the viewpoint speed up where P4 has it constant; **15 and 47** × the throat needs 3.6 s to open where the last part of a fall leaves 0.29 s; **15 and 65** + the throat's opening is a sign of the same family; **15 and 75** + the throat, made of links.
-- **16. Black hole.** **16 and 17** ± the hovering view gives a dark field and a bright disc, but the disc shrinks, and holding a body where that view appears needs $3.3\times10^{11}\,M_\odot$; **16 and 18** + reading the past from thermal traces (M4) is the Hawking-radiation recovery problem; **16 and 19** + horizon entropy as the largest bound on information; **16 and 21** + inside a horizon only no-signal options survive, the one-source reading among them; **16 and 22** + the light-speed analysis of real-time contact is carried to the horizon; **16 and 23** + boundary encoding of what lies inside; **16 and 24** + a correlation-only link is the one contact consistent with no-cloning at a horizon; **16 and 28** + G-LOC: blood leaving the brain changes experience in a fixed order; **16 and 40** + the sky disc and the point of no return are borrowed for two of the models; **16 and 45** + the clocks, the area law and the ring-down fill the black hole's column; **16 and 47** + supplies the fall that section 47 cuts minds with; **16 and 48** + supplies the clocks and the returned record that the disputed answers rest on; **16 and 50** + what an outsider can be told about a hole is one of the records traced backwards; **16 and 62** + the light-speed question, taken to a horizon; **16 and 66** + what a hole does to a mind and what death does.
+- **16. Black hole.** **16 and 17** ± the hovering view gives a dark field and a bright disc, but the disc shrinks, and holding a body where that view appears needs $3.3\times10^{11}\ M_\odot$; **16 and 18** + reading the past from thermal traces (M4) is the Hawking-radiation recovery problem; **16 and 19** + horizon entropy as the largest bound on information; **16 and 21** + inside a horizon only no-signal options survive, the one-source reading among them; **16 and 22** + the light-speed analysis of real-time contact is carried to the horizon; **16 and 23** + boundary encoding of what lies inside; **16 and 24** + a correlation-only link is the one contact consistent with no-cloning at a horizon; **16 and 28** + G-LOC: blood leaving the brain changes experience in a fixed order; **16 and 40** + the sky disc and the point of no return are borrowed for two of the models; **16 and 45** + the clocks, the area law and the ring-down fill the black hole's column; **16 and 47** + supplies the fall that section 47 cuts minds with; **16 and 48** + supplies the clocks and the returned record that the disputed answers rest on; **16 and 50** + what an outsider can be told about a hole is one of the records traced backwards; **16 and 62** + the light-speed question, taken to a horizon; **16 and 66** + what a hole does to a mind and what death does.
 - **17. Tunnel comparison.** **17 and 28** + G-LOC reproduces tunnel traits without threat to life; **17 and 29** + the form constants come from cortical pattern formation through the log-polar map in both; **17 and 18** + this section's best structures render a view from a point, which is section 18's located-view problem; **17 and 40** ± the same traits and scoring rule; the looming test rules out the inward direction and not the structure; **17 and 43** + a tunnel with lights in a person who was not dying is a case the comparison has to allow; **17 and 48** ± scores the inner horizon full marks for time; section 48 finds the whole future is seen for some aims only, and for days; **17 and 49** + the same result bears on reading tunnel vision as the tunnel people describe; **17 and 59** + a point of no return is what a boundary gives; **17 and 64** + another candidate for the scored list; **17 and 65** + a point of no return as a sign; **17 and 66** + the border, weighed as evidence; **17 and 69** + the traits, in the order they are told; **17 and 75** + the same traits and the same scoring rule; **17 and 76** + the same traits and the same scoring rule; **17 and 80** + a point of no return with no wall.
 - **18. Located views.** **18 and 20** + M5 allows a match with the future and no usable signal; **18 and 21** + the reduction to a located view is needed once per universe; **18 and 22** + timeless-store options (M1, M2, M4) and retrocausality (M5); **18 and 23** + holographic encoding sharpens M2 and M3; **18 and 19** + horizons, holographic screens and post-selection appear in both, and the anthropic principle is the same logic as the post-selection warning here; **18 and 28** + both use the brain rhythms recorded during resuscitation (Parnia et al. 2023); **18 and 40** + reference frames decide which way the traveller seems to go; **18 and 41** + mechanism M3 becomes the two-key model, in which neither person holds the message; **18 and 48** + the fixed ending and the reading of records are the inside of a hole read as a located view; **18 and 55** + who is speaking through a medium is part of what a trance changes; **18 and 57** + here, now and me as settings that nothing holds; **18 and 60** + the government's remote viewing record, read there for located views and here for what happened; **18 and 62** + a session that matches its feedback, tested on the Sun; **18 and 66** + hidden pictures and sealed keys are both tests of a view from elsewhere; **18 and 70** + a still whole whose parts see time pass; **18 and 72** + a source outside time, and what comes out of it.
 - **19. Biology and cosmos.** **19 and 21** ± observer selection is the per-receiver reception rule; section 21 adds a receiver this section finds no trace of; **19 and 23** + network dimension from wiring (toy 23.5) next to scale-free brain dynamics; **19 and 26** + if feedback makes a state conscious, blocking it should move the avalanche statistics; **19 and 45** + the same question put to one star and to the whole cosmos, with a similar answer by counting traffic; **19 and 46** + the measured cost of a spike is what lets the difference between brain and star be timed; **19 and 50** + the traffic count and the exponents, corrected there for a flat disc; **19 and 51** + the shared wobble of many cells, which one reads for criticality and the other for room to hide a push; **19 and 53** + the likeness between the web of galaxies and brain tissue, which compares positions and not signals.
@@ -85775,7 +85774,7 @@ that are accepted and then ignored (open check 33), and the unused one here was 
 | 17 | photon-sphere and throat sub-rings demagnified by $e^{-\pi}\approx0.043$ each |
 | 19 | scale invariance and renormalisation across scales |
 
-**Verdict: shared in the brain, coincidental across physics.** Sections 11 and 14 are one fact: the cortical magnification factor $M\propto1/r$ is Weber's law laid out in space, and both are what a system with constant relative resolution looks like. Section 17's factor $e^{-\pi}$ comes from the instability of light orbits, a different reason that happens to give a geometric series too. Section 15's onset time ($\propto\ln(1/\kappa_c)$) comes only from the exponential oxygen curve chosen for the model. **Hypothesis:** perception codes ratios because inputs span many scales. **Prediction:** tunnel rings, flicker patterns and magnitude judgements share one constant set by cortical magnification. **Test:** measure the ring spacing in flicker-induced tunnels and compare it with each subject's measured magnification factor.
+**Verdict: shared in the brain, coincidental across physics.** Sections 11 and 14 are one fact: the cortical magnification factor $M\propto1/r$ is Weber's law laid out in space, and both are what a system with constant relative resolution looks like. Section 17's factor $e^{-\pi}$ comes from the instability of light orbits, a different reason that happens to give a geometric series too. Section 15's onset time ($\propto\ln\tfrac{1}{\kappa_c}$) comes only from the exponential oxygen curve chosen for the model. **Hypothesis:** perception codes ratios because inputs span many scales. **Prediction:** tunnel rings, flicker patterns and magnitude judgements share one constant set by cortical magnification. **Test:** measure the ring spacing in flicker-induced tunnels and compare it with each subject's measured magnification factor.
 
 **3. The 25 ms to 0.3 s timescale.**
 
@@ -85812,7 +85811,7 @@ A theory of consciousness that names a physical quantity inherits that quantity'
 | Tubulin polymerization | magnesium nuclear spin and applied field | isotope-dependent, and the dependence grew under a static 3 mT field | Zadeh-Haghighi et al. 2026 | Peer-reviewed | Sections 1, 12 and 31: the one measured route by which this study's quantum substrate answers to a field, and the basis of the static-field test |
 | Avalanche size and duration | size and duration | $P(S)\propto S^{-3/2}$, $P(T)\propto T^{-2}$, the exponents of a critical branching process | Beggs & Plenz 2003 | Replicated | Section 19: that cortical dynamics sit near a critical point, and that the same exponents in cosmology have a different cause |
 | Avalanche exponents | cortical state and recording setup | shift with state, fall on a line when setups are pooled, and point away from mean-field directed percolation | Fontenele et al. 2019 | Peer-reviewed | Section 19: that no single pair of exponents is cortex's own |
-| Oxygen consumption | one extra spike per cortical neuron per second | 145 mL O$_2$ per 100 g of grey matter per hour, in rodent | Attwell & Laughlin 2001 | Peer-reviewed | Section 19: the energy of one spike, and with it the distance to the Landauer floor |
+| Oxygen consumption | one extra spike per cortical neuron per second | 145 mL O₂ per 100 g of grey matter per hour, in rodent | Attwell & Laughlin 2001 | Peer-reviewed | Section 19: the energy of one spike, and with it the distance to the Landauer floor |
 | Axonal conduction velocity | class of cortical efferent neuron | 1.31, 2.15, 2.53 and 12.92 m/s in awake cortex, in rabbit | Swadlow 1990 | Peer-reviewed | Section 5 and the timescale structure: how long one cortical loop takes |
 | Aperiodic slope of the resting EEG | frequency | steepens on loss of consciousness under xenon and propofol; 2.07 under propofol and 2.37 under sevoflurane at steady state | Colombo et al. 2019; Shen et al. 2026 | Peer-reviewed | Section 31: the only measured quantity that tracks reportable experience rather than responsiveness, and a power law to be fitted alongside section 19's |
 | Cortical magnification | eccentricity | $M\propto1/\text{eccentricity}$, which integrates to a logarithmic map | section 11, section 14 | Peer-reviewed | The synthesis's second recurring structure: why a logarithm appears without anything deep behind it |
@@ -85827,7 +85826,7 @@ A theory of consciousness that names a physical quantity inherits that quantity'
 | Channel capacity from the brain's own magnetic signal | distance | below 1 bit/s beyond 3.5 cm against a quiet background, beyond about 1.1 m with a perfect shielded SQUID | toy 13.2 | Derived here | Sections 13 and 22: the distance at which a field-carried channel runs out, computed from the measured dipole |
 | Gravitationally induced phase | mass | $\Delta\phi\propto m^2\propto r^6$, so 10 % in radius is 77 % in phase | toy 12.4 | Recomputed here | Section 12: that the proposers' quoted phases fix a mass, and which mass |
 | Tidal gradient and time remaining | hole mass and radius | $k=2GM/r^3$, time left $\propto k^{-1/2}$, threshold radius $\propto M^{1/3}$ | toys 16.1, 16.2 | Derived here | Section 16: that the finale lasts about 23 ms whatever the hole's mass, against the 300 ms conscious access takes |
-| Light from a body falling through a horizon | time | $e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\,GM)$, about 100-fold every $12\,r_s/c$ | toy 16.1 | Derived here | Section 16: the difference between a frozen image and a slowed mind |
+| Light from a body falling through a horizon | time | $e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\ GM)$, about 100-fold every $12\ r_s/c$ | toy 16.1 | Derived here | Section 16: the difference between a frozen image and a slowed mind |
 | Overlap between a combined subject and any one part | number of parts | $1/\sqrt N$ under naive summation with random signs | section 7 | Derived here | Section 7: why summing micro-subjects does not give a macro-subject |
 | Sample size for a given correlation | effect size | $n\propto\varepsilon^{-4}$ | section 24 | Derived here | Section 24: why a hidden-property search gets expensive faster than its advocates allow |
 | Energy cost | bits erased | $k_BT\ln2$ per bit, 0.018 eV at body temperature | physics held fixed, F3 | Replicated | Every section that moves information: the floor under any proposed signal |
@@ -85860,13 +85859,13 @@ A theory of consciousness that names a physical quantity inherits that quantity'
 | Trials to detect an effect | separation | $r^{2n}$ for an excess falling as $1/r^n$, so 1e+04 at 10 m for $n=2$ | toy 62.4 | Derived here | Section 62: the separation arm is the cheapest discriminator in the study, because the hypothesis alone predicts no change |
 | Loop closing radius | the lead before awareness | $cL$: 59,958 km at 200 ms, 104,927 km at 350 ms | toy 62.2 | Derived here | Section 62: a pre-formation link closes a causal loop anywhere on Earth with an ordinary reply |
 | Trials to separate two consistency rules | the planned bilking rate | 20 at $q=0.5$, 62 at $q=0.2$, at one chance in a million | toy 62.1 | Derived here | Section 62: Protocol C's sample size, which is the cheapest decisive measurement anywhere in the study |
-| Shield attenuation | frequency | $8.686\,t/\delta$ dB, so it rises as $\sqrt{f}$: 0.2 dB at 10 Hz and 65.7 dB at 1 MHz through 0.5 mm of copper | toy 62.3 | Derived here | Section 62: a screened room tests radio and not the band a brain produces |
+| Shield attenuation | frequency | $8.686\ t/\delta$ dB, so it rises as $\sqrt{f}$: 0.2 dB at 10 Hz and 65.7 dB at 1 MHz through 0.5 mm of copper | toy 62.3 | Derived here | Section 62: a screened room tests radio and not the band a brain produces |
 | Shield cutoff frequency | conductivity times thickness squared | $f_A \propto 1/(\sigma t^2)$, giving a fixed ratio of 2,960 between 0.5 mm of copper and 100 m of seawater | toy 62.3 | Derived here | Section 62: why the submersible claim, not the Faraday-cage ones, is the load-bearing shielding result |
 | Path a bulk shortcut can save | the size of the extra dimension | at most the dimension itself, so $2.4\times10^{-12}$ of an Earth crossing at the measured 30 µm bound | toy 22.5 | Derived here | Section 22: the shortcut reading is closed by a torsion balance |
 | Sensory error unit | sensory variance $\Sigma_u$ | falls as $\Sigma_u$ rises, so a 27 % drop needs $\Sigma_u\times3.71$ and a 21 % drop $\times2.87$ | toy 6.2 | Derived here | Section 6: a measured drug effect fixes the model's precision parameter |
 | Gradient reaching the cortex | scalp current | linear at 80 % loss, so 1 mV/mm needs 4 to 6 mA and a conventional 2 mA reaches 0.33 to 0.50 mV/mm | toy 4.3 | Derived here | Section 4: the field test needs 2 to 6 times the current the literature uses |
 | Power to read a carrier | distance | $\propto r^2$, so 1.62e+14 times as much across the Earth as at a metre | toy 22.3 | Derived here | Section 22: the carrier readings cost 3.25e+15 W from a 20 W brain |
-| Preferred-frame arrival offset | baseline and sidereal time | $\propto$ baseline, swinging once a sidereal day; 74.1 ns at 18 km, 52.4 $\mu$s across the Earth | toy 22.2 | Derived here | Section 22: it brackets the published speed bounds, which is the check that the geometry is right |
+| Preferred-frame arrival offset | baseline and sidereal time | $\propto$ baseline, swinging once a sidereal day; 74.1 ns at 18 km, 52.4 µs across the Earth | toy 22.2 | Derived here | Section 22: it brackets the published speed bounds, which is the check that the geometry is right |
 
 Three things follow from reading the three tables together. The measured behaviours are all behaviours of ordinary chemistry and ordinary fields, at ordinary energies. The derived behaviours are mostly weak powers, and a weak power cannot produce the sharp all-or-nothing transitions that the measured behaviours show, which is why the study's sharpest arguments against the quantum sections are arguments about steepness rather than about size. And the claimed behaviours are flat or unbounded where the known ones fall off, which is the single feature that makes sections 13 and 22 testable at all. A fourth thing follows from the rows added in December 2026. Three of the quantities are behaviours of the measurement rather than of the brain: the avalanche exponents move with how much of the cortex is watched, the metabolic correlate is the cost of pumps and synapses and not of information, and the recurring 25 ms is what axon diameters give. Each of those was read as a property of the brain by somebody, and in each case the physics says to read it as a property of the brain and the instrument together, or of the wiring rather than of the mind.
 
@@ -86091,7 +86090,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 14 | A cortical front starting at 0.5 degrees reaches half its final radius at 84.0 % of the episode and a throat at 99.1 %, but a throat starting at 9.5 degrees gives 83.3 %, so the timing separates them only when the starting size is known | toy 14.2 | **[P]** | Derived here | The one test in section 14 that a report without a stopwatch could answer |
 | 14 | Its slowing exponent is 1 less a logarithmic correction, so the fitted 0.907 records the amplitude the integration starts from, $u_0=10^{-3}$, and not a property of the equation | `tools/recurring_structure.py` | **[E]** | Derived here | The synthesis's threshold comparison, and the reading that a measured $z$ near 0.9 is the continuous case |
 | 14 | Despite mean regional cerebral oxygenation of 43 per cent, normal delta, theta and alpha activity emerged as long as 35 to 60 minutes into resuscitation | Parnia et al. 2023 | **[E]** | Peer-reviewed | That the window in which a brain could support an experience during arrest is far wider than a few seconds, which cuts against the claim that the reports formed outside the brain |
-| 24 | In the merging cluster 1E0657-558 the lensing mass peak is offset from the baryonic mass peak at 8$\sigma$ | Clowe et al. 2006 | **[E]** | Peer-reviewed | The study's central example of a property found through a second channel. Section 24's whole analogy rests on it |
+| 24 | In the merging cluster 1E0657-558 the lensing mass peak is offset from the baryonic mass peak at $8\sigma$ | Clowe et al. 2006 | **[E]** | Peer-reviewed | The study's central example of a property found through a second channel. Section 24's whole analogy rests on it |
 | 24 | The first loophole-free Bell test measured $S=2.42\pm0.20$ against the local bound $S\le2$, in 245 trials on electron spins 1.3 km apart, with a null-hypothesis probability of at most 0.039 | Hensen et al. 2015 | **[E]** | Replicated | That some properties show only in the statistics across settings, which section 24 uses as its model for a hidden property, and F1 and F5 in the physics held fixed |
 | 24 | Of ten things already in physics that have been offered as what consciousness might be, four inherit a measured bound and so could be wrong, and six change no expectation at all | toy 24.5 | **[S]** | Derived here | That most versions of the already-in-physics proposal are idle rather than false, which is a different fault and needs a different answer |
 | 26 | In monkey V1, responses to texture figures are enhanced 30 to 40 ms after response onset, and the modulation depends on feedback | Lamme 1995 | **[E]** | Replicated | The timing recurrent processing theory predicts; toy 26.1 reproduces it |
@@ -86099,7 +86098,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 29 | The same correction applies to its amplitude equation, whose time to 90 % has the closed form $t=(1/2r)\ln[(2r/3a_0^2-1)/(1/0.81-1)]$, so the two sections' matching 0.91 is one chosen starting amplitude and not two models agreeing | `tools/recurring_structure.py` | **[E]** | Derived here | The synthesis's verdict on which thresholds are shared, and the fold-versus-continuous test |
 | 30 | The New York Declaration, launched 19 April 2024 with 39 initial signatories, states strong support for conscious experience in mammals and birds and at least a realistic possibility in all vertebrates and many invertebrates | Andrews, Birch & Sebo 2024 | **[E]** | Expert statement | Where the field's own consensus sits, against which section 30's verdicts are read |
 | 31 | Cortical glucose metabolism at about 42 % of normal accompanied or preceded the return of awareness, accounting for current or imminent awareness in 94 % of 131 patients | Stender et al. 2016 | **[E]** | Peer-reviewed | The energy floor any carrier of experience has to respect |
-| 31 | $\mathrm{PCI}^{*} = 0.31$ separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark | Casarotto et al. 2016 | **[E]** | Peer-reviewed | The cutoff used throughout section 31, and the dissociation in toy 31.1 |
+| 31 | $\mathrm{PCI}^{\ast} = 0.31$ separated conscious from unconscious conditions with an area under the ROC curve of 100 % in a 150-person benchmark | Casarotto et al. 2016 | **[E]** | Peer-reviewed | The cutoff used throughout section 31, and the dissociation in toy 31.1 |
 | 31 | Four xenon isotopes of identical polarisability, 3.60 cubic angstroms, differed in anaesthetic potency by nuclear spin: ED50 measured with 0.50 % isoflurane 15 ± 4 % and 16 ± 5 % for spin zero against 22 ± 5 % and 23 ± 7 % with spin, from which 70, 72, 99 and 105 % were calculated for xenon alone | Li et al. 2018 | **[C]** | Peer-reviewed | The strongest single piece of evidence in this study for a quantum degree of freedom mattering. Unreplicated; its replication size is unsettled by a factor of 19, and on the standard-error reading the measured comparison stands at about 1.31 standard errors, so the label moved from Established to Contested on 25 December 2026 |
 | 31 | People in an MRI magnet develop a sustained nystagmus that scales with field strength, reverses with polarity and is absent without labyrinthine function | Roberts et al. 2011 | **[E]** | Replicated | The force law $p = JBL$, and the scale it sets for sections 13 and 20 |
 | 31 | The magnetophosphene threshold is 8.14 mT at 20 Hz, corresponding to an in-situ retinal field of 53 mV/m | Hirata et al. 2011 | **[E]** | Peer-reviewed | The induction argument $E = \pi f r B$, and the only measured field threshold for a conscious report |
@@ -86118,14 +86117,14 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 10 | An instrument built to measure the attenuation of the sense of one's own existence separated 35 patients with depersonalization disorder from 22 with anxiety disorders and 20 with temporal lobe epilepsy, with internal consistency 0.89 and split-half reliability 0.92 | Sierra & Berrios 2000 | **[E]** | Peer-reviewed | That a component held to be invariant and identical in everyone is measured by a reliable instrument, which is what stands against that claim |
 | 11 | The 1887 interferometer should have shown 0.44 fringe of shift for a 30 km/s aether wind, and the observed shift was below its detection limit | Michelson & Morley 1887, recomputed in toy 11.1 | **[E]** | Replicated | Why the aether is on the abandoned list, and the pattern the study applies to later proposals |
 | 12 | In the proposers' own geometry the two branch phases are $-0.126$ and $+0.440$ rad, against the $-0.2$ and $0.7$ rad quoted; their ratio 3.50 is fixed by the geometry alone, so the difference is in the mass | Bose et al. 2017, recomputed in toy 12.4 | **[S]** | Recomputed here | Whether a tabletop test of quantum gravity is close, which is section 1's main hope of an experimental decision |
-| 16 | The total light of a body collapsing through its horizon fades as $e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\,GM)$, about 100-fold every $12\,r_s/c$ | Toy 16.1, from the circular null orbit | **[E]** | Derived here | The difference between a frozen image and a slowed mind, which the study uses against readings of the horizon as a place where minds stop |
+| 16 | The total light of a body collapsing through its horizon fades as $e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\ GM)$, about 100-fold every $12\ r_s/c$ | Toy 16.1, from the circular null orbit | **[E]** | Derived here | The difference between a frozen image and a slowed mind, which the study uses against readings of the horizon as a place where minds stop |
 | 16 | White matter is measurably impaired at a Lagrangian strain of 0.13, optimally at 0.18, and shows morphological damage at 0.34 (in vivo guinea pig optic nerve, 70 animals, logistic regression with ROC curves) | Bain & Meaney 2000 | **[E]** | Peer-reviewed | Every statement in section 16 about when the brain stops working on the way in. Replaced three unsourced thresholds in the fourth review |
 | 16 | Human brain tissue has a shear modulus of 0.4 to 1.4 kPa under shear, compression and tension on the same specimen | Budday et al. 2017 | **[E]** | Peer-reviewed | The conversion from strain to tidal gradient in toy 16.2. The factor of 3.5 across this range is the dominant uncertainty in every tidal time the section quotes |
 | 16 | The tidal finale, from the brain's first measured impairment to morphological damage, lasts about 23 ms for a hole of any mass, against the roughly 300 ms conscious access takes | Toy 16.2, from the two rows above and $\tau=(2/3)k^{-1/2}$ | **[P]** | Derived here | The claim that the damage is never registered. It survives the full modulus range: the finale stays under 40 ms at either end |
 | 16 | The horizon crossing is a null surface sweeping past at $c$, so a 0.2 m head crosses in 0.67 ns and a 1.8 m body in 6.0 ns, with the hole's mass absent from the formula | Toy 16.1, $\Delta t = L/c$ | **[E]** | Derived here | The claim that no theory of consciousness can register the crossing as an event. A synaptic delay is 1.5 million head crossings |
 | 16 | A 1.4 kg, 8 cm brain can hold at most $2.9\times10^{42}$ bits, which is 38 orders of magnitude above anything a person can report | Toy 16.4, Bekenstein (1981) bound with the report ceiling of section 32 | **[C]** | Derived here | The claim that the information paradox was never about a mind's capacity. The bound is loose by construction, so the gap is a floor |
 | 16 | A 10 solar-mass horizon gains $2.1\times10^{48}$ bits from the same 1.4 kg, about 740,000 times the body's own Bekenstein bound, and scrambles them in 36 ms | Toy 16.4, from Bekenstein (1973) and the scrambling time of Sekino and Susskind (2008) | **[C]** | Derived here | The claim that what the horizon records is not what the brain held. The 36 ms resemblance to a gamma cycle is a coincidence of units, not physics |
-| 16 | Holding station where the outside sky has shrunk to a 14.8° disc, the view that looks like the reported tunnel, needs a hole of $3.3\times10^{11}\,M_\odot$ before a body could take the acceleration, 51 times M87* | Toy 16.3, $a=c^4/(4GMx^2\sqrt{1-1/x})$ against the 46 g on record | **[P]** | Derived here | The claim that the near-death tunnel of section 17 cannot be a horizon's optics in any hole that exists |
+| 16 | Holding station where the outside sky has shrunk to a 14.8° disc, the view that looks like the reported tunnel, needs a hole of $3.3\times10^{11}\ M_\odot$ before a body could take the acceleration, 51 times M87* | Toy 16.3, $a=c^4/(4GMx^2\sqrt{1-1/x})$ against the 46 g on record | **[P]** | Derived here | The claim that the near-death tunnel of section 17 cannot be a horizon's optics in any hole that exists |
 | 16 | The vacuum reads body heat 1.18 µm above a horizon and an electronvolt 31 nm above it, the same for a stellar hole and for the largest, because the mass cancels | Toy 16.3, the Unruh relation rearranged as $\rho=\hbar c/(2\pi k_BT)$ | **[E]** | Derived here | How close a body can be held to a horizon, and the width of the layer in which a firewall could act |
 | 16 | A free-faller crosses the body-heat layer in 3.9 fs, $2.6\times10^{11}$ times faster than a synaptic delay, so a firewall gives no warning a brain could register | Toy 16.3, $\rho/c$ | **[P]** | Derived here | The claim that horizon smoothness decides how much interior experience there is, not whether the ending is felt |
 | 16 | Scrambling takes $(4/\pi)\ln S$ times the longest the interior lasts, 232 at ten solar masses and 289 at the largest, a ratio with every dimensional quantity cancelled | Toy 16.4, $t_{\rm scr}=(\beta/2\pi)\ln S$ against $\tau_{\max}=\pi GM/c^3$ | **[C]** | Derived here | The claim that no mind, at any mass, lasts inside long enough to be mixed into the horizon while alive |
@@ -86148,11 +86147,11 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 31 | Li et al.'s calculated row is their measured row times one factor of 4.558, constant across all four isotopes to 3.7 %, implying an isoflurane LORR ED50 of 0.641 % | Derived here, toy 31.5 | **[E]** | Derived here | Shows the published xenon-alone figures were calculated, not measured, so the conversion's assumptions are inherited by everything citing them |
 | 31 | The uncertainties Li et al. print for the calculated row are identical to those for the measured row, so they were not propagated through the conversion | Derived here, toy 31.5 | **[E]** | Derived here | Why the replication size is quoted as a range of 10 to 185 mice per group rather than as one number |
 | 31 | The spectral exponent's within-agent standard deviation is 0.45, recovered from Shen et al.'s own $p=0.039$, so an absolute exponent classifies the agent in one patient at an area under the ROC curve of 0.68 | Derived here | **[C]** | Derived here | The exponent is a paired marker, not an absolute one; it is why the cross-sectional measurement is the falsifier |
-| 31 | The prognostic lead of $\mathrm{PCI}^{*}$ rests on Fisher's exact $p=0.042$, one patient from non-significance, and a replication needs 40 patients | Derived here | **[C]** | Derived here | The cheapest clinical test in the section, and the one that would change a bedside decision |
+| 31 | The prognostic lead of $\mathrm{PCI}^{\ast}$ rests on Fisher's exact $p=0.042$, one patient from non-significance, and a replication needs 40 patients | Derived here | **[C]** | Derived here | The cheapest clinical test in the section, and the one that would change a bedside decision |
 | 31 | Taheri et al.'s slopes sit $z=-0.57$, $+2.60$ and $+3.60$ from the Meyer-Overton requirement of $-1$ in lecithin, olive oil and benzene | Derived here | **[E]** | Derived here | The law holds in the one phospholipid and fails in the two non-phospholipids, which is what an interface or protein target predicts |
 | 31 | One standard deviation on the silent $Q_{10}$, published as $2.19\pm0.59$, moves that share to between 47 % and 74 %, while the share vanishes only 3.97 standard deviations away | Michenfelder & Milde 1992, carried through in toy 31.2 | **[C]** | Derived here | How much weight the 61 % figure can take, and what a repeat measurement would have to beat |
-| 12 | Substituting the spin-carrying $^{25}$Mg for spinless magnesium isotopes altered tubulin polymerization in vitro, and the effect was enhanced under an applied static field of 3 mT, with a radical-pair model in quantitative agreement | Zadeh-Haghighi, Siguenza, Smith, Simon & Craddock 2026 | **[E]** | Peer-reviewed | The second isotope result in the study and the only one acting on section 1's own substrate; it is what makes the static-field test in sections 1, 12 and 31 worth running. No effect size or sample size is given in the abstract |
-| 12 | A radical-pair model predicted raised superoxide in regenerating planarians both in a hypomagnetic field and above about 500 $\mu$T, and measurement confirmed the prediction, while blastema size did not follow the same pattern | Rishabh et al. 2026 | **[E]** | Peer-reviewed | That a radical-pair model can make a non-obvious prediction about a living animal and have it hold, which is what lifts the mechanism above a fit |
+| 12 | Substituting the spin-carrying ²⁵Mg for spinless magnesium isotopes altered tubulin polymerization in vitro, and the effect was enhanced under an applied static field of 3 mT, with a radical-pair model in quantitative agreement | Zadeh-Haghighi, Siguenza, Smith, Simon & Craddock 2026 | **[E]** | Peer-reviewed | The second isotope result in the study and the only one acting on section 1's own substrate; it is what makes the static-field test in sections 1, 12 and 31 worth running. No effect size or sample size is given in the abstract |
+| 12 | A radical-pair model predicted raised superoxide in regenerating planarians both in a hypomagnetic field and above about 500 µT, and measurement confirmed the prediction, while blastema size did not follow the same pattern | Rishabh et al. 2026 | **[E]** | Peer-reviewed | That a radical-pair model can make a non-obvious prediction about a living animal and have it hold, which is what lifts the mechanism above a fit |
 | 19 | Cortical avalanche exponents shift with cortical state, fall on a line when setups are pooled, and point to a universality class other than mean-field directed percolation | Fontenele et al. (2019) | **[E]** | Peer-reviewed | Section 19's criticality parallel; the caution against reading any single published exponent as cortex's own |
 | 19 | Subsampling a model and changing the time bin are enough to move the apparent exponents, reproducing the experimental relation inside the mean-field class | Carvalho et al. (2020) | **[C]** | Peer-reviewed | The falsifier that the exponents must drift with the observed fraction |
 | 19 | The same exactly critical process, observed through 1 % of its units, fits to tau 1.86 and alpha 2.11 where the full view gives 1.49 and 1.72 | toy 19.2 | **[C]** | Recomputed here | Section 19's claim that a measured exponent belongs to the brain and the array together |
@@ -86171,8 +86170,8 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 5 | In 4445 intracranial sites the 300 ms fronto-parietal response appeared only for events linked to an overt motor response, while a faster, poorly selective global spread reached those sites at about 200 ms | Noy et al. (2015) | **[C]** | Peer-reviewed | Nothing in this study depends on it; it is recorded because it bears against section 5's own 300 ms ignition claim. Abstract-only read |
 | 22 | A static local field in three space dimensions cannot be distance independent for any mass or coupling: the massless Yukawa limit is exactly $1/r$, giving a potential ratio of 7.848e-08 and an intensity ratio of 6.159e-15 between the Earth's diameter and a metre | toy 22.3 | **[E]** | Derived here | The field readings in the candidate table, and the conclusion that only a mechanism in which nothing travels fits the hypothesis |
 | 22 | Reading a carrier at the antipodes as well as at a metre costs 1.62e+14 times the power, which from a 20 W brain is 3.25e+15 W | toy 22.3 | **[E]** | Derived here | The energy argument against every carrier reading; it is an upper bound on the cost, since it scales the whole brain budget |
-| 22 | A 1 ns coincidence window on an 18 km baseline bounds a frame-dependent influence above 984 $c$ with the frame's velocity along the baseline at $\beta=10^{-3}$, and above 60,000 $c$ at the two moments a day the projection vanishes | toy 22.2 | **[E]** | Derived here | It brackets the published bounds of $>10^4\,c$ and $1.38\times10^4\,c$, which is the check on the derivation |
-| 22 | A non-linear term in the ${}^9$Be${}^+$ nuclear Hamiltonian is bounded at $\lvert c\rvert < 2.4\times10^{-20}$ eV, or 5.8 µHz | Bollinger et al. (1991) | **[E]** | Peer-reviewed | The cost of the signalling-extension framework in section 22; the two figures agree on recomputation |
+| 22 | A 1 ns coincidence window on an 18 km baseline bounds a frame-dependent influence above 984 $c$ with the frame's velocity along the baseline at $\beta=10^{-3}$, and above 60,000 $c$ at the two moments a day the projection vanishes | toy 22.2 | **[E]** | Derived here | It brackets the published bounds of $>10^4\ c$ and $1.38\times10^4\ c$, which is the check on the derivation |
+| 22 | A non-linear term in the ⁹Be⁺ nuclear Hamiltonian is bounded at $\lvert c\rvert < 2.4\times10^{-20}$ eV, or 5.8 µHz | Bollinger et al. (1991) | **[E]** | Peer-reviewed | The cost of the signalling-extension framework in section 22; the two figures agree on recomputation |
 | 22 | That bound is a rate bound: at one state per cycle it allows $5.803\times10^{-6}$ bits a second, one distinguishable state every 2.0 days | toy 22.5 | **[E]** | Derived here | The rate column of section 22; it leaves the signalling framework short of the smallest published effect by only 1.71 times, and of a shared thought by $1.72\times10^{6}$ |
 | 22 | The most generous arriving carrier, the brain's whole 20 W at the antipodes, carries $1.066\times10^{-9}$ bits a second in a 100 Hz band | toy 22.5 | **[E]** | Derived here | The carrier row of the same column; it is section 13's fall-off result squared, and the toy checks the two agree |
 | 22 | The Gran Sasso germanium measurement bounds the Diosi-Penrose regularisation length at $R_0 > 0.54\times10^{-10}$ m with 95 per cent probability, about three orders stronger than earlier bounds, and its authors state this rules out the natural parameter-free version of the model | Donadi et al. 2021 | **[E]** | Peer-reviewed | That one published gravity-linked collapse model is eliminated by measurement rather than by argument |
@@ -86184,7 +86183,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 22 | The sidereal relationship was replicated in fresh data but its peak moved from 13:30 to 08:30 of local sidereal time, and the correlation between geomagnetic activity and 6,000 free-response trials was not significant | SPR Psi Encyclopedia on Ryan (secondary) | **[C]** | Expert statement | That the timing arm has no hour to aim at, which removes its one advantage over the separation arm |
 | 22 | A link of speed $V$ arrives before it left in any frame moving faster than $c/V$ along the baseline, so 369.82 km/s reverses anything above 811 $c$ and 30 km/s anything above 9993 $c$ | toy 22.1 | **[E]** | Derived here | Section 22: every speed the published bounds still allow is backwards in time in the microwave-background frame |
 | 22 | The weak force reaches 2.5e-18 m and the residual strong force 1.4e-15 m, from the carriers' rest energies alone | toy 22.3 | **[E]** | Derived here | Section 22: neither force leaves a nucleus, so only electromagnetism and gravity are candidates at all |
-| 22 | Shifting 1 g of fluid inside a head changes the gravitational pull at a metre by 6.7e-14 m/s$^2$, which is 7e-15 of the receiver's own weight | toy 22.3 | **[E]** | Derived here | Section 22: gravity reaches but cannot be read, which is the other half of the carrier argument |
+| 22 | Shifting 1 g of fluid inside a head changes the gravitational pull at a metre by 6.7e-14 m/s², which is 7e-15 of the receiver's own weight | toy 22.3 | **[E]** | Derived here | Section 22: gravity reaches but cannot be read, which is the other half of the carrier argument |
 | 22 | Erasing a bit at body temperature costs 2.967e-21 J, so a 20 W brain could clear 6.74e+21 bits a second | toy 22.3 | **[E]** | Derived here | Section 22: the reported 0.0178 bits per trial is about 27 orders of magnitude inside the thermodynamic ceiling, so energy is the wrong objection |
 | 22 | A force spreading into $n$ extra dimensions falls as $1/r^{1+n}$, taking the metre-to-antipodes ratio from 7.8e-08 at $n=0$ to 4.8e-22 at $n=2$ | toy 22.3 | **[E]** | Derived here | Section 22: extra dimensions make distance independence harder, not easier |
 | 62 | A link arriving a time $L$ before the sender's own awareness closes a causal loop with an ordinary light-speed reply out to $cL$: 59,958 km at 200 ms and 104,927 km at 350 ms, both larger than the Earth | toy 62.2 | **[E]** | Derived here | Section 62: a pre-formation link makes the ordering test a laboratory experiment needing no exotic return channel |
@@ -86206,7 +86205,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 4 | Reaching 1 mV/mm in a human brain takes 4 to 6 mA at the scalp; above 4.5 mA moved occipital alpha reliably | Vöröslakos et al. (2018) | **[E]** | Peer-reviewed | How strong a current a real test of the field theory needs |
 | 4 | A conventional 1 to 2 mA protocol therefore delivers 0.17 to 0.50 mV/mm, a shortfall of 2 to 6 times, so its null results test the protocol | toy 4.3 | **[E]** | Derived here | That the null results so far tested the dose and not the theory |
 | 4 | A steady field of 1 mV/mm along the cell moves the soma of a rat CA1 pyramidal neuron by 0.12 ± 0.05 mV | Bikson et al. (2004) | **[E]** | Peer-reviewed | Every conversion between a field and a membrane voltage in section 4 |
-| 4 | Johnson noise across 100 M$\Omega$ in a 100 Hz band at 310 K is 13.1 $\mu$V, which at that coupling is a field of 0.11 mV/mm, so a field of 1 mV/mm is 9.2 times above the thermal floor | toy 4.3 | **[E]** | Derived here | That the brain's own field is not limited by thermal noise |
+| 4 | Johnson noise across 100 MΩ in a 100 Hz band at 310 K is 13.1 µV, which at that coupling is a field of 0.11 mV/mm, so a field of 1 mV/mm is 9.2 times above the thermal floor | toy 4.3 | **[E]** | Derived here | That the brain's own field is not limited by thermal noise |
 | 4 | Membrane voltage at the soma of layer 4 to 5 pyramidal cells in rat neocortex has a standard deviation of 0.19 mV at -75 mV and 0.54 mV at -55 mV | Jacobson et al. (2005) | **[E]** | Peer-reviewed | What a field has to compete with in one cell, and which reading of the channel-noise figure is possible |
 | 4 | The brain's own field is within a factor of a few of one cell's noise: 3.4 times below the channel-noise figure at 1 mV/mm and the rat coupling, and 1.0 to 3.0 times the measured noise at the 2.29 mV/mm and the coupling measured in ferret cortex | toy 4.3 | **[C]** | Derived here | That the field can plausibly act back on the neurons making it |
 | 4 | A field recorded in a living brain and played to ferret cortical slices changed their activity from 0.5 mV/mm and not at 0.25 | Fröhlich & McCormick (2010) | **[E]** | Peer-reviewed | That networks respond below the 1 mV/mm single-cell threshold |
@@ -86215,12 +86214,12 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 4 | A 10 cm ampullary canal turns 5 nV/cm into 50 nV, still 262 times under one cell's thermal noise, so about 68,500 independent samples are needed, which a 100 Hz band over a second leaves to about 700 receptor cells | toy 4.3 | **[C]** | Derived here | What a field detector needs: antenna length and noise that averages independently |
 | 4 | A field above 1 mV/mm disrupts coupling without touching synapses, but at that dose it also changes spike timing directly, which every theory that cares about spiking predicts, so a positive result is as ambiguous as a null below 4 mA | derived here, toy 4.3 | **[S]** | Derived here | Why this section's falsifier needs a dose-response shape, with the spiking change held fixed and the field's geometry varied, rather than one intervention |
 | 26 | Interrupting V1 shortly after motion area V5 removes awareness of visual motion, so the back-projection is causally necessary | Pascual-Leone & Walsh (2001), Silvanto et al. (2005) | **[E]** | Peer-reviewed | Sections 26, 25 |
-| 22 | An observatory superconducting gravimeter is specified to resolve $10^{-12}\ \mathrm{m\,s^{-2}}$ | Hu et al. (2020), quoting the manufacturer | **[E]** | Peer-reviewed | The scale a brain's own gravitational field is measured against |
-| 22 | A 1.4 kg brain's static pull at one metre is $9.3\times10^{-11}\ \mathrm{m\,s^{-2}}$, ninety times that resolution, and is fourteen orders down at the antipodes | Derived in toy 22.4 | **[C]** | Derived here | That gravity is the only unshieldable carrier and still cannot carry a signal |
+| 22 | An observatory superconducting gravimeter is specified to resolve $10^{-12}\ \mathrm{m\ s^{-2}}$ | Hu et al. (2020), quoting the manufacturer | **[E]** | Peer-reviewed | The scale a brain's own gravitational field is measured against |
+| 22 | A 1.4 kg brain's static pull at one metre is $9.3\times10^{-11}\ \mathrm{m\ s^{-2}}$, ninety times that resolution, and is fourteen orders down at the antipodes | Derived in toy 22.4 | **[C]** | Derived here | That gravity is the only unshieldable carrier and still cannot carry a signal |
 | 22 | A generous model of a brain radiates $1.4\times10^{-42}$ W gravitationally, so one bit's worth of energy takes $7\times10^{13}$ years | Derived in toy 22.4 | **[C]** | Derived here | That gravitational radiation fails on power alone |
 | 22 | $1.1\times10^{19}$ neutrinos must cross a head for one interaction, which is $8\times10^{7}$ years of the body's potassium-40 emission | Derived in toy 22.4 | **[C]** | Derived here | That neutrinos fail on cross-section and on having nothing to modulate |
 | 22 | The brain's whole 20 W, spread isotropically with no fall-off beyond the geometric one, delivers 0.2 femtowatts to a head across the Earth | Derived in toy 22.4 | **[C]** | Derived here | The ceiling on any travelling mechanism at all |
-| 22 | The brain's whole 20 W radiated isotropically gives a field of 2.7 $\times$ 10$^{-6}$ mV/mm at the antipodes, 368,000 times under the gradient cortex responds to and 5 times over the one a shark responds to | toy 22.4 | **[C]** | Derived here | The receiver being the binding bound at planetary range, and the missing thing being an organ |
+| 22 | The brain's whole 20 W radiated isotropically gives a field of $2.7\times10^{-6}$ mV/mm at the antipodes, 368,000 times under the gradient cortex responds to and 5 times over the one a shark responds to | toy 22.4 | **[C]** | Derived here | The receiver being the binding bound at planetary range, and the missing thing being an organ |
 | 32 | Information removed from one system is found in the rest of it and is never destroyed, only spread | Braunstein & Pati (2007) | **[E]** | Peer-reviewed | Why a past event's record is unrecoverable rather than absent, which is the whole of section 32's mild case |
 | 32 | A room's light field falls with a time constant of 9.8 ns and to a millionth in 135 ns, at a 2.03 m mean free path between surfaces and an albedo of 0.5 | Derived in toy 32.3 | **[C]** | Derived here | That reading a past event cannot be reading lingering light; sections 32, 18 |
 | 32 | The fine record in air is amplified beyond use in about 61 collisions, which is 8.6 ns, at a mean free path of 66.8 nm against the textbook 68 nm, taking the tidal part of the perturbing pull rather than the common part | Derived in toy 32.2 | **[C]** | Derived here | The same conclusion by a second route; the often-quoted figure of 50 collisions had no primary source the study could find. |
@@ -86307,7 +86306,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 35 | Normal star formation has essentially ceased by cosmological decade $\eta\approx14$, which is 7,253 times the present age of the universe | Adams & Laughlin 1997 | **[E]** | Peer-reviewed | Section 35: the late end of the cosmic window |
 | 35 | The brain spends 2 J for each bit it can report, $6.74\times10^{20}$ times the Landauer floor at body temperature | toy 35.2 | **[P]** | Derived here | Section 35: the largest unexplained substrate cost in this study, which no theory in Part I predicts |
 | 35 | Recognising a true step in a measured correlate needs 48 observations across the middle at a signal-to-noise of one, but the same 48 recognise a true ramp only about a third of the time, and putting both above 80 per cent takes about 128 at a balanced decision threshold | toy 35.3 | **[E]** | Derived here | Section 35: the price of the test that would separate threshold theories from continuum theories. |
-| 35 | A step and a steep ramp both give an area under the ROC curve of 1.000 when only the two ends are sampled, so the 150-person $\mathrm{PCI}^{*}$ benchmark cannot tell them apart | toy 35.3 | **[E]** | Derived here | Section 35: that the published cutoff is not evidence for a threshold, though it remains a clinical separator |
+| 35 | A step and a steep ramp both give an area under the ROC curve of 1.000 when only the two ends are sampled, so the 150-person $\mathrm{PCI}^{\ast}$ benchmark cannot tell them apart | toy 35.3 | **[E]** | Derived here | Section 35: that the published cutoff is not evidence for a threshold, though it remains a clinical separator |
 | 35 | 24 gestational weeks is 22 postovulatory weeks, so the clinical date is the lower edge of the 22 to 26 postovulatory window and not its middle, an error of half the window if the clocks are not converted | toy 35.4 | **[E]** | Derived here | Section 35: that the two developmental literatures name one date, and the apparent disagreement was two weeks of units |
 | 35 | With three lineages claimed conscious, one origin beats three only if losing consciousness is at least 12.5 times easier than gaining it: the usual 28 bilaterian phyla less the 3 that are claimed leaves 25 that would have had to lose it | toy 35.5 | **[S]** | Derived here | Section 35: that the ancient-origin against convergent-origin dispute reduces to one unmeasured cost ratio. |
 | 35 | A brain's microstate is 5.68e26 bits while its connectome is 4.70e14, so the part anybody means by a person is one part in 1.2e12 of what unitarity conserves | derived here, toy 35.4 | **[E]** | Derived here | Why preservation under unitarity is not storage |
@@ -87106,9 +87105,9 @@ This is the list of what is still unsettled inside the study, kept in the open. 
 
 **Check 9.** **Instant telepathy (22).** The no-go theorem of Sen, Salzger & Vilasini (arXiv:2610.00494) is a v1 preprint; check for revisions. The carrier table assumes an ordinary carrier above 1 MHz; that assumption should be stated wherever the table is quoted.
 
-**Check 10.** **Higher dimensions (23).** The bounds on $M_*$ now cite Hannestad & Raffelt (2003, with erratum). Newer collider limits were not checked. Toy 23.2 uses a round 40 µm for the short-range gravity bound; Lee et al. (2020) give 38.6 µm. The $n=2$, $M_*=1$ TeV example is now marked as excluded where it is introduced.
+**Check 10.** **Higher dimensions (23).** The bounds on $M_\ast$ now cite Hannestad & Raffelt (2003, with erratum). Newer collider limits were not checked. Toy 23.2 uses a round 40 µm for the short-range gravity bound; Lee et al. (2020) give 38.6 µm. The $n=2$, $M_\ast=1$ TeV example is now marked as excluded where it is introduced.
 
-**Check 11.** **Hidden properties (24).** Re-checked on 17 December 2026. All six classic citations hold, and four gained detail: Clowe et al. (2006) has seven authors and doi:10.1086/508162; Bell's journal is *Physics Physique Физика*, not *Physics*, published 4 November 1964; Tonomura et al. (1986) has seven authors and is in issue 56(8); and Takens's chapter is in Rand and Young's *Dynamical Systems and Turbulence, Warwick 1980*. Three abstracts were read (Clowe, Hensen, Tonomura's record carries none), and section 24 now quotes the 8$\sigma$ mass offset and $S=2.42\pm0.20$ from the first two. What is left: the texts of Bell (1964), Aharonov and Bohm (1959) and Takens (1981) were not read, so their end pages rest on secondary lists and the $m\ge2D+1$ form in section 24 is the textbook statement rather than Takens's own wording.
+**Check 11.** **Hidden properties (24).** Re-checked on 17 December 2026. All six classic citations hold, and four gained detail: Clowe et al. (2006) has seven authors and doi:10.1086/508162; Bell's journal is *Physics Physique Физика*, not *Physics*, published 4 November 1964; Tonomura et al. (1986) has seven authors and is in issue 56(8); and Takens's chapter is in Rand and Young's *Dynamical Systems and Turbulence, Warwick 1980*. Three abstracts were read (Clowe, Hensen, Tonomura's record carries none), and section 24 now quotes the $8\sigma$ mass offset and $S=2.42\pm0.20$ from the first two. What is left: the texts of Bell (1964), Aharonov and Bohm (1959) and Takens (1981) were not read, so their end pages rest on secondary lists and the $m\ge2D+1$ form in section 24 is the textbook statement rather than Takens's own wording.
 
 **Check 13.** **Sections 25 to 30.** In v0.5.2 the thirteen sources added for these sections, and the wording of the Cambridge (2012) and New York (2024) declarations, were checked against the original or a primary record. Toy values in sections 28 to 30 are still illustrative: toy 29.5's condition values are invented and match the data only in direction, and the indicator scores of toy 30.1 are not an assessment of any species or product.
 
@@ -87378,7 +87377,7 @@ digitised more than 1,000 attacks drawn by one person over 18 years. What is lef
 digitised drawings, and nobody has been asked. Many of those auras did not run steadily outward, so
 the test needs a rule, fixed beforehand, for which ones count.
 
-**Check 57.** **Section 14 applies three magnification fits far outside the eccentricities they were fitted over.** Duncan and Boynton (2003), read in full for this study, fitted $M = 9.81\,\delta^{-0.83}$ between a most foveal stimulus at 1.5° and a most peripheral one at 12°. Toy 14.2 runs it to 90°, a factor of seven beyond its range, and uses it as one of three fits whose agreement is offered as evidence that the predicted shape does not depend on which fit is taken. Whether Horton and Hoyt's $17.3/(E+0.75)$ and Schira's $19.2/(E+0.77)$ were fitted over wider ranges has not been established, because neither paper has been read here; Horton and Hoyt is the fit the whole prediction rests on, which makes it the first thing to check. Partly answered in 1.9.0: Schira's measurements stop at 12° as Duncan and Boynton's do, Horton and Hoyt's own range is still unread, and Wu et al. (2012) measured out to 60°, where the half-radius comes to 80.0 % and not 84 %. Anatomy agrees in outline, the central 15° taking 53.1 % of the primary visual cortex in six brains (Adams, Sincich & Horton 2007). Beyond 60° the curve is still an extrapolation. If all three stop near 12 to 20°, then the agreement between them says only that they agree where they were fitted, the late part of this section's curve is an extrapolation from all three at once, and the half-radius and last-10° figures are weaker than they look.
+**Check 57.** **Section 14 applies three magnification fits far outside the eccentricities they were fitted over.** Duncan and Boynton (2003), read in full for this study, fitted $M = 9.81\ \delta^{-0.83}$ between a most foveal stimulus at 1.5° and a most peripheral one at 12°. Toy 14.2 runs it to 90°, a factor of seven beyond its range, and uses it as one of three fits whose agreement is offered as evidence that the predicted shape does not depend on which fit is taken. Whether Horton and Hoyt's $17.3/(E+0.75)$ and Schira's $19.2/(E+0.77)$ were fitted over wider ranges has not been established, because neither paper has been read here; Horton and Hoyt is the fit the whole prediction rests on, which makes it the first thing to check. Partly answered in 1.9.0: Schira's measurements stop at 12° as Duncan and Boynton's do, Horton and Hoyt's own range is still unread, and Wu et al. (2012) measured out to 60°, where the half-radius comes to 80.0 % and not 84 %. Anatomy agrees in outline, the central 15° taking 53.1 % of the primary visual cortex in six brains (Adams, Sincich & Horton 2007). Beyond 60° the curve is still an extrapolation. If all three stop near 12 to 20°, then the agreement between them says only that they agree where they were fitted, the late part of this section's curve is an extrapolation from all three at once, and the half-radius and last-10° figures are weaker than they look.
 
 **Check 59.** **No gate can tell a computed figure from an identity.** Version 1.8.2 found three toys printing a number that is true by construction and reads as a result: toy 8.3's $10^{-13}$ s at 1 nm, which is $1/\gamma$ for the scattering rate the toy is handed; toy 3.2's "whole chain still pure", which is $|\langle\psi|\psi\rangle|^2$ and so 1 for any normalised state; and toy 3.3's unitary-friend rate of 1.000, which is $|\langle+|+\rangle|^2$ because the unitary lab state is the state being projected onto. All three passed every gate, and they had to: a gate here holds a figure to the toy that computes it, and in each case the figure and the program agreed exactly. What none of them can ask is whether the program computed anything. The three were found by reading. The proof-reading of version 1.14.0 read every toy with this in mind and found more: toys 9.3 and 11.2 can come out only one way, toy 36.3 typed in what it said it worked out, toy 56.1 compared four formulas with themselves, and two more rows of toy 74.1 are nought by construction. Each is mended or says so now. One reading by an AI is still not a guarantee. A partial gate looks possible for the narrowest form, a printed quantity whose value does not change when the toy's inputs are perturbed, and that would have caught all three. Until something like it exists, the honest statement is that this study does not know whether any remain.
 
@@ -87761,7 +87760,7 @@ The rows are there to help a reader find the physics, not to settle what Aristot
 Whitehead meant.
 
 **A nuclear spin bound is not a bound on every channel.** Section 22 reads Bollinger and
-colleagues' limit on a non-linear term in the $^9$Be$^+$ nuclear spin Hamiltonian as a
+colleagues' limit on a non-linear term in the ⁹Be⁺ nuclear spin Hamiltonian as a
 ceiling on what a signalling extension of quantum mechanics could carry. That step assumes
 the term the spectroscopy bounds is the term that would carry a message. A theory with a
 non-linearity that leaves nuclear spins alone would escape the bound entirely, and no
@@ -87838,7 +87837,7 @@ breaking point is already known it is given.
 
 Section 56 has the same idea among its new terms.
 
-$$\lambda_{\rm eff} = \lambda_{\rm CSL}\left(1 + \kappa\,\frac{\Phi}{\Phi_0}\right)$$
+$$\lambda_{\rm eff} = \lambda_{\rm CSL}\left(1 + \kappa\ \frac{\Phi}{\Phi_0}\right)$$
 
 $\Phi$ is integrated information, $\Phi_0$ a reference value, $\kappa$ the coupling between
 them. **Reading.** A system that is more integrated collapses its own superpositions faster.
@@ -87846,7 +87845,7 @@ them. **Reading.** A system that is more integrated collapses its own superposit
 must. **Where it breaks.** The germanium measurement bounds the rate at $5.2\times10^{-13}$ per
 second against the usual $10^{-16}$. What that buys is weaker than this page claimed until
 25 December 2026, and the correction is the interesting part. The bound a germanium experiment
-places is $\kappa \le 5{,}199\,\Phi_0/\Phi_{\rm Ge}$, not 5,199: the earlier figure assumed
+places is $\kappa \le 5{,}199\ \Phi_0/\Phi_{\rm Ge}$, not 5,199: the earlier figure assumed
 germanium sits at $\Phi = \Phi_0$, which is exactly what a crystal does not do. The whole point
 of the equation is that the extra term scales with integration, so a measurement on an
 unintegrated lump constrains it in proportion to the integration the lump has, and nobody has
@@ -87861,7 +87860,7 @@ integration-dependent term escapes every experiment that is cheap to do. This jo
 
 ### 2. The channel a fully accurate telepathy would need
 
-$$C = B\log_2\!\left(1 + \frac{S}{N}\right) \ge R$$
+$$C = B\log_2\left(1 + \frac{S}{N}\right) \ge R$$
 
 $B$ is the bandwidth, $S/N$ the signal against the noise it arrives in, $R$ the rate a thought
 carries. **Reading.** Shannon's capacity has to cover the rate, whatever the carrier is.
@@ -87883,7 +87882,7 @@ band.
 
 ### 3. The two-component account, as an equation
 
-$$M(t) = aC + bA(t), \qquad \operatorname{Var}(M) = b^2\operatorname{Var}(A)$$
+$$M(t) = aC + bA(t), \qquad \mathrm{Var}(M) = b^2\mathrm{Var}(A)$$
 
 $M$ is whatever is measured, $C$ the component held to be constant, $A(t)$ the one that varies
 by state, with $a$ and $b$ how much of each the measure picks up. **Reading.** If one component
@@ -88182,6 +88181,16 @@ ampersand, and for a count, saying what is counted.
 The pattern across these last three faults is one pattern. A check that reads the source cannot
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
+
+Version 1.15.2 changes no result, claim, toy or section. It repairs 342 formulas, out of about 4,000, that were right in
+the source and wrong on the page. They stood on 78 of the study's pages, and this time every published page was
+read back as GitHub had made it. The gate above had looked for only six of the characters that lose a backslash.
+A thin space, `\,`, left a stray comma in most of about 200 formulas, and 12 carried an exclamation mark after a logarithm or
+another function, which reads as a factorial and is not one. Three lost the break between two cases, three printed an
+error in red, and five were refused for one macro. Another 112 were not taken for formulas, mostly units
+such as a microvolt written as code against a number, so a reader saw dollar signs. No figure moved. The gate
+now holds every one of these shapes, on the finished pages as well as the sources. The short paper on lottery
+crowds carries a corrected date line, and the front page links the sliver game by name.
 
 Version 1.15.1 changes no result, claim, toy or section. It has a new front page, written for somebody who has never
 seen the study: one question, a moving picture, one thing to try, and then what turned up. The longer lists are folded
@@ -88511,7 +88520,7 @@ the paper does supply is the eccentricity its published data reaches, which boun
 retinotopic maps centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°, so a
 reanalysis could cover the early and middle curve and never the half-radius or the late rush.
 Over the range it does reach the shapes still separate well, 76.6 % against 48.7 % at 10°.
-Reading Duncan and Boynton confirmed their fit exactly, $M = 9.81\,\delta^{-0.83}$, and turned
+Reading Duncan and Boynton confirmed their fit exactly, $M = 9.81\ \delta^{-0.83}$, and turned
 up a limit that applies to all three magnification fits at once: theirs was fitted between 1.5°
 and 12°, and toy 14.2 runs it to 90°. Open check 57 records that, and that nobody has checked
 whether the other two fits are in the same position. The lesson is the one this study keeps
@@ -88724,11 +88733,11 @@ items, which clears the even-marginal figure and falls short of the uneven one, 
 to take its marginals from its own pilot rather than assume the 38. The published 38 is not
 withdrawn; it is now stated on the condition it always rested on.
 
-Three symbols gained the units they were missing. Section 3's collapse rate is in s$^{-1}$, the
-difference in integrated information in bits, and the free parameter in s$^{-1}$ bit$^{-2}$.
+Three symbols gained the units they were missing. Section 3's collapse rate is in s⁻¹, the
+difference in integrated information in bits, and the free parameter in s⁻¹ bit⁻².
 Sections 16 and 19 both wrote $\beta$ and neither defined it, for two quantities that are not the
 same: in 16 it is a thermal time, $\hbar/k_BT_H$, in seconds, and in 19 an inverse temperature,
-$1/k_BT$, in J$^{-1}$. Section 19's now carries a subscript so the two do not collide in the
+$1/k_BT$, in J⁻¹. Section 19's now carries a subscript so the two do not collide in the
 combined document.
 
 Three smaller faults go with them. Section 96 said three sources could not be read and listed
@@ -88782,11 +88791,11 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 |---|---|---|---|
 | 38, salt water, and the interface page | A 1 cm film of seawater attenuates a megahertz field by 0.39 dB, and a tenfold cut needs 51.8 cm | 0.39 dB is absorption alone; with the reflection at the surface counted, an unbroken 1 cm film gives 20.36 dB, and the sprinkle the practice uses gives 0.78 dB | Survives, on a different reason: coverage and continuity, not thickness |
 | Samplers, equation 2 | The claim and the record differ by about 1,500 in signal-to-noise | Bits a trial and bits a second are not the same unit; over the protocol's half-hour session the gap is $2.7\times10^{6}$ | Survives and strengthens, by about 1,800 times |
-| Samplers, equation 1 | The germanium bound leaves $\kappa$ at most 5,199 | The bound is $\kappa \le 5{,}199\,\Phi_0/\Phi_{\rm Ge}$, and nobody has computed $\Phi$ for a crystal, so the experiment may bound the term not at all | Does not survive. The equation has no measurable consequence and is kept as an example of one that escapes every cheap measurement |
+| Samplers, equation 1 | The germanium bound leaves $\kappa$ at most 5,199 | The bound is $\kappa \le 5{,}199\ \Phi_0/\Phi_{\rm Ge}$, and nobody has computed $\Phi$ for a crystal, so the experiment may bound the term not at all | Does not survive. The equation has no measurable consequence and is kept as an example of one that escapes every cheap measurement |
 | Samplers, equation 4 | A size distribution with many small releases and few large ones | A fixed threshold emptied completely gives one event size and no distribution; the heavy tail belongs to the branching model of toy 38.03 | Does not survive as stated. The waiting time survives |
 | Samplers, equation 4 | The 0.05 J in a thrown cup, so one release every 27.8 hours | Section 38 prices the cup at 1.031 J, so 573 hours | Survives, twenty times slower |
 | 36, the collective route | 116,790 observers finding nothing rules out any effect above 0.002 standard deviations | That sample is powered for 0.01, leaves an upper bound near 0.0075, and 0.002 needs 2,919,742, which the toy's own table already gave | Survives at the corrected effect size |
-| 36, the filter against the slice | The sign of the raw correlation between two dimensions decides between them, from data already collected | The covariance is $\operatorname{Var}(I)-\operatorname{Var}(S)$, so a real trade-off reads as a rise whenever shared intensity varies more; overall intensity has to be measured and partialled out | Survives as a test, at 35 subjects instead of 34, and stops being answerable from existing data |
+| 36, the filter against the slice | The sign of the raw correlation between two dimensions decides between them, from data already collected | The covariance is $\mathrm{Var}(I)-\mathrm{Var}(S)$, so a real trade-off reads as a rise whenever shared intensity varies more; overall intensity has to be measured and partialled out | Survives as a test, at 35 subjects instead of 34, and stops being answerable from existing data |
 | The profile page | 8.56 µW is 508 times below the best measurement floor | 116,822 times below 1 W. The 508 belongs to the 1.97 mW rung of the same ladder | Survives and strengthens by 230 times |
 | 13, the core formula | Every localised field falls as $1/r^2$ or faster in amplitude | A radiated field falls as $1/r$; only the near-zone dipole falls faster. The old wording also disagreed with section 22 | Survives. The correction loosens the bound in the hypothesis's favour and the brain's field is the near-zone case anyway |
 | 31, the xenon isotope result | Labelled Established | Labelled Contested. The paper does not say whether its ± are deviations or standard errors, and on the standard-error reading the comparison it measured stands at about 1.35 standard errors | The measurement stands and what it establishes does not. Sections 1 to 6 lose their firmest support |
@@ -88806,7 +88815,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 38, fresh water | Fresh water should work a tenth as well as brine | 96 times less for a droplet film and 26 times less for an unbroken 1 cm sheet. A tenth is the ratio of skin depths, not of attenuations | Survives as a graded prediction, which is what a blind comparison would show |
 | 2, the cost of an exact $\Phi$ | An hour of the machine that built this README reaches about fifteen nodes and a year about twenty-two, from a wall-clock timing the toy measured and printed | Fifteen and twenty-one, computed at a stated reference rate of $10^{-7}$ s per evaluation. The toy still measures its own rate and checks it against the reference, and prints no wall-clock number | Survives, one node lower. See below: this is the fault that kept the build from reproducing itself |
 | 37, the channel nudge | $\delta = 0.01$ gives 8.56 µW | The equation with $\delta = 0.01$ gives 17.1 µW. 8.56 µW is $\delta = 0.005$, the one per cent read as a relative shift, which is what the toy computes | Survives: the objection fails by five orders on either reading |
-| 9, the agent kernel | $E = P\,D\,A$ is the experience-to-experience kernel | $E = D\,A\,P$. $PDA$ composes to a world-to-world kernel and gives $\pi=(0.519,0.481)$ with $h=0.967$, not the (0.563, 0.437) and 0.956 the page quotes | Survives: the toy always computed $DAP$, and only the printed equation was wrong |
+| 9, the agent kernel | $E = P\ D\ A$ is the experience-to-experience kernel | $E = D\ A\ P$. $PDA$ composes to a world-to-world kernel and gives $\pi=(0.519,0.481)$ with $h=0.967$, not the (0.563, 0.437) and 0.956 the page quotes | Survives: the toy always computed $DAP$, and only the printed equation was wrong |
 | 20, the absence tests | A margin of half the claimed effect takes 1,060 sessions an arm, and a margin of 0.05 takes 4,672 | 1,350 and 5,952. An equivalence test at true equality needs both of its one-sided tests to pass, which costs 27 per cent more than detection at the same margin | Survives, and strengthens: the bilking arm is dearer still |
 | 30, the cross-species margins | Agreement within five points costs 2,033 trials an arm, within ten 508, within fifteen 226, and the deciding version 6,099 | 2,590, 648, 288 and 7,771, by the same equivalence correction | Survives, and strengthens: the asymmetry in cost is larger than the page claimed |
 | 39, the target-fact study | 113 experiencers at a one-in-ten reporting rate, which is 1.8 years across 25 hospitals | 29, which is half a year. The 0.1 per cent floor is a known rate and not a sampled arm, so the test is one-sample; and at that floor the normal approximation fails badly, so the count is now exact | Survives, and strengthens: the study is four times cheaper than claimed |
@@ -88828,8 +88837,8 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 8, the falsifier's two thresholds | A decoherence channel needs an effective exponent of 20 or more, and the measured $Q_{10}$ values imply 0.6 to 1.2 eV | 13 or more, and 0.3 to 1.1 eV. Both floors came from the central values alone; the 13 to 7 °C value is published as $2.19\pm0.59$, and at its low end the slope is 13.3 and the energy 0.32 eV | Survives, and the falsifier is easier to meet than the page claimed. The 0.6 was already wrong at the central values, where the lowest energy is 0.54 eV |
 | 8, the saturated scattering rate | Toy 8.3 reports $10^{-13}$ s at 1 nm, set beside Tegmark's $10^{-13}$ s for a microtubule kink | The same figure, but at 1 nm the separation is 152 times the thermal wavelength, so the rate has saturated and the toy is reporting $1/\gamma$ for the $10^{13}$ per second it is given as an order-of-magnitude input | Survives as a consistency check on the saturation picture. It was never an independent estimate of the microtubule figure, and the page no longer reads as though it were |
 | 3, the shared bound with the telepathy sections | The three-slit bound constrains both areas at once, so an observer-collapse mechanism cannot be the telepathy carrier, and a tighter multi-path measurement is the joint falsifier | The Sorkin parameter bounds multi-path interference, which is one kind of Born-rule departure, not outcome bias. A mind biasing which outcome occurs without extra interference leaves $\kappa$ untouched | Does not survive as a joint limit. The overlap is suggestive, the conclusion about the carrier is withdrawn, and no joint falsifier is cited |
-| Toy 3.2, the purity column | The whole chain is still pure at every stage | $|\langle\psi|\psi\rangle|^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
-| Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $|\langle+|+\rangle|^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
+| Toy 3.2, the purity column | The whole chain is still pure at every stage | $\lvert\langle\psi\vert\psi\rangle\rvert^2$ is 1 for any normalised state, so the column was an identity printed as a result. It now prints $S(\text{system})$, 0 then 0.88 bits, and $I(\text{system};\text{apparatus})$, 0 then 1.76 then 0.88 bits | Survives, and says more: the fall from 1.76 to 0.88 bits is the coherence moving outward to the observer |
+| Toy 3.3, the unitary arm | Wigner's '+' rate with a unitary friend is 1.000 against a theory of 1.00 | The unitary lab state is the '+' state, so the probability is $\lvert\langle+\vert+\rangle\rvert^2$ and sampling against 1 cannot return anything else. The collapse arm, 0.493 against 0.50, is a real draw | Survives: the contrast between the two arms is the point, and only one of them was ever computed |
 | 1, the XENONnT bound | $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), with no entry for XENONnT anywhere in the sources list | The same figure, now read from the paper's own full text and cited: XENON Collaboration 2026, *Physical Review Letters* 136(12), 120201. The 95 % limit, $R_0>4.5\times10^{-10}$ m, is given beside it | Survives, and was correct all along. What was missing was any way for a reader to check it, which is the part a study of this kind cannot be missing |
 | README figure and 17, the looming test | The bright region grows as the observer moves in, as the reports describe, so three candidates are ruled out | The same comparison, now stated as conditional on the growth trait, with the weight behind that trait given where the claim is made: Drab (1981) alone coded it, 22 of 30, in a sample that was not NDE-specific and that this study has read second-hand | Survives as a conditional. "As the reports describe" did not: it stood for one source and read as a settled body of evidence |
 | README figure caption | Six candidate explanations, one per rendering | Six renderings of five scored candidates; the photon ring is a second view of the black hole rather than a candidate of its own | Survives. The count was wrong on the study's own front page, and in the one figure most readers will see |
@@ -89018,7 +89027,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.15.1, built 2026-12-31. Not peer reviewed.
+Working draft v1.15.2, built 2026-12-31. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -89228,7 +89237,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Timmel, C. R., Till, U., Brocklehurst, B., McLauchlan, K. A. & Hore, P. J. (1998). Effects of weak magnetic fields on free radical recombination reactions. *Molecular Physics* 95(1), 71–89.
 - Smith, J., Zadeh-Haghighi, H., Salahub, D. & Simon, C. (2021). Radical pairs may play a role in xenon-induced general anesthesia. *Scientific Reports* 11(1), 6287. doi:10.1038/s41598-021-85673-w. Abstract read: a model, not an experiment. It proposes that the xenon nuclear spin influences the recombination of a naturally occurring radical pair and reports that the model reproduces the isotopic dependence Li et al. (2018) measured in mice. The full text was not read, so this study does not state which radical pair the model assumes.
 - Zadeh-Haghighi, H., Siguenza, C. R., Smith, R. P., Simon, C. & Craddock, T. J. A. (2026). Tubulin polymerization dynamics are influenced by magnetic isotope effects consistent with the radical pair mechanism. *Science Advances* 12(7), eady8317. doi:10.1126/sciadv.ady8317. Abstract read: experiments and simulations on magnesium isotope substitution in microtubule polymerization; an isotope-dependent effect attributed to nuclear spin, enhanced under an applied weak 3 mT field, with a radical-pair model in quantitative agreement. The abstract gives no effect size and no sample size, so this study quotes neither. The full text was not read.
-- Rishabh, R., Vučković, J., Zadeh-Haghighi, H., Beane, W. S. & Simon, C. (2026). Verification of quantum biological predictions for weak magnetic field effects on superoxide in planarians. *PNAS Nexus* 5(5), pgag152. doi:10.1093/pnasnexus/pgag152. Abstract read: a radical-pair model predicted raised superoxide both in a hypomagnetic field and above about 500 $\mu$T, and the experiments confirmed it; the abstract also records that blastema size does not follow the same pattern, and that the identities of the radicals are still unknown. The full text was not read.
+- Rishabh, R., Vučković, J., Zadeh-Haghighi, H., Beane, W. S. & Simon, C. (2026). Verification of quantum biological predictions for weak magnetic field effects on superoxide in planarians. *PNAS Nexus* 5(5), pgag152. doi:10.1093/pnasnexus/pgag152. Abstract read: a radical-pair model predicted raised superoxide both in a hypomagnetic field and above about 500 µT, and the experiments confirmed it; the abstract also records that blastema size does not follow the same pattern, and that the identities of the radicals are still unknown. The full text was not read.
 - Zadeh-Haghighi, H., Bertolesi, G. E., McFarlane, S. & Simon, C. (2026). Magnetosensitivity of amphibian morphological pigmentation is light and eye dependent and consistent with the radical pair mechanism. *Science Advances* 12(50), eaek3185. doi:10.1126/sciadv.aek3185. Abstract read: weak fields modulated the number of perioptic melanophores in *Xenopus laevis* tadpoles in a field-strength-dependent way, the response required light and intact eyes, and the dependence was quantitatively consistent with a radical-pair model. No numbers are given in the abstract. The full text was not read.
 - Hore, P. J. & Mouritsen, H. (2016). The radical-pair mechanism of magnetoreception. *Annual Review of Biophysics* 45, 299–344.
 - Ritz, T., Thalau, P., Phillips, J. B., Wiltschko, R. & Wiltschko, W. (2004). Resonance effects indicate a radical-pair mechanism for avian magnetic compass. *Nature* 429, 177–180.
@@ -89305,7 +89314,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Adams, D. L., Sincich, L. C. & Horton, J. C. (2007). Complete pattern of ocular dominance columns in human primary visual cortex. *Journal of Neuroscience* 27(39), 10391-10403. doi: [10.1523/JNEUROSCI.2923-07.2007](https://doi.org/10.1523/JNEUROSCI.2923-07.2007). Abstract read through PubMed. Cited in open check 57.
 - Martial, C. et al. (2020). The Near-Death Experience Content (NDE-C) scale: development and psychometric validation. *Consciousness and Cognition* 86, 103049. Item list read through a summary.
 - Holden, J. M. & Loseu, S. (2015). Shedding light on the tunnel and light in near-death experiences: a case study. *Journal of Near-Death Studies* 34(1), 27–43. A single case, one man with a G-force, a near-death and an after-death experience, which is the source of the claim that the first dimmed where the others stayed bright. The authors name the sample of one as a limitation. Read as its record and its quoted passages.
-- Duncan, R. O. & Boynton, G. M. (2003). Cortical magnification within human primary visual cortex correlates with acuity thresholds. *Neuron* 38, 659–671. Read in full. Its power-law fit is confirmed here as $M = 9.81\,\delta^{-0.83}$, averaged across ten observers, and it was fitted between a most foveal stimulus at 1.5° and a most peripheral one at 12°, so toy 14.2 applies it well outside the range it was fitted over (open check 57).
+- Duncan, R. O. & Boynton, G. M. (2003). Cortical magnification within human primary visual cortex correlates with acuity thresholds. *Neuron* 38, 659–671. Read in full. Its power-law fit is confirmed here as $M = 9.81\ \delta^{-0.83}$, averaged across ten observers, and it was fitted between a most foveal stimulus at 1.5° and a most peripheral one at 12°, so toy 14.2 applies it well outside the range it was fitted over (open check 57).
 - Schira, M. M. et al. (2007). Two-dimensional mapping of the central and parafoveal visual field to human visual cortex. *Journal of Neurophysiology* 97(6), 4284. doi: [10.1152/jn.00972.2006](https://doi.org/10.1152/jn.00972.2006). A later fit of human cortical magnification, $19.2/(E+0.77)$, used in toy 14.2 only to show that the shape of the predicted expansion does not depend on which fit is taken. Read as its fitted constants reported elsewhere, not as a paper.
 - Martial, C. et al. (2017). Temporality of features in near-death experience narratives. *Frontiers in Human Neuroscience* 11, 311. doi: [10.3389/fnhum.2017.00311](https://doi.org/10.3389/fnhum.2017.00311). 154 near-death narratives coded for the order of their features, cited in section 14 and open check 53 for what has and has not been coded. Read as its record.
 - Whinnery, J. E. (1997). Psychophysiologic correlates of unconsciousness and near-death experiences. *Journal of Near-Death Studies* 15(4), 231–258.
@@ -89349,7 +89358,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Touboul, P., Métris, G., Rodrigues, M., Bergé, J. et al. (2022). MICROSCOPE mission: final results of the test of the equivalence principle. *Physical Review Letters* 129(12), 121102. arXiv:2209.15487. Published version: doi:10.1103/PhysRevLett.129.121102.
 - Bain, A. C. & Meaney, D. F. (2000). Tissue-level thresholds for axonal damage in an experimental model of central nervous system white matter injury. *Journal of Biomechanical Engineering* 122(6), 615–622. doi:10.1115/1.1324667. The source of the strain thresholds in section 16 and toy 16.2. In vivo stretch of the adult male guinea pig optic nerve, 70 animals at seven displacements, with logistic regression and ROC curves; Lagrangian strain thresholds of 0.14 conservative, 0.21 optimal and 0.34 liberal for morphological damage, and 0.13, 0.18 and 0.28 for electrophysiological impairment. Abstract read; the figures above are the authors' own, quoted from it.
 - Budday, S., Sommer, G., Birkl, C., Langkammer, C., Haybaeck, J., Kohnert, J., Bauer, M., Paulsen, F., Steinmann, P., Kuhl, E. & Holzapfel, G. A. (2017). Mechanical characterization of human brain tissue. *Acta Biomaterialia* 48, 319–340. doi:10.1016/j.actbio.2016.10.036 (e-pub 27 October 2016). The source of the brain's elastic modulus in toy 16.2: shear, compression and tension on the same human specimen, fitted with a modified one-term Ogden model giving a shear modulus of 0.4 to 1.4 kPa. Abstract read. The step from shear modulus to Young's modulus, $E=3G$ for an incompressible solid, is this study's own and is stated in the toy.
-- Misner, C. W., Thorne, K. S. & Wheeler, J. A. (1973). *Gravitation*. W. H. Freeman. Listed for context only. The study had cited it for the late-time luminosity of a collapsing body, $L\propto e^{-t/(3\sqrt3\,GM/c^3)}$, but could not confirm the section or equation; section 16 now derives that rate from the circular null orbit instead (toy 16.1), so nothing here rests on this book.
+- Misner, C. W., Thorne, K. S. & Wheeler, J. A. (1973). *Gravitation*. W. H. Freeman. Listed for context only. The study had cited it for the late-time luminosity of a collapsing body, $L\propto e^{-t/(3\sqrt3\ GM/c^3)}$, but could not confirm the section or equation; section 16 now derives that rate from the circular null orbit instead (toy 16.1), so nothing here rests on this book.
 - Weinberg, S. (1964). Photons and gravitons in S-matrix theory: derivation of charge conservation and equality of gravitational and inertial mass. *Physical Review* 135(4B), B1049–B1056.
 - Gregory, R. & Laflamme, R. (1993). Black strings and p-branes are unstable. *Physical Review Letters* 70(19), 2837–2840.
 - Chamblin, A., Hawking, S. W. & Reall, H. S. (2000). Brane-world black holes. *Physical Review D* 61(6), 065007.
@@ -89503,7 +89512,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Gisin, N. (1990). Weinberg's non-linear quantum mechanics and supraluminal communications. *Physics Letters A* 143, 1. Cited from the same reference list; the paper itself was not read.
 - Abrams, D. S. & Lloyd, S. (1998). Nonlinear quantum mechanics implies polynomial-time solution for NP-complete and #P problems. *Physical Review Letters* 81, 3992. doi:10.1103/PhysRevLett.81.3992.
 - Bollinger, J. J., Heinzen, D. J., Itano, W. M., Gilbert, S. L. & Wineland, D. J. (1991). Atomic physics tests of nonlinear quantum mechanics. In *Atomic Physics 12* (AIP), 461-480.
-- Bollinger, J. J., Heinzen, D. J., Itano, W. M., Gilbert, S. L. & Wineland, D. J. (1989). Test of the linearity of quantum mechanics by rf spectroscopy of the $^9$Be$^+$ ground state. *Physical Review Letters* 63, 1031–1034. doi:10.1103/PhysRevLett.63.1031. The measurement behind the limit of $2.4\times10^{-20}$ eV in the review above. Checked against its PubMed record and a report of it in *Physics Today* 42(10), 20 (1989); the paper itself was not opened.
+- Bollinger, J. J., Heinzen, D. J., Itano, W. M., Gilbert, S. L. & Wineland, D. J. (1989). Test of the linearity of quantum mechanics by rf spectroscopy of the ⁹Be⁺ ground state. *Physical Review Letters* 63, 1031–1034. doi:10.1103/PhysRevLett.63.1031. The measurement behind the limit of $2.4\times10^{-20}$ eV in the review above. Checked against its PubMed record and a report of it in *Physics Today* 42(10), 20 (1989); the paper itself was not opened.
 - Planck Collaboration (2020). Planck 2018 results I: overview and the cosmological legacy of Planck. *Astronomy & Astrophysics* 641, A1. arXiv:1807.06205. Published version: doi:10.1051/0004-6361/201833880.
 - U.S. Department of Defense (2020). *Global Positioning System Standard Positioning Service Performance Standard*, 5th edition, April 2020. Section 3.4.4 and Table 3.4-4 assert a 95 % global average UTC offset error of 40 ns or less; read through the gps.gov copy, whose text extraction did not reach the table itself, so the 40 ns figure here is the one the 2019 performance analysis quotes as the standard it tests against.
 - Applied Research Laboratories, The University of Texas at Austin (2020). *An Analysis of Global Positioning System (GPS) Standard Positioning Service Performance for 2019*, Technical Report TR-SGL-20-02, 14 May 2020. Section 3.2.8 and Table 3.6 report monthly 95th-percentile global average UTC offset errors from 1.149 ns (January) to 2.198 ns (June), against the standard's 40 ns.
@@ -89516,7 +89525,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Clauser et al. (1969), as in section 24.
 - Libet et al. (1983), Soon et al. (2008), Schurger, Sitt & Dehaene (2012) and Dalkvist, Westerlund & Bierman (2002), as in section 20.
 - Valentini (1991) and Tolman (1917) are listed under section 13; Polchinski (1991) under section 21; Touboul et al. (2022) under section 16; Morris & Thorne (1988) under section 14; Maldacena (1998) under section 23 and Maldacena & Susskind (2013) under section 12; Randall & Sundrum (1999) and Lee et al. (2020) under section 23, the second read through arXiv:2002.11761 for the bounds quoted here. Published version: doi:10.1103/PhysRevLett.124.101101.
-- Hu, W., Lawson, M., Budker, D., Figueroa, N. L., Jackson Kimball, D. F., Mills, A. P. & Voigt, C. (2020). A network of precision gravimeters as a detector of matter with feeble nongravitational coupling. *European Physical Journal D*. doi:10.1140/epjd/e2020-10069-8. arXiv:1912.01900. [The preprint was read for the instrument figure used here, the $10^{-3}\ \mathrm{nm\,s^{-2}}$ resolution its section 4 quotes as the manufacturer's specification for an observatory superconducting gravimeter. That is a specification quoted in a paper, not a measurement the paper makes, and this study uses it only as the scale of what such an instrument resolves. The journal was identified from the DOI registered on the arXiv record; the publisher's own page was not opened.]
+- Hu, W., Lawson, M., Budker, D., Figueroa, N. L., Jackson Kimball, D. F., Mills, A. P. & Voigt, C. (2020). A network of precision gravimeters as a detector of matter with feeble nongravitational coupling. *European Physical Journal D*. doi:10.1140/epjd/e2020-10069-8. arXiv:1912.01900. [The preprint was read for the instrument figure used here, the $10^{-3}\ \mathrm{nm\ s^{-2}}$ resolution its section 4 quotes as the manufacturer's specification for an observatory superconducting gravimeter. That is a specification quoted in a paper, not a measurement the paper makes, and this study uses it only as the scale of what such an instrument resolves. The journal was identified from the DOI registered on the arXiv record; the publisher's own page was not opened.]
 
 **23. Higher dimensions**
 
@@ -89543,7 +89552,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 
 - Rubin, V. C. & Ford, W. K. (1970). Rotation of the Andromeda nebula from a spectroscopic survey of emission regions. *Astrophysical Journal* 159, 379–403.
 - Navarro, J. F., Frenk, C. S. & White, S. D. M. (1996). The structure of cold dark matter halos. *Astrophysical Journal* 462, 563–575.
-- Clowe, D., Bradač, M., Gonzalez, A. H., Markevitch, M., Randall, S. W., Jones, C. & Zaritsky, D. (2006). A direct empirical proof of the existence of dark matter. *Astrophysical Journal* 648(2), L109–L113. doi:10.1086/508162. arXiv:astro-ph/0608407, submitted 19 August 2006. Title, the seven authors and the abstract read from the arXiv record in the fourth review; the 8$\sigma$ offset between the lensing and baryonic mass peaks in 1E0657-558 is the paper's own figure. The volume and first page come from the ADS record (2006ApJ...648L.109C), not from the paper itself.
+- Clowe, D., Bradač, M., Gonzalez, A. H., Markevitch, M., Randall, S. W., Jones, C. & Zaritsky, D. (2006). A direct empirical proof of the existence of dark matter. *Astrophysical Journal* 648(2), L109–L113. doi:10.1086/508162. arXiv:astro-ph/0608407, submitted 19 August 2006. Title, the seven authors and the abstract read from the arXiv record in the fourth review; the $8\sigma$ offset between the lensing and baryonic mass peaks in 1E0657-558 is the paper's own figure. The volume and first page come from the ADS record (2006ApJ...648L.109C), not from the paper itself.
 - Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. *Physics Physique Физика* 1(3), 195–200, published 4 November 1964. doi:10.1103/PhysicsPhysiqueFizika.1.195. Earlier drafts gave the journal as *Physics*, its usual short form; the full name is restored here. The journal and the publication date were confirmed from the American Physical Society's own history page in the fourth review, and the volume and first page from the identifier in its link to the paper. The end page comes from secondary lists, and the text was not re-read.
 - Clauser, J. F., Horne, M. A., Shimony, A. & Holt, R. A. (1969). Proposed experiment to test local hidden-variable theories. *Physical Review Letters* 23, 880–884.
 - Hensen, B., Bernien, H., Dréau, A. E., Reiserer, A., Kalb, N., Blok, M. S., Ruitenberg, J., Vermeulen, R. F. L., Schouten, R. N., Abellán, C., Amaya, W., Pruneri, V., Mitchell, M. W., Markham, M., Twitchen, D. J., Elkouss, D., Wehner, S., Taminiau, T. H. & Hanson, R. (2015). Loophole-free Bell inequality violation using electron spins separated by 1.3 kilometres. *Nature* 526(7575), 682–686 (e-pub 21 October 2015). doi:10.1038/nature15759. Abstract read in the fourth review: 245 trials, $S=2.42\pm0.20$ against the CHSH bound $S\le2$, state fidelity $0.92\pm0.03$, and a null-hypothesis probability of at most 0.039. Those are the authors' own figures.
@@ -89689,7 +89698,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - The holographic bound, the relativity of simultaneity and the two-sided power formula are standard results and are not separately cited. The 357-bit address, the four sources of knowing and the never-witnessed arm come from section 32; the carriers, the preferred-frame signature and the loop-closing test from section 22; the three levels of mind-reading and the aperture result from section 13; the scrambling arithmetic from section 16; the readiness potential timing from section 20; the pool-size curve from section 24; and the 10 bits a second of human report from section 31.
 - Zhu, L., Liu, Q., Zhao, H.-H. et al. (2018). Test of the equivalence principle with chiral masses using a rotating torsion pendulum. *Physical Review Letters* 121, 261101. doi: [10.1103/PhysRevLett.121.261101](https://doi.org/10.1103/PhysRevLett.121.261101). Abstract read through PubMed: left- and right-handed quartz fall alike, $\eta=(-1.2\pm2.8\pm3.0)\times10^{-13}$.
 - Hall, M. J. W., Deckert, D.-A. & Wiseman, H. M. (2014). Quantum phenomena modelled by interactions between many classical worlds. *Physical Review X* 4, 041013. doi: [10.1103/PhysRevX.4.041013](https://doi.org/10.1103/PhysRevX.4.041013), arXiv:1402.6144. Abstract read through the arXiv record: the worlds interact by mutual repulsion, each world's properties are "determined by the classical configuration of its particles and fields", the model reproduces Ehrenfest's theorem, wavepacket spreading, barrier tunnelling and zero-point energy, and the abstract states no prediction that differs from standard quantum mechanics. The full text was not read, so whether a finite number of worlds leaves measurable room is unchecked here.
-- Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy & Astrophysics* 641, A6. doi: [10.1051/0004-6361/201833910](https://doi.org/10.1051/0004-6361/201833910), arXiv:1807.06209. Abstract read: $100\theta_*=1.0411\pm0.0003$, $n_s=0.965\pm0.004$, $\tau=0.054\pm0.007$, $H_0=67.4\pm0.5$ km/s/Mpc and $\Omega_m=0.315\pm0.007$. The abstract does not quote the scalar amplitude or the recombination redshift, so neither is used here.
+- Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. *Astronomy & Astrophysics* 641, A6. doi: [10.1051/0004-6361/201833910](https://doi.org/10.1051/0004-6361/201833910), arXiv:1807.06209. Abstract read: $100\theta_\ast=1.0411\pm0.0003$, $n_s=0.965\pm0.004$, $\tau=0.054\pm0.007$, $H_0=67.4\pm0.5$ km/s/Mpc and $\Omega_m=0.315\pm0.007$. The abstract does not quote the scalar amplitude or the recombination redshift, so neither is used here.
 - Planck Collaboration (2020). Planck 2018 results. IX. Constraints on primordial non-Gaussianity. arXiv:1905.05697. Abstract read: $f_{NL}^{local}=-0.9\pm5.1$, $f_{NL}^{equil}=-26\pm47$ and $f_{NL}^{ortho}=-38\pm24$ at 68 % CL, statistical. The record read gives no journal reference.
 - Planck Collaboration (2020). Planck 2018 results. VII. Isotropy and statistics of the CMB. doi: [10.1051/0004-6361/201935201](https://doi.org/10.1051/0004-6361/201935201), arXiv:1906.02552. Abstract read: the temperature statistics agree with earlier releases and with the Gaussian predictions of the standard model while confirming several large-scale anomalies, and in polarization at $\ell\lesssim400$ the authors claim no clear detections of cosmological non-Gaussianity or of anomalies corresponding to those seen in temperature. The record read gives no journal reference, only the DOI.
 
@@ -89720,7 +89729,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 
 - Batthyány, A. & Greyson, B. (2021). Spontaneous remission of dementia before death: results from a study on paradoxical lucidity. *Psychology of Consciousness: Theory, Research, and Practice* 8(1), 1–8. doi:10.1037/cns0000259. Read through a summary of the full text: 124 dementia cases from an online survey of carers; 69 of the 123 with a date died within a day and 46 more within a week.
 - Adams, F. C. & Laughlin, G. (1997). A dying universe: the long-term fate and evolution of astrophysical objects. *Reviews of Modern Physics* 69, 337. doi:10.1103/RevModPhys.69.337. arXiv:astro-ph/9701131. [Read; the stelliferous era is given as cosmological decades 5.5 to 14, with normal star formation essentially ceased by $\eta\approx14$ and the lowest-mass stars burning hydrogen on an $\eta=13$ scale.]
-- Dyson, F. J. (1979). Time without end: physics and biology in an open universe. *Reviews of Modern Physics* 51(3), 447. doi:10.1103/RevModPhys.51.447. [Read; the biological scaling hypothesis makes metabolic rate proportional to $QT^2$ and subjective time proportional to $\int T\,dt$. The exponents of $Q$ are garbled in the available scan, so $Q$ is cited through Krauss & Starkman's statement of it rather than from this text.]
+- Dyson, F. J. (1979). Time without end: physics and biology in an open universe. *Reviews of Modern Physics* 51(3), 447. doi:10.1103/RevModPhys.51.447. [Read; the biological scaling hypothesis makes metabolic rate proportional to $QT^2$ and subjective time proportional to $\int T\ dt$. The exponents of $Q$ are garbled in the available scan, so $Q$ is cited through Krauss & Starkman's statement of it rather than from this text.]
 - Krauss, L. M. & Starkman, G. D. (2000). Life, the universe, and nothing: life and death in an ever-expanding universe. *Astrophysical Journal* 531, 22. doi:10.1086/308434. arXiv:astro-ph/9902189. [Read; "the total information recoverable by any civilization over the entire history of our universe is finite" and, assuming consciousness has a physical computational basis, "life cannot be eternal". Their route is Dyson's $T^2$ metabolic scaling, not Landauer's limit, and they note the horizon radiation "cannot be extracted for useful work without tapping the vacuum energy itself".]
 - Radoš, M., Judaš, M. & Kostović, I. (2006). In vitro MRI of brain development. *European Journal of Radiology* 57(2), 187-198. doi:10.1016/j.ejrad.2005.11.019. [Abstract read; postovulatory weeks throughout: trilaminar wall at 10, fetal lamination 15 to 22, the developmental peak of transient features at 22 to 26 from the accumulation of waiting afferent axons, laminar blurring 27 to 30.]
 - Kostović, I. & Judaš, M. (2010). The development of the subplate and thalamocortical connections in the human foetal brain. *Acta Paediatrica* 99(8), 1119-1127. doi:10.1111/j.1651-2227.2010.01811.x. [Abstract read; from more than 500 prenatal brains, the engagement of waiting thalamocortical axons with the cortical plate is "the main connectivity event in the late foetus and preterm infant".]

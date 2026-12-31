@@ -8,14 +8,14 @@ Karl Friston's free-energy principle says that any system that keeps itself in a
 
 ### Core formula
 
-$$F(q)=\sum_s q(s)\big[\ln q(s)-\ln p(o,s)\big]=\underbrace{-\ln p(o)}_{\text{surprise}}+D_{\mathrm{KL}}\big(q(s)\,\|\,p(s\mid o)\big)\ \ge -\ln p(o)$$
+$$F(q)=\sum_s q(s)\big[\ln q(s)-\ln p(o,s)\big]=\underbrace{-\ln p(o)}_{\text{surprise}}+D_{\mathrm{KL}}\big(q(s)\ \Vert\ p(s\mid o)\big)\ \ge -\ln p(o)$$
 
 - $o$: observations; $s$: hidden states of the world; $q(s)$: the system's belief.
 - $p(o,s)$: generative model; $p(s\mid o)$: exact posterior.
 
 Because the KL term is never negative, $F$ is an upper bound on surprise and reaches it exactly when $q$ is the posterior (toy 6.1 checks this numerically: minimum $F=1.2208$ nats, equal to the surprise). For Gaussian beliefs, gradient descent on $F$ gives neural update rules driven by precision-weighted prediction errors (Bogacz 2017):
 
-$$\dot\varphi=\frac{v_p-\varphi}{\Sigma_p}+\frac{u-g(\varphi)}{\Sigma_u}\,g'(\varphi)$$
+$$\dot\varphi=\frac{v_p-\varphi}{\Sigma_p}+\frac{u-g(\varphi)}{\Sigma_u}\ g'(\varphi)$$
 
 - $\varphi$: current estimate; $v_p$, $\Sigma_p$: prior mean and variance; $u$: sensory sample; $\Sigma_u$: sensory variance; $g$: how hidden causes generate input.
 

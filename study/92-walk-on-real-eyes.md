@@ -14,16 +14,16 @@
 
 ### Core formula
 
-$$\underbrace{\Omega=\iint K\,dA}_{\text{known}}\qquad\underbrace{\Omega=360^\circ-\frac{dC}{d\rho}}_{\text{the same thing, by counting}}$$
+$$\underbrace{\Omega=\iint K\ dA}_{\text{known}}\qquad\underbrace{\Omega=360^\circ-\frac{dC}{d\rho}}_{\text{the same thing, by counting}}$$
 
 $\Omega$ is the turn and $K$ the curving of the ground inside the ring **[E]**. $C$ is the length of the ring in steps a person can just tell, and $\rho$ how many such steps it lies from grey. On level ground the ring gains 6.28 steps, 360 degrees' worth, for each step outward. So nobody has to carry an arrow. It is enough to compare steps.
 
 **Where the turn comes from [P].** The eye sends colour on along two dials, $x$ and $y$, roughly red against green and blue against yellow. Let each dial's smallest step grow with its own reading and, by a share $m$, with the other's:
 
-$$g=\frac{dx^2}{1+x^2+m\,y^2}+\frac{dy^2}{1+m\,x^2+y^2}$$
+$$g=\frac{dx^2}{1+x^2+m\ y^2}+\frac{dy^2}{1+m\ x^2+y^2}$$
 
 - With $m=0$ each dial minds its own business and the turn is exactly zero on every ring, however uneven the steps are.
-- With $m=1$ it is $360\,r^2/(1+r^2)$ degrees, which is 180 at $r=1$ and 288 at $r=2$.
+- With $m=1$ it is $360\ r^2/(1+r^2)$ degrees, which is 180 at $r=1$ and 288 at $r=2$.
 - So the turn is a reading of $m$: **how far one kind of colour disturbs the other.**
 
 ### What was done

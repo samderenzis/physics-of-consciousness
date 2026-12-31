@@ -152,6 +152,53 @@ def test_a_backslash_escape_inside_mathematics_is_caught(pages, formula, why):
     assert gate.main() == 1, why
 
 
+# Version 1.15.2: a reader's picture showed a formula in a red box and a logarithm with a stray "!".
+# Reading every page back from GitHub found 342 formulas in these shapes.
+@pytest.mark.parametrize("line, words", [
+    (r"$$\kappa\,\frac{a}{b}$$", "strips the backslash"),
+    (r"- in a list, $C=B\log_2\!\left(1+x\right)$", "strips the backslash"),
+    (r"| a table | $a\;b$ |", "strips the backslash"),
+    (r"$D(q\|p)$", "strips the backslash"),
+    (r"$$\begin{cases}a & b\\ c & d\end{cases}$$", "strips the backslash"),
+    (r"$\operatorname{Var}(x)$", "refuses to draw"),
+    (r"a noise of 13.1 $\mu$V", "touches"),
+    (r"a rate in s$^{-1}$, as before", "touches"),
+    (r"a time (about $1/(2r)$), and then", "ends in a bracket"),
+    (r"| the overlap | $|\langle a|b\rangle|^2$ is 1 |", "no partner"),
+    (r"the scale $M_*$ and again $M_*$", r"use \ast"),
+    ("where $\\mathrm{BF}_{01}$ runs\nto 4.9, and $\\mathrm{BF}_{01}>3$ holds", "underscore"),
+])
+def test_a_shape_that_github_breaks_is_caught(pages, line, words):
+    gate, folder = pages
+    write(folder, line)
+    faults, _ = gate.check(line)
+    assert faults and any(words in said for _, said in faults), faults
+    assert gate.main() == 1
+
+
+@pytest.mark.parametrize("line", [
+    r"$$C=B\log_2\left(1+\frac SN\right)\ \ge\ R,\qquad D(q\ \Vert\ p)$$",
+    r"$\mathrm{Var}(x)$, $M_\ast$ and $\mathrm{PCI}^{\ast}$: 13.1 µV (or $2.4\times10^{5}$).",
+    r"| $\lvert\langle a\vert b\rangle\rvert^2$ | $n_a$ and $n_b$ |",
+    r"where $\mathrm{BF}_ {01}$ runs to 4.9, and $\mathrm{BF}_ {01}>3$ holds",
+    "The agency paid $874 for a first try, then $50,000, and about $20 million was spent, $11 million of it late.",
+    r"`$a\,b$` in code, and `docs/a_b_c.md` beside [a link](x/_y_.md) and $a_b$",
+])
+def test_a_shape_that_github_draws_is_left_alone(pages, line):
+    gate, _ = pages
+    assert gate.check(line)[0] == []
+
+
+def test_the_shared_table_shows_whole_formulas():
+    """The file holds what to search for, which can begin inside a formula. The page must not."""
+    spec = importlib.util.spec_from_file_location("build", os.path.join(ROOT, "tools", "build_readme.py"))
+    build = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(build)
+    assert build.whole_formula("0.48$ mm") == "$0.48$ mm"
+    assert build.whole_formula(r"2.9\times10^{42}") == r"$2.9\times10^{42}$"
+    assert build.whole_formula("1,932") == "1,932"
+
+
 def test_a_tag_like_less_than_is_caught(pages):
     gate, folder = pages
     write(folder, r"The condition $|L|<b$ holds.")

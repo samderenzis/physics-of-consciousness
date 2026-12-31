@@ -14,7 +14,7 @@ Five worlds with one odd rule each.
 
 ### Core formula
 
-**Why two ants can undo everything.** An ant's rule $T$ can be run exactly backwards. If two ants meet so that swapping them is the same as turning time round, $S\,T\,S^{-1}=T^{-1}$, then after a meeting at step $m$
+**Why two ants can undo everything.** An ant's rule $T$ can be run exactly backwards. If two ants meet so that swapping them is the same as turning time round, $S\ T\ S^{-1}=T^{-1}$, then after a meeting at step $m$
 
 $$\text{ground at step }(m+t)=\text{ground at step }(m-t)$$
 

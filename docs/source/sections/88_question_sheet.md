@@ -37,7 +37,7 @@ clear answers. For $p=0.7$ this rough form gives 37. Counting exactly, so that t
 
 **Two readers.** If two readers agree on a share $A$ of yes-or-no marks, each is right with chance $c=\tfrac12\left(1+\sqrt{2A-1}\right)$, and a real gap $G$ looks like
 
-$$G'=(2c-1)\,G=\sqrt{2A-1}\;G.$$
+$$G'=(2c-1)\ G=\sqrt{2A-1}\ G.$$
 
 **Worked:** at $A=0.80$ a gap of 20 points looks like 15.5, and 1.7 times the people are needed.
 

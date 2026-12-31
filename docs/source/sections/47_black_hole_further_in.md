@@ -12,7 +12,7 @@ Three results matter most. A horizon is a one-way street, and that makes it the 
 
 **The last question that gets an answer.** A half waiting outside at $r_{out}$ can answer a message that the falling half sends at $r_q$ only if
 
-$$\int_0^{r_q}\frac{r\,dr}{1+\sqrt r}\ \ge\ 2\,[r_*(r_{out})-r_*(r_q)],\qquad r_*(r)=r+\ln|r-1|$$
+$$\int_0^{r_q}\frac{r\ dr}{1+\sqrt r}\ \ge\ 2\ [r_\ast(r_{out})-r_\ast(r_q)],\qquad r_\ast(r)=r+\ln|r-1|$$
 
 **The last start.** A faculty that needs a time $T$ to finish must begin at least $T$ before nerves fail, 61 ms from the end:
 
@@ -20,7 +20,7 @@ $$t_{last}=T+61\ \text{ms}$$
 
 **Keeping step.** Two places at compactness $\phi=GM/rc^2$ and far away lose step by $s=1-\sqrt{1-2\phi}$.
 
-- $r_q$: where the question leaves; $r_{out}$: where the other half waits, both in horizon radii; $r_*$: the distance light effectively travels; $T$: how long one run of a faculty takes; $\phi$: compactness, which is one half at a horizon that does not spin; $s$: the share by which the two clocks part.
+- $r_q$: where the question leaves; $r_{out}$: where the other half waits, both in horizon radii; $r_\ast$: the distance light effectively travels; $T$: how long one run of a faculty takes; $\phi$: compactness, which is one half at a horizon that does not spin; $s$: the share by which the two clocks part.
 
 ### Working backwards from how people perceive themselves
 
@@ -78,7 +78,7 @@ Everything below holds for all the models. For each model only what it adds is l
 
 **4. The small hole through a head. [P]** Crosses sections 16, 8 and 28, turned the other way round.
 - **[P]** *Idea.* The only meeting of a mind and a black hole that somebody could describe afterwards is a tiny ancient hole passing through them.
-- **[E]** *Formula.* Damaged thread of radius $\frac{2GM}{v\,c_s\,\epsilon}$, with $v\approx200$ km/s, $c_s$ the speed of sound in tissue and $\epsilon=0.13$ the strain that impairs nerves; radiation dose $\frac{P\,\mu}{4vb}$ at distance $b$, with $P$ the Hawking power. Below about $5\times10^{15}$ g the glow does serious harm; above $1.4\times10^{17}$ g the shock is like a small bullet (Scherrer 2025). Between them it cuts a thread 0.04 to 1 mm wide (toy 47.4).
+- **[E]** *Formula.* Damaged thread of radius $\frac{2GM}{v\ c_s\ \epsilon}$, with $v\approx200$ km/s, $c_s$ the speed of sound in tissue and $\epsilon=0.13$ the strain that impairs nerves; radiation dose $\frac{P\ \mu}{4vb}$ at distance $b$, with $P$ the Hawking power. Below about $5\times10^{15}$ g the glow does serious harm; above $1.4\times10^{17}$ g the shock is like a small bullet (Scherrer 2025). Between them it cuts a thread 0.04 to 1 mm wide (toy 47.4).
 - **[P]** *Stages.* Approach: nothing. Passage: 0.75 µs, far too short to notice. After: possibly a flash, a lost thread of cells, a mild dose. The hole flies on having swallowed fewer atoms than one cell contains.
 - *Against it.* It will not happen. If all dark matter were such holes, the chance is of order $10^{-23}$ per head per year. The dose is an order-of-magnitude figure.
 - **[C]** *Falsifier.* If such holes do not exist the case is empty, and searches for them are running. If a fuller calculation of the glow put the dose above the shock at every mass, the survivable window would close.

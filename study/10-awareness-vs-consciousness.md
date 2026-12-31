@@ -144,7 +144,7 @@ which gave Sperling about 9 of 12 letters at no delay, against 4.5 for whole rep
 
 Erik Hoel's causal emergence uses effective information, the mutual information between a uniformly randomised cause and its effect:
 
-$$\mathrm{EI}(M)=\frac{1}{n}\sum_{i=1}^n D_{\mathrm{KL}}\!\left(M_{i\cdot}\,\big\|\,\bar M\right),\qquad \bar M=\frac{1}{n}\sum_i M_{i\cdot}$$
+$$\mathrm{EI}(M)=\frac{1}{n}\sum_{i=1}^n D_{\mathrm{KL}}\left(M_{i\cdot}\ \big\Vert\ \bar M\right),\qquad \bar M=\frac{1}{n}\sum_i M_{i\cdot}$$
 
 - $M$: transition matrix of a system at a given scale; $M_{i\cdot}$: its $i$-th row; $n$: number of states.
 

@@ -16,7 +16,7 @@ The last is the nearest thing found so far to a formula for the author's picture
 
 ### Core formula
 
-$$\text{share}\times\text{the part's news}\;\le\;\text{the whole's news}$$
+$$\text{share}\times\text{the part's news}\ \le\ \text{the whole's news}$$
 
 In symbols it is $\mu_Ah_A\le h$, with $\mu_A$: the part's share of the whole's time, $h_A$: the part's news a step, and $h$: the whole's. It is worked out in 5.
 
@@ -28,7 +28,7 @@ In symbols it is $\mu_Ah_A\le h$, with $\mu_A$: the part's share of the whole's 
 
 **New [S][P]: each bit chosen takes time.**
 
-$$\tau=\frac{\hbar}{E_G}+b\,\tau_1,\qquad b=\log_2N$$
+$$\tau=\frac{\hbar}{E_G}+b\ \tau_1,\qquad b=\log_2N$$
 
 - $b$: the bits settled in this moment. $\tau_1$: a new constant, the time each bit costs. $\tau_1=0$ is Penrose's rule.
 
@@ -44,7 +44,7 @@ $$\tau=\frac{\hbar}{E_G}+b\,\tau_1,\qquad b=\log_2N$$
 
 **New [S][P].**
 
-$$p_i\propto|c_i|^2\,e^{\chi a_i}$$
+$$p_i\propto|c_i|^2\ e^{\chi a_i}$$
 
 - $a_i$: 1 if somebody will notice outcome $i$, else 0. $\chi$: the pull. $\chi=0$ is ordinary quantum theory.
 
@@ -64,7 +64,7 @@ $$p_i\propto|c_i|^2\,e^{\chi a_i}$$
 
 **New [P]: the score has a memory.**
 
-$$\text{subject}_t=\arg\max_S\;\overline{\varphi}_t(S),\qquad \overline\varphi_t=(1-\mu)\,\varphi_t+\mu\,\overline\varphi_{t-1}$$
+$$\text{subject}_t=\arg\max_S\ \overline{\varphi}_t(S),\qquad \overline\varphi_t=(1-\mu)\ \varphi_t+\mu\ \overline\varphi_{t-1}$$
 
 - $\mu$: how much of the past is kept. $\mu=0$ is the known rule.
 
@@ -82,9 +82,9 @@ $$\text{subject}_t=\arg\max_S\;\overline{\varphi}_t(S),\qquad \overline\varphi_t
 
 **New [S][P]: joining has a cost, and it goes with the skin.**
 
-$$\Delta G(n)=-a\,n+b\,n^{p},\qquad n^*=\Big(\frac{p\,b}{a}\Big)^{1/(1-p)}$$
+$$\Delta G(n)=-a\ n+b\ n^{p},\qquad n^\ast=\Big(\frac{p\ b}{a}\Big)^{1/(1-p)}$$
 
-- $n$: how many parts. $a$: what each part gains by being inside. $b$: what the links to the outside cost. $p$: how the skin grows with size. $n^*$: the smallest group that lasts. $b=0$ is panpsychism as usual, where any two will do.
+- $n$: how many parts. $a$: what each part gains by being inside. $b$: what the links to the outside cost. $p$: how the skin grows with size. $n^\ast$: the smallest group that lasts. $b=0$ is panpsychism as usual, where any two will do.
 
 **Number.** On the human wiring map the skin of a group of regions grows as the 0.602 power of its size, though the middle half of starting points runs from 0.44 to 0.79. If skin costs 4 times what bulk brings, the smallest lasting group has 9 parts. At 10 times it is 91, and at 100 times 29,800. Groups below the size fall apart, and those above it grow: 4 % of groups of 5 make it against 99 % of groups of 18 (toy 84.4).
 
@@ -109,13 +109,13 @@ It isn't rare. In 20,000 random chains the part beat the whole in 19 % (toy 84.5
 
 **What holds instead [E].** With $\mu_A$ the part's share of the whole's time, $h$ the news per step:
 
-$$\mu_A\,h_A\;\le\;h$$
+$$\mu_A\ h_A\ \le\ h$$
 
 It follows from known mathematics (Abramov's formula) and it held in all 20,000 chains, coming as close as 0.9995 of the limit.
 
 **Where the rest goes [E as mathematics].** The law can be made exact:
 
-$$h\;=\;\mu_A\,h_A\;+\;\text{news hidden in the gaps}$$
+$$h\ =\ \mu_A\ h_A\ +\ \text{news hidden in the gaps}$$
 
 The hidden part is how uncertain the way through the unseen states still is once both ends of a gap are known, averaged over the whole's steps.
 

@@ -25,7 +25,7 @@ We wrote down what each view predicts before looking, kept only the places where
 
 Let $f$ be the share of experience that is there whatever the state or the person, and $g(x)$ the share that depends on $x$, which is the depth of sleep in one test and a leaning towards such experiences in another:
 
-$$R(x)=f+(1-f)\,g(x),\qquad g\to0 \text{ at the far end}.$$
+$$R(x)=f+(1-f)\ g(x),\qquad g\to0 \text{ at the far end}.$$
 
 F in its felt form says $f>0$. O and E say $f=0$. For sensed presences the far end is people low on six leanings, and their rate over the average was 0.23. In made-up data, $f=0$ gives 0.26 to 0.50 and $f=0.4$ gives 0.51 to 0.72.
 

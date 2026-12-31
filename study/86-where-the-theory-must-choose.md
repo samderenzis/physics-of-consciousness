@@ -35,19 +35,19 @@ $$I(b;R\mid x)=0\ \text{bits}.$$
 
 Here $I(b;R\mid x)$ is the information, in bits, that $R$ gives about $b$ once the brain is known. A thousand reports carry a thousand times zero.
 
-**Quiet form.** Section 67's name for a base that is there and is never felt on its own. The bold term is a glow that adds to every experience, $E=g(x)\,(1+\beta)$, with $E$ the strength felt and $\beta$ the share the base adds. If $\beta$ is the same for everyone, then two people compare as $E_1/E_2=g(x_1)/g(x_2)$, and $\beta$ is gone. **Worked:** with $\beta=0.10$, strengths 2 and 1 become 2.2 and 1.1, still 2 to 1. **This version makes no prediction, and this study says so plainly.**
+**Quiet form.** Section 67's name for a base that is there and is never felt on its own. The bold term is a glow that adds to every experience, $E=g(x)\ (1+\beta)$, with $E$ the strength felt and $\beta$ the share the base adds. If $\beta$ is the same for everyone, then two people compare as $E_1/E_2=g(x_1)/g(x_2)$, and $\beta$ is gone. **Worked:** with $\beta=0.10$, strengths 2 and 1 become 2.2 and 1.1, still 2 to 1. **This version makes no prediction, and this study says so plainly.**
 
 **Felt form.** Section 67's other name. Something is always felt, as a floor under everything, and it is drowned by content, as stars are by day:
 
-$$N(d)=f\,e^{-C(d)/C_0},\qquad M(d)=N(d)\,(1-d).$$
+$$N(d)=f\ e^{-C(d)/C_0},\qquad M(d)=N(d)\ (1-d).$$
 
 $d$ is depth, from 0 awake to 1 deepest; $C(d)=1-d$ is how much content there is; $f$ is the height of the floor; $C_0$ is how much content it takes to drown it; $N$ is the share who say, asked in the moment, "aware, but of nothing"; $M$ is the share who remember it. **The bold term is the crowding,** $e^{-C/C_0}$. **Worked**, with $f=0.20$ and $C_0=0.20$, both chosen: 0.13 % when awake and 20 % in the deepest state, which is 148 times more. Asked afterwards, it peaks at depth 0.80 with 1.5 %, and nobody tells it from the deepest state.
 
-**Thread that pushes.** Let $P$ be the shift in the odds of a tiny event, $n$ the number of joined parts, and $n_*$ the number in a brain. The bold term is a law of growth:
+**Thread that pushes.** Let $P$ be the shift in the odds of a tiny event, $n$ the number of joined parts, and $n_\ast$ the number in a brain. The bold term is a law of growth:
 
-$$P(n)=P_*\left(\frac{n}{n_*}\right)^{\alpha}.$$
+$$P(n)=P_\ast\left(\frac{n}{n_\ast}\right)^{\alpha}.$$
 
-$P_*=10^{-3}$ is enough to sway one close call in 100 ([section 51](51-how-subtle.md#51-how-subtle-would-it-have-to-be-and-is-it-subtle-at-all)), and $\alpha$ says how fast the push grows. **Worked:** if a brain counts as its 16 billion cortical cells and $\alpha=1$, a junction with about a billion joined pairs would shift by $6\times10^{-5}$. The best comparison of two junctions allows $2\times10^{-16}$.
+$P_\ast=10^{-3}$ is enough to sway one close call in 100 ([section 51](51-how-subtle.md#51-how-subtle-would-it-have-to-be-and-is-it-subtle-at-all)), and $\alpha$ says how fast the push grows. **Worked:** if a brain counts as its 16 billion cortical cells and $\alpha=1$, a junction with about a billion joined pairs would shift by $6\times10^{-5}$. The best comparison of two junctions allows $2\times10^{-16}$.
 
 **Spots.** How far one spot shares in another falls with how alike they are, multiplied part by part:
 
@@ -57,13 +57,13 @@ $s$ is the share, $L$ the likeness of one part and $m$ the number of parts. **Wo
 
 **Rail.** A base that shapes without pushing holds one mixture of felt qualities fixed in everybody:
 
-$$\sum_i a_i\,q_i=\text{constant}.$$
+$$\sum_i a_i\ q_i=\text{constant}.$$
 
 $q_i$ is the strength of felt quality $i$ (warmth, brightness, pain and so on, each on its own scale) and $a_i$ its weight, the same for all people. **Worked:** if people differ by 20 % on every quality and measuring adds 5 % error, the fixed mixture varies $0.05^2/(0.20^2+0.05^2)=6$ % as much as any other. Forty people are enough to find it.
 
 **Tide.** Everyone is lifted at once by one changing push $T(t)$, which averages zero and has unit size:
 
-$$p(t)=p_0+\delta\,T(t),\qquad \rho=\frac{\delta^2}{p_0(1-p_0)}.$$
+$$p(t)=p_0+\delta\ T(t),\qquad \rho=\frac{\delta^2}{p_0(1-p_0)}.$$
 
 $p_0$ is the usual chance of a choice, $\delta$ the push, and $\rho$ how alike two strangers' choices become at the same moment. **Worked:** a push of 1 in 100 on an even choice gives $\rho=0.0001/0.25=0.0004$, tiny for a pair and plain in a crowd of millions.
 

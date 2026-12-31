@@ -22,7 +22,7 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 
 | Case | What we see | What is hidden | How it was found | Lesson |
 |---|---|---|---|---|
-| **Dark matter** | gravity: rotation curves (Rubin & Ford 1970), lensing | its nature, how it is spread in detail, whether it interacts otherwise | a second channel: in the merging cluster 1E0657-558 the lensing mass peak sits 8$\sigma$ away from the baryonic mass peak (Clowe et al. 2006) | one channel fixes a projection; a second channel fixes more (toy 24.1) |
+| **Dark matter** | gravity: rotation curves (Rubin & Ford 1970), lensing | its nature, how it is spread in detail, whether it interacts otherwise | a second channel: in the merging cluster 1E0657-558 the lensing mass peak sits $8\sigma$ away from the baryonic mass peak (Clowe et al. 2006) | one channel fixes a projection; a second channel fixes more (toy 24.1) |
 | **Spin and entanglement** | single results $\pm1$ | anything classical behind the values | Bell's inequality: correlations above any local bound. The first loophole-free test measured $S=2.42\pm0.20$ against the local limit $S\le2$, in 245 trials on electron spins 1.3 km apart (Bell 1964; Hensen et al. 2015) | some properties show only in the statistics across settings (toy 24.3) |
 | **Gauge freedom** | fields, and phases around loops | the local value of the potential | nothing: it is redundancy, not a property | some "hidden" descriptions are just bookkeeping (toy 24.4; section 49 works a case for colour, where an even ring of 12 hues would keep 4.6 bits private and real hues keep none) |
 | **Aharonov-Bohm phase** | interference fringes | a flux no electron touches | the fringe shift (Aharonov & Bohm 1959; Tonomura et al. 1986) | a property can be real, invisible locally and visible around a loop (toy 24.4) |
@@ -31,7 +31,7 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 
 **One channel.** Rotation speed fixes only the enclosed mass:
 
-$$v(r)^2=\frac{G\,M(\lt r)}{r}$$
+$$v(r)^2=\frac{G\ M(\lt r)}{r}$$
 
 so any hidden density with the same $M(\lt r)$ fits equally well (toy 24.1).
 
@@ -41,7 +41,7 @@ $$\rho=\frac{\varepsilon^2}{1+\varepsilon^2}$$
 
 and detecting it at 5 % false alarm and 80 % power needs about
 
-$$n\approx\left(\frac{z_{0.975}+z_{0.8}}{\operatorname{artanh}\rho}\right)^2+3\ \propto\ \varepsilon^{-4}$$
+$$n\approx\left(\frac{z_{0.975}+z_{0.8}}{\mathrm{artanh}\ \rho}\right)^2+3\ \propto\ \varepsilon^{-4}$$
 
 paired measurements; at $\varepsilon=0$ no $n$ is enough (toy 24.2).
 

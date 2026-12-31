@@ -34,11 +34,11 @@ This study's author proposed starting from how people perceive themselves, and t
 
 **One sender among many.** With $N$ senders arriving at equal strength and the wanted one stronger by a factor $s$,
 
-$$C=B\log_2\!\Big(1+\frac{s}{N-1}\Big),\qquad s_{\rm need}=(N-1)\big(2^{C/B}-1\big)$$
+$$C=B\log_2\Big(1+\frac{s}{N-1}\Big),\qquad s_{\rm need}=(N-1)\big(2^{C/B}-1\big)$$
 
 **Tuning, derived.** Two modes with link $g$ and rhythm difference $\delta$, both in Hz, exchange on average
 
-$$\bar T=\frac{1}{2}\,\frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\,\bar T$$
+$$\bar T=\frac{1}{2}\ \frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\ \bar T$$
 
 **The exclusive bond.** For tangles $\tau$, $\ \tau_{AB}+\tau_{AC}\le\tau_{A(BC)}\le1$, so $k$ equal partners get at most $1/k$ each.
 
@@ -62,7 +62,7 @@ $$\bar T=\frac{1}{2}\,\frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\,\bar 
 - **[P]** **7. Exclusive bond.** One partner at a time, by the monogamy law. It meets the crowd bound outright. Bends F4 if it is entanglement, or needs a new law that copies the rule. Assuming the excess follows the square root of the tangle, sixteen senders score 26.8 % against 32 % for one. **Falsifier:** 2,003 sessions an arm showing no drop (toy 41.4).
 - **[P]** **8. Two keys.** Neither receiver alone beats luck, and the sum of their answers gives the target, as in secret sharing (Hillery, Bužek & Berthiaume 1999; section 18's M3). Every published analysis would score it as a null. Bends F2 if instant. **Falsifier:** 482 paired sessions at chance, or a rescoring of old sessions in which two receivers had one target, with the one pairing rule fixed first (toy 41.5).
 - **[S]** **9. Neither came first.** No fact about the order of the two. It removes section 22's loop by a route its five options do not list: with no order there is no backwards. A process of this kind wins the order game 85.4 % of the time against 75 % for any definite order (Oreshkov, Costa & Brukner 2012; toy 41.2). Bends the "definite order" half of F2. **Falsifier:** the order game at or below 75 %, with each room opened once.
-- **[P]** **10. Likeness instead of miles.** The link weakens with distance between states of mind, as $e^{-d/\xi}$, rather than between bodies. The crowd bound sets the price: a typical stranger must be $6.3\,\xi$ further away than the partner for the published effect and $20.2\,\xi$ for a shared thought. Close in spirit to Sheldrake's resonance, with a number that can fail. Friends' brains do respond more alike (Parkinson et al. 2018). Bends F2 and F6 and needs a coupling to arrangement (section 33). **Falsifier:** section 32's friend-against-stranger arm, 1,608 sessions an arm at a six-point gap.
+- **[P]** **10. Likeness instead of miles.** The link weakens with distance between states of mind, as $e^{-d/\xi}$, rather than between bodies. The crowd bound sets the price: a typical stranger must be $6.3\ \xi$ further away than the partner for the published effect and $20.2\ \xi$ for a shared thought. Close in spirit to Sheldrake's resonance, with a number that can fail. Friends' brains do respond more alike (Parkinson et al. 2018). Bends F2 and F6 and needs a coupling to arrangement (section 33). **Falsifier:** section 32's friend-against-stranger arm, 1,608 sessions an arm at a six-point gap.
 - **[C]** **11. Lucky moment.** Nothing is sent; the person chooses when to begin. This is the decision augmentation theory of May, Utts & Spottiswoode (1995). It gains once per start, not once per trial. Bends F2, since the moment is chosen ahead of the draw. **Falsifier:** 32 runs of 25 trials from one start separate it from a link (toy 41.1).
 - **[S]** **12. Own future (rebuilt from sections 18 and 22).** The receiver matches what they are shown later. The rebuilt version adds the sender: crossed with a no-sender arm it separates from mind to mind. Bends F2. **Falsifier:** hits that survive when nobody is ever shown the answer, 1,106 an arm.
 

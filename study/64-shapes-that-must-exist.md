@@ -31,7 +31,7 @@ $g$ is the number of holes. A ball has none, so the sum is 2, and it can never b
 
 **Its own formula.** With $A$ the area of the sheet and $D$ how fast it calms (m² per second),
 
-$$N(t)\approx2+\frac{A}{D\,t}$$
+$$N(t)\approx2+\frac{A}{D\ t}$$
 
 Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confusion began with 698 to 786 still points and every one ended with **exactly 2**. The signed sum was 2 at every moment of every run. The last two stopped 93 to 156 degrees apart, held by the toy's grid. On a truly smooth ball they push each other to opposite ends, and that is where "ahead and behind" comes from.
 
@@ -55,7 +55,7 @@ Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confu
 
 **Borrowed [E].** Ghost imaging takes a picture without a camera. Random patterns of light are thrown at a scene. A detector with a single pixel notes one number for each: how much came back. Add up the patterns, each weighted by its number, and the scene appears (Shapiro 2008):
 
-$$G(x)=\langle I(x)\,B\rangle-\langle I(x)\rangle\langle B\rangle$$
+$$G(x)=\langle I(x)\ B\rangle-\langle I(x)\rangle\langle B\rangle$$
 
 $I(x)$ is the pattern, $B$ the single number.
 
@@ -91,7 +91,7 @@ All plain numbers. Toy 64.2 checks it: 3,000 images give a match of 0.77 (theory
 
 **Its own formula.** With $v$ how fast contents travel, $\tau$ the time for one exchange and $a$ the reach of a nudge, the largest sheet that can be one mind is
 
-$$L_\text{one}\sim a\,e^{\,v\tau/a}$$
+$$L_\text{one}\sim a\ e^{v\tau/a}$$
 
 Units: metres, with a plain number in the exponent. This is a guess at the form, not a derivation.
 
@@ -109,7 +109,7 @@ Units: metres, with a plain number in the exponent. This is a guess at the form,
 
 **Borrowed [E].** In a perfect crystal a wave is everywhere at once. Make the crystal untidy and the wave stops spreading and stays in one place, with nothing pushing it (Anderson 1958). On a flat sheet its reach is
 
-$$\xi=\ell\,e^{\pi k\ell/2}$$
+$$\xi=\ell\ e^{\pi k\ell/2}$$
 
 $\ell$ is how far it goes between stumbles, and $k\ell$ how tidy the sheet is.
 
@@ -117,7 +117,7 @@ $\ell$ is how far it goes between stumbles, and $k\ell$ how tidy the sheet is.
 
 **Its own formula.** Boundlessness starts when the reach passes the size $L$ of the brain, at a tidiness of
 
-$$(k\ell)^*=\frac2\pi\ln\frac L\ell$$
+$$(k\ell)^\ast=\frac2\pi\ln\frac L\ell$$
 
 A plain number. For a sheet 20 cm across and stumbles every centimetre it is 1.9. Because the reach is exponential, going from 2 to 4 multiplies it by 23. So it would come suddenly.
 
@@ -141,7 +141,7 @@ A plain number. For a sheet 20 cm across and stumbles every centimetre it is 1.9
 
 **Borrowed [E].** Some materials carry current only on their surface, and the laws of that surface **do not add up by themselves**. Push on the edge and charge appears from nowhere:
 
-$$\frac{dQ_\text{edge}}{dt}=\frac{e^2}{h}\,V$$
+$$\frac{dQ_\text{edge}}{dt}=\frac{e^2}{h}\ V$$
 
 It is not nowhere. It flows in from the bulk below, and what one edge gains another loses (Callan and Harvey 1985). At 1 mV that is 39 billionths of an ampere. No such edge can exist without an inside. The flaw in its books is the proof that something lies beneath.
 

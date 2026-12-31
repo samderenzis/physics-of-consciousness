@@ -16,18 +16,18 @@ The first was tested on recordings of 20 people awake and under propofol, with t
 
 **What "neither" allows.** Let matter have the Lagrangian $L_0(x,\dot x)$ and add a term $L_1(x,\dot x)$ for the extra thing. The energy it adds is $\dot x\cdot\partial L_1/\partial\dot x-L_1$. Requiring zero means $L_1$ is homogeneous of degree one in $\dot x$ (Euler), and if it is smooth at rest it is linear:
 
-$$L_1=A_a(x)\,\dot x_a,\qquad f_a=F_{ab}(x)\,\dot x_b,\qquad F_{ab}=\partial_aA_b-\partial_bA_a=-F_{ba},\qquad f\cdot\dot x=0.$$
+$$L_1=A_a(x)\ \dot x_a,\qquad f_a=F_{ab}(x)\ \dot x_b,\qquad F_{ab}=\partial_aA_b-\partial_bA_a=-F_{ba},\qquad f\cdot\dot x=0.$$
 
 - $x$: everything's position, or every place's voltage; $A$: the extra thing; $F$: the steer.
 - Adding any gradient to $A$ changes nothing, so only $\oint A\cdot dx$ round closed trips is physical.
-- Momentum balances if the added term depends only on relative positions and relative speeds. Toy 52.1 uses $A\cdot\dot x=gQ(r)\sum_{i\lt j}\tfrac12\,r_{ij}\times\dot r_{ij}$, with $Q$ a detector of the whole pattern.
+- Momentum balances if the added term depends only on relative positions and relative speeds. Toy 52.1 uses $A\cdot\dot x=gQ(r)\sum_{i\lt j}\tfrac12\ r_{ij}\times\dot r_{ij}$, with $Q$ a detector of the whole pattern.
 - If $A$ itself changes in time there is a further force $-\partial A/\partial t$, which does work. **Such a thing cannot change its mind for free.** A steer that is not derived from an action escapes this and the loop result, at the price of being unlike any known basic law.
 
 **What going round leaves.** Place $i$ writes in a private code; $T_{ij}$ turns $i$'s code into $j$'s. Round a loop, $H=T_{n1}\cdots T_{23}T_{12}$. Changing every private code by $P_i$ sends $H\to P_1HP_1^{-1}$, so the angle $\theta(H)$ cannot be relabelled away, while every single $T_{ij}$ can.
 
 **The round-trip rule.** Over loops $\ell$ whose links outlast a trip,
 
-$$M=\sum_\ell |J_\ell|\,\theta(H_\ell),$$
+$$M=\sum_\ell |J_\ell|\ \theta(H_\ell),$$
 
 - $J_\ell$: net news going round loop $\ell$, forward less backward. At equilibrium every $J_\ell$ is exactly zero (detailed balance).
 

@@ -152,7 +152,7 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 18 | Spacetime and located views | Established physics; mappings proposed here; viewing not supported by blind tests so far | $\rho_S(r)$, $A_w$, rank-order hits | the blind two-arm protocol of section 18 | Replicated physics; viewing claims not replicated in blind tests |
 | 19 | Biology meets cosmology | Established methods; most parallels surface likeness; two shared mechanisms | $\tilde\alpha$, $\Phi_m$, signal crossings | exponents from untuned data at both scales | One peer-reviewed comparison; avalanches replicated |
 | 21 | One mind, many universes | Speculative; coherent only as one source with separate streams | reception weight $w_i$, $\Phi(A\cup B)$, $N_U$ | reception rule against Born statistics and our $\Lambda$ | No evidence; per-branch reception already ruled out |
-| 23 | Higher dimensions, down and up | Extra dimensions established as theory, not detected; link to mind proposed here | $M_{\rm Pl}^2\sim M_*^{n+2}R^n$, $f(\rho)$, network dimension $d$ | short-range gravity; network dimension across conscious states | No extra dimension found; high topological dimension in brain networks |
+| 23 | Higher dimensions, down and up | Extra dimensions established as theory, not detected; link to mind proposed here | $M_{\rm Pl}^2\sim M_\ast^{n+2}R^n$, $f(\rho)$, network dimension $d$ | short-range gravity; network dimension across conscious states | No extra dimension found; high topological dimension in brain networks |
 | 24 | Hidden properties partly observed | Physics cases established; Russellian reading philosophical | residual coupling $\varepsilon$, CHSH $S$, embedding $m$ | shared residuals; report dimension; $S>2$ for paired reports | None for coupled hidden properties; idle version untestable |
 | 36 | Subtle or sampled | Speculative | cancellation of a shared signal | trade-off or rise, 35 subjects | Textbook physics; no data on minds |
 | 37 | Why fundamental at all | Speculative | 8.56 µW to nudge every channel | a coupling that follows power, in a cell culture | Derived here |
@@ -191,4 +191,4 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 79 | Play: time and fate | Play | $F(f)=f$ | none needed | Known theorems and toys |
 | 80 | Play: who am I? | Play | a pull home of one half | a rhythm that hides the ghost | Known theorems and toys |
 | 81 | Play: what crowds know | Play | 0.312 together, one half each | words nobody meant, on a real board | Known puzzles and toys |
-| 82 | Play: strange worlds | Play | $S\,T\,S^{-1}=T^{-1}$ | infants and mirrors | Known rules and toys |
+| 82 | Play: strange worlds | Play | $S\ T\ S^{-1}=T^{-1}$ | infants and mirrors | Known rules and toys |

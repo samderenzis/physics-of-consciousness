@@ -12,25 +12,25 @@ The passage open both ways fits the accounts badly. Of 57 people who tell the re
 
 **Finished book.** Let $\varepsilon$ be the edge over luck when a person reads a target at time $t$, measured from now:
 
-$$\varepsilon(t)=\varepsilon_0\ \text{ for past, present and future alike},\qquad \varepsilon=\varepsilon_0\,\theta(w).$$
+$$\varepsilon(t)=\varepsilon_0\ \text{ for past, present and future alike},\qquad \varepsilon=\varepsilon_0\ \theta(w).$$
 
 $w$ is the number of people who will ever look at the target, and $\theta(w)$ is 1 if $w\ge1$ and 0 if nobody ever does. **The bold term is $\theta$: a page needs some reader.** So a coin that nobody will ever see is read at luck, while one that only strangers will see is read above it. **Worked:** to show an edge of 5 points takes 618 tries for each kind of coin, and to show that two edges are the same to within half takes 6,851 each. At an edge of 1 point it takes 171,277.
 
 **Kept mark.** Let $D$ be how hard a puzzle is, in guesses, $N$ the number who have solved it, and $a$ the time since they did:
 
-$$D(N)=D_0-\kappa\,\ln\!\left(1+N\,e^{-a/\tau}\right).$$
+$$D(N)=D_0-\kappa\ \ln\left(1+N\ e^{-a/\tau}\right).$$
 
 $D_0$ is the difficulty for the first person, $\kappa$ the size of the mark and $\tau$ how long marks last. **The bold term is the fading,** $e^{-a/\tau}$. **Worked:** with $\kappa=0.03$ and a million fresh solvers, the puzzle is $0.03\times13.8=0.41$ guesses easier, and 104 new people a puzzle would show it. The idea that habits spread this way is Rupert Sheldrake's, who called it morphic resonance, and so is the credit.
 
 **Closing passage.** The opening shrinks unless the traveller props it. [Section 75](75-tunnels-made-of-links.md#75-tunnels-made-of-links) has a space that does this by itself:
 
-$$r(t)=q+(1-q)\,e^{-t/\tau}.$$
+$$r(t)=q+(1-q)\ e^{-t/\tau}.$$
 
-$r$ is the width, 1 at the start, and $q$ is the share one traveller holds open, **the bold term**. **Worked:** if a body needs a width of 0.2, someone who holds nothing open has $1.6\,\tau$ to get back, and someone who holds open more than 0.2 can always return. Of 40,000 made-up travellers who stay away $1.4\,\tau$ on average, 68 % get back with $q=0$ and 86 % with $q=0.15$. The rest never tell.
+$r$ is the width, 1 at the start, and $q$ is the share one traveller holds open, **the bold term**. **Worked:** if a body needs a width of 0.2, someone who holds nothing open has $1.6\ \tau$ to get back, and someone who holds open more than 0.2 can always return. Of 40,000 made-up travellers who stay away $1.4\ \tau$ on average, 68 % get back with $q=0$ and 86 % with $q=0.15$. The rest never tell.
 
 **Window.** The barrier is a surface you see through, as a fish sees the sky ([section 76](76-tunnels-in-a-changed-state.md#76-tunnels-in-a-changed-state)):
 
-$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\,e^{-t/\tau}.$$
+$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\ e^{-t/\tau}.$$
 
 $\theta$ is the radius of the round light, and $n$ is how unlike the two sides are. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 11°, 24°, 40° and 56° at equal steps of $\tau$. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
 

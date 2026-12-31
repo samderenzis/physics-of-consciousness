@@ -20,7 +20,7 @@ Half of the checks run on famous signs also cry wolf. A straight line on a plot 
 
 For a region of $r$ parts inside a whole, the information it shares with the rest goes as
 
-$$I(r)\propto r^{\,a},\qquad a\approx\tfrac12\ \text{(an edge)},\qquad a\approx1\ \text{(a bulk)}$$
+$$I(r)\propto r^{a},\qquad a\approx\tfrac12\ \text{(an edge)},\qquad a\approx1\ \text{(a bulk)}$$
 
 On a sheet, a region of area $r$ has an edge that goes as $r^{1/2}$. Awake, the scalp gives $a=0.31$. With each channel's rhythm kept and the links between channels destroyed it gives $0.74$. But a low exponent does not need an edge: a few signals that reach every electrode give one too (toy 65.4).
 

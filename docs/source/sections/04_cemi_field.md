@@ -14,7 +14,7 @@ $$\mathbf E(\mathbf r)=\frac{1}{4\pi\sigma}\sum_k\frac{3(\mathbf p_k\cdot\hat{\m
 
 and the amplitude of $N$ oscillating sources with phases $\phi_k$,
 
-$$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ \begin{cases}N & \text{synchronous}\\ \sqrt N & \text{random phases}\end{cases}$$
+$$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ N\quad\text{(synchronous)}\qquad\text{or}\qquad\sqrt N\quad\text{(random phases)}$$
 
 - $\sigma$: tissue conductivity, 0.3 S/m for grey matter; $\mathbf p_k$: current dipole moment of neuron $k$, in A m; $r_k$: distance. A neural source is a current dipole and not a charge dipole, and putting A m into the $1/4\pi\varepsilon_0$ form does not even give V/m, so the two forms can't be swapped.
 - $A_N$: summed field amplitude; for $N=10^6$ synchrony gives a thousandfold stronger field (toy 4.1 shows the same $N$ against $\sqrt N$ scaling up to $N\approx3\times10^4$).
@@ -91,10 +91,10 @@ whole cell collects the field along them.
   [DOI](https://doi.org/10.1016/j.brs.2009.03.007)). All of these are slices and steady fields.
   At 50 to 60 Hz the coupling falls to about 0.4 of its steady value (Deans et al. 2007).
 - **Derived here.** **[E]** The lowest floor there is comes from Johnson-Nyquist noise across the
-  membrane's resistance, $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$. Across 100 M$\Omega$ in a 100 Hz band
-  at 310 K that is 13.1 $\mu$V, which at the CA1 coupling is a field of 0.11 mV/mm (toy 4.3). Over
-  the textbook spread of input resistance (50 to 300 M$\Omega$) and membrane bandwidth (30 to
-  300 Hz), and the $\pm$0.05 on the coupling, it runs 0.03 to 0.56 mV/mm. So a field of 1 mV/mm
+  membrane's resistance, $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$. Across 100 MΩ in a 100 Hz band
+  at 310 K that is 13.1 µV, which at the CA1 coupling is a field of 0.11 mV/mm (toy 4.3). Over
+  the textbook spread of input resistance (50 to 300 MΩ) and membrane bandwidth (30 to
+  300 Hz), and the ±0.05 on the coupling, it runs 0.03 to 0.56 mV/mm. So a field of 1 mV/mm
   is about nine times above the thermal floor, not at it.
 - **Peer-reviewed.** **[E]** Thermal noise is the floor only in principle. Channel noise, from
   the random gating of ion channels, is the dominant electrical noise in CNS neurons, and
@@ -115,7 +115,7 @@ whole cell collects the field along them.
 - **Derived here.** **[C]** The brain's own field is then close to one cell's noise, and which side
   it falls on depends on whose measurements are used. At the 1 mV/mm this page uses and the CA1
   coupling it moves the soma 0.12 mV, which is 3.4 times below the channel-noise figure (2.4 to
-  5.9 over the $\pm$0.05) and 1.6 to 4.5 times below the measured noise. But the field has been
+  5.9 over the ±0.05) and 1.6 to 4.5 times below the measured noise. But the field has been
   measured in the visual cortex of anaesthetised ferrets, at an average peak of 2.29 mV/mm
   (Fröhlich & McCormick 2010), and at the ferret coupling that moves the soma 0.56 mV, which is
   1.0 to 3.0 times the measured noise (toy 4.3). That is the slow oscillation, the largest rhythm
@@ -124,7 +124,7 @@ whole cell collects the field along them.
   field recorded from a living brain, the ferret slices began to respond between 0.25 and 0.5
   mV/mm (Fröhlich & McCormick 2010, read in full), although a constant field of 0.5 or 1 mV/mm did
   nothing in the same slices. In rat hippocampus a 50 Hz field of 1 V/m peak to peak shifted
-  spike timing in 71 % of slices and 0.5 V/m in 20 %, a shift of about 70 $\mu$V at the soma that
+  spike timing in 71 % of slices and 0.5 V/m in 20 %, a shift of about 70 µV at the soma that
   its authors describe as below the noise of a single neuron (Deans et al. 2007).
 - **Argument.** **[E]** One cell's noise is therefore a limit on one look and not a wall. The
   data-processing inequality says no later stage extracts more information than its input
@@ -155,7 +155,7 @@ not: it shows what beating the floor costs.
   ([DOI](https://doi.org/10.1126/science.7134985)). That is
   $5\times10^{-7}$ mV/mm, two million times below the gradient cortex needs.
 - **Derived here.** **[C]** The organ's geometry does most of the work. A 10 cm ampullary canal
-  turns 5 nV/cm into 50 nV, which is still 262 times under one cell's 13.1 $\mu$V of thermal
+  turns 5 nV/cm into 50 nV, which is still 262 times under one cell's 13.1 µV of thermal
   noise, so about 68,500 independent samples are needed. A 100 Hz band over a one-second
   response supplies 100 of them in time, leaving about 700 receptor cells to average over,
   which an ampulla has (toy 4.3).

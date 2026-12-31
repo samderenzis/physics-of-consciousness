@@ -16,7 +16,7 @@ These views turn the usual question around. Instead of asking how matter produce
 
 Hoffman and Prakash define a conscious agent by three Markov kernels between experiences $X$, actions $G$ and a world $W$:
 
-$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\,A\,P\ \ (\text{experience-to-experience kernel})$$
+$$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\ A\ P\quad(\text{experience-to-experience kernel})$$
 
 - $P$ (perceive), $D$ (decide), $A$ (act): matrices whose rows are probability distributions.
 - The order is $DAP$ and not $PDA$: with row-stochastic kernels acting on a row vector, a distribution over experiences passes through $D$ to actions, $A$ to the world and $P$ back to experiences. $PDA$ composes to a world-to-world kernel instead, and gives $\pi=(0.519,0.481)$ with $h=0.967$, which is not what the toy computes.

@@ -199,7 +199,7 @@ Sections 33 and 50 ask what the background says about a consciousness-first univ
 
 **Nearness made of two things.** Physics can already build distance from how strongly parts are linked. The author's idea suggests adding likeness from the inside:
 
-$$D=(1-w)\,d+w\,u$$
+$$D=(1-w)\ d+w\ u$$
 
 Here $d$ is ordinary distance, $u$ is how unlike two things are on the inside, and $w$ is the weight of the inside. With $w=0$ this is ordinary physics. In the toy, a far twin becomes "nearer" than a neighbouring stranger at $w=0.48$. If $w$ were above zero at all, people alike inside would match better than strangers, however far apart they were. This is **Proposed here**, and nothing yet says that $w$ is not exactly zero.
 

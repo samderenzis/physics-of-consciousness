@@ -19,9 +19,9 @@ That is the strongest version of the idea, and it is strong. What follows is wha
 
 ### Core formula
 
-The dilution case gives the cleanest statement, because it is the one with a measured bound. For a field of true scale $M_*$ spread into $n$ hidden dimensions of size $R$, the strength seen on our slice is
+The dilution case gives the cleanest statement, because it is the one with a measured bound. For a field of true scale $M_\ast$ spread into $n$ hidden dimensions of size $R$, the strength seen on our slice is
 
-$$M_{\mathrm{Pl}}^{2} = M_{*}^{\,2+n} R^{n}, \qquad R = \frac{\hbar c}{M_{*}}\left(\frac{M_{\mathrm{Pl}}}{M_{*}}\right)^{2/n}$$
+$$M_{\mathrm{Pl}}^{2} = M_{\ast}^{2+n} R^{n}, \qquad R = \frac{\hbar c}{M_{\ast}}\left(\frac{M_{\mathrm{Pl}}}{M_{\ast}}\right)^{2/n}$$
 
 with $M_{\mathrm{Pl}}$ the reduced Planck mass, so apparent weakness is a volume effect and says nothing about the coupling. The formula is useful here for what it demands rather than what it allows: fix the apparent strength alone and $n$ is free, so any weakness can be fitted. Fix a true scale and a volume and the picture predicts a deviation at a stated distance, which is how the $n=2$ case was killed. Toy 36.1 works the sizes out: at a true scale of 1 TeV, two hidden dimensions need $R = 0.48$ mm, 12 times the 38.6 µm the torsion balance reaches, so that version is excluded. From three dimensions up the required size drops below anything a torsion balance can test. That does not make it safe. Gravity that strong would carry energy away in particle collisions, and the Large Hadron Collider has looked: true scales below 11.2 TeV for two hidden dimensions and 5.9 TeV for six are excluded (ATLAS Collaboration 2021). So every version at 1 TeV is gone, and the picture survives only by moving its true scale up ahead of each new machine.
 
@@ -95,7 +95,7 @@ So the relation between two phenomenology dimensions, across a dose range, decid
 
 Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power.
 
-**It has to be the right correlation.** The sign of the raw correlation between two dimensions doesn't decide it. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\operatorname{Var}(I) - \operatorname{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 36.4).
+**It has to be the right correlation.** The sign of the raw correlation between two dimensions doesn't decide it. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\mathrm{Var}(I) - \mathrm{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 36.4).
 
 The repair is an analysis change rather than a bigger study: measure overall intensity as its own item, partial it out, and correlate what is left. One control costs one degree of freedom, so 34 subjects becomes 35, 75 becomes 76 and 294 becomes 295. What it costs instead is the claim made next. This is no longer a test anyone can run on two columns of a dataset already collected, because a third column has to be in it, and a study that recorded vividness and clarity without recording overall intensity cannot answer the question however many people it has. So the cheapest test in this section stays cheap and stops being free.
 

@@ -31,7 +31,7 @@ How would the fundamental relate to a multiverse? Sections 21, 23 and 33 already
 
 **Room for worlds.** Think of a world as one direction in a source of $n$ sides. Only $n$ directions are quite separate. If one direction may lean along another by up to $\varepsilon$ (0 is not at all, 1 is the same direction), then
 
-$$N\sim e^{\,c\,n\,\varepsilon^2},\qquad\text{and two random worlds overlap by about}\quad\frac1n .$$
+$$N\sim e^{c\ n\ \varepsilon^2},\qquad\text{and two random worlds overlap by about}\quad\frac1n .$$
 
 - The overlap on the right is the share that two worlds have in common, which is the lean multiplied by itself.
 - $c$ is a plain number that depends on how the worlds are chosen. With $\varepsilon=0.4$, a source of 60 sides holds at least 3,701 nearly separate worlds, and the number grows tenfold for about every 23 more sides (toy 73.1).

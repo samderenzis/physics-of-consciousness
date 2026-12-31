@@ -10,7 +10,7 @@ The neural account of section 14 already contains a tunnel: the cortex represent
 
 1. **[P]** **P1 (state space).** At each moment, the spatial content of awareness is laid out on a 2D surface $\Sigma$ with coordinates $(\rho,\theta)$: $\rho$ the distance along the tunnel, $\theta$ the angle around it. The viewpoint is a point on $\Sigma$. Far from $\rho=0$, $\Sigma$ is flat, like the visual field, and its log map is the cortical cylinder of section 14, so ordinary vision is unchanged.
 2. **[P]** **P2 (coupling).** The brain holds experience to its local region with a coupling $\kappa\in[0,1]$, a physiological quantity (in the toys, the oxygen fraction from toy 14.5; in practice it could be a measure of cortical integration).
-3. **[P]** **P3 (throat).** Below a critical coupling $\kappa_c$ the surface develops a throat of radius $b(\kappa)=b_0\sqrt{\max(0,\,1-\kappa/\kappa_c)}$, the generic form near a continuous transition.
+3. **[P]** **P3 (throat).** Below a critical coupling $\kappa_c$ the surface develops a throat of radius $b(\kappa)=b_0\sqrt{\max(0,\ 1-\kappa/\kappa_c)}$, the generic form near a continuous transition.
 4. **[P]** **P4 (dynamics).** The viewpoint moves along geodesics of $\Sigma$ at constant speed $v$.
 5. **[P]** **P5 (light).** Content from the far region reaches the viewpoint along geodesics, and its flux around each circle is conserved.
 6. **[P]** **P6 (time).** Subjective time runs faster than clock time near the throat, at rate $1/N(\rho)$ with $N=R^2/(R^2+\ell^2)$.
@@ -19,13 +19,13 @@ An optional **strong version, P7**, adds that the far region carries information
 
 ### Core formula: metric and dynamics
 
-$$ds^2=d\rho^2+R(\rho)^2\,d\theta^2,\qquad R(\rho)=\sqrt{\rho^2+b^2}$$
+$$ds^2=d\rho^2+R(\rho)^2\ d\theta^2,\qquad R(\rho)=\sqrt{\rho^2+b^2}$$
 
 - $R$: circumference radius of the tube at $\rho$; its minimum, at the throat, is $b$.
 
-**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. That is a choice. The toys advance $\rho$ by $v\,dt$ in clock time while P6 stretches experienced time by $1/N$, and a speed in experienced time would be a different motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
+**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. That is a choice. The toys advance $\rho$ by $v\ dt$ in clock time while P6 stretches experienced time by $1/N$, and a speed in experienced time would be a different motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
 
-This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\,\mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001). The throat's own log coordinate is $x=\mathrm{asinh}(\rho/b)$. Far out it is $\ln(2\rho/b)$, the cortical map unchanged; near the throat it runs straight in $\rho$, which is why ring spacing should depart from even there (test T4).
+This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\ \mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001). The throat's own log coordinate is $x=\mathrm{asinh}(\rho/b)$. Far out it is $\ln(2\rho/b)$, the cortical map unchanged; near the throat it runs straight in $\rho$, which is why ring spacing should depart from even there (test T4).
 
 Geodesics (P4) obey the Clairaut law:
 
@@ -69,7 +69,7 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 | The same cap once the throat opens | **No** | At onset the rate diverges, so there is no cap there at all. After the opening the cap is $v/b$ at passage, good to 1 % for $b_0\le2$ and exceeded by 1.57 times at $b_0=4$. |
 | Passage feels longer than clock time | Yes | Subjective over clock time is above 1 everywhere, from 1.00 ($b_0=4$, $\ell=0.25$) to 23.4 ($b_0=0.25$, $\ell=4$). The 26.5 s against 20.0 s of toy 15.4 is one point (1.32) in that range. |
 | Peak time stretch at the throat | Shape yes, size no | Always at the throat, but from about 1.0 to 338 times. |
-| Onset before loss of consciousness | **No** | Onset is $7\,\mathrm{s}\times\ln(1/\kappa_c)$ on the toy oxygen curve, so it precedes loss of consciousness (6.4 s, toy 14.5) only if $\kappa_c>0.40$. With $\kappa_c=0.35$ it comes at 7.4 s, after. This row of the table below is a prediction only once $\kappa_c$ is measured. |
+| Onset before loss of consciousness | **No** | Onset is $7\ \mathrm{s}\times\ln(1/\kappa_c)$ on the toy oxygen curve, so it precedes loss of consciousness (6.4 s, toy 14.5) only if $\kappa_c>0.40$. With $\kappa_c=0.35$ it comes at 7.4 s, after. This row of the table below is a prediction only once $\kappa_c$ is measured. |
 
 ![Section 15 sensitivity sweeps](figures/15_tunnel_framework/sensitivity_sweeps.png)
 
@@ -95,7 +95,7 @@ Toy 15.5 simulates both models and asks how many well-documented reports each te
 
 ### Evidence for
 
-- **[P]** The arXiv search found no paper that supports the throat directly. The closest is formal: the surface used here is a 2D slice of the massless Ellis–Bronnikov wormhole, $ds^2=-dt^2+d\rho^2+(\rho^2+b^2)\,d\Omega^2$, whose light paths are worked out in detail. For a ray passing at impact parameter $p\gg b$ the bending angle is $\tfrac{\pi}{4}(b/p)^2+\tfrac{9\pi}{64}(b/p)^4+\dots$ (Cai et al. 2023, arXiv:2302.13704). So the optics of P5 rest on standard results, and the framework predicts a specific, weak distortion of the "tunnel walls" far from the throat that the purely cortical model does not.
+- **[P]** The arXiv search found no paper that supports the throat directly. The closest is formal: the surface used here is a 2D slice of the massless Ellis–Bronnikov wormhole, $ds^2=-dt^2+d\rho^2+(\rho^2+b^2)\ d\Omega^2$, whose light paths are worked out in detail. For a ray passing at impact parameter $p\gg b$ the bending angle is $\tfrac{\pi}{4}(b/p)^2+\tfrac{9\pi}{64}(b/p)^4+\dots$ (Cai et al. 2023, arXiv:2302.13704). So the optics of P5 rest on standard results, and the framework predicts a specific, weak distortion of the "tunnel walls" far from the throat that the purely cortical model does not.
 - **[P]** None yet beyond consistency with the qualitative reports of section 14. The framework's strength is that it turns those reports into numbers that can be checked.
 
 ### Criticism

@@ -79,9 +79,9 @@ Each try is right with chance $p$. Luck is $p=\tfrac12$. Before the kept-back ha
 | Theory | Formula | On the half it was built from | On the half kept back |
 |---|---|---|---|
 | The same small lift each time | $p=\tfrac12+0.044$ | +10.2 | -3.9 |
-| Rare clear moments the viewer can feel ($c$ = the viewer's confidence, 0 to 3) | $p=\tfrac12+\tfrac12\,0.32\,(c/3)^{5.2}$ | +18.6 | -5.7 |
-| A memory of the future that fades with the wait ($t$ days) | $p=\tfrac12+0.058\,e^{-t/35}$ | +10.8 | -3.5 |
-| A leak that slowly closes ($n$ = tries so far) | $p=\tfrac12+0.058\,e^{-n/4423}$ | +10.6 | +0.3 |
+| Rare clear moments the viewer can feel ($c$ = the viewer's confidence, 0 to 3) | $p=\tfrac12+\tfrac12\ 0.32\ (c/3)^{5.2}$ | +18.6 | -5.7 |
+| A memory of the future that fades with the wait ($t$ days) | $p=\tfrac12+0.058\ e^{-t/35}$ | +10.8 | -3.5 |
+| A leak that slowly closes ($n$ = tries so far) | $p=\tfrac12+0.058\ e^{-n/4423}$ | +10.6 | +0.3 |
 
 - $p$: the chance that one try is right; $c$: how sure the viewer was, 0 to 3 (33 of the 5,671 are marked a little higher, up to 4); $t$: days from the try to the answer; $n$: how many tries came before.
 - The last two columns say how much better than luck each theory predicts the results. Above zero beats luck.

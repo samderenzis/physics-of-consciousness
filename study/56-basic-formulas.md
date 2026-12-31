@@ -10,7 +10,7 @@ The new terms are not claims. They are the smallest change that turns each theor
 
 ### Core formula: the known one, with one thing added
 
-$$\text{new}(x;\,s)\ \longrightarrow\ \text{known}(x)\quad\text{as}\quad s\to0$$
+$$\text{new}(x;\ s)\ \longrightarrow\ \text{known}(x)\quad\text{as}\quad s\to0$$
 
 - $x$: whatever the theory is about; $s$: the strength of the one added thing. Where a new rule has no zero of its own, as in 2 and 6, the known rule comes back at a limit instead ($\beta\to\infty$, $M\to1$).
 - **[P]** Each of the twelve below has this form, and each gives its size as a number.
@@ -26,7 +26,7 @@ $$\tau\frac{dx}{dt}=-x+S(wx+I-\theta)$$
 
 **New [P]: the answer is late.** A share $b$ of the feedback has to travel, and comes back after a delay $\Delta$:
 
-$$\tau\dot x=-x+S\big(w(1-b)\,x(t)+w\,b\,x(t-\Delta)+I-\theta\big)$$
+$$\tau\dot x=-x+S\big(w(1-b)\ x(t)+w\ b\ x(t-\Delta)+I-\theta\big)$$
 
 **Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). Any flash too short to meet its own echo dies: with six tenths travelling and answers 100 ms late, a flash must last 224 ms (toy 56.2).
 
@@ -65,7 +65,7 @@ $$\tau=\frac{\hbar}{E_G}$$
 
 **New [P]: being joined speeds it.**
 
-$$\Gamma=\frac{E_G}{\hbar}\,(1+\kappa\,\Phi)$$
+$$\Gamma=\frac{E_G}{\hbar}\ (1+\kappa\ \Phi)$$
 
 - $\Phi$: how integrated the system is, in bits. $\kappa$: a new constant of nature, per bit.
 
@@ -86,7 +86,7 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 
 **New [P]: links that answer back the other way.** Let the pull be $q$ and a one-way part be $a$, so that one chases as the other flees. The pair then turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$.
 
-**Number.** Nothing at $a=q$, and $1.73\,q$ at twice.
+**Number.** Nothing at $a=q$, and $1.73\ q$ at twice.
 
 **If it is true.** Waking is the moment steering beats pulling. The full story, and the test in mice that it failed, is theory 2 in [section 57](57-new-theories.md#57-new-theories-from-crossing-the-old-ones). The mathematics is known in active matter; tying its threshold to awareness was not found elsewhere.
 
@@ -94,14 +94,14 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 
 **Known [E as maths].** A brain keeps its guesses close to the world by lowering
 
-$$F=\underbrace{D_{KL}[q\,\|\,p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
+$$F=\underbrace{D_{KL}[q\ \Vert\ p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
 
 - In nats. Lowering $F$ by settling: $F(t)=F_0e^{-t/\tau}$.
 - *Sharper:* changing a belief costs at least $kT$ per nat, $4.3\times10^{-21}$ J at body heat.
 
 **New [P]: felt time has a price.** Each second of experience costs $c$ nats, so a moment should last only as long as it pays:
 
-$$F_\text{total}(t)=F_0e^{-t/\tau}+c\,t\quad\Rightarrow\quad T^*=\tau\ln\frac{F_0}{c\,\tau}$$
+$$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac{F_0}{c\ \tau}$$
 
 **Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price.
 
@@ -115,7 +115,7 @@ $$F_\text{total}(t)=F_0e^{-t/\tau}+c\,t\quad\Rightarrow\quad T^*=\tau\ln\frac{F_
 
 **New [P]: a ladder.** Each further look inward keeps the same share:
 
-$$d'_k=d'\,M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
+$$d'_k=d'\ M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
 
 **Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9.
 
@@ -149,7 +149,7 @@ $$\tau_\text{dec}\approx\frac{\sqrt{m(kT)^3}}{Ng^2q^4n}\approx5\times10^{-20}\te
 
 **New [P]: a gap that protects.** If the state sits behind an energy barrier $\Delta$, as in the matter used for some quantum computers, then
 
-$$\tau=\tau_\text{dec}\,e^{\Delta/kT}$$
+$$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 **Number.** For 25 ms at body heat, $\Delta=1.09$ eV. That is about a quarter of a typical chemical bond, and 41 times the energy of heat.
 
@@ -165,7 +165,7 @@ $$\tau=\tau_\text{dec}\,e^{\Delta/kT}$$
 
 **New [P]: a common well.** A share $\varepsilon$ of every step is drawn from one source that all agents share:
 
-$$E'=(1-\varepsilon)E+\varepsilon\,\mathbf 1\pi^{\mathsf T}$$
+$$E'=(1-\varepsilon)E+\varepsilon\ \mathbf 1\pi^{\mathsf T}$$
 
 **Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$.
 
@@ -193,7 +193,7 @@ $$N(T)=\sum_ke^{-\lambda_kT}$$
 
 **New [P]: a turning part.** Let feeling also depend on which need is being met while which other one waits:
 
-$$V\,dt=-dF+\tfrac r2\,(v_1\,dv_2-v_2\,dv_1)$$
+$$V\ dt=-dF+\tfrac r2\ (v_1\ dv_2-v_2\ dv_1)$$
 
 - $v_1,v_2$: two needs, scaled to have no units. $r$: strength of the new part, in the units of $F$.
 

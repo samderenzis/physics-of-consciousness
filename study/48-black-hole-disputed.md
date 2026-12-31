@@ -12,7 +12,7 @@ The author's own question belongs here too: what would an emergent mind do to a 
 
 **The slow letter.** A hole of mass $M$ gives off heat at a rate that falls as $1/M^2$ at a temperature that falls as $1/M$, so its information leaves at
 
-$$\dot I\ \approx\ 41\ \text{bits/s}\times\frac{10\,M_\odot}{M}$$
+$$\dot I\ \approx\ 41\ \text{bits/s}\times\frac{10\ M_\odot}{M}$$
 
 **Memory over one whole moment.** With entropy $S$, a simple mark fades in about $2r_s/c$ and the hole acts as a whole after $\ln S$ times that, so
 
@@ -39,7 +39,7 @@ $$\frac{t_{memory}}{t_{moment}}\approx\frac1{\ln S}\approx0.005$$
 
 **8. The meeting inside. [S]** Crosses sections 16, 12, 21 and 22.
 - **[S]** *Idea.* If two entangled holes share an interior, two people light-years apart can each fall into their own and meet, and nobody outside can ever learn of it.
-- **[E]** *Formula.* In the exact two-sided solution both must let go within 0.0835 horizon radii of the surface at matching moments, or they never hear each other (toy 48.3). From close in they share up to $1.57\,r_s/c$: 65 s for Sgr A*, 27 hours for M87*.
+- **[E]** *Formula.* In the exact two-sided solution both must let go within 0.0835 horizon radii of the surface at matching moments, or they never hear each other (toy 48.3). From close in they share up to $1.57\ r_s/c$: 65 s for Sgr A*, 27 hours for M87*.
 - **[P]** *Stages.* Outside: strangers. Crossing: nothing. Inside: contact. End: together. Outside: two unrelated disappearances.
 - *Why it matters here.* It is the only case found in this study where contact without a sender's signal crossing the gap would break none of F1 to F6. The cost is that it can never be reported.
 - *Against it.* Ordinary holes are not such pairs, and making one would need all of a hole's radiation gathered and reworked.

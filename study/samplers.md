@@ -17,7 +17,7 @@ breaking point is already known it is given.
 
 Section 56 has the same idea among its new terms.
 
-$$\lambda_{\rm eff} = \lambda_{\rm CSL}\left(1 + \kappa\,\frac{\Phi}{\Phi_0}\right)$$
+$$\lambda_{\rm eff} = \lambda_{\rm CSL}\left(1 + \kappa\ \frac{\Phi}{\Phi_0}\right)$$
 
 $\Phi$ is integrated information, $\Phi_0$ a reference value, $\kappa$ the coupling between
 them. **Reading.** A system that is more integrated collapses its own superpositions faster.
@@ -25,7 +25,7 @@ them. **Reading.** A system that is more integrated collapses its own superposit
 must. **Where it breaks.** The germanium measurement bounds the rate at $5.2\times10^{-13}$ per
 second against the usual $10^{-16}$. What that buys is weaker than this page claimed until
 25 December 2026, and the correction is the interesting part. The bound a germanium experiment
-places is $\kappa \le 5{,}199\,\Phi_0/\Phi_{\rm Ge}$, not 5,199: the earlier figure assumed
+places is $\kappa \le 5{,}199\ \Phi_0/\Phi_{\rm Ge}$, not 5,199: the earlier figure assumed
 germanium sits at $\Phi = \Phi_0$, which is exactly what a crystal does not do. The whole point
 of the equation is that the extra term scales with integration, so a measurement on an
 unintegrated lump constrains it in proportion to the integration the lump has, and nobody has
@@ -40,7 +40,7 @@ integration-dependent term escapes every experiment that is cheap to do. This jo
 
 ### 2. The channel a fully accurate telepathy would need
 
-$$C = B\log_2\!\left(1 + \frac{S}{N}\right) \ge R$$
+$$C = B\log_2\left(1 + \frac{S}{N}\right) \ge R$$
 
 $B$ is the bandwidth, $S/N$ the signal against the noise it arrives in, $R$ the rate a thought
 carries. **Reading.** Shannon's capacity has to cover the rate, whatever the carrier is.
@@ -62,7 +62,7 @@ band.
 
 ### 3. The two-component account, as an equation
 
-$$M(t) = aC + bA(t), \qquad \operatorname{Var}(M) = b^2\operatorname{Var}(A)$$
+$$M(t) = aC + bA(t), \qquad \mathrm{Var}(M) = b^2\mathrm{Var}(A)$$
 
 $M$ is whatever is measured, $C$ the component held to be constant, $A(t)$ the one that varies
 by state, with $a$ and $b$ how much of each the measure picks up. **Reading.** If one component

@@ -28,7 +28,7 @@ The new terms are $z$: sparks left by failed flashes; $k$: the share of the worl
 
 **New [P]: the drive keeps what failed.**
 
-$$z(t)=\sum_i s\,e^{-(t-t_i)/\lambda},\qquad I\to I+z$$
+$$z(t)=\sum_i s\ e^{-(t-t_i)/\lambda},\qquad I\to I+z$$
 
 - $s$: the spark one failed flash leaves. $\lambda$: how long it lasts. $\lambda\to0$ is the known rule.
 

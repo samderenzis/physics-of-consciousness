@@ -113,7 +113,7 @@ Both agree that a tired, drugged or distracted mind has less. They differ over w
 
 ### Core formula
 
-$$\frac{dp}{dt}=-\frac{\partial V}{\partial x},\qquad\frac{dE}{dt}=\frac{\partial V}{\partial t},\qquad p(e)=\frac{g}{360}+(1-g)\,M(e)$$
+$$\frac{dp}{dt}=-\frac{\partial V}{\partial x},\qquad\frac{dE}{dt}=\frac{\partial V}{\partial t},\qquad p(e)=\frac{g}{360}+(1-g)\ M(e)$$
 
 - The first two are Noether's result for one ball on uneven ground. $V$ is the height of the ground in energy, $x$ the place and $t$ the moment. The ball's motion $p$ changes only if $V$ differs from place to place, and its energy $E$ only if $V$ differs from moment to moment. No unevenness, no loss. The third is the test, where $p(e)$ is the chance of each answer. $e$ is how far off the answer is in degrees, $g$ the share of blind guesses, and $M$ a bell curve whose width is the blur. A dimmer light widens $M$. The same light raises $g$ and leaves $M$ alone.
 

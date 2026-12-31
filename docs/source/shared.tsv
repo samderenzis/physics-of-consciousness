@@ -36,7 +36,7 @@ ganzfeld_hit	32 %	the hit rate the ganzfeld meta-analyses report	13 18 20 22 32 
 transparent_psi	49.89 %	the Transparent Psi Project's result	13 18 20	
 earth_diameter	12,742 km	the antipodal baseline	62	
 antipodal_light	42.5 ms	light delay across the Earth	22 62	
-simultaneity_window	52.4	microseconds two frames disagree by, antipodal	22 33 62	53 µs|52.0 microsecond|52.1 $\mu$s|52 microseconds|52 microsecond swing
+simultaneity_window	52.4	microseconds two frames disagree by, antipodal	22 33 62	53 µs|52.0 microsecond|52.1 $\mu$s|52.1 µs|52 microseconds|52 microsecond swing
 brain_bits	2.9\times10^{42}	the Bekenstein ceiling on a brain, in bits	16	
 swing_18km	74.1	the preferred-frame offset on Salart's 18 km baseline, in ns	22	73.6 ns
 swing_trials_press	4.83	trials to resolve the swing against a 30 ms button press	62	4.9e+06|4.9\times10^6

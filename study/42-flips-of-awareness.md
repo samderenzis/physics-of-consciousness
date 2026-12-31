@@ -14,7 +14,7 @@ Nothing here is a reason to trust or to ignore a feeling when safety is at stake
 
 The simplest system that tips is section 5's two stable states with a strain and some noise:
 
-$$dx = (x - x^3 + s)\,dt + \sqrt{2D}\,dW, \qquad s_{edge} = \frac{2}{3\sqrt3} \approx 0.385$$
+$$dx = (x - x^3 + s)\ dt + \sqrt{2D}\ dW, \qquad s_{edge} = \frac{2}{3\sqrt3} \approx 0.385$$
 
 - $x$: which view the mind is in; $s$: the strain pushing it toward the other view; $D$: the size of the noise; $dW$: the noise itself; $s_{edge}$: the strain at which the old view stops being stable.
 

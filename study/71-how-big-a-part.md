@@ -64,7 +64,7 @@ There are two versions, and they lead to different worlds. In the first, the sli
 
 **[E]** Mathematics has something to say. Take random pieces of a thing with $n$ sides. The share of the sliver in each piece is $f$ on average, and it varies by
 
-$$\text{relative spread}=\sqrt{\frac{2(n-k)}{k(n+2)}}\approx\sqrt{\frac{2}{k}},\qquad\text{and for a body of }m\text{ such pieces}\quad\sqrt{\frac{2}{k\,m}}.$$
+$$\text{relative spread}=\sqrt{\frac{2(n-k)}{k(n+2)}}\approx\sqrt{\frac{2}{k}},\qquad\text{and for a body of }m\text{ such pieces}\quad\sqrt{\frac{2}{k\ m}}.$$
 
 - **It is $k$ that decides, and not how small the share is.** With a sliver of 1 % each time, a one-sided sliver is all but missing from 18 % of tiny pieces. A thousand-sided one is missing from none, and varies by 4 % (toy 71.2).
 - **In anything you can see, luck gives a thread.** A brain or a rock of 1.4 kg has about $5\times10^{25}$ molecules, so even a one-sided sliver would be steady to about 2 parts in $10^{13}$.
@@ -103,7 +103,7 @@ This counts against the loosest form of the view, in which mind is a separate th
 
 If the hidden thing makes up a share $s$ of each leftover, then
 
-$$r=s,\qquad N\approx\frac{(1.645+0.842)^2}{\operatorname{arctanh}^2 s}+3 .$$
+$$r=s,\qquad N\approx\frac{(1.645+0.842)^2}{\mathrm{arctanh}^2\ s}+3 .$$
 
 A share of 10 % would show in about 617 trials, and 1 % in about 61,900 (toy 71.3). The hard part isn't the sums. Anything ordinary that touches both sides, such as a warm room or a tired day, makes the leftovers match as well, and each has to be ruled out first.
 
@@ -188,7 +188,7 @@ Seven yes-or-no questions were put to all eight sizes, counting the thread and t
 
 ### Core formula
 
-$$f=\frac kn,\qquad \sigma_f/f\approx\sqrt{\frac{2}{k\,m}},\qquad r=s .$$
+$$f=\frac kn,\qquad \sigma_f/f\approx\sqrt{\frac{2}{k\ m}},\qquad r=s .$$
 
 - $n$: the sides of the source. $k$: the sides of the sliver. $m$: the pieces in the body. $f$: the share. $s$: the hidden share of a leftover. $r$: how well two leftovers match. All are plain numbers.
 

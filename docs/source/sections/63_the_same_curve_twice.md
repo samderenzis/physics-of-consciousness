@@ -95,9 +95,9 @@ With everyone in, the long spans land on the line. With the teenagers left out, 
 
 **Borrowed [E].** Push a thick mix of cornstarch and water gently and it flows; hit it and it is solid. Pressure turns slippery contacts into rubbing ones, and rubbing grains jam when less crowded (Wyart and Cates 2014):
 
-$$\phi_J(\sigma)=\phi_\mu f+\phi_0(1-f),\qquad f=e^{-\sigma^*/\sigma}$$
+$$\phi_J(\sigma)=\phi_\mu f+\phi_0(1-f),\qquad f=e^{-\sigma^\ast/\sigma}$$
 
-$\phi$ is crowding, $\sigma$ the push, $\sigma^*$ the push at which rubbing starts.
+$\phi$ is crowding, $\sigma$ the push, $\sigma^\ast$ the push at which rubbing starts.
 
 **The leap [P].** How much a task makes you hold in mind is the crowding. How much is at stake is the push.
 
@@ -137,7 +137,7 @@ Units: time. Toy 63.4: a large injury is felt at 5 % at first and in full later.
 
 ### 5. The echo [P] (missed)
 
-**Borrowed [E].** Start many rhythms of slightly different speed together and they drift apart until nothing shows. A second kick turns the drift round and the whole comes back by itself, after the same wait again (spin echoes 1950; any crowd of rhythms, Ott and others 2008). **Leap [P].** Memory in dementia is out of step and not gone, and the sudden clear hour some people have shortly before death (Nahm and others 2012) is the echo. **Formula:** size of the return $R(2T)=R_0\,e^{-2T/T_\text{true}}$, with $R_0$ the return if nothing were truly lost and $T_\text{true}$ the time real loss takes. It can be large long after everything looks lost.
+**Borrowed [E].** Start many rhythms of slightly different speed together and they drift apart until nothing shows. A second kick turns the drift round and the whole comes back by itself, after the same wait again (spin echoes 1950; any crowd of rhythms, Ott and others 2008). **Leap [P].** Memory in dementia is out of step and not gone, and the sudden clear hour some people have shortly before death (Nahm and others 2012) is the echo. **Formula:** size of the return $R(2T)=R_0\ e^{-2T/T_\text{true}}$, with $R_0$ the return if nothing were truly lost and $T_\text{true}$ the time real loss takes. It can be large long after everything looks lost.
 
 **The test.** If a brain does this, two tones a wait $T$ apart should bring a faint third beat, at $T$ after the second, that nobody played. In two people listening to tones it did not: $p=0.22$ and $0.08$, where both had to be under 0.05. An echo a tenth the size of a normal response would have been caught.
 

@@ -205,7 +205,7 @@ The coupling ladder is the section's quantitative spine. For a bias $\delta$ in
 the open probability of a channel whose gating is a two-state switch, the work
 required is
 
-$$W = k_B T \ln\!\left(\frac{p + \delta}{1 - p - \delta} \cdot \frac{1 - p}{p}\right)$$
+$$W = k_B T \ln\left(\frac{p + \delta}{1 - p - \delta} \cdot \frac{1 - p}{p}\right)$$
 
 which for $p = 1/2$ and small $\delta$ is $W \approx 4 k_B T \delta$. Over $N$
 channels gating at rate $f$ the power is $P = N f W$. With $N = 10^{14}$,

@@ -12,7 +12,7 @@ The amount of news is the same for every fair coin. What differs is how much of 
 
 Half-turns of a coin caught at the height it left, spinning $f$ times a second and thrown up at speed $v$:
 
-$$N=2f\,\frac{2v}{g}$$
+$$N=2f\ \frac{2v}{g}$$
 
 It shows the side it started on when $N$ is nearer an even number. At the measured 38 turns a second and 2.4 m/s, $N\approx 38$, so 2.6 % more push gives one more half-turn (toy 77.1).
 

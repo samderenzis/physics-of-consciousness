@@ -33,7 +33,7 @@ The best lead for the rest of the study comes from how the oldest light was foun
 
 The forgetting number of a record and the share of it left:
 
-$$N=\int\Gamma(t)\,dt,\qquad m=e^{-N},$$
+$$N=\int\Gamma(t)\ dt,\qquad m=e^{-N},$$
 
 - $\Gamma$: the rate at which the carrier is randomised; $N$: how many times over it has been wiped; $m$: the share of the record left; $e$: 2.718, so each full wiping leaves about a third of what was there.
 
@@ -65,7 +65,7 @@ Dropped: near scale-invariance (no favoured size, predicts nothing further), aco
 ### Shared mathematics
 
 - **[P]** **Star birth and cortical avalanches.** Self-propagating star formation is directed percolation (Seiden & Schulman 1990). In a flat disc the exponents are 1.27 and 1.45, against 1.5 and 2 for far-linked networks (toy 50.4: 1.28 and 1.47, 1.50 and 1.93). A test for cosmic criticality that asks only for 3/2 and 2 would therefore reject a galaxy running the same rule, and section 19's falsifier now names both pairs. Observed triggering cannot be identified well enough to test either.
-- **[P]** **Black hole birth and section 35.** Type II critical collapse has a sharp threshold with mass growing from zero as $(p-p_*)^{0.374}$. A threshold theory therefore need not predict a step. With that truth, a step-or-ramp test at 128 observations says "step" 81 % of the time; adding the third shape recovers it 70 % of the time at 128 and 98 % at 450 (toy 50.4, noise at half the full height).
+- **[P]** **Black hole birth and section 35.** Type II critical collapse has a sharp threshold with mass growing from zero as $(p-p_\ast)^{0.374}$. A threshold theory therefore need not predict a step. With that truth, a step-or-ramp test at 128 observations says "step" 81 % of the time; adding the third shape recovers it 70 % of the time at 128 and 98 % at 450 (toy 50.4, noise at half the full height).
 
 ### Before there was structure
 

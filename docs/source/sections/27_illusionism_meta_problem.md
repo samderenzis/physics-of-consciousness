@@ -14,11 +14,11 @@ Michael Graziano's attention schema theory (AST), set out in section 10 (toy 10.
 
 The toys model an attention schema as a Kalman filter over the controller's own attention $A_t$, read out late and noisily:
 
-$$y_t=A_{t-1-\delta}+\varepsilon_t,\quad \varepsilon_t\sim N(0,R),\qquad \hat A_{t-1}=e_t+\sum_{k=t-1-\delta}^{t-2}u_k,\qquad u_{t-1}=G\,(T_{t-1}-\hat A_{t-1})$$
+$$y_t=A_{t-1-\delta}+\varepsilon_t,\quad \varepsilon_t\sim N(0,R),\qquad \hat A_{t-1}=e_t+\sum_{k=t-1-\delta}^{t-2}u_k,\qquad u_{t-1}=G\ (T_{t-1}-\hat A_{t-1})$$
 
 - $T_t$: the target; $u_t$: the attention command with gain $G=0.5$; $\delta$: read-out delay in steps; $R$: read-out noise; attention also drifts and is captured by sudden jumps.
 - $e_t$: the schema's Kalman estimate of the delayed attention $A_{t-1-\delta}$, corrected by the read-out with gain $K=P/(P+R)$. The sum adds the commands issued since (an efference copy). Without a schema the controller steers by $y_t$ directly.
-- After a sudden capture the schema's error falls by a factor $(1-K)$ per update, so a misreport of where one attends lasts a half-time of $\Delta t\,\ln2/(-\ln(1-K))$ (toy 27.4).
+- After a sudden capture the schema's error falls by a factor $(1-K)$ per update, so a misreport of where one attends lasts a half-time of $\Delta t\ \ln2/(-\ln(1-K))$ (toy 27.4).
 
 ### Extrapolated properties
 

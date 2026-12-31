@@ -90,7 +90,7 @@ Written before scoring, with five guesses about the result. The rules and the re
 - **[S]** **The scattered mind.** A galaxy holds every kind of star at once, and light takes 100,000 years to cross ours. If its moment needed a dozen crossings, one moment would last 1.2 million years, and in 10 billion years it would have had about 8,300 of them. Section 58 counts one crossing and back as a moment and gets 65,000; the choice of a dozen is what differs, and neither number is measured.
 - **[S]** **The library with no reader.** If a record were enough for experience, the sky would be full of it. If it takes a reader, the sky is a library waiting for one.
 - **[S]** **One thing, many expressions.** If consciousness belongs to something already fundamental, stars may show its parts in pieces: noticing in all of them, memory in the dead ones, burning in the bright ones. A person would be where the pieces meet.
-- **[S]** **Stars that steer.** To change its speed by 10 km/s over a billion years the Sun would need a push of $M\,\Delta v/t = 6.3\times10^{17}$ N, which is half of all its light sent one way ($L/c = 1.3\times10^{18}$ N). That would be seen, and it is not.
+- **[S]** **Stars that steer.** To change its speed by 10 km/s over a billion years the Sun would need a push of $M\ \Delta v/t = 6.3\times10^{17}$ N, which is half of all its light sent one way ($L/c = 1.3\times10^{18}$ N). That would be seen, and it is not.
 
 ### Predictions and falsifiers
 

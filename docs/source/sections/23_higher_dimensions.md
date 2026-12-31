@@ -27,7 +27,7 @@ Consciousness may reside in a higher-dimensional space and propagate to lower di
 | Picture | Extra dimensions | What we would see | What crosses between higher and lower | Experimental status |
 |---|---|---|---|---|
 | Kaluza-Klein (1921 to 1926) | curled up, size $R$ | each field as a tower of masses $m_k=k\hbar/(Rc)$ | nothing new below energy $\hbar c/R$ | survives inside string theory; no tower seen |
-| Large extra dimensions, ADD (1998) | $n$ flat dimensions of size $R$; only gravity enters | gravity stronger than Newton's law below $R$ | gravity only | $n=2$ needs $R$ below about 40 µm (38.6 µm, Lee et al. 2020) and so $M_*\gtrsim3.5$ TeV from torsion balances alone (toy 23.2); supernova SN 1987A and neutron-star heating push it to 8.9 and 36 TeV (Hannestad & Raffelt 2003, as corrected by the authors) |
+| Large extra dimensions, ADD (1998) | $n$ flat dimensions of size $R$; only gravity enters | gravity stronger than Newton's law below $R$ | gravity only | $n=2$ needs $R$ below about 40 µm (38.6 µm, Lee et al. 2020) and so $M_\ast\gtrsim3.5$ TeV from torsion balances alone (toy 23.2); supernova SN 1987A and neutron-star heating push it to 8.9 and 36 TeV (Hannestad & Raffelt 2003, as corrected by the authors) |
 | Warped, Randall-Sundrum (1999) | one extra dimension, strongly curved | gravity localised near our brane; heavy KK gravitons | gravity only | no KK graviton found at the LHC so far |
 | Holography, AdS/CFT (1998) | the bulk is one dimension higher than its boundary | an exact equivalence: boundary physics equals bulk gravity | nothing travels: the bulk is an encoding of the boundary | established for anti-de Sitter space; our universe is not anti-de Sitter |
 
@@ -39,17 +39,17 @@ $$r(t)=\sqrt{R^2-v^2t^2}\quad\text{for }|vt|\lt R$$
 
 appearing from nothing and shrinking to nothing (toy 23.1). A shadow along one axis keeps at most $N^2H(q)$ of the $N^3H(p)$ bits of a voxel object, where $q=1-(1-p)^N$ is the chance a column has anything in it.
 
-**Size of large extra dimensions.** With $n$ extra dimensions of size $R$ and a true gravity scale $M_*$,
+**Size of large extra dimensions.** With $n$ extra dimensions of size $R$ and a true gravity scale $M_\ast$,
 
-$$M_{\rm Pl}^2\sim M_*^{\,n+2}R^{\,n}$$
+$$M_{\rm Pl}^2\sim M_\ast^{n+2}R^{n}$$
 
-so $M_*=1$ TeV needs $R\approx10^{12}$ m for $n=1$ (excluded by the solar system), 0.5 mm for $n=2$ (also excluded: torsion balances find Newton's law intact down to 52 µm and rule out gravitational-strength deviations with range above 38.6 µm, Lee et al. 2020, while SN 1987A and neutron-star heating put $M_*$ for $n=2$ above 8.9 and 36 TeV, Hannestad & Raffelt 2003), and 3.6 nm for $n=3$ (toy 23.2). The 1 TeV examples show how the sizes scale, not allowed values. Below $R$ gravity changes as
+so $M_\ast=1$ TeV needs $R\approx10^{12}$ m for $n=1$ (excluded by the solar system), 0.5 mm for $n=2$ (also excluded: torsion balances find Newton's law intact down to 52 µm and rule out gravitational-strength deviations with range above 38.6 µm, Lee et al. 2020, while SN 1987A and neutron-star heating put $M_\ast$ for $n=2$ above 8.9 and 36 TeV, Hannestad & Raffelt 2003), and 3.6 nm for $n=3$ (toy 23.2). The 1 TeV examples show how the sizes scale, not allowed values. Below $R$ gravity changes as
 
 $$V(r)=-\frac{GMm}{r}\left(1+\alpha e^{-r/R}\right),\qquad\alpha=\tfrac{8n}{3}\text{ for a torus (Kehagias and Sfetsos 2000)}$$
 
-**The gravity channel.** Mass $\delta M$ moving over distance $L$ at angular frequency $\omega$ changes the field at distance $r$ by about $G\,\delta M\,L/r^3$ and radiates
+**The gravity channel.** Mass $\delta M$ moving over distance $L$ at angular frequency $\omega$ changes the field at distance $r$ by about $G\ \delta M\ L/r^3$ and radiates
 
-$$P\sim\frac{G}{5c^5}\left(\delta M\,L^2\omega^3\right)^2$$
+$$P\sim\frac{G}{5c^5}\left(\delta M\ L^2\omega^3\right)^2$$
 
 **Holographic reach.** On a time slice of anti-de Sitter space drawn as the Poincaré disk, a bulk point at disk radius $\rho$ is held by a centred boundary arc only if the arc covers at least a fraction
 
@@ -59,7 +59,7 @@ of the boundary: half for the centre (toy 23.4).
 
 **Emergent dimension.** For a network, the number of units within $r$ steps grows as $N(r)\sim(r+\tfrac12)^{d}$, and a random walk returns with probability $P(t)\sim t^{-d_s/2}$; both read off a dimension from wiring alone (toy 23.5).
 
-- $R$: size of the extra dimensions; $n$: their number; $M_{\rm Pl}$: reduced Planck mass, $2.4\times10^{18}$ GeV; $M_*$: fundamental gravity scale; $\alpha$: strength of the short-range correction; $d$, $d_s$: growth and spectral dimension.
+- $R$: size of the extra dimensions; $n$: their number; $M_{\rm Pl}$: reduced Planck mass, $2.4\times10^{18}$ GeV; $M_\ast$: fundamental gravity scale; $\alpha$: strength of the short-range correction; $d$, $d_s$: growth and spectral dimension.
 
 ### Downward: how a higher-dimensional consciousness could reach our space, and why most routes fail
 
@@ -74,7 +74,7 @@ of the boundary: half for the centre (toy 23.4).
 ### Upward: what could carry consciousness from our space into a higher one
 
 1. **[S]** **Gravity or gravitons leaking off the brane.** **Why it might work:** it is the one physical channel to the bulk. **Why it fails:** a gram of blood moving over 5 cm at 10 Hz changes gravity 1 m away by $3\times10^{-15}$ m/s², about $3\times10^{-4}$ of a gravimeter's noise, and radiates $2\times10^{-54}$ W, under one bit per $10^{15}$ ages of the universe at the Landauer cost (toy 23.3). Extra dimensions do not help: at brain frequencies no KK graviton is light enough to be emitted coherently. **Predicts:** nothing measurable.
-2. **[S]** **Kaluza-Klein modes.** **Why it might work:** heavy modes are the higher-dimensional degrees of freedom. **Why it fails:** exciting them takes energy $\hbar c/R$, which for $R$ below 40 µm is above 5 meV per quantum; warm tissue can emit KK gravitons only if $R$ is above 7.4 µm, and then only thermally (random, not structured), and with gravitational strength (toy 23.2). **Predicts:** if it happened, the energy loss of supernovae and warm matter, which already constrains these models ($M_*>8.9$ TeV for $n=2$ from SN 1987A; Hannestad & Raffelt 2003).
+2. **[S]** **Kaluza-Klein modes.** **Why it might work:** heavy modes are the higher-dimensional degrees of freedom. **Why it fails:** exciting them takes energy $\hbar c/R$, which for $R$ below 40 µm is above 5 meV per quantum; warm tissue can emit KK gravitons only if $R$ is above 7.4 µm, and then only thermally (random, not structured), and with gravitational strength (toy 23.2). **Predicts:** if it happened, the energy loss of supernovae and warm matter, which already constrains these models ($M_\ast>8.9$ TeV for $n=2$ from SN 1987A; Hannestad & Raffelt 2003).
 3. **[S]** **Holographic encoding (lower boundary encoding a higher bulk).** **Why it works:** the higher space is not reached by sending anything; it exists as a pattern of entanglement among the lower system's parts. **The catch:** deep bulk points are held only by large parts of the boundary taken together. The centre needs half the boundary; in a threshold code any piece below the threshold knows exactly nothing (toy 23.4, checked by brute force). **Predicts:** if a mind were a deep bulk structure, no local region of the lower system would hold any of it; mind would be spread across, not located in, brains. That conflicts with the localisation of conscious contents in the cortex (sections 2 and 5).
 4. **[S]** **Emergence (higher structure from lower pieces).** **Why it works:** a network of units on a line becomes two- or three-dimensional just by how the units are wired (toy 23.5: growth dimensions 1.00, 1.98, 2.89 and spectral dimensions 0.99, 2.00, 3.04), and with a few random long links it has no finite dimension at all. Brain networks are wired with a topological dimension above that of the 3-D space they sit in (Bassett et al. 2010) and contain directed cliques of up to eight neurons, simplices of dimension seven, in the reconstructed microcircuit, and up to dimension four in recorded tissue (Reimann et al. 2017). **Predicts:** "higher dimensions of mind" are measurable properties of the connectome and of brain dynamics, and should change with conscious state (as integration does, section 2). Nothing leaves our space.
 

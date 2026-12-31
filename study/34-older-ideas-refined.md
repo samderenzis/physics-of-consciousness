@@ -36,7 +36,7 @@ Some have never been made quantitative at all, and that is the real objection to
 
 Three of the toys share a shape: an old argument asserts that something cannot be done, and the refinement asks at what rate it could be done. Where the old argument names no rate, the comparison is between a demand and a measured capacity,
 
-$$\text{verdict} = \log_{10}\!\left(\frac{\text{demand}}{\text{measured capacity}}\right)$$
+$$\text{verdict} = \log_{10}\left(\frac{\text{demand}}{\text{measured capacity}}\right)$$
 
 and the argument survives only if the ratio is large for a reason the theory itself supplies.
 
@@ -48,7 +48,7 @@ up to $1/(4\pi\sigma)$, and the two components of $-\nabla\phi$ behave in opposi
 
 For Hebb's rule the refinement is the measured window itself, with the sign set by the order and the size by the current strength,
 
-$$\Delta w = \begin{cases} A_+ e^{-\Delta t/\tau}\,(1-w) & \Delta t > 0 \\ -A_- e^{\Delta t/\tau}\,w & \Delta t < 0\end{cases}$$
+$$\Delta w = A_+ e^{-\Delta t/\tau}\ (1-w)\quad\text{if }\Delta t > 0,\qquad \Delta w = -A_- e^{\Delta t/\tau}\ w\quad\text{if }\Delta t < 0$$
 
 where $\Delta t$ is the postsynaptic spike time minus the presynaptic one and $\tau \approx 20$ ms. Hebb's own rule is the case with no sign and no ceiling, and the two differ in whether a fixed point exists.
 

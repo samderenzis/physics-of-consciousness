@@ -12,7 +12,7 @@ So the question splits in two. What does the flip do to consciousness? And does 
 
 The report $r_t$ made by awareness after a flip $x_t$ (heads or tails, times how much it matters), with a deep state $d_t$ underneath and a return path of strength $g$:
 
-$$r_t=x_t+g\,d_{t-1}+\text{noise}$$
+$$r_t=x_t+g\ d_{t-1}+\text{noise}$$
 
 With $g=0$ the reports do not depend on $d$ at all, whichever answer is true. For a leak of size $\varepsilon$ a flip, the flips needed to see it grow as $1/(g\varepsilon)$.
 

@@ -23,7 +23,7 @@ $$f=\tfrac12+\frac{\arcsin\sqrt q}{\pi}$$
 
 To put it on a channel: shifting a chance $p\to p(1+d)$ in a channel that moves $z$ charges equals a voltage
 
-$$\Delta V=\frac{k_BT}{ze}\,\frac{d}{1-p}$$
+$$\Delta V=\frac{k_BT}{ze}\ \frac{d}{1-p}$$
 
 With $z=12$ (Hirschberg et al. 1995), $p=1/2$ and 310 K, one per cent is 45 µV. The step from voltage to spikes uses 1.5 extra spikes a second for each mV, from the 0.061 spikes per pC measured in living rat cortex (London et al. 2010) and an assumed 25 pA per mV.
 
@@ -34,7 +34,7 @@ With $z=12$ (Hirschberg et al. 1995), $p=1/2$ and 310 K, one per cent is 45 µV.
 | Electron's magnetism against theory (Fan et al. 2023) | 1 part in $10^{12}$ | $10^{-12}$ | anything touching all electrons unevenly |
 | Radioactive decay through the year (Pommé et al. 2016) | 0.0006 to 0.008 % | the same | a drifting push on chance in matter |
 | People willing random machines, three laboratories (Jahn et al. 2000) | 750,000 trials of 200 bits each way | 0.015 % of the odds (95 %) | minds shifting chance in general |
-| Gravity-strength new force, whole brain on one channel | | $2\times10^{-10}\,k_BT$ | any mass-coupled force longer than 38.6 µm (section 22) |
+| Gravity-strength new force, whole brain on one channel | | $2\times10^{-10}\ k_BT$ | any mass-coupled force longer than 38.6 µm (section 22) |
 | Heat out against fuel burned, 10 people, 24 h (Seale & Rumpler 1997) | 99.8 ± 2.0 % | about 1.2 W | nothing here: section 37's push costs microwatts. It does confirm that section's "1 W" |
 | One channel, up to a million openings (McManus & Magleby 1988) | 0.1 % by counting | 0.1 % between stretches of record | a push present in dead patches of membrane. Channels also change mode unprompted, in 4 % of intervals |
 | Spike timing in slices (Mainen & Sejnowski 1995; Jolivet et al. 2006) | repeats within 1 ms; up to 75 % of spikes predicted within 2 ms | cell noise 0.19 to 0.54 mV: 4 to 12 % | a push present in unconscious tissue |

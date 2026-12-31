@@ -22,7 +22,7 @@ This section has the equation and theories 1 to 6, the ones closest to a test. [
 
 Let $x_i$ be how active region $i$ is.
 
-$$\frac{dx_i}{dt}=\underbrace{\sum_j W_{ij}(x_j-x_i)}_{\text{pull}}+\underbrace{a\sum_j J_{ij}x_j}_{\text{steer}}+\underbrace{I_i(t)}_{\text{world}}+\underbrace{\sqrt{2T}\,\eta_i}_{\text{noise}}$$
+$$\frac{dx_i}{dt}=\underbrace{\sum_j W_{ij}(x_j-x_i)}_{\text{pull}}+\underbrace{a\sum_j J_{ij}x_j}_{\text{steer}}+\underbrace{I_i(t)}_{\text{world}}+\underbrace{\sqrt{2T}\ \eta_i}_{\text{noise}}$$
 
 - $W_{ij}=W_{ji}$ is how strongly two regions are joined (per second). $J_{ij}=-J_{ji}$ is one-way steering, with each row adding to zero, and $a$ its strength. $I$ is news from the senses, $T$ the noise, $\eta$ random kicks.
 - With $a=0$ this is the textbook equation for things settling to agreement **[E]**. Heat spreading through a plate obeys it. The steering term is known in active matter **[E]**. Reading the pieces as parts of experience is ours.
@@ -57,7 +57,7 @@ Run on the real wiring map of the human brain (82 regions, toy 57.2):
 
 **Formula.** For the matrix $L$ with $L_{ii}=\sum_j W_{ij}$ and $L_{ij}=-W_{ij}$,
 
-$$L\,\mathbf 1=0,\qquad N(T)=\sum_k e^{-\lambda_k T}$$
+$$L\ \mathbf 1=0,\qquad N(T)=\sum_k e^{-\lambda_k T}$$
 
 $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the patterns, and $N(T)$ counts how many separate wholes there are to something that looks for a time $T$. For long looks $N$ is the number of joined-up pieces. For very short looks it is the number of places.
 
@@ -86,7 +86,7 @@ $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the p
 
 $$\Omega=\sqrt{a^2-q^2}\ \ (a>q),\qquad \Omega=0\ \ (a\le q)$$
 
-**A number.** At a steer twice the pull, $\Omega=1.73\,q$. At 0.9 it is exactly zero.
+**A number.** At a steer twice the pull, $\Omega=1.73\ q$. At 0.9 it is exactly zero.
 
 **If it is true.**
 
@@ -127,9 +127,9 @@ $D_\theta$ is how strongly noise kicks it. With a landmark that holds it with st
 
 **The idea.** How could a mind move matter without breaking the law of energy? Every proposal in the study pays a price here. But moving along a free setting costs **no work at all [E]**. It is the one place in physics where something can be changed and no energy is owed. If a mind ever acts on a brain, this is the only door it could use, and it is a door the brain keeps wide open.
 
-**Formula.** Work to move a setting by $\delta\theta$ is $W=(\partial E/\partial\theta)\,\delta\theta=0$. Only writing down the result costs:
+**Formula.** Work to move a setting by $\delta\theta$ is $W=(\partial E/\partial\theta)\ \delta\theta=0$. Only writing down the result costs:
 
-$$W_\text{total}\ge n\,kT\ln2$$
+$$W_\text{total}\ge n\ kT\ln2$$
 
 for $n$ bits recorded at temperature $T$.
 

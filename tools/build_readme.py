@@ -331,6 +331,14 @@ def part_text(num):
     return read("parts", f"part_{num}.md").strip()
 
 
+def whole_formula(value):
+    """A value as a table can show it. The file holds what to search the sections for, which can begin
+    in the middle of a formula, as in `0.48$ mm`; the missing dollar signs go back in here."""
+    if value.count("$") % 2:
+        return "$" + value
+    return f"${value}$" if "\\" in value and "$" not in value else value
+
+
 def shared_block():
     """Render docs/source/shared.tsv as the table of reused quantities."""
     rows = []
@@ -340,7 +348,7 @@ def shared_block():
             continue
         _, value, meaning, sections, _ = parts
         secs = ", ".join(sections.split())
-        rows.append(f"| {value} | {meaning} | {secs} |")
+        rows.append(f"| {whole_formula(value)} | {meaning} | {secs} |")
     head = ["| Value | What it is | Sections that state it |", "|---|---|---|"]
     return "\n".join(head + rows)
 

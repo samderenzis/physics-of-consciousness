@@ -57,7 +57,7 @@ If you could speak to it, it couldn't answer, because an answer is a change. It 
 
 **The even whole.** Let $\Omega$ be the source and $g$ any way of swapping, turning or moving things. Even means that nothing it is made of tells the difference:
 
-$$g\,\Omega=\Omega\quad\text{for every }g,\qquad\text{so the whole leans by}\quad\langle z\rangle_\Omega=0,$$
+$$g\ \Omega=\Omega\quad\text{for every }g,\qquad\text{so the whole leans by}\quad\langle z\rangle_\Omega=0,$$
 
 while two parts $a$ and $b$ of it can still agree or disagree:
 
@@ -69,7 +69,7 @@ $$P(\text{same})=\tfrac12\bigl(1+\langle z_az_b\rangle_\Omega\bigr).$$
 
 **The picture that never closes.** A thing with $n$ states has $2^n$ yes-or-no facts about itself and room for $n$ of them, a share of
 
-$$s(n)=\frac{n}{2^{n}},\qquad n\to2^{n}:\quad0,\,1,\,2,\,4,\,16,\,65{,}536,\ldots$$
+$$s(n)=\frac{n}{2^{n}},\qquad n\to2^{n}:\quad0,\ 1,\ 2,\ 4,\ 16,\ 65{,}536,\ldots$$
 
 After four steps from nothing it can hold 0.024 % of itself.
 

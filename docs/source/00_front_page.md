@@ -9,8 +9,12 @@ way: make the best case, try to break it, and say what broke.
 
 ### [▶ Slide down all 36 yourself](https://samderenzis.github.io/physics-of-consciousness/tunnels-to-play-with.html)
 
-It opens in your browser, on a phone or a computer, with nothing to install. There are [five more things to play
-with](https://samderenzis.github.io/physics-of-consciousness/) when you're done.
+It opens in your browser, on a phone or a computer, with nothing to install.
+
+When you're done, try [The sliver and the whole](https://samderenzis.github.io/physics-of-consciousness/sliver-to-play-with.html):
+choose how big a small part of something vast is and where it sits, and see when its moments are richer than the whole's.
+It's a made-up world to try an idea in, not proof of it. There are [four more things to play
+with](https://samderenzis.github.io/physics-of-consciousness/) too.
 <!-- PLAY SITE OFF -->
 <a href="study/every-tunnel.md"><img src="figures/tunnels/going_in.gif" width="600" alt="Three ways in, one after another, each seen from inside and from the side. The brain's wave is still standing, the wormhole works with a catch, and the black hole didn't hold up"></a>
 

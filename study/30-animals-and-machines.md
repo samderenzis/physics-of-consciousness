@@ -18,7 +18,7 @@ An **indicator matrix** $I_{s,j}\in\lbrace 0,\tfrac12,1\rbrace$ records whether 
 
 $$S_{s,T}=\frac{1}{|J_T|}\sum_{j\in J_T} I_{s,j}$$
 
-as a **profile** across theories, never one pooled number. A pooled credence would need theory weights $w_T$: $p_s=\sum_T w_T\,S_{s,T}$. Nobody knows the $w_T$, so toy 30.4 draws them from a flat Dirichlet distribution and reports the spread of $p_s$. A precautionary rule acts when $p_s\,H>C$ (harm prevented $H$, cost of the step $C$), so the threshold is $p^*=C/H$.
+as a **profile** across theories, never one pooled number. A pooled credence would need theory weights $w_T$: $p_s=\sum_T w_T\ S_{s,T}$. Nobody knows the $w_T$, so toy 30.4 draws them from a flat Dirichlet distribution and reports the spread of $p_s$. A precautionary rule acts when $p_s\ H>C$ (harm prevented $H$, cost of the step $C$), so the threshold is $p^\ast=C/H$.
 
 The indicators come from sections 2, 5, 6 and 25 to 28: algorithmic recurrence and integrated perceptual scenes (26); parallel modules, limited workspace, broadcast and state-dependent attention (5); generative perception, metacognitive monitoring, belief-guided agency and a quality space (25); a model of one's own attention (27); predictive coding (6); goal-directed learning and a modelled body (6, 28); homeostatic valence (28); and physical causal recurrence, which IIT requires (2).
 

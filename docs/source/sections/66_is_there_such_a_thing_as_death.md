@@ -167,15 +167,15 @@ Three bold readings, all **Speculative**.
 
 ### Core formula
 
-**How much must be left for a mind to wake.** In a memory network with everyday strength $g$, best strength $g^*$ and a share $c$ of links cut, a memory laid down with strength $s$ can be found only if
+**How much must be left for a mind to wake.** In a memory network with everyday strength $g$, best strength $g^\ast$ and a share $c$ of links cut, a memory laid down with strength $s$ can be found only if
 
-$$g\,s\,(1-c)>1$$
+$$g\ s\ (1-c)>1$$
 
-A silent mind has $g\,s\,(1-c)<1$. A clear moment raises $g$ towards $g^*$ for a while. It works as long as
+A silent mind has $g\ s\ (1-c)<1$. A clear moment raises $g$ towards $g^\ast$ for a while. It works as long as
 
-$$c<1-\frac{1}{g^*s}$$
+$$c<1-\frac{1}{g^\ast s}$$
 
-With $g^*=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent ones ($s=0.65$). The network gives 82 % and 55 %. The second falls short because strong old memories crowd out weak recent ones, which the formula leaves out. **Proposed here.** *What it buys:* a limit that a brain scan or a post-mortem could be held against.
+With $g^\ast=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent ones ($s=0.65$). The network gives 82 % and 55 %. The second falls short because strong old memories crowd out weak recent ones, which the formula leaves out. **Proposed here.** *What it buys:* a limit that a brain scan or a post-mortem could be held against.
 
 ### What would settle it
 

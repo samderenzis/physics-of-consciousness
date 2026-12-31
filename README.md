@@ -10,13 +10,17 @@ way: make the best case, try to break it, and say what broke.
 
 ### [▶ Slide down all 36 yourself](https://samderenzis.github.io/physics-of-consciousness/tunnels-to-play-with.html)
 
-It opens in your browser, on a phone or a computer, with nothing to install. There are [five more things to play
-with](https://samderenzis.github.io/physics-of-consciousness/) when you're done.
+It opens in your browser, on a phone or a computer, with nothing to install.
+
+When you're done, try [The sliver and the whole](https://samderenzis.github.io/physics-of-consciousness/sliver-to-play-with.html):
+choose how big a small part of something vast is and where it sits, and see when its moments are richer than the whole's.
+It's a made-up world to try an idea in, not proof of it. There are [four more things to play
+with](https://samderenzis.github.io/physics-of-consciousness/) too.
 
 *The black hole failed mainly because its light shrinks as you go in. In the one collection of accounts known to have
 counted this, 22 of 30 people said that the light grew.*
 
-**Working draft v1.15.1, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft). [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
+**Working draft v1.15.2, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft). [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 No human specialist has checked it. Every claim says how well it is supported.
 
 ## What turned up

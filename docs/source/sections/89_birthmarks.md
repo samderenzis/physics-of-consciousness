@@ -63,7 +63,7 @@ where $M_0$ is the share who had it at the first telling and $r$ is how fast oth
 
 **Lines that meet (the bold one).** Let $A$ be how aware a person was, $S$ how much sense of self there was, and $C$ how much there was to be aware of. Take out what self and content account for, and call the rest $\Delta$:
 
-$$\Delta=A-(\lambda_S S+\lambda_C C),\qquad \Delta_j(x)=\Delta_0+s_j\,x\quad\text{for every road }j.$$
+$$\Delta=A-(\lambda_S S+\lambda_C C),\qquad \Delta_j(x)=\Delta_0+s_j\ x\quad\text{for every road }j.$$
 
 $\lambda_S$ and $\lambda_C$ are the ordinary exchange rates, found from people going to sleep and waking. $s_j$ is what time, memory and retelling add on road $j$. The roads are dying, a drug, deep sleep and sitting still. This is the third number of the rock chemists joined to the line of the rock daters.
 
