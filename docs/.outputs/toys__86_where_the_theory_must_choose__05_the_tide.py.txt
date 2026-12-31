@@ -1,0 +1,6 @@
+231938 first posts; strangers under a minute apart against 10 to 20 minutes apart: +0.00003 (chance does as well 57 % of the time)
+odd puzzles +0.00022, even -0.00022; 95 % ceiling 0.00033, mark for a loss 0.001
+test T2: LOSS
+so a common wave changing each minute is under 0.027 of a guess
+the day about 100,000 people typed 97,347,490 ones and noughts, one second waves: at best a push on 1 choice in 665
+the day about 100,000 people typed 97,347,490 ones and noughts, one minute waves: at best a push on 1 choice in 1849

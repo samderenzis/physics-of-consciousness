@@ -1,0 +1,15 @@
+Always on, awake only, or only in rare moments: which hides best? 
+
+  A push that sways one near tie in 100, direction known: 29,197 near ties; toy check finds it 80% of the time
+  Awake against unaware, no direction known: 58,395 on each side
+  Always on: no number of trials, because the shift is in both arms
+
+  Takes one moment in     10:              1,168 near ties by averaging
+  Takes one moment in     50:             29,197 near ties by averaging
+  Takes one moment in    100:            116,790 near ties by averaging
+  Takes one moment in  1,000:         11,678,968 near ties by averaging
+  Takes one moment in 10,000:      1,167,896,817 near ties by averaging
+
+  The same moments marked beforehand: 8 in a row is enough at the same bar
+  Easy choices: trained people slip on 0 to 5%, so a takeover up to one easy choice in 20 would be filed as a slip.
+  Seeing none in 2,994 watched moments would rule out one in 1,000 (95 %).

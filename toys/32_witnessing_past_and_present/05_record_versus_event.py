@@ -222,7 +222,7 @@ def main(quick=False):
     print(f"  record-exists arm                        {CLAIMED:.2f}")
     print(f"  record-destroyed arm, if reading records {CHANCE:.2f}")
     print(f"  trials per arm                           {n2:.0f}")
-    print(f"  which is the order of section 22's 1,100 a cell, at the same alpha")
+    print(f"  which is the order of section 62's 1,100 a cell, at the same alpha")
     print(f"  trials in both                           {2 * n2:.0f}")
     print(f"  sitting time in both                     {hours(2 * n2):.0f} hours")
     print(f"  at 4 sittings a week, one site           {2 * n2 / 4 / 52:.1f} years")

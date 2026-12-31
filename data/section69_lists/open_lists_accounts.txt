@@ -1,0 +1,47 @@
+# One line per account: id | elements in the order told, as kind.middle or kind.middle/detail.
+# My own short codes. No names, no quotations. id = archive list year . position. See O1 in guesses-and-pass-marks.md
+2012.005|place.room/bedroom;light.soft;feel.calm;being.robed/white hair beard;body.scene/people in road;dark.black
+2012.015|place.space/floating;body.float;light.colors/gases;light.bright;move.up/escalator;feel.love;dark.black;being.voice/calls name;being.deadkin/grandfather uncle;place.stage;ret.family/wife baby;ret.choice;being.touch/handshake warm;ret.wake
+2012.025|place.grey/landscape;feel.disapproval;place.clouds/storm;place.gate/iron;being.robed/two in grey;ret.debate;self.observer;obj.book/large;ret.nottime;ret.wake
+2012.035|know.timeless;light.bright/not blinding;self.light/like it;know.mindtalk;sound.voices/multitude;sound.music/one word sung;know.download/self and creation;ret.wake
+2012.045|body.float;tunnel.tunnel/dark;dark.black;light.bright;feel.beauty;feel.peace;body.self;body.kin/crying;ret.notwant;ret.reenter
+2012.055|self.clothes/white robe;self.pose/tiptoe;move.fly;light.bright/infinite;tunnel.tunnel/grey metal;obj.balls/like molecules;body.scene/emergency room;feel.peace;ret.wake
+2012.065|light.bright;sound.music;feel.calm;feel.love;feel.nofear
+2012.075|self.nobody;place.river;place.bridge;place.land/colorful;place.flowers;being.animals/puppies;place.funfair/candy;ret.border/bridge;being.presence/female;know.mindtalk;ret.toldback;feel.love;feel.peace;feel.joy;ret.choice;feel.oneness
+2012.085|light.bright/golden;light.enter;feel.safe;feel.love;feel.calm;ret.called/mother;ret.reenter
+2012.095|body.float;body.self;body.scene/surgery;body.hearstaff;feel.calm;self.detached;body.follow/newborn;know.insight/child will live;ret.pulled;ret.reenter
+2012.105|self.nopain;sound.silence;place.corridor/white;being.deadkin/mother-in-law very tall;being.voice/own language;ret.toldback;ret.wake
+2012.115|body.float;place.sky/blue;sound.silence;self.nowind;self.weightless;feel.calm;self.notemperature;place.castle;place.valley/green;move.anywhere;feel.nofear;ret.pulled/turned by itself;ret.wake
+2015.004|light.enter;being.voice/asks who are you;know.riddle/who are you;being.loving;feel.beauty;ret.notwant;ret.mission;ret.choice;ret.wake
+2015.016|body.float;body.self;body.scene/trauma team;body.throughwall;body.follow/down hallway;body.ceiling;feel.fear;body.kin/crying;ret.pulled;being.voice/kind
+2015.028|dark.void;know.timeless;feel.nofear;ret.choice;ret.called/mother
+2015.040|self.nobody;self.weightless;body.float;body.self;tunnel.tunnel/lit from itself;light.bright;feel.joy;ret.notwant;ret.reversed;ret.heavy;ret.wake
+2015.052|dark.void/not ordinary black;feel.awe;feel.peace;ret.wake
+2015.064|body.float;body.self;body.scene/doctors;body.hearstaff;know.insight/the drug was the cause
+2015.076|body.float;body.self;body.scene/silhouettes;move.up;light.enter;feel.oneness;move.tolight;light.bright/liquid mercury;feel.awe;feel.love;feel.peace;feel.joy;review.life;ret.must;ret.notwant;feel.fear;ret.wake
+2015.088|light.aura/blue round own body;know.dead;feel.calm;review.life/one picture;ret.family/mother hurt;body.self;body.scene/coworkers;body.hearstaff;body.unheard;body.float;light.bright/warm;sound.silence;feel.peace;ret.wake
+2015.104|body.ceiling;body.scene/doctor nurse;body.hearstaff;feel.homesick;place.home/own bed;obj.sheets/sequins
+2015.112|body.out;self.cord;being.crowd/dead rising;being.evil/taunting wisps;being.guide/man with sword;being.robed/loose white;place.bubble;place.space/stars galaxies;tunnel.vortex/stars;light.colors;place.clouds/barrier;being.touch/arms pulling;being.stranger/leather jacket;being.deadkin/great-grandparents;feel.love;being.guide/woman in tunic;tunnel.tunnel/family generations;light.bright;light.enter;feel.joy;review.life/own birth;obj.book/scripture;obj.globe;know.forget;know.destiny;ret.choice;ret.family/mother;ret.pushed/down a tube;body.self;ret.reenter;ret.heavy
+2018.005|body.out;body.scene/surgeon;body.hearstaff;place.room/waiting room;being.presence/several;ret.toldback;ret.notwant;ret.pushed/shove;body.ceiling;self.light/orb;body.self;feel.curious;sound.whoosh;ret.reenter
+2018.025|body.float;body.ceiling;body.scene/doctors;feel.joy;self.clear;body.self;self.detached;know.insight/other surgeons coming;light.enter/soft;know.timeless;ret.notwant;ret.reenter
+2018.035|dark.black;move.swirl;body.float;self.detached;body.self/writhing;move.fly/downward;ret.reenter
+2018.045|sound.voices/laughing;body.ceiling;body.out;self.light/vapor;feel.joy;feel.peace;light.bright/one side;body.self;body.scene/dozen people;know.dead;ret.notwant;feel.forgiven;obj.picture/family;ret.family/youngest son;ret.must;tunnel.tunnel/black falling;ret.wake
+2018.055|place.beach;place.trees/jungle;being.stranger/girl green eyes;sense.sunwind;being.guide/says guardian;know.dead;sound.voices;being.livingkin/brother;ret.nottime;ret.mission;dark.black/nightfall;ret.reenter;ret.heavy
+2018.065|place.abstract/number line;body.self;self.double/glowing;obj.numbers;obj.symbol;sense.smell/burning;place.door;being.evil/burning figures;review.life;feel.fear;sense.heat;know.mindtalk;dark.black;being.presence/divine;feel.love;feel.joy;light.bright;being.deadkin/daughter;feel.sorry;being.stranger/tall man;know.future;obj.device;being.animals/white birds;know.change;sense.electric;move.tolight;feel.loss;ret.fade;ret.reenter
+2021.005|body.float;body.scene/ambulance crew;body.hearstaff;body.unheard;body.self;place.other;light.bright;ret.choice;ret.reenter
+2021.015|place.home;being.deadkin;being.livingkin;feel.love;being.alien/men watching;know.timeless
+2021.025|body.float;body.scene/young man;body.seethrough/engine;body.self;self.detached;ret.reenter
+2021.035|body.float;body.scene/classmates;body.hearstaff;move.fast;tunnel.tunnel/dark;obj.mirror/rotating faces;light.bright;light.enter;dark.void/black universe;self.light/vapor;feel.peace;body.self;ret.wake
+2021.045|sense.electric;self.nopain;body.float;dark.void;obj.shapes/geometric;self.expand;feel.love;feel.joy;feel.oneness;know.all;place.cave/light;being.alien/grey;know.mindtalk;obj.screen;ret.family/students;feel.fear;ret.pulled/backward;ret.reenter
+2021.055|place.room/pure black;dark.black;sense.cold;place.space/stars through walls;being.presence/behind;feel.uneasy;self.younger;self.light/white body;place.door;light.bright;ret.wake
+2021.065|body.out;place.mist/green;light.soft;self.nopain;sense.warm;self.alone;self.light/transparent;know.dead;know.insight/crew at work;self.clear;feel.fear;ret.wake
+2024.015|dark.void/vast;feel.safe;feel.curious;light.colors/blue green;tunnel.vortex;sound.voices/murmur;feel.peace;self.nobody;being.figures/four dark;feel.love;know.timeless;know.familiar;being.voice/deep;know.mindtalk;ret.notwant;ret.toldback;sound.whoosh;ret.fade
+2024.035|feel.calm;light.colors/green orange;being.deadkin/friend;place.path/mountain;ret.toldback;ret.family/children;ret.wake
+2024.045|body.float;body.scene/from 30 feet;tunnel.tunnel/tiny hole;self.older;know.pastlife;know.download;know.game;feel.loss;obj.screen/panoramic;review.life;review.others;feel.sorry;feel.forgiven;move.fall;place.meadow;know.familiar;place.hall;being.deadkin/ancestors in rows;being.stranger/woman;ret.must;light.bright;being.god;place.room/greek;being.lover;ret.reenter
+2024.055|self.light/orb;body.self;body.float;dark.void/many dimensions;move.swirl;being.lights/uncountable;sound.music/hum;feel.joy;ret.border/stopped;know.mindtalk;being.presence/several;ret.healed;know.destiny;review.life;ret.notwant;ret.reversed;ret.reenter
+2024.065|place.elevator;being.deadkin/husband young;being.younger;feel.joy;being.livingkin/daughter packing;being.kin/mother cooking;place.home/kitchen;sense.smell/food;feel.peace;feel.love;being.monks;ret.toldback;ret.nottime;ret.mission;ret.notwant
+2024.075|dark.black;sense.warm;body.float;feel.safe;feel.fear;light.bright/golden far;move.tolight;being.voice/calm;know.mindtalk;ret.nottime;ret.toldback;ret.wake
+2024.085|body.self;body.scene/doctor;body.follow/to hospital;body.hearstaff;light.bright;body.float;tunnel.tunnel/over doctor;move.fast;dark.black/like light;self.weightless;know.all;place.beach/sand;sense.warm;feel.love;know.familiar
+2024.095|body.out;body.ceiling;body.self;body.scene/surgery;know.insight/others' fear;dark.black;tunnel.tunnel/jagged clear;place.space/stars through walls;light.bright/far;know.familiar;feel.fear;being.voice/inner;being.presence/right side;feel.safe;ret.family;ret.pushed/huge hand;body.ceiling;ret.wake
+2024.105|place.home/living room;being.livingkin/parents silent;body.float;body.self;sound.silence;feel.peace
+2024.115|body.self;body.scene/teammates;body.follow/outside;light.bright;self.nobody;sense.wind;body.float;light.enter;ret.wake

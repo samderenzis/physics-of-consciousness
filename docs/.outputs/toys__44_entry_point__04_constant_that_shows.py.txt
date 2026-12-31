@@ -1,0 +1,24 @@
+A CONSTANT ALONE: its uncertainty is 0 bits, so no reading can carry any information about it.
+
+HOW PHYSICS CAUGHT CONSTANTS ANYWAY
+  proportion: the Higgs background is 246.2 GeV, read from how fast muons decay, with no Higgs particle in hand.
+    electron        0.000511 GeV   its own coupling 2.94e-06
+    muon              0.1057 GeV   its own coupling 6.07e-04
+    tau                1.777 GeV   its own coupling 1.02e-02
+    bottom quark        4.18 GeV   its own coupling 2.40e-02
+    top quark          172.6 GeV   its own coupling 9.91e-01
+    These couplings are worked out from the masses. So far measurement agrees for the tau, bottom and top, and is starting to for the muon.
+  motion: the even 2.7255 K glow looks 3.36 thousandths of a degree warmer ahead, because we move through it.
+  the turn: the changeover, in links per unit, for three layouts of the same kind of joining
+    random   simulated 1.02   known 1.00
+    cubic    simulated 1.51   known 1.49
+    square   simulated 1.96   known 2.00
+    So 'the same changeover in any matter' has to allow a factor of 2 for layout before it is a test.
+
+THE LEFTOVER TEST (simulated people, awareness spread from almost none to full)
+  base   0% of the marker's range: average leftover -0.00; seen 8 times in 10 with None people
+  base  10% of the marker's range: average leftover  0.10; seen 8 times in 10 with 160 people
+  base  20% of the marker's range: average leftover  0.20; seen 8 times in 10 with 40 people
+  base  40% of the marker's range: average leftover  0.40; seen 8 times in 10 with 10 people
+  The floor has to be measured where nothing is gathered. For a property that is in all matter, the floor is in the
+  instrument too, so this test can find a gathered base and can never find the scattered one.

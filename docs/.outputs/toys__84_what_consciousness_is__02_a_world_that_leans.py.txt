@@ -1,0 +1,7 @@
+If the world leaned toward being noticed, it would be a telephone
+  a lean of 0.001: chi = 0.0040, chance 0.5010
+  tries needed to see it: 1,546,292
+  as a telephone: 2.89e-06 bits a pair, 2.9 bits a second at a million pairs a second
+  100,000 pairs a sign: 73.8 % read correctly, whatever the distance
+  1,000,000 pairs a sign: 97.5 % read correctly, whatever the distance
+  3,000,000 pairs a sign: 100.0 % read correctly, whatever the distance

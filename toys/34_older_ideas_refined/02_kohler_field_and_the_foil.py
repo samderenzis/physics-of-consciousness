@@ -126,7 +126,7 @@ def what_it_means(z_half):
     print("  the refined claim states a depth and a component, which makes it testable: a")
     print(f"  conductor spanning the full {CORTEX * 1e3:.1f} mm, not a foil on the pia, is the")
     print("  experiment the theory has still not had, and it is the same shielding logic")
-    print("  section 22 applies to a telepathic carrier")
+    print("  section 62 applies to a telepathic carrier")
     print(f"  the threshold the shunt has to cross is section 4's {THRESHOLD:.0f} mV/mm, which is")
     print("  a property of tissue, so a weaker field is not rescued by a better conductor")
 

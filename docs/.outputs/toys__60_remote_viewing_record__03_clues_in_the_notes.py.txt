@@ -1,0 +1,12 @@
+CLUES NEEDED TO MATCH THE PRICE SERIES (7 of 9 placed first), WITH NO ABILITY
+  0 of 9 transcripts give themselves away: average 1.0 first places, 7 or more in 0.0001 of runs
+  1 of 9 transcripts give themselves away: average 2.0 first places, 7 or more in 0.0007 of runs
+  2 of 9 transcripts give themselves away: average 3.0 first places, 7 or more in 0.0043 of runs
+  3 of 9 transcripts give themselves away: average 4.0 first places, 7 or more in 0.0224 of runs
+  4 of 9 transcripts give themselves away: average 5.0 first places, 7 or more in 0.0914 of runs
+  5 of 9 transcripts give themselves away: average 6.0 first places, 7 or more in 0.2910 of runs
+  6 of 9 transcripts give themselves away: average 7.0 first places, 7 or more in 0.6660 of runs
+  7 of 9 transcripts give themselves away: average 8.0 first places, 7 or more in 1.0000 of runs
+  8 of 9 transcripts give themselves away: average 9.0 first places, 7 or more in 1.0000 of runs
+  9 of 9 transcripts give themselves away: average 9.0 first places, 7 or more in 1.0000 of runs
+  so 6 give-away transcripts of 9 make the published score the likely one

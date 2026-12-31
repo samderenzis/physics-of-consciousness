@@ -1,0 +1,15 @@
+n | radius of the window (degrees) | share of the light let in straight up
+  12.00 |   4.8 | 0.28
+   6.00 |   9.6 | 0.49
+   3.00 |  19.5 | 0.75
+   2.00 |  30.0 | 0.89
+   1.33 |  48.8 | 0.98
+   1.10 |  65.4 | 1.00
+   1.00 |  90.0 | 1.00
+  the difference fades, n from 12 to 1         TUNNEL in 32 of 40 frames, light radius 4.7 to 42.5 deg, grows
+  n held at 3, rising toward the surface       TUNNEL in 40 of 40 frames, light radius 19.4 to 19.4 deg, does not grow
+    the window is the same size at every depth, so moving changes nothing until you break the surface
+  dull: no difference in speed                 no tunnel (too wide; 0 of 40 frames pass)
+half its final size after 81 % of the fading
+start, end and mirror brightness by dice: 296 of 400 make a tunnel, 89 grow
+where the outside sky lands for n = 3: 0 -> 0.0, 30 -> 9.6, 60 -> 16.8, 80 -> 19.2, 89 -> 19.5 degrees. The far horizon piles up at the rim

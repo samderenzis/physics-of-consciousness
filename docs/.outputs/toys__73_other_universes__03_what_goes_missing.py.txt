@@ -1,0 +1,14 @@
+What goes missing
+
+   an atom of electron and antielectron (positronium)      vanishes in at most 4.2e-07   so n > 2.4e+06   (Badertscher and others 2007, 90 %)
+   an electron meeting an antielectron directly            vanishes in at most 2.1e-08   so n > 4.8e+07   (Badertscher and others 2007, 90 %)
+   a kaon that turns into a pion and something unseen      vanishes in at most 1.0e-10   so n > 1.0e+10   (worked out here from NA62 2024, about 95 %)
+
+   The kaon does sometimes leave unseen partners, 13.0 in 10^11 times. Neutrinos explain 8.4 of those, so
+   only the rest, and its error, is room for anything else.
+   Either no other sliver crosses ours in this way, or the source is vast: at least ten billion sides.
+   A null result fits both. It does not say that a source exists.
+
+   Anything unlisted that shared the early heat was under 3.7 % of all the energy then (two error bars).
+
+In one line: nothing is seen to go missing, so if other slivers cross ours, ours is at most 1 part in 1e+10 of the whole.

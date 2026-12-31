@@ -6,7 +6,7 @@
 
 | Idea | Who and when | What it said about mind or matter | Fate |
 |---|---|---|---|
-| Luminiferous aether | 19th century | a medium filling space; some (e.g. Oliver Lodge: "soul is related to the ether as body is related to matter", Lodge 1918, quoted in Mussell 2020) saw it as a home for mind and survival | Michelson–Morley 1887 found no aether wind; special relativity made it unnecessary |
+| Luminiferous aether | 19th century | a medium filling space; some (e.g. Oliver Lodge: "soul is related to the ether as body is related to matter", Lodge 1918, quoted in Mussell 2020) saw it as a home for mind and survival. Separately, Lloyd Morgan (1891) discussed and Lodge (1905) held that life guides matter by acting at right angles to its motion, which costs no energy; section 52 takes that part up | Michelson–Morley 1887 found no aether wind; special relativity made it unnecessary |
 | Vortex atoms | Kelvin 1867 | atoms as knotted vortices in the aether | dropped once the aether went; revived as knot theory |
 | Psychophysics as physics of mind | Fechner 1860 | a law linking stimulus to sensation, $S=k\ln(I/I_0)$, as the bridge between mind and matter | Stevens' power law fits magnitude estimates better; both still used |
 | Mind-stuff | Clifford 1878 | every bit of matter has a bit of "mind-stuff" | an early panpsychism (section 7) |
@@ -40,7 +40,7 @@ because the prediction was fixed before the instrument ran. Several pieces of ap
 this area were dropped instead, and it is worth separating the ones that were dropped for
 want of sensitivity from the ones that were not. Section 20 covers the random-generator work
 and its replication record; this is the two-site recording that is the direct ancestor of the
-protocols in sections 13, 22 and 32.
+protocols in sections 13, 32 and 62.
 
 - **Peer-reviewed.** **[C]** Wackermann, Seiter, Keibel and Walach recorded six channels of
   EEG from pairs of subjects in two acoustically and electromagnetically shielded rooms,

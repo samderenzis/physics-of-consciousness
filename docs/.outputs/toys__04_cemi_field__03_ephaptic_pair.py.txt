@@ -15,7 +15,10 @@ what the applied-field test of a field theory has to deliver
   a conventional 2 mA protocol reaches 0.33 to 0.50 mV/mm, that is 33 to 50 % of the threshold
   the shortfall is a factor of 2 to 6
   and the one human reading that did move needed above 4.5 mA
-  so a null result below 4 mA tests the protocol, not the theory
+  so a null result below 4 mA tests the protocol, not the theory, if single-cell
+  spiking is what has to move
+  a 2 mA protocol does reach 0.33 to 0.50 mV/mm, which overlaps the 0.25 to 0.50
+  at which a slice network began to respond, so a null on a rhythm says more
   A second intracranial measurement puts it lower: 0.8 V/m at 2 mA peak over
   cortex, so 1.00 mV/mm would need 2.5 mA, which is 1.6 to 2.4 times less than
   the figure above. The likely reason is peak against target: a peak somewhere in
@@ -33,16 +36,34 @@ what the applied-field test of a field theory has to deliver
   fixed while varying the field's geometry should still move awareness.
   That experiment has not been run, and the falsifier does not ask for it.
 
-the floor the field has to clear: a neuron's own noise
-  Johnson noise across 100 Mohm in 100 Hz at 310 K is 13.1 uV
-  across a 10 um soma that is a gradient of 1.31 mV/mm
-  over the textbook spread of resistance, bandwidth and size: 0.17 to 3.93 mV/mm
-  measured threshold for changing spiking: 1.00 mV/mm
-  so the measured threshold sits inside the thermal range, near its middle
-  (geometric mean of the range 0.81 mV/mm)
-  and thermal is the floor only in principle: channel noise, the real
-  dominant source, is reported 1e+03 above it, so the true floor is higher
-  no later stage recovers a signal below it, by the data-processing inequality
+a neuron's own noise, in the units of a field
+  what 1 mV/mm along the cell does to the soma, as measured:
+    rat CA1 0.12 +- 0.05 mV, rat CA3 0.18 mV, ferret neocortex 0.245 mV,
+    best layer 5 cell in rat motor cortex 0.49 mV
+  thermal: Johnson noise across 100 Mohm in 100 Hz at 310 K is 13.1 uV,
+    which is a field of 0.11 mV/mm (0.08 to 0.19 over the +-)
+    over the textbook spread of resistance and bandwidth as well: 0.03 to 0.56 mV/mm
+    so a field of 1 mV/mm is 9.2 times above the thermal floor
+  channel noise, reported 1e+03 above thermal: 0.41 mV read as a ratio of variances,
+    13.1 mV read as a ratio of amplitudes
+  measured membrane noise from every source: 0.19 mV at -75 mV, 0.54 mV at -55 mV
+    so the amplitude reading is 24 to 69 times too large to be true of these
+    cells, and the variance reading falls inside what was measured
+  the brain's own field against that noise, in one cell and one look:
+    1 mV/mm at the CA1 coupling moves the soma 0.12 mV, which is 3.4 times below
+    the channel-noise figure (2.4 to 5.9 over the +-) and 1.6 to 4.5 times below
+    the measured noise
+    2.29 mV/mm, the peak measured in ferret cortex, at the ferret coupling moves it
+    0.56 mV, which is 1.0 to 3.0 times the measured noise
+    at 50 to 60 Hz the coupling falls to 0.4 of its steady value, so against the
+    same noise the first shortfall is 8.6 times there and not 3.4
+  as a field, the measured noise is 1.6 to 4.5 mV/mm at the CA1 coupling and
+    0.8 to 2.2 at the ferret one, and the measured threshold for spiking is 1
+  one cell's noise is not a wall: averaging recovers a signal under it, and a
+    shortfall of 3.4 takes 12 independent looks, over time or over cells
+  and networks do go lower: a ferret slice began to respond between 0.25 and 0.50
+    mV/mm, which is 2 to 4 times below the 1 mV/mm used here for the brain's
+    own field
 
 what a dedicated organ buys, and what cortex lacks
   cortex responds at 1.00 mV/mm; a shark responds at 5.0e-07 mV/mm
@@ -52,7 +73,8 @@ what a dedicated organ buys, and what cortex lacks
   so it needs 6.85e+04 independent samples; at 100 Hz for 1 s that is 1e+02
   leaving about 7e+02 receptor cells to average over, which an ampulla has
   a detector needs a long conductive antenna and independent averaging
-  cortex has a 10 um scale and noise that is correlated, not independent
+  a cortical cell collects a field over about 0.12 mm, 833 times shorter than the
+  canal, and its noise is correlated with its neighbours', not independent
   which is why biology built a separate organ rather than using the brain
 
 the single-photon case, priced against thermal energy

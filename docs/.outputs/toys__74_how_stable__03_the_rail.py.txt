@@ -1,0 +1,17 @@
+The rail: acting without being acted on
+
+   rail's weight    ball is turned by    rail takes this share of the energy
+              1         45.00 degrees    5.0e-01
+             10         84.29 degrees    1.7e-01
+            100         89.43 degrees    2.0e-02
+         10,000         89.99 degrees    2.0e-04
+      1,000,000         90.00 degrees    2.0e-06
+   1,000,000,000         90.00 degrees    2.0e-09
+
+   So the saying fails. Something can shape everything that meets it and feel next to nothing.
+   Rails, walls, the shape of space, the laws themselves and the fact that 7 is prime all work like this.
+   Einstein disliked it. He thought it contrary to scientific thinking that a thing should act and not be acted
+   on, and built a theory where even space gives way. That is a good habit in a theory and not a proof.
+   What does hold: a rail does the same thing every time. It can shape what happens. It can't bring news.
+
+In one line: a rail a billion times heavier turns the ball by 90 degrees and takes 2e-09 of the energy.

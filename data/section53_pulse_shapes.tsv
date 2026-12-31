@@ -1,0 +1,11 @@
+# share of the variety in pulse shape left over once basic numbers are known; OGLE-III catalogue as shipped in the Python package feets 1.0.1, worked out once on 30 December 2026 by the function left() of toy 53.5
+galaxy	kind	mode	stars	by_period	by_period_and_height	independent_numbers
+LMC	RRLyr	RRab	16941	0.4603	0.2766	2.6078
+BLG	RRLyr	RRab	11626	0.3338	0.0858	2.4587
+BLG	RRLyr	RRc	4546	0.4566	0.3411	3.5458
+SMC	Cep	F	2604	0.3759	0.0387	2.4599
+SMC	RRLyr	RRab	1863	0.6356	0.4730	2.8168
+LMC	Cep	F	1804	0.5336	0.1249	2.3136
+LMC	RRLyr	RRc	1782	0.7542	0.6904	3.3512
+SMC	Cep	1	1475	0.2955	0.1090	2.4109
+LMC	Cep	1	982	0.3906	0.2046	3.7232

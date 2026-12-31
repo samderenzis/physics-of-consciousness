@@ -1,0 +1,18 @@
+Who is it now? The winner of the integration contest keeps changing
+  ring of 2: best when each cell is right 77.2 % of the time, score 0.75; at 99.99 % it scores 0.0003
+  ring of 5: best when each cell is right 88.4 % of the time, score 0.89; at 99.99 % it scores 0.0007
+  ring of 10: best when each cell is right 93.7 % of the time, score 0.94; at 99.99 % it scores 0.0014
+  cells right 60 % of the time: best ring has 2 cells, score 0.19
+  cells right 80 % of the time: best ring has 3 cells, score 0.69
+  cells right 90 % of the time: best ring has 6 cells, score 0.90
+  cells right 99 % of the time: best ring has 68 cells, score 0.99
+  loyalty 0 %: the subject changes at 47 % of steps (middle half of networks 26 to 72 %)
+  loyalty 10 %: the subject changes at 47 % of steps (middle half of networks 26 to 72 %)
+  loyalty 25 %: the subject changes at 47 % of steps (middle half of networks 26 to 72 %)
+  loyalty 50 %: the subject changes at 47 % of steps (middle half of networks 25 to 72 %)
+  loyalty 100 %: the subject changes at 47 % of steps (middle half of networks 23 to 69 %)
+  loyalty 200 %: the subject changes at 45 % of steps (middle half of networks 23 to 67 %)
+  score averaged over 1 steps: it changes at 47.3 % of steps (middle half 26.3 to 71.6 %)
+  score averaged over 3 steps: it changes at 27.9 % of steps (middle half 11.4 to 45.2 %)
+  score averaged over 10 steps: it changes at 10.1 % of steps (middle half 0.2 to 17.3 %)
+  score averaged over 30 steps: it changes at 3.1 % of steps (middle half 0.0 to 5.2 %)

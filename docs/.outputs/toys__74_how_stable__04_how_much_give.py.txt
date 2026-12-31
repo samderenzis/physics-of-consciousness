@@ -1,0 +1,21 @@
+How much give?
+
+   bits of news passed on, by how strong the base is and how much it changes
+   strength     never changes     changes by 1 %     changes by 100 %
+         1         0.000              0.000              0.497
+       100         0.000              0.498              6.644
+    10,000         0.000              6.643             13.286
+
+   room for a push that does something and hasn't been noticed: from 1 to 26 times the smallest that counts
+
+   push     near ties it wins     looks needed to tell 'stopped' from 'hidden'
+      0          50.0 in 100         no number is enough
+      1          51.0 in 100         12,685,817
+      3          53.0 in 100         155,378
+     10          60.2 in 100         1,146
+     26          81.2 in 100         9
+
+   These looks need the ordinary wobble to be known exactly, and it isn't. That is why the room exists.
+   A lower end can be set only for a base that pushes. For one that only shapes, like a rail, there is no number.
+
+In one line: a base with no give passes on 0 bits however strong it is; one with some give has room from 1 to 26.

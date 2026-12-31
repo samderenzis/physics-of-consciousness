@@ -1,0 +1,13 @@
+Everyone remembers everything, nobody stubborn
+  after 100,000 flips the law differs from universe to universe: 2% heads to 97% heads
+  over the last nine tenths of history it moved by 0.3% on average
+
+One share of people is sure it is always heads: distance to their law, halved after
+   20% stubborn: every 32-fold more flips   (sum says power -0.20, run gives -0.20)
+   10% stubborn: every 1.02e+03-fold more flips   (sum says power -0.10, run gives -0.10)
+    2% stubborn: every 1.13e+15-fold more flips   (sum says power -0.02, run gives -0.02)
+  10 % sure of heads and 10 % sure of tails: every universe ends between 41% and 58% heads
+
+Everyone remembers only the last 20 flips
+  nobody stubborn: 100% of universes froze into always heads or always tails
+  2 % stubborn: 100% of universes became always heads, after 256 flips (median)

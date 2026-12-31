@@ -1,0 +1,11 @@
+One mind or two, when the largest need not win outright 
+
+  bridge left   strict rule   beta 6   beta 2   share held by the whole at beta 2
+         100%          1.00     1.02     1.82                  82%
+          60%          1.00     1.29     2.53                  62%
+          40%          1.00     2.59     2.95                  42%
+          33%          2.99     3.00     3.00                  33%
+          20%          2.00     2.19     2.76                  15%
+           0%          2.00     2.00     2.00                   0%
+
+  The strict rule flips at 33% of the bridge. The soft one has a middle ground of shared minds.

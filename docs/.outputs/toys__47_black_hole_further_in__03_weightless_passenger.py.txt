@@ -1,0 +1,22 @@
+No 'down' until the tide pulls the inner ear at 0.077 m/s^2: that is 2.0 s before the end (1.2 to 3.2 s over the range of people), at any hole.
+  Sgr A*                 inside for      28.24 s, weightless for all but the last 2.0 s (1.17 flight parabolas)
+  M87*                   inside for  4.269e+04 s, weightless for all but the last 2.0 s (1.9e+03 flight parabolas)
+  TON 618                inside for  2.627e+05 s, weightless for all but the last 2.0 s (1.17e+04 flight parabolas)
+  largest claimed, 1e11  inside for  6.568e+05 s, weightless for all but the last 2.0 s (2.92e+04 flight parabolas)
+  below 3.1e+05 Msun the tide is already noticeable at the horizon
+  So a hole does nothing to the bodily self that a parabolic flight does not already do,
+  and that is the test: any change in felt location must appear in flight too.
+
+The passenger: how much of what is left can be chosen
+  no thrust 0.6667 r_s/c, ideal pilot 1.5708 r_s/c, a factor 2.356
+  Sgr A*                 1 g for the whole fall: authority 1.39e-06, adds 6.71e-06 s to 28.24 s (2.4e-07 of it)
+  M87*                   1 g for the whole fall: authority 2.09e-03, adds 15.3 s to 4.269e+04 s (3.6e-04 of it)
+  TON 618                1 g for the whole fall: authority 1.29e-02, adds 581 s to 2.627e+05 s (2.2e-03 of it)
+  largest claimed, 1e11  1 g for the whole fall: authority 3.22e-02, adds 3.64e+03 s to 6.568e+05 s (5.5e-03 of it)
+  authority reaches 1 at 1 g only for 3.1e+12 Msun, 31 times the largest hole claimed
+  Perception is intact for the whole fall and choice is not: awareness outlives agency.
+
+The standing-still test for any theory that gives the horizon itself a mental effect
+  a horizon belongs to the watcher's motion: anyone kept accelerating at 1 g has one 0.97 light-years behind,
+  at 46 g it is 0.021 light-years. Nothing mental happens to pilots beyond blood flow, so a theory
+  that says a horizon divides minds has to say it only divides what each can learn of the other.

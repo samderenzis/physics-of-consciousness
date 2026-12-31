@@ -1,0 +1,14 @@
+Walk round the colours and see whether you come back the same 
+
+  On a flat page the arrow turns -360 degrees against the local direction and so comes home unturned.
+
+  how colourful the ring is (chroma)   comes home turned by
+                                 5                  -22 degrees
+                                10                  -37 degrees
+                                20                  -56 degrees
+                                30                  -80 degrees
+                                40                  -90 degrees
+                                60                  -81 degrees
+
+  Starting the walk at another hue changes the answer at chroma 30 by 0.0 degrees at most.
+  This is what the formula implies. Nobody seems to have asked people to walk it.

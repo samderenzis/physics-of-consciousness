@@ -1,0 +1,80 @@
+What psychic and near-death reports could show, and the price of finding out
+
+Remote viewing, 36 studies, none registered in advance (effect sizes):
+  target already existed: 0.37 (0.19 to 0.54), 22 results
+  target chosen later:    0.30 (0.13 to 0.47), 17 results
+  difference 0.07, give or take 0.24: equal, but so roughly that the future
+  could be anything from 0.31 worse to 0.17 better
+
+Guessing a future random event, registered in advance (chance is 50 %):
+  Kekecs et al. 2023                 37,836 trials   49.89 %
+  Walleczek et al. 2025, study 1     37,836 trials   49.48 %
+  Walleczek et al. 2025, study 2    127,000 trials   49.65 %
+  Walleczek et al. 2025, study 3    217,800 trials   50.07 %
+  together 420,472 trials at 49.87 %, so any gain is under 0.02 points
+
+Trials in each arm (existing target, later target), one-in-four task, to tell
+'the same for the future' from 'chance for the future':
+
+  hit rate on existing targets   trials per arm   to see a drop of half
+  28                             5,051            20,582
+  32                             966              4,019
+  38                             293              1,249
+  45                             128              555
+
+  If existing targets are not hit above chance in the first place, nothing is learned
+  about time. That arm has to work before the other means anything.
+
+Address needed to pick out one event if all are equally present:
+
+  one second in the last 24 hours, one 10 m patch of Earth     59 bits
+  one minute in a lifetime, one patch of Earth                 68 bits
+  one minute in all history and the next 5,000 years           75 bits
+  one second since the Big Bang, one patch of Earth           101 bits
+
+  A 32 % hit rate in a one-in-four task delivers 0.018 bits a trial. If the address had
+  to come through the same way, the second row would take 3,785 trials.
+  So the choosing cannot be done by the perceiving. It has to be done by something else:
+  a question, a person, a link already there.
+
+In one line: 966 trials an arm settles it at 32 %, pooled future guessing stands at 49.87 %, and an address costs 59 bits or more against 0.018 a trial.
+
+AWARE II:  567 arrests, 53 survived, 28 interviewed, 6 with a full near-death recall, 0 named the picture
+AWARE:     2,060 arrests, 101 interviewed in depth, 2 recalled seeing or hearing real events
+  interviews per arrest: 4.9 %; witnesses per interview: 2.0 %
+  so about one witness in 1,023 arrests
+
+Target drawn at random from 100, luck held below 1 in 1,000, 90 % chance of success:
+
+  share who truly see it   witnesses   hits needed   arrests
+  90                       3           2             3,068
+  50                       9           3             9,204
+  20                       31          4             31,701
+  10                       72          5             73,629
+
+  Witnesses, not technology, are what is short. Two right answers from different people
+  would already be luck only 0.00059 of the time among 4.
+
+What a run of misses rules out (95 %):
+
+  witnesses with no hit   share who see is below
+  1                       95 %
+  2                       78 %
+  6                       39 %
+  15                      18 %
+  30                      10 %
+
+  AWARE II's 6 people with full recall did not all describe the room, so even the third
+  row is generous. The studies so far have ruled out very little, for or against.
+
+Tunnel or barrier? The same feature in different people:
+
+  tunnel: Japan 1 of 22 (5 %), Netherlands 19 of 62 (31 %); a gap this wide by luck 0.02
+  tunnel: China 6 of 23 (26 %), Netherlands 19 of 62 (31 %); a gap this wide by luck 0.79
+  border: Japan 12 of 22 (55 %), Belgium 86 of 140 (61 %); a gap this wide by luck 0.64
+  border: no danger 31 of 50 (62 %), near death 86 of 140 (61 %); a gap this wide by luck 1.00
+
+  The tunnel is rare in one small Japanese sample and not in a Chinese one, and the border
+  holds steady. That leans a little to a barrier. But the border is just as common in people
+  who were in no danger, so it is not a sign of death being near. The groups were asked in
+  different ways, and the Chinese sample chose itself online.

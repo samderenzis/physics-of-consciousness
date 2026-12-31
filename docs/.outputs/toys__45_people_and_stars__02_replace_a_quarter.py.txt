@@ -1,0 +1,4 @@
+  Person-like: share of the old map of answers lost after the swap 0.5
+  Star-like: share of the old map of answers lost after the swap 0.0
+  watching 8 surface parts recovers 61 % of the star-like body's hidden activity and 0 % of the storm's
+  for the person-like body it runs from almost none to almost all as the settings change, so nothing is concluded from it

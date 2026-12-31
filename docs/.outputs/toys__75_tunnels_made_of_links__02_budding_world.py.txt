@@ -1,0 +1,9 @@
+a surface of 30000 squares glued at random: 30002 corners
+from a random corner, on the way out to the bulk
+  glued at random                tunnel for  82 of 100, light grows for   1; middle neck is 0.34 of the ring before it
+  dull: flat squares             tunnel for   0 of 100, light grows for   0; middle neck is 0.85 of the ring before it
+  dull: flat random triangles    tunnel for   0 of 100, light grows for   0; middle neck is 0.87 of the ring before it
+  so 18 % would report none. The narrowest place was typically 11 steps out
+  12 other worlds glued the same way, 40 people in each: tunnel for 50 % on average, 20 to 88 % from world to world; grows for 1 people in all
+  one person, picked to draw                   TUNNEL in 24 of 40 frames, light radius 43.9 to 29.9 deg, does not grow
+400 aimless walkers set down one step past that neck (at 15 steps): 45 % ever get back inside in 2,000 steps

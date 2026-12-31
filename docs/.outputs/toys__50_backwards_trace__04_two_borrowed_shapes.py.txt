@@ -1,0 +1,18 @@
+One spreading rule, two layouts, each at its own tipping point
+  layout                          sizes (theory)     durations (theory)
+  flat disc, near neighbours      1.28 (1.27)         1.47 (1.45)
+  brain-like, far links           1.50 (1.50)         1.93 (2.00)
+  so the same rule gives different numbers, because the wiring differs
+How finely balanced it has to be (flat disc): chance an outbreak lasts 100 steps
+  spreading chance  -10 % from the tipping point:   0.2 %
+  spreading chance   -3 % from the tipping point:   4.5 %
+  spreading chance   +0 % from the tipping point:  12.2 %
+  spreading chance   +3 % from the tipping point:  22.4 %
+  spreading chance  +10 % from the tipping point:  42.1 %
+distance from the third shape: to a step 0.241, to a ramp 0.212
+If the truth is a threshold that grows from zero, what does a step-or-ramp test say?
+  observations   says step   says ramp   |  finds the third shape when it is on the list
+            48       77.2 %      22.8 %   |   42.7 %
+           128       81.0 %      19.0 %   |   69.7 %
+           450       88.5 %      11.5 %   |   97.6 %
+          1000       92.3 %       7.7 %   |  100.0 %

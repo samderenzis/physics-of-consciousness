@@ -11,7 +11,9 @@ search_tries	178.5	log2 of the tries a square-root search leaves	32 33	2^{179}
 search_margin	1.26	how far 1.4 kg at the Margolus-Levitin bound clears the search	33	
 neural_shortfall	34.5	orders by which synaptic rates fall short of the search	32 33	
 field_threshold	1 mV/mm	the measured field that changes spiking	04 13 22	
-thermal_gradient	1.31 mV	a neuron's own thermal noise as a gradient per mm	04	
+thermal_gradient	0.11 mV/mm	a neuron's own thermal noise as a field, at the measured CA1 coupling	04	1.31 mV|0.17 to 3.93
+field_coupling	0.12	mV a field of 1 mV/mm moves a CA1 soma (Bikson et al. 2004)	04	
+dilution_radius	0.48$ mm	size of two hidden dimensions at a true scale of 1 TeV	36	2.41$ mm|0.47 mm, 12
 everyday_field	0.268	mV/mm the everyday claim needs at 10 bits a second	13	
 lab_shortfall	3,815	times the laboratory claim sits under the detection floor	13 22	
 distance_shortfall	98,600	times distance independence fails the everyday claim	13	
@@ -22,23 +24,23 @@ false_memory_arm	1,724	trials in the false-memory arm	32 33
 pool_curve_arm	245 trials	trials to settle the pool-size curve at 64 choices	32 33	
 horizon_crossing	0.67	nanoseconds for the horizon to cross a head	16	
 report_ceiling	1.8\times10^4	bits a half-hour session can report	16 32	
-cmb_speed	369.82	the solar system's speed through the CMB in km/s (Planck 2020)	22 33	370 km/s
+cmb_speed	369.82	the solar system's speed through the CMB in km/s (Planck 2020)	22 33 62	370 km/s
 gamma_cycle	25 ms	one gamma cycle, the study's unit of a conscious moment	01 05 16 21 31	
-gamma_freq	40 Hz	the gamma band the field arguments are priced at	01 13 22 31	
+gamma_freq	40 Hz	the gamma band the field arguments are priced at	01 13 22 31 62	
 brain_mass	1.4 kg	the brain's mass, used in every bound on it	16 22 32 33	
 access_time	0.3 s	how long conscious access takes	05 16 20 31	
 neuron_band	100 Hz	a neuron's own bandwidth	04 13 22	
 body_temp	310 K	body temperature, for every thermal figure; 37 C is 310.15 K and the study rounds to 310 throughout, which moves no figure here	04 08	
 xor_ring_phi	1.84 bits	the 4-node XOR ring on the toy measure, against PyPhi	02 16	
-ganzfeld_hit	32 %	the hit rate the ganzfeld meta-analyses report	13 18 20 22 32	
+ganzfeld_hit	32 %	the hit rate the ganzfeld meta-analyses report	13 18 20 22 32 62	
 transparent_psi	49.89 %	the Transparent Psi Project's result	13 18 20	
-earth_diameter	12,742 km	the antipodal baseline	22	
-antipodal_light	42.5 ms	light delay across the Earth	22	
-simultaneity_window	52.4	microseconds two frames disagree by, antipodal	22 33	53 µs|52.0 microsecond|52.1 $\mu$s|52 microseconds|52 microsecond swing
+earth_diameter	12,742 km	the antipodal baseline	62	
+antipodal_light	42.5 ms	light delay across the Earth	22 62	
+simultaneity_window	52.4	microseconds two frames disagree by, antipodal	22 33 62	53 µs|52.0 microsecond|52.1 $\mu$s|52 microseconds|52 microsecond swing
 brain_bits	2.9\times10^{42}	the Bekenstein ceiling on a brain, in bits	16	
 swing_18km	74.1	the preferred-frame offset on Salart's 18 km baseline, in ns	22	73.6 ns
-swing_trials_press	4.83	trials to resolve the swing against a 30 ms button press	22	4.9e+06|4.9\times10^6
-swing_trials_eeg	1.34	trials to resolve the swing against a 5 ms EEG marker	22	1.4e+05|1.4\times10^5
+swing_trials_press	4.83	trials to resolve the swing against a 30 ms button press	62	4.9e+06|4.9\times10^6
+swing_trials_eeg	1.34	trials to resolve the swing against a 5 ms EEG marker	62	1.4e+05|1.4\times10^5
 slow_velocity	1.31 m/s	slowest measured cortical conduction velocity (Swadlow 1990)	34	
 fast_velocity	12.92 m/s	fastest of the same four fibre classes (Swadlow 1990)	34	
 nonlinear_rate	5.803	bits a second a non-linear term below 2.4e-26 eV can carry	22	
@@ -77,13 +79,13 @@ mediumship_critical_rate	36.0 %	smallest hit rate the 2005 blind mediumship test
 mediumship_blind_spot	42.4 %	smallest mediumship hit rate that test could catch at 80 % power	18	
 mediumship_null_bound	17.61 %	one-sided 95 % upper bound on the mediumship hit rate from the 1 of 25 reported	18	
 cmb_beta	1.2336	the Earth's speed in the CMB rest frame, in units of c, times 10^-3	22	
-eeg_speed_bound	42.5 $c$	speed bound a 1 kHz two-site recording across the Earth could set	22	
-optics_over_eeg	235 times	how much stronger the optical speed bound is than the best a two-site EEG test could give	22	
+eeg_speed_bound	42.5 $c$	speed bound a 1 kHz two-site recording across the Earth could set	62	
+optics_over_eeg	235 times	how much stronger the optical speed bound is than the best a two-site EEG test could give	62	
 threshold_start_amplitude	10^{-3}	the amplitude both threshold integrations start from, which is what sets the slowing exponent they report	14 29	
-two_arm_trials_two_sided	1,106	trials a cell to tell two hit rates apart at two-sided alpha 0.005	22 32	
-two_arm_trials_one_sided	966	the same contrast at one-sided alpha 0.005, the convention sections 13 and 32 use	22 32	
-frame_safe_550	$1.649\times10^{5}$ km	separation inside which a 550 ms lead orders the two events in every frame	22	
-timing_clock_margin	131 times	how far a GPS-held clock clears what the timing arm needs	22	
+two_arm_trials_two_sided	1,106	trials a cell to tell two hit rates apart at two-sided alpha 0.005	32 62	
+two_arm_trials_one_sided	966	the same contrast at one-sided alpha 0.005, the convention sections 13 and 32 use	32 62	
+frame_safe_550	$1.649\times10^{5}$ km	separation inside which a 550 ms lead orders the two events in every frame	62	
+timing_clock_margin	131 times	how far a GPS-held clock clears what the timing arm needs	62	
 ganzfeld_trials	1,198	four-choice trials in the 1999 ganzfeld meta-analysis (Milton & Wiseman)	13 15 18 32 34	
 transparent_psi_trials	37,836	preregistered trials in the Transparent Psi Project (Kekecs et al. 2023)	13 18 20	
 prefrontal_electrodes	655	prefrontal electrodes in the 2025 adversarial test's offset analysis	02 05 34	
@@ -100,6 +102,6 @@ phi_partition_single	252 nodes	nodes a single-cost-per-partition accounting of p
 universe_age	13.8	the age of the universe in Gyr, written as billion years in section 19	19 32	
 electrocerebral_silence_temp	17.8 °C	the cortical temperature at electrocerebral silence, plus or minus 4	08 31	
 torsion_balance_length	38.6 µm	the shortest length scale gravity has been tested to (Lee et al. 2020)	22 23	
-screened_room_attenuation	65.7 dB	a screened room's attenuation at 1 MHz, the figure the null-field argument uses	13 22	
+screened_room_attenuation	65.7 dB	a screened room's attenuation at 1 MHz, the figure the null-field argument uses	13 62	
 magnetophosphene_threshold	8.14 mT	the classic magnetophosphene threshold at 20 Hz	12 31	
 pool_supplied_bits	355	of the 357 bits of a target's address that the pool supplies, not the channel	32 33	

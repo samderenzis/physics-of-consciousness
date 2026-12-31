@@ -1,0 +1,8 @@
+A small sliver can live faster than the whole it belongs to
+  three states, 1 and 2 always lead to 3, and 3 tosses a coin between 1 and 2: whole 0.500 bits a step
+  the part that lives in 1 and 2 only: 1.000 bits a step. The guess fails
+  with a little waiting added, so that it never locks in step: whole 0.631, part 1.000
+  20,000 random chains: the part has more news per step than the whole in 19 %
+  share times part, over whole: never above 0.999473 (the law says 1)
+  largest found: a part with a share of 0.1 % and 118.4 times the news of the whole
+  a sliver with a share of 5.48 %: away 18 steps on average, 1/share is 18, longest 156

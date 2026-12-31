@@ -1,0 +1,15 @@
+Likeness to the real world after so many nights
+
+  dreamer                           0      10     100    1000   different dots left
+  Sharp dreamer                  1.00    0.83    0.20    0.02          1
+  Blurred dreamer                1.00    0.72    0.17    0.14        300
+  Blurred, 9 glances a day       1.00    0.73    0.69    0.69        300
+
+Blurred dreamer: glances a day needed
+    0 of 300 ( 0.0%): likeness 0.15
+    1 of 300 ( 0.3%): likeness 0.28
+    3 of 300 ( 1.0%): likeness 0.40
+    9 of 300 ( 3.0%): likeness 0.61
+   30 of 300 (10.0%): likeness 0.82
+   90 of 300 (30.0%): likeness 0.93
+  dots thrown anywhere: 0.28

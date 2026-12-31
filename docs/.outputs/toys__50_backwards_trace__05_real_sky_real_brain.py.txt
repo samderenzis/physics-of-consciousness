@@ -1,0 +1,30 @@
+SKY: 1759 patches used of 3072; ripple 48.7 millionths of a degree,
+  or 1 part in 55,983 of 2.725 K; two separate detectors agree at r = 0.995
+  random skies ripple by 53.6 (95 %: 48.8 to 60.4), so the real sky is on the quiet side
+  separation (deg)   how much two patches go together   95 % of scrambled twins
+      0 to    6                   0.53                   0.51 to 0.69
+      6 to   10                   0.30                   0.30 to 0.53
+     10 to   15                   0.17                   0.18 to 0.42
+     15 to   20                   0.07                   0.09 to 0.34
+     20 to   30                   0.01                   0.01 to 0.23
+     30 to   40                  -0.06                  -0.05 to 0.12
+     40 to   60                  -0.05                  -0.09 to 0.01
+     60 to   80                  -0.00                  -0.14 to -0.01
+     80 to  100                   0.02                  -0.15 to 0.01
+    100 to  120                  -0.00                  -0.09 to 0.05
+    120 to  140                   0.00                  -0.03 to 0.07
+    140 to  180                  -0.00                  -0.03 to 0.19
+  far ties (over 60 deg) weaker than in 100.0 % of twins (the known 'lack of correlation')
+  shape of the spread (kurtosis): sky +0.025, twins -0.290 to +0.308
+
+BRAIN: 28 regions, 250 scans, slow drift and whole-brain signal removed
+  mirror regions, left and right half (13 pairs): typical tie 0.50, 12 of 13 beyond the twins
+  all other pairs (365): typical size 0.16, 31 % beyond the twins (chance 2.5 %)
+  twins that scramble time but keep regions in step keep the ties too (r = 1.000):
+  so this slow measurement sees who goes with whom, not what is being thought
+  shape of the spread: 61 % of regions differ from their twins (chance 5 %)
+
+CONTROL, a ringing bell: opposite sides go together at 1.00
+
+How much the best full-sky temperature map can say: 1,326,406 separate ripples, 3.96e+06 bits
+  one brain's wiring is put at 4.70e14 bits (section 35), 1.2e+08 times more

@@ -24,7 +24,7 @@ Consciousness may have unusual characteristics that we can only partly observe. 
 |---|---|---|---|---|
 | **Dark matter** | gravity: rotation curves (Rubin & Ford 1970), lensing | its nature, how it is spread in detail, whether it interacts otherwise | a second channel: in the merging cluster 1E0657-558 the lensing mass peak sits 8$\sigma$ away from the baryonic mass peak (Clowe et al. 2006) | one channel fixes a projection; a second channel fixes more (toy 24.1) |
 | **Spin and entanglement** | single results $\pm1$ | anything classical behind the values | Bell's inequality: correlations above any local bound. The first loophole-free test measured $S=2.42\pm0.20$ against the local limit $S\le2$, in 245 trials on electron spins 1.3 km apart (Bell 1964; Hensen et al. 2015) | some properties show only in the statistics across settings (toy 24.3) |
-| **Gauge freedom** | fields, and phases around loops | the local value of the potential | nothing: it is redundancy, not a property | some "hidden" descriptions are just bookkeeping (toy 24.4) |
+| **Gauge freedom** | fields, and phases around loops | the local value of the potential | nothing: it is redundancy, not a property | some "hidden" descriptions are just bookkeeping (toy 24.4; section 49 works a case for colour, where an even ring of 12 hues would keep 4.6 bits private and real hues keep none) |
 | **Aharonov-Bohm phase** | interference fringes | a flux no electron touches | the fringe shift (Aharonov & Bohm 1959; Tonomura et al. 1986) | a property can be real, invisible locally and visible around a loop (toy 24.4) |
 
 ### Core formulas
@@ -102,7 +102,7 @@ scores ten of them.
 **The four that predict.** The measurement step, because a collapse rate that depends on how
 integrated a system is inherits the germanium bound and so can fail. Born-rule randomness,
 because the three-slit measurement bounds any extra interference term at a hundredth of the
-two-path term. Information and negentropy, because the Landauer cost makes any claim about
+two-path term (a bound on interference, and not on a small bias in the odds). Information and negentropy, because the Landauer cost makes any claim about
 information moving anything pay an energy bill that can be checked. And criticality, because
 avalanche exponents differ measurably between states, so a claim tied to them has somewhere to
 be wrong. What the four share is that each already carries a measured bound, and an

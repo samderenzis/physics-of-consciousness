@@ -38,7 +38,7 @@ The symbols in this table mean the same thing in every section; letters reused l
 - **Free energy / precision.** In predictive processing, an upper bound on surprise that perception and action minimise; *precision* is the weight given to a prediction error (section 6).
 - **Panpsychism / combination problem.** The view that experience is a basic feature of matter; the problem of how small subjects add up to a big one (section 7).
 - **Idealism / consciousness-first.** The view that consciousness is fundamental and physics describes its appearance (section 9).
-- **Phenomenal vs access consciousness.** What it is like to have an experience versus that experience being available for report and reasoning (Block 1995). This study uses **awareness** for the access side and the level of wakefulness, and **consciousness** for experience itself (section 10).
+- **Phenomenal vs access consciousness.** What it is like to have an experience versus that experience being available for report and reasoning (Block 1995). This study uses **awareness** for the access side and the level of wakefulness, and **consciousness** for experience itself (section 10). Sections 43 to 59 follow everyday speech instead and often say awareness where this page says consciousness; each says there what it means by it.
 - **NDE.** Near-death experience; the Greyson scale scores its features (section 14).
 - **Form constants.** Tunnels, spirals, lattices and cobwebs seen in many hallucinations (Klüver).
 - **Log-polar (complex-log) map.** The approximate map $w=\ln z$ from the visual field to primary visual cortex (sections 14-15).
@@ -90,7 +90,7 @@ running page began as exactly that misreading.
 
 ### The sections at a glance
 
-The sections are grouped into three Parts and keep their numbers, so cross-references and toy paths stay valid.
+The sections are grouped into four Parts and keep their numbers, so cross-references and toy paths stay valid.
 
 The last column says what kind of source the key evidence is: **replicated** (independent repeats agree), **peer-reviewed** (published, not yet independently repeated) or **preprint** (not yet peer reviewed). Preprints are tagged [preprint] where they are cited.
 
@@ -116,12 +116,36 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 29 | Altered states | Phenomena established; accounts contested | LZ complexity, $\pi_{\rm prior}$ | lab tunnels (section 15, T2 and T4) | Replicated (complexity changes); accounts peer-reviewed |
 | 30 | Animals and machines | Contested verdicts; established method | indicator profile $S_{s,T}$ | repeatable indicator audits | Peer-reviewed method; declarations; no test of any verdict |
 | 31 | Measured correlations | Measurements established; meaning contested | $\mathrm{PCI}$, $p=JBL$, $E=\pi f r B$ | the two clinical cutoffs run on one cohort; an independent xenon-isotope repeat | Peer-reviewed primary sources; the two quantum-relevant results unreplicated |
+| 34 | Older ideas of mind | Established as history; refinements proposed here | field through the cortex, oversampling ratio | a conductor spanning the depth of the cortex | Primary texts and peer-reviewed tests; refinements untested |
+| 35 | Where consciousness came from | Dates established; what they mean for minds proposed here | $\Omega_m$ budget, joules a reported bit | step or ramp at 128 observations or more | Peer-reviewed measurements; derived here |
+| 43 | What meditators perceive | Reports established; meaning contested | shares of reports, silent probes | a voice asking during a reported gap | Peer-reviewed, small samples |
+| 44 | Where it would enter a human life | Measurements established; accounts speculative | links held against links needed | base network in newborns against adults | Peer-reviewed; own scoring |
+| 55 | Trance | Trance established; meaning contested | control against viewpoint, words recalled | words read out during a trance | Peer-reviewed, small samples |
+| 83 | Brain theories, one term further | Mixed; new terms proposed here | one added term each | a ranking of senses by mystery | One term failed on published data; the rest untested |
+| 84 | What it is, one term further | Mixed; new terms proposed here | $\mu_A h_A\le h$ | steadying a circuit's noise without silencing it | A proof for the law; the rest untested |
+| 85 | One mind, many judges | Proposed here | disagreement in bits | the echo in a quiet, empty, awake mind | Own model and own ratings |
 | | **Part II: Anomalous claims tested against physics** | | | | |
 | 13 | Telepathy and remote viewing | Not supported by current evidence | hit rate $h$, capacity $C$ | large preregistered trials | Meta-analyses of unreplicated studies; large preregistered tests null; 2026 preprint |
 | 14 | The NDE tunnel | Phenomenon established; explanations contested | log-polar map | blind NDErs, prospective arrest studies | Replicated (reports); explanations peer-reviewed models; 2026 preprint |
 | 17 | NDE tunnel against known physics | Analysis of this study | trait scores, looming direction | prospective reports: looming, ring spacing, boundary | This study's judgements; not rescored blind |
 | 20 | Psychology anomalies | Effects needing new physics not established; quantum cognition and the readiness potential robust but not physics | pooled $d$, QQ equality, $\varepsilon$ per bit | bilking test; live versus precomputed random sources | Anomalies not replicated; quantum order effects and readiness potential replicated |
-| 22 | Instant telepathy: what physics would need | Conditional analysis; mechanism unknown | loop time $-vL/c^2$, sidereal delay $\mathbf u\cdot\mathbf L/c^2$ | factorial near/far, shielded, matched-pair design with timing and bilking arms | None for instant telepathy; entanglement tests find no hidden signal; 2026 preprint |
+| 22 | Instant telepathy: what physics would need | Conditional analysis; mechanism unknown | loop time $-vL/c^2$, sidereal delay $\mathbf u\cdot\mathbf L/c^2$ | a daily swing in arrival times; a Bell score above 2.83 | None for instant telepathy; entanglement tests find no hidden signal; 2026 preprint |
+| 32 | Past and distant present | Speculative; conditional analysis | 357 address bits, 0.0178 bits a trial | record kept against record destroyed | Peer-reviewed physics; effect sizes unreplicated |
+| 33 | Which universe it would take | Speculative; conditional analysis | capacity and search limits, five background numbers | none reachable for a layer that only reads | Peer-reviewed bounds; derived here |
+| 38 | Hauntings | Speculative | attenuation in dB, energy of a throw | seven blind arms with salt, smoke and foil | Reports; peer-reviewed physics |
+| 39 | What people were told | Speculative; reports recorded | bits in a message, 11 cultures | a hidden fact in 25 hospitals | Peer-reviewed counts of reports |
+| 40 | New tunnel models | Proposed here | when the light reaches half its size | one question to a witness | Reports; models untested |
+| 41 | More telepathy models | Speculative; conditional analysis | bits a trial, the crowd bound | two-player games no message can win | Established mathematics; no data |
+| 42 | Flips of awareness | Contested counts; proposed designs | hits against tries | warnings logged before the event | Peer-reviewed counts, few and small |
+| 60 | Remote viewing: the record | Programme established; effect contested | share right on tries kept back | theories frozen on one half, tried on the other | Declassified files; open data from one viewer |
+| 61 | Sealed viewing | Proposed here | 538 right of 1,000 | 250 sealed sessions | None yet (proposed here) |
+| 62 | Testing instant telepathy | Conditional analysis; proposed here | $N\propto r^{2n}$, $r_{\rm loop}=cL/2$ | near/far, shielded and matched pairs, 1,106 trials a cell; 20 trials for a message that comes early | None yet: no test has varied distance or shielding inside one protocol |
+| 66 | Is there such a thing as death? | Evidence contested; ranking proposed here | solid times left over, highest 8 of 30 | a hidden picture during planned cooling, 703 patients | Peer-reviewed, many as abstracts; own marks |
+| 68 | What the witnesses say | Proposed here | shares told and shares admitted | new people, open question first, then decoys | Own count of 183 public accounts, one reader |
+| 69 | Odd ways to look at the accounts | Proposed here | steps out against steps home | the same with new accounts | Own analysis, one reader |
+| 75 | Tunnels made of links | Proposed here | a neck where links fade | whether anyone passes the same place twice | Published models; tunnel reading untested |
+| 76 | Tunnels in a changed state | Proposed here | the window's half-angle | whether things pass by at the sides | Textbook optics; tunnel reading untested |
+| 88 | A question sheet for the way there and back | Proposed here | yeses with the nodding taken off | about 220 people, after an ethics board | Tried on made-up people only |
 | | **Part III: Constructions proposed in this study** | | | | |
 | 15 | Proposed tunnel framework | Proposed here | throat metric | model-discrimination tests | None yet (proposed here) |
 | 16 | Consciousness and the black hole | Established clocks; contested horizon physics; mappings proposed here | $\tau_{\rm in}$, $k$, $S_{BH}$ | gravitational-wave echoes; unitarity of evaporation | Replicated (relativity); horizon physics theoretical; 2026 preprint |
@@ -130,3 +154,38 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 21 | One mind, many universes | Speculative; coherent only as one source with separate streams | reception weight $w_i$, $\Phi(A\cup B)$, $N_U$ | reception rule against Born statistics and our $\Lambda$ | No evidence; per-branch reception already ruled out |
 | 23 | Higher dimensions, down and up | Extra dimensions established as theory, not detected; link to mind proposed here | $M_{\rm Pl}^2\sim M_*^{n+2}R^n$, $f(\rho)$, network dimension $d$ | short-range gravity; network dimension across conscious states | No extra dimension found; high topological dimension in brain networks |
 | 24 | Hidden properties partly observed | Physics cases established; Russellian reading philosophical | residual coupling $\varepsilon$, CHSH $S$, embedding $m$ | shared residuals; report dimension; $S>2$ for paired reports | None for coupled hidden properties; idle version untestable |
+| 36 | Subtle or sampled | Speculative | cancellation of a shared signal | trade-off or rise, 35 subjects | Textbook physics; no data on minds |
+| 37 | Why fundamental at all | Speculative | 8.56 µW to nudge every channel | a coupling that follows power, in a cell culture | Derived here |
+| 45 | People and stars | Measurements established; scores proposed here | shared traits, alignment score | a star against a bell and a rock | Peer-reviewed measurements; own scoring |
+| 46 | Ingredient or arrangement | Speculative, on measured inputs | link life over crossing time | a message kept only by rewriting | Peer-reviewed inputs; derived here |
+| 47 | Black hole, undisputed physics | Established relativity; meaning proposed here | last answer time, felt tides | loop theories against broadcast theories | Textbook physics; derived here |
+| 48 | Black hole, disputed physics | Contested | aims that see the future, bits a second | none reachable | Theory papers |
+| 49 | Mind and black hole | Speculative | shared principles, the edge of reach | laws of colour built from reports | Peer-reviewed; own scoring |
+| 50 | Traced backwards | Dates established; principles proposed here | forgetting number $N$ | step, ramp or growth from zero | Peer-reviewed dates; derived here |
+| 51 | How subtle | Measurements established or contested; gap proposed here | hidden push over needed push, about 26 | 1,000 near ties in deciding cells | Peer-reviewed, in animals; derived here |
+| 52 | Neither matter nor energy | Speculative | what is left after a closed loop | missed its bar in three tests | Own tests on open recordings |
+| 53 | Every kind of star | Speculative, on measured inputs | 20 tests, 15 kinds | a star that gets ready before its partner's pull | Peer-reviewed inputs; own scoring |
+| 54 | A pretend mind in a star | Speculative; proposed here | three self tests | model stars with and without a self-picture | Models only |
+| 56 | Basic formulas, one new term each | Formulas established; terms speculative | one added term | each term off gives the old formula back | Peer-reviewed formulas; no data on the terms |
+| 57 | New theories | Speculative | feeling as pull and steer | settling time against speed of thought | One theory tested and failed |
+| 58 | Wilder theories | Speculative | turn of colour after one lap | a colour carried round the ring both ways | Untested |
+| 59 | Speculation from the author | Speculative | nearness of place and of experience | the same level of awareness in everyone | Untested; peer-reviewed background |
+| 63 | The same curve in two places | Proposed here | felt speed against span over age | a break after the worst moment | One idea half held on published averages, one missed |
+| 64 | Shapes that must exist | Theorems established; readings proposed here | still points that add to two | reports of something behind | Two ideas tried on recordings; one failed |
+| 65 | How subtle things show | Proposed here | signs of a switch, signs of a shape | a slow ramp into and out of sedation | Own tests on 12 people: one missed, one undecided, one passed |
+| 67 | Our own test of the author's view | Proposed here | 0 wins, 3 losses, 1 tie | hand squeezes under stepped anaesthesia | Own analysis of public data, plan fixed first |
+| 70 | A fundamental consciousness | Speculative | a whole that never changes | none that a brain recording could give | Mathematics; no data |
+| 71 | How big a part | Speculative | share $s$ of the source | two leftovers that match | Mathematics; no data |
+| 72 | Everything from it, or by degrees | Speculative | distance from the source | colour dots at the edge of seeing | Peer-reviewed for the dots, partly against |
+| 73 | Other universes | Speculative | overlap $1/n$ | leaks into nothing | Published limits; one guess of our own missed |
+| 74 | How stable | Speculative | the give of the base | the shared wobble explained to 1 in 1,000 | Mathematics; no data |
+| 77 | One coin flip | Coin and brain timing established; the rest proposed here | half-turns from one nerve's jitter | ten flips told one by one or at once | Peer-reviewed; derived here |
+| 78 | Does the coin reach consciousness? | Speculative | how much of a flip gets through | blamed flips compared with ordinary ones | No data that can tell; one monk and 12 meditators |
+| 86 | Where the author's theory has to choose | Proposed here | news of the base in a report, given the brain | tones and squeezes in the deepest anaesthesia | Own tests of public data: one lost, one tied, one sunk |
+| 87 | Bolder versions of it | Speculative | $\theta(w)$, a page needs a reader | did things pass you at the sides? | Public accounts and pooled studies; a passage walked both ways fits badly |
+| 89 | Birthmarks and later marks | Proposed here; the formula speculative | $\ln\Lambda=0$ when both routes give a sign equally | four roads read back to one number | Peer-reviewed counts; own sorting |
+| | **Part IV: Play** | | | | |
+| 79 | Play: time and fate | Play | $F(f)=f$ | none needed | Known theorems and toys |
+| 80 | Play: who am I? | Play | a pull home of one half | a rhythm that hides the ghost | Known theorems and toys |
+| 81 | Play: what crowds know | Play | 0.312 together, one half each | words nobody meant, on a real board | Known puzzles and toys |
+| 82 | Play: strange worlds | Play | $S\,T\,S^{-1}=T^{-1}$ | infants and mirrors | Known rules and toys |

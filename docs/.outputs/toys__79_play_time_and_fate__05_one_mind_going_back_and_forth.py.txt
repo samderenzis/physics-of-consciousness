@@ -1,0 +1,8 @@
+Cut a crowd made of a few hidden minds at one moment
+
+  hidden minds   crowd size (average, largest)   forwards minus backwards
+        1             4.1,   23              always [1]
+        2             7.7,   34              always [2]
+        3            12.3,   43              always [3]
+
+  one mind: the crowd was an odd number 100% of the time

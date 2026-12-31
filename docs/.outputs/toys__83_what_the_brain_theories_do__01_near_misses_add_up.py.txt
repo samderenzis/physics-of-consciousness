@@ -1,0 +1,9 @@
+Near misses add up, for a third of a second
+  fitted to experiment 1: leak 302 ms, misfit 0.00 points in all
+  predicted for ten flashes in experiment 2: 82.5 %, measured 56.67 %
+  difference +25.8 points; bar set beforehand 10
+  ten flashes 700 ms apart leave 1.109 sparks, 13.2 % named
+  ten flashes 2000 ms apart leave 1.001 sparks, 11.9 % named
+  ten flashes 8337 ms apart leave 1.000 sparks, 11.9 % named
+  a slow pot may hold at most 4.0 % of each spark, or ten flashes 8 s apart would be seen 5 points more often
+  at that share, near misses needed to do the work of ten quick ones: 155

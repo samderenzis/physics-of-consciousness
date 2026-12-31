@@ -1,0 +1,7 @@
+slow waves, back third           place -0.10  95% -0.98 to +0.56   dream against aware p = 0.017   aware against blank p = 0.77
+same, medians                    place -0.28  95% -1.77 to +0.54   dream against aware p = 0.018   aware against blank p = 0.51
+same, odd recordings clipped     place -0.15  95% -1.13 to +0.66   dream against aware p = 0.026   aware against blank p = 0.68
+slow waves, back fifth           place -0.10  95% -0.88 to +0.64   dream against aware p = 0.021   aware against blank p = 0.78
+slow over fast, back third       place +0.08  95% -0.50 to +0.58   dream against aware p = 0.006   aware against blank p = 0.77
+fast 25 to 40, back third        place +0.34  95% -0.19 to +1.12   dream against aware p = 0.104   aware against blank p = 0.23
+twelve patches of scalp: -0.32 to +0.16

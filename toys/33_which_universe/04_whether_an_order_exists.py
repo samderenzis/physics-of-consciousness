@@ -34,7 +34,7 @@ The comparison is the useful part, and it cuts both ways.
                            GPS-disciplined clock resolves, so the question can
                            be settled cheaply, and never has been.
 
-It also closes one explanation off. The before-the-thought case in section 22
+It also closes one explanation off. The before-the-thought case in section 62
 has the signal arriving half a second before the sender's own awareness, on
 the scale of the readiness potential in section 20. A frame disagreement is
 four orders too small to produce that, so relativity of simultaneity cannot

@@ -30,7 +30,7 @@ For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states
 
 ### What it shares with the telepathy sections [S]
 
-This section and section 22 both touch the same measured constraint: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds the normalised three-path term below a hundredth of the two-path term (Sinha et al. 2010; $\kappa=0.0034\pm0.0038$ on the attenuated-laser run, read in full for this study). Until v1.8.2 this subsection read that one number as constraining both areas at once, concluded that an observer-collapse mechanism could not be the carrier for the telepathy sections, and offered a tighter multi-path measurement as the joint falsifier. None of that follows. The Sorkin parameter bounds one specific kind of departure, multi-path interference, and is an approximate measure of Born-rule violation rather than a general one, so it does not bound a mind biasing which outcome occurs: a bias that produced no extra interference would leave $\kappa$ untouched. What the two sections share is a suggestive overlap and not a joint limit. A joint falsifier would need an experiment that bounds outcome bias itself, and neither section cites one.
+This section and section 22 both touch the same measured constraint: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds the normalised three-path term below a hundredth of the two-path term (Sinha et al. 2010; $\kappa=0.0034\pm0.0038$ on the attenuated-laser run, read in full for this study). Until v1.8.2 this subsection read that one number as constraining both areas at once, concluded that an observer-collapse mechanism could not be the carrier for the telepathy sections, and offered a tighter multi-path measurement as the joint falsifier. None of that follows. The Sorkin parameter bounds one specific kind of departure, multi-path interference, and is an approximate measure of Born-rule violation rather than a general one, so it does not bound a mind biasing which outcome occurs: a bias that produced no extra interference would leave $\kappa$ untouched. What the two sections share is a suggestive overlap and not a joint limit. A joint falsifier would need an experiment that bounds outcome bias itself, and neither section cites one. Section 20 has the nearest thing, the experiments that asked random devices to lean, and they found no such bias.
 
 ### Predictions and falsifiers
 
@@ -52,6 +52,25 @@ This section and section 22 both touch the same measured constraint: how far the
 - QBism is internally consistent but changes the question: it says how agents should bet, not why there are agents.
 - McQueen, Durham & Müller (2026, *Entropy* 28, 394; preprint arXiv:2309.13826, 2023) prove that a single Lindblad collapse operator cannot make collapse rates track the differences between conscious states; a two-node "Schrödinger's dyad" already needs 27 operators (99 for its quantum version), and the count explodes with size. This makes IIT-based collapse (toy 3.5's $\gamma=\lambda\Delta\Phi^2$ is the single-operator simplification) far harder to state and to separate from ordinary decoherence.
 - Yu & Nikolić (2011, arXiv:1009.2404) argue that existing which-path experiments already show interference is lost when path information exists but is never consciously registered, so conscious registration is not needed for collapse.
+
+### Further in
+
+**What this section left out.** Two things. The first is that the idea *was* tested directly, by asking whether one person can tell that another has already looked.
+
+- **Peer-reviewed.** **[C]** In 1977 a second observer guessed exactly at chance whether a first had seen each click of a radioactive source (Hall, Kim, McElroy & Shimony 1977, *Foundations of Physics*, not opened; described by Bierman).
+- **Preprint.** **[C]** Bierman (2003, arXiv:physics/0312115 [preprint], read through a reading tool) said the delay had been too short. The new version used one second and recorded brain waves instead of guesses. In 30 people it gave a small early difference, about 1 in 50 by chance, with the most important control still to come. No independent repeat was found in this search.
+
+The second is a consequence. Every idea here that lets noticing change the odds, however gently, is also a telephone faster than light. Take two linked particles far apart. If an outcome somebody will notice comes up a little more often than its odds, then choosing what to notice here shifts the counts there. No version escapes by being small: it only gets slower (toy 84.2).
+
+**Newer results.** No new experiment of 2026 beyond those in this section was found.
+
+**Strongest case.** Nobody has a settled account of what a measurement is, and tests with ever better stand-ins for an observer keep showing that "everyone's facts are simply facts" can't be held together with two other plain assumptions.
+
+**Worst problem.** It must choose. Either noticing changes nothing, and the idea can't be tested, or it changes something, and messages outrun light.
+
+**One term further.** Toy 84.2 gives outcomes a pull toward being noticed and sizes the search. **[P]**
+
+**Beside the author's picture.** It fits on two points and clashes on none. If consciousness is a small sliver of something vast, though, it is hard to see why the vast part should wait on the sliver to become definite. The two pictures pull against each other there.
 
 ### Constraint ledger
 

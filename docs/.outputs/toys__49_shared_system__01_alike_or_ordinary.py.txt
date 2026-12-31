@@ -1,0 +1,35 @@
+  principle                                            relation   ordinary things sharing it
+  Inside hidden from outside, in practice              alike      6 of 7
+  Shows little, holds much                             alike      5 of 7
+  Far more goes in than comes out                      alike      4 of 7
+  News reaches every part in a few steps               alike      3 of 7
+  Crossing the edge feels like nothing                 alike      2 of 7
+  Where the edge lies depends on the viewer            alike      1 of 7
+  What is true now is settled by what comes next       alike      2 of 7
+  Hidden even with every outside measurement in hand   alike?     0 of 7
+  Loses its record at once                             opposite   2 of 7
+  As disordered as its size allows                     opposite   0 of 7
+  Struck, it answers with one simple tone              opposite   2 of 7
+  Nothing at all can come out                          unlike     1 of 7
+  Room inside is set by its surface                    unlike     0 of 7
+  What went in returns late and all at once            unlike     2 of 7
+  Can never be switched off or divided                 unlike     0 of 7
+  Two true accounts that no one can hold together      unlike     0 of 7
+  likenesses: 8 of 16; rare ones: 4
+  the guard, rare likenesses to a hole with each thing in the mind's seat:
+    awake mind 4, sealed box 1, locked computer 3, living cell 1, company 2, whirlpool 3, star 3, line of the sea 2
+  leaving out the line of the sea as a control changes the mind's count to 4
+  of the mind's rare likenesses, 2 belong to the line of the sea as well
+  opposites: 3; ordinary things on the mind's side of each, out of 7: [5, 7, 5] ; per thing [2, 3, 3, 3, 2, 1, 3]
+  the opposites in numbers, for a 10-sun hole in the dark, a person and a phone
+  traffic, 10-sun hole: 1.2e+28 bits/s in, 41 out, ratio 3e+26; person: 1e9 in, 10 out, ratio 1e+08
+  the hole swallows 2.3e+05 W of microwave background
+  memory over one whole moment: hole 0.005, person 33, phone 3e+10
+  disorder held over the most possible: hole 1, brain 2e-16, phone 3e-17
+  disorder: the hole gains 3.9e+36 bits/s; the brain sheds 6.7e+21 bits/s into the room at 20 W and 310 K
+  a time-reversed hole would have traffic ratio 3e-27; a person's is 1e+08, on the ordinary hole's side
+  the edge of a hole pulls apart less than Earth's own surface does (3.08e-06 per s^2) above 5.8e+07 suns
+    10 suns: tide at the edge 3.3e+13 times Earth's
+    Sgr A*: tide at the edge 1.8e+02 times Earth's
+    M87*: tide at the edge 7.9e-05 times Earth's
+    4e10 suns: tide at the edge 2.1e-06 times Earth's

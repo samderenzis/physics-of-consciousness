@@ -1,0 +1,7 @@
+Relief at the edge: feeling as the change in how far you are from dying
+  ordinary day: strongest relief 0.04 by the old rule at margin 0.69, 0.21 by the new at margin 0.72
+  narrow escape: strongest relief 0.39 by the old rule at margin 0.32, 2.31 by the new at margin 0.09
+  escape over day: old rule 8.8 times, new rule 10.8 times
+  gaining half a point of margin at 1 % feels 41 times as strong as at 50 %
+  by the old rule 2.0 times
+  over a life that ends at a margin of 1 in a million the feelings add to -13.8, whatever the life was

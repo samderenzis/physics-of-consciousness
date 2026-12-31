@@ -26,6 +26,19 @@ Both candidates accelerate, so acceleration separates nothing:
   so a report of watching a tunnel widen over much of the episode favours the
   cortical front, and one of a sudden opening at the end favours the throat
 
+How much of that split is the assumed starting size:
+  light starts at     cortical front    throat     gap
+   0.5 deg                    84.0 %    99.1 %    15.1
+   2.0 deg                    80.4 %    96.5 %    16.1
+   4.5 deg                    76.0 %    92.1 %    16.2
+   9.5 deg                    68.6 %    83.3 %    14.7
+  with the same starting size known for both, the gap stays near 15 points
+  but a throat that starts at 9.5 deg gives 83.3 %, and a cortical front
+  that starts at 0.5 deg gives 84.0 %, so without the starting size the
+  two cannot be told apart
+  toy 17.5's chart starts its throat at 9.5 deg and its front at 4.5, which leaves
+  7.3 points between them
+
 What the shape rests on. Two of the three parameters are assumptions:
 
   (a) the starting eccentricity E0, which nobody has measured

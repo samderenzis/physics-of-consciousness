@@ -1,0 +1,13 @@
+Laws that began as habits
+
+   400 worlds, 5,000 acts each. Where they settled: from 0.00 to 1.00, spread 0.29
+   (every value equally likely would give 0.29). Moved in the second half: 0.004 on average
+
+   a habit as old as the universe should drift by   7.2e-11 a year
+   clocks allow at most (two error bars)             6.8e-19 a year
+   so the plain habit is 1.1e+08 times too restless: it is ruled out
+
+   a habit settled by votes jitters by 1/sqrt(votes x age) a year instead.
+   it survives if at least 1.6e+26 acts have been cast, about 1 for every 45 atoms in one person.
+
+In one line: laws learned slowly with age are out by a factor of 1e+08; laws settled by a vast vote are still in.

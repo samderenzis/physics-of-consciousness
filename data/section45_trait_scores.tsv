@@ -1,0 +1,16 @@
+trait	star	bell	flame	waterfall	storm	thermostat	computer	tree
+Holds itself steady	1	0	.5	.5	.5	1	.5	1
+Notices as a whole	1	1	1	.5	.5	1	1	.5
+Has an edge set by how far news can return	1	0	.5	1	0	0	0	0
+Stays itself while its matter is replaced	.5	0	1	1	1	0	0	1
+Is active without being poked	1	0	1	.5	1	0	1	1
+Finds its shape again after a knock	1	1	1	1	.5	1	0	.5
+Losing one part loses one ability	0	0	0	0	0	.5	1	.5
+Keeps a record	.5	0	0	.5	0	0	1	1
+Switches suddenly and does not switch straight back	.5	0	1	0	1	1	1	0
+Uses a picture of itself	0	0	0	0	0	0	.5	0
+Is felt to be in one place at a time	0	0	0	0	0	0	0	0
+Lets some pokes in and ignores others	.5	.5	0	0	0	1	1	.5
+Gets ready before something arrives	0	0	0	0	0	0	.5	.5
+Tells its own doing from outside events	0	0	0	0	0	0	.5	0
+Keeps a message by rewriting it	0	0	0	0	0	0	1	1

@@ -1,0 +1,4 @@
+SIXTEEN TARGETS, EVERY MIX OF FOUR QUALITIES
+  each quality shows its first side on [8, 8, 8, 8] of 16 cards; every pair of qualities is even too: True
+  pool 70% light: always saying 'light' scores 70.1%, saying it 70 % of the time 58.0%
+  pool 50% light: always saying 'light' scores 50.0%, saying it 70 % of the time 50.3%

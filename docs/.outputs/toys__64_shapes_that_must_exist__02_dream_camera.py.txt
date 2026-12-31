@@ -1,0 +1,10 @@
+Dreaming as a camera with no lens: a picture from random patterns and one number 
+
+  scene of 1024 dots; the one number is half noise (noise as strong as signal)
+      300 dream images: match 0.35   theory 0.36
+     3000 dream images: match 0.77   theory 0.77
+    30000 dream images: match 0.97   theory 0.97
+   100000 dream images: match 0.99   theory 0.99
+
+  One night, 72,000 images: a match of 0.71 up to 36,000 dots, about 190 by 190
+  If the dreams only replay the same 20 images, 30,000 of them give a match of 0.13

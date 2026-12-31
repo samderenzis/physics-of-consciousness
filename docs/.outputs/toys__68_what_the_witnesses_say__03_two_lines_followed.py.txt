@@ -1,0 +1,23 @@
+Two lines followed past the last account: the light, and visits from the dead 
+
+  step 0: 8 of 22 = 36 %
+  step 1: 0 of 5 = 0 %
+  step 2: 8 of 15 = 53 %
+  step 3: 22 of 36 = 61 %
+  step 4: 20 of 27 = 74 %
+  line from steps 0 to 3 expects 69 % at step 4 (range 48 to 85); seen 74 %
+  one step past the last account: 80 % (range 63 to 90)
+  near-death collection alone: slope 0.59 a step, range 0.17 to 1.01 (start -1.30)
+  the border, same people: slope 0.17 a step, range -0.32 to 0.66 (start -1.91)
+  through the first hour and the first day: share = 0.07 x hours^0.218
+  expects 51 % within a year; collected 51 %
+  range from 337 cases: 28 to 96 %
+  followed on, the line reaches every case after 23 years
+  cases per hour: the first day's end has 101 times the pace of the year's end
+  bereaved asked: 83 % minus 12.1 for each e-fold of months
+    Parkes     month  1.0: line says 83 %, found 73 %
+    Lindstrom  month  1.2: line says 81 %, found 74 %
+    Kamp       month  8.0: line says 58 %, found 42 %
+    Parkes     month 12.0: line says 53 %, found 55 %
+    Lindstrom  month 12.0: line says 53 %, found 67 %
+  average miss 10 points: not followed further

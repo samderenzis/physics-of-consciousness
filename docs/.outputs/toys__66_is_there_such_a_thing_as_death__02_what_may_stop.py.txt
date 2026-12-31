@@ -1,0 +1,19 @@
+What may stop, and what may not: a pause, a scrambling, and a candle run backwards 
+
+  Every cell stopped, links untouched, then restarted: match 1.00
+  20% of links: thinned 1.00, scrambled 1.00
+  40% of links: thinned 1.00, scrambled 0.99
+  60% of links: thinned 1.00, scrambled 0.62
+  80% of links: thinned 1.00, scrambled 0.01
+
+  Minutes without any blood flow before harm, by the usual rule for cold:
+    surgery with the blood stopped    18.0 C: 19 to 40 minutes
+    coldest adult accident            13.7 C: 25 to 65 minutes
+    coldest child accident            11.8 C: 29 to 80 minutes
+    coldest planned cooling            4.2 C: 49 to 184 minutes
+    (Turned to glass, chemistry stops and the wait has no limit by this rule.)
+
+  After 120 steps the picture matches the candle: 0.00
+  Run back exactly: 1.00. Every one of 32,768 cells right: True
+  Run back with 1 cell wrong out of 32,768: 0.01 (moment before: 0.01)
+  Nothing was destroyed at any step. For anyone who can't put every cell right, the candle is gone.

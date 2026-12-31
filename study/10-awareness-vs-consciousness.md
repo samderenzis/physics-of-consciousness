@@ -51,7 +51,11 @@ the words the other way round, which is worth saying plainly before anyone compa
 
 **Where it is hardest.** Dreamless sleep and general anaesthesia leave hours that are never
 experienced as gaps. From the inside that is exactly what "never a moment of not knowing"
-would feel like, and exactly what a memory that recorded nothing would feel like too. The
+would feel like, and exactly what a memory that recorded nothing would feel like too. A few
+very experienced meditators do report a complete gap, in which awareness stops and restarts
+(section 43). The reply that memory simply recorded nothing shields the claim of no off state;
+it does not support it. If the base is fundamental, the weaker claim is the safer one: full
+whenever its pieces are gathered, and not full in every state (section 44). The
 two readings are indistinguishable from the first-person side alone, which is why the
 section's falsifiers are about what instruments see across those hours rather than what
 anyone remembers of them. Section 36 takes up the general form of that problem, where a
@@ -60,7 +64,7 @@ quantity that never varies leaves nothing for a difference to measure.
 ### The two-component account, stated in full, and what would test it
 
 This study's author set the distinction out again at greater length, in four parts, which
-together make a model rather than an observation. The words are his:
+together make a model rather than an observation. The words are the author's own:
 
 > So when I'm conscious, I know I am existing. When I'm aware, I know where I exist. So they
 > don't seem to be the same thing. Also, you can ignore your awareness slightly, and your
@@ -95,8 +99,8 @@ decomposition of bodily self-consciousness into self-location, first-person pers
 self-identification, which out-of-body reports pull apart. And the fourth claim predicts
 something this study has already measured: if people differ in awareness and not in the
 underlying, then selecting participants should work while training them should not, which is
-what the ganzfeld meta-analysis reports, 0.26 for selected against 0.05 for unselected
-(section 13).
+what the newest ganzfeld meta-analysis reports, an effect of 0.13 for selected against 0.04
+for unselected (the pooled figures in section 13).
 
 **What stands against it.** According to PubMed, the Cambridge Depersonalization Scale was
 built to measure the attenuation of exactly this sense of one's own existence, and it
@@ -118,11 +122,11 @@ evidence comes through, which is the same structure section 33 identifies in a c
 only reads. Saying so is not an objection to the account; it is a statement of what kind of
 evidence could bear on it, and reports are not that kind.
 
-**The same table already moves the measure in the wrong direction for the claim.** Found in the issues pass. Dreaming in REM sleep and non-REM sleep are both states of behavioural unresponsiveness, and the people in them report a vivid experience on waking from the first and none from the second. The index separates them by 0.23, from 0.48 to 0.25, which puts dreaming on the conscious side of the 0.31 cutoff and non-REM sleep below it. Ketamine does the same against the other three anaesthetics. So the measure follows whether an experience was had rather than whether the person could respond, which makes it the closest measured proxy for the component the two-component account calls invariant rather than for the one it allows to vary. On that account the proxy should be flat and it moves by 0.23 between two unresponsive states. Two replies are open to the account, and both cost it something. It can say the index is still a measure of awareness, in which case the account names no measurable quantity at all and the test below has nothing to run on. Or it can accept the index and give up invariance. This study cannot choose between them, and says so rather than leaving the result out.
+**The same table already moves the measure in the wrong direction for the claim.** Dreaming in REM sleep and non-REM sleep are both states of behavioural unresponsiveness, and the people in them report a vivid experience on waking from the first and none from the second. The index separates them by 0.23, from 0.48 to 0.25, which puts dreaming on the conscious side of the 0.31 cutoff and non-REM sleep below it. Ketamine does the same against the other three anaesthetics. So the measure follows whether an experience was had rather than whether the person could respond, which makes it the closest measured proxy for the component the two-component account calls invariant rather than for the one it allows to vary. On that account the proxy should be flat and it moves by 0.23 between two unresponsive states. Two replies are open to the account, and both cost it something. It can say the index is still a measure of awareness, in which case the account names no measurable quantity at all and the test below has nothing to run on. Or it can accept the index and give up invariance. This study cannot choose between them, and says so rather than leaving the result out.
 
 **What would test it.** Invariance cannot be shown by failing to find a difference, so it
 needs an equivalence margin, and the margin has to be smaller than the movement it is being
-set against. Toy 10.4 prices it. The measure that does separate these states has a verified cutoff, the complexity index at 0.31, which separated a 150-person benchmark with an area under the ROC curve of 100 per cent (section 31), and that fixes how far apart the states are without fixing the within-group spread, which is what a margin has to be measured against. The paper's own Table 1 was read in full in the issues pass and gives both, as the median and range of the individual maximum index in each state: waking 0.53, range 0.39 to 0.70, in 102 subjects; dreaming in REM sleep 0.48, 0.36 to 0.56; ketamine 0.43, 0.36 to 0.52; midazolam 0.30; propofol 0.26; non-REM sleep 0.25, 0.15 to 0.31, in 18; xenon 0.23. Waking to non-REM sleep moves the index by 0.28 with a pooled spread of about 0.055, so agreeing within half that movement costs 3 subjects an arm, within a quarter 10, and within a tenth 61. Priced per standard deviation instead, in case another measure is used, agreeing within 0.85 of one costs 22 subjects an arm, within 0.43 costs 85 and within 0.28 costs 200. The margin must be smaller than the separation the measure already achieves, or it tests nothing. The published within-group spread was not verified at source here, which is why no figure in the measure's own units is quoted. The measure of the second component has to be instrumental
+set against. Toy 10.4 prices it. The measure that does separate these states has a verified cutoff, the complexity index at 0.31, which separated a 150-person benchmark with an area under the ROC curve of 100 per cent (section 31), and that fixes how far apart the states are without fixing the within-group spread, which is what a margin has to be measured against. The paper's own Table 1 gives both, as the median and range of the individual maximum index in each state: waking 0.53, range 0.39 to 0.70, in 102 subjects; dreaming in REM sleep 0.48, 0.36 to 0.56; ketamine 0.43, 0.36 to 0.52; midazolam 0.30; propofol 0.26; non-REM sleep 0.25, 0.15 to 0.31, in 18; xenon 0.23. Waking to non-REM sleep moves the index by 0.28 with a pooled spread of about 0.055, so agreeing within half that movement costs 3 subjects an arm, within a quarter 11, and within a tenth 67. Priced per standard deviation instead, in case another measure is used, agreeing within 0.85 of one costs 24 subjects an arm, within 0.43 costs 93 and within 0.28 costs 219. The margin must be smaller than the separation the measure already achieves, or it tests nothing. The spread is estimated from the published ranges, since the table gives no standard deviations. The measure of the second component has to be instrumental
 rather than reported, for the reason just given, and naming one is the open part. The
 between-person claim is the easier half: it predicts that a measure of the invariant
 component shows no reliable differences between people beyond measurement error, which is a
@@ -156,13 +160,14 @@ A macro scale has *causal emergence* when its EI exceeds the micro scale's (Hoel
 - **[C]** Overflow: if experience exceeds access, careful no-report paradigms should find neural signatures of rich content that cannot be reported. If every such signature tracks report, overflow loses support. **Sized here:** the behavioural gap sets the target, 9.6 of 12 letters available against 4.5 reported, a ratio of 2.1, and the decay sets the window, because after 1 s the partial-report advantage is gone, 4.7 against 4.5. So the signature has to scale with 9.6 rather than 4.5 and has to be read inside a second of offset (**Derived here**).
 - **[C]** Attention schema: lesions or stimulation that disrupt the model of attention should change reported awareness without removing attention itself.
 - **[S]** Strong emergence: any reliable departure of neural dynamics from the physics of its parts would confirm it; none has been found.
-- **[S]** The invariant component: on the two-component account a measure of the self-present component shows no reliable between-person differences beyond measurement error, and agrees between unresponsive and awake states within 0.85 of that measure's own standard deviation, which costs 22 subjects an arm; reliable between-person variance in such a measure, or a state difference wider than the agreed margin, would refute it, while a null without a stated margin would show nothing either way (toy 10.4).
+- **[S]** The invariant component: on the two-component account a measure of the self-present component shows no reliable between-person differences beyond measurement error, and agrees between unresponsive and awake states within 0.85 of that measure's own standard deviation, which costs 24 subjects an arm; reliable between-person variance in such a measure, or a state difference wider than the agreed margin, would refute it, while a null without a stated margin would show nothing either way (toy 10.4).
 
 ### Evidence for
 
 - **Replicated.** **[E]** Sperling's partial-report advantage and iconic memory are well replicated.
 - **Replicated.** **[E]** Blindsight (Weiskrantz) and inattentional blindness show access and processing coming apart (Weiskrantz 1986).
 - **Peer-reviewed.** **[C]** Reports of minimal phenomenal experience are consistent across traditions (Metzinger 2020, survey-based).
+- **Peer-reviewed.** **[E]** Interviews held minutes after the event say the same with more detail. Of 46 trained meditators, 7 lost the sense of looking out from a viewpoint while awake and 23 kept it (Nave et al. 2021), and a high-beta rhythm in the posterior medial cortex fell most in the 12 whose reports were most radical (Trautwein et al. 2024). This is the best support in the study for keeping awareness and self-awareness apart (section 43).
 
 ### Criticism
 
@@ -185,6 +190,10 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** GNW (section 5) is a theory of access; IIT (section 2) a theory of phenomenal consciousness and its level. Consciousness-first views (section 9) take phenomenal consciousness as basic and treat access as a later, brain-level achievement, which matches Block's split. The tunnel framework (section 15) is a model of awareness: of a stream of content and its timing as the brain shuts down, so it fits physicalist and consciousness-first readings alike. An infalling mind (section 16) is the ultimate no-report case, and the readiness potential (section 20) is a result about access timing. Section 24 treats the self-model as the observable face of consciousness and asks whether reports carry more degrees of freedom than it supplies.
 
 **Where it conflicts.** Section 5 on overflow: whether unreported content is experienced. Strong emergence, one option this section considers, has no support so far and sits against section 8's view that ordinary physics is enough.
+
+**Added in version 1.10.0.** Section 55 supplies a second split. In trance the sense of being the one in charge falls from 84 to 10 out of 100 while the sense of being there hardly moves, and some meditators lose the viewpoint instead (section 43). Hypnosis also shows a nearly complete blank lying over a nearly complete memory, so "I remember nothing" is weak evidence that nothing was experienced. Section 54 has a model in which richness and self-knowledge move apart, and section 59 has the author's own view of the split.
+
+**Added in version 1.12.0.** "You can't diminish consciousness" is taken up in [section 74](74-how-stable.md#74-how-stable-would-it-be-and-what-would-that-mean) as a base that never changes, and [section 78](78-does-the-coin-reach.md#78-does-the-coin-reach-consciousness-or-only-awareness) asks whether a coin flip reaches that base or only awareness.
 
 ### Toys
 
@@ -520,7 +529,10 @@ def simulate(g, beta, sigma, sens_gain, gen, trials, N=20, T=60):
 # margin has to be measured against, so the pricing below is parametric: it
 # says what each margin costs in subjects, whatever the spread turns out to be.
 MARGINS_IN_SD = (1.70, 0.85, 0.43, 0.28)
-Z_ALPHA, Z_POWER = 1.96, 0.84  # 95 per cent, 80 per cent power
+# Showing agreement takes two one-sided tests at 5 per cent, each with half of the 20 per
+# cent miss rate, so 80 per cent power uses 1.645 and 1.2816. Until v1.10.1 this used the
+# 1.96 and 0.84 of a test for a difference, which priced the wrong question about a tenth low.
+Z_ALPHA, Z_POWER = 1.6449, 1.2816
 
 
 def subjects_for_margin_sd(margin_sd):
@@ -551,7 +563,7 @@ def spread_from_range(low, high, n):
 
 
 def measured_invariance_block():
-    """Price Sam's invariance claim against the measured distributions.
+    """Price the author's invariance claim against the measured distributions.
 
     The claim is that one component never varies and cannot be diminished, whatever the
     state. The index is the closest measured proxy for that component rather than for
@@ -653,9 +665,9 @@ the author's claim that one component never changes, priced as a test
     showing a second component flat needs an equivalence margin, since failing
     to find a difference shows nothing; in standard deviations of that measure:
         agreeing within 1.70 SD: 6 subjects an arm
-        agreeing within 0.85 SD: 22 subjects an arm
-        agreeing within 0.43 SD: 85 subjects an arm
-        agreeing within 0.28 SD: 200 subjects an arm
+        agreeing within 0.85 SD: 24 subjects an arm
+        agreeing within 0.43 SD: 93 subjects an arm
+        agreeing within 0.28 SD: 219 subjects an arm
     the margin must be smaller than the separation the measure already achieves,
     and the published within-group spread was not verified at source here, so the
     cost is given per standard deviation rather than in the measure's own units
@@ -674,11 +686,11 @@ dreaming to non-REM sleep, both behaviourally unresponsive, moves it by 0.23,
 so the measure follows reported experience rather than responsiveness
 pooled spread of the two arms is about 0.055 index units
   agreeing within half of that movement (0.140) costs 3 subjects an arm
-  agreeing within a quarter of that movement (0.070) costs 10 subjects an arm
-  agreeing within a tenth of that movement (0.028) costs 61 subjects an arm
+  agreeing within a quarter of that movement (0.070) costs 11 subjects an arm
+  agreeing within a tenth of that movement (0.028) costs 66 subjects an arm
 
-so the test needs 61 subjects an arm priced from the measured distributions, against 22 priced per standard deviation
-    so the usable margin, within 0.85 SD, costs 22 subjects an arm
+so the test needs 66 subjects an arm priced from the measured distributions, against 24 priced per standard deviation
+    so the usable margin, within 0.85 SD, costs 24 subjects an arm
 ```
 
 ![separating level (awareness) from content in one simulated network](../figures/10_awareness_vs_consciousness/04_level_vs_content.png)

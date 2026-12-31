@@ -1,0 +1,6 @@
+1. A flight with 150 booked leaves 8 to 22 people behind for everyday reasons, crash or no crash.
+2. Chance matches per year in 340 million people: middle 340, 90 % range 15 to 8,021; over 50 years about 16,987.
+3. No-shows up by 25 % before a crash: 50 crashes needed (80 % power, one-sided 0.5 %)
+3. No-shows up by 50 % before a crash: 20 crashes needed (80 % power, one-sided 0.5 %)
+3. No-shows up by 100 % before a crash: 10 crashes needed (80 % power, one-sided 0.5 %)
+3. No-shows up by 200 % before a crash: 6 crashes needed (80 % power, one-sided 0.5 %)

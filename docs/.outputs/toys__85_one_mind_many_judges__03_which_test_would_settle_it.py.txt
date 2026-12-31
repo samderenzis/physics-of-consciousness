@@ -1,0 +1,16 @@
+An empty, quiet mind would settle more than any picture
+  quiet, empty mind    0.529 bits, cannot tell you
+  one-way copy         0.512 bits, can tell you
+  front removed        0.511 bits, cannot tell you
+  cortex removed       0.511 bits, cannot tell you
+  deep anaesthesia     0.357 bits, cannot tell you
+  dreamless sleep      0.339 bits, cannot tell you
+  seen, not attended   0.313 bits, cannot tell you
+  flash, then masked   0.145 bits, cannot tell you
+  blindsight           0.130 bits, cannot tell you
+  dream                0.000 bits, cannot tell you
+  seen clearly         0.000 bits, can tell you
+  locked in            0.000 bits, cannot tell you
+  correlation of worth with being able to tell: -0.05
+  mean worth: 0.284 bits where nobody can answer, 0.256 where they can
+  best three together: cortex removed, quiet, empty mind, one-way copy, 1.29 bits of the 3.32 needed

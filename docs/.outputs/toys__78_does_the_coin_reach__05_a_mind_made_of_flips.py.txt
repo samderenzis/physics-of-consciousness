@@ -1,0 +1,15 @@
+200 cells, 6 memories, 10 copies from the same start, 3000 steps
+
+  strength of   same thought   if they never    how firmly it     character shared
+  the flips     at one time    met, by chance   holds a memory    copies   sibling
+     0.15            54%            47%              0.95             99%        3%
+     0.30            43%            45%              0.90             99%        8%
+     0.45            38%            38%              0.78             95%       24%
+     0.60            24%            24%              0.60             91%       35%
+     0.75            26%            26%              0.47             94%       60%
+     0.90            30%            30%              0.39             96%       52%
+     1.05            26%            27%              0.30             94%       58%
+     1.20            19%            20%              0.22             96%       74%
+  scrambled links, 0.45: holds a memory 0.12
+
+  copies half parted after 12 steps, and then agree 41% of the time (1 in 6 would be 17%)

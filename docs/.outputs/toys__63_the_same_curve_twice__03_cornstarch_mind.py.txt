@@ -1,0 +1,13 @@
+Choking under pressure as cornstarch going solid 
+
+  load    best push   flow at best   flow at 60 times push*
+  0.300   none, more is better   12.4771   12.4771
+  0.450   none, more is better   2.0319   2.0319
+  0.520   none, more is better   0.1956   0.1956
+  0.545                   1.07   0.0104   0.0083
+  0.560                   0.73   0.0063   0.0000
+  0.580                   0.52   0.0029   0.0000
+  0.600                   0.39   0.0011   0.0000
+  0.620                   0.28   0.0002   0.0000
+
+  Below a load of about 0.54 more push always helps. Above it the best push falls from 1.56 to 0.19 as the load grows.

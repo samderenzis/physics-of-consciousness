@@ -1,0 +1,7 @@
+The last two points: why a mind closing down might become a tunnel 
+
+  6 runs from pure confusion on 2000 places
+  still points at the start: [734, 728, 786, 752, 698, 738]
+  still points at the end:   [2, 2, 2, 2, 2, 2]
+  their signed sum, at every moment of every run: from 2 to 2
+  the last two sit 113 degrees apart: as far as they can get is 180

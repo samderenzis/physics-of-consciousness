@@ -1,0 +1,16 @@
+One thread, many dots
+
+24 dots on each floor. Guessing gets 50 %.
+
+   watching   5 % of the way round: right 50.9 % of the time
+   watching  25 % of the way round: right 51.3 % of the time
+   watching  50 % of the way round: right 55.0 % of the time
+   watching  75 % of the way round: right 52.2 % of the time
+   watching  95 % of the way round: right 49.0 % of the time
+   (the small lead half way round is real: two threads that swap places must pass each other.)
+
+   joined at random: 3.78 loops on average (theory 3.78), all one thread in 4.2 % (theory 4.2 %)
+   going all the way round settles it: a dot that comes back as someone else is the same thread.
+   if it is one thread, it takes 24 trips round to have been every dot.
+
+In one line: short of a full trip the judge is right 49 to 55 % of the time.

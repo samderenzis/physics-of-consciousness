@@ -1,0 +1,7 @@
+Penrose's clock doesn't know how rich a moment is
+  energy that sets the clock: 0.249 with 2 arrangements, 0.500 with 1,048,576
+  so a moment that settles 20 bits is about 2.0 times shorter than one that settles 1 bit
+  the exact rule for the average is (1 - 1/ways)/2, so twice is the limit; taken pair by pair there is no difference at all
+  with a cost of 150 ms a bit: 1 bit takes 0.175 s, 20 bits take 3.01 s
+  the new constant says one 25 ms beat pays for 0.17 bits, or 6.7 bits a second
+  copies per bit if 1e13 tubulins carry 10 bits: 1e+12

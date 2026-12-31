@@ -1,0 +1,10 @@
+Order that exists only while it moves 
+
+  units      standing still   moving
+     128        0.58          0.65
+     512        0.45          0.63
+    2048        0.25          0.61
+    8192        0.33          0.59
+
+  Same rule, same noise. From the smallest sheet to the largest, the still one loses 44% of its agreement, the moving one 9%.
+  The noise was picked where the gap is easy to see. With half as much noise the two hardly differ at these sizes.

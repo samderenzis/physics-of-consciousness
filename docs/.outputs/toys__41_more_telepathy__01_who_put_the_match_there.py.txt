@@ -1,0 +1,33 @@
+A. a match with nothing sent: 'name heads or tails, and match a stranger'
+  87% say heads, so two strangers match 77.4% of the time against 50 % by luck
+  that is 0.229 bits a trial, 12.8 times the published telepathy effect
+  a random target removes all of it: the match rate returns to exactly 50 %
+  81 trials with a free choice and 81 with a random one show the difference
+
+B. two oscillators at 10 Hz with no link, driven by the same noise
+  share of the noise in common   0%: phase agreement +0.01  (1 = locked, 0 = unrelated)
+  share of the noise in common  25%: phase agreement +0.11  (1 = locked, 0 = unrelated)
+  share of the noise in common  50%: phase agreement +0.26  (1 = locked, 0 = unrelated)
+  share of the noise in common  75%: phase agreement +0.47  (1 = locked, 0 = unrelated)
+  share of the noise in common  90%: phase agreement +0.63  (1 = locked, 0 = unrelated)
+  share of the noise in common  98%: phase agreement +0.82  (1 = locked, 0 = unrelated)
+
+C. which arm switches each explanation off (1 = still works)
+  explanation                full  listed target    no feedback    timed start      no sender    free choice
+  luck only                     0              0              0              0              0              0
+  shared source                 0              0              0              0              0              1
+  mind to mind                  1              1              1              1              0              1
+  own future                    1              1              0              1              1              1
+  target bending                1              0              1              1              1              0
+  chosen moment                 1              1              1              0              1              1
+  world reading                 1              1              1              1              1              1
+
+  how often the six-arm pattern names the true explanation
+    150 trials an arm (   900 in all): average 73.5%, worst 51.6%
+    300 trials an arm ( 1,800 in all): average 87.9%, worst 70.7%
+    600 trials an arm ( 3,600 in all): average 96.7%, worst 91.3%
+   1106 trials an arm ( 6,636 in all): average 99.4%, worst 98.4%
+   1600 trials an arm ( 9,600 in all): average 99.9%, worst 99.7%
+
+  a cheaper check of the chosen moment: one press starts 25 trials instead of one. A link scores in every
+  trial (z = 0.81 a run), a lucky press counts once (z = 0.16): 32 runs, 800 trials, separate them

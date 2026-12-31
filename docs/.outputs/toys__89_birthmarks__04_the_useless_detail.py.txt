@@ -1,0 +1,5 @@
+pointless details: two with one source agree 81 %, two strangers 12 %; one match is worth 6.5 to 1; 8 settle it 9 times in 10
+useful details: two with one source agree 81 %, two strangers 80 %; one match is worth 1.0 to 1; a dozen never settle it
+if 0 % of strangers met the same story first, one match is worth 6.5 to 1
+if 5 % of strangers met the same story first, one match is worth 5.1 to 1
+if 20 % of strangers met the same story first, one match is worth 3.1 to 1

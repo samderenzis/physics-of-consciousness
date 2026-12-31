@@ -1,0 +1,7 @@
+19 puzzles: later solvers need -0.016 guesses, give or take 0.019; better in 12
+at most 0.032 guesses better in all, so at most 0.03 to 0.12 for each e-fold of solvers
+test T3: NOT SUNK (and hints alone could do this)
+two locked puzzles, a million solve one: a mark of 0.03 a fold makes it 0.41 guesses easier, 104 fresh people for each puzzle
+two locked puzzles, a million solve one: a mark of 0.01 a fold makes it 0.14 guesses easier, 933 fresh people for each puzzle
+two locked puzzles, a million solve one: a mark of 0.003 a fold makes it 0.04 guesses easier, 10,370 fresh people for each puzzle
+check by dice: 104 people each, found 81 % of the time

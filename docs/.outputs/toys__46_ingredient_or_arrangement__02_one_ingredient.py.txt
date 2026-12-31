@@ -1,0 +1,13 @@
+  same parts, same pull, same temperature
+  arrangement   shared order   patterns held   match after 150 steps
+  gas               1.00        0.0 of 5           0.02
+  churned           1.00        0.0 of 5           0.01
+  crystal           0.73        0.0 of 5           0.01
+  brain-like        0.96        5.0 of 5           0.96
+  stirred           0.89        5.0 of 5           0.87
+  scrambled         0.02        0.0 of 5           0.01
+  brain-like links: how much of a pattern is left when a share moves at every step
+  share moved         0.0%   0.1%   0.3%   1.0%   3.0%  10.0%
+  the parts move      0.95   0.96   0.95   0.94   0.91   0.78
+  the links move      0.96   0.89   0.48   0.00   0.00   0.00
+  four identical gates, integration in bits: wired in a loop 0.60, one-way chain 0.00, partners from a crowd 0.00

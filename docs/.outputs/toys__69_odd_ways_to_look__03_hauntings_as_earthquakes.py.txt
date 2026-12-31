@@ -1,0 +1,8 @@
+Do hauntings behave like earthquakes? A real 1897 diary, night by night
+123 episodes in 77 nights, 1.60 a night, spread/mean 1.75 (1 is pure chance)
+more people, more episodes? correlation 0.14
+real diary: gain from aftershocks, fading fast 2.3, fading the earthquake way -2.8 (pass is 4)
+made-up quake houses: gain [16.4 52.4  9.6  8.1 34.1 21.1 26.3  8.6] so a real one would have shown
+50 loud ones; made-up houses that lean as little toward afterwards as the real one: 0.000
+six hours after a loud one 0.80, six hours before 1.02; quake houses 1.15 and 0.77
+longest quiet spell: 8 nights, after the blessing; as long by shuffling nights in 0.005 of tries

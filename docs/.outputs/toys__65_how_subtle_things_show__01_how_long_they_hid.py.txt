@@ -1,0 +1,16 @@
+How long each sign hid, and what it was blamed on first
+  cases: 30  real layers 18  dissolved 9  open 3
+  years hidden, real layers:  median 12  mean 21  longest 81
+  years hidden, dissolved:    median 1  mean 9  longest 32
+  still open, years so far:   median 40  longest 93
+  real layers that took 30 years or more: 6 of 18 (33 %)
+  first blamed on an instrument, a sample or a known cause: 37 % (11 of 30)
+  read correctly within two years: 6 of 18 -> ['2S and 2P not level', 'Hall steps exactly flat', 'Ice keeps entropy at 0 K', 'Magnets click as they turn', 'Metal noise hisses', 'Microwave sky hiss']
+  size of the sign where it can be put in one number:
+    Mercury's 43 arcsec          0.00768   (43 of about 5,600 arcsec a century)
+    Solar neutrino deficit       0.66   (0.34 of the predicted rate)
+    2S and 2P not level          4.29e-07   (1,057 MHz on a 2.466 PHz line)
+    Muon magnetism off theory    2.14e-06   (2.5e-9 on an anomaly of 1.166e-3)
+    Hall steps exactly flat      1e-09   (flat to one part in a billion)
+    Ice keeps entropy at 0 K     0.0179   (0.806 of about 45 cal/K/mol)
+    smallest 1e-09, largest 0.66: 6.6e+08 times apart

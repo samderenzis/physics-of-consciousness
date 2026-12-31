@@ -1,0 +1,18 @@
+  listener                   first jump   fades by
+  Ordinary                       1.00        63%
+  Volume turned down             0.60        63%
+  Each moment met as new         1.00        23%
+  Slower to learn                1.00        40%
+  Already there                  0.60        38%
+  (Already there, stacked)       0.60        63%
+
+  lands softer the first time (the monk): Volume turned down, Already there
+  fades less (the twelve): Each moment met as new, Slower to learn, Already there
+  usual first jump and fades less (the twelve, both findings): Each moment met as new, Slower to learn
+  both softer and fades less: Already there
+
+  Can 12 people a group show it? People vary by a quarter of the usual jump
+  first jump, volume down against ordinary: 97%
+  fading, each moment new against ordinary: 95%
+  control, ordinary against ordinary: 6%
+  over other settings the fading of an ordinary-volume listener runs from 4% to 84%, and draining faster always means less of it

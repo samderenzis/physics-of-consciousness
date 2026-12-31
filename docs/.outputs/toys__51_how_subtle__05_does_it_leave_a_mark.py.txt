@@ -1,0 +1,11 @@
+Can something steer matter and leave no mark in the accounts? 
+
+  1,000,000 events, one spread of chance = 0.0005
+  way                           energy    odds    match
+  Shift odds, energies differ  +0.0506  0.5506   0.5506
+  Shift odds, energies equal   +0.0000  0.5492   0.5492
+  Pick which, odds kept        +0.0000  0.5005   0.5496
+  Event makes the wish         -0.0000  0.4997   0.5496
+
+  Way 3 passes the energy book and the odds book. Only the match with a wish written down
+  beforehand shows it, and way 4 gives the same match, so the wish has to come first.

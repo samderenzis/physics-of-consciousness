@@ -1,0 +1,5 @@
+to show that a 1 % edge is there: 15,456 tries for each kind of coin
+to show that two edges are the same to within half: 171,277 tries each
+with a 5 % edge: 618 and 6,851
+check by dice, 5 % edge and 6,851 tries each: a true book passes 78 % of the time
+published, 72 studies with a fixed set of answers: about 0.01 for targets already fixed, no different for targets not yet chosen -> test T5: TIE (same, but near nothing)

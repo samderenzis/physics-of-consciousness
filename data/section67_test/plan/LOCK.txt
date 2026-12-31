@@ -1,0 +1,9 @@
+Thu Dec 31 01:11:39 UTC 2026
+4b962dee6cc0461146e89cf04008df0b26308bbb9c538a7576b75814a5611855  1-predictions.md
+
+Thu Dec 31 01:17:56 UTC 2026
+e40361519d118c9986d6ec5920da003f24a971dcf4598686b3fd1d0f2fd0a748  2-tests.md
+1956c4883ce9abf8e7f231bb781fec16705f979fe34d207b821a5bc8dc2b37ae  ../toys/sleep_tests.py
+2b127784a65994f402eac3d0e6db76329e51355afef2d8faf95dd04e4fb4ceea  ../toys/neardeath_tests.py
+d28d0f5f389e8c79ffccfde3c1ad2d028253bfa822158bf8993eebaf1b90be7a  ../toys/presence_test.py
+3681a58c0f19d9aae72c3679de5d68da677cb0280a5e88ab0df3c4b126d1a29f  ../data/sleep_band_powers.npz

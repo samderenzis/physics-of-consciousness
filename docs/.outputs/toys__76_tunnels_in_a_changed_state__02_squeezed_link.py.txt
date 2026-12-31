@@ -1,0 +1,19 @@
+dislike c | radius of the bundle halfway | simple sum, square root of lines / (pi c)
+  0.00 | 11.86 | fills the box
+  0.05 |  8.76 | 8.94
+  0.20 |  4.34 | 4.47
+  0.50 |  2.73 | 2.83
+  1.00 |  1.91 | 2.00
+  2.00 |  1.37 | 1.41
+  (the box itself is 12 wide and 30 long)
+  squeezed, c = 1.0                            TUNNEL in 38 of 40 frames, light radius 4.7 to 43.4 deg, grows
+  dull: ordinary stuff, no tube, open room     no tunnel (too wide; 0 of 40 frames pass)
+does the wall matter? share of light sent back at each touch
+  0.00: tunnel, light grows
+  0.20: tunnel, light grows
+  0.40: tunnel, light grows
+  0.60: tunnel, light grows
+  0.80: tunnel
+  0.95: no tunnel, too wide
+rings at the start: 3.6, 10.8, 17.6, 24.0, 29.8 degrees. Gaps 7.2, 6.8, 6.4, 5.8: widest next to the light and closing up toward the sides
+dislike, length and walls by dice: 242 of 300 make a tunnel, 188 grow

@@ -11,9 +11,9 @@ the author's claim that one component never changes, priced as a test
     showing a second component flat needs an equivalence margin, since failing
     to find a difference shows nothing; in standard deviations of that measure:
         agreeing within 1.70 SD: 6 subjects an arm
-        agreeing within 0.85 SD: 22 subjects an arm
-        agreeing within 0.43 SD: 85 subjects an arm
-        agreeing within 0.28 SD: 200 subjects an arm
+        agreeing within 0.85 SD: 24 subjects an arm
+        agreeing within 0.43 SD: 93 subjects an arm
+        agreeing within 0.28 SD: 219 subjects an arm
     the margin must be smaller than the separation the measure already achieves,
     and the published within-group spread was not verified at source here, so the
     cost is given per standard deviation rather than in the measure's own units
@@ -32,8 +32,8 @@ dreaming to non-REM sleep, both behaviourally unresponsive, moves it by 0.23,
 so the measure follows reported experience rather than responsiveness
 pooled spread of the two arms is about 0.055 index units
   agreeing within half of that movement (0.140) costs 3 subjects an arm
-  agreeing within a quarter of that movement (0.070) costs 10 subjects an arm
-  agreeing within a tenth of that movement (0.028) costs 61 subjects an arm
+  agreeing within a quarter of that movement (0.070) costs 11 subjects an arm
+  agreeing within a tenth of that movement (0.028) costs 66 subjects an arm
 
-so the test needs 61 subjects an arm priced from the measured distributions, against 22 priced per standard deviation
-    so the usable margin, within 0.85 SD, costs 22 subjects an arm
+so the test needs 66 subjects an arm priced from the measured distributions, against 24 priced per standard deviation
+    so the usable margin, within 0.85 SD, costs 24 subjects an arm

@@ -1,0 +1,16 @@
+How many worlds fit in one source
+
+   worlds may overlap by at most 0.4
+
+   sides   worlds quite separate   worlds nearly separate (found by trying, so at least)
+      10                      10             17
+      20                      20             62
+      30                      30            211
+      40                      40            598
+      50                      50          1,422
+      60                      60          3,701
+
+   every 23 more sides make room for ten times as many. At 1,000 sides that would be about 10^44.
+   at 1,000 sides, two random worlds overlap in 1.0e-03 of themselves (theory 1.0e-03)
+
+In one line: a source with 60 sides holds 3,701 nearly separate worlds, not 60, and the number grows tenfold every 23 sides.

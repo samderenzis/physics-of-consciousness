@@ -42,7 +42,7 @@ Two things follow for this study. The overestimation fault is the reason a part-
 
 ### Predictions and falsifiers
 
-- **[C]** The posterior cortex, with its grid-like recurrent wiring, should be the main substrate of experience; the prefrontal cortex is not required. **Sized here:** the Cogitate test is the measurement, and its posterior-synchrony Bayes factors of 1.15 to 4.9 put the null between 53.5 % and 83.1 % from even odds. Strong evidence by the usual convention is $\mathrm{BF}_{01}=10$, which puts it at 90.9 %, so settling this needs about twice the evidence the test reached at its best and four times what it reached at its weakest (**Derived here**).
+- **[C]** The posterior cortex, with its grid-like recurrent wiring, should be the main substrate of experience; the prefrontal cortex is not required. **Sized here:** the Cogitate test is the measurement, and its posterior-synchrony Bayes factors of 1.15 to 4.9 put the null between 53.5 % and 83.1 % from even odds. Strong evidence by the usual convention is $\mathrm{BF}_{01}=10$, which puts it at 90.9 %, so settling this needs about twice the evidence the test reached at its best and nearly nine times what it reached at its weakest (**Derived here**).
 - **[C]** Content-specific activity and synchronisation in posterior cortex should last as long as an experience lasts.
 - **[C]** **The test of that needs stimuli longer than the effect.** An effect lasting $\tau$ seconds covers the whole of any trial shorter than $\tau$, so a trial of length $d$ discriminates only when $d>\tau$, and the shortfall it can show is $d-\tau$. With the 0.75 s effect the 2025 test measured, trials of 0.5 s show no shortfall at all, 1.0 s shows 0.25 s and 1.5 s shows 0.75 s. A clean test therefore holds every stimulus above the longest transient the method can resolve, and reports the shortfall in seconds rather than the presence or absence of synchrony. Finding a shortfall that grows with trial length, as those two durations already hint, would count against the theory more sharply than any single null (toy 5.5).
 - **[C]** Measures inspired by IIT, such as the perturbational complexity index, should separate conscious from unconscious states (Casali et al. 2013).
@@ -88,6 +88,26 @@ The toy measure was compared with PyPhi 1.2.0, the PyPI release of the reference
 - **Where they differ.** The 4-node XOR ring scores 1.84 bits on the toy measure but almost zero in PyPhi: its even and odd nodes only drive each other, and IIT 3.0 finds that a cut along that split loses almost nothing. The toy measure over-rewards such bipartite parity loops. The all-to-all majority net is ranked lower by PyPhi on average, though its maximum over states is higher. Absolute values are not comparable, since the two measures are different quantities.
 - **Consequence.** Claims in sections 2, 7 and 16 that rest on "zero versus non-zero" hold under IIT 3.0. Claims that rest on the size of the toy $\Phi$, or on ranking parity-heavy networks, should be rechecked with PyPhi's IIT 4.0 branch before publication.
 
+### Further in
+
+**What this section left out.** Two consequences of the theory's own rules.
+
+- **A mind needs real chance.** In the newest form a mechanism's information is the smaller of two things: how many alternatives it had, and how firmly it picks one. A system that could not have done otherwise scores zero (Mayner, Marshall & Tononi 2025, arXiv:2510.03881 [preprint], read through a reading tool). For a noisy ring of $n$ cells, each right with probability $\eta$, the score is $\min(2\eta^n\log_2 2\eta,\,-n\log_2\eta)$ (Tanabe 2026, abstract read). It falls to nothing when the ring is perfect. A clockwork brain would be a dark one. This study's own simplified $\varphi$ does not have that property.
+- **Nothing keeps the subject the same.** The rule picks the winning set afresh at every instant. Percy and Gómez-Emilsson (2025, *Entropy*) ask what happens to the self as the winner moves around the brain, and call it the dynamic entity evolution problem.
+
+**Newer results.**
+- **Peer-reviewed.** **[C]** Scored on spikes from groups of four cells in rats and mice, $\varphi$ falls in dreamless sleep and is lowest in its silent moments. In mouse visual cortex the difference vanished once firing rates were matched, and dreaming sleep scored below waking. In rat frontal cortex it held ($p=0.049$) (Onoda 2026, full text read).
+- **Peer-reviewed.** **[C]** The theory's oddest claim, that cells which stay silent still shape experience as long as they *could* fire, is argued to be testable (Ponce de León & Yoshimi 2026, abstract read). A second adversarial collaboration is built around it. Its protocols and review are out and its results were not found (read through a reading tool).
+- **Peer-reviewed.** **[S]** Hendren (2026, full text read) argues that the theory is at bottom a consciousness-first view. That moves it toward section 9.
+
+**Strongest case.** It is the only theory that says for any system, not only brains, whether something is there, how much, and with what shape. Its descendant, the magnetic-pulse index, works at the bedside.
+
+**Worst problem.** On the study's own small networks the winning set changes at nearly half of all steps (toy 84.3). If that is what a subject is, nobody lasts a second.
+
+**One term further.** Toy 84.3 gives the score a memory. **[P]**
+
+**Beside the author's picture.** It fits on five points and clashes on three. It makes existence itself a matter of integrated wholes, many of them, where the author has one thing beneath. It lets consciousness itself go out in deep sleep, where the author keeps it constant. And it ties it to a working body.
+
 ### Constraint ledger
 
 Against the [physics held fixed](#physics-held-fixed):
@@ -103,6 +123,10 @@ Against the [physics held fixed](#physics-held-fixed):
 **What it shares.** Integration is the theme of sections 4, 5, 6 and 8; Tegmark's integration principle (section 8) descends from IIT. Panpsychism (section 7) shares intrinsic, graded experience, and both section 7 (combination) and section 9 (decombination) borrow the exclusion rule; toy 9.5 is toys 7.3 and 7.5 run backwards. Chalmers and McQueen make $\Delta\Phi$ the collapse variable (section 3). The percolation model of section 5 finds an approximate $\Phi$ peaking at the ignition threshold, the one place the two views meet in a number. Section 19 uses integration to argue that the cosmic web is no mind of the brain's kind.
 
 **Where it conflicts.** Section 5 on posterior against prefrontal cortex (Cogitate 2025 challenged both, though not equally: the synchrony null against IIT runs down to $\mathrm{BF}_{01}=1.15$, while the offset null against GNW holds at above 3 for every electrode). Section 6 and every functional view, on whether function is enough. Section 16: a scrambler has higher $\Phi$ than a brain, and complementarity gives two valid descriptions where IIT needs one fact. The unfolding argument is answered in section 4 by a field that is physically, not only causally, unified. The proxy of toy 2.3 and full $\Phi$ disagree for the XOR ring (cross-check above).
+
+**Added in version 1.10.0.** The rule that only the largest whole counts is a choice, put in because experience seems to have one definite edge. Section 56 writes a softer rule beside it, in which every overlapping whole gets a share, and gives back the strict one at its limit. Section 57 lets the count depend on how long one looks.
+
+**Added in version 1.12.0.** Readings that make consciousness a change of phase meet a miss fixed beforehand in [section 65](#65-how-subtle-things-announce-themselves): slowing at an edge showed in 4 of 12 people, where 9 were needed.
 
 ### Toys
 

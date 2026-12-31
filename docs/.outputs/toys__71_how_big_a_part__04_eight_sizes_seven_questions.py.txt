@@ -1,0 +1,21 @@
+Eight sizes, seven questions
+
+   Can it truly stop?                             splits 16 of 28 pairs
+   Does a rock have some?                         splits 12 of 28 pairs
+   Does it come in amounts?                       splits 12 of 28 pairs
+   Is there a first moment of it?                 splits 12 of 28 pairs
+   Is there a third thing, not mind or matter?    splits  9 of 28 pairs
+   Is it the same in everyone?                    splits 10 of 28 pairs
+   Does arrangement decide where?                 splits 12 of 28 pairs
+
+   all seven together split 24. Never split: the whole of it / one side of it; a sliver: spots / a minor ingredient; a sliver: spots / an edge; a minor ingredient / only a possibility
+   fewest questions that do as well (3): Can it truly stop?; Does it come in amounts?; Is there a third thing, not mind or matter?
+
+   'Can it truly stop?' makes only two groups: 4 say no, 4 say yes.
+   And a gap in memory looks the same as a gap in awareness. If an experience is wholly forgotten with
+   chance q, then 37 reports of 'nothing' favour a true stop over lost memory by only q^-37:
+      forgotten 100 % of the time: 1 to 1
+      forgotten  95 % of the time: 7 to 1
+      forgotten  78 % of the time: 9,829 to 1
+
+In one line: one question splits at most 16 of 28 pairs; 3 questions do all that can be done, and 4 pairs stay unsplit.

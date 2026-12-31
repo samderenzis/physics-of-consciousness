@@ -1,0 +1,8 @@
+Does a near-death experience switch on, or brighten?
+everyone: two kinds against the slope -15.2, three kinds against the slope +36.9 (above zero beats the slope)
+half one: two kinds against the slope -18.5, three kinds against the slope +2.0 (above zero beats the slope)
+half two: two kinds against the slope -0.8, three kinds against the slope +16.0 (above zero beats the slope)
+the three kinds: shares [0.68 0.23 0.09] and mean number of yes out of 16 [ 2.8  6.6 12.7] | the same order on 15 of 16 questions
+check on made-up people: two kinds wins 0 of 8 slope worlds and 8 of 8 switch worlds
+three kinds against the slope in slope worlds: [-18.8 -31.8 -31.5 -41.1 -22.6 -30.7 -30.6 -36.7]
+19 people say yes to 12 or more; without them, two kinds against the slope [12.5]

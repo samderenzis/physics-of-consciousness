@@ -1,0 +1,57 @@
+mineral	gauge_MnFe	d13C	d13C_2sd	d18O	d18O_2sd	D17O	D17O_2sd
+dolomite	2.24	66.1	1.5	26.25	0.48	0.78	0.51
+dolomite	2.79	60.0	1.8	24.59	0.48	1.05	0.51
+dolomite	1.80	64.5	1.7	23.29	0.48	0.52	0.51
+dolomite	1.33	65.2	2.8	24.36	0.50	0.09	0.67
+dolomite	1.54	64.6	2.6	24.79	0.50	0.40	0.67
+dolomite	1.62	69.8	2.8	24.76	0.50	0.70	0.67
+dolomite	0.71	48.2	1.8				
+dolomite	1.27	50.8	2.8				
+dolomite	2.32	63.8	1.9				
+dolomite	3.19	66.4	2.0				
+dolomite	2.94	57.4	2.6				
+dolomite	0.48	52.0	1.8				
+dolomite	2.30	64.6	1.6				
+dolomite	1.45			24.84	0.50	1.15	0.67
+dolomite	1.33			24.52	0.50	0.76	0.67
+dolomite	1.60			24.59	0.50	-0.15	0.67
+dolomite	0.56			22.88	0.48	0.59	0.51
+dolomite	3.19			23.99	0.48	0.89	0.51
+dolomite	1.16			26.41	0.48	1.82	0.51
+breunnerite	0.22	25.5	1.8	18.41	0.30	0.68	0.51
+breunnerite	0.23	26.3	2.0	18.78	0.30	1.07	0.51
+breunnerite	0.19	36.7	1.7	20.82	0.30	-0.60	0.51
+breunnerite	0.20	37.7	1.7	20.89	0.30	-0.11	0.51
+breunnerite	0.23	27.3	1.5	18.49	0.29	0.27	0.46
+breunnerite	0.22	26.9	1.8	18.29	0.29	0.43	0.46
+breunnerite	0.21	28.0	1.9	17.60	0.29	-0.01	0.46
+breunnerite	0.21	26.7	1.7	18.29	0.29	-0.11	0.46
+breunnerite	0.21	24.6	1.7	18.43	0.29	0.09	0.46
+breunnerite	0.21	39.8	1.7	19.83	0.30	-0.07	0.51
+breunnerite	0.55	56.0	1.6	22.22	0.30	0.20	0.51
+breunnerite	0.55	50.4	2.0	22.22	0.30	0.20	0.51
+breunnerite	0.39	29.6	2.8	21.04	0.35	1.31	0.68
+breunnerite	0.46	34.1	2.6	21.85	0.35	0.99	0.68
+breunnerite	0.76	34.3	2.6	22.69	0.35	0.97	0.68
+breunnerite	0.81	44.0	2.8	21.72	0.35	1.43	0.68
+breunnerite	0.52	36.8	2.6	20.94	0.35	0.87	0.68
+breunnerite	0.30	27.9	2.1	19.58	0.51	0.40	0.65
+breunnerite	0.23	20.1	1.8	19.36	0.51	-0.15	0.65
+breunnerite	0.24	22.5	2.2	19.39	0.51	1.09	0.65
+breunnerite	0.21	21.5	2.1	20.01	0.51	0.29	0.65
+breunnerite	0.19	37.7	2.9	20.10	0.51	1.46	0.65
+breunnerite	0.19			20.43	0.51	0.99	0.65
+breunnerite	0.78			21.32	0.35	1.00	0.68
+breunnerite	0.46			22.30	0.35	1.23	0.68
+breunnerite	0.48			19.48	0.30	0.87	0.51
+breunnerite	0.22			19.06	0.29	0.81	0.46
+breunnerite	0.23			18.81	0.29	0.92	0.46
+breunnerite	0.23			18.56	0.29	0.38	0.46
+breunnerite	0.21			21.15	0.29	-0.83	0.46
+breunnerite	0.81	36.3	2.4				
+breunnerite	0.84	44.8	2.8				
+breunnerite	0.42	23.6	2.8				
+breunnerite	0.38	25.8	2.6				
+breunnerite	0.50	28.4	3.0				
+breunnerite	0.24	21.6	2.6				
+breunnerite	0.19	29.0	2.1				

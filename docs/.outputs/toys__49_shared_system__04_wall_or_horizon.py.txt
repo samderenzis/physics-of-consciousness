@@ -1,0 +1,6 @@
+  quiet whole: the patch lacks 1.661194 bits, the rest lacks 1.661194
+  warm whole:  the patch lacks 124.6 bits, the rest lacks 247.1
+  jitter between neighbours, edge pair over middle pair: no wall 1.0000, wall 1.0670
+  jitter of one part, edge over middle: no wall 1.0000, wall 1.6042
+  on a sheet, ignorance grows as side^1.04 (1 is the edge, 2 the area inside); 0.109 bits per unit of edge
+  three patches in a row share: A with B 1.59 bits, B with C 1.59, A with C 0.03

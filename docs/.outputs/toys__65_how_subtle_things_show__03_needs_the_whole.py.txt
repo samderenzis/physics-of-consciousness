@@ -1,0 +1,22 @@
+Does the measure need the whole, or is it an average?
+  people 12, sizes 4, 8, 16, 32, 62, 20 random subsets each, 10 s of recording
+  the index is the deflate-packed length of the binarised envelope, divided by the same bits shuffled. Higher means less repetitive.
+  size   awake   sedated    gap (awake minus sedated)
+     4   0.2803  0.3718   -0.0441
+     8   0.2756  0.3318   -0.0092
+    16   0.2734  0.3363   -0.0208
+    32   0.2762  0.3589   -0.0230
+    62   0.4153  0.5950   -0.0629
+  direction at the largest size: sedated scores higher. Eyes-closed alpha is itself highly repetitive, which pushes the awake value down, and that confound is not removed here.
+  size of the gap, per doubling over the last two sizes: +0.0418 (+0.665 of the gap at 62 channels)
+  per person: still growing in 10 of 12, flat or shrinking in 2
+  pass mark +0.02 per doubling  ->  NEEDS THE WHOLE
+  ADDED AFTER SEEING THE RESULT, because the index climbs with size on its own
+       4 channels: gap -0.0441, same gap in spectrum-matched surrogates -0.0167, gap as a share of the index -0.1352
+       8 channels: gap -0.0092, same gap in spectrum-matched surrogates -0.0087, gap as a share of the index -0.0302
+      16 channels: gap -0.0208, same gap in spectrum-matched surrogates -0.0092, gap as a share of the index -0.0684
+      32 channels: gap -0.0230, same gap in spectrum-matched surrogates -0.0010, gap as a share of the index -0.0725
+      62 channels: gap -0.0629, same gap in spectrum-matched surrogates -0.0024, gap as a share of the index -0.1246
+    per doubling: data +0.665, surrogates +0.591, as a share of the index +0.438
+    the surrogates keep each channel's spectrum and throw the coupling away. Whatever they reproduce is not about the whole.
+  the gap against the number of channels fits a power law with exponent 0.23. An exponent near 0 is an average; near 1, a quantity that grows with every part added.

@@ -1,0 +1,21 @@
+A life of 10 yes-or-no choices, 1024 possible fortunes, 1500 people
+
+  choice hangs on   have a true fortune   true ones each   settles when told and retold
+          1 items            70.8%                 0.96                67.7%
+          2 items            56.6%                 1.05                36.8%
+          3 items            55.3%                 1.04                16.6%
+          5 items            57.5%                 1.00                 5.4%
+         10 items            63.5%                 1.02                 3.9%
+
+  theory for a reaction with no pattern: 1 - 1/e = 63.2%
+  with one contrary habit: 0.0%
+
+A life of 8 choices, some left unsaid
+  0 unsaid: 64.4% have a true fortune
+  1 unsaid: 100.0% have a true fortune
+  2 unsaid: 100.0% have a true fortune
+
+  the same with one unsaid, when each choice hangs on only a few items
+  1 items: 96.2%
+  2 items: 94.4%
+  3 items: 98.8%

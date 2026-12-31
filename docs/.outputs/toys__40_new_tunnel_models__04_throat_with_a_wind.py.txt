@@ -1,0 +1,17 @@
+Froude number at the throat 1.0000; five throat radii before it 0.108, three beyond it 3.65
+time for a call to get back from just before the throat (throat radii per wave speed at rest):
+  from 0.1 b before it:   8.70
+  from 0.01 b before it:  11.96
+  from 0.001 b before it:  15.22
+  from 0.0001 b before it:  18.48
+  each factor of ten nearer adds 3.26; the closed form ln(10)/gradient gives 3.26: it grows without limit, so from the throat it never arrives
+S1 throat, no wind     half size at 91.0 % of the episode
+N3 throat with a wind  half size at 98.4 % of the episode
+a voice from behind, heard by someone carried along, keeps 0.50 of its pitch at the throat (an octave down) and 0.22 three throat radii beyond
+where the line of no return sits once the flow loses energy (s = Cf b / h):
+  s = 0.01: 0.01 throat radii beyond the narrowest place
+  s = 0.10: 0.10 throat radii beyond the narrowest place
+  s = 0.25: 0.27 throat radii beyond the narrowest place
+  s = 0.40: 0.50 throat radii beyond the narrowest place
+  s = 0.49: 0.82 throat radii beyond the narrowest place
+  above s = 0.5 the flow never reaches wave speed: a tunnel with a pull and no line of no return

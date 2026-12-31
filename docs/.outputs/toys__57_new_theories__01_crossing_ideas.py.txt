@@ -1,0 +1,29 @@
+Every idea crossed with every other 
+
+  pairs: 630 in all, 254 share a quantity, 46 explain something new
+      2  gravity-timed collapse  x  one-way matter
+      2  causes at a larger scale  x  links that outlast the news
+      1  gravity-timed collapse  x  decoherence
+      1  gravity-timed collapse  x  feedback loops
+  threes: 7,140 in all, 1,944 share a quantity, 785 explain something new
+      3  workspace that ignites  x  causes at a larger scale  x  links that outlast the news
+      3  workspace that ignites  x  links that outlast the news  x  networks that settle to agreement
+      3  causes at a larger scale  x  time's arrow in brain signals  x  links that outlast the news
+      3  a true zero  x  networks that settle to agreement  x  the energy price of keeping a beat
+
+  Best pair scores 2; with the marks shuffled the best pair scores 1.9 on average.
+  So a mechanical ranking finds nothing. The theories below came from shared formulas instead.
+
+  theory                    new facts   facts covered   share a quantity
+  The still note                    0               3   yes
+  The turning                       1               2   yes
+  The free setting                  0               1   yes
+  The free door                     1               1   yes
+  The price of agreement            1               3   yes
+  Walk round the colours            0               1   yes
+  Whole-number moments              0               2   no
+  Where you end                     0               1   yes
+  The paid-for now                  0               1   yes
+  Rooms in the sky                  1               2   yes
+  The kept-up self                  0               1   no
+  Leftover feelings                 0               1   no

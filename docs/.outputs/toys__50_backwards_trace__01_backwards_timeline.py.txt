@@ -1,0 +1,21 @@
+age now 13.79 billion years
+
+Ages worked out here
+  MoM-z14, the earliest confirmed galaxy           z =    14.44   2.822e+08 yr after the start
+  QSO1, a giant black hole with almost no galaxy   z =     7.04   7.529e+08 yr after the start
+  whole universe at body heat, 310 K               z =   112.74   1.365e+07 yr after the start
+    at 100 C                                       z =   135.91   1.026e+07 yr after the start
+    at 0 C                                         z =    99.22   1.658e+07 yr after the start
+  light set free (redshift 1090)                   z =  1089.90   3.713e+05 yr after the start
+  light forgets how it was heated, before          z = 1.98e+06   70 days
+
+Entropy, in units of the Boltzmann constant
+  a 20-Sun star, about 20 per nucleon   4.8e+59
+  the 10-Sun hole it leaves             1.0e+79   (2e+19 times more)
+  the hole in our galaxy, 4.3 million Suns   1.9e+90
+  all giant holes over all light and neutrinos in the visible universe: 3e+14 (Egan & Lineweaver 2010)
+  what an outsider is told about one hole: 3 numbers; what is hidden: 1.5e+79 bits
+
+A body's atoms
+  hydrogen: 9.5 % of the weight, 62 % of the atoms, made in the first minutes
+  everything else: 90.5 % of the weight, made in stars

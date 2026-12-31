@@ -10,8 +10,13 @@ Flags understood by every toy when run directly:
 import os
 import sys
 
-import numpy as np
-import matplotlib
+# One thread for the linear algebra. Many threads fighting over small tables make some
+# toys ten times slower. It has to be set before numpy is loaded.
+for _name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
+    os.environ.setdefault(_name, "1")
+
+import numpy as np  # noqa: E402
+import matplotlib  # noqa: E402
 
 SHOW = ("--show" in sys.argv) or os.environ.get("TOYS_SHOW") == "1"
 if not SHOW:
@@ -85,6 +90,11 @@ def savefig(fig, toy_file, suffix=""):
             fig.suptitle(f"[{label}] {current or short}", fontsize=10, x=0.01, ha="left")
     fig.tight_layout()
     fig.savefig(path, dpi=110)
+    # the same picture without its unused see-through layer, packed tighter: about an eighth smaller
+    from PIL import Image
+    with Image.open(path) as picture:
+        flat = picture.convert("RGB")
+    flat.save(path, optimize=True)
     print(f"  figure -> {os.path.relpath(path, ROOT)}")
     if SHOW:
         plt.show()

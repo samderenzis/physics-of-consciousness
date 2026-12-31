@@ -88,7 +88,7 @@ Three levels of reading a mind, and what each asks of the physics
 
 what 'basically fully accurate' and 'realtime' demand together
     At the measured 0.0178 bits a trial, a 61-bit sentence takes 3,427 trials,
-    which at thirty seconds a trial is 28.6 hours for one sentence.
+    which at one trial per half-hour session is 1,713 hours, or 71 days, for one sentence.
     Delivering it within one second   asks   61.00 bits a second.
     Delivering it within ten seconds  asks    6.10 bits a second.
     Delivering it within one minute   asks    1.02 bits a second.

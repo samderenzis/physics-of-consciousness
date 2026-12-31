@@ -1,0 +1,16 @@
+20000 flips each. Bits known about the coin
+
+  watcher                  before  just after  long after   how far it moves
+  Ordinary                   0.00       1.00        1.00            1.34
+  No memory                  0.00       1.00        0.00            1.34
+  Sees all of time           1.00       1.00        1.00            0.29
+  Doesn't care               0.00       1.00        1.00            0.29
+  Only waits, never told     0.00       0.00        0.00            1.04
+  Told 15 steps late         0.00       0.00        1.00            1.33
+  Asleep                     0.00       0.00        0.00            0.29
+
+Telling the one who sees all of time from the one asleep (50 % is a guess)
+  by watching for movement: 50%
+  by asking before the landing: 100%
+
+Five steps after the landing the ordinary watcher holds 1.00 bits and the late one 0.00: one coin, two states of knowledge, both correct

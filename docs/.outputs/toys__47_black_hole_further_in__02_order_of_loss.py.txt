@@ -1,0 +1,32 @@
+Tides first felt 286 ms before the end, nerve tissue fails 61 ms before it:
+  a window of 225 ms, the same for every hole large enough to be entered awake
+Last start of each faculty, before the singularity:
+  throat passage (section 15)                       20.06 s   never completes once the tides are felt   [toy 15.4]
+  throat opening (section 15)                       3.661 s   never completes once the tides are felt   [toy 15.4]
+  global broadcast (section 5)                     0.3609 s   never completes once the tides are felt   [section 5]
+  feedback loop, first complete (section 26)       0.1959 s   completes 1.66 times in the window   [100 ms sweep + 35 ms, section 26]
+  one gamma cycle (section 1)                      0.0859 s   completes 8.99 times in the window   [section 1]
+  one synapse                                      0.0619 s   completes 225 times in the window   [section 16]
+  brain's electric field settles (section 4)       0.0609 s   completes 4.49e+08 times in the window   [15 cm at light speed]
+  So on broadcast theories the stretching is never consciously felt: the last complete
+  moment has to begin 75 ms before there is anything to feel.
+  with the failure time at 44 ms the window is 242 ms, still under 270 to 300 ms
+  with the failure time at 92 ms the window is 194 ms, still under 270 to 300 ms
+  On loop theories (135 ms) one moment of it fits. That is a real disagreement between them.
+
+Section 16 says the tunnel framework predicts a throat in the last 290 ms. Its own clock says no:
+  the throat needs 3.6 s to open and 20.0 s to pass, 13 and 70 times the time there is.
+  Even if tissue failure opened it at once, the viewpoint moves 0.030 of a throat radius in 61 ms.
+
+How far apart two regions can be and still answer each other (round trip)
+  slowest class, 1.31 m/s     361 ms left:   19.66 cm  286 ms left:   14.74 cm  100 ms left:    2.56 cm  70 ms left:    0.60 cm
+  median efferent, 2.15 m/s   361 ms left:   32.26 cm  286 ms left:   24.20 cm  100 ms left:    4.20 cm  70 ms left:    0.98 cm
+  fast fibres, 12.9 m/s       361 ms left:  193.86 cm  286 ms left:  145.41 cm  100 ms left:   25.26 cm  70 ms left:    5.88 cm
+
+The Zeno mind: could thought speed up without limit and never run out?
+  rate ~ tau^-0.67  light squeezed sideways                        last second is worth 3 seconds of thought
+  rate ~ tau^+1.00  energy stored in the shear, per horizon volume last second is worth 0.5 seconds of thought
+  rate ~ tau^-1.00  the rate that would be needed                  last second is worth 99.6 seconds of thought
+  absolute ceiling for 1.4 kg over 28 s (Margolus-Levitin): 2.1e+52 steps, finite
+  The best the collapse supplies is 2/3, short of 1, so the last second is worth 3 and not infinity.
+  People falling 31 m judged it 36 % longer but resolved no more detail (Stetson et al. 2007).

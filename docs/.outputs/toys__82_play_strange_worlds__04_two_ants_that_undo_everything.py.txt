@@ -1,0 +1,17 @@
+Clean ground: the road begins at step 10,079
+
+  black at the start   found a road   steps (median)   fastest   slowest
+            2%           80 of 80          8,850        869     42,414
+           10%           80 of 80          9,340      1,004     46,115
+           30%           80 of 80          9,764        928     37,067
+           50%           80 of 80          9,622        569     51,911
+
+A heap of mess in the way: 80 of 80 found a road again, after 5,828 steps (median)
+
+Ants on a random mess: how often it is put back exactly, within 6,000 steps
+  1 ant: 0 of 400 (0%)
+  2 ants: 149 of 400 (37%), after 838 steps (median)
+    side by side or on one spot exactly half way: 149 of 149
+    each ends beside the other's starting place: 149 of 149
+  3 ants: 0 of 400 (0%)
+  the one drawn: 2,076 steps, most spots changed 214, second half an exact mirror of the first: True

@@ -1,0 +1,28 @@
+share of the episode gone when the light is half its final radius (80 deg), by starting radius
+  model                                0.5 deg     2.0 deg     5.0 deg    10.0 deg
+  S1 throat, no wind                       n/a      96.4 %      91.0 %      81.5 %
+  N1 one front, many maps (= S8)        83.6 %      79.8 %      74.1 %      66.1 %
+  N2 lost station                       71.4 %      66.1 %      58.9 %      50.0 %
+  N3 throat with a wind                    n/a      99.7 %      98.4 %      93.6 %
+  N4 climb out of a well                37.6 %      36.8 %      35.2 %      32.3 %
+  N5 sight coming back                  49.7 %      48.7 %      46.7 %      42.9 %
+  N6 rising through fog                    n/a         n/a      98.8 %      95.3 %
+  N7 merging drops                       2.2 %       2.2 %       2.2 %       2.1 %
+order from burst-then-slow to creep-then-rush, all starting at 5 deg:
+  N7 2 % < N4 35 % < N5 47 % < N2 59 % < N1 74 % < S1 91 % < N3 98 % < N6 99 %
+N6: an eye with  4 decades of range first sees a disc of 21.6 deg, never a pinpoint
+N6: an eye with  6 decades of range first sees a disc of 17.8 deg, never a pinpoint
+N6: an eye with 10 decades of range first sees a disc of 13.9 deg, never a pinpoint
+N4: near the horizon the disc opens in proportion to height, radius = 0.074 deg at 1.001 r_s and 0.74 deg at 1.01 r_s
+N8: a bubble born 3 radii away shows 17.33 deg halfway through its visible life and 19.47 deg when it hits (R0/d is 19.10 deg): it does not loom
+N8: a bubble born 10 radii away shows 5.02 deg halfway through its visible life and 5.74 deg when it hits (R0/d is 5.73 deg): it does not loom
+N8: a bubble born 50 radii away shows 0.99 deg halfway through its visible life and 1.15 deg when it hits (R0/d is 1.15 deg): it does not loom
+one-question test (opened fast then slowed / grew steadily / crept then rushed):
+  if witnesses pick the right answer 70 % of the time, about 5 reports give a Bayes factor of 30
+  if witnesses pick the right answer 50 % of the time, about 20 reports give a Bayes factor of 30
+X1 light made by the dying brain or eye itself:
+   109 to 10900 photons/s from the whole retina against 5.5e+05 false events/s in the rods' own dark noise: 51 to 5064 times too faint
+X2 a sonic horizon made by the wave of depolarisation outrunning cortical waves:
+   depolarisation 0.058 mm/s against 100 to 500 mm/s: 1714 to 8571 times too slow
+X3 a four-dimensional ball of light passing through our space:
+   it grows for 50 % of its visit and must then shrink to nothing, which no account describes

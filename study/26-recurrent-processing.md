@@ -33,7 +33,7 @@ Recurrent processing says that feedback sweeps, not feedforward ones, are what m
 
 - **[C]** Conditions that leave the feedforward sweep intact but abolish recurrence (masking, anaesthesia, inattention) should remove experience; conditions that leave recurrence intact without frontal involvement should leave experience in place. **Sized here:** this section's own no-report design gives the number, and the falsifier had not cited it. For a per-trial effect of 0.1 standard deviations, 200 trials each from 14 participants give 80 % power, and between-person variation sets a floor of 8 participants however many trials each gives, so the design is cheap in people and expensive in trials (**Derived here**, toy 26.5).
 - **[C]** If no-report experiments find that local recurrence in visual cortex occurs on trials participants later deny seeing, and nothing else distinguishes those trials, RPT's sufficiency claim fails. If every marker of experience tracks frontal access, it also fails.
-- **[P]** A no-report masking study with a recurrence marker (late V1 modulation) as the dependent measure: toy 26.5 shows that for a per-trial effect of 0.1 standard deviations, 200 trials each from 14 participants give 80 % power, but that between-person variation sets a floor of 8 participants however many trials each gives.
+- **[P]** The design to run is a no-report masking study with a recurrence marker (late V1 modulation) as the dependent measure, at the size given in the first line above: 14 participants with 200 trials each (toy 26.5).
 
 ### Evidence for
 
@@ -47,6 +47,23 @@ Recurrent processing says that feedback sweeps, not feedforward ones, are what m
 - The main objection is that RPT's "phenomenal but unreported" experience cannot be checked: if the participant says they saw nothing, on what grounds is local recurrence called experience? Cohen and Dennett (2011) press this against overflow in general (section 10).
 - Recurrence is everywhere in the brain, including in unconscious processing; the theory needs a measure of *how much* or *what kind* of recurrence suffices, and none is agreed.
 - The unfolding argument (Doerig et al. 2019; section 30) applies here as it does to IIT: any recurrent network can be replaced by a feedforward one with the same behaviour for a fixed time, so no behavioural test can decide whether recurrence as such matters.
+
+### Further in
+
+**What this section left out.** What a loop is good for. An unrolled copy gives the same answers, so the loop's advantage isn't in the answers. It is that the same cells get used again.
+
+**Newer results.**
+- **Peer-reviewed.** **[C]** The unfolding argument has a gap. If connections change quickly while a network runs, no fixed one-way copy can stand in for it (O'Reilly-Shah, Selvitella & Schurger 2026, abstract read). Loops that *learn as they go* are out of the argument's reach. The authors stress that this shows the question can be tested, not that loops matter.
+- **Peer-reviewed.** **[C]** Tones that people hallucinated showed the early marker of awareness and not the late one (Filimonov et al. 2025, abstract read). With He et al. 2026 (section 5) that is two results in this theory's favour.
+- **Preprint.** **[C]** One against: the re-analysis in section 5 found that feedback *within* the back of the brain did not last as long as the picture did (Bandara, Rowe & Garrido 2026 [preprint]).
+
+**Strongest case.** It explains why there can be more in experience than anyone can report, and the early marker keeps turning up where the late one doesn't.
+
+**Worst problem.** It can't say how much looping is enough. Counting how often cells are used again doesn't help: a laptop chip beats a brain thirty million times over (toy 83.4).
+
+**One term further.** Toy 83.4 tries that measure and sinks it. **[P]**
+
+**Beside the author's picture.** It clashes on two points as a theory of consciousness and on none as a theory of awareness. It agrees with the author that being conscious needs no self looking on.
 
 ### Constraint ledger
 
@@ -63,6 +80,8 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** With IIT (section 2) it shares the posterior location and the emphasis on feedback; recurrence is what gives a system nonzero $\Phi$. With Block's overflow (section 10) it shares experience without access. With global workspace theory (section 5) it shares a two-stage picture, and differs only on which stage is experience. The masking threshold it explains is one more onset in "Recurring unexplained structure".
 
 **Where it conflicts.** Higher-order theories (section 25) say prefrontal representation is needed and local recurrence is unconscious processing; this is the field's sharpest prefrontal-versus-sensory dispute. GNW (section 5) calls local recurrence "preconscious". Illusionism (section 27) denies there is unreportable phenomenal content to explain.
+
+**Added in version 1.10.0.** Section 56 lets a signal come back turned as well as louder, so that only what returns unchanged stays. Section 57 tested whether news going round marks waking in mice, and it did not.
 
 ### Toys
 

@@ -1,0 +1,11 @@
+What going round leaves over, and why joined pieces make one viewpoint
+  one trip round three places leaves a turn of 66.0 degrees
+  after every place changes its private code: 66.0 degrees, while single links moved by up to 145
+  cut one link and the right private codes undo everything: 0.0 degrees left
+  joining two groups that each hang together, by m links, adds m - 1 loops: 1 link 0, 2 links 1, 5 links 4
+  0.60 links per place: joined 0.001 (rule 0.000), joined two ways 0.000 (rule 0.000)
+  1.00 links per place: joined 0.039 (rule 0.000), joined two ways 0.000 (rule 0.000)
+  1.25 links per place: joined 0.348 (rule 0.371), joined two ways 0.072 (rule 0.080)
+  1.50 links per place: joined 0.578 (rule 0.583), joined two ways 0.212 (rule 0.218)
+  2.00 links per place: joined 0.798 (rule 0.797), joined two ways 0.479 (rule 0.473)
+  3.00 links per place: joined 0.942 (rule 0.940), joined two ways 0.777 (rule 0.773)

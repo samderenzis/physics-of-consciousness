@@ -1,0 +1,20 @@
+The last question: a falling half and a half waiting outside at r_out
+  waiting at  1.5 r_s: last answered message leaves at r = 1.4182 r_s, 0.4593 r_s/c before the crossing (10 Msun 4.52e-05 s  Sgr A* 19.5 s  M87* 2.94e+04 s)
+  waiting at  3.0 r_s: last answered message leaves at r = 2.5406 r_s, 2.0331 r_s/c before the crossing (10 Msun 0.0002 s  Sgr A* 86.1 s  M87* 1.3e+05 s)
+  waiting at 10.0 r_s: last answered message leaves at r = 6.7072 r_s, 10.9137 r_s/c before the crossing (10 Msun 0.00108 s  Sgr A* 462 s  M87* 6.99e+05 s)
+  The loop is broken BEFORE the horizon, and nothing marks the moment for the faller.
+  An intact head falls whole: its internal round trip stays 1.33 ns, because the
+  part that sent the signal and the part that hears it are both inside by then.
+
+Toy Phi of one mind in two halves (bits)
+  both ways  whole 1.379   outer half 0.460   inner half 0.460
+  in only    whole 0.000   outer half 0.460   inner half 0.460
+  out only   whole 0.000   outer half 0.460   inner half 0.460
+  cut        whole 0.000   outer half 0.460   inner half 0.460
+  the whole stops being the largest complex when the return link falls below 0.66
+  one direction lost = Phi of the whole is zero, exactly as if both were lost
+
+Does a horizon-like scrambler score high? Section 16 used a parity ring, which is not one.
+  parity ring 1.84 bits; random reversible maps on the same 4 bits:
+  mean 1.26, 5th to 95th percentile 0.97 to 1.52, above zero in 100%
+  so the claim survives the fairer test: this measure cannot call a scrambling horizon mindless.

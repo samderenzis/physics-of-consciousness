@@ -18,11 +18,14 @@ costs 8.56 µW. That is 0.000043 % of the brain's 20 W, and a careful metabolic
 measurement hides a full watt, which is 117,000 times more. Push the nudge to a
 98 % shift on every channel and the cost is still 1.97 mW, 508 times under what
 a measurement hides. So a power budget cannot rule this out, and a paper that
-leans on one is leaning on nothing (toy 01).
+leans on one is leaning on nothing (toy 37.1).
 
 That is not an argument that the idea is true. It is an argument that the usual
 way of dismissing it is the wrong measurement, which matters because the right
-measurement would have to be found before anything is settled.
+measurement would have to be found before anything is settled. Section 51 offers one:
+the wobble that deciding cells share, and whether its unexplained part leans with the
+choice. The one watt also has a direct source. Ten people measured for a day gave off
+99.8 ± 2.0 % of the energy they burned, about 1.2 W on a body of 100 W (Seale & Rumpler 1997).
 
 The rest of the section sorts the question into parts. Why hold the premise at
 all, with each argument and what would move it. Why living matter would couple
@@ -37,13 +40,13 @@ needs none of its own.
 ### Why it would be fundamental at all
 
 Nine arguments, four for and five against, with the observation that would move
-each one. The full list is in toy 01; the shape of it is the finding.
+each one. The full list is in toy 37.1; the shape of it is the finding.
 
 **For.** The hard problem, that structure and function leave the felt quality
 out. That physics gives relations and something must carry the intrinsic nature
 (section 7's Russellian route). That awareness is reported as always present,
 with no off state available from inside, which is the author's own observation
-in section 10. And that strong emergence has no accepted example anywhere else
+in section 10, though a few long-practised meditators report one (section 43). And that strong emergence has no accepted example anywhere else
 in nature.
 
 **Against.** That anaesthesia, lesions and drugs change experience by changing
@@ -60,7 +63,7 @@ question rather than about either answer.
 ### Why living matter and not a rock
 
 If consciousness is a fundamental field, something has to say why a brain
-couples to it and granite does not. Five answers are in circulation. Toy 02 asks
+couples to it and granite does not. Five answers are in circulation. Toy 37.2 asks
 each for its selectivity, meaning how much more strongly living matter would
 couple than dead matter of the same mass.
 
@@ -78,7 +81,7 @@ culture can be starved, warmed and anaesthetised on a bench.
 ### A field, a force, a property, a medium, or a structure
 
 Five kinds of thing it could be, each with a physics precedent, against four
-properties each would have to carry. The table is in toy 03.
+properties each would have to carry. The table is in toy 37.3.
 
 - **A force-carrying field,** like electromagnetism. Carries energy, pushes on matter, has its own quanta.
 - **A Higgs-like property-giver.** Carries energy and has quanta, but gives a property rather than a push: things that couple to it acquire awareness the way particles acquire mass.
@@ -86,10 +89,13 @@ properties each would have to carry. The table is in toy 03.
 - **A pilot wave.** Guides without force and without carrying energy in the usual sense, is nonlocal, and is defined only for the whole system. Bohm himself called it active information and linked it to mind. This is the closest precedent physics has for the idea, closer than the Higgs, and it comes with the catch that in standard Bohmian mechanics the guidance cannot be used to signal (sections 11 and 22).
 - **An information or relational structure,** not a field at all, as in holography where the bulk is fixed by its boundary.
 
+A sixth was missing until version 1.9.0 and is not in the toy's table: **an inner nature,** what matter is in itself where physics gives only its relations (sections 7 and 24). It carries no energy, pushes nothing and predicts nothing, so no measurement bears on it either way.
+
 The no-extra-force evidence bears on exactly one of the four columns, and so
 eliminates exactly one of the five candidates, the first. Four stand. Two of
 those four, guidance and structure, predict nothing new to measure by
-construction and say so honestly. The other two, the property-giver and the
+construction and say so honestly, though section 52 gives structure one rule that can
+fail, what is left over when a signal goes round a closed loop, and it has failed three tests so far. The other two, the property-giver and the
 medium, do predict something: a threshold and a boundary effect. Neither has
 been looked for in living tissue.
 
@@ -101,7 +107,7 @@ of five forms of it, the one nobody who holds the idea actually needs.
 Suppose a system with physics of its own occupies the space we occupy, and
 consciousness is one place where we touch it. The question is not whether that
 is conceivable but how strongly coupled it could be before we would have
-noticed. Toy 04 walks the coupling from nothing to everything.
+noticed. Toy 37.4 walks the coupling from nothing to everything.
 
 | What it does in the brain | Power delivered | Where it stands |
 |---|---|---|
@@ -112,8 +118,8 @@ noticed. Toy 04 walks the coupling from nothing to everything.
 | carries a tenth of the budget | 2 W | twice over the floor |
 | breaks conservation outright | 20 W | ruled out |
 
-Four of the six rungs sit below the floor of any measurement made on a brain.
-Two would already have been seen. So the answer to "does it change the nature of
+Three of the six rungs sit below the floor of any measurement made on a brain and one sits
+exactly at it. Two would already have been seen. So the answer to "does it change the nature of
 the universe, and how much" splits three ways, and the split is the useful part:
 
 - **By energy, not at all.** Every rung that could matter sits so far under the brain's own budget that no conservation law we have tested would register it.
@@ -149,15 +155,15 @@ is the same conclusion the interface table reaches from the other direction.
 
 A layer with no rules at all, averaged over enough of itself, produces a mean
 that holds to any precision. The fine structure constant is known to one part in
-$1.6\times10^{10}$, which about $3\times10^{20}$ averaged events would
+$6.3\times10^{9}$, which about $4\times10^{19}$ averaged events would
 account for. Wheeler called this law without law. So "lawless underneath" is not
 refuted by our physics being lawful; lawfulness is what lawlessness looks like
-from far enough away (toy 05).
+from far enough away (toy 37.5).
 
-Toy 05 insists on one caveat, because it changes the claim. Averaging settles
+Toy 37.5 insists on one caveat, because it changes the claim. Averaging settles
 only if the underlying spread is finite. Drawn from a Cauchy distribution, which
-has no mean, a million samples leave the average scattering by 2.58, where a
-bounded draw has already settled to 0.0004. So a lawless layer gives law only if
+has no mean, a million samples leave the average scattering by 25.7 in this run, a figure
+that jumps from run to run, where a bounded draw has already settled to 0.0005. So a lawless layer gives law only if
 it is lawless within bounds, and "no laws at all" has to mean no rules about
 which event comes next rather than no bounds on how large an event can be.
 
@@ -173,7 +179,7 @@ forced into the stronger version of itself.
 
 Standard cosmology already has four models in which our universe comes out of
 something prior, and each answers the destruction worry without needing
-consciousness in it at all (toy 05).
+consciousness in it at all (toy 37.5).
 
 - **Eternal inflation.** The parent inflates faster than any bubble can spread: after 60 e-folds the parent's volume has grown $1.5\times10^{78}$-fold while a bubble grows only as the cube of elapsed time. A bubble never catches the region that made it, which is what "eternal" means. Checkable by collision marks on the microwave sky.
 - **Universes born inside black holes.** The parent only ever sees a black hole form. Checkable through constants tuned to make black holes.
@@ -188,7 +194,8 @@ Second, a parent sharing none of our forces takes none of our energy, since any
 transfer is suppressed by the square of the mixing: at $10^{-6}$ mixing, by
 $10^{-12}$.
 
-Three of the four prior-universe models predict something on the microwave sky.
+Two of the four prior-universe models predict marks on the microwave sky, a third predicts
+the pattern of its ripples, and the fourth predicts the values of the constants.
 The consciousness step is the one with nothing attached to it, and that is where
 the work would have to go.
 
@@ -225,20 +232,20 @@ $\chi \sim |t|^{-\gamma}$, with $\gamma$ between 1 and 1.75.
 
 ### Predictions and falsifiers
 
-- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-12}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 02).
-- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 13.2 (**Derived here**, toy 02).
-- **[S]** **The property-giver predicts a threshold.** If it gives a property rather than a push, systems that couple should have it and systems that do not should not, with no gradient between. Falsified by a smooth gradient across any series of systems where the claim can be put (**Derived here**, toy 03).
-- **[S]** **The medium predicts a boundary effect.** If it is a ground state, cutting it should show, as the Casimir effect shows. Falsified by a null at a stated boundary, which nobody has yet stated (**Derived here**, toy 03).
-- **[S]** **The second system above one watt is excluded.** Any version delivering more than 1 W into a brain is already ruled out by metabolic measurement. Falsified, as a version, by the measurements already in hand (**Derived here**, toy 04).
-- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a thousandfold improvement in metabolic measurement (**Derived here**, toy 01).
+- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-12}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 37.2).
+- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 13.2 (**Derived here**, toy 37.2).
+- **[S]** **The property-giver predicts a threshold.** If it gives a property rather than a push, systems that couple should have it and systems that do not should not, with no gradient between. Falsified by a smooth gradient across any series of systems where the claim can be put (**Derived here**, toy 37.3).
+- **[S]** **The medium predicts a boundary effect.** If it is a ground state, cutting it should show, as the Casimir effect shows. Falsified by a null at a stated boundary, which nobody has yet stated (**Derived here**, toy 37.3).
+- **[S]** **The second system above one watt is excluded.** Any version delivering more than 1 W into a brain is already ruled out by metabolic measurement. Falsified, as a version, by the measurements already in hand (**Derived here**, toy 37.4).
+- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a thousandfold improvement in metabolic measurement (**Derived here**, toy 37.1).
 - **[S]** **The honest failure mode.** Two of the four surviving forms predict nothing new by construction. If the other two are also shown to predict nothing, the whole family becomes untestable and this section says so rather than counting its survivors as support.
 
 ### Evidence for
 
-- **Derived here.** **[E]** Nudging every channel in a brain by one per cent costs 8.56 µW against a 20 W budget whose measurement error is 1 W, so the causal closure objection does not constrain this idea at the energy level (toy 01).
+- **Derived here.** **[E]** Nudging every channel in a brain by one per cent costs 8.56 µW against a 20 W budget whose measurement error is 1 W, so the causal closure objection does not constrain this idea at the energy level (toy 37.1).
 - **Textbook.** **[E]** The Higgs field gives mass without exerting a force, which is an existence proof that a fundamental field can confer a property rather than a push (Particle Data Group 2024).
 - **Peer-reviewed.** **[E]** Bohmian mechanics guides particles without carrying energy in the usual sense and is defined only for the whole system, which is the closest precedent physics offers for guidance without force (Bohm 1952; Bohm & Hiley 1993).
-- **Derived here.** **[E]** A brain's power density exceeds granite's by 13.2 orders of magnitude, which is the only candidate selectivity large enough for the question it is asked to answer (toy 02).
+- **Derived here.** **[E]** A brain's power density exceeds granite's by 13.2 orders of magnitude, which is the only candidate selectivity large enough for the question it is asked to answer (toy 37.2).
 - **Textbook.** **[E]** Averaged events converge as $1/\sqrt{N}$ when the underlying spread is finite, so a lawless layer within bounds produces stable law at our scale (Feller 1968).
 - **Peer-reviewed.** **[E]** Eternal inflation's parent region expands faster than any bubble within it, so a parent universe survives producing a daughter (Guth 2007; Vilenkin 1983).
 
@@ -283,6 +290,10 @@ synthesis grid's marks suggest.
 directions: whatever is going on, the only part of it any experiment can address
 is where it touches ordinary matter. The table reaches it by asking what channel
 a claim arrives through; this section by asking what the claim could be.
+
+**Added in version 1.10.0.** What a trance leaves is a witness and not a driver, so an always-on awareness, if there is one, is a poor candidate for what steers a body (section 55).
+
+**Added in version 1.12.0.** [Section 70](70-what-the-fundamental-would-be-like.md#70-what-a-fundamental-consciousness-would-be-like) asks what such a consciousness would be like, once the reasons for one are granted.
 
 | Level | File | What it shows |
 |---|---|---|
@@ -370,7 +381,7 @@ def budget_block():
     hidden = BRAIN_W * METABOLIC_ERROR
     print(f"  nudging EVERY channel in the brain, every time it gates:")
     print(f"    {CHANNELS:.0e} channels x {RATE_HZ:.0e} Hz x {nudge_energy(0.01):.3g} J"
-          f" = {every:.3g} W")
+          f" = {every:.3g} W, or {every * 1e6:.2f} uW")
     print(f"  the brain spends {BRAIN_W:.0f} W over {BRAIN_KG:.1f} kg"
           f" ({BRAIN_W / BRAIN_KG:.1f} W/kg), so that is"
           f" {100 * every / BRAIN_W:.6f} % of its budget")
@@ -455,7 +466,7 @@ The one objection that can be priced
   shifting it by fifty per cent    4.7e-21 J  =   1.099 kT
 
   nudging EVERY channel in the brain, every time it gates:
-    1e+14 channels x 1e+03 Hz x 8.56e-23 J = 8.56e-06 W
+    1e+14 channels x 1e+03 Hz x 8.56e-23 J = 8.56e-06 W, or 8.56 uW
   the brain spends 20 W over 1.4 kg (14.3 W/kg), so that is 0.000043 % of its budget
   a careful metabolic measurement hides 1.0 W, which is 1.17e+05 times more
 
@@ -1220,7 +1231,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import C, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 
-ALPHA_PRECISION = 1.6e10          # the fine structure constant, 1 part in this
+ALPHA_PRECISION = 6.3e9           # the fine structure constant, 1 part in this (CODATA 2022: 1.6e-10)
 RHO_CRIT = 8.5e-27                # kg/m3
 R_OBSERVABLE = 4.4e26             # m
 BRAIN_MOLECULES = 4.68e25         # a 1.4 kg brain, water equivalent
@@ -1332,8 +1343,8 @@ def survival_block():
         print(f"     survives because: {why}")
         print(f"     would be checked by: {check}")
     print()
-    print("   Every one of the four answers the destruction worry, and three of")
-    print("   the four predict something on the microwave sky. The consciousness")
+    print("   Every one of the four answers the destruction worry, and two of")
+    print("   the four predict marks on the microwave sky. The consciousness")
     print("   step is the one with nothing attached to it, which is where the")
     print("   work would have to go.")
     return len(PRIOR_MODELS), density
@@ -1388,8 +1399,8 @@ A lawless layer, and a Big Bang that came out of it
    a constant steady to 1 part in 1e3  needs about 1e+06 averaged events
    a constant steady to 1 part in 1e5  needs about 1e+10 averaged events
    a constant steady to 1 part in 1e10 needs about 1e+20 averaged events
-   the fine structure constant is known to 1 part in 1.6e+10,
-   so about 3e+20 events would account for its steadiness
+   the fine structure constant is known to 1 part in 6.3e+09,
+   so about 4e+19 events would account for its steadiness
 
    This is only the law of large numbers, and that is the point. A
    layer with no rules at all, averaged over enough of itself, gives
@@ -1448,12 +1459,12 @@ A lawless layer, and a Big Bang that came out of it
      survives because: there is no prior moment for anything to be destroyed in
      would be checked by: the spectrum of the earliest ripples
 
-   Every one of the four answers the destruction worry, and three of
-   the four predict something on the microwave sky. The consciousness
+   Every one of the four answers the destruction worry, and two of
+   the four predict marks on the microwave sky. The consciousness
    step is the one with nothing attached to it, which is where the
    work would have to go.
 
-[figure] law from noise needs about 3e+20 events and bounded spread; a mind from noise is suppressed by exp(-1e26);
+[figure] law from noise needs about 4e+19 events and bounded spread; a mind from noise is suppressed by exp(-1e26);
          all 4 prior-universe models survive making one, at 7.64e-10 J per cubic metre left behind
 ```
 

@@ -1,0 +1,8 @@
+The puzzle is as big as what you can't say
+  a mind of 10 bits: measured puzzle agrees with the formula to 0.0009
+  report line of 0 bits: 1.00; 3 bits: 0.124; 10 bits: 0.000
+  colour: 20.9 bits felt, 3.5 said, 17.5 left unsaid (83 %)
+  pitch of a note: 10.5 bits felt, 2.8 said, 7.6 left unsaid (73 %)
+  strength of pain: 4.3 bits felt, 2.3 said, 2.0 left unsaid (46 %)
+  whole numbers to 100: 6.6 bits felt, 6.6 said, 0.0 left unsaid (0 %)
+  the test: with a full report line the puzzle is 0.00 if illusionism is right, 0.25 (made up) if not

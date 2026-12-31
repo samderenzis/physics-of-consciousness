@@ -1,0 +1,15 @@
+ASKING AFTERWARDS
+  known cases: 12 answered during anaesthesia, nobody interviewed recalled it, so the trace rate m is at most 22 % (95 %)
+      3 reports of nothing favour a true stop by a factor of 1 if m = 0; 1.03 if m = 1 %; 2.11 if m = 22 %
+     37 reports of nothing favour a true stop by a factor of 1 if m = 0; 1.45 if m = 1 %; 1.03e+04 if m = 22 %
+  1,000 reports of nothing favour a true stop by a factor of 1 if m = 0; 2.32e+04 if m = 1 %; 2.63e+108 if m = 22 %
+  m = 0 is allowed by the data, so no number of reports settles it. And a spell is only filed as a gap
+  because nothing was recalled, so the reports were selected to agree.
+
+ASKING DURING THE GAP
+  silent probes needed to rule out answering as often as under anaesthesia: 64 at 4.6 %, 26 at 10.9 %
+  check by simulation: with 64 probes and hidden answering at 4.6 %, at least one answer turns up 95 % of the time
+  probes delivered during a reported gap in the studies read here: 0
+  but silence is not absence either. Of interviews with people who had not responded, this share described some experience:
+    after anaesthetic unresponsiveness: 69.7 %
+    after non-REM sleep: 64.4 %

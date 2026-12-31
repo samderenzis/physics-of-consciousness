@@ -19,7 +19,7 @@ Telling two arms apart, which is the actual question
   record-exists arm                        0.32
   record-destroyed arm, if reading records 0.25
   trials per arm                           966
-  which is the order of section 22's 1,100 a cell, at the same alpha
+  which is the order of section 62's 1,100 a cell, at the same alpha
   trials in both                           1932
   sitting time in both                     966 hours
   at 4 sittings a week, one site           9.3 years

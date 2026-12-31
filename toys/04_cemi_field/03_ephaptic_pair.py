@@ -66,8 +66,22 @@ R_INPUT = 1.0e8            # ohm, input resistance of a cortical pyramidal neuro
 BAND = 100.0               # Hz, bandwidth the membrane passes
 R_RANGE = (5.0e7, 3.0e8)   # ohm, the textbook spread of cortical input resistance
 BAND_RANGE = (30.0, 300.0)  # Hz
-SOMA_RANGE = (1.0e-5, 3.0e-5)   # m, the spread of cortical soma diameters
 CHANNEL_OVER_JOHNSON = 1.0e3    # Faisal et al. 2008 put channel noise this far above Johnson
+# How far a uniform field moves the soma's membrane voltage, in mV per mV/mm. The unit
+# is a length in mm, because the whole cell collects the field along its dendrites and
+# not only across its cell body. Measured, in slices, with steady fields.
+COUPLING = 0.12            # rat hippocampus CA1 (Bikson et al. 2004)
+COUPLING_SPREAD = 0.05     # the +- the same paper gives
+COUPLING_CA3 = 0.18        # rat hippocampus CA3 (Deans et al. 2007)
+COUPLING_BEST = 0.49       # the most sensitive layer 5 cell of rat motor cortex (Radman 2009)
+FERRET_SHIFT, FERRET_FIELD = 0.49, 2.0   # mV of shift at mV/mm, deep-layer ferret neocortex
+AC_FACTOR = 0.4            # coupling at 50 to 60 Hz over the steady value (Deans et al. 2007)
+# Everything that moves a resting cell's voltage, measured at the soma of layer 4 to 5
+# pyramidal cells in rat neocortex: standard deviation at -75 mV and at -55 mV
+MEMBRANE_NOISE = (0.19e-3, 0.54e-3)      # V (Jacobson et al. 2005)
+FIELD_USED = 1.0           # mV/mm, the figure this study uses for the brain's own field
+FIELD_FERRET = 2.29        # mV/mm, average peak in anaesthetised ferret V1 (Frohlich 2010)
+NETWORK_BAND = (0.25, 0.5)  # mV/mm, between which a ferret slice network began to respond
 SHARK_FIELD = 5.0e-7       # V/m, gradient that elicited a feeding response (Kalmijn 1982)
 AMPULLA_LENGTH = 0.10      # m, canal length of an ampulla in a large shark
 SHARK_RESPONSE_TIME = 1.0  # s, the scale of the behavioural response
@@ -78,12 +92,13 @@ def johnson_volts(r=R_INPUT, b=BAND, temp=T_BODY):
     return np.sqrt(4.0 * KB * temp * r * b)
 
 
-def volts_to_field(v, length):
-    """The gradient whose drop across `length` equals `v`.
+def volts_to_field(v, coupling=COUPLING):
+    """The field in mV/mm that moves the soma's membrane by `v` volts.
 
-    Read in mV/mm, which is the same number as V/m, since both are 1e-3 V over 1e-3 m.
+    `coupling` is the measured shift, in mV per mV/mm. Read mV/mm and V/m as the same
+    number, since both are 1e-3 V over 1e-3 m.
     """
-    return v / length
+    return v * 1e3 / coupling
 
 
 def samples_to_resolve(signal, noise):
@@ -92,27 +107,71 @@ def samples_to_resolve(signal, noise):
 
 
 def noise_floor_block():
+    """Put the brain's own field and a neuron's own noise in the same units."""
     print()
-    print("the floor the field has to clear: a neuron's own noise")
+    print("a neuron's own noise, in the units of a field")
+    weak, strong = COUPLING - COUPLING_SPREAD, COUPLING + COUPLING_SPREAD
+    ferret = FERRET_SHIFT / FERRET_FIELD
+    print("  what 1 mV/mm along the cell does to the soma, as measured:")
+    print("    rat CA1 %.2f +- %.2f mV, rat CA3 %.2f mV, ferret neocortex %.3f mV,"
+          % (COUPLING, COUPLING_SPREAD, COUPLING_CA3, ferret))
+    print("    best layer 5 cell in rat motor cortex %.2f mV" % COUPLING_BEST)
     vj = johnson_volts()
-    print("  Johnson noise across %.0f Mohm in %.0f Hz at %.0f K is %.1f uV"
+    thermal = volts_to_field(vj)
+    print("  thermal: Johnson noise across %.0f Mohm in %.0f Hz at %.0f K is %.1f uV,"
           % (R_INPUT / 1e6, BAND, T_BODY, vj * 1e6))
-    centre = volts_to_field(vj, SOMA_RANGE[0])
-    print("  across a %.0f um soma that is a gradient of %.2f mV/mm"
-          % (SOMA_RANGE[0] * 1e6, centre))
-    lo = volts_to_field(johnson_volts(R_RANGE[0], BAND_RANGE[0]), SOMA_RANGE[1])
-    hi = volts_to_field(johnson_volts(R_RANGE[1], BAND_RANGE[1]), SOMA_RANGE[0])
-    print("  over the textbook spread of resistance, bandwidth and size: %.2f to %.2f mV/mm"
+    print("    which is a field of %.2f mV/mm (%.2f to %.2f over the +-)"
+          % (thermal, volts_to_field(vj, strong), volts_to_field(vj, weak)))
+    lo = volts_to_field(johnson_volts(R_RANGE[0], BAND_RANGE[0]), strong)
+    hi = volts_to_field(johnson_volts(R_RANGE[1], BAND_RANGE[1]), weak)
+    print("    over the textbook spread of resistance and bandwidth as well: %.2f to %.2f mV/mm"
           % (lo, hi))
-    print("  measured threshold for changing spiking: %.2f mV/mm" % E_NEEDED)
-    print("  so the measured threshold sits inside the thermal range, near its middle")
-    print("  (geometric mean of the range %.2f mV/mm)" % np.sqrt(lo * hi))
-    assert lo < E_NEEDED < hi, \
-        "the measured threshold has to fall inside the thermal range for the claim to hold"
-    print("  and thermal is the floor only in principle: channel noise, the real")
-    print("  dominant source, is reported %.0e above it, so the true floor is higher"
-          % CHANNEL_OVER_JOHNSON)
-    print("  no later stage recovers a signal below it, by the data-processing inequality")
+    print("    so a field of %.0f mV/mm is %.1f times above the thermal floor"
+          % (FIELD_USED, FIELD_USED / thermal))
+    assert hi < E_NEEDED, "the thermal range must sit below the measured threshold"
+    # The review gives channel noise as three orders above thermal without saying of what.
+    as_variance = vj * np.sqrt(CHANNEL_OVER_JOHNSON)
+    as_amplitude = vj * CHANNEL_OVER_JOHNSON
+    quiet, busy = MEMBRANE_NOISE
+    print("  channel noise, reported %.0e above thermal: %.2f mV read as a ratio of variances,"
+          % (CHANNEL_OVER_JOHNSON, as_variance * 1e3))
+    print("    %.1f mV read as a ratio of amplitudes" % (as_amplitude * 1e3))
+    print("  measured membrane noise from every source: %.2f mV at -75 mV, %.2f mV at -55 mV"
+          % (quiet * 1e3, busy * 1e3))
+    print("    so the amplitude reading is %.0f to %.0f times too large to be true of these"
+          % (as_amplitude / busy, as_amplitude / quiet))
+    print("    cells, and the variance reading falls inside what was measured")
+    assert quiet < as_variance < busy < as_amplitude, \
+        "the measurement must pick out the variance reading for the claim to hold"
+    print("  the brain's own field against that noise, in one cell and one look:")
+    used = FIELD_USED * COUPLING * 1e-3
+    print("    %.0f mV/mm at the CA1 coupling moves the soma %.2f mV, which is %.1f times below"
+          % (FIELD_USED, used * 1e3, as_variance / used))
+    print("    the channel-noise figure (%.1f to %.1f over the +-) and %.1f to %.1f times below"
+          % (as_variance / (FIELD_USED * strong * 1e-3),
+             as_variance / (FIELD_USED * weak * 1e-3), quiet / used, busy / used))
+    print("    the measured noise")
+    seen = FIELD_FERRET * ferret * 1e-3
+    print("    %.2f mV/mm, the peak measured in ferret cortex, at the ferret coupling moves it"
+          % FIELD_FERRET)
+    print("    %.2f mV, which is %.1f to %.1f times the measured noise"
+          % (seen * 1e3, seen / busy, seen / quiet))
+    print("    at 50 to 60 Hz the coupling falls to %.1f of its steady value, so against the"
+          % AC_FACTOR)
+    print("    same noise the first shortfall is %.1f times there and not %.1f"
+          % (as_variance / (used * AC_FACTOR), as_variance / used))
+    print("  as a field, the measured noise is %.1f to %.1f mV/mm at the CA1 coupling and"
+          % (volts_to_field(quiet), volts_to_field(busy)))
+    print("    %.1f to %.1f at the ferret one, and the measured threshold for spiking is %.0f"
+          % (volts_to_field(quiet, ferret), volts_to_field(busy, ferret), E_NEEDED))
+    print("  one cell's noise is not a wall: averaging recovers a signal under it, and a")
+    print("    shortfall of %.1f takes %.0f independent looks, over time or over cells"
+          % (as_variance / used, np.ceil(samples_to_resolve(used, as_variance))))
+    print("  and networks do go lower: a ferret slice began to respond between %.2f and %.2f"
+          % NETWORK_BAND)
+    print("    mV/mm, which is %.0f to %.0f times below the %.0f mV/mm used here for the brain's"
+          % (FIELD_USED / NETWORK_BAND[1], FIELD_USED / NETWORK_BAND[0], FIELD_USED))
+    print("    own field")
 
 
 def detector_block():
@@ -137,8 +196,10 @@ def detector_block():
     assert n / (BAND * SHARK_RESPONSE_TIME) < 1e4, \
         "the cell count the arithmetic demands must be one an ampulla could have"
     print("  a detector needs a long conductive antenna and independent averaging")
-    print("  cortex has a %.0f um scale and noise that is correlated, not independent"
-          % (SOMA_RANGE[0] * 1e6))
+    reach = COUPLING * 1e-3     # m, since mV per mV/mm is a length in mm
+    print("  a cortical cell collects a field over about %.2f mm, %.0f times shorter than the"
+          % (reach * 1e3, AMPULLA_LENGTH / reach))
+    print("  canal, and its noise is correlated with its neighbours', not independent")
     print("  which is why biology built a separate organ rather than using the brain")
 
 
@@ -164,8 +225,13 @@ def applied_field_block():
         "a conventional protocol must fall short of the measured threshold"
     assert MA_ALPHA_BIAS >= MA_NEEDED[0], \
         "the measured alpha effect must sit inside the estimated requirement"
-    print("  so a null result below %.0f mA tests the protocol, not the theory"
+    print("  so a null result below %.0f mA tests the protocol, not the theory, if single-cell"
           % MA_NEEDED[0])
+    print("  spiking is what has to move")
+    top = MA_CONVENTIONAL[1]
+    print("  a %.0f mA protocol does reach %.2f to %.2f mV/mm, which overlaps the %.2f to %.2f"
+          % (top, top * field_per_mA(hi), top * field_per_mA(lo), *NETWORK_BAND))
+    print("  at which a slice network began to respond, so a null on a rhythm says more")
     # Two measurements, and they do not agree, which is worth printing rather than hiding.
     huang_need = HUANG_CURRENT * E_NEEDED / HUANG_FIELD_AT_2MA
     print("  A second intracranial measurement puts it lower: %.1f V/m at %.0f mA peak over"

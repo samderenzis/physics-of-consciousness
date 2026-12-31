@@ -1,0 +1,16 @@
+Do the books balance?
+
+   pass   electric charge, per proton                    nothing, to 1.0e-26      kept by law: yes   (none found)
+   pass   one-way stretching of space                    nothing, to 4.7e-11      kept by law: no   (none found)
+   pass   curve of space                                 nothing, to 2.0e-03      kept by law: no   (0.001 give or take 0.002)
+   FAIL   matter over antimatter, per ray of old light   leftover of 6.1e-10      kept by law: no   (or we would not be here)
+   FAIL   left over right, in the weak force             leftover of 1.0e+00      kept by law: no   (left only)
+
+   3 balance and 2 do not.
+   Electric charge is the only one of the five that a law keeps for good, and it balances to 26 digits.
+   Stretching fades by itself, so its absence today is weaker evidence. Neither leftover breaks a law.
+   They are still where an even source could be sunk: something, somewhere, has to hold the other half.
+   One theory has it: a mirror universe on the far side of the big bang (Boyle, Finn and Turok 2018).
+   It predicts that one kind of neutrino weighs nothing and that no ripples in space are left from the start.
+
+In one line: 3 of 5 books balance; matter wins by 6.1e-10 per ray of old light, and left beats right outright.

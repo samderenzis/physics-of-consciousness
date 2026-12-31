@@ -1,0 +1,13 @@
+ways through the five choices: 144
+  says nothing new            48
+  contradicts itself          12
+  already sunk by physics     18
+  already sunk by accounts    22
+  can be tested               44
+of those that can be tested, something comes back up in 44 of 44
+  choosing only 'felt' moves the chance of being testable from 31 to 31 %
+  choosing only 'where' moves the chance of being testable from 22 to 39 %
+  choosing only 'back' moves the chance of being testable from 0 to 67 %
+  choosing only 'base' moves the chance of being testable from 22 to 33 %
+  choosing only 'way' moves the chance of being testable from 0 to 46 %
+the choice that decides most: back

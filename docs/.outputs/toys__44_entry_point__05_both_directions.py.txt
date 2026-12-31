@@ -1,0 +1,31 @@
+EIGHT FACTS, SEVEN ACCOUNTS (+1 expected, 0 silent, -1 against)
+  brain signals get simpler before birth                0  0  0  0 +1  0  0   [Frohlich 2024]
+  the answer to a sound gets richer, 27 to 35 weeks    +1 +1 +1 +1 -1 +1  0   [Saadatmehr 2026]
+  three changes bunch at 34 to 37 weeks                +1 +1 -1 +1  0 +1  0   [toy 44.1]
+  newborn's richest answer is in sleep, not awake      -1 -1 -1 -1  0  0  0   [Rossi Sebastiano 2026]
+  dreamless sleep and anaesthesia flatten the answer   +1 +1 +1 +1 -1 +1 -1   [Casali 2013]
+  going under and coming back need different doses     -1 +1  0 +1  0 +1  0   [section 5]
+  a burst of linked activity in some dying brains       0  0  0  0 +1  0  0   [Xu 2023: 2 of 4]
+  brief clear spells late in dementia                   0  0 +1  0 +1  0  0   [section 29]
+  totals:
+    made by the brain      +4   (0 against; +3 to +4 when any one fact is dropped)
+    gathered and snaps     +3   (1 against; +2 to +4 when any one fact is dropped)
+    switched on            +3   (1 against; +2 to +4 when any one fact is dropped)
+    gathered               +1   (2 against; +0 to +2 when any one fact is dropped)
+    tuned in               +1   (2 against; +0 to +2 when any one fact is dropped)
+    narrowed               +1   (2 against; +0 to +2 when any one fact is dropped)
+    full in every state    -1   (1 against; -1 to +0 when any one fact is dropped)
+  The ordinary view, that the brain makes it, comes out on +4, and nothing beats it here.
+  Closest behind: gathered and snaps and switched on, on +3.
+  A base that stays full in every state is silent on seven of the eight facts, and the one that speaks counts against it,
+  because silence is what a constant gives you.
+
+KNOWING YOURSELF IN A MIRROR, FROM BOTH ENDS OF LIFE
+  growing up, toddlers, Vanuatu: 7 %
+  growing up, toddlers, Canada: 68 %
+  Alzheimer's, moderately severe: 100 %; notice a mark on their own hand: 50 %
+  Alzheimer's, severe: 50 % and 75 % in two studies; notice a mark on their own hand: 100 %
+  Alzheimer's, very severe: 0 %
+  In the severe stage every person noticed the mark on their hand while up to half did not know their own face,
+  so responding outlasts recognising yourself. That is the order the two-track idea expects.
+  Coming round from anaesthesia does not run in that order: planning skills came back first (Mashour 2021).

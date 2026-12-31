@@ -1,0 +1,3 @@
+readers agree on 70 %: each is right 82 % of the time, a real gap of 20 points looks like 12.6 (by dice 12.4), and 2.5 times the people are needed
+readers agree on 80 %: each is right 89 % of the time, a real gap of 20 points looks like 15.5 (by dice 15.6), and 1.7 times the people are needed
+readers agree on 90 %: each is right 95 % of the time, a real gap of 20 points looks like 17.9 (by dice 18.0), and 1.3 times the people are needed

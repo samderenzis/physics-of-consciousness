@@ -1,0 +1,18 @@
+Counting what nobody has reported yet, the way ecologists count unseen species
+made-up world with 50 kinds: sees 49, floor 51
+made-up world with 200 kinds: sees 132, floor 191
+made-up world with 1000 kinds: sees 225, floor 565
+first 45 accounts  middle  seen  162  at least   237 exist  next one known 0.86
+first 45 accounts  fine    seen  280  at least  1102 exist  next one known 0.57
+all 69 accounts    middle  seen  193  at least   252 exist  next one known 0.91
+all 69 accounts    fine    seen  372  at least  1452 exist  next one known 0.65
+48 dreams          middle  seen  196  at least   340 exist  next one known 0.77
+48 dreams          fine    seen  245  at least   532 exist  next one known 0.65
+24 fresh accounts, feelings, body, return: 104 of 108 already on the list
+24 fresh accounts, places, objects: 21 of 34 already on the list
+Out of the body  accounts  94 %   dreams nan %
+Coming back      accounts  90 %   dreams nan %
+Feelings         accounts  86 %   dreams  83 %
+Beings           accounts  79 %   dreams  79 %
+Places           accounts  60 %   dreams  58 %
+Objects          accounts  40 %   dreams  42 %

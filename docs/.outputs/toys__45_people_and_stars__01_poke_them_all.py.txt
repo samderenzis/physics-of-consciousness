@@ -1,0 +1,7 @@
+  body                    parts that answered   still answering in the last quarter
+  Person-like              38 of 48              no
+  Person-like, asleep       6 of 48              no
+  Star-like                48 of 48              yes
+  Bell                     48 of 48              yes
+  Storm                    26 of 48              no
+  A star notices as a whole in this sense. So does a bell.

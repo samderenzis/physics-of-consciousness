@@ -1,0 +1,13 @@
+40 pairs, 80 flips
+  26 or more by luck: 4.03%
+  27 or more by luck: 1.92%
+  28 or more by luck: 0.83%
+  if the flip that counts truly scores higher in 60% of pairs: reaches 28 in 13% of tries, stays at 26 or below in 79%
+  if the flip that counts truly scores higher in 70% of pairs: reaches 28 in 58% of tries, stays at 26 or below in 30%
+  if the flip that counts truly scores higher in 75% of pairs: reaches 28 in 82% of tries, stays at 26 or below in 10%
+  if the flip that counts truly scores higher in 80% of pairs: reaches 28 in 96% of tries, stays at 26 or below in 2%
+
+Flips needed to see a mind push a fair coin (80 % chance of seeing it, 5 % false alarms, one-sided)
+  to 60.0%: 155
+  to 51.0%: 15,457
+  to 50.1%: 1,545,640

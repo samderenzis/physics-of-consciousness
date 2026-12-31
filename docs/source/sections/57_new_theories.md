@@ -1,0 +1,240 @@
+## 57. New theories from crossing the old ones
+
+**Status: Speculative.** Everything here is speculation, labelled **[P]** where the idea was put together here and **[S]** where others hold a version of it. The established physics each idea leans on is marked **[E]**. Clashes with known physics are named and then set aside on purpose, because the question asked of each idea is what it would mean if it were true. None is shown to be true. One was tested on real recordings and missed its bar.
+
+### Plain summary
+
+The study so far takes its ideas one at a time. This section lets them collide. Two of them often turn out to use the same formula for different things, and where that happens a third idea falls out that neither had.
+
+Five of the ideas fit in one line of maths, and that line is the centre of this section. Take any set of places that talk to each other. Two things can happen between a pair of them: they can **pull** each other towards agreement, or one can **steer** the other round. From those two, plus news from outside, come five separate things that people report about being conscious:
+
+- something is always there, whatever its contents (*the still note*),
+- it is one thing, or several, depending on how it is joined (*counting minds*),
+- it moves (*the turning* and *the paid-for now*),
+- it is from somewhere (*the free setting*),
+- and what order things happen in matters to how they feel (*leftover feelings*).
+
+Being present is the first of these. Knowing that you are present is none of them; it needs an extra piece, a picture of itself (*the ladder*, theory 15). So the split between consciousness and self-awareness comes out of the maths and does not have to be put in.
+
+This section has the equation and theories 1 to 6, the ones closest to a test. [Section 58](#58-wilder-theories-from-colour-to-the-sky) has theories 7 to 20.
+
+### Core formula: one equation with five parts
+
+Let $x_i$ be how active region $i$ is.
+
+$$\frac{dx_i}{dt}=\underbrace{\sum_j W_{ij}(x_j-x_i)}_{\text{pull}}+\underbrace{a\sum_j J_{ij}x_j}_{\text{steer}}+\underbrace{I_i(t)}_{\text{world}}+\underbrace{\sqrt{2T}\,\eta_i}_{\text{noise}}$$
+
+- $W_{ij}=W_{ji}$ is how strongly two regions are joined (per second). $J_{ij}=-J_{ji}$ is one-way steering, with each row adding to zero, and $a$ its strength. $I$ is news from the senses, $T$ the noise, $\eta$ random kicks.
+- With $a=0$ this is the textbook equation for things settling to agreement **[E]**. Heat spreading through a plate obeys it. The steering term is known in active matter **[E]**. Reading the pieces as parts of experience is ours.
+
+| part of the equation | what it does | what it might be |
+|---|---|---|
+| the average of all $x_i$ | neither pull nor steer can move it | bare presence |
+| how many separate averages there are | one per joined-up whole | how many minds |
+| the steer $a$ | makes differences go round and never settle | a now that flows |
+| energy spent to keep $a$ going | zero only at perfect rest | the price of the now |
+| area enclosed when differences go round | depends on order | feelings that do not cancel |
+
+Run on the real wiring map of the human brain (82 regions, toy 57.2):
+
+- The pull and the steer push on the average by exactly nothing (at most $3\times10^{-14}$, which is rounding). Everything inside can change and the average cannot. Only the world or chance can touch it.
+- With no steer it costs nothing to run and nothing goes round. With steer as strong as pull, differences go round up to 11 times a second and the least possible bill is about 2,300 kT per moment, or $3\times10^{-17}$ W. The brain spends 20 W, so the bound is not what limits it. (Eleven a second is near the brain's alpha rhythm. Both strengths were chosen here, so treat it as a coincidence.)
+- Steering makes the regions agree sooner, in about 0.2 s, against well over 0.4 s without it. This is known in the maths of mixing **[E]**: stirring beats waiting.
+
+**If it is true:** consciousness would stop being one mystery and become five smaller ones, each with a number that can be read off a wiring map and a recording. A doctor could ask five questions of a silent patient. An engineer could say which parts a machine has. The argument over whether a baby, a bee or a computer is "conscious" would turn into which of the five it has and how much.
+
+**What stands against it:** the equation describes any network, including a power grid. It says what the parts would be like if experience followed them. It gives no reason why it should.
+
+### How the theories were found
+
+- **[P]** 36 ideas from this study and from outside it were marked for which facts they explain and which quantities they use. All 630 pairs and 7,140 threes were scored (toy 57.1).
+- **[P]** The scoring did not work. The best pair scored 2, and the best pair with the marks shuffled scored 1.9 on average. A machine cannot find the good crossings by counting overlaps, at least not with marks this coarse.
+- **[P]** What did work was looking for the same formula in two places. Nine of the twelve main theories have parents that share a quantity; three do not (whole-number moments, the kept-up self, leftover feelings).
+
+### 1. The still note [P]
+
+**The idea.** Meditators in several traditions describe awareness with nothing in it: always there, the same everywhere, with no parts. Every network that settles to agreement has exactly one pattern with those properties, the flat one, where every place has the same value. Mathematicians call it the zero mode. The theory says bare presence is that pattern.
+
+**Formula.** For the matrix $L$ with $L_{ii}=\sum_j W_{ij}$ and $L_{ij}=-W_{ij}$,
+
+$$L\,\mathbf 1=0,\qquad N(T)=\sum_k e^{-\lambda_k T}$$
+
+$\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the patterns, and $N(T)$ counts how many separate wholes there are to something that looks for a time $T$. For long looks $N$ is the number of joined-up pieces. For very short looks it is the number of places.
+
+**A number.** Toy 57.2: an intact brain becomes one in 0.29 s. Looked at for 0.3 s it counts as 3.1, for 1 s as 1.05, for a minute as 1.00.
+
+**If it is true.**
+
+- *The combination problem dissolves.* Panpsychism has never said how small minds add up to a big one. Here nothing adds up. A flat pattern on two joined networks simply is one flat pattern. Join two and there is one; cut them and there are two; no mind is created or destroyed, the count changes.
+- *"How many minds?" gets a second half: "over what time?"* Below a third of a second you are several. Over a second you are one. Both answers are right.
+- *There is a mind counter.* Conjoined twins with joined brains, split-brain patients, octopus arms, brain tissue grown in a dish and two people joined by implants could each be given a number and a time.
+- *Presence cannot be dimmed from inside.* No thought, feeling or act of will can move it, since everything the brain does to itself leaves the average alone. That is close to what contemplatives have said for centuries: it was never touched by what appeared in it.
+- *It would be exactly the same in everyone.* A flat pattern has no features to differ in. Section 59 says that this is the thing to look for if something lies underneath.
+- *It would be fundamental in the author's sense and emergent in the other.* The flat pattern belongs to joining itself, so anything joined has it. What is done with it, a life, is built on top.
+
+**Evidence that leans its way.** One centimetre of the bridge between the halves, left uncut, keeps patients working as one (Santander et al. 2025). In the count, a bridge cut to a tenth still makes one mind, 1.3 s later and not 0.3 s.
+
+**What it strains.** Nothing in physics. It pays for that by being too generous: a warm brick has a flat pattern too. Either presence is everywhere and cheap, which some hold, or the theory needs a second condition. Theory 2 is an attempt at one.
+
+**Close to it already.** Breaking brain activity into the wiring's natural patterns is established work, called connectome harmonics (Atasoy et al. 2016), and loss of consciousness goes with activity hugging the wiring more tightly (Luppi et al. 2023). Neither reads the flat pattern as presence or counts minds with it, as far as their abstracts say, and small searches found no one who does.
+
+### 2. The turning [P] (missed its first test)
+
+**The idea.** When two things pull on each other they settle and stop. When one chases while the other flees they never settle: they go round. In physics the switch between the two is sudden **[E]** (Fruchart et al. 2021). The theory says awareness begins at that switch, when steering beats pulling.
+
+**Formula.** For two linked rhythms with pull $q$ and one-way steer $a$ (both per second), the rate of turning is
+
+$$\Omega=\sqrt{a^2-q^2}\ \ (a>q),\qquad \Omega=0\ \ (a\le q)$$
+
+**A number.** At a steer twice the pull, $\Omega=1.73\,q$. At 0.9 it is exactly zero.
+
+**If it is true.**
+
+- Waking up would be a phase change, like water starting to boil, with a real edge that can be measured in each person.
+- Every anaesthetic would do one thing by different routes: push steer below pull. A dial showing $a/q$ would say how far from the edge a patient is, before they reach it.
+- Coma could be treated by adding a little steering in the right direction, not by adding more activity.
+- Machines would have a switch. A network whose links are all answered equally could be as clever as you like and never start.
+
+**What happened when it was tested.** The rule was written down before the recordings were read. In 17 mice recorded from inside the brain, news going round should have been higher awake than under isoflurane in at least 13. It was higher in **1**. Every link measure rose under the drug (toy 57.3). So in its plain form, more going round means more awareness, it is wrong in mice. What was seen instead, after the fact, is that links under the drug run mostly one way (76 % of link strength against 42 % awake). That lead did not carry over to sleep in the one rat it could be checked in.
+
+**What is left of it.** Perhaps too much steering is as bad as too little, and awareness lives near the edge, where each link is answered but not cancelled. That is a rescue made after seeing the answer and deserves the suspicion that goes with it.
+
+### 3. The free setting [P]
+
+**The idea.** Some things about experience have content: red, a bell, a pain. Others have none: *here*, *now*, *this one is me*. Physics has a matching kind of quantity. When a system has many equally good states in a ring, nothing chooses between them, and the one it sits in is called a free setting **[E]**. The theory says here, now and me are free settings. That is why no description of the world ever contains them.
+
+**Formula.** A setting $\theta$ with nothing holding it wanders:
+
+$$\langle\Delta\theta^2\rangle=2D_\theta t$$
+
+$D_\theta$ is how strongly noise kicks it. With a landmark that holds it with strength $k$, the wandering stops growing at $D_\theta/k$.
+
+**A number.** Toy 57.4: with nothing to hold it the setting wandered 27° in 600 time constants, growing as time to the power 0.53 against 0.50 in theory. A landmark twenty times weaker than the network's own drive cut that to 7° and stopped the growth.
+
+**If it is true.**
+
+- *The oldest puzzle about the self gets a boring answer.* Science cannot find "me" or "now" because they are choices of setting and not facts, like which way is north on a featureless ball. Nothing is missing from physics.
+- *Out-of-body experience is slipping.* When the senses that hold the setting fall silent, it drifts, and the person is somewhere else while the rest of the mind works perfectly. Drift should grow with the square root of time.
+- *The same slip explains a family of states:* floating, timelessness, merging with others, déjà vu. Each is one free setting let go.
+- *It can be put back on purpose.* A very faint landmark is enough. A tap on the wrist once in a while might end a frightening dissociation.
+- *It can be moved on purpose too.* A person could be placed elsewhere, or in a different body, with a tiny steady signal and no illusion of the usual heavy kind.
+
+**Evidence that leans its way.** Blindfolded people told to walk straight go in circles less than 20 m across, and the authors put this down to noise building up in the sense of straight ahead (Souman et al. 2009).
+
+**What stands against it.** The ordinary view, that the brain keeps a running estimate of where it is and the estimate gets noisy, says the same about drift with no talk of selves. The new claim is only that nothing else to "me" is left over.
+
+### 4. The free door [P]
+
+**The idea.** How could a mind move matter without breaking the law of energy? Every proposal in the study pays a price here. But moving along a free setting costs **no work at all [E]**. It is the one place in physics where something can be changed and no energy is owed. If a mind ever acts on a brain, this is the only door it could use, and it is a door the brain keeps wide open.
+
+**Formula.** Work to move a setting by $\delta\theta$ is $W=(\partial E/\partial\theta)\,\delta\theta=0$. Only writing down the result costs:
+
+$$W_\text{total}\ge n\,kT\ln2$$
+
+for $n$ bits recorded at temperature $T$.
+
+**A number.** One free choice a second for 80 years is 2.5 billion bits. The least it can cost is $7.5\times10^{-12}$ J, over a thousand times less than lifting a milligram grain of sand by a millimetre. No measurement of the brain's energy could ever see it.
+
+**If it is true.**
+
+- Free will would need no force, no new energy and no gap in the energy books. It would be pure choice of direction where direction is free.
+- It says exactly **where** to look: brain settings that nothing holds in place. The rest of the brain would be ordinary clockwork.
+- It says **when**: at the moments nothing else decides. A strong reason is a landmark, and it closes the door. We would be freest when it matters least to the outside and most to us.
+- It turns "consciousness is neither matter nor energy" into something definite. A pure choice of setting has no mass, no energy and no force, and it still changes everything that follows.
+
+**What it breaks.** If the choices lean one way, chance is no longer chance, and the rule that quantum outcomes follow their odds (the Born rule) or the ordinary statistics of heat must bend. And relativity does not like steering without pushing. If the choices do not lean, the mind is only another word for noise.
+
+### 5. Soft minds align [P]
+
+**The idea.** Content is hard to send: it needs a strong, detailed signal. A free setting is not held by anything, so almost nothing is needed to nudge it. Two minds joined by a link far too weak to carry a word could still drift into the same mood, the same sense of time, the same feeling of presence.
+
+**Formula.** Two settings joined with strength $\varepsilon$ and kicked by noise $D_\theta$:
+
+$$\frac{d(\theta_1-\theta_2)}{dt}=-2\varepsilon\sin(\theta_1-\theta_2)+\text{noise},\qquad \text{they lock when }\varepsilon\gtrsim D_\theta$$
+
+**A number.** Toy 57.4: a link of one part in a thousand gave agreement 0.48, one in a hundred 0.99, none 0.00.
+
+**If it is true.**
+
+- Telepathy tests have looked for the wrong thing for a century. Cards and pictures are content. The effect would show as twins, couples or people sitting together ending up **facing the same way** inside, with nothing to report but a feeling.
+- It explains why people report closeness, presence and shared mood far more than shared facts.
+- The more the senses are quieted, the weaker the link needed. Flotation, darkness and meditation would be the best conditions, for a reason that can be calculated.
+- Crowds, choirs and prayer would align settings even when nobody exchanges a word.
+
+**What stands against it.** Ordinary sight, sound and smell join people far more strongly than this needs, so shared mood in one room proves nothing. At a distance no known field is strong enough. The one section 41 worked out is $1.4\times10^{14}$ times too weak at a nerve cell, and here it still falls short about a hundred billion times.
+
+### 6. The price of agreement [P] (the most testable one)
+
+**The idea.** We take in about a billion bits a second and think at about ten **[E]**. Zheng and Meister, who set the numbers out, say there is no viable proposal for what forces us to do one thing at a time. The theory offers one: a thought counts only when the whole brain has agreed on it, and agreement takes a third of a second. We are not slow because our parts are slow. We are slow because we are **one**.
+
+**Formula.**
+
+$$C=\frac{I}{\tau_1},\qquad \tau_1=\frac{1}{\lambda_1}$$
+
+$C$ is bits per second, $I$ the bits in one judgement, $\lambda_1$ the slowest settling rate of the wiring.
+
+**A number.** People judge one thing at a time to about 2.6 bits (Miller 1956). The human wiring settles in 0.295 s with an exchange every 25 ms. So $C=2.6/0.295=8.8$ bits a second, against about 10 measured (toy 57.5). The 25 ms is the middle of section 5's 15 to 50 ms, and that range gives 14.7 to 4.4.
+
+**If it is true.**
+
+- *The slowness of thought is the cost of being a single self.* A mind cannot be both one and fast. Speed it up and it falls into pieces.
+- *Splitting a brain should make it think two streams.* Cut apart, the halves run at 7.4 and 11.4 bits a second, about twice the whole.
+- *Two people cannot merge and stay quick.* A joined pair would think more slowly than either one, unless the link were as rich as the bridge between our own halves.
+- *Big minds are slow minds.* If exchange time grows with brain length, a mouse runs at 88, a monkey at 19 and an elephant at 5. An elephant's thought would be nearly twice as long as ours.
+- *Machines face it too.* A computer that is truly one would be slow. A fast one is many.
+- *Being more awake than we are has a recipe:* more links between the halves, or quicker ones.
+
+**Evidence that leans its way.** Split-brain patients search two halves of a display at the same time, faster than others for large displays (Luck et al. 1989). They also show greatly reduced cost for doing two tasks at once (Hazeltine, Weinstein and Ivry 2008).
+
+**What stands against it.** Two earlier studies of split-brain patients did find a robust two-task cost; the 2008 authors put that down to instructions. How the wiring map was prepared was not fixed in advance, and it matters: two other ways settle in 0.21 s and 0.14 s, which gives 12 and 19 bits a second. Section 5 also puts the bridge between the halves at 141 ms an exchange and not 25; slowing it to that gives 0.80 s and 3.3 bits a second. So the honest range is 3 to 19, and it holds the measured 10 without pinning it. One settling per judgement is assumed. Choice studies and typing measure output, and the slow part could simply be the hands and the choosing.
+
+### Instructive failures
+
+- **[P]** *News going round is awareness.* Missed its bar in mice, in the wrong direction (theory 2).
+- **[P]** *One-way links mean unconscious.* Seen once after the fact, then not in sleep.
+- **[P]** *Rank the crossings by machine.* No better than shuffled marks.
+- **[P]** *The first way of measuring "going round".* It scored a chain with no loop higher than a ring, and was thrown out before use. Published measures built on the same quantity may share the fault.
+- **[S]** *A brain as a time crystal, or as glass that never settles.* Both borrow a name. Neither gave a number that a plain rhythm or plain slowness does not.
+
+### Predictions and falsifiers
+
+- **[P]** **The still note.** In people trained to reach empty awareness, activity should move into the flat pattern by an amount that follows the depth they report. **Falsifier:** in 30 trained people the flat pattern's share stays put or falls. The recordings exist.
+- **[P]** **The turning.** Tested and missed: 1 mouse of 17 against a bar of 13. It stays here as a failure.
+- **[P]** **The free setting.** In a flotation tank, ask people every few minutes where they are. **Falsifier:** errors grow with time to a power outside 0.3 to 0.7, where the theory says 0.5, or a faint landmark does not stop them.
+- **[P]** **The free door.** Record drift in a free setting while a person tries to lean it left or right, with no change in input or muscle. **Falsifier:** under 60 % of leans go the way asked over 1,000 trials.
+- **[P]** **Soft minds align.** Two people in separate sealed rooms, both drifting, with no common signal. **Falsifier:** agreement between partners on the same day is no higher than between strangers on different days, to within 0.1 on a scale of 0 to 1.
+- **[P]** **The price of agreement.** Measure settling time and thinking speed in the same people. **Falsifier:** no link, meaning a correlation under 0.1, across 500 people on tasks that need the whole brain. Large open data sets hold both.
+
+### Evidence for
+
+- **Peer-reviewed.** **[E]** Breaking brain activity into the wiring's natural patterns is established work (Atasoy et al. 2016), and loss of consciousness goes with activity that hugs the wiring more tightly (Luppi et al. 2023). Neither reads the flat pattern as presence.
+- **Peer-reviewed.** **[C]** Split-brain patients search two halves of a display at once (Luck et al. 1989) and show a greatly reduced cost of doing two tasks together (Hazeltine, Weinstein & Ivry 2008), as theory 6 expects. Two earlier studies found the ordinary cost.
+- **Peer-reviewed.** **[E]** Blindfolded people told to walk straight go in circles (Souman et al. 2009), as a setting with nothing to hold it would.
+- **Derived here.** **[P]** On the wiring of 82 human regions the count of minds falls from 3.1 at 0.3 s to one within a few seconds, and cutting the bridge leaves two for ever (toy 57.2).
+
+### Criticism
+
+- **[P]** The one equation describes any network, a power grid included. It says what the parts would be like if experience followed them and gives no reason why it should.
+- **[P]** The strengths of pull, steer and exchange are chosen here. Only the shape of the wiring is measured.
+- **[C]** Drift in the sense of place, slow thought and order effects have ordinary accounts in brain science. Theories 3 and 6 add a formula and a number to them and need nothing strange, which is their strength.
+- **[P]** The price of agreement gives 3 to 19 bits a second by how the map is treated. It holds the measured 10 without pinning it.
+
+### Constraint ledger
+
+| Keeps | Bends | Cost of the bend |
+|---|---|---|
+| F1 to F6 for theories 1, 2, 3 and 6, which are about structure and move nothing | 4 bends F5 if choices lean, and strains F2; 5 at a distance bends F6, because known fields fade | 4 owes a lean away from chance that nobody has measured; 5 falls short of any known field by about $10^{11}$ |
+
+### In light of the others
+
+**What only this section says.** Presence, number, flow, place and mood can be five parts of one equation, and self-awareness is none of them.
+
+**What it shares.** Section 5 gives the exchange time and the bridge's delay. Section 7 has the combination problem that theory 1 answers with a count. Section 13 supplies the slowness of thought that theory 6 explains. Section 18's located view is theory 3's setting. Section 26 has the loops. Section 41 works out how weak a field between heads is. Section 43 has the reports of empty awareness. Section 51 says that an even, always-on thing can be found only against a known reference. Section 52 proposed that a leftover from going round a loop is the mark of awareness, and theory 2 is its third miss. Section 56 has the single terms these grew from.
+
+**Where it conflicts.** With section 2, which allows one whole at a time where theory 1 lets the number depend on how long you look. With section 52's best lead, which the test in theory 2 weakened.
+
+**Added in version 1.12.0.** The still note and the price of agreement both lean on a tipping point, and [section 65](#65-how-subtle-things-announce-themselves) looked for one between waking and sedation and missed.
+
+### Toys
+
+<!-- TOYS 57 -->

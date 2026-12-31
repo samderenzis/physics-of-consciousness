@@ -1,0 +1,11 @@
+Chance that all hundred find their own number
+  picking at random: 8e-31
+  the plan, with 0 who ignore it: 31.2%
+  the plan, with 1 who ignore it: 15.5%
+  the plan, with 2 who ignore it: 7.8%
+  the plan, with 3 who ignore it: 3.9%
+  the plan, with 5 who ignore it: 0.9%
+
+  each person succeeds, on average: 50.0% with the plan, 50.0% by luck
+  spread of the number who succeed: 35.7 with the plan, 5.0 by luck
+  with the plan, 50 to 99 people succeeded in 0.0% of rounds

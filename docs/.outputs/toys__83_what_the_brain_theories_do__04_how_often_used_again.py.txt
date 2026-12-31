@@ -1,0 +1,9 @@
+The same cells, used again: a measure that a laptop wins
+  5000 starts: largest difference between loop and one-way copy 0.0e+00
+  cells: loop 6, copy 180. Reuse 30, which is 4.9 doublings
+  one-way copy: each cell used 1 times in 0.3 s, 0.0 doublings
+  a person's cortex: each cell used 30 times in 0.3 s, 4.9 doublings
+  a mouse's cortex: each cell used 75 times in 0.3 s, 6.2 doublings
+  a chatbot writing: each cell used 15 times in 0.3 s, 3.9 doublings
+  a laptop chip: each cell used 9e+08 times in 0.3 s, 29.7 doublings
+  the laptop beats the person by a factor of 3.0e+07

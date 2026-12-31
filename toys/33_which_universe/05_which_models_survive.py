@@ -31,7 +31,7 @@ The costs are the study's own, computed elsewhere and collected here:
 
     the false-memory arm      1,724 trials  (section 32)
     the pool-size curve         245 trials at 64 choices  (section 24)
-    the loop-closing test        20 trials  (section 22)
+    the loop-closing test        20 trials  (section 62)
     the sidereal timing arm   priced below, from the 52 microsecond window
 
 For the timing arm the toy works out how many trials are needed to see the
@@ -218,6 +218,7 @@ CMB_PINS = (
     ("Hubble constant H0", 67.400, 0.500),
 )
 THETA_STAR = 1.0411e-2          # radians
+CMB_PEAKS = (220.6, 538.1, 809.8)   # measured, Planck 2018 results I, Table 5
 
 
 def target_size(pins=CMB_PINS):
@@ -229,7 +230,7 @@ def target_size(pins=CMB_PINS):
 
 
 def acoustic_multipole(theta=THETA_STAR):
-    """The multipole the sound horizon sets, which fixes where the peaks fall."""
+    """The multipole the sound horizon sets, which is about the spacing of the peaks."""
     return np.pi / theta
 
 
@@ -246,9 +247,10 @@ def keeping_the_background_block():
     print(f"    to hit a target one part in {1.0 / size:,.0f} across five numbers at once.")
     print("    And the shape is harder than the numbers. The sound horizon subtends")
     print(f"    {np.degrees(THETA_STAR):.4f} degrees, which sets an acoustic scale of"
-          f" {scale:.0f} and a series of")
-    print(f"    peaks near {scale:.0f}, {2 * scale:.0f} and {3 * scale:.0f}. That series"
-          f" is what a fluid of photons and")
+          f" {scale:.0f}. The measured")
+    print(f"    peaks stand at {CMB_PEAKS[0]}, {CMB_PEAKS[1]} and {CMB_PEAKS[2]}, about that far"
+          f" apart and all shifted down by")
+    print("    the matter the sound moves through. That series is what a fluid of photons and")
     print(f"    baryons does, with a sound speed of c over root three,"
           f" {1 / np.sqrt(3):.4f} c.")
     print("    So the dichotomy is sharp. Either a universe contains that fluid, in which")
@@ -273,7 +275,7 @@ def main(quick=False):
     print()
     print("[figure] keeping the background means hitting a target one part in"
           f" {1.0 / size:,.0f} across five numbers,")
-    print(f"         and reproducing a peak series near {scale:.0f}, {2 * scale:.0f} and {3 * scale:.0f} that a photon-baryon fluid makes for free")
+    print(f"         and reproducing the measured peaks at {CMB_PEAKS[0]}, {CMB_PEAKS[1]} and {CMB_PEAKS[2]} that a photon-baryon fluid makes for free")
 
     assert timing["a tenth of a millisecond"] < 100.0, \
         "the timing arm must be cheap at a resolvable jitter"

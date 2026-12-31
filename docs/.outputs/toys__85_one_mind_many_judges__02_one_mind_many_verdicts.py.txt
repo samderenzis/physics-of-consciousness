@@ -1,0 +1,16 @@
+One made-up mind, twelve states, ten verdicts
+  seen clearly         1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00   brain theories saying yes: 7 of 7; can say so: yes
+  flash, then masked   0.50 0.00 0.00 0.00 0.00 0.00 0.00 0.50 0.50 0.50   brain theories saying yes: 0 of 6; can say so: no
+  seen, not attended   0.50 1.00 0.00 0.02 1.00 1.00 0.00 0.50 0.50 0.50   brain theories saying yes: 3 of 6; can say so: no
+  dream                0.98 1.00 1.00 1.00 0.99 1.00 1.00 1.00 1.00 1.00   brain theories saying yes: 7 of 7; can say so: no
+  dreamless sleep      0.01 0.15 0.00 0.00 0.00 0.00 0.00 0.05 1.00 1.00   brain theories saying yes: 0 of 7; can say so: no
+  deep anaesthesia     0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 1.00 1.00   brain theories saying yes: 0 of 7; can say so: no
+  blindsight           0.50 0.04 0.00 0.03 0.00 0.07 0.00 0.50 0.50 0.50   brain theories saying yes: 0 of 6; can say so: no
+  front removed        1.00 1.00 0.00 0.00 1.00 0.00 0.00 1.00 1.00 1.00   brain theories saying yes: 3 of 7; can say so: no
+  cortex removed       1.00 0.00 0.00 0.00 0.00 0.00 0.00 1.00 1.00 1.00   brain theories saying yes: 1 of 7; can say so: no
+  quiet, empty mind    1.00 1.00 0.00 0.00 0.00 0.00 0.00 1.00 1.00 1.00   brain theories saying yes: 2 of 7; can say so: no
+  locked in            1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00 1.00   brain theories saying yes: 7 of 7; can say so: no
+  one-way copy         0.00 0.00 1.00 1.00 0.00 1.00 1.00 0.00 1.00 1.00   brain theories saying yes: 4 of 7; can say so: yes
+  columns: Orch OR, IIT, Workspace, Free energy, Recurrent, Higher order, Illusionism, Affect, Panpsychism, Consciousness first
+  the brain theories that speak agree on 7 of 12 states: seen clearly, flash, then masked, dream, dreamless sleep, deep anaesthesia, blindsight, locked in
+  closest pair: Workspace and Free energy (100 %); furthest: Higher order and Affect (58 %)

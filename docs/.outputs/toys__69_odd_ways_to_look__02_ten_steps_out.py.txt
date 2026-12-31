@@ -1,0 +1,9 @@
+Running the stories backwards: how many steps out, how many steps home?
+there and back  forwards 86 % of pairs in order (luck 0.000), backwards 14 %, plain story on the same steps 86 %
+birth           forwards 72 % of pairs in order (luck 0.097), backwards 28 %, plain story on the same steps 72 %
+fainting        forwards 81 % of pairs in order (luck 0.039), backwards 19 %, plain story on the same steps 87 %
+falling asleep  forwards 62 % of pairs in order (luck 0.293), backwards 38 %, plain story on the same steps 74 %
+a dying eye     forwards 57 % of pairs in order (luck 0.327), backwards 43 %, plain story on the same steps 75 %
+order against Martial 2017's 154 French accounts: Kendall tau 0.79, p 0.006
+turn placed as early as possible: 8 steps out and 3 from the first sign of turning to the end
+57 accounts that tell the return: middle one has 10 steps out and 1 home; 5 pass a tunnel, dark, light or place again on the way home

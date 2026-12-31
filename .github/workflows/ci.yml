@@ -51,11 +51,17 @@ jobs:
           python tools/check_claim_figures.py
           python tools/check_self_counts.py
           python tools/check_figures.py
+          python tools/check_links.py
           python tools/check_equations.py
           python tools/check_section_citations.py
           python tools/check_source_provenance.py
           python tools/check_dead_sources.py
           python tools/check_bound_attribution.py
+      - name: The three small programs that sections 84 and 89 quote
+        run: |
+          python tools/sliver_to_play_with.py
+          python tools/the_stone.py
+          python tools/sorting_picture.py
       - name: Reports, which never fail the build
         run: |
           python tools/check_evidence_overlap.py || true

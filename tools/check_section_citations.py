@@ -27,7 +27,7 @@ NOT_A_SURNAME = {
     "The", "Their", "This", "That", "These", "Those", "Its",
     "January", "February", "March", "April", "May", "June", "July",
     "August", "September", "October", "November", "December",
-    "ADD", "CFT", "EHT", "RFC", "GPS", "NASA", "Stargate", "Declaration",
+    "ADD", "Flame", "Lane", "CFT", "EHT", "RFC", "GPS", "NASA", "Stargate", "Declaration",
     "Demonstrator", "Hallucinations", "Kaluza-Klein", "Randall-Sundrum",
 }
 

@@ -34,6 +34,6 @@ How close a body can get before the vacuum itself is hot (mass cancels)
   the body is a tenth of one cell thick, and the layer that breaks a bond is 31 nm,
   about a synaptic cleft. A free-faller crosses the first in 3.9 fs. Whether the
   horizon is smooth or a firewall therefore cannot change an experience: a synaptic
-  delay of 1.5 ms is 3.8e+11 crossings of the body-heat layer and
-  1.4e+13 of the bond-breaking one. The difference is real, and it is
+  delay of 1 ms is 2.6e+11 crossings of the body-heat layer and
+  9.5e+12 of the bond-breaking one. The difference is real, and it is
   in the information, not in anything anyone could feel.

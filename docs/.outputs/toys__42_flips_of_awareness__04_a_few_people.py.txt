@@ -1,0 +1,16 @@
+London: 12 of 18 hits from 2 people.
+  Unremarkable (5 % or better) only if they sent at least 45 % of everything, about 322 of 723; typical at 64 %, about 460.
+  If their predictions were marked as hits 2 times as readily, 29 % is enough, about 208.
+  If their predictions were marked as hits 5 times as readily, 14 % is enough, about 100.
+  300 senders of equal skill, unevenness 0: top 2 send 1 %, chance of this concentration 0.0000
+  300 senders of equal skill, unevenness 1.0: top 2 send 24 %, chance of this concentration 0.0003
+  300 senders of equal skill, unevenness 1.5: top 2 send 54 %, chance of this concentration 0.2601
+  300 senders of equal skill, unevenness 2.0: top 2 send 76 %, chance of this concentration 0.9308
+New York: 25 of 50 hits from 5 people.
+  Unremarkable (5 % or better) only if they sent at least 38 % of everything, about 1,882 of 5,000; typical at 49 %, about 2,450.
+  If their predictions were marked as hits 2 times as readily, 23 % is enough, about 1,159.
+  If their predictions were marked as hits 5 times as readily, 11 % is enough, about 538.
+  300 senders of equal skill, unevenness 0: top 5 send 2 %, chance of this concentration 0.0000
+  300 senders of equal skill, unevenness 1.0: top 5 send 36 %, chance of this concentration 0.1018
+  300 senders of equal skill, unevenness 1.5: top 5 send 71 %, chance of this concentration 1.0000
+  300 senders of equal skill, unevenness 2.0: top 5 send 89 %, chance of this concentration 1.0000

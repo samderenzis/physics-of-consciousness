@@ -1,0 +1,19 @@
+MAP OF THE TRANCES (what is seen from outside, then six things people report)
+  looks awake | says they were aware | in control of own actions | feels like usual self | takes in the surroundings | inner sights, thoughts | remembered afterwards
+  ordinary waking                    yes   yes   yes   yes   yes   yes   yes   [everyone]
+  long drive on autopilot            yes   yes  part   yes  part   yes  part   [simulator, 20 sessions each]
+  hypnosis, strong responders        yes   yes  part   yes  part   yes   yes   [85 pain trials, many scans]
+  hypnosis told to forget            yes   yes  part   yes  part   yes    no   [64 tested, memory came back]
+  shamanic drumming journey          yes   yes  part  part  part   yes   yes   [15 scanned, 24 by EEG]
+  self-started cognitive trance      yes   yes    no  part  part   yes   yes   [27 recorded, 17 rated]
+  fast-breathing sessions            yes   yes     ?  part  part   yes   yes   [30 scanned, 14 by EEG]
+  channelling, still aware           yes   yes  part  part     ?   yes  part   [13 recorded]
+  possession trance, Bali            yes     ?    no    no   yes     ?    no   [7 recorded, all blank after]
+  sleepwalking                      part  part  part  part  part  part  part   [35 interviewed]
+  meditation, no viewpoint           yes   yes  part    no  part  part   yes   [7 of 46]
+  dreaming                          part   yes  part  part    no   yes  part   [textbook]
+  dreamless sleep                     no    no    no    no    no    no    no   [textbook]
+  deep anaesthesia                    no    no    no    no    no    no    no   [textbook]
+  of 9 trances: control reduced or gone in 8, usual self in 6, awareness in 1, memory in 5
+  aware with control reduced or gone: 8 rows;  in control with no awareness: 0 rows
+  dealing with the surroundings yet nothing remembered: possession trance, Bali

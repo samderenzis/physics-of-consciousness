@@ -1,0 +1,14 @@
+A thing that tries to picture itself
+
+   step   states n   facts about itself   the most it can hold
+   0            0                            1   0 %
+   1            1                            2   50 %
+   2            2                            4   50 %
+   3            4                           16   25 %
+   4           16                       65,536   0.02441 %
+   5       65,536    a number of 19,729 digits   0 %
+
+   10,000 random self-pictures with 16 entries: a true fact was missing from 100 % of them
+   It is a theorem, so it could not have come out otherwise.
+
+In one line: after four steps from nothing it can hold 0.024 % of itself, and each look makes more to see.

@@ -1,0 +1,19 @@
+Check on made-up stars: the share that is a star's own, put in and got back
+  put in 0.00   got back 0.00
+  put in 0.05   got back 0.05
+  put in 0.20   got back 0.21
+  put in 0.60   got back 0.63
+
+Real stars: share of the variety in pulse shape that is NOT set by the basic numbers
+  galaxy, kind, mode     stars  by period  + height  independent numbers
+  LMC RRLyr RRab        16,941       0.46      0.28                  2.6
+  BLG RRLyr RRab        11,626       0.33      0.09                  2.5
+  BLG RRLyr RRc          4,546       0.46      0.34                  3.5
+  SMC Cep F              2,604       0.38      0.04                  2.5
+  SMC RRLyr RRab         1,863       0.64      0.47                  2.8
+  LMC Cep F              1,804       0.53      0.12                  2.3
+  LMC RRLyr RRc          1,782       0.75      0.69                  3.4
+  SMC Cep 1              1,475       0.30      0.11                  2.4
+  LMC Cep 1                982       0.39      0.20                  3.7
+
+  43,623 stars. With period and height known, 4% to 69% of the variety is left, errors included.

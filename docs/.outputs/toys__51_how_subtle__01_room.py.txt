@@ -1,0 +1,24 @@
+How small a push would matter, against how large a push we would have seen 
+
+  1 % on the odds of a sodium channel = 45 microvolts
+  Minds on random machines (Jahn 2000): 750,000 trials of 200 bits each way, so at most 1.5e-04 of the odds
+  Radioactive decay through the year (Pomme 2016): 6e-06 to 8e-05
+  The electron's magnetism against theory (Fan 2023): 1e-12
+  One channel, a million openings (McManus & Magleby 1988): counting alone resolves 1.0e-03
+
+  shared wobble 0.008: needed   4.4 microvolts = 0.10% of the odds;  hidden at most   111 microvolts = 2.5%;  ratio 25
+  shared wobble 0.120: needed  16.3 microvolts = 0.37% of the odds;  hidden at most   429 microvolts = 9.6%;  ratio 26
+  With endless cells the ratio is sqrt(0.69/0.000987) = 26, whatever the cells are like.
+  At the ceiling the choice follows the push in 81% of near ties; no push gives 50 %.
+  To bring the ceiling down to 51 %, 99.9% of the shared wobble has to be explained.
+
+  Heat out against fuel burned, 10 people, 24 h: 99.8% +/- 2.0%; on a 100 W body a gap of
+  about 1.2 W could hide. Section 37 prices a push on every channel at microwatts, so heat sets no limit.
+  A new force as strong as gravity, whole brain on one channel: 2e-10 of kT.
+
+  Aimed version: one channel, one moment, about one kT = 4.3e-21 J.
+  Naming that channel and that millisecond takes 56 bits, and one extra spike becomes
+  17,210,368 within five steps if nothing damps it (London 2010), so the outcome must be foreseen too.
+
+  Awake mouse cell with its network silenced: 0.21 mV of wobble left = 4.7%
+  The same in slices of rat cortex: 0.19 to 0.54 mV = 4.3% to 12.1%

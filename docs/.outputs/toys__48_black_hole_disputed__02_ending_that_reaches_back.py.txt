@@ -1,0 +1,18 @@
+What comes out if the ending is fixed and the inside scrambles completely
+     2 levels: recovery fidelity 0.794, shortfall 0.54 bits
+     4 levels: recovery fidelity 0.739, shortfall 0.68 bits
+     8 levels: recovery fidelity 0.727, shortfall 0.70 bits
+    16 levels: recovery fidelity 0.723, shortfall 0.72 bits
+    32 levels: recovery fidelity 0.721, shortfall 0.72 bits
+    64 levels: recovery fidelity 0.719, shortfall 0.72 bits
+   128 levels: recovery fidelity 0.721, shortfall 0.72 bits
+  large-N value (8/3pi)^2 = 0.7205; the shortfall settles near 1/(2 ln 2) = 0.72 bits,
+  however large the mind: almost all of it leaves, less than one bit is missing.
+How far a fixed ending bends chance for someone still inside
+      4 interior states: a fair coin shifts by 0.1632 (rule 1/(2 sqrt(2D)) = 0.1768)
+     16 interior states: a fair coin shifts by 0.0885 (rule 1/(2 sqrt(2D)) = 0.0884)
+     64 interior states: a fair coin shifts by 0.0437 (rule 1/(2 sqrt(2D)) = 0.0442)
+    256 interior states: a fair coin shifts by 0.0217 (rule 1/(2 sqrt(2D)) = 0.0221)
+   1024 interior states: a fair coin shifts by 0.0109 (rule 1/(2 sqrt(2D)) = 0.0110)
+  a 10 Msun hole has D = e^S with S = 1e+79: the shift is about 10^-2.3e+78
+  So the ending steers everything and nobody inside could ever notice being steered.

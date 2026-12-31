@@ -91,8 +91,9 @@ what keeping the microwave background costs a universe with other principles
     to 8.17e-10, so a model that reproduces them without deriving them has
     to hit a target one part in 1,224,296,650 across five numbers at once.
     And the shape is harder than the numbers. The sound horizon subtends
-    0.5965 degrees, which sets an acoustic scale of 302 and a series of
-    peaks near 302, 604 and 905. That series is what a fluid of photons and
+    0.5965 degrees, which sets an acoustic scale of 302. The measured
+    peaks stand at 220.6, 538.1 and 809.8, about that far apart and all shifted down by
+    the matter the sound moves through. That series is what a fluid of photons and
     baryons does, with a sound speed of c over root three, 0.5774 c.
     So the dichotomy is sharp. Either a universe contains that fluid, in which
     case its new principles are decoration on standard cosmology and change no
@@ -103,4 +104,4 @@ what keeping the microwave background costs a universe with other principles
     than any argument about consciousness could.
 
 [figure] keeping the background means hitting a target one part in 1,224,296,650 across five numbers,
-         and reproducing a peak series near 302, 604 and 905 that a photon-baryon fluid makes for free
+         and reproducing the measured peaks at 220.6, 538.1 and 809.8 that a photon-baryon fluid makes for free

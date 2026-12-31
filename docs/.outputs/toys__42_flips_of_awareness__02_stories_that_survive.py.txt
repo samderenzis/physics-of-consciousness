@@ -1,0 +1,10 @@
+1,000,000,000 trips, feeling on 1 in 1,000, danger on 1 in 1,000
+told: 50% of feelings that came true, 0.1% of those that did not
+  feeling  1 times likelier before danger: hits  965, false alarms 997958, unwarned 998882; share of told stories that came true 32%; full count finds x1.0
+  feeling  2 times likelier before danger: hits 1991, false alarms 999250, unwarned 998278; share of told stories that came true 50%; full count finds x2.0
+  feeling  5 times likelier before danger: hits 4938, false alarms 998342, unwarned 996741; share of told stories that came true 71%; full count finds x4.9
+  feeling 10 times likelier before danger: hits 10150, false alarms 1000063, unwarned 989463; share of told stories that came true 84%; full count finds x10.1
+  feeling 30 times likelier before danger: hits 30028, false alarms 998081, unwarned 969595; share of told stories that came true 94%; full count finds x30.1
+Expected share of told stories that came true when the feeling knows nothing: 33%
+Memory alone, at the measured advantage of x2.43, would lift 1 in 1,000 only to 1 in 412:
+  so most of the sorting is done by who bothers to tell, not by forgetting.

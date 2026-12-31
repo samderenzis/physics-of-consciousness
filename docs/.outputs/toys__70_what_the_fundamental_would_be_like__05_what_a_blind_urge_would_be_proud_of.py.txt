@@ -1,0 +1,14 @@
+What a blind urge would be proud of
+
+   giant black holes              10^104.5   share 1.0e+00
+   black holes from stars         10^ 97.8   share 1.9e-07
+   the oldest light               10^ 89.7   share 1.7e-15
+   gas between stars              10^ 81.9   share 2.3e-23
+   all the stars                  10^ 81.0   share 3.1e-24
+   the Earth, all its life        10^ 54.7   share 1.6e-50
+   everyone alive, for 80 years   10^ 41.7   share 1.6e-63
+
+   black holes hold all but 1.7e-15 of it.
+   the published figure is good to a factor of about 2; that moves the leftover share between 5e-16 and 7e-15.
+
+In one line: a source that only wanted disorder would point to black holes; people are 1 part in 10^63 of its work.

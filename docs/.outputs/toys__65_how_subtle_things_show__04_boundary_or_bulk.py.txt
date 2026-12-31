@@ -1,0 +1,12 @@
+Boundary or bulk: where does the shared information live?
+  region sizes 2 to 32 channels, 12 positions each
+  channels are in the file's back-to-front order, so a run of indices is a patch of scalp. That is the weakest part of the setup.
+    awake  exponent median 0.313  range 0.200 to 0.444
+    sed    exponent median 0.362  range 0.197 to 0.451
+    sed2   exponent median 0.342  range 0.240 to 0.478
+  awake median exponent 0.313; marks were 0.7 and 0.85  ->  BOUNDARY LAW
+  a perimeter on a sheet goes as r^0.5 and an area as r^1.0, so 0.31 sits nearer the perimeter
+  fitted on the small regions only (2 to 16 channels): median 0.402. The large regions leave little 'rest' to share with, so they bend the fit down.
+  sedated minus awake: +0.050 in the exponent; deeper minus awake +0.029
+  the exponent moves the same way in 3 of 12 people (down) and 9 (up)
+  with the coupling thrown away, the exponent is 0.744, so the channel spectra alone don't give the low one. Blurring through the skull could

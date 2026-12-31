@@ -1,0 +1,5 @@
+  black hole: light gets from outside in: True;  from inside out: False
+  the film backwards: light gets from outside in: False;  from inside out: True
+  control, both places outside: out True, in True
+  we see out to 46.1 billion light-years; nothing sent from here now ever gets past 16.7
+  share of the visible universe that can tell us of its past and can never be reached: 95.3 %

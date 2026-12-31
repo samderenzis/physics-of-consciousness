@@ -1,0 +1,19 @@
+How far from the source
+
+   thing                               choices kept   choices used
+   empty space, with its laws              3.1e+02      3.1e+02
+   a black hole, seen from outside         4.1e+02      3.1e+02
+   a rock, 1 kg                            5.2e+24      3.1e+02
+   a virus (MS2, 3,569 letters)            7.1e+03      7.1e+03
+   a gut bacterium                         9.3e+06      9.3e+06
+   a dog                                   1.7e+13      1.7e+13
+   a person                                4.7e+14      4.7e+14
+
+   Counting what is kept puts a rock 1e+10 times further from the source than a person. That is absurd,
+   so counting choices alone fails. Counting the choices that are used gives a sensible order.
+   A black hole of one Sun shows about 100 choices of its own (weight, spin, charge) and hides 1e+77.
+   Of all big things it is the one that looks most like the source: almost nothing to say about it.
+   The dog and the person are counted by brain links at 4.7 bits each; the dog's links are a rough estimate.
+   This measures how much is built up. It does not measure how conscious anything is.
+
+In one line: by choices used, a person is about 10^12 times further from the source than empty space.

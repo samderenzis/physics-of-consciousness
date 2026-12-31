@@ -236,6 +236,37 @@ def half_radius_block():
     return frac, y_cort, y_worm, half_c, half_w
 
 
+def half_throat(e0):
+    """Share of a constant-speed approach spent before the throat fills 45 degrees.
+
+    The throat subtends arctan(b0/s), so it starts at s = b0/tan(e0), ends at s = 0 and
+    passes 45 degrees at s = b0. The share is then 1 - tan(e0), with no free parameter.
+    """
+    return 1.0 - np.tan(np.radians(e0))
+
+
+def starting_size_block():
+    """The same half-radius test when the light is not a point to begin with."""
+    print()
+    print("How much of that split is the assumed starting size:")
+    print(f"  {'light starts at':<18}{'cortical front':>16}{'throat':>10}{'gap':>8}")
+    rows = {}
+    for e0 in (0.5, 2.0, 4.5, 9.5):
+        c, w = time_fraction(E_EDGE / 2, e0=e0), half_throat(e0)
+        rows[e0] = (c, w)
+        print(f"  {e0:4.1f} deg{'':<10}{100 * c:14.1f} %{100 * w:8.1f} %{100 * (w - c):8.1f}")
+    print("  with the same starting size known for both, the gap stays near 15 points")
+    throat, front = rows[9.5][1], rows[0.5][0]
+    print(f"  but a throat that starts at 9.5 deg gives {100 * throat:.1f} %, and a cortical front")
+    print(f"  that starts at 0.5 deg gives {100 * front:.1f} %, so without the starting size the")
+    print("  two cannot be told apart")
+    chart = rows[9.5][1] - rows[4.5][0]
+    print("  toy 17.5's chart starts its throat at 9.5 deg and its front at 4.5, which leaves")
+    print(f"  {100 * chart:.1f} points between them")
+    assert abs(throat - front) < 0.02, "the overlap the prose warns about has to be there"
+    return rows
+
+
 def main(quick=False):
     lam = 0.015                     # m of cortex per e-fold of eccentricity (illustrative)
     r0, r_edge = 0.5, 90.0          # degrees: foveal start, edge of field
@@ -256,6 +287,8 @@ def main(quick=False):
     first_ten, last_ten = scale_free_block()
     laws = robustness_block()
     frac, y_cort, y_worm, half_c, half_w = half_radius_block()
+    assert abs(half_w - half_throat(E_START)) < 1e-3, "the closed form must match the curve"
+    starting_size_block()
     sensitivity_block(half_c)
     aura_block()
 

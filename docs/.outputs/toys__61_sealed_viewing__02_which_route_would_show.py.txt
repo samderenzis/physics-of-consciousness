@@ -1,0 +1,4 @@
+WHAT EACH ROUTE PREDICTS (percent right, 50 is luck, assumed lift 5 points)
+  luck                                       real target: 50, 50, 50;  wrong picture shown: 50
+  the viewer's own future eyes               real target: 55, 50, 50;  wrong picture shown: 55
+  the author's level, no 'where' or 'when'   real target: 55, 55, 55;  wrong picture shown: 50

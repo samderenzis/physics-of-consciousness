@@ -1,0 +1,25 @@
+The slow letter: bits per second leaving in the glow
+  10 Msun                       41 bits/s; 1e+15 bits take 7.7e+05 years, and it starts only after 6.2e+69 years
+  62.7 Msun (GW250114)        6.53 bits/s; 1e+15 bits take 4.9e+06 years, and it starts only after 1.5e+72 years
+  Sgr A*                  9.52e-05 bits/s; 1e+15 bits take 3.3e+11 years, and it starts only after 5.0e+86 years
+  M87*                     6.3e-08 bits/s; 1e+15 bits take 5e+14 years, and it starts only after 1.7e+96 years
+  a 10.5 Msun hole would leak at the speed of speech (39 bits/s). That is a coincidence, not a clue.
+  None of it can be read until nearly the whole glow is in hand, and reading it is thought to be out of reach.
+
+The last hole with room for a brain: 122 tonnes, 1.8e-22 m in radius, about 0.15 s of life left (photons only, so an upper limit)
+
+The frozen image ends
+  10 Msun  last photon of a 100 W warm body leaves about 0.00807 s after the image starts to fade (9.34e-08 days)
+  Sgr A*   last photon of a 100 W warm body leaves about 4.57e+03 s after the image starts to fade (0.0529 days)
+  M87*     last photon of a 100 W warm body leaves about 7.84e+06 s after the image starts to fade (90.8 days)
+
+Real only while simple: a mind takes about 3e+17 steps inside Sgr A*; the limit is e^S, with S = 1.9e+90
+  the mind uses ln(steps) = 40 of an allowed 1e+79 even at 10 Msun: a mind is a very simple thing to a hole
+
+Four that failed
+  hole as watcher: an ion split by 1 nm hovering at 3 r_s from Sgr A* keeps its superposition 1e+37 years as far as the hole
+    cares; warm tissue destroys it in under 1e-13 s (section 8). The hole is the weakest watcher in the room.
+  stretched clock: a hoverer's brain runs 10 % out of step top to bottom only 1.5 m above a horizon,
+    where holding still takes 6e+15 g. In free fall there is no such effect.
+  white-hole return: for 10 Msun it opens after about 1e+66 years and releases over 1e+105 years, as faint low-frequency glow. A record at best, and not a person.
+  soft-hair imprint: soft photons and gravitons decouple from what fell in (Bousso & Porrati 2017), so no portrait is left.

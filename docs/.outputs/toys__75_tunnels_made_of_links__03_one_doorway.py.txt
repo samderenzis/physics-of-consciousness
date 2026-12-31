@@ -1,0 +1,15 @@
+4000 events, each earlier one linked with chance 0.35
+  gates found: 15 in 3400 events; the theorem expects 24.8
+  8 more runs of 900 events: 3.8 gates on average, theorem 6.6 (gates come in clusters, so single runs vary: 0 to 7)
+  usual width of the world (events elsewhere): middle 6, widest 34
+  dull, flat spacetime: middle 300, narrowest 245, gates 0
+  average width at 1, 3, 10 and 30 events from a gate: 2.3, 4.0, 5.9, 6.5
+walking up to each gate from 60 events before: 15 of 15 look like a tunnel, 0 grow
+  dull: flat, up to its narrowest place        no tunnel (too wide; 0 of 40 frames pass)
+  the clearest gate                            TUNNEL in 39 of 40 frames, light radius 30.0 to 39.1 deg, does not grow
+how rare is a gate? events between gates, by the theorem
+  chance 0.50: one in 12
+  chance 0.35: one in 137
+  chance 0.25: one in 4,138
+  chance 0.15: one in 15,785,513
+  chance 0.10: one in 604,606,090,346

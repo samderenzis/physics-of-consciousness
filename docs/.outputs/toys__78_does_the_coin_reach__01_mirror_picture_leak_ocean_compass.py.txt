@@ -1,0 +1,23 @@
+The same thousand flips, seen by six kinds of consciousness
+
+  answer       moved once by the biggest flip   where it stands at the end
+  mirror                 0.000000                    0.000000
+  picture               31.742597                   -0.285970
+  drips                  3.001439                   -4.632433
+  threshold             30.014390                   -5.572150
+  ocean                  0.000003                   -0.000005
+  compass                0.000000                    1.000000
+
+Telling them apart from 1000 reports (50 % is a guess)
+  return path 0.0: worst pair 49%, best pair 51%, mirror against mirror 49%
+  return path 0.3: worst pair 50%, best pair 100%, mirror against mirror 51%
+
+Flips needed to tell each from the mirror, right 95 times in 100
+  answer        return 0.01            0.1              1
+  picture            32,768            256             16
+  drips               4,096            512             64
+  threshold           1,024            512            512
+  ocean       4,096,000,000    512,000,000     64,000,000
+  compass             never          never          never
+  (the ocean row is worked out from the drips row, since both grow the same way; at one flip every ten seconds
+   its first figure is 1,298 years)

@@ -1,0 +1,21 @@
+How often each sign cries wolf
+  300 runs of each kind, 3000 steps each
+  SIGN 1, slowing down (lag-1 autocorrelation rises)
+    threshold +0.347 catches 80 % of real edges; it also fires on    0 % of 'a drifting mean, nothing else'
+    threshold +0.347 catches 80 % of real edges; it also fires on    0 % of 'noise that grows, no edge'
+    threshold +0.347 catches 80 % of real edges; it also fires on    0 % of 'a slower rhythm takes over'
+  SIGN 2, variance rises
+    threshold 4.42 times catches 80 % of real edges; it also fires on  100 % of 'noise that grows, no edge'
+    threshold 4.42 times catches 80 % of real edges; it also fires on    0 % of 'a drifting mean, nothing else'
+  SIGN 3, a power law in the sizes of events
+    straightness of 0.509 catches 80 % of truly critical cascades; it also fires on 100 % of three ordinary timescales added together, and on 100 % of cascades that are plainly dying out
+  SIGN 4, the index keeps growing as parts are added
+    a last step of 0.481 catches 80 % of genuinely linked systems; it also fires on 92 % of systems whose parts are not linked at all, because the index itself grows with the number of parts
+  measured in the field, for comparison (Burthe and others, 126 ecological records)
+    variance: true positives 9 %, false positives 53 %
+    autocorrelation: true positives 13 %, false positives 47 %
+  signs that miss the 20 % mark: 4 of 8
+    variance / noise that grows, no edge: 100 %
+    power law / three ordinary timescales: 100 %
+    power law / a cascade that dies out: 100 %
+    still growing / parts that are not linked at all: 92 %

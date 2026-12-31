@@ -60,8 +60,13 @@ def silent_entries():
             cells = [c.strip() for c in row.split("|")]
             if len(cells) < 7 or cells[5] not in GRADES_THAT_ASSERT_A_READING:
                 continue
+            years = re.findall(r"\b(?:19|20)\d\d\b", cells[3])
             for m in re.finditer(r"\b([A-Z][A-Za-z\u00c0-\u024f'-]{3,})\b", cells[3]):
-                for entry in index.get(m.group(1), []):
+                # One surname can head several entries, so the ones whose year the row gives come
+                # first. Until version 1.13.0 only the first entry under a name was ever read.
+                named = index.get(m.group(1), [])
+                named = sorted(named, key=lambda e: not any(y in e for y in years))
+                for entry in named:
                     if not PROVENANCE.search(entry):
                         out.add((cells[1], m.group(1)))
                     break

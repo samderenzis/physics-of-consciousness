@@ -1,0 +1,20 @@
+1. the crowd
+  one sender among 8.2e+09 equal ones: 1.76e-08 bits/s, 563 times too little even for the published effect
+  published effect : the right person must come through 563 times stronger than a stranger (27.5 dB, 9.1 yes/no questions' worth of tuning)
+  a shared thought : the right person must come through 5.89e+08 times stronger than a stranger (87.7 dB, 29.1 yes/no questions' worth of tuning)
+  with no tuning at all the published effect survives only if fewer than 1.46e+07 people are 'on'
+  naming one person among everyone alive takes 32.9 bits
+  even a perfect receiver sharing its whole 1329 bits/s out fairly gives each sender 1.6e-07 bits/s, 61 times too little
+  nothing here depends on how strong the link is: turning everyone up together changes nothing
+
+2. four rescues that do not work
+  a. entanglement boost: the brain's 10 Hz signal already holds about 646 quanta per mode, so the most it can gain is a factor of 1.001
+     (the formula gives 4.661 and the exact capacities 4.660 at a test point); it needed 9,300
+  b. shared planetary hum: two heads 1,000 km apart do hear the same hum (agreement 0.996), but it reaches a neuron at 2.5e-12 V/m against a floor of 0.11 V/m:
+     7.2e-20 bits/s, 1.4e+14 times too little
+  c. empty space is already correlated, but at 40 Hz that is 3.1e-12 of the thermal noise in a warm head
+  d. hidden variables out of balance settle in about one crossing time:
+     hydrogen  in a 1 nm space at body heat: 6.2e-13 s
+     carbon    in a 1 nm space at body heat: 2.2e-12 s
+     calcium   in a 1 nm space at body heat: 3.9e-12 s
+     so the imbalance would have to be renewed 5e+14 times in one half-hour session

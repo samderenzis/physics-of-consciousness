@@ -33,7 +33,7 @@ ALL = sorted(glob.glob(os.path.join(TOYS, "[0-9][0-9]_*", "[0-9][0-9]_*.py")))
 
 def test_five_toys_per_section():
     sections = sorted({os.path.basename(os.path.dirname(p)) for p in ALL})
-    assert len(sections) == 39
+    assert len(sections) == 89
     assert len(ALL) == 5 * len(sections)
 
 
@@ -237,9 +237,9 @@ def test_antipodal_ceiling_agrees_between_toys_13_and_22():
         return mod
 
     t13 = load("13_telepathy_remote_viewing", "02_capacity_vs_distance.py")
-    t22 = load("22_instant_telepathy_physics", "03_carrier_candidates.py")
+    t22 = load("22_instant_telepathy_physics", "05_what_the_bounds_leave.py")
     derived = t22.field_from_density(
-        t22.P_BRAIN / (4.0 * math.pi * t22.DIST["Earth antipodes"] ** 2))
+        t22.P_BRAIN / (4.0 * math.pi * t22.L_EARTH ** 2))
     assert abs(t13.CEILING_FIELD / derived - 1.0) < 1e-9, (t13.CEILING_FIELD, derived)
 
     rate = t13.bits_per_trial(t13.GANZFELD_K, t13.GANZFELD_H) / t13.SESSION_S
@@ -461,7 +461,7 @@ def test_section_31_replication_prices_recompute():
     src = os.path.join(ROOT, "docs", "source", "sections", "31_measured_correlations.md")
     text = open(src, encoding="utf-8").read()
     for fragment in ("37 per group, 74 patients", "20 per group, 40 patients",
-                     "5 rats per group, 10 animals", "0.68", "0.45"):
+                     "each rat was its own control", "0.68", "0.45"):
         assert fragment in text, fragment
 
 
@@ -627,7 +627,9 @@ def test_the_abstract_counts_what_the_study_holds():
     finally:
         sys.path.pop(0)
     head = open(os.path.join(root, "docs", "source", "00_header.md")).read()
-    words = {7: "seven", 8: "eight", 9: "nine", 12: "twelve", 21: "twenty-one",
+    words = {7: "seven", 8: "eight", 9: "nine", 12: "twelve", 14: "fourteen", 15: "fifteen", 17: "seventeen",
+             20: "twenty", 21: "twenty-one", 23: "twenty-three", 24: "twenty-four",
+             27: "twenty-seven", 34: "thirty-four",
              35: "thirty-five", 36: "thirty-six", 37: "thirty-seven"}
 
     assert f"Part I holds {words[len(parts['I'])]} sections" in head
@@ -649,13 +651,13 @@ def test_the_rate_ladder_agrees_with_section_13():
     import numpy as np
 
     rv = _load_toy("13_telepathy_remote_viewing", "02_capacity_vs_distance.py")
-    cc = _load_toy("22_instant_telepathy_physics", "03_carrier_candidates.py")
+    cc = _load_toy("22_instant_telepathy_physics", "05_what_the_bounds_leave.py")
 
     ceiling = cc.field_from_density(
-        cc.P_BRAIN / (4.0 * np.pi * cc.DIST["Earth antipodes"] ** 2))
+        cc.P_BRAIN / (4.0 * np.pi * cc.L_EARTH ** 2))
     assert abs(rv.CEILING_FIELD / ceiling - 1.0) < 1e-12, \
         "the two sections must derive the same antipodal ceiling field"
-    assert rv.L_EARTH == cc.DIST["Earth antipodes"] and rv.P_BRAIN == cc.P_BRAIN
+    assert rv.L_EARTH == cc.L_EARTH and rv.P_BRAIN == cc.P_BRAIN
     assert rv.FLOOR_FIELD == cc.CORTEX_FIELD and rv.TMS_FIELD == cc.TMS_FIELD
 
     # the channel ceiling section 22's ladder quotes is section 13's own capacity
@@ -683,7 +685,7 @@ def test_the_bulk_shortcut_has_a_mass_gap_above_every_brain_rhythm():
     fraction of a head's width. This covers the warped geometries the
     path-length argument does not.
     """
-    cc = _load_toy("22_instant_telepathy_physics", "03_carrier_candidates.py")
+    cc = _load_toy("22_instant_telepathy_physics", "05_what_the_bounds_leave.py")
     gap_eV = cc.kk_first_mode(cc.R_EXTRA_MAX)
     assert abs(gap_eV - 6.578e-3) < 1e-6, "section 22 states 6.578 meV"
     gap_Hz = gap_eV / cc.PLANCK_EVS
@@ -702,18 +704,19 @@ def test_the_bulk_shortcut_has_a_mass_gap_above_every_brain_rhythm():
 
 
 def test_the_presence_arm_costs_a_hundredth_of_the_timing_arm():
-    """Section 32's arm resolves a hit rate, section 22's Protocol B an interval.
+    """Section 32's arm resolves a hit rate, section 62's Protocol B an interval.
 
     The two are run on the same recording and are often described together, so
     the study now states which quantity each is resolving and what that costs.
     """
-    m = _load_toy("22_instant_telepathy_physics", "05_discriminating_test.py")
-    presence = m.n_per_cell(0.32, m.H0)
+    design = _load_toy("62_testing_instant_telepathy", "05_discriminating_test.py")
+    m = _load_toy("62_testing_instant_telepathy", "04_what_each_signature_costs.py")
+    presence = design.n_per_cell(0.32, design.H0)
     timing = m.trials_for_offset(m.SWING_EARTH, 5.0e-3)
-    assert abs(presence - 1106) < 1.0, "section 22's Protocol A states 1,106 trials a cell"
-    assert abs(timing / 1.342e5 - 1.0) < 1e-3, "section 22's Protocol B states 1.34e5"
+    assert abs(presence - 1106) < 1.0, "section 62's Protocol A states 1,106 trials a cell"
+    assert abs(timing / 1.342e5 - 1.0) < 1e-3, "section 62's Protocol B states 1.34e5"
     assert abs(timing / presence - 121.4) < 0.5, (
-        "against section 22's own two-sided 1,106 the factor is 121.4")
+        "against section 62's own two-sided 1,106 the factor is 121.4")
     # section 32 prices its own arm one-sided, which is the figure its prose uses
     n32 = _load_toy("32_witnessing_past_and_present", "05_record_versus_event.py")
     presence_32 = n32.n_two_arms(0.32, 0.25)
@@ -734,22 +737,22 @@ def test_the_ordering_is_frame_safe_only_inside_c_times_the_lead():
     of frame, which is why the pre-formation claim has a range inside which its own
     description makes sense. Added 22 December 2026.
     """
-    m = _load_toy("22_instant_telepathy_physics", "04_loop_consistency.py")
+    m = _load_toy("62_testing_instant_telepathy", "02_how_early_and_how_far.py")
     c = 299792458.0
     for _, lead in m.LEADS:
         assert abs(m.frame_safe_radius(lead) - c * lead) < 1e-6
         assert abs(m.frame_safe_radius(lead) / m.closing_radius(lead) - 2.0) < 1e-12, (
             "closing the loop needs the return leg, so it asks for half the radius")
     assert abs(m.frame_safe_radius(0.550) / 1e3 - 1.6489e5) < 10.0, (
-        "section 22 states 1.649e5 km at the canonical 550 ms")
+        "section 62 states 1.649e5 km at the canonical 550 ms")
     # the Earth is inside every lead in the record, the Moon inside only one of them
     assert m.frame_safe_radius(0.200) > m.EARTH_D
     reach_moon = [lead for _, lead in m.LEADS if m.frame_safe_radius(lead) > m.MOON]
     assert reach_moon == [7.0], "only the imaging lead reaches the Moon"
     assert not [lead for _, lead in m.LEADS if m.frame_safe_radius(lead) > m.MARS_CLOSEST]
-    assert abs(m.MOON / c - 1.2822) < 1e-3, "section 22 states 1.282 s of light time to the Moon"
+    assert abs(m.MOON / c - 1.2822) < 1e-3, "section 62 states 1.282 s of light time to the Moon"
     assert abs(m.MARS_CLOSEST / c / 7.0 - 26.0) < 0.5, (
-        "section 22 states a factor of 26 between Mars and the longest lead"
+        "section 62 states a factor of 26 between Mars and the longest lead"
     )
 
 
@@ -760,23 +763,23 @@ def test_no_arm_of_the_two_site_design_is_clock_limited():
     comes anywhere near what a clock finds hard, which is why the timing arm's cost
     is the person and not the apparatus. Added 22 December 2026.
     """
-    m = _load_toy("22_instant_telepathy_physics", "05_discriminating_test.py")
+    m = _load_toy("62_testing_instant_telepathy", "04_what_each_signature_costs.py")
     reqs = dict((name, req) for name, req, _ in m.clock_requirements())
     assert len(reqs) == 4
     for name, req in reqs.items():
         assert req > m.GPS_SPS_STANDARD, (name, "a GPS-held clock clears every arm")
     timing = reqs["B, the sidereal swing"]
-    assert abs(timing / m.GPS_SPS_STANDARD - 131.0) < 1.0, "section 22 states 131 times over"
+    assert abs(timing / m.GPS_SPS_STANDARD - 131.0) < 1.0, "section 62 states 131 times over"
     assert abs(m.NTP_FAST_LAN / timing - 57.2) < 0.5, "a fast LAN falls 57 times short"
     for name, req in reqs.items():
         if name != "B, the sidereal swing":
             assert req > m.NTP_FAST_LAN, (name, "only the timing arm outruns a fast LAN")
     # the requirement itself is ten samples across the swing, which is the 191 kHz in the prose
-    assert abs(1.0 / timing / 1e3 - 190.8) < 1.0, "section 22 states about 191 kHz"
+    assert abs(1.0 / timing / 1e3 - 190.8) < 1.0, "section 62 states about 191 kHz"
     # and the published clock figures are the ones the sources state
     assert m.GPS_SPS_STANDARD == 40.0e-9 and m.GPS_MEASURED_2019 == 2.198e-9
     prose = open(os.path.join(os.path.dirname(TOYS), "docs", "source", "sections",
-                              "22_instant_telepathy_physics.md")).read()
+                              "62_testing_instant_telepathy.md")).read()
     assert "131 times over" in prose
     assert "no accuracy at all for the public Internet" in prose, (
         "RFC 5905 quotes no public-Internet figure, and the section has to say so")
@@ -1095,18 +1098,18 @@ def test_most_asserted_relationships_rest_on_no_shared_measurement():
     both = related & set(shared)
     unmarked = set(shared) - related
 
-    assert len(related) == 307, len(related)
-    assert len(shared) == 64, len(shared)
-    assert len(both) == 64, len(both)
-    assert len(related) - len(both) == 243
+    assert len(related) == 762, len(related)
+    assert len(shared) == 155, len(shared)
+    assert len(both) == 155, len(both)
+    assert len(related) - len(both) == 607
     # the seven that were unmarked when this was first written were judged and marked
     assert not unmarked, sorted(unmarked)
 
     prose = open(os.path.join(ROOT, "docs", "source", "90_synthesis.md")).read()
-    for s in ("| marked as related in the matrix | 307 |",
-              "| sharing at least one citation | 64 |",
-              "| doing both | 64 |",
-              "243 of 307"):
+    for s in ("| marked as related in the matrix | 762 |",
+              "| sharing at least one citation | 155 |",
+              "| doing both | 155 |",
+              "607 of 762"):
         assert s in prose, s
 
 
@@ -1136,7 +1139,7 @@ BLOCK_RETURNS = [
      "mediumship_null_block"),
     ("34_older_ideas_refined", "05_hebb_rule_to_stdp.py", "no_fixed_point"),
     ("05_global_workspace", "05_cogitate_predictions.py", "null_prices_block"),
-    ("22_instant_telepathy_physics", "03_carrier_candidates.py", "other_carriers_block"),
+    ("22_instant_telepathy_physics", "04_other_carriers.py", "other_carriers_block"),
     ("35_where_consciousness_came_from", "05_independent_origins.py", "parsimony_block"),
     ("32_witnessing_past_and_present", "04_what_knowing_would_cost.py", "pool_block"),
     ("34_older_ideas_refined", "05_hebb_rule_to_stdp.py", "reach_block"),
@@ -1301,6 +1304,7 @@ def test_the_blocks_whose_figures_the_prose_states_agree_with_their_helpers():
     slowest, rise = m.falloff_block()
     assert abs(slowest - m.R_NEAR / m.R_FAR) < 1e-15
     assert abs(rise - (m.R_FAR / m.R_NEAR) ** 2) < 1.0
+    m = _load_toy("22_instant_telepathy_physics", "04_other_carriers.py")
     assert abs(m.other_carriers_block() - m.quadrupole_power()) < 1e-50
 
     m = _load_toy("32_witnessing_past_and_present", "05_record_versus_event.py")
@@ -1496,7 +1500,7 @@ def test_the_thirteen_figures_round_52_registered_are_held():
         "universe_age": ("13.8", {"19", "32"}),
         "electrocerebral_silence_temp": ("17.8 \u00b0C", {"08", "31"}),
         "torsion_balance_length": ("38.6 \u00b5m", {"22", "23"}),
-        "screened_room_attenuation": ("65.7 dB", {"13", "22"}),
+        "screened_room_attenuation": ("65.7 dB", {"13", "62"}),
         "magnetophosphene_threshold": ("8.14 mT", {"12", "31"}),
         "pool_supplied_bits": ("355", {"32", "33"}),
     }
@@ -1549,11 +1553,11 @@ def test_the_two_sections_price_the_same_experiment_consistently():
     up = round((1106 / 966 - 1) * 100, 1)
     down = round((1 - 966 / 1106) * 100, 1)
     assert up == 14.5 and down == 12.7, (up, down)
-    assert "14.5 % larger" in notes["22/05"], notes["22/05"][-160:]
+    assert "14.5 % larger" in notes["62/05"], notes["62/05"][-160:]
     assert "12.7 % smaller" in notes["32/05"], notes["32/05"][-160:]
     assert "14.5 % smaller" not in notes["32/05"]
 
-    for section, figure in (("22_instant_telepathy_physics", "1,106"),
+    for section, figure in (("62_testing_instant_telepathy", "1,106"),
                             ("32_witnessing_past_and_present", "966")):
         path = os.path.join(ROOT, "docs", "source", "sections", section + ".md")
         with open(path, encoding="utf-8") as handle:
@@ -1567,7 +1571,7 @@ def test_the_related_pair_count_reads_the_same_on_every_page_that_states_it():
     only: a figure stated on the map, the synthesis or any other top-level page has no
     gate. This holds the three places that state it, and names the gap."""
     source = os.path.join(ROOT, "docs", "source")
-    live, retired = "307", "297"
+    live, retired = "762", "307"
 
     with open(os.path.join(source, "02_find_your_idea.md"), encoding="utf-8") as handle:
         row = [ln for ln in handle if "related pairs share no measurement" in ln]
@@ -1578,7 +1582,7 @@ def test_the_related_pair_count_reads_the_same_on_every_page_that_states_it():
     with open(os.path.join(source, "90_synthesis.md"), encoding="utf-8") as handle:
         synthesis = handle.read()
     assert f"({live} pairs:" in synthesis
-    assert "243 of 307" in synthesis
+    assert "607 of 762" in synthesis
 
     # the records of the change may name the old figure, and only those. The figure is
     # matched on word boundaries, because round 57 found "7,253 times the present age of
@@ -1728,13 +1732,15 @@ def test_section_20s_four_falsifiers_are_sized():
     assert n_for(per_event) == 110
     assert n_equiv(per_event / 2) == 557
 
-    # 4. QQ equality: the difference of four proportions, SE near 1/sqrt(n) an order.
-    for n, deviation in ((1000, 0.108), (5000, 0.048)):
-        se = math.sqrt(4 * 0.25 / n)
+    # 4. QQ equality: one share (yes-yes plus no-no) compared between two orders, so the
+    # standard error is at most sqrt(2 * 0.25 / n). Until v1.10.1 it was taken as four
+    # independent proportions, which doubled the sample.
+    for n, deviation in ((1000, 0.076), (5000, 0.034)):
+        se = math.sqrt(2 * 0.25 / n)
         assert abs((za + zb) * se - deviation) < 0.001
-    assert math.ceil(((za + zb) / 0.05) ** 2 * 4 * 0.25) == 4672   # catching it
-    assert math.ceil(((za + zb2) / 0.05) ** 2 * 4 * 0.25) == 5952  # showing it holds
-    assert abs((za + zb2) * math.sqrt(4 * 0.25 / 1000) - 0.122) < 0.001
+    assert math.ceil(((za + zb) / 0.05) ** 2 * 2 * 0.25) == 2336   # catching it
+    assert math.ceil(((za + zb2) / 0.05) ** 2 * 2 * 0.25) == 2976  # showing it holds
+    assert abs((za + zb2) * math.sqrt(2 * 0.25 / 1000) - 0.086) < 0.001
 
     section = os.path.join(ROOT, "docs", "source", "sections",
                            "20_psychology_anomalies.md")
@@ -1744,7 +1750,7 @@ def test_section_20s_four_falsifiers_are_sized():
                    "1,350 sessions an arm",
                    "$2.9\\times10^{8}$ bits",
                    "needs 110 events to",
-                   "4,672 an order"):
+                   "2,336 an order"):
         assert phrase in text, phrase
 
 
@@ -1876,10 +1882,10 @@ def test_the_one_shot_falsifiers_are_recorded_with_reasons():
     gate = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gate)
 
-    assert len(gate.ONE_SHOT) == 8
+    assert len(gate.ONE_SHOT) == 18
     sized, none, one_shot, bare = gate.sort_them()
-    assert len(one_shot) == 8
-    assert len(sized) + len(none) + len(one_shot) + len(bare) == 187, (len(sized), len(none), len(one_shot), len(bare))
+    assert len(one_shot) == 18
+    assert len(sized) + len(none) + len(one_shot) + len(bare) == 401, (len(sized), len(none), len(one_shot), len(bare))
     # Every listed bullet must still exist, and carry a reason.
     for section, line in one_shot:
         assert gate.one_shot_reason(section, line)
@@ -1912,8 +1918,8 @@ def test_sections_5_and_26_cite_their_own_numbers_in_their_falsifiers():
     """Round 63: both had the arithmetic elsewhere in the section and did not cite it."""
     src = os.path.join(ROOT, "docs", "source", "sections")
     for pattern, phrases in (
-        ("05_", ("bound the share showing no offset ignition only at 9.21 %",
-                 "needs 299 with none", "one in 219")),
+        ("05_", ("bound the share only at 9.21 %",
+                 "needs 299 patients with no offset ignition", "one in 219")),
         ("26_", ("200 trials each from 14 participants give 80 % power",
                  "floor of 8 participants")),
     ):
@@ -1938,7 +1944,7 @@ def test_the_study_states_its_own_figures_consistently():
     spec.loader.exec_module(gate)
 
     values = gate.computed()
-    assert values["sections"] == 39
+    assert values["sections"] == 89
     assert values["toys"] == 5 * values["sections"]
     # The graded-line count comes from the gate that owns the definition, not a
     # second pattern: four grades sit inside their bullet rather than opening it.
@@ -2330,7 +2336,7 @@ def test_where_it_goes_figures_are_right():
     # Five answers, each with a label.
     for n in range(1, 6):
         assert f"**{n}. " in section, n
-    for label in ("**[Established]**", "**[Speculative]**", "**[Contested]**"):
+    for label in ("**[E]**", "**[S]**", "**[C]**"):
         assert label in section, label
 
 
@@ -2466,19 +2472,19 @@ def test_the_seven_pairs_are_marked_and_the_grid_has_no_unmarked_shared_evidence
     related = mod.pairs_marked_related()
     shared = set(mod.pairs_sharing_evidence(mod.citations_by_section()))
 
-    assert len(related) == 307, len(related)
-    assert len(shared) == 64, len(shared)
+    assert len(related) == 762, len(related)
+    assert len(shared) == 155, len(shared)
     assert not (shared - related), sorted(shared - related)
-    assert len(related - shared) == 243
+    assert len(related - shared) == 607
 
     for pair in ((9, 11), (9, 16), (14, 16), (17, 29), (24, 34), (29, 31), (29, 32)):
         assert pair in related, pair
 
     prose = open(os.path.join(ROOT, "docs", "source", "90_synthesis.md")).read()
-    assert "| marked as related in the matrix | 307 |" in prose
-    assert "| doing both | 64 |" in prose
-    assert "in 243 of 307 cases" in prose
-    assert "307 pairs: 200 shared, 40 in conflict, 67 both" in prose
+    assert "| marked as related in the matrix | 762 |" in prose
+    assert "| doing both | 155 |" in prose
+    assert "in 607 of 762 cases" in prose
+    assert "762 pairs: 565 shared, 79 in conflict, 118 both" in prose
     # every new mark needs its own entry in the list of what the marks mean
     for entry in ("**9 and 11** +", "**9 and 16** +", "**14 and 16** +", "**17 and 29** +",
                   "**24 and 34** +", "**29 and 31** +", "**29 and 32** +"):
@@ -2650,11 +2656,15 @@ def test_ganzfeld_null_price_recomputes():
     assert sd > up_z
     assert abs((sd - up_z) * 100 - 0.22) < 0.01
     assert mod.trials_for(0.28) == 1321
+    # The count behind the paper tells a slightly different story from its z score.
+    rate, tail, up_n = mod.count_bound()
+    assert abs(rate * 100 - 27.30) < 0.01 and abs(tail - 0.0368) < 0.0005
+    assert abs(up_n * 100 - 29.49) < 0.01 < 32.0 - up_n * 100
 
     tele = open(os.path.join(ROOT, "docs", "source", "sections",
                              "13_telepathy_remote_viewing.md")).read()
     for s in ("1,198 trials", "25.88 %", "27.93 %", "28.15 %", "1,321 trials", "25.56 %",
-              "27.62 %", "99.99 % power"):
+              "27.62 %", "99.99 % power", "29.49 %", "27.30 %"):
         assert s in tele, s
 
 
@@ -2726,9 +2736,10 @@ def test_preferred_frame_bound_condition_and_eeg_limit():
     assert abs(sample / swing - 19.1) < 0.05
     assert abs(1e6 * swing / 10 - 5.24) < 0.01
 
-    path = os.path.join(ROOT, "docs", "source", "sections", "22_instant_telepathy_physics.md")
-    with open(path) as fh:
-        text = fh.read()
+    text = ""
+    for name in ("22_instant_telepathy_physics.md", "62_testing_instant_telepathy.md"):
+        with open(os.path.join(ROOT, "docs", "source", "sections", name)) as fh:
+            text += fh.read()
     for s in ("299.79 km/s", "1.2336", "1.234 times that condition", "1.1342", "1.3330",
               "984 $c$ to 800 $c$", "42.5 $c$", "40.4 $c$", "235 times stronger",
               "19.1 times finer", "5.24", "191 kHz"):
@@ -2738,8 +2749,9 @@ def test_new_blocks_return_what_the_study_prints():
     """The four blocks added for the author's own account and the ground round."""
     m = _load_toy("10_awareness_vs_consciousness", "04_level_vs_content.py")
     # priced per standard deviation, because the published spread was not verified
-    assert m.subjects_for_margin_sd(0.85) == 22
-    assert m.subjects_for_margin_sd(0.43) == 85
+    assert m.subjects_for_margin_sd(0.85) == 24
+    assert m.subjects_for_margin_sd(0.43) == 93
+    assert m.subjects_for_margin_sd(0.28) == 219
     assert m.subjects_for_margin_sd(1.70) == 6
     assert not hasattr(m, "PCI_AWAKE")
     # verified against Casarotto et al. 2016 Table 1 in the issues pass
@@ -2747,7 +2759,7 @@ def test_new_blocks_return_what_the_study_prints():
     assert m.MEASURED["NREM"][0] == 0.25
     assert m.MEASURED["dreaming"][0] == 0.48
     assert m.CUTOFF == 0.31
-    assert m.measured_invariance_block() == 61
+    assert m.measured_invariance_block() == 66
 
     m = _load_toy("13_telepathy_remote_viewing", "05_tuning_and_decisive_test.py")
     assert abs(m.protocol_gaps_block() - 0.0089) < 1e-9
@@ -2765,3 +2777,528 @@ def test_new_blocks_return_what_the_study_prints():
     m = _load_toy("35_where_consciousness_came_from", "05_independent_origins.py")
     assert sum(1 for s in m.GROUNDS.values() if s["predicts_something"]) == 1
     assert len(m.GROUNDS) == 3
+
+
+def test_field_to_membrane_conversion_uses_the_measured_coupling():
+    """Until 1.8.5 the conversion took the drop across a 10 um soma, twelve times too small."""
+    m = _load_toy("04_cemi_field", "03_ephaptic_pair.py")
+    assert m.COUPLING == 0.12                                   # mV per mV/mm, Bikson 2004
+    assert abs(m.volts_to_field(0.12e-3) - 1.0) < 1e-12         # 0.12 mV is 1 mV/mm by definition
+    assert abs(m.volts_to_field(m.johnson_volts()) - 0.109) < 1e-3
+    # three orders above thermal, as variances, against what was measured
+    channel = m.johnson_volts() * m.CHANNEL_OVER_JOHNSON ** 0.5
+    assert m.MEMBRANE_NOISE[0] < channel < m.MEMBRANE_NOISE[1]
+    assert abs(m.volts_to_field(channel) - 3.45) < 0.01
+    assert m.johnson_volts() * m.CHANNEL_OVER_JOHNSON > 20 * m.MEMBRANE_NOISE[1]
+
+
+def test_half_radius_split_needs_the_starting_size():
+    """Same starting size: about 15 points apart. Different ones: no separation at all."""
+    m = _load_toy("14_nde_tunnel", "02_moving_wave_looming.py")
+    rows = m.starting_size_block()
+    for front, throat in rows.values():
+        assert 0.14 < throat - front < 0.17
+    assert abs(rows[0.5][0] - 0.840) < 1e-3 and abs(rows[0.5][1] - 0.991) < 1e-3
+    assert abs(rows[9.5][1] - rows[0.5][0]) < 0.01              # the overlap
+
+
+def test_dilution_uses_the_reduced_planck_mass():
+    """The unreduced and reduced masses differ by sqrt(8 pi), so the radii must too."""
+    m = _load_toy("36_subtle_or_sampled", "01_dilution.py")
+    assert abs(m.radius(1.0e12, 2) * 1e3 - 0.480) < 1e-3        # mm
+    assert abs(1.2209e28 / m.M_PL - math.sqrt(8 * math.pi)) < 2e-3
+
+
+# ---- sections 40 to 52, added in version 1.9.0 -------------------------------------------
+# One check a section, each against something worked out by another route than the toy's.
+
+def test_section_40_a_logarithmic_review_dwells_on_the_last_year():
+    m = _load_toy("40_new_tunnel_models", "03_one_front_many_maps.py")
+    life, day = m.LIFE_YEARS, 1 / 365.25
+    last_year = math.log(1 / day) / math.log(life / day)      # the review counts back from one day ago
+    assert abs(m.review_share(0, 1) - last_year) < 0.01
+    assert abs(last_year - 0.60) < 0.01
+    assert abs(m.review_share(life - 20, life) - 0.052) < 0.001
+
+
+def test_section_41_game_bounds_and_sample_size():
+    m = _load_toy("41_more_telepathy", "05_what_the_hit_rate_hides.py")
+    from scipy.stats import binom
+
+    n = m.trials_needed(0.25, 0.32)
+    assert n == 482
+    c = next(k for k in range(n) if binom.sf(k - 1, n, 0.25) <= 0.005)
+    assert binom.sf(c - 1, n, 0.32) >= 0.80
+
+
+def test_section_42_silence_of_the_train_counts():
+    m = _load_toy("42_flips_of_awareness", "03_how_many_by_chance.py")
+    lo, hi = 2.0, 8.0
+    draws = m.loguniform(np.random.default_rng(1), lo, hi, 20000)
+    assert draws.min() >= lo and draws.max() <= hi
+    assert abs(np.median(draws) - math.sqrt(lo * hi)) < 0.1
+
+
+def test_section_43_no_answer_in_n_probes_bounds_the_rate():
+    m = _load_toy("43_what_meditators_perceive", "02_gap_or_lost_memory.py")
+    for n in (10, 65, 253):
+        assert abs((1 - m.upper_bound_zero(n)) ** n - 0.05) < 1e-9
+
+
+def test_section_44_the_joined_share_solves_its_own_equation():
+    m = _load_toy("44_entry_point", "02_four_ways_in.py")
+    for c in (1.5, 2.0, 3.0):
+        s = m.share(c)
+        assert s > 0 and abs(s - (1 - math.exp(-c * s))) < 1e-6
+    assert m.share(0.8) < 1e-3
+
+
+def test_section_45_scores_use_only_the_three_allowed_marks():
+    path = os.path.join(ROOT, "data", "section45_trait_scores.tsv")
+    with open(path, encoding="utf-8") as handle:
+        rows = [ln.rstrip("\n").split("\t") for ln in handle if ln.strip() and not ln.startswith("#")]
+    marks = {c for r in rows[1:] for c in r if c.replace(".", "", 1).isdigit()}
+    assert marks <= {"0", ".5", "1"}, marks
+
+
+def test_section_46_a_person_and_the_sun_are_the_same_kinds_of_particle():
+    m = _load_toy("46_ingredient_or_arrangement", "01_shared_matter.py")
+    a = {"x": 0.75, "y": 0.25}
+    assert abs(m.overlap(a, a) - 1) < 1e-12
+    assert abs(m.overlap(a, {"x": 0.25, "y": 0.75}) - 0.5) < 1e-12
+
+
+def test_section_47_a_slow_faculty_has_to_start_earlier():
+    m = _load_toy("47_black_hole_further_in", "02_order_of_loss.py")
+    assert abs(m.last_start(0.300) - (0.300 + m.TAU_FAIL)) < 1e-12
+    assert 0.286 - m.TAU_FAIL < 0.270
+
+
+def test_section_48_a_hole_twice_as_heavy_lasts_eight_times_longer():
+    m = _load_toy("48_black_hole_disputed", "04_what_comes_back.py")
+    assert abs(m.t_evap(2e30) / m.t_evap(1e30) - 8) < 1e-9
+    assert abs(m.entropy(2e30) / m.entropy(1e30) - 4) < 1e-9
+
+
+def test_section_49_an_even_ring_keeps_its_symmetries_private():
+    assert abs(math.log2(24) - 4.585) < 0.001
+    with open(os.path.join(ROOT, "docs", "source", "sections", "49_shared_system.md"), encoding="utf-8") as h:
+        assert "12 hues keeps 4.6 bits private" in h.read()
+
+
+def test_section_50_two_equal_holes_leave_the_published_spin():
+    m = _load_toy("50_backwards_trace", "03_what_a_hole_still_says.py")
+    out = m.remnant(0.5, 0.5, 0.0, 0.0, 1.0, 1.0, 1.0)
+    assert min(abs(float(np.ravel(v)[0]) - 0.6864) for v in out) < 0.002, out
+
+
+def test_section_51_the_room_is_the_square_root_of_two_shares():
+    assert abs(math.sqrt(0.69 / 0.000987) - 26.4) < 0.1
+    m = _load_toy("51_how_subtle", "01_room.py")
+    assert abs(m.share_for(0.51) - 0.000987) < 2e-6
+    assert abs(m.follow(m.share_for(0.7)) - 0.7) < 1e-6
+
+
+def test_section_52_the_two_brain_tests_missed_their_bar():
+    from scipy.stats import wilcoxon
+
+    m = _load_toy("52_neither_matter_nor_energy", "02_what_going_round_leaves.py")
+    joined, twice = m.one_viewpoint_share(1.5)
+    assert abs(joined - (1 - math.exp(-1.5 * joined))) < 1e-9
+    assert abs(joined - 0.58) < 0.01 and abs(twice - 0.22) < 0.01
+    import csv
+
+    def p_of(name, band):
+        with open(os.path.join(ROOT, "data", name), encoding="utf-8") as h:
+            rows = list(csv.DictReader(h, delimiter="\t"))
+        d = [float(r[f"R_{band}_awake"]) - float(r[f"R_{band}_sed"]) for r in rows]
+        d = [v for v in d if not math.isnan(v)]      # one person had no clean windows
+        return wilcoxon(d, alternative="greater").pvalue
+
+    assert 0.05 < p_of("section52_round_trip_first.tsv", "all") < 0.08
+    assert 0.10 < p_of("section52_round_trip_second.tsv", "alpha") < 0.20
+
+
+# ---- sections 53 to 61, added in version 1.10.0 ------------------------------------------
+# One check a section, each against something worked out by another route than the toy's.
+
+def test_section_53_the_table_of_stars():
+    m = _load_toy("53_every_kind_of_star", "04_twenty_tests.py")
+    lo, hi = m.table()
+    total = dict(zip(m.KINDS, lo.sum(0)))
+    assert len(m.T) == 20
+    stars = {k: v for k, v in total.items() if k in [m.KINDS[i] for i in m.STARS]}
+    living = [total[m.KINDS[i]] for i in m.LIVING]
+    assert max(stars, key=stars.get) == "Old pulsar" and stars["Old pulsar"] == 10
+    assert min(living) == 13.5 and total["Earth without life"] == 11
+    assert lo[:, list(m.STARS)].max(1).sum() == 15.5            # every star's best, pooled
+    names = [n for n, _ in m.T]
+    edge = lo[names.index("Edge set by how far news returns"), list(m.STARS)]
+    assert (edge == 1).sum() == 11
+    three = [names.index(n) for n in ("Gets ready beforehand", "Tells its own doing apart", "Uses a picture of itself")]
+    assert hi[np.ix_(three, list(m.STARS))].max() == 0
+
+
+def test_section_54_the_stored_draws_give_the_quoted_shares():
+    import json
+    with open(os.path.join(ROOT, "data", "section54_draws.json"), encoding="utf-8") as h:
+        rows = json.load(h)
+    assert len(rows) == 100
+    ok = lambda s: s["mine"] >= 0.90 and s["ratio"] >= 1.25 and s["notices"] >= 0.90     # noqa: E731
+    share = {w: sum(ok(r[w]) for r in rows) for w in ("2", "4", "5", "busy", "borrowed", "timer", "habit", "dull")}
+    assert share == {"2": 0, "4": 98, "5": 98, "busy": 0, "borrowed": 41, "timer": 0, "habit": 0, "dull": 0}
+    assert sum(r["4"]["steady_soft"] < 0 for r in rows) == 82 and sum(r["5"]["steady_soft"] < 0 for r in rows) == 43
+
+
+def test_section_55_pairs_needed_for_one_person():
+    from scipy.stats import binom, norm
+    m = _load_toy("55_trance", "02_locked_or_empty.py")
+    draws = np.random.default_rng(5).normal(size=(2, 200000))
+    d = norm.ppf(0.67) - norm.ppf(0.36)
+    assert abs(m.two_choice(0.67, 0.36) - np.mean(draws[0] + d > draws[1])) < 0.005     # by drawing pairs
+    lowest = min(m.two_choice(h, f) for _, _, _, h, f in m.EXPS.values())
+    n, k = m.words_needed(lowest)
+    assert (n, k) == (35, 23)
+    assert binom.sf(k - 1, n, 0.5) <= 0.05 < binom.sf(k - 2, n, 0.5)
+
+
+def test_section_56_a_flash_must_outlast_its_echo():
+    m = _load_toy("56_basic_formulas", "02_late_answers.py")
+    assert abs(m.shortest(0.3, 0.1, 0.6) - 0.224) < 0.005
+    prompt, late = m.shortest(0.3, 0.0, 0.6), m.shortest(0.3, 0.1, 0.6)
+    assert late > 2 * prompt
+
+
+def test_section_57_the_wiring_settles_in_a_third_of_a_second():
+    sys.path.insert(0, os.path.join(ROOT, "toys"))
+    from _cross_tools import wiring
+    w, left = wiring()
+    assert w.shape == (82, 82) and np.allclose(w, w.T)
+    lap = (np.diag(w.sum(1)) - w) / w.sum(1).mean() / 0.025
+    assert np.abs(lap @ np.ones(82)).max() < 1e-9               # the flat pattern does not move
+    eig = np.linalg.eigvalsh(lap)
+    assert abs(1 / eig[1] - 0.295) < 0.002
+    assert abs(np.exp(-eig * 0.3).sum() - 3.08) < 0.02
+    cut = w * (left[:, None] == left[None, :])
+    e2 = np.linalg.eigvalsh((np.diag(cut.sum(1)) - cut) / w.sum(1).mean() / 0.025)
+    assert (e2 < 1e-9).sum() == 2                               # cut in two, two for ever
+    assert abs(2.6 / 0.295 - 8.8) < 0.05
+
+
+def test_section_58_rooms_in_the_sky_by_another_integral():
+    from scipy.integrate import quad
+    m = _load_toy("58_wilder_theories", "04_rooms_in_the_sky.py")
+    speed = lambda a: math.sqrt(m.OR / a ** 4 + m.OM / a ** 3 + m.OL)                   # noqa: E731
+    out = m.GYR * quad(lambda a: 1 / (a * a * speed(a)), 1, np.inf)[0]
+    seen = m.GYR * sum(quad(lambda a: 1 / (a * a * speed(a)), lo, hi)[0] for lo, hi in ((1e-9, 1e-4), (1e-4, 1e-2), (1e-2, 1)))
+    assert abs(out - 16.7) < 0.1 and abs(seen - 46.1) < 0.3
+    assert round((seen / out) ** 3) == 21
+
+
+def test_section_58_a_change_of_colour_comes_home_turned():
+    m = _load_toy("58_wilder_theories", "01_walk_round_colour.py")
+    one, two = m.carry(30.0)[-1], m.carry(30.0, start=120.0)[-1]
+    assert abs(one - two) < 0.2                                 # it cannot matter where the walk starts
+    assert abs(abs(one) - 360) > 70                             # a flat page would give 360 exactly
+
+
+def test_section_59_the_authors_statements_are_word_for_word():
+    """The author approved these sixteen wordings. A changed word needs a new yes."""
+    import hashlib
+    with open(os.path.join(ROOT, "docs", "source", "sections", "59_speculation_from_the_author.md"), encoding="utf-8") as h:
+        said = [ln[2:].strip() for ln in h if ln.startswith("> ")]
+    assert len(said) == 16
+    assert hashlib.sha256("\n".join(said).encode("utf-8")).hexdigest() == "fbe949eac538d600c5af1f9ae60903f65f317ab9d6d7f17296b307c39a6e251d"
+
+
+def test_section_60_the_record_and_its_two_halves():
+    m = _load_toy("60_remote_viewing_record", "05_theories_meet_unseen_data.py")
+    wait, sure, right = m.load()
+    assert len(right) == 5671
+    first, rest = right[:2661], right[2661:]
+    assert abs(first.mean() - 0.5438) < 0.0005 and abs(rest.mean() - 0.5146) < 0.0005
+    assert (right[:2661][sure[:2661] > 2.5].sum(), (sure[:2661] > 2.5).sum()) == (184, 287)
+    assert (right[2661:][sure[2661:] > 2.5].sum(), (sure[2661:] > 2.5).sum()) == (32, 58)
+    clues = _load_toy("60_remote_viewing_record", "03_clues_in_the_notes.py")
+    # with six given away, seven or more right means at least one of three shuffled cards at home: 4 in 6
+    assert abs((clues.hits(6, 100000, np.random.default_rng(1)) >= 7).mean() - 4 / 6) < 0.01
+
+
+def test_section_61_the_pass_mark_and_the_even_cards():
+    from scipy.stats import binom
+    m = _load_toy("61_sealed_viewing", "04_how_often_the_test_passes.py")
+    assert m.bar(1000) == 538
+    assert binom.sf(537, 1000, 0.5) <= 0.01 < binom.sf(536, 1000, 0.5)
+    assert abs(binom.sf(537, 1000, 0.55) - 0.79) < 0.01
+    c = _load_toy("61_sealed_viewing", "03_sixteen_fair_targets.py")
+    for habit in c.CARDS:                                       # any fixed way of answering scores one half
+        assert sum(a == b for card in c.CARDS for a, b in zip(card, habit)) == 32
+    assert 10000 % 16 == 0
+
+
+# ---- section 62, split out of section 22 in version 1.11.0 -------------------------------
+
+def test_the_two_halves_of_instant_telepathy_agree():
+    """Section 62 was cut out of section 22, so what both use has to be one figure."""
+    costs = _load_toy("62_testing_instant_telepathy", "04_what_each_signature_costs.py")
+    frame = _load_toy("22_instant_telepathy_physics", "02_preferred_frame.py")
+    assert costs.U_CMB == frame.U_CMB and costs.EARTH_DIAMETER == frame.EARTH_DIAMETER
+    early = _load_toy("62_testing_instant_telepathy", "02_how_early_and_how_far.py")
+    assert early.EARTH_D == costs.EARTH_DIAMETER
+    # the return trip across the Earth, which one line gave as the one-way figure
+    assert abs(2e3 * early.EARTH_D / early.C - 85.0) < 0.05
+    shield = _load_toy("62_testing_instant_telepathy", "03_what_a_shield_removes.py")
+    assert abs(shield.shield_block() - 2960) < 1.0
+    loop = _load_toy("62_testing_instant_telepathy", "01_loop_consistency.py")
+    assert max(loop.trials_to_separate_rules(0.5)) == 20
+    src = os.path.join(ROOT, "docs", "source", "sections")
+    halves = []
+    for name in ("22_instant_telepathy_physics.md", "62_testing_instant_telepathy.md"):
+        with open(os.path.join(src, name), encoding="utf-8") as handle:
+            halves.append(handle.read())
+    for text in halves:
+        for heading in ("### Plain summary", "### Predictions and falsifiers", "### Criticism",
+                        "### Constraint ledger", "### In light of the others"):
+            assert heading in text, heading
+    assert "#62-testing-instant-telepathy" in halves[0]
+    assert "#22-if-telepathy-worked-instantly" in halves[1]
+
+
+def _data(*parts):
+    return os.path.join(ROOT, "data", *parts)
+
+
+def test_section_63_firsts_grow_with_the_span():
+    """Count the firsts one by one instead of using the logarithm."""
+    def firsts(age, span, steps=200000):
+        t = np.linspace(age - span, age, steps + 1)
+        mid = (t[1:] + t[:-1]) / 2
+        return float((span / steps / mid).sum())
+    assert abs(firsts(50, 10) - math.log(50 / 40)) < 1e-6
+    young, old = 40, 70
+    five = firsts(young, 5) - firsts(old, 5)
+    ten = firsts(young, 10) - firsts(old, 10)
+    assert 0.40 < five / ten < 0.55                             # half the span, about half the effect
+
+
+def test_section_66_the_hidden_picture_numbers():
+    from scipy.stats import binom
+    assert binom.sf(212, 703, 0.25) < 0.005
+    lucky = 703 / 4
+    seen = 703 * (0.1 + 0.9 / 4)                                # one in ten truly perceives it
+    assert round(lucky) == 176 and binom.sf(212, 703, seen / 703) > 0.8
+
+
+def test_section_67_the_plan_is_the_locked_one():
+    """The plan and the scripts must match the fingerprints taken before the data were opened."""
+    import hashlib
+    import re
+    base = _data("section67_test")
+    lock = open(os.path.join(base, "plan", "LOCK.txt"), encoding="utf-8").read()
+    pairs = re.findall(r"([0-9a-f]{64})\s+(\S+)", lock)
+    assert len(pairs) >= 3
+    held = {}
+    for folder, _, names in os.walk(base):
+        for name in names:
+            with open(os.path.join(folder, name), "rb") as handle:
+                held[name] = hashlib.sha256(handle.read()).hexdigest()
+    for digest, name in pairs:
+        assert held.get(os.path.basename(name)) == digest, name
+
+
+def test_section_68_counts_straight_from_the_table():
+    import csv
+    with open(_data("section68_accounts", "accounts.csv"), encoding="utf-8") as h:
+        rows = list(csv.DictReader(h))
+    silent = [r for r in rows if r["tunnel_T"] != "y" and r["tunnel_A"] in ("y", "n") and r["kind"] in ("NDE", "STE")]
+    yes = sum(r["tunnel_A"] == "y" for r in silent)
+    assert 0.10 < yes / len(silent) < 0.25, (yes, len(silent))
+
+
+def test_section_70_no_list_holds_itself():
+    """Cantor's step, by hand: whatever list of subsets is given, one subset is missing."""
+    gen = np.random.default_rng(3)
+    for n in (3, 5, 8):
+        table = gen.random((n, n)) < 0.5                        # row i says which things its picture i shows
+        missing = ~np.diag(table)
+        assert all((table[i] != missing).any() for i in range(n))
+
+
+def test_section_71_a_random_sliver_runs_evenly_through_everything():
+    gen = np.random.default_rng(5)
+    n, k, m = 400, 40, 25
+    basis = np.linalg.qr(gen.normal(size=(n, k)))[0]
+    shares = []
+    for _ in range(300):
+        pieces = gen.normal(size=(n, m))
+        pieces /= np.linalg.norm(pieces, axis=0)
+        shares.append(((basis.T @ pieces) ** 2).sum(0).mean())
+    assert abs(np.mean(shares) - k / n) < 0.002
+    assert abs(np.std(shares) / np.mean(shares) - math.sqrt(2 / (k * m))) < 0.01
+
+
+def test_section_76_the_window_is_textbook():
+    assert abs(2 * math.degrees(math.asin(1 / 1.333)) - 97.2) < 0.1
+
+
+def test_section_77_the_coin_by_counting_frames():
+    """Follow the coin in small steps and count the turns, instead of using the time of flight."""
+    m = _load_toy("77_a_coin_and_its_watcher", "01_from_thumb_to_table.py")
+    v, dt, h, t = m.SPEED, 1e-5, 0.0, 0.0
+    while h >= 0:
+        v -= m.GRAVITY * dt
+        h += v * dt
+        t += dt
+    assert abs(m.half_turns(m.SPEED, m.SPIN) - 2 * m.SPIN * t) < 0.02
+
+
+def test_section_79_a_fortune_exists_as_often_as_the_theorem_says():
+    gen = np.random.default_rng(11)
+    size, people = 1024, 4000
+    lucky = sum((gen.integers(0, size, size) == np.arange(size)).any() for _ in range(people))
+    assert abs(lucky / people - (1 - math.exp(-1))) < 0.025
+
+
+def test_section_80_the_cord_holds_at_one_half_and_not_below():
+    """In a tree with many ways out, a walker with a pull home p comes back for sure from p = 1/2."""
+    def back(p, depth=3):
+        return 1.0 if p >= 0.5 else (p / (1 - p)) ** depth      # the gambler's ruin, solved by hand
+    gen = np.random.default_rng(2)
+    for p in (0.35, 0.45):
+        home = 0
+        for _ in range(3000):
+            r = 3
+            while 0 < r < 40:
+                r += -1 if gen.random() < p else 1
+            home += r == 0
+        assert abs(home / 3000 - back(p)) < 0.03
+
+
+def test_section_81_a_hundred_people_by_their_loops():
+    gen = np.random.default_rng(9)
+    won = 0
+    for _ in range(4000):
+        boxes, seen, longest = gen.permutation(100), np.zeros(100, bool), 0
+        for start in range(100):
+            length, at = 0, start
+            while not seen[at]:
+                seen[at] = True
+                at = boxes[at]
+                length += 1
+            longest = max(longest, length)
+        won += longest <= 50
+    exact = 1 - sum(1 / k for k in range(51, 101))
+    assert abs(exact - 0.312) < 0.0005 and abs(won / 4000 - exact) < 0.025
+
+
+def test_section_82_an_ant_can_be_run_backwards():
+    turn = {0: -1, 1: 1}
+    ground, x, y, d = np.zeros((64, 64), int), 32, 32, 0
+    step = [(0, 1), (1, 0), (0, -1), (-1, 0)]
+    first = ground.copy()
+    for _ in range(900):
+        d = (d + turn[ground[x, y]]) % 4
+        ground[x, y] ^= 1
+        x, y = x + step[d][0], y + step[d][1]
+    assert ground.sum() > 0
+    for _ in range(900):
+        x, y = x - step[d][0], y - step[d][1]
+        ground[x, y] ^= 1
+        d = (d - turn[ground[x, y]]) % 4
+    assert (ground == first).all() and (x, y, d) == (32, 32, 0)
+
+
+def test_section_84_the_three_state_example():
+    """The part beats the whole in news a step, and share times news keeps the books. Done by hand."""
+    share = {1: 0.25, 2: 0.25, 3: 0.5}                          # 3 comes every second step
+    whole = share[3] * 1.0                                      # only 3 tosses a coin
+    part, time_there = 1.0, share[1] + share[2]                 # seen alone, 1 and 2 follow each other by a fresh toss
+    assert part > whole and time_there * part <= whole
+    m = _load_toy("84_what_consciousness_is", "05_the_sliver_and_the_whole.py")
+    p = np.array([[0, 0, 1.0], [0, 0, 1.0], [0.5, 0.5, 0]])
+    assert abs(m.news(p) - whole) < 1e-9
+    assert abs(m.news(m.part(p, [0, 1])) - part) < 1e-9
+
+
+def test_section_85_the_ratings_are_the_ones_fixed_first():
+    import hashlib
+    for line in open(_data("section85_ratings", "sha256_before.txt"), encoding="utf-8"):
+        digest, name = line.split()
+        with open(_data("section85_ratings", name), "rb") as handle:
+            assert hashlib.sha256(handle.read()).hexdigest() == digest, name
+
+
+def test_the_studys_own_test_score_reads_the_same_wherever_it_is_quoted():
+    """The author's view: 0 wins, 3 losses, 1 tie. Every section that quotes it must agree."""
+    folder = os.path.join(ROOT, "docs", "source", "sections")
+    quoting = 0
+    for name in sorted(os.listdir(folder)):
+        text = open(os.path.join(folder, name), encoding="utf-8").read()
+        for phrase in ("0 wins, 3 losses", "no wins, 3 losses"):
+            quoting += text.count(phrase)
+        assert "1 win" not in text or name[:2] not in ("59", "67", "70", "74")
+    assert quoting >= 4
+
+
+def test_section_86_the_144_ways_and_the_hinge():
+    """Counted again from the toy's own rules: every testable way has something coming back up."""
+    import itertools
+    m = _load_toy("86_where_the_theory_must_choose", "01_the_crossroads.py")
+    ways = list(itertools.product(*m.FORKS.values()))
+    assert len(ways) == 144
+    names = list(m.FORKS)
+    kinds = {}
+    for w in ways:
+        d = dict(zip(names, w))
+        verdict = m.verdict(d["where"], d["back"], *[d[k] for k in names if k not in ("felt", "where", "back")])
+        kinds.setdefault(str(verdict), []).append(d["back"])
+    assert sorted(len(v) for v in kinds.values()) == [12, 18, 22, 44, 48]
+    assert "nothing" not in next(v for v in kinds.values() if len(v) == 44)
+
+
+def test_sections_86_and_89_the_plans_are_the_ones_fixed_first():
+    import hashlib
+    import re
+    for folder in ("section86_versions", "section89_birthmarks"):
+        seen = 0
+        for digest, name in re.findall(r"([0-9a-f]{64})\s+\*?(\S+)", open(_data(folder, "LOCK.txt"), encoding="utf-8").read()):
+            path = _data(folder, os.path.basename(name))
+            if os.path.exists(path):
+                with open(path, "rb") as handle:
+                    seen += hashlib.sha256(handle.read()).hexdigest() == digest
+        assert seen >= 1, folder
+
+
+def test_section_87_the_worked_examples():
+    assert abs(0.03 * math.log(1 + 1e6) - 0.41) < 0.005                                # a mark left by a million
+    assert abs(-math.log(0.2) - 1.6) < 0.01                                            # how long a door stays wide enough
+    for t, want in enumerate((5, 11, 24, 40, 56)):                                     # the window's light at equal steps
+        assert abs(math.degrees(math.asin(1 / (1 + 11 * math.exp(-t)))) - want) < 0.6
+    few = 0.75 ** 31 + 31 * 0.25 * 0.75 ** 30                                          # 1 or none of 31, if 1 in 4 told it twice
+    assert abs(few - 0.0015) < 0.0002
+
+
+def test_section_88_nodding_and_numbers():
+    assert abs((0.42 - 0.17) / (1 - 0.17) - 0.30) < 0.002
+    m = _load_toy("88_question_sheet", "02_how_many_people.py")
+    assert 42 in np.atleast_1d(np.array(m.needed(0.7), dtype=float)).ravel().tolist()
+    tail = lambda n, k, p: sum(math.comb(n, j) * p ** j * (1 - p) ** (n - j) for j in range(k, n + 1))
+    assert tail(42, 27, 0.5) < 0.05 < tail(42, 26, 0.5) and tail(42, 27, 0.7) > 0.80
+    assert abs(math.sqrt(2 * 0.80 - 1) * 20 - 15.5) < 0.05
+
+
+def test_section_89_a_sign_both_routes_give_carries_no_news():
+    m = _load_toy("89_birthmarks", "02_a_crowd_of_witnesses.py")
+    assert m.weight(0.4, 0.4) == 0
+    assert math.ceil(math.log(100) / m.weight(0.4, 0.3)) == 204
+    assert math.ceil(math.log(100) / m.weight(0.4, 0.38)) == 5461
+    with open(_data("section89_birthmarks", "sorting.tsv"), encoding="utf-8") as handle:
+        rows = [ln for ln in handle if ln.strip() and not ln.startswith("#")][1:]
+    assert len(rows) == 23
+
+
+def test_the_question_sheet_says_it_has_been_used_with_nobody():
+    sheet = open(os.path.join(ROOT, "docs", "question-sheet.md"), encoding="utf-8").read()
+    section = open(os.path.join(ROOT, "docs", "source", "sections", "88_question_sheet.md"), encoding="utf-8").read()
+    for text in (sheet, section):
+        assert "hasn't been used with anyone" in text and "ethics board" in text

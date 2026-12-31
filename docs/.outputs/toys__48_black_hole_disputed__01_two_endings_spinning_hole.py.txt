@@ -1,0 +1,23 @@
+spin a = 0.9: inner horizon at 0.564 GM/c^2; falls captured for L from -4.76 to 2.63; the future-seeing branch needs L above 1.254
+  share of equatorial aims that reach it: 18.7%
+  spin 0.30:  42.3%
+  spin 0.50:  36.6%
+  spin 0.70:  29.6%
+  spin 0.90:  18.7%
+  spin 0.99:   6.6%
+  inner-horizon rate k = 0.3864 c^3/GM; 1/k = 23.0 hours at the mass of M87*
+
+  straight in, L = 0: 4.01 hours between the horizons (M87* mass, illustrative spin)
+    outside news received by one conscious moment before the inner horizon:     0.08 days
+    outside news received by one synapse          before the inner horizon:     0.08 days
+    outside news received by one Planck time      before the inner horizon:     0.08 days
+
+  swept along with the spin, L = 2: 10.88 hours between the horizons (M87* mass, illustrative spin)
+    outside news received by one conscious moment before the inner horizon:    11.76 days
+    outside news received by one synapse          before the inner horizon:    17.23 days
+    outside news received by one Planck time      before the inner horizon:   106.16 days
+
+  the microwave background reaches body heat, 114 times faster news, 737 s before the inner horizon,
+  after 4.3 days of outside news; at one conscious moment left the factor is 2.8e+05
+  So the light that carries the future arrives as heat before it arrives as a view, and
+  'the whole future of the universe' is days to months of it, even at a Planck time from the end.

@@ -67,7 +67,7 @@ where $\Delta t$ is the postsynaptic spike time minus the presynaptic one and $\
 - **Derived here.** **[P]** **The failure is bandwidth, not mechanism.** Leibniz's conclusion is right about what a visitor sees and wrong about why. Nothing in the argument turns on the parts being mechanical: any object whose state changes faster than an observer can read it is opaque in the same way, and the gap is thirteen orders. His own answer, that no amount of looking would help, is what makes the argument unfalsifiable rather than false, because it declines to name a bandwidth at which the mill would become legible.
 - **Derived here.** **[P]** **The 1951 gold foil shorted 7 per cent of the cortical sheet.** Toy 2 computes the image-method field. The tangential component, the one a conductor removes and the one a figure's pattern would run in, is down to 7.9 per cent at 20 µm below the foil and back to half at 167 µm, which is 6.7 per cent of a 2.5 mm cortical thickness. At 1.00 mm, the depth of layer 5 somata, it is at 99 per cent of its no-foil value.
 - **Derived here.** **[P]** **The foil strengthened the component that matters most.** The normal component, aligned with pyramidal apical dendrites, is not removed at all. It is at 195 per cent of its no-foil value at 20 µm and 113 per cent at 1.00 mm, because field lines have to meet a conductor at a right angle. The gold-to-grey-matter conductivity ratio is $1.5\times10^{8}$ to $4.5\times10^{8}$, so the foil was a fine conductor; being a fine conductor is not the same as being a cage.
-- **Proposed here.** **[P]** **So the experiment refuted the surface version only.** A field account that puts the work at any depth below 0.17 mm predicts exactly what Lashley saw. The refined claim, which section 4 makes, states a depth, a component and a threshold, and is therefore open to a test the theory has never had: a conductor spanning the full cortical thickness rather than a foil on the pia. That is the same shielding logic section 22 applies to a telepathic carrier, and the threshold it has to cross is section 4's measured 1 mV/mm, which is a property of tissue.
+- **Proposed here.** **[P]** **So the experiment refuted the surface version only.** A field account that puts the work at any depth below 0.17 mm predicts exactly what Lashley saw. The refined claim, which section 4 makes, states a depth, a component and a threshold, and is therefore open to a test the theory has never had: a conductor spanning the full cortical thickness rather than a foil on the pia. That is the same shielding logic section 62 applies to a telepathic carrier, and the threshold it has to cross is section 4's measured 1 mV/mm, which is a property of tissue.
 - **Derived here.** **[P]** **No window but the Gaussian reaches the uncertainty floor.** Toy 3 measures the joint product for six window shapes. The Gaussian sits on the floor of 0.5 to within $10^{-16}$; a raised cosine is 1.03 times above it, a triangle 1.10, a Lorentzian 1.40, an exponential 1.42, and a boxcar has no finite bandwidth at all, its width growing as the square root of the grid resolution. A cell with a sharp receptive-field border is not a slightly worse Gabor atom; it is off the scale.
 - **Derived here.** **[P]** **A localised code cannot tile at the critical rate.** Toy 3's frame test finds the Gabor system singular at one atom per sample, well conditioned at four, and perfect at sixteen. Until 25 December 2026 this line gave the singular case's conditioning as $2.4\times10^{34}$, which is not a figure anyone should quote: a singular matrix has no finite conditioning, the printed value is whatever smallest singular value the machine's arithmetic produced, and a rebuild on another machine moved it to $4.7\times10^{33}$ from identical input. What the test establishes is a singularity, against 6.47 at two atoms per sample and 1.09 at four, and those two are stable. So a cortex using localised atoms has to carry several times more channels than the bare count, and the measured expansion from nerve to cortex clears that requirement with orders to spare. A hologram needs no expansion, because a delocalised atom tiles at the critical rate without trouble.
 - **Derived here.** **[P]** **Eccles's interaction is free, by ten orders.** Toy 4 charges the bias at Landauer's bound as if it were information written into the brain. Moving a release probability from 0.25 to 0.26 is $3.8\times10^{-4}$ bits; across $1.5\times10^{14}$ synapses at 4 Hz that is $2.3\times10^{11}$ bits a second, or $6.8\times10^{-10}$ W at 310 K, which is $3.4\times10^{-11}$ of the brain's 20 W. The textbook objection to interactionism has no force.
@@ -194,7 +194,7 @@ Then the second half, which goes the other way. Of 3,000 random graphs with the 
 
 Section 11 is the neighbour and the division between them is simple: section 11 holds ideas whose physics was tested and failed, and this section holds ideas whose physics was never stated sharply enough to test. Fechner, Russell and Eddington appear in both, and section 11 is where their fates are recorded.
 
-[4. Electromagnetic field theories](04-cemi-field.md#4-electromagnetic-field-theories-cemi) is the refined form of Koehler, and toy 2 is the reason the refinement is not already refuted. Section 4's own difficulty, that the mechanism is marginal against the measured 1 mV/mm threshold, is untouched by anything here: the 1951 experiment never reached that question.
+[4. Electromagnetic field theories](04-cemi-field.md#4-electromagnetic-field-theories-cemi) is the refined form of Koehler, and toy 2 is the reason the refinement is not already refuted. Section 4's own open question, whether a field no larger than one cell's own noise does enough work in an awake cortex, is untouched by anything here: the 1951 experiment never reached that question.
 
 [6. The free energy principle](06-free-energy.md#6-the-free-energy-principle-and-predictive-processing) is Helmholtz finished, and it is the one case in the table where the refinement is complete and uncontested as history, whatever one thinks of the theory.
 
@@ -207,6 +207,8 @@ Section 11 is the neighbour and the division between them is simple: section 11 
 [32. Witnessing past and present](32-witnessing-past-and-present.md#32-if-knowing-reached-past-events-and-the-distant-present-what-record-would-be-read) and [33. Which universe](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be) share toy 1's structure: a demand compared against the 10 bits a second a person can report. Three independent arguments in this study now turn on that one figure, which is why it is in the shared-quantity registry.
 
 [3. Observer-based quantum mechanics](03-observer-quantum.md#3-observer-based-quantum-mechanics) is where Bohm's mechanics lives, and the point made here is narrow: Bohmian mechanics reproduces standard quantum predictions by construction, so the implicate order adds no test about mind even though the mechanics is a serious interpretation.
+
+**Where it conflicts.** With [section 35](35-where-consciousness-came-from.md#35-where-consciousness-came-from-three-clocks-two-shapes-and-what-would-settle-it), whose clocks look for consciousness arriving as a brain develops. The filter idea refined here has the brain narrowing something that was there already, so it reads the same clocks as an opening and not a start.
 
 ### Toys
 
@@ -541,7 +543,7 @@ def what_it_means(z_half):
     print("  the refined claim states a depth and a component, which makes it testable: a")
     print(f"  conductor spanning the full {CORTEX * 1e3:.1f} mm, not a foil on the pia, is the")
     print("  experiment the theory has still not had, and it is the same shielding logic")
-    print("  section 22 applies to a telepathic carrier")
+    print("  section 62 applies to a telepathic carrier")
     print(f"  the threshold the shunt has to cross is section 4's {THRESHOLD:.0f} mV/mm, which is")
     print("  a property of tissue, so a weaker field is not rescued by a better conductor")
 
@@ -610,7 +612,7 @@ what the 1951 result can and cannot support
   the refined claim states a depth and a component, which makes it testable: a
   conductor spanning the full 2.5 mm, not a foil on the pia, is the
   experiment the theory has still not had, and it is the same shielding logic
-  section 22 applies to a telepathic carrier
+  section 62 applies to a telepathic carrier
   the threshold the shunt has to cross is section 4's 1 mV/mm, which is
   a property of tissue, so a weaker field is not rescued by a better conductor
 ```

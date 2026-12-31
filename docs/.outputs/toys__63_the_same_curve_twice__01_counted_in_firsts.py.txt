@@ -1,0 +1,21 @@
+Felt time as the ageing of a glass: life counted in firsts 
+
+  Random tries with no plan at all: 5.20 firsts after 100 tries, 10.51 after 20000. Theory: 5.18 and 10.48.
+
+  Firsts held by the last ten years and the last year, at two ages:
+  age 20: ten years 0.693, one year 0.0513
+  age 70: ten years 0.154, one year 0.0144
+  From 20 to 70 the last ten years lose 0.54 firsts and the last year 0.037.
+  Half of all the firsts between ages 3 and 80 are in by age 15.5.
+
+  With the full logarithm in place of span over age, five years should score 0.36 (15 and up) and 0.41 (18 and up).
+
+  Effect of age on felt speed, as a share of its effect on the last ten years
+  span        predicted   seen, 15 and up    seen, 18 and up
+  yesterday      0.00     0.43 +- 0.10       0.33 +- 0.11
+  week           0.00     0.31 +- 0.08       0.15 +- 0.08
+  month          0.01     0.20 +- 0.08      -0.04 +- 0.08
+  1 year         0.10     0.11 +- 0.07      -0.01 +- 0.08
+  3 years        0.30     0.34 +- 0.08       0.16 +- 0.08
+  5 years        0.50     0.47 +- 0.08       0.29 +- 0.08
+  10 years       1.00     1.00 +- 0.12       1.00 +- 0.14

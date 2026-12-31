@@ -8,7 +8,7 @@ shown is always the code that runs.
 One output is written, generated and never edited by hand: README.md, the
 whole study in one file. Its order is: title and abstract, labels, scope and
 stance, physics held fixed, a linked contents list by Part, the glossary and
-at-a-glance table, Parts I to III with their sections, then the synthesis,
+at-a-glance table, Parts I to IV with their sections, then the synthesis,
 open checks, how to run the toys, and the sources.
 
 The hand-written sources are docs/source/00_header.md, 01_notation.md,
@@ -48,9 +48,14 @@ SRC = os.path.join(DOCS, "source")
 OUT_CACHE = os.path.join(DOCS, ".outputs")
 
 PARTS = [
-    ("I", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 25, 26, 27, 28, 29, 30, 31, 34, 35]),
-    ("II", [13, 14, 17, 20, 22, 32, 33, 38, 39]),
-    ("III", [15, 16, 18, 19, 21, 23, 24, 36, 37]),
+    ("I", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 25, 26, 27, 28, 29, 30, 31, 34, 35,
+           43, 44, 55, 83, 84, 85]),
+    ("II", [13, 14, 17, 20, 22, 32, 33, 38, 39, 40, 41, 42, 60, 61, 62,
+            66, 68, 69, 75, 76, 88]),
+    ("III", [15, 16, 18, 19, 21, 23, 24, 36, 37, 45, 46, 47, 48, 49, 50, 51, 52,
+             53, 54, 56, 57, 58, 59, 63, 64, 65, 67, 70, 71, 72, 73, 74, 77, 78,
+             86, 87, 89]),
+    ("IV", [79, 80, 81, 82]),
 ]
 
 
@@ -359,17 +364,19 @@ def main():
 PLAYGROUND = """## What this study asks
 
 What can established physics say about where consciousness comes from, and what can
-it not say? Thirty-nine sections take one idea each, from Orch OR and integrated
+it not say? Eighty-nine sections take one idea each, from Orch OR and integrated
 information through the electromagnetic field theories and on to near-death reports,
-telepathy and hauntings. Each gives its idea the strongest form it has, works out what
+telepathy, remote viewing, hauntings, black holes, trance, stars, death and a coin flip. Each gives its idea the strongest form it has, works out what
 would have to be physically true for it to hold, and names the observation that would
 prove it wrong.
 
 It is written with AI assistance. It is a working draft, it is not peer reviewed, and
 no human specialist has read it. It does not claim to have settled anything. What it
-offers is narrower: every figure in it is printed by a program you can run, every claim
-says how well it is supported, and every figure the study has had to withdraw is still
-on the page next to what it used to say.
+offers is narrower. Its numbers are meant to be traceable: each should cite a source, be
+printed by a program you can run, or show its arithmetic in the text, and [Open
+checks](study/open-checks.md) lists the ones known to fall short. Every claim says how
+well it is supported, and every figure the study has had to withdraw is still listed next
+to what replaced it.
 
 ![Six renderings of candidate tunnel structures, five of them scored, with a chart of how the bright region changes as the observer moves inward](figures/17_tunnel_physics_comparison/05_side_by_side_and_looming.png)
 
@@ -382,39 +389,47 @@ the weight here. One corpus has ever coded the trait: Drab (1981), where 22 of t
 tunnel cases that mentioned a light said it grew larger, in a sample that was not
 NDE-specific and that this study has read second-hand. The optics of each structure is
 established physics; the scoring, the comparison and the reading of the reports are this
-study's own work and open to rescoring ([section 17](study/tunnel-physics-comparison.md)).*
+study's own work and open to rescoring ([section 17](study/17-tunnel-physics-comparison.md)).*
 
 ## One argument, from the equation to the falsifier
 
 The cemi field theory holds that the brain's electromagnetic field is where conscious
 information lives. That requires the field to be strong enough to affect the firing of
-the neurons producing it. The brain's own field runs at about 1 mV/mm.
+the neurons producing it. This study puts that field at about 1 mV/mm.
 
-Johnson-Nyquist noise across a 100 megohm membrane in a 100 Hz band at 310 K comes to
-13.1 microvolts, and the gradient whose drop across a 10 micrometre soma equals that is
-1.31 mV/mm. So the field is already at the thermal floor rather than above it.
+A field acts on a neuron by moving the voltage across its membrane. How far has been
+measured: 0.12 mV for each mV/mm in rat hippocampus (Bikson and colleagues 2004), and
+about twice that in ferret cortex (Fröhlich and McCormick 2010). That has to compete with
+the neuron's own noise. Heat is no obstacle, since the field clears thermal noise about
+nine times over. The whole noise is larger: 0.19 to 0.54 mV, measured in cells of rat
+cortex (Jacobson and colleagues 2005).
 
-But the thermal floor is not the floor that matters. Channel noise runs about three
-orders of magnitude above it (Faisal, Selen and Wolpert 2008), and the review does not
-say whether that figure compares variances or amplitudes. The first reading puts the
-real floor near 41 mV/mm, the second near 1.31 V/mm. The study prints both, because the
-source will not settle it, and the conclusion survives either way: the endogenous field
-is below the floor, by about forty times on the kinder reading.
+So in one cell at one moment the field is somewhere between 4.5 times under the noise and
+3 times over it, depending on whose measurements are used. Networks do better than single
+cells. Slices of ferret cortex began to respond at between 0.25 and 0.5 mV/mm, which is
+less than the brain makes for itself. The physical step the theory needs is therefore
+open. Its larger claim, that the field is where experience happens, gains nothing from
+this, because any theory that cares about when neurons fire can use the same effect.
 
-The falsifier is stated so it can fail: an intracerebral measurement in a living human
-showing a conventional stimulation protocol reaching 1 mV/mm after all
-([section 4](study/cemi-field.md)).
+Until version 1.8.5 this page said the field was about forty times too weak. That rested
+on a guess about how a cell collects a field, and the measurement has replaced it.
+
+The falsifier is stated so it can fail. Record the field in a living, awake cortex, play
+back an equal and opposite one, and leave the synapses alone. In slices, halving the
+field that way made the phases of the rhythm vary 11 % more in length. If the same thing
+in an awake cortex changes neither the timing of spikes nor the rhythm, in a sample large
+enough to have seen that 11 %, the step fails ([section 4](study/04-cemi-field.md)).
 
 ## What it has got wrong
 
-Forty-three figures have been withdrawn and corrected so far. Each is listed with what
-it said, what it says now, and whether the conclusion it was supporting survived, so a
-reader who quoted an earlier version can find out. Three of them:
+The record holds 95 corrections so far. Each is listed with what it said, what it says
+now, and whether the conclusion it was supporting survived, so a reader who quoted an
+earlier version can find out. Three of them:
 
 | Where | It said | It says now | Conclusion |
 |---|---|---|---|
-| 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.47 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens |
-| 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the thermal floor, which is the wrong floor, and the field is below the real one | Does not survive as stated |
+| 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.48 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.01 | Survives, and strengthens |
+| 4, the noise floor | The brain's own field is about forty times too weak to be felt over a neuron's own noise | Within a factor of a few of it. The old figure guessed how far a field moves a cell's voltage, and the measured value is twelve times larger | Does not survive |
 | 94, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
 
 Every gate in this repository passed every one of these. That is the useful fact about
@@ -429,14 +444,14 @@ machinery is there to make the work checkable, not to make it true.
 
 | | |
 |---|---|
-| 39 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
-| 195 runnable programs | every figure and every number in the study is printed by one of them |
-| 961 labelled claims | Established, Contested, Speculative, or Proposed here |
-| 22 automated checks | run on every push, with a rebuild that fails if any byte of the built pages differs |
-| 43 published corrections | with the figure each one replaced |
+| 89 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
+| 445 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
+| 2,482 labelled claims | Established, Contested, Speculative, or Proposed here |
+| 26 automated checks | run on every push, with a rebuild that fails if anything but the date differs in the built pages |
+| 95 published corrections | with the figure each one replaced |
 
 None of that establishes that anything here is correct. It establishes that the figures
-match the programs, that the pages match their sources, and that the record of what
+the checks can reach match the programs, that the pages match their sources, and that the record of what
 changed is complete. Whether the physics is right is a separate question, and an open
 one: no specialist has reviewed this.
 
@@ -446,14 +461,15 @@ Pick the line that sounds like what you came for.
 
 | If you want to | Go to |
 | --- | --- |
-| Look up an idea you have been wondering about | [Find your idea](study/find-your-idea.md), 240 plain questions mapped to the page that takes each apart |
+| Look up an idea you have been wondering about | [Find your idea](study/find-your-idea.md), 324 plain questions mapped to the page that takes each apart |
 | See the whole picture at a glance | [Synthesis](study/synthesis.md), which marks every pair of sections as sharing, clashing or untouched |
 | Check what the study is actually claiming | [The claims this study rests on](study/claims.md), every figure with its source, label and grade |
 | Try some exploratory maths | [Sampler equations](study/samplers.md), five written here, each with a limit check and a number |
 | See what two areas predict together | [New concepts from cross-links](study/cross-links.md), five pairs and what each pair predicts alone |
 | Read about consciousness itself | Part I below, from Orch OR and IIT through to where consciousness came from |
 | Read about telepathy, near-death reports or hauntings | Part II below, each one treated as if true and then tested |
-| Read the speculative constructions | Part III below, including whether it only looks faint from in here |
+| Read the speculative constructions | Part III below, including people beside stars, what a fundamental consciousness would be like, how the author's own view did when it was tested, and the choices it still has to make |
+| Play | Part IV below, twenty strange ideas built to see what they do |
 | Run something | `python run_toys.py 1`, or any section number |
 | Know what is still wrong with it | [Open checks](study/open-checks.md) and [Limitations](study/limitations.md) |
 | Add to it, as a person or as an AI | [AGENTS.md](AGENTS.md), which says where everything lives and what the checks enforce |

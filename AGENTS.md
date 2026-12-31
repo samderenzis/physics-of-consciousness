@@ -70,7 +70,8 @@ Then the gates, each of which fails on a real fault:
 | `check_cross_references.py` | a section's cross-reference names a section the synthesis grid does not mark |
 | `check_falsifiers.py` | the counts of what the falsifiers state stop matching the methods page |
 | `check_claim_figures.py` | a claims row states a figure the toy it cites does not hold |
-| `check_self_counts.py` | any page states a different value for a figure about the study itself |
+| `check_self_counts.py` | any page, the front page included, states a different value for a figure about the study itself |
+| `check_links.py` | a relative link on any published page points at a file or heading that does not exist |
 
 Two more print findings and never fail the build: `check_evidence_overlap.py` and
 `find_unregistered_figures.py`. Both exist to be read and judged, not fixed blindly.

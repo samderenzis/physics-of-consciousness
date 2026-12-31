@@ -1,0 +1,18 @@
+Minds condense, like drops
+  human wiring: the skin of a group of n regions grows as n to the 0.602 (middle half of starts 0.44 to 0.79)
+  if the worm (302 cells) were just big enough, skin would cost 16.1 times what bulk brings
+  if the fly (1.4e+05 cells) were just big enough, skin would cost 185.1 times what bulk brings
+  if the mouse (7e+07 cells) were just big enough, skin would cost 2193.0 times what bulk brings
+  if the person (8.6e+10 cells) were just big enough, skin would cost 37153.0 times what bulk brings
+  a cost of 4 makes the smallest lasting group 9 parts
+  a cost of 10: 91.2 parts
+  a cost of 30: 1.44e+03 parts
+  a cost of 100: 2.98e+04 parts
+  starting with 2 parts: 0 % grow, the rest fall apart
+  starting with 5 parts: 4 % grow, the rest fall apart
+  starting with 7 parts: 18 % grow, the rest fall apart
+  starting with 9 parts: 43 % grow, the rest fall apart
+  starting with 11 parts: 68 % grow, the rest fall apart
+  starting with 14 parts: 91 % grow, the rest fall apart
+  starting with 18 parts: 99 % grow, the rest fall apart
+  starting with 27 parts: 100 % grow, the rest fall apart

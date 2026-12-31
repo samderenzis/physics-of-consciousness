@@ -15,6 +15,8 @@ breaking point is already known it is given.
 
 ### 1. A collapse rate that depends on how integrated a system is
 
+Section 56 has the same idea among its new terms.
+
 $$\lambda_{\rm eff} = \lambda_{\rm CSL}\left(1 + \kappa\,\frac{\Phi}{\Phi_0}\right)$$
 
 $\Phi$ is integrated information, $\Phi_0$ a reference value, $\kappa$ the coupling between
@@ -87,7 +89,7 @@ belongs to no object in the study, so every interval here was that much too shor
 predicts, and what it does not.** A quiet interval set by the ratio, and events that are all
 exactly $Q_c$: a fixed threshold emptied completely gives one event size and no distribution at
 all. This page claimed a heavy tail, and the equation cannot produce one. Getting many small
-releases and a few large ones takes a different model, and section 38's toy 03 uses the right
+releases and a few large ones takes a different model, and toy 38.3 uses the right
 one, a critical branching process, which is where that prediction belongs. What survives here is
 the waiting time, which is measurable from timestamps alone, and section 38 records that no
 published case carries them.

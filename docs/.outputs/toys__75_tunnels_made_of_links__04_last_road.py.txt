@@ -1,0 +1,10 @@
+2500 points, 22293 links. Links still alive as upkeep runs short: 22293, 15508, 1784, 607
+  the last road has 12 links and is 8 % longer than a straight line
+  the same walk at the start                   no tunnel (many lights; 1 of 40 frames pass)
+  the same walk early                          TUNNEL in 9 of 40 frames, light radius 1.7 to 2.4 deg, does not grow
+  the same walk later                          no tunnel (too wide; 0 of 40 frames pass)
+  the same walk at the end                     no tunnel (too wide; 0 of 40 frames pass)
+  dull: 607 links kept blindly; is there still any way through? no
+  dull: links cut blindly                      no tunnel (too wide; 1 of 40 frames pass)
+other webs and stopping times by dice: 1 of 16 make a tunnel, 0 grow
+  the last road, finer picture                 no tunnel (too wide; 0 of 40 frames pass)

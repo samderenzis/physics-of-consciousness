@@ -1,0 +1,35 @@
+How far luck goes: a child's words about a past life, and a face seen at the hour of death 
+
+  Dead people within reach of a search: about 21,206
+  Written down first: 76.7% right. Not written first: 78.4% right.
+  Memory reshaped afterwards should have pushed the second well above the first. It didn't.
+
+  A statement has to fit this share of ordinary dead people before luck finds one good match:
+     8 statements: 18%
+    15 statements: 28%
+    25 statements: 40%
+    40 statements: 46%
+
+  Dead people who would fit 15 statements by luck:
+    each statement fits 10% of people: 0.0000
+    each statement fits 20% of people: 0.0214
+    each statement fits 30% of people: 1.9437
+    each statement fits 40% of people: 40.8798
+    each statement fits 50% of people: 372.7573
+
+  'I had a brother' fits most people. A right name or a right way of dying fits very few.
+
+  Visions, with forgotten ones allowed for: 1,288
+  With a death: 62 as reported, 30 after cuts, which is 1 in 43
+  Expected by luck: 0.068. The finding is 443 times that.
+
+  Dates drifting together, and nothing else, would need a window of 443 days.
+  Worry about someone gravely ill does far better. Share of visions that must be of such a person:
+    1 in 60 die each day, dates good to 1 day: not possible
+    1 in 60 die each day, dates good to 3 days: 47%
+    1 in 60 die each day, dates good to 7 days: 20%
+    1 in 20 die each day, dates good to 1 day: 47%
+    1 in 20 die each day, dates good to 3 days: 16%
+    1 in 20 die each day, dates good to 7 days: 7%
+
+  The survey's page read here gives no count of who knew that the person was ill.

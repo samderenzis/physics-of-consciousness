@@ -16,4 +16,8 @@ The 1999 ganzfeld null priced (30 studies, 1,198 trials, chance 25 %)
   reliably have seen (28.15 %) lies a band of 0.22 points,
   and any true rate inside that band is one this database can neither rule
   out nor be trusted to have found: the null is silent exactly there.
+  but the count itself, 327 hits, is 27.30 %, with an exact p of 0.037 against chance
+  and an exact 95 % upper bound of 29.49 %. The z of 0.7 gives every study
+  the same weight whatever its size. The 32 % is out on either reading, and a rate
+  between 25 and 29 % is not.
 [figure] the null is silent across a band of 0.22 points

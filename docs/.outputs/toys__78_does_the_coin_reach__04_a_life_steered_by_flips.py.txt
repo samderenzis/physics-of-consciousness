@@ -1,0 +1,21 @@
+240 months, life goes stale by 0.05 a month, you see offers through a blur as wide as their spread
+
+  caution   choice   coin when torn
+      0.0     1.12         1.12
+      0.5     1.18         1.15
+      1.0     1.14         1.13
+      1.5     1.00         1.08
+      2.0     0.83         1.02
+      2.5     0.61         0.96
+      3.0     0.38         0.91
+      3.5     0.13         0.89
+      4.0    -0.13         0.87
+      4.5    -0.40         0.86
+      5.0    -0.65         0.86
+  coin always: -0.05     never move: -6.02
+
+  ignoring your own view and flipping wins once caution reaches 4.0
+  flipping only when torn wins once caution reaches 1.5
+  the best caution for choice alone: 0.5
+
+  control, all offers equal and nothing stale: choice 0.00, coin 0.00

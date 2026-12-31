@@ -1,0 +1,14 @@
+features equally tempting,  0 made up: answer off by 13.9 points as a rule, +13.5 on average
+features equally tempting,  1 made up: answer off by 4.4 points as a rule, +0.1 on average
+features equally tempting,  2 made up: answer off by 4.2 points as a rule, -0.0 on average
+features equally tempting,  3 made up: answer off by 4.1 points as a rule, +0.0 on average
+features equally tempting,  6 made up: answer off by 4.0 points as a rule, -0.1 on average
+features equally tempting, 10 made up: answer off by 4.0 points as a rule, -0.0 on average
+features unequally tempting,  0 made up: answer off by 15.4 points as a rule, +13.9 on average
+features unequally tempting,  1 made up: answer off by 11.0 points as a rule, -0.5 on average
+features unequally tempting,  2 made up: answer off by 9.3 points as a rule, -0.5 on average
+features unequally tempting,  3 made up: answer off by 9.0 points as a rule, -0.2 on average
+features unequally tempting,  6 made up: answer off by 8.3 points as a rule, -0.2 on average
+features unequally tempting, 10 made up: answer off by 8.3 points as a rule, -0.2 on average
+luck alone, with nobody nodding along: 3.2 points
+worked example: 42 % and 17 % leave 30 %

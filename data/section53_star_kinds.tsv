@@ -1,0 +1,38 @@
+kind	quantity	value	source	how read
+Newborn (FU Orionis type)	outburst	1e-6 to 1e-4 solar masses a year for decades	ar5iv 1401.3368	text read
+Newborn (EXor type)	outburst	1 to 2 years, every few years	ar5iv 1401.3368	text read
+Brown dwarf (Luhman 16B)	turn, and life of its cloud pattern	5.28 hours; changes within 1 to 2 turns	arXiv:2101.02253	text read
+Brown dwarf (Luhman 16B)	watts per kg	about 1.2e-7, assumes 0.032 solar masses and 2e-5 solar luminosities	derived	rough
+Hot magnetic (Ap) star	field	0.03 to 3 T, static, chiefly two-poled; stable fossil shapes found by simulation	arXiv:astro-ph/0502043	abstract read
+Hot magnetic (Ap) star	field over life	falls, by about 250 million years at 2 to 3 solar masses, never to zero	arXiv:0803.0877	text read
+Pulsing star (V1154 Cygni)	beat	4.925 days, wobble 0.015 to 0.02 days, held near its mean	arXiv:1207.2907	text read
+Pulsing stars (RR Lyrae)	slow change of the beat (Blazhko effect)	17 of 44 stars; days to years; not fully explained	arXiv:1309.3969	text read
+Pulsing stars	share of the pulse shape not set by basic numbers	4 to 69 percent by kind, errors included	OGLE-III catalogue, computed once, toy 53.5	computed from data
+Feeding pair (SS Cygni)	outbursts	every 4 to 10 weeks for 1 to 2 weeks; long and short tend to alternate; not predictable	AAVSO, SS Cygni	text read
+Feeding pairs	two states with a lag	disc instability model	ar5iv astro-ph/0102072	text read in part
+Feeding pair (T Coronae Borealis)	eruptions	1866 and 1946, nearly identical light curves; fades before erupting	ar5iv 2303.04933	text read
+Close pair (KOI-54)	tones driven by the companion	90 and 91 times the orbit	arXiv:1706.05054	text read
+Star of 25 solar masses	stages	hydrogen 7 million years, helium 500,000 years, carbon 600 years, neon 1 year, oxygen 6 months, silicon 1 day	ASTR 201 course notes, lecture 9	text read
+Exploding star	collapse and energy	under 1 second; a few times 1e46 J, 99 percent as neutrinos	ASTR 201 course notes, lecture 9	text read
+Young pulsar (Crab)	spin and slowing	29.946 turns a second, falling 3.7e-10 a second each second	Wikipedia, Crab Pulsar	text read
+Young pulsar (Crab)	watts per kg	15.7, assumes inertia 1e38 kg m2 and 1.4 solar masses	derived in toy 53.1	derived
+Young pulsar (Crab)	glitches	25; largest 5.16e-7; about 3 years to recover; lasting change	arXiv:1805.05110	text read
+Young pulsar (J0537-6910)	glitches	42; size of one sets the wait to the next; 4.9e31 W	arXiv:1708.08876	text read
+Pulsars that switch	two slowing rates	17 pulsars, 6 with matching changes of pulse shape	ar5iv 1006.5184	text read
+Old pulsar (B0809+74)	silences	180 nulls; beam positions kept across them	ar5iv astro-ph/0202477	text read
+Old pulsar (B0943+10)	beams	20, going round in 37 turns (41 s), number and spacing kept	ar5iv astro-ph/9909398	text read
+Old pulsar (J1713+0747)	sudden change, April 2021	half gone in about 160 days, not fully back after 3 years	arXiv:2509.18972	text read
+Old pulsar (J1713+0747)	watts per kg	1.3e-4	NANOGrav 9-year timing file, computed	computed from data
+Neutron star	time for sound to cross	about 1e-4 s	Wikipedia, Neutron-star oscillation	text read
+Neutron star	crust strength	breaks at a strain near 0.1, steel near 0.005	arXiv:0904.1986	text read
+Open cluster (Hyades)	sameness of its stars	differ at the 0.02 dex level	ar5iv 1601.07354	text read
+Star groups (Scorpius-Centaurus)	one set of stars after another	34 clusters, bursts about 5 million years apart, chains by age	arXiv:2302.07853	text read
+Globular cluster	crossing, forgetting, age	about 1e6, 1e8 and 1e10 years	arXiv:astro-ph/9912495	text read
+Galaxy	memory in stars' paths	a merger about 10 billion years ago still readable	ar5iv 2002.04340	text read
+Galaxy	star making holds itself steady	gas falls in, stars form, explosions throw it back	Princeton, E. Ostriker	text read
+Cosmic web	likeness to brain tissue	similar statistics by scale; proximity only, no signals	10.3389/fphy.2020.525731	text read
+Sun	direction of its field	flips each 11-year cycle, back after 22; 2 to 9 percent of spot pairs break the rule	Wikipedia, Hale's law	text read
+Jellyfish (Tripedalia)	learning	learns from its own bumps, no central brain	10.1016/j.cub.2023.08.056 (PubMed)	abstract read
+Ant colony	whole-colony decision	leaves the nest at a temperature that depends on colony size	10.1073/pnas.2123076119 (PubMed)	abstract read
+Bacterium (E. coli)	memory	compares now with the recent past while swimming	10.1515/BC.2009.130 (PubMed)	abstract read
+Newborn baby	consciousness	review favors an early start, no agreed answer	10.1016/j.tics.2023.08.018 (PubMed)	abstract read

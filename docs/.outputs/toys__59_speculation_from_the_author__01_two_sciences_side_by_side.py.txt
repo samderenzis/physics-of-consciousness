@@ -1,0 +1,50 @@
+Two sciences side by side, where each runs out, and what a missing concept would have to do
+
+How exact is each field at its best?
+
+  physics  electron's magnetism, theory and measurement       misses by 7.0e-13, 12.2 digits
+  physics  Hall step, graphene and gallium arsenide           misses by 8.6e-11, 10.1 digits
+  mind     speed of a nerve impulse, 1952 theory              misses by 1.1e-01,  0.9 digits
+  mind     patients with some awareness, found by one number  misses by 5.3e-02,  1.3 digits
+  mind     size of a psychology effect when repeated          misses by 5.0e-01,  0.3 digits
+
+  Best against best, physics is ahead by 11 digits. Both fields are
+  advanced, but they aren't equally exact, and the section shouldn't say they are.
+
+Eight gaps, and whether the idea fits (own judgement):
+
+  gap                                         physics          mind science     ordinary work?  room
+  gravity and quantum theory don't join       no answer        not its subject  likely          some
+  what 95 % of the universe is                part of one      not its subject  likely          none
+  which brain process goes with awareness     not its subject  part of one      likely          none
+  what a measurement does                     part of one      no answer        not in sight    some
+  why there is a present moment               no answer        part of one      not in sight    a good fit
+  what things are, beyond what they do        no answer        no answer        not in sight    a good fit
+  why anything is felt at all                 no answer        no answer        not in sight    a good fit
+  psychic reports with no repeatable effect   no answer        no answer        likely          none
+
+  Both fields face 5 of the 8. The idea fits 3 well, and all 3 are shared.
+  Those three ask what things ARE. None of them asks what pushes a particle, where
+  physics is already tested. So the room is for what lies underneath, and not for a
+  new force in the brain. A gap shows that there is room. It doesn't show what's in it.
+
+Scores out of 10, judged by this study:
+
+  (1) beneath space and time
+  (2) source of matter, energy, mind
+  (3) already in what comes out
+  (4) not received by the brain
+  (5) untouched by a black hole
+
+  framework                      (1) (2) (3) (4) (5)  total  worked-out mathematics
+  a field in space               0   1   1   1   0    3      yes
+  causal sets                    2   1   2   0   1    6      yes
+  spin networks                  2   1   2   0   1    6      yes
+  space from entanglement        2   1   2   0   2    7      yes
+  Bohm's implicate order         2   2   2   2   1    9      in part
+  Pauli and Jung's one reality   2   2   2   2   1    9      no
+
+  Those with full mathematics say nothing about mind. Those that speak of mind have
+  no finished mathematics. That gap is where the new concept would go.
+
+In one line: 5 shared gaps, 3 of them open to the idea; best framework 9 of 10.

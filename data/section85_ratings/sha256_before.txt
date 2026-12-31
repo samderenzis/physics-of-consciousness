@@ -1,0 +1,2 @@
+d832e4e0c8a891b161bc3f155fe3376fea32444c5901d16e05b780c955652953  guesses-before-running.md
+d59c69d49e8cb4aeaf35463aff730a36528290357ead197f2dc7bf1a9e6c1c9f  ratings_fixed_before.py

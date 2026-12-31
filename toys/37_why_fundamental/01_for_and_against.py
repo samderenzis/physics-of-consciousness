@@ -72,7 +72,7 @@ def budget_block():
     hidden = BRAIN_W * METABOLIC_ERROR
     print(f"  nudging EVERY channel in the brain, every time it gates:")
     print(f"    {CHANNELS:.0e} channels x {RATE_HZ:.0e} Hz x {nudge_energy(0.01):.3g} J"
-          f" = {every:.3g} W")
+          f" = {every:.3g} W, or {every * 1e6:.2f} uW")
     print(f"  the brain spends {BRAIN_W:.0f} W over {BRAIN_KG:.1f} kg"
           f" ({BRAIN_W / BRAIN_KG:.1f} W/kg), so that is"
           f" {100 * every / BRAIN_W:.6f} % of its budget")

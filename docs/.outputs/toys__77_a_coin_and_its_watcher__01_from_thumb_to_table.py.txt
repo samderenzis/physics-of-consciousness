@@ -1,0 +1,24 @@
+In the air 0.50 s, 19 full turns, 38 half-turns
+One half-turn takes 13 ms
+One more half-turn needs 2.6 % more push
+
+  thumb varies by   shows the starting side
+         0.00%               100.0%
+         0.25%               100.0%
+         0.50%                93.7%
+         0.75%                78.5%
+         1.00%                65.4%
+         1.50%                52.5%
+         2.00%                50.2%
+         3.00%                50.1%
+         5.00%                50.1%
+         8.00%                50.0%
+  first spread tried that is within one point of fair: 2.0%
+
+A steady wobble 9 degrees off a clean flip gives 50.8 % (checked by turning the coin: 50.8%)
+
+One nerve's jitter of 1 ms, with the formula of Albrecht & Phillips (2014)
+  with their inputs (5 m/s, a 1 cm coin, 318 turns a second): 0.45 half-turns
+  at the measured 38 turns a second: 0.054 half-turns, 8 times less
+  so at the measured spin it changes the answer in 4% of flips
+  the coin's own quantum fuzziness: 5e-15 half-turns

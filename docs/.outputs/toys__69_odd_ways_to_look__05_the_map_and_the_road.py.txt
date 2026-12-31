@@ -1,0 +1,7 @@
+Do the features hang together: a map, and one road or a bag of loose pieces?
+the same map in both halves: 0.45; worlds with depth only reach 0.16 at most in 95 of 100
+the map in 66 archive people: 0.25 alike, by shuffled names 0.039
+dull cause: questions printed next to each other link +0.04, the rest -0.06
+how well a map with 1 to 5 directions, drawn from one half, fits the other half: [0.19 0.3  0.34 0.34 0.36]
+285 people, online survey: 0.850; loose pieces 0.765 to 0.791; depth only 0.828 to 0.854; pass mark 0.90
+34 people, near-death archive: 0.791; loose pieces 0.695 to 0.786; depth only 0.743 to 0.829; pass mark 0.90

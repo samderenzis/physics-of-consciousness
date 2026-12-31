@@ -17,8 +17,8 @@ wall-clock timing printed into a generated page, which meant the build step that
 prove the pages match the code could not pass on any machine. The audit itself was two AI reviews and a recomputation, with no human specialist
 involved, so it should be read as a first pass and not as peer review.
 [Corrections](#corrections) lists them. The honest reading of the repository's central promise,
-that every figure is traceable, is that a figure here is traceable to the computation that
-produced it and no further.
+that every figure is traceable, is that a figure here is traceable to its source, or to the
+program or the lines of arithmetic that produced it, and no further.
 
 **It reviews theories against physics, not against each other's data.** The constraint ledgers ask what each theory costs in physics. That is a real test, and it is not the test most of these theories fail or pass on. Where the decisive evidence is neuroscientific rather than physical, this study reports it but does not weigh it the way a specialist review would.
 
@@ -26,13 +26,13 @@ produced it and no further.
 
 **A reader cannot always tell which figures were verified at source.** Every source entry that states a research figure says how the paper was read, and a gate keeps it that way. But for 60 of the claims rows graded as peer-reviewed or replicated, the entry they cite states no figure of its own and says nothing about how it was read, so the reader cannot tell whether the figure in the section came from the paper or from a search result. One such figure, a participant count, turned out to be unverified and is now marked as such in section 13. The number is recorded as open check 52 and a gate fails if it grows.
 
-**Several load-bearing results are single studies.** The xenon-isotope and epothilone results carry more weight in this study than any other experimental findings, and neither has an independent replication. Section 31 says what a replication would cost, which is 10 mice per group if the xenon paper's ± are deviations and 185 if they are standard errors of the fitted ED50, and the paper does not say which. Until 25 December 2026 this page called it a handful of animals, which is true only on the first reading.
+**Several load-bearing results are single studies.** The xenon-isotope and epothilone results carry more weight in this study than any other experimental findings, and neither has an independent replication. Section 31 says what a replication would cost, which is 10 mice per group if the xenon paper's ± are deviations and 185 if they are standard errors of the fitted ED50, and the paper does not say which.
 
-**The selection of anomalous claims is not systematic.** Sections 13, 14, 17, 20 and 22 take the claims that come up most often, which is not the same as the claims with the best evidence, and not a sample of anything.
+**The selection of anomalous claims is not systematic.** Sections 13, 14, 17, 20, 22, 38 to 42, 60 to 62, 66, 68, 69, 75, 76 and 88 take the claims that come up most often, which is not the same as the claims with the best evidence, and not a sample of anything.
 
-**The constructions in Part III are not findings and are not peer reviewed.** They are labelled **Proposed here** throughout. Their purpose is to make a vague idea precise enough to be wrong, and that is all a reader should take from them.
+**The constructions in Part III are not findings and are not peer reviewed, and Part IV is play.** They are labelled **Proposed here** throughout. Their purpose is to make a vague idea precise enough to be wrong, and that is all a reader should take from them.
 
-**The synthesis grid is a judgement.** Its 307 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
+**The synthesis grid is a judgement.** Its 762 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
 
 **Labels are this study's calls.** Nobody else has reviewed them. The label table under the abstract defines what each one claims, so a reader can disagree with a specific label rather than with the scheme.
 
@@ -58,12 +58,22 @@ arithmetic as a refutation of that claim has taken it further than it goes. The 
 qualification only after running the arithmetic backwards, and section 22 did not carry it
 before.
 
-**The receiver arithmetic rests on textbook values, not on one measurement.** Section 4's thermal
-floor uses an input resistance, a membrane bandwidth and a soma size taken as textbook ranges
-rather than from a single cited recording, and the noise voltage goes as the square root of their
-product, so a factor of ten in resistance moves it by three. The range quoted, 0.17 to 3.93
-mV/mm, is wide for that reason, and the agreement with the measured threshold should be read as
-two routes landing within a factor of a few, not as a coincidence to two figures.
+**Section 4's noise comparison joins measurements that were not made together.** It sets a field
+measured in anaesthetised ferrets, a coupling measured in rat hippocampus and in ferret slices,
+and a membrane noise measured in rat neocortex slices side by side, and no one has measured all
+three in the same cells. The couplings are for steady fields; at 50 to 60 Hz they are about 0.4
+as large. Slices are quiet, and in a living brain synaptic input makes the voltage wander more
+than it does in a dish, which would push the field further under one cell's noise. Three of the
+five papers were read as abstracts only. So "within a factor of a few" is as much as the
+comparison supports, and which side of the noise the field falls on is not settled.
+
+**The 1 mV/mm threshold is for single-cell spiking, and other sections use it as the detection
+floor.** Slice networks have responded to 0.25 to 0.5 mV/mm, so sections 13 and 22 could be asked
+to use a floor two to four times lower. Their distances and rates would move by that much and
+their conclusions would not: the shortfall at planetary range is 368,000, and the ratios
+section 13 quotes between a protocol and the floor do not depend on where the floor is set. The
+closest call is the published effect's field at the antipodes, 96 times over the most a brain
+could send there, which would become at least 24.
 
 **Section 32 overstated its own central gap until 18 December 2026.** The information budget
 compared the claim to a scene as sight delivers one, about a million bits, and called the

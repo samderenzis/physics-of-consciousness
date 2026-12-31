@@ -1,0 +1,6 @@
+  28 cm across, a 300 ms moment: every pair answers above 1.93 m/s, every pair is heard above 0.93 m/s, ratio 2.07
+  long cortical fibres carry signals at metres a second, so a waking brain is inside the limit with room to spare
+  at 0.47 m/s: 75 % of pairs are still heard, 41 % can still answer
+  at 1.0 m/s: left end with middle True, middle with right end True, left end with right end False
+  no deadline, only fading links: hearing falls to half at a link strength of 0.20, answering at 0.45
+  so losing the answers first is what ANY two-way link does. It fits a horizon and does not single one out.

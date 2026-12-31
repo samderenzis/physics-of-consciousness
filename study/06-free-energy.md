@@ -51,7 +51,7 @@ ones with numbers attached.
   duration change 21 %, against placebo in a single-blind crossover (Umbricht et al. 2000,
   according to PubMed). Falsifier: a drug that lowers the mismatch negativity without changing
   how much weight the senses get in a fitted perceptual model.
-- **Peer-reviewed.** **[E]** The mismatch negativity is largely unchanged by where attention is
+- **Peer-reviewed.** **[E]** The mismatch negativity is not usually affected by where attention is
   directed, which is why it is read as an automatic comparison rather than a report (Tiitinen
   et al. 1994, abstract read). Falsifier: a design in which the response tracks attention as
   closely as it tracks surprise.
@@ -84,6 +84,23 @@ does.
 - The principle is so general that almost any adaptive behaviour can be described in its terms; critics say this makes it a modelling language rather than a theory.
 - It explains what the brain computes but not why that computation is experienced; for consciousness it must be combined with a further claim (for example, that experience is the content of the top-level model of the self).
 
+### Further in
+
+**What this section left out.** That a principle for all living things needs an extra claim before it speaks of consciousness, and that such a claim now exists in testable form.
+
+**Newer results.**
+- **Peer-reviewed.** **[C]** Whyte and colleagues (2026, *Physics of Life Reviews* 56, 4; preprint arXiv:2410.06633, read through a reading tool) set out a minimal theory. A content is conscious when the brain's best guess about it is precise enough, slow enough and settled enough to steer what the creature does next. It lists what would refute it: experience of something the brain's guess never settled on, or a settled, steering guess with no experience. Two groups of commentators object, among other things, that it explains reach and not feel.
+- **Peer-reviewed.** **[E]** This theory and integrated information can't be one theory. Networks can be built that predict their next step identically, and so have the same expected free energy, while some are integrated and others score zero (Tanabe 2026, abstract read).
+- In the made-up mind of section 85 this theory gives the same verdict as the workspace in all twelve states. That may be the toy's crudeness. It may also be that the two are one theory in two vocabularies, and nobody has named the experiment that separates them. **[P]**
+
+**Strongest case.** It joins perceiving, acting, learning and staying alive in one line of mathematics.
+
+**Worst problem.** A line that fits everything alive picks out nothing as conscious. Everything specific comes from the added claim.
+
+**One term further.** Toy 83.2 asks which surprise can never be predicted away. **[P]**
+
+**Beside the author's picture.** It clashes on two points as a theory of consciousness and on none as a theory of awareness. Its nested levels fit the author's thought that the fundamental may have levels of its own.
+
 ### Constraint ledger
 
 Against the [physics held fixed](../README.md#physics-held-fixed):
@@ -99,6 +116,8 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** With section 5, attention as selection (here, precision). With section 18, priors and precision drive mechanism M6 (rendering on the receiver's side). With section 16 and section 19 (parallel 5), the blanket meets the horizon and the holographic screen. With section 20, expectation (a prior) is the ordinary explanation of presentiment. With section 9, perception is a model and not a copy.
 
 **Where it conflicts.** Section 5: no threshold. Section 2: function is not enough for IIT. Section 9: Hoffman says fitness beats truth, while free energy rewards models that track hidden causes. Section 19: the cosmic horizon has no active states, so it is not a blanket in this sense.
+
+**Added in version 1.10.0.** Section 56 puts a price on felt time, which gives a moment a best length. Section 55 has trances in which the guess "I am doing this" fails and awareness stays. Section 59 disagrees at the root.
 
 ### Toys
 

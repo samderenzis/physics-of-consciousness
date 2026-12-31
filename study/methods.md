@@ -4,7 +4,7 @@ A reader cannot judge a review without knowing how its material was chosen. This
 
 ### How sources were chosen
 
-Sections 1 to 12 and 25 to 30 take the theories that have a current research literature, a named proponent and at least one published empirical test or formal statement. Sections 13, 14, 17, 20 and 22 take the anomalous claims that come up most often and have a quantitative literature to argue with, so that the physics can be worked out rather than asserted. Sections 15, 16, 18, 19, 21, 23 and 24 are this study's own constructions, and nothing in them is a finding.
+Sections 1 to 12 and 25 to 30 take the theories that have a current research literature, a named proponent and at least one published empirical test or formal statement. Sections 13, 14, 17, 20, 22, 40 to 42 and 60 to 62 take the anomalous claims that come up most often and have a quantitative literature to argue with, so that the physics can be worked out rather than asserted. Sections 15, 16, 18, 19, 21, 23, 24, 45 to 54 and 56 to 59 are this study's own constructions, and nothing in them is a finding. Sections 40 to 61 were researched side by side in one week of December 2026 and joined up afterwards, so where two of them agree the agreement is partly built in. Many of their sources were read as abstracts or summaries, and the sources list says which.
 
 For each claim the study tries to reach the primary source: the paper that reports the measurement, not a review that mentions it, and not a popular account. Where a figure could only be found quoted at second hand, the study says so in the sentence that uses it.
 
@@ -30,9 +30,9 @@ The **evidence grade** says what kind of record stands behind it, and it is the 
 | **Expert statement** | A signed declaration or consensus statement by named researchers, not a measurement. |
 | **First-person report** | Something a person reports having noticed, their own or another's. It can establish that an experience was had and what it was like, and it is often the first notice anyone takes of a thing worth measuring. It cannot by itself choose between explanations of that experience, because memory reorganises around what happened next and near misses go unrecorded. A report made before the outcome was known, dated, with its confidence and its misses, carries more than one made after. |
 
-Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 264 graded lines, 153 of them in the evidence lists, and 7 lines reporting an absence, with 61 sources graded in both places. Those four numbers were counted by hand until 18 December, when the total proved six too high; a test now holds the sentence to the gate's own tally, so it cannot drift again. It has already caught the sentence four times since, on 22 December, when four rounds added graded lines and sources. The gate has had two blind spots of its own, both found by watching the cross-check fail to rise when a source was added to both places. It could not see a surname of fewer than three letters, fixed on 18 December, and it read only a bullet’s first physical line, so every citation past the first wrap was invisible, fixed the same day. Neither had hidden a disagreement, and the second brought four more sources under the check. The gate pairs a source by surname and year, and until 18 December it could not see a surname of fewer than three letters, so sources such as Hu et al. (2020) were passing unchecked; it now matches those in the two forms a citation takes, and no disagreement was hiding behind them.
+Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 494 graded lines, 308 of them in the evidence lists, and 26 lines reporting an absence, with 107 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
 
-The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 to 6, and labelled Contested since 25 December 2026 because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
+The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 and 12, and labelled Contested because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
 
 ### What a verify mark means
 
@@ -44,8 +44,7 @@ Each toy is a small program that makes one quantitative point about a section's 
 
 ### Reproducibility
 
-Everything here is rebuilt from source by the commands in [Running the toys](running.md#running-the-toys). Every toy takes a seed and prints it, the default is 0, and `python run_toys.py all --seed 7` reruns the set on another seed. The figures in this document were generated by the toys that precede them, in the run that built this draft. The document itself, including every number quoted from a toy, is generated by `python tools/build_readme.py`, so a number in the text and the output block above it cannot drift apart. That covers a
-figure the build embeds. A figure a section states in its own prose is held a second way:
+Everything here is rebuilt from source by the commands in [Running the toys](running.md#running-the-toys). Every toy takes a seed and prints it, the default is 0, and `python run_toys.py all --seed 7` reruns the set on another seed. The figures in this document were generated by the toys that precede them, in the run that built this draft. The document itself, including every number quoted from a toy, is generated by `python tools/build_readme.py`, so a number in the text and the output block above it cannot drift apart. That covers a figure the build embeds. A figure a section states in its own prose is held a second way:
 each of the 28 toy blocks whose figure a section quotes is compared, in the test suite,
 with what its own module's helpers compute, so the number the prose states and the number
 a test pins are one number. The other 11 blocks return an intermediate no section quotes,
@@ -99,12 +98,12 @@ plans with their sample sizes priced.
 
 A long document contradicts itself one rewrite at a time. A figure is corrected
 in the section that owns it and left standing in the section that borrowed it,
-and nothing in the prose shows that the two no longer agree. 104 quantities
+and nothing in the prose shows that the two no longer agree. 106 quantities
 in this study are stated in more than one place, or are a measured constant that
 several sections price their arguments against, so they are kept in one file,
-`docs/source/shared.tsv`, with the sections that state each one. A second gate, `tools/check_claim_sources.py`, holds the other end of the same problem: every author-year citation in the claims table has to appear in the sources list, and every reference to a toy, 628 of them across these pages, has to point at a toy that is on disk. It also reports the sources list's own entries that nothing else in the study names, which is how four citations missing from the prose were found. A third, `tools/check_limits_figures.py`, does the same for the per-toy limits notes: every toy has to have one, and a figure a note quotes that its toy does not hold is reported for reading. That found a percentage stated from the wrong base, where two notes described one gap as 14.5 per cent in both directions.
+`docs/source/shared.tsv`, with the sections that state each one. A second gate, `tools/check_claim_sources.py`, holds the other end of the same problem: every author-year citation in the claims table has to appear in the sources list, and every reference to a toy, 966 of them across these pages, has to point at a toy that is on disk. It also reports the sources list's own entries that nothing else in the study names, which is how four citations missing from the prose were found. A third, `tools/check_limits_figures.py`, does the same for the per-toy limits notes: every toy has to have one, and a figure a note quotes that its toy does not hold is reported for reading. That found a percentage stated from the wrong base, where two notes described one gap as 14.5 per cent in both directions.
 
-The same question can be asked of the study's own falsifiers, and the answer is worth printing. The 39 sections list 187 of them. 158 state a number or a formula a measurement could come out against, four of them a magnitude written in words rather than digits, such as picotesla or the Earth's field. Nine say outright that nothing is predicted, which is the honest answer for pure panpsychism, for the free energy principle as a principle, and for an idle hidden property, and each is labelled. A further 8 would be settled by one clear instance, because no sample is involved: a logical requirement, an existence challenge, or a single decisive observation. Asking those for a sample size is asking the wrong question, so the gate now records each one with its reason. The remaining 12 give a direction without a magnitude: they say an effect should appear or a region should carry the content, and a null result of any size would read as a failure to find rather than as a refutation. Open check 46 keeps them as work to do. Section 30's indicator audit was the first one sized, then section 20's four and then sections 17, 31 and 34's, then the batch in sections 1, 2, 8, 10 and 19, because in each case the arithmetic was already in the study. Where it was not, the reason is recorded rather than a number invented.
+The same question can be asked of the study's own falsifiers, and the answer is worth printing. The 89 sections list 401 of them. 345 state a number or a formula a measurement could come out against, four of them a magnitude written in words rather than digits, such as picotesla or the Earth's field. 17 say outright that nothing is predicted, which is the honest answer for pure panpsychism, for the free energy principle as a principle, for an idle hidden property for a push aimed at single events, and for two versions of the author's view, and each is labelled. A further 18 would be settled by one clear instance, because no sample is involved: a logical requirement, an existence challenge, or a single decisive observation. Asking those for a sample size is asking the wrong question, so the gate now records each one with its reason. The remaining 21 give a direction without a magnitude: they say an effect should appear or a region should carry the content, and a null result of any size would read as a failure to find rather than as a refutation. Open check 46 keeps them as work to do. Section 30's indicator audit was the first one sized, then section 20's four and then sections 17, 31 and 34's, then the batch in sections 1, 2, 8, 10 and 19, because in each case the arithmetic was already in the study. Where it was not, the reason is recorded rather than a number invented.
 `tools/check_shared.py` fails if any of those sections stops stating its figure,
 and fails if any page of the study states a figure this study has retired, so a
 corrected number cannot come back. The scan reaches the claims table, the
@@ -129,7 +128,9 @@ file was written and then widened, and they are listed in
 | 1.26 | how far 1.4 kg at the Margolus-Levitin bound clears the search | 33 |
 | 34.5 | orders by which synaptic rates fall short of the search | 32, 33 |
 | 1 mV/mm | the measured field that changes spiking | 04, 13, 22 |
-| 1.31 mV | a neuron's own thermal noise as a gradient per mm | 04 |
+| 0.11 mV/mm | a neuron's own thermal noise as a field, at the measured CA1 coupling | 04 |
+| 0.12 | mV a field of 1 mV/mm moves a CA1 soma (Bikson et al. 2004) | 04 |
+| 0.48$ mm | size of two hidden dimensions at a true scale of 1 TeV | 36 |
 | 0.268 | mV/mm the everyday claim needs at 10 bits a second | 13 |
 | 3,815 | times the laboratory claim sits under the detection floor | 13, 22 |
 | 98,600 | times distance independence fails the everyday claim | 13 |
@@ -140,23 +141,23 @@ file was written and then widened, and they are listed in
 | 245 trials | trials to settle the pool-size curve at 64 choices | 32, 33 |
 | 0.67 | nanoseconds for the horizon to cross a head | 16 |
 | 1.8\times10^4 | bits a half-hour session can report | 16, 32 |
-| 369.82 | the solar system's speed through the CMB in km/s (Planck 2020) | 22, 33 |
+| 369.82 | the solar system's speed through the CMB in km/s (Planck 2020) | 22, 33, 62 |
 | 25 ms | one gamma cycle, the study's unit of a conscious moment | 01, 05, 16, 21, 31 |
-| 40 Hz | the gamma band the field arguments are priced at | 01, 13, 22, 31 |
+| 40 Hz | the gamma band the field arguments are priced at | 01, 13, 22, 31, 62 |
 | 1.4 kg | the brain's mass, used in every bound on it | 16, 22, 32, 33 |
 | 0.3 s | how long conscious access takes | 05, 16, 20, 31 |
 | 100 Hz | a neuron's own bandwidth | 04, 13, 22 |
 | 310 K | body temperature, for every thermal figure; 37 C is 310.15 K and the study rounds to 310 throughout, which moves no figure here | 04, 08 |
 | 1.84 bits | the 4-node XOR ring on the toy measure, against PyPhi | 02, 16 |
-| 32 % | the hit rate the ganzfeld meta-analyses report | 13, 18, 20, 22, 32 |
+| 32 % | the hit rate the ganzfeld meta-analyses report | 13, 18, 20, 22, 32, 62 |
 | 49.89 % | the Transparent Psi Project's result | 13, 18, 20 |
-| 12,742 km | the antipodal baseline | 22 |
-| 42.5 ms | light delay across the Earth | 22 |
-| 52.4 | microseconds two frames disagree by, antipodal | 22, 33 |
+| 12,742 km | the antipodal baseline | 62 |
+| 42.5 ms | light delay across the Earth | 22, 62 |
+| 52.4 | microseconds two frames disagree by, antipodal | 22, 33, 62 |
 | 2.9\times10^{42} | the Bekenstein ceiling on a brain, in bits | 16 |
 | 74.1 | the preferred-frame offset on Salart's 18 km baseline, in ns | 22 |
-| 4.83 | trials to resolve the swing against a 30 ms button press | 22 |
-| 1.34 | trials to resolve the swing against a 5 ms EEG marker | 22 |
+| 4.83 | trials to resolve the swing against a 30 ms button press | 62 |
+| 1.34 | trials to resolve the swing against a 5 ms EEG marker | 62 |
 | 1.31 m/s | slowest measured cortical conduction velocity (Swadlow 1990) | 34 |
 | 12.92 m/s | fastest of the same four fibre classes (Swadlow 1990) | 34 |
 | 5.803 | bits a second a non-linear term below 2.4e-26 eV can carry | 22 |
@@ -195,13 +196,13 @@ file was written and then widened, and they are listed in
 | 42.4 % | smallest mediumship hit rate that test could catch at 80 % power | 18 |
 | 17.61 % | one-sided 95 % upper bound on the mediumship hit rate from the 1 of 25 reported | 18 |
 | 1.2336 | the Earth's speed in the CMB rest frame, in units of c, times 10^-3 | 22 |
-| 42.5 $c$ | speed bound a 1 kHz two-site recording across the Earth could set | 22 |
-| 235 times | how much stronger the optical speed bound is than the best a two-site EEG test could give | 22 |
+| 42.5 $c$ | speed bound a 1 kHz two-site recording across the Earth could set | 62 |
+| 235 times | how much stronger the optical speed bound is than the best a two-site EEG test could give | 62 |
 | 10^{-3} | the amplitude both threshold integrations start from, which is what sets the slowing exponent they report | 14, 29 |
-| 1,106 | trials a cell to tell two hit rates apart at two-sided alpha 0.005 | 22, 32 |
-| 966 | the same contrast at one-sided alpha 0.005, the convention sections 13 and 32 use | 22, 32 |
-| $1.649\times10^{5}$ km | separation inside which a 550 ms lead orders the two events in every frame | 22 |
-| 131 times | how far a GPS-held clock clears what the timing arm needs | 22 |
+| 1,106 | trials a cell to tell two hit rates apart at two-sided alpha 0.005 | 32, 62 |
+| 966 | the same contrast at one-sided alpha 0.005, the convention sections 13 and 32 use | 32, 62 |
+| $1.649\times10^{5}$ km | separation inside which a 550 ms lead orders the two events in every frame | 62 |
+| 131 times | how far a GPS-held clock clears what the timing arm needs | 62 |
 | 1,198 | four-choice trials in the 1999 ganzfeld meta-analysis (Milton & Wiseman) | 13, 15, 18, 32, 34 |
 | 37,836 | preregistered trials in the Transparent Psi Project (Kekecs et al. 2023) | 13, 18, 20 |
 | 655 | prefrontal electrodes in the 2025 adversarial test's offset analysis | 02, 05, 34 |
@@ -218,6 +219,6 @@ file was written and then widened, and they are listed in
 | 13.8 | the age of the universe in Gyr, written as billion years in section 19 | 19, 32 |
 | 17.8 °C | the cortical temperature at electrocerebral silence, plus or minus 4 | 08, 31 |
 | 38.6 µm | the shortest length scale gravity has been tested to (Lee et al. 2020) | 22, 23 |
-| 65.7 dB | a screened room's attenuation at 1 MHz, the figure the null-field argument uses | 13, 22 |
+| 65.7 dB | a screened room's attenuation at 1 MHz, the figure the null-field argument uses | 13, 62 |
 | 8.14 mT | the classic magnetophosphene threshold at 20 Hz | 12, 31 |
 | 355 | of the 357 bits of a target's address that the pool supplies, not the channel | 32, 33 |

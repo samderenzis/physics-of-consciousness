@@ -1,0 +1,5 @@
+DOES THE TEACHING DO IT? base rate 15 %, odds times 2.01 makes it 26 %
+  teaching matters at all                   420 people finishing for 80 % power (simulation gives 81 %)
+  teaching matters only with practice     1,852 people finishing for 80 % power (simulation gives 81 %)
+  only 31 % finished in the Cambridge trial, so enrol 1,373 and 6,053
+  if the effect were odds times 3: 160 and 728 finishing

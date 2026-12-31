@@ -1,0 +1,9 @@
+The brain test: does something extra come back from a round trip when people are awake?
+  Test 1, all: awake 0.135, sedated 0.104, higher awake in 14 of 20, p = 0.071  <- the planned test
+  Test 1, theta: awake 0.120, sedated 0.099, higher awake in 13 of 20, p = 0.139
+  Test 1, alpha: awake 0.177, sedated 0.124, higher awake in 13 of 20, p = 0.011
+  Test 1, beta: awake 0.122, sedated 0.082, higher awake in 13 of 20, p = 0.041
+  Test 2, all: awake 0.135, sedated 0.098, higher awake in 14 of 18, p = 0.030
+  Test 2, theta: awake 0.112, sedated 0.092, higher awake in 12 of 18, p = 0.019
+  Test 2, alpha: awake 0.134, sedated 0.112, higher awake in 10 of 18, p = 0.152  <- the planned test
+  Test 2, beta: awake 0.115, sedated 0.093, higher awake in 13 of 18, p = 0.033

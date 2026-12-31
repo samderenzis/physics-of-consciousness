@@ -1,0 +1,8 @@
+1,000 deciding cells       growth powers that survive all three limits: 0; without the magnet: none
+all cells of the cortex    growth powers that survive all three limits: 0; without the magnet: from 10.6
+every molecule in a brain  growth powers that survive all three limits: 0; without the magnet: from 0.8
+test T6: growth laws left if a superconductor counts as joined: 0
+spots, if sharing goes as likeness multiplied over 100 parts:
+  two strangers, parts 90 % alike    2.7e-05
+  the same person a year on, 99 %    0.37
+  you a second ago, 99.99 %          0.99

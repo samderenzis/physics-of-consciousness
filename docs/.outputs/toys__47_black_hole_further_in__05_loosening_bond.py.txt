@@ -1,0 +1,38 @@
+place                               compactness   pull (g)  tide (1/s^2)  out of step  (L/curvature)^2
+Earth's surface                        6.96e-10          1      3.08e-06     6.96e-10          7.7e-25
+Sun's surface                          2.12e-06         28      7.88e-07     2.12e-06            2e-25
+white dwarf (0.6 suns, 8,900 km)       9.96e-05   1.03e+05         0.226     9.96e-05          5.7e-20
+neutron star (1.4 suns, 12 km)            0.172   1.32e+11      2.15e+08         0.19          5.4e-11
+horizon, 10 suns                            0.5   1.55e+11      1.03e+08            1          2.6e-11
+horizon, Sgr A*                             0.5   3.61e+05      0.000557            1          1.4e-22
+horizon, M87*                               0.5        239      2.44e-10            1          6.1e-29
+  The Sun beats Earth on compactness and pull and loses on tide, and the three horizons share one
+  compactness while their tides differ 4e+17 times. So 'strong gravity' is not one thing.
+
+Which of them could make one mind more malleable?
+  compactness: no. Earth already sits deeper in the Sun's well than in its own
+    (9.9e-09 against 7e-10), and nobody can feel it, because we fall freely round the Sun.
+  pull: only through the body. Pilots lose consciousness at a few g because blood drains, not because of g itself.
+  tide: yes, and it is the only one a lone mind can meet in free fall. But the brain goes first:
+    nerves fail at k = 120; space bends on the scale of a head only at k = 4.0e+18, 3e+16 times more,
+    0.33 ns before the end against 61 ms. A gentle dial for a lone mind is never reached alive.
+
+Where a brain arrives whole
+  undamaged at the horizon: hole above 9.3e+03 suns (7.4e+03 to 1.4e+04 with the spread in tissue stiffness)
+  without a tug worth noticing: above 4.3e+04 suns; inner ear quiet too: above 3.1e+05 suns
+
+The version that survives: gravity loosens the bond between places, smoothly
+    0.1% out of step at compactness 0.000999, 1001 GM/c^2 from the centre
+    1.0% out of step at compactness 0.00995, 100.5 GM/c^2 from the centre
+   10.0% out of step at compactness 0.095, 10.53 GM/c^2 from the centre
+   50.0% out of step at compactness 0.375, 2.667 GM/c^2 from the centre
+  with a grip of 10% (illustrative) a noiseless bond lets go at one place, compactness 0.095;
+    with noise 0.01 it fades over a factor of 5.4 in compactness, with no special place in it
+    with noise 0.05 it fades over a factor of 10.5 in compactness, with no special place in it
+  Gravity supplies the smooth part. Whether a mind changes gradually or snaps is set by the bond, not the hole.
+
+What already limits a response to compactness
+  clocks: atoms do not change with depth to 7.2e-07 of the potential change (Ashby et al. 2018, two sigma)
+  people: the Sun's potential here swings 3.3e-10 every year. A yearly change under 1 % in how anyone thinks
+  limits a direct response only to 3e+07 times that swing. Space station against ground: 2e+08.
+  So daily life excludes almost nothing here. The clock result and free fall do the excluding, not experience.

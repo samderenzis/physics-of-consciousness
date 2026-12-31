@@ -31,6 +31,6 @@ what the 1951 result can and cannot support
   the refined claim states a depth and a component, which makes it testable: a
   conductor spanning the full 2.5 mm, not a foil on the pia, is the
   experiment the theory has still not had, and it is the same shielding logic
-  section 22 applies to a telepathic carrier
+  section 62 applies to a telepathic carrier
   the threshold the shunt has to cross is section 4's 1 mV/mm, which is
   a property of tissue, so a weaker field is not rescued by a better conductor

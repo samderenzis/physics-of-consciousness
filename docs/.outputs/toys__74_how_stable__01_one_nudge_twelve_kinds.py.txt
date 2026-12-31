@@ -1,0 +1,21 @@
+One nudge, twelve kinds of thing
+
+   kind                     group          left alone    small nudge   large nudge    (share left changed)
+   at its lowest            stable            stays           0 %        100 %
+   a kept amount            stable            stays           0 %          0 %
+   a knot                   stable            stays           0 %         75 %
+   no handle to push        stable            stays           0 %          0 %
+   restless                 not stable      changes           0 %        100 %
+   on an edge               not stable        stays         100 %        100 %
+   stable while moving      not stable        stays           0 %         82 %
+   slowly fading            not stable      changes           0 %          0 %
+   outside time             beyond both       stays           0 %          0 %  by definition
+   steady only on average   beyond both       stays           0 %          0 %
+   undecided                beyond both       stays         100 %        100 %  by definition
+   keeps repairing itself   beyond both       stays           0 %         96 %
+
+   nothing at all changes: a kept amount, no handle to push, outside time, steady only on average
+   the smallest touch decides: on an edge, undecided
+   'A kept amount' keeps its total and not its place. 'Steady only on average' has parts that never rest.
+
+In one line: 4 of 12 kinds can't be changed by either nudge, and 2 are decided by the smallest.

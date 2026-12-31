@@ -1,0 +1,18 @@
+Falling through the levels, and the stretching room: two odd geometries and what a traveller sees
+check: rays followed step by step against x = z tan(angle / 2)
+   20 deg: lands at 0.1763, formula 0.1763
+   60 deg: lands at 0.5774, formula 0.5774
+  100 deg: lands at 1.1918, formula 1.1918
+7 levels: the light goes from 0.9 to 90 degrees either way
+  half its final size after 82 % of the trip through the levels, 98 % through flat space (section 14: a wave on the brain, 84 %; a throat, 99 %)
+  through the levels                           TUNNEL in 31 of 40 frames, light radius 1.3 to 40.6 deg, grows
+  dull: through flat space                     TUNNEL in 34 of 40 frames, light radius 1.3 to 29.5 deg, grows
+trips of 1 to 12 levels by dice: 190 of 200 hold a tunnel for five frames
+the pull: in this space things fall toward the whole, so the light in the detail is behind a falling traveller
+  away from the beginning (one way shrinks, two grow) TUNNEL in 21 of 40 frames, light radius 27.9 to 1.3 deg, does not grow
+  back toward the beginning, sky lit late      no tunnel (not round; 0 of 40 frames pass)
+  running the first film backwards             TUNNEL in 21 of 40 frames, light radius 1.3 to 27.9 deg, grows
+  uneven case, powers -2/7, 3/7, 6/7           no tunnel (not round; 3 of 40 frames pass)
+  dull: the same every way                     no tunnel (too wide; 0 of 40 frames pass)
+  light radius after stretches of 10, 100 and 1000: 3.8, 0.6, 0.6 degrees, and the same again exactly behind
+powers, distance and direction of time by dice: 131 of 300 make a tunnel, 0 grow

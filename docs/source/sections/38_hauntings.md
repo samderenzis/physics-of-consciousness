@@ -8,20 +8,20 @@ The traditions around hauntings carry physical claims, and physical claims can b
 
 Four results came out of the arithmetic, and three of them were not what was expected.
 
-First, **neither tradition screens anything, though not for the reason this study first gave.** The arithmetic here was wrong until 25 December 2026 and is corrected in place. Counting only what the water absorbs, a 1 cm film of seawater takes 0.39 dB off a megahertz field. Counting the reflection at its surface, which is the larger term and was missing, the same unbroken film takes 20.36 dB, so a continuous sheet of brine *would* screen that band. What the practice is not is a continuous sheet: a flicked droplet film of 0.1 mm gives 0.78 dB, and drops land in corners rather than over walls, so a field goes round them as it goes through a window. The conclusion survives and the reason for it changes, from thickness to coverage (toy 01). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 02). If either practice works, screening is not how.
+First, **neither tradition screens anything, though not for the reason this study first gave.** The arithmetic here was wrong until 25 December 2026 and is corrected in place. Counting only what the water absorbs, a 1 cm film of seawater takes 0.39 dB off a megahertz field. Counting the reflection at its surface, which is the larger term and was missing, the same unbroken film takes 20.36 dB, so a continuous sheet of brine *would* screen that band. What the practice is not is a continuous sheet: a flicked droplet film of 0.1 mm gives 0.78 dB, and drops land in corners rather than over walls, so a field goes round them as it goes through a window. The conclusion survives and the reason for it changes, from thickness to coverage (toy 38.1). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 38.2). If either practice works, screening is not how.
 
-Second, **the two traditions predict opposite effects** under the mechanism that would otherwise fit best. Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air, while smoke *removes* small ions. So if a fragile coherent pattern is destroyed by free charges, salt water should work and smoke should make things worse. If both work, that mechanism is out. Two folk practices sitting side by side turn into a discriminating experiment, and that is the most useful thing in this section (toy 02).
+Second, **the two traditions predict opposite effects** under the mechanism that would otherwise fit best. Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air, while smoke *removes* small ions. So if a fragile coherent pattern is destroyed by free charges, salt water should work and smoke should make things worse. If both work, that mechanism is out. Two folk practices sitting side by side turn into a discriminating experiment, and that is the most useful thing in this section (toy 38.2).
 
 Third, **the standard sceptical account is no better evidenced than the claim it replaces.** Tandy's infrasound paper calculated 19 Hz from the room's dimensions rather than measuring it, called the calculation "quick and dirty", and measured no amplitude at all, having nothing to measure it with; the level at which 15 to 20 Hz effects appear in the literature it cites is 125 to 137.5 dB, which is a jet engine. One person saw the figure. This study reports that rather than repeating the account as settled.
 
-Fourth, **the torch is not a knife edge.** Closing a 10 µm contact against a light spring costs 2.5 nJ, which is 6 × 10¹¹ thermal quanta, so a flickering torch is not an example of a small nudge at a tipping point and this section does not get to use it as one. Meanwhile 3.6 K of warming expands an aluminium body enough to close that gap by itself, which a hand supplies in a minute (toy 04).
+Fourth, **the torch is not a knife edge.** Closing a 10 µm contact against a light spring costs 2.5 nJ, which is 6 × 10¹¹ thermal quanta, so a flickering torch is not an example of a small nudge at a tipping point and this section does not get to use it as one. Meanwhile 3.6 K of warming expands an aluminium body enough to close that gap by itself, which a hand supplies in a minute (toy 38.4).
 
 ### What salt water is, and is not
 
 Salt is the whole physical content of "salt water, not water": seawater conducts 100 times better than tap water, so its skin depth is 10 times shorter. Beyond that the substance is ordinary, and three things follow that the practice itself does not predict.
 
 - **Foil should work better.** Aluminium foil's skin depth at 1 MHz is 2,646 times shorter than seawater's, and a sheet of it is continuous where a sprinkle is not, so kitchen foil screens what a bucket of brine screens. Foil is the control the practice has never been tested against.
-- **Fresh water should work measurably, not not at all.** Its skin depth is ten times seawater's, so a droplet film attenuates 96 times less than brine, while an unbroken 1 cm sheet, where reflection dominates, attenuates only 26 times less. Either way the prediction is a graded difference and not an on-or-off one, which is what a blind comparison would show. This read "a tenth as well" until 25 December 2026, which was the ratio of skin depths rather than of attenuations.
+- **Fresh water should work a little, rather than not at all.** Its skin depth is ten times seawater's, so a droplet film attenuates 96 times less than brine, while an unbroken 1 cm sheet, where reflection dominates, attenuates only 26 times less. Either way the prediction is a graded difference and not an on-or-off one, which is what a blind comparison would show. This read "a tenth as well" until 25 December 2026, which was the ratio of skin depths rather than of attenuations.
 - **The protection should lapse when the corner dries.** Dried sodium chloride is an insulator; it conducts only dissolved or molten. A sprinkled corner stops conducting as soon as the water goes.
 
 What a conductor cannot touch at any thickness: a magnetic field below a kilohertz, which needs mu-metal; gravity or any scalar coupled to mass; a neutrino, which 170 m of seawater barely affects; and a quantum outcome, which is not a field in the room for a conductor to act on. Of the six channels in the interface table, a conductor blocks one well, and it is the megahertz band that no account of hauntings proposes.
@@ -38,7 +38,7 @@ So there is an ordinary account with teeth: if some haunting reports come from m
 
 ### Why changing a room's electricity could interfere
 
-Five mechanisms could connect a room's electrical state to a leak, and they predict different things (toy 02).
+Five mechanisms could connect a room's electrical state to a leak, and they predict different things (toy 38.2).
 
 | Mechanism | What it needs | Salt water | Smoke | What it predicts |
 |---|---|---|---|---|
@@ -60,19 +60,19 @@ Seven arms settle it: salt water earthed and insulated, fresh water earthed, foi
 
 These are not variations of one claim. A thin spot says place and not time, a quiet floor says time and not place, an anchor says person and neither. A hundred logged cases with locations and timestamps would separate them, and a hundred such cases exist in the popular literature without the locations or the timestamps.
 
-**Build and release splits in two, and the split is testable.** A plain store with a threshold gives a typical event size and couples the waiting time to the next event's size at r = +0.96. A system poised at its own critical point, modelled as a critical branching process, gives a genuine heavy tail: cascades from 1 to over 100,000, a ratio above 50,000 to the median, with 38 % stopping at the first step. The heavy tail that gets quoted belongs to the second and not the first, and the branching process is also section 19's model for neuronal avalanches, so the two sections share a mechanism and not merely a word (toy 03).
+**Build and release splits in two, and the split is testable.** A plain store with a threshold gives a typical event size and couples the waiting time to the next event's size at r = +0.96. A system poised at its own critical point, modelled as a critical branching process, gives a genuine heavy tail: cascades from 1 to over 100,000, a ratio above 50,000 to the median, with 38 % stopping at the first step. The heavy tail that gets quoted belongs to the second and not the first, and the branching process is also section 19's model for neuronal avalanches, so the two sections share a mechanism and not merely a word (toy 38.3).
 
 **How the outline fits it.** The cycle is one mechanism rather than an extra feature. A faint steering, too weak to notice moment to moment, loads a system toward a tipping point: charge in dry air, stress in a joint, tension in a person's nervous system. The system then releases its own stored energy when nudged at that point. Steering without energy, acting at thresholds, and arriving in bursts become one thing, which builds its own tipping points and then tips them. If the store is a person, the cycle predicts events following that person's emotional build-ups, which is testable against any log that records both.
 
 ### The recorder, and the voice nobody heard
 
-The usual argument is that a recorder is far more sensitive than the ear. It is not. Johnson noise in a 2 kΩ input over 20 kHz is 0.814 µV, giving an electrical floor of 3.3 × 10⁻¹⁶ W, which sits 8.3 times *above* the ear's threshold power of 4.0 × 10⁻¹⁷ W over an eardrum (toy 04).
+The usual argument is that a recorder is far more sensitive than the ear. It is not. Johnson noise in a 2 kΩ input over 20 kHz is 0.814 µV, giving an electrical floor of 3.3 × 10⁻¹⁶ W, which sits 8.3 times *above* the ear's threshold power of 4.0 × 10⁻¹⁷ W over an eardrum (toy 38.4).
 
 The better argument is different and predicts more. A leak coupling into the wiring, the capsule's coil or the preamp bypasses the air entirely, so the sensitivity comparison is the wrong comparison: a voice induced in a preamp never moved air, and no ear in the room could have heard it however sensitive. That version predicts the voice should appear on a channel whose microphone is disconnected, and clips of a few words rather than continuous speech, if the coupling is resonant and brief. It also still needs a patterned source, which is the anchor idea and the heaviest part of the claim.
 
 The ordinary accounts, named plainly: auditory pareidolia with priming, stray broadcast radio demodulated by a non-linear junction, handling noise, compression artefacts, and selection, since a broadcast programme shows the clips it chose.
 
-Seven arms separate them (toy 04). The important asymmetry: a Faraday cage removes a genuine electrical leak and stray radio together, so a cage alone proves nothing, and a dummy recorder with no microphone is what tells the two apart.
+Seven arms separate them (toy 38.4). The important asymmetry: a Faraday cage removes a genuine electrical leak and stray radio together, so a cage alone proves nothing, and a dummy recorder with no microphone is what tells the two apart.
 
 ### The torch, and the yes-or-no answers
 
@@ -86,7 +86,7 @@ And the arithmetic goes against the idea here. 6 × 10¹¹ thermal quanta is not
 
 Objects thrown and people touched are core reported features, not footnotes, and they strain the picture harder than anything else here, because throwing a cup takes real energy.
 
-A 100 g cup lifted a metre and thrown at 1 m/s costs 1.031 J, which is 2.5 × 10²⁰ thermal quanta (toy 05). Three ways of borrowing it:
+A 100 g cup lifted a metre and thrown at 1 m/s costs 1.031 J, which is 2.5 × 10²⁰ thermal quanta (toy 38.5). Three ways of borrowing it:
 
 - **From the room's heat, by selection.** One bit buys $k_BT\ln 2$, so 1.031 J needs 3.6 × 10²⁰ bits. The second law is satisfied, since the cost is paid in information, but the number is the objection: at 10¹⁵ perfect selections a second it would take 359,000 s of a whole brain to throw one cup.
 - **From static.** Dry air and a carpet put a person at 30 kV holding 45 mJ, which reaches a 4.4 g object. A paperclip, not a cup.
@@ -172,25 +172,25 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 ### Predictions and falsifiers
 
-- **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter and a sheet has no gaps. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 01).
-- **[S]** **Dried salt should stop working.** Sodium chloride conducts only dissolved. Falsified as a screening account if a dried corner protects as well as a wet one (**Derived here**, toy 01).
-- **[S]** **Salt and smoke must disagree.** Seawater raises free charge by 1.2 × 10¹⁷ and smoke lowers the air's ion count tenfold, so a coherence account predicts opposite effects. Falsified, as a coherence account, if both traditions work in the same direction in the seven-arm design (**Derived here**, toy 02).
-- **[S]** **A thin spot has sharp edges.** A tunnelling leak falls by 4.2 × 10⁻¹⁸ over 20 cm on a 1 cm decay length. Falsified if a map of reports to the nearest 10 cm shows a smooth gradient across a room rather than hard edges (**Derived here**, toy 03).
-- **[S]** **Build and release couples wait to size.** A plain store predicts r near +0.96 between the waiting time and the next event's size, and a typical event size; a near-critical system predicts a heavy tail and a weak coupling. Falsified, as a build-and-release account, by a logged case showing neither (**Derived here**, toy 03).
-- **[S]** **The voice appears on a disconnected channel.** If a leak couples into the electronics, it should reach a channel with no microphone attached. Falsified if a disconnected channel is always silent while a connected one is not, which would put the voice back in the air (**Derived here**, toy 04).
-- **[S]** **The torch closes itself at 3.6 K.** Falsified as an ordinary account if a contact held at a measured gap with the temperature logged still flickers when the body is held isothermal (**Derived here**, toy 04).
-- **[S]** **A cold spot is the wrong size.** One kelvin in a cubic metre is 1,170 times the energy a thrown cup needs. Falsified as a single transaction if both are ever measured together at those magnitudes (**Derived here**, toy 05).
-- **[P]** **Several witnesses, no camera.** Matching detail across witnesses who did not signal each other, recorded separately, with nothing on film, is the one reported outcome no ordinary account covers. Nobody has run the recording protocol that would establish it, so this stays a prediction with no attempt against it (**Derived here**, toy 05).
+- **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter and a sheet has no gaps. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 38.1).
+- **[S]** **Dried salt should stop working.** Sodium chloride conducts only dissolved. Falsified as a screening account if a dried corner protects as well as a wet one (**Derived here**, toy 38.1).
+- **[S]** **Salt and smoke must disagree.** Seawater raises free charge by 1.2 × 10¹⁷ and smoke lowers the air's ion count tenfold, so a coherence account predicts opposite effects. Falsified, as a coherence account, if both traditions work in the same direction in the seven-arm design (**Derived here**, toy 38.2).
+- **[S]** **A thin spot has sharp edges.** A tunnelling leak falls by 4.2 × 10⁻¹⁸ over 20 cm on a 1 cm decay length. Falsified if a map of reports to the nearest 10 cm shows a smooth gradient across a room rather than hard edges (**Derived here**, toy 38.3).
+- **[S]** **Build and release couples wait to size.** A plain store predicts r near +0.96 between the waiting time and the next event's size, and a typical event size; a near-critical system predicts a heavy tail and a weak coupling. Falsified, as a build-and-release account, by a logged case showing neither (**Derived here**, toy 38.3).
+- **[S]** **The voice appears on a disconnected channel.** If a leak couples into the electronics, it should reach a channel with no microphone attached. Falsified if a disconnected channel is always silent while a connected one is not, which would put the voice back in the air (**Derived here**, toy 38.4).
+- **[S]** **The torch closes itself at 3.6 K.** Falsified as an ordinary account if a contact held at a measured gap with the temperature logged still flickers when the body is held isothermal (**Derived here**, toy 38.4).
+- **[S]** **A cold spot is the wrong size.** One kelvin in a cubic metre is 1,170 times the energy a thrown cup needs. Falsified as a single transaction if both are ever measured together at those magnitudes (**Derived here**, toy 38.5).
+- **[P]** **Several witnesses, no camera.** Matching detail across witnesses who did not signal each other, recorded separately, with nothing on film, is the one reported outcome no ordinary account covers. Nobody has run the recording protocol that would establish it, so this stays a prediction with no attempt against it (**Derived here**, toy 38.5).
 - **[S]** **The honest failure mode.** A model that explains why something is not seen risks explaining anything. The commitments above are the ones that would count against it, and if the enhancer conditions raise nothing and the blockers lower nothing, this section's picture fails.
 
 ### Evidence for
 
-- **Derived here.** **[E]** A flicked droplet film of seawater, 0.1 mm thick, attenuates by 0.78 dB at 1 MHz, while an unbroken 1 cm sheet of the same water attenuates by 20.36 dB once the reflection at its surface is counted. So screening is excluded as the mechanism of the salt-water practice by the sprinkle's thinness and its gaps, not by anything about brine (toy 01).
-- **Derived here.** **[E]** Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air while smoke lowers the air's ion count, so the two traditions are opposites on the axis a coherence mechanism cares about (toy 02).
+- **Derived here.** **[E]** A flicked droplet film of seawater, 0.1 mm thick, attenuates by 0.78 dB at 1 MHz, while an unbroken 1 cm sheet of the same water attenuates by 20.36 dB once the reflection at its surface is counted. So screening is excluded as the mechanism of the salt-water practice by the sprinkle's thinness and its gaps, not by anything about brine (toy 38.1).
+- **Derived here.** **[E]** Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air while smoke lowers the air's ion count, so the two traditions are opposites on the axis a coherence mechanism cares about (toy 38.2).
 - **Peer-reviewed.** **[E]** According to PubMed, an hour of medicinal smoke cut airborne bacterial counts by over 94 %, with the effect holding 24 hours in a closed room, using a wood and herb mixture that was not sage or sweetgrass (Nautiyal, Chauhan & Nene 2007).
-- **Replicated.** **[E]** A double-blind replication of the magnetic-field apparatus found no relation between the field and reported experiences, and found suggestibility predicted them instead (Granqvist et al. 2005).
-- **Derived here.** **[E]** A recorder's electrical noise floor sits 8.3 times above the ear's threshold power, so the claim that a recorder is far more sensitive than the ear is false as usually stated (toy 04).
-- **Derived here.** **[E]** 3.6 K of warming expands a 12 cm aluminium body enough to close a 10 µm contact gap, which matches the reported flickering without anything further (toy 04).
+- **Peer-reviewed.** **[C]** A double-blind attempt to repeat the magnetic-field result found no relation between the field and reported experiences, and found suggestibility predicted them instead (Granqvist et al. 2005).
+- **Derived here.** **[E]** A recorder's electrical noise floor sits 8.3 times above the ear's threshold power, so the claim that a recorder is far more sensitive than the ear is false as usually stated (toy 38.4).
+- **Derived here.** **[E]** 3.6 K of warming expands a 12 cm aluminium body enough to close a 10 µm contact gap, which matches the reported flickering without anything further (toy 38.4).
 - **Expert statement.** **[S]** Tandy's own paper describes its frequency calculation as quick and dirty and states that no amplitude was measured, so the standard sceptical account rests on an unmeasured quantity (Tandy & Lawrence 1998).
 
 ### Criticism
@@ -217,7 +217,7 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 
 **With section 19.** The heavy-tailed version of build and release is a critical branching process, which is section 19's own model for neuronal avalanches. That makes the two sections share a mechanism rather than a word, and gives this one a reason to prefer the critical version: a brain near criticality is already the kind of system that produces those statistics.
 
-**With sections 13 and 22.** The shielding question is the same question. If a haunting is stopped by a conductor and telepathy is not, the two are not on the same channel, and the interface table says one of the two claims has to give. That is the cross-test this section exists to feed.
+**With sections 13, 22 and 62.** The shielding question is the same question. If a haunting is stopped by a conductor and telepathy is not, the two are not on the same channel, and the interface table says one of the two claims has to give. That is the cross-test this section exists to feed.
 
 **With section 27.** Every receiver-route result in this section is also an illusionism result. An image that dies on a glance, a presence felt at sleep onset, a touch with no mark: these are facts about perception either way, and the only thing that distinguishes a leak from an artefact of perception is content nobody could have known.
 

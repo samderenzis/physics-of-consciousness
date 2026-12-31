@@ -1,0 +1,14 @@
+MAP OF THE STATES (brain sign, then five things people report)
+  brain looks awake | says they were aware | sense of “me” | body edges | thoughts, sights, sounds | remembered afterwards
+  ordinary waking                  yes   yes   yes   yes   yes   yes   [everyone]
+  dreaming                        part   yes  part  part   yes  part   [textbook]
+  open body edges                  yes   yes  part  part  part   yes   [46 trained people, recorded]
+  no viewpoint                     yes   yes    no    no  part   yes   [7 of those 46]
+  awareness, almost no content     yes   yes    no    no    no   yes   [1,403 surveyed, few recorded]
+  aware in dreamless sleep          no  part  part     ?    no  part   [12 interviewed, 11 recorded]
+  reported gap (cessation)         yes    no    no    no    no    no   [3 people brief, 5 or fewer long]
+  dreamless sleep                   no    no    no    no    no    no   [textbook]
+  deep anaesthesia                  no    no    no    no    no    no   [textbook]
+  aware with no sense of me:  2 rows (no viewpoint, awareness, almost no content)
+  a sense of me with no awareness: 0 rows
+  what separates a reported gap from dreamless sleep: brain looks awake (none of the 5 reported columns does)

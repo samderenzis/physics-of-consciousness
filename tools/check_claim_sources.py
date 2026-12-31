@@ -46,9 +46,9 @@ NOT_AN_AUTHOR = {"Derived", "Recomputed", "Toy", "Toys", "Section", "Sections", 
 CITED_ANOTHER_WAY = {
     "Thomson": "section 11's table of abandoned ideas names him Kelvin, as the entry does",
     "National": "cited by its figure, the 1.7241 microhm-cm copper resistivity, in "
-                "section 22 and toy 22.3",
-    "UNESCO": "cited by its figure, 4.2914 S/m for standard seawater, in section 22 "
-              "and toy 22.3",
+                "section 62 and toy 62.3",
+    "UNESCO": "cited by its figure, 4.2914 S/m for standard seawater, in section 62 "
+              "and toy 62.3",
     "Phua": "section 30 cites the preprint by its arXiv identifier, 2512.19155",
 }
 

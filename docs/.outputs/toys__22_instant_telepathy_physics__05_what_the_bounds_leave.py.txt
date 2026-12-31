@@ -1,0 +1,91 @@
+
+what the torsion-balance bound leaves of a bulk shortcut
+  light across the Earth:                       42.50 ms
+  largest extra dimension still allowed:         30.0 um
+  longest gravitational Yukawa still allowed:    38.6 um
+  most such a bulk could shorten the path:   2.35e-12 of it (1e-13 s)
+  to shorten it outright the dimension would have to be 4.2e+11 times larger,
+  which is 1.27e+07 m, or wider than the Earth it was meant to cross.
+  separation at which such a bulk could matter: about 30 um
+  lightest mode such a dimension could carry:    6.578 meV (1.590e+12 Hz)
+  which is the bound read as a mass rather than a length, and it sits
+  far above any rhythm a brain runs, so nothing in a head can excite it.
+  (a flat compact bulk gives no shortcut at all: the brane path is already
+   the straight line, so a shortcut needs warping, and the warped case has
+   the same single length in it, bounded by the same experiment.)
+
+  the same bound read as a mass gap, not a length
+    first bulk mode at radius 30 um:  0.006578 eV  (1.590e+12 Hz)
+    its reduced Compton wavelength:   3.000e-05 m, which is the radius itself
+    a 40 Hz brain rhythm sits 3.976e+10 below that gap, so it excites no
+    travelling bulk mode and decays as exp(-z/R) instead:
+      across a head, 0.2 m   exponent 6.667e+03  (e-foldings)
+      a room, 10 m           exponent 3.333e+05  (e-foldings)
+      the Earth, 12,742 km   exponent 4.247e+11  (e-foldings)
+    so for any compact bulk at this bound the shortcut carries nothing at
+    brain frequencies, whatever its geometry, which is a stronger statement
+    than the path-length one above and does not assume a flat brane.
+    The escape is the zero mode, which is the ordinary four-dimensional
+    field and takes no shortcut, or an infinite warped bulk, which has no
+    gap and pays instead in coupling; this toy does not price that case.
+
+the rate ladder, as sections 13 and 32 state it
+  the published effect    9.913e-06 bits/s
+  a shared thought        1.000e+01 bits/s
+  one distant channel     1.329e+03 bits/s
+  the published effect is 0.0178 bits in a trial once a half hour
+
+what the strongest published bound leaves each framework, as a rate
+  signalling quantum mechanics: a non-linear term below 2.4e-26 eV is
+    5.80 pHz, so at most 5.803e-12 bits/s, one state every 5,460 years
+  any arriving carrier: the antipodal ceiling field 2.718e-06 mV/mm carries
+    1.066e-09 bits/s in a 100 Hz band, one bit every 29.7 years
+
+against the ladder, as a shortfall
+  rate wanted             signalling QM    any carrier
+  the published effect         1.71e+06       9.30e+03
+  a shared thought             1.72e+12       9.38e+09
+  one distant channel          2.29e+14       1.25e+12
+  so the smallest effect anyone has published is already over the non-linear
+  bound by 1.71e+06, and over the carrier ceiling by 9.30e+03
+
+  the carrier column is the fall-off result squared: the published effect needs
+  2.621e-04 mV/mm, which is 96.45 times the antipodal ceiling,
+  and 96.45 squared is 9.3034e+03 against the 9.3035e+03 above,
+  because at low signal capacity follows power and power follows the square
+
+  three of the eight frameworks carry no bound at all (hidden variables,
+  retrocausality, emergent spacetime), and three carry a bound on something
+  that is not a capacity: the torsion balance bounds a length for the bulk and
+  the leakage rows, and the two-photon experiments bound a speed for the frame,
+  so for six of the eight a rate cannot yet be asked for.
+  The bulk row is the exception among those six: read as a mass gap rather
+  than a length, the same bound puts the first travelling bulk mode at
+  1.590e+12 Hz, so a brain rhythm excites nothing that travels there and the
+  row is excluded outright rather than merely unbounded (see the bulk block).
+
+what the non-equilibrium route costs, priced from the claimed effects
+    ganzfeld, newest meta-analysis                6.80 points above 0.25 ->  9.07 % of maximal signalling
+    ganzfeld, as the positive reviews state it    7.00 points above 0.25 ->  9.33 % of maximal signalling
+    forced-choice precognition, Bem's meta-analysis  3.07 points above 0.50 ->  6.14 % of maximal signalling
+    the largest preregistered test                0.07 points above 0.50 ->  0.14 % of maximal signalling
+    Valentini's signal fraction runs from 0 to 100 per cent of outcomes as the
+    distribution leaves the Born rule, so these are the departures the matter
+    has to be carrying, up to 9.3 per cent for the strongest claim.
+    Two things follow, and they pull against each other.
+    First, in this route's favour: a few per cent is not an absurd number. The
+    route does not ask for a new force or a new dimension, and it is the only
+    published modification of physics that permits a usable signal at all.
+    Second, against it: non-equilibrium is a property of the particles, not of
+    their arrangement. The same carbon, oxygen and nitrogen is used in every
+    laboratory, so matter a few per cent out of equilibrium would show a few
+    per cent of departure from the Born rule in any experiment that used it,
+    and no experiment shows one. That is the same objection the configuration
+    argument meets elsewhere in this study, now with a number on it: the route
+    needs a property of brain matter that brain matter cannot have privately.
+    And the literature's own account of where non-equilibrium survives is
+    relics that decoupled in the early universe, not tissue built from matter
+    that equilibrated long before the Earth formed.
+
+[figure] the non-equilibrium route asks brain matter to sit up to 9.3 per cent out of quantum equilibrium,
+         a property of the particles rather than their arrangement, so the same matter would show it in any laboratory

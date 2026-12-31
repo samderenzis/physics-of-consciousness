@@ -1,0 +1,3 @@
+NAMING THE RIGHT ROUTE (1,500 pretend tests each)
+  55 % right: at 250 sessions the true route is named 86% of the time at worst; 90 % needs about 500 sessions
+  60 % right: at 250 sessions the true route is named 99% of the time at worst; 90 % needs about 125 sessions

@@ -30,13 +30,14 @@ Synchrony itself can arise through the field. Toy 4.4 uses the Kuramoto model, i
 ### Predictions and falsifiers
 
 - **[C]** Conscious perception should correlate with long-range synchrony more than with firing rate (McFadden 2020).
-- **[C]** Weak, phase-matched external fields should alter perception or decisions; the field needed should match the brain's endogenous field strength (roughly 1 mV/mm or less).
+- **[C]** Weak, phase-matched external fields should alter perception or decisions; the field needed should match the brain's endogenous field strength (about 1 mV/mm, and 2 to 4 mV/mm at the peaks of the slow oscillation in anaesthetised ferret cortex, Fröhlich & McCormick 2010).
 - **[C]** Disrupting field coupling without disrupting synapses should disrupt consciousness. Toy 4.3 prices it from both edges. A field above 1 mV/mm is such an intervention, and reaching it in a human brain needs 4 to 6 mA at the scalp, while conventional tACS and tDCS use 1 to 2 mA, so the usual dose falls short by a factor of 2 to 6 and a null below 4 mA tests the protocol rather than the theory. A second intracranial measurement puts the requirement lower: in ten epilepsy patients, 2 mA produced cortical fields reaching 0.8 V/m, which the authors call the lower limit of effectiveness in animal studies, so 1 mV/mm would take 2.5 mA, 1.6 to 2.4 times less than the first figure (Huang et al. 2017, abstract read). The likely reason is peak against target, since a peak somewhere in cortex is easier to reach than a stated field at a chosen place. Both readings are given because the conclusion survives either: a conventional 2 mA protocol falls short on both. The other edge cuts this theory: at a dose that does arrive, the field is changing spike timing directly, which every theory that cares about spiking also predicts, so a positive result is ambiguous as well. What separates them is the shape of the dose response, with the spiking change held fixed while the field's geometry is varied, and awareness expected to follow the geometry. That experiment has not been run, and this falsifier as it was written does not ask for it.
+- **[C]** The brain's own field should act on its own neurons at its own strength, which is the step everything else here needs. The test is to take the field away and leave the synapses alone: record from cortex, play back an equal and opposite field, and watch the rhythm. In ferret slices, feedback of that kind cut the field's peak from 0.95 to 0.46 mV/mm and made the lengths of the rhythm's active and silent phases vary 11 % more (Fröhlich & McCormick 2010, 8 slices). **Refuted** if the same halving in an intact, awake cortex leaves spike timing and the rhythm's regularity unchanged in a sample that would have shown that 11 % at 80 % power. This tests whether the field matters at all, and scalp stimulation does not test it.
 
 ### Evidence for
 
 - **Replicated.** **[E]** Ephaptic coupling is real: weak extracellular fields of the size the brain produces can entrain spike timing in cortical slices, most strongly below about 8 Hz (Anastassiou et al. 2011), and slow periodic activity in a mouse hippocampal slice crossed a complete cut at unchanged speed, failing only when the gap was widened to about 400 µm (Chiang et al. 2019). Modelling of auditory brainstem neurons finds field coupling "small but not negligible": millivolt-scale extracellular potentials shift spike thresholds and timing (Goldwyn & Rinzel 2016, arXiv:1508.01741). Toy 4.3 shows the mechanism: two leaky integrate-and-fire neurons whose spike-time offset falls from 13.6 ms to 0.8 ms as field coupling rises.
-- **Peer-reviewed.** **[E]** In ferret neocortical slices, weak sinusoidal and naturalistic fields within the range of in vivo field strengths enhanced and entrained the slow oscillation, and a field fed back from the network's own activity changed that activity, direct evidence of a loop between neurons and their own field (Fröhlich & McCormick 2010).
+- **Peer-reviewed.** **[E]** In ferret neocortical slices, weak sinusoidal and naturalistic fields within the range of in vivo field strengths enhanced and entrained the slow oscillation, and a field fed back from the network's own activity changed that activity, direct evidence of a loop between neurons and their own field (Fröhlich & McCormick 2010). The full text gives the sizes: a field recorded in a living brain and played to the slices worked from 0.5 mV/mm and not at 0.25, against a natural peak of 2 to 4 mV/mm in the living animal.
 - **Replicated.** **[E]** Conscious perception does correlate with long-range gamma synchrony in many studies, though this is also what GNW predicts (section 5).
 
 ### What the decisive test actually requires
@@ -57,11 +58,14 @@ Vöröslakos et al. (2018) measured both halves of it in the same study, accordi
   it, a conventional 1 mA protocol delivers 0.17 to 0.25 mV/mm and a 2 mA protocol 0.33 to
   0.50 mV/mm: between a sixth and a half of the threshold, a shortfall of 2 to 6 times (toy
   4.3). Falsifier: an intracerebral measurement in a living human showing a conventional
-  protocol reaching 1 mV/mm after all.
+  protocol reaching 1 mV/mm after all. This one is about the dose, and says nothing about
+  whether the brain's own field is strong enough.
 
 What this settles. The mixed record of weak transcranial stimulation is what this arithmetic
 predicts, so it is not evidence either way: a null result below about 4 mA tests the protocol
-and not the theory. It also tells anyone who wants to run the test what to build, which is the
+and not the theory, where the measure is single-cell spiking. For a network rhythm the margin is
+thinner. Ferret slices began to respond between 0.25 and 0.5 mV/mm, and a 2 mA protocol delivers
+0.33 to 0.50, so a well-powered null on a rhythm at 2 mA would count for more than one on spiking. It also tells anyone who wants to run the test what to build, which is the
 intersectional short pulse method the same paper describes, or any other way of putting 4 to
 6 mA into the cortex without burning the scalp. Until something does, prediction 2 stands
 untested rather than failed, and this section's status stays where it is.
@@ -69,44 +73,80 @@ untested rather than failed, and this section's status stays where it is.
 ### Why the threshold sits where it does
 
 The 1 mV/mm figure reads as a quirk of one experiment until you ask what sets it. A neuron is
-a measuring instrument, and no instrument resolves a signal below its own noise. The lowest
-floor there is comes from Johnson-Nyquist noise across the membrane's resistance,
-$V_{\mathrm{rms}}=\sqrt{4k_BTRB}$.
+a measuring instrument, and no instrument resolves a signal below its own noise in a single
+look. Comparing the two needs a conversion: how far a field of 1 mV/mm moves the voltage across
+a neuron's membrane. This page guessed that until 26 December 2026, by taking the drop across a
+10 µm cell body, which is 0.01 mV. It has been measured, and the answer is about twelve times
+larger, because a neuron is not a ball: its dendrites run for hundreds of micrometres and the
+whole cell collects the field along them.
 
-- **Derived here.** **[E]** Across 100 M$\Omega$ in a 100 Hz band at 310 K that is 13.1 $\mu$V,
-  and the gradient whose drop across a 10 µm soma equals it is 1.31 mV/mm (toy 4.3). Read
-  mV/mm and V/m as the same number, because both are $10^{-3}$ V over $10^{-3}$ m.
-- **Derived here.** **[C]** Over the textbook spread of input resistance (50 to 300 M$\Omega$),
-  membrane bandwidth (30 to 300 Hz) and soma size (10 to 30 µm), the thermal gradient runs
-  0.17 to 3.93 mV/mm, geometric mean 0.81. The measured threshold sits inside that range, near
-  its middle. An intracellular recording in rat cortex and $k_BT$ with textbook values land
-  within a factor of a few of each other, by two routes that share no assumptions.
+- **Peer-reviewed.** **[E]** A steady field of 1 mV/mm along the cell moves the soma of a rat
+  CA1 pyramidal neuron by 0.12 $\pm$ 0.05 mV (Bikson et al. 2004), according to PubMed
+  ([DOI](https://doi.org/10.1113/jphysiol.2003.055772)), and of a CA3 one by 0.18 mV (Deans,
+  Powell & Jefferys 2007, [DOI](https://doi.org/10.1113/jphysiol.2007.137711)). In deep-layer
+  ferret neocortex 2 mV/mm moved it 0.49 $\pm$ 0.12 mV, which is 0.245 mV for each mV/mm
+  (Fröhlich & McCormick 2010, [DOI](https://doi.org/10.1016/j.neuron.2010.06.005)), and the most
+  sensitive layer 5 cell in rat motor cortex reached 0.49 (Radman et al. 2009,
+  [DOI](https://doi.org/10.1016/j.brs.2009.03.007)). All of these are slices and steady fields.
+  At 50 to 60 Hz the coupling falls to about 0.4 of its steady value (Deans et al. 2007).
+- **Derived here.** **[E]** The lowest floor there is comes from Johnson-Nyquist noise across the
+  membrane's resistance, $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$. Across 100 M$\Omega$ in a 100 Hz band
+  at 310 K that is 13.1 $\mu$V, which at the CA1 coupling is a field of 0.11 mV/mm (toy 4.3). Over
+  the textbook spread of input resistance (50 to 300 M$\Omega$) and membrane bandwidth (30 to
+  300 Hz), and the $\pm$0.05 on the coupling, it runs 0.03 to 0.56 mV/mm. So a field of 1 mV/mm
+  is about nine times above the thermal floor, not at it.
 - **Peer-reviewed.** **[E]** Thermal noise is the floor only in principle. Channel noise, from
   the random gating of ion channels, is the dominant electrical noise in CNS neurons, and
   Johnson and shot noise are reported three orders of magnitude below it by Faisal, Selen &
   Wolpert (2008), according to PubMed ([DOI](https://doi.org/10.1038/nrn2258)), summarising the channel-noise review it points to
-  ([DOI](https://doi.org/10.1016/S0166-2236(99)01521-0)). The floor a real neuron has to clear
-  is therefore above the thermal one, not at it.
-- **Peer-reviewed.** **[E]** Nothing downstream recovers a signal that arrives below the floor.
-  The data-processing inequality holds that no later stage, even a noiseless one, extracts more
-  information than its input carries, and the same review draws that conclusion for perceptual
-  thresholds in so many words (same source).
+  ([DOI](https://doi.org/10.1016/S0166-2236(99)01521-0)). The review does not say
+  whether the three orders compare variances or amplitudes.
+- **Peer-reviewed.** **[E]** The noise itself has been measured. At the soma of layer 4 to 5
+  pyramidal cells in slices of rat neocortex the membrane voltage wanders with a standard
+  deviation of 0.19 mV at -75 mV and 0.54 mV at -55 mV, from every source together (Jacobson et
+  al. 2005), according to PubMed ([DOI](https://doi.org/10.1113/jphysiol.2004.080903)). In waking
+  mice the wobble falls from 1.86 to 0.21 mV when the local network is silenced, in five cells
+  (Fernandez, Rahsepar & White 2018), so the quiet floor is close to the slice figure and most of
+  a waking cell's wobble is ordinary input.
+- **Derived here.** **[C]** That measurement settles which reading of the three orders these cells
+  allow. Read as amplitudes, channel noise alone would be 13.1 mV, 24 to 69 times everything
+  measured. Read as variances it is 0.41 mV, inside the measured range (toy 4.3).
+- **Derived here.** **[C]** The brain's own field is then close to one cell's noise, and which side
+  it falls on depends on whose measurements are used. At the 1 mV/mm this page uses and the CA1
+  coupling it moves the soma 0.12 mV, which is 3.4 times below the channel-noise figure (2.4 to
+  5.9 over the $\pm$0.05) and 1.6 to 4.5 times below the measured noise. But the field has been
+  measured in the visual cortex of anaesthetised ferrets, at an average peak of 2.29 mV/mm
+  (Fröhlich & McCormick 2010), and at the ferret coupling that moves the soma 0.56 mV, which is
+  1.0 to 3.0 times the measured noise (toy 4.3). That is the slow oscillation, the largest rhythm
+  cortex makes; at 50 to 60 Hz the weaker coupling would widen the 3.4 to 8.6.
+- **Peer-reviewed.** **[E]** Networks respond to fields that one cell cannot resolve. Played a
+  field recorded from a living brain, the ferret slices began to respond between 0.25 and 0.5
+  mV/mm (Fröhlich & McCormick 2010, read in full), although a constant field of 0.5 or 1 mV/mm did
+  nothing in the same slices. In rat hippocampus a 50 Hz field of 1 V/m peak to peak shifted
+  spike timing in 71 % of slices and 0.5 V/m in 20 %, a shift of about 70 $\mu$V at the soma that
+  its authors describe as below the noise of a single neuron (Deans et al. 2007).
+- **Argument.** **[E]** One cell's noise is therefore a limit on one look and not a wall. The
+  data-processing inequality says no later stage extracts more information than its input
+  carries; it does not say that a signal smaller than the noise carries none. Averaging recovers
+  it, and a shortfall of 3.4 takes 12 independent looks, spread over time or over cells
+  (toy 4.3). Noise shared between neighbours raises that number.
 
-What this settles. The threshold is a property of neural tissue and not of the stimulator, so
-better electrodes will not lower it, and the 4 to 6 mA price above is not a temporary
-engineering problem. It also makes this section's own position uncomfortable rather than
-refuted: the endogenous field, at roughly 1 mV/mm or less, sits at the *thermal* floor, and the
-bullet above says the floor a real neuron has to clear is higher than that one. How much higher
-turns on whether the three orders of magnitude is a ratio of variances or of amplitudes, which
-the source does not settle here: read as variances it puts the channel-noise floor near 40 mV/mm,
-and as amplitudes near 1,300 mV/mm. Either way the field is below the floor rather than at it, by
-a factor of about forty on the kinder reading. Until v1.3.0 this page said it sat at the floor,
-which took the thermal figure for the real one and contradicted the bullet directly above it. A
-mechanism operating below the floor is weaker than marginal. It
-is not ruled out, because a signal at the floor still shifts a threshold crossing some of the
-time, which is what toy 4.1 and the stochastic-resonance literature describe. But it cannot be
-comfortable, and any version of this theory that needs the field to carry much influence is
-asking it to do something the arithmetic does not allow.
+What this settles. The measured threshold for spiking, 1 mV/mm, does sit where a neuron's own
+noise is: the measured noise is 1.6 to 4.5 mV/mm at the CA1 coupling and 0.8 to 2.2 at the ferret
+one. What sets it is ion channels and synapses, not $k_BT$. This page used to say that the threshold
+fell in the middle of the thermal range, an agreement between two routes that share no
+assumptions, and that agreement was made by the 10 µm guess and is withdrawn. The threshold is
+still a property of tissue and not of the stimulator, so better electrodes will not lower it.
+
+It also changes this section's own position, in the theory's favour. Until 26 December 2026 this
+page said the brain's own field was below the real floor by about forty times on the kinder
+reading, and that any version of the theory needing the field to carry much influence was asking
+for something the arithmetic did not allow. Both statements are withdrawn. The field is
+within a factor of a few of one cell's noise, on one side or the other, and networks have been
+seen to respond at two to four times less than the 1 mV/mm used here. So the physical step the
+theory needs, that the field can act back on the neurons making it, is open and has slice evidence
+behind it. What the theory adds, that the field is where experience happens, gains nothing from
+this: any theory that cares about spike timing can use the same coupling.
 
 ### What a dedicated organ buys, and what cortex lacks
 
@@ -124,10 +164,11 @@ not: it shows what beating the floor costs.
   response supplies 100 of them in time, leaving about 700 receptor cells to average over,
   which an ampulla has (toy 4.3).
 - **[C]** So a field detector needs two things: a long conductive antenna with a direction, and
-  noise that averages independently. Cortex has neither. It works at the 10 µm scale, and
-  its noise is correlated between neighbours through shared channels, shared extracellular
-  space and recurrent connections, so it builds up with the number of neurons rather than
-  cancelling as the square root. Falsifier: an anatomical structure in the human head with an
+  noise that averages independently. Cortex has little of either. A cell collects a field over
+  about 0.12 mm, 833 times less than the canal (toy 4.3), and its noise is correlated between
+  neighbours through shared extracellular space and recurrent connections, so pooling stops
+  helping long before it would for independent cells. Slice networks do beat the single cell, by a
+  factor of 2 to 4 and not by a million. Falsifier: an anatomical structure in the human head with an
   ampulla's geometry, which human anatomy is mapped well enough to have found.
 
 This is why biology built a separate organ instead of listening with the brain, and it is the
@@ -159,7 +200,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **What only this view says.** The unity of experience is the physical unity of the brain's electromagnetic field. It is the only view that locates experience in a field rather than in neurons or abstract causal structure, and so the only one predicting that external fields of the right shape could change experience directly, and that a digital computer without such a field is not conscious whatever it computes.
 
-**What it shares.** The noise floor derived above is shared with section 22, which uses it on an arriving signal rather than an endogenous one, so the two sections conflict on what a field can do at a distance while resting on the same arithmetic. Synchrony is predicted by both CEMI and GNW (section 5), and the Kuramoto locking of toy 4.4 is the same onset law as section 14's stripes and section 15's throat (see "Recurring unexplained structure"). It gives physically what IIT's $\Phi$ gives abstractly (section 2).
+**What it shares.** The measured 1 mV/mm threshold and the noise behind it are shared with section 22, which uses it on an arriving signal rather than an endogenous one, so the two sections conflict on what a field can do at a distance while resting on the same arithmetic. Synchrony is predicted by both CEMI and GNW (section 5), and the Kuramoto locking of toy 4.4 is the same onset law as section 14's stripes and section 15's throat (see "Recurring unexplained structure"). It gives physically what IIT's $\Phi$ gives abstractly (section 2).
 
 **Where it conflicts.** Section 2: for IIT the field is one more causal substrate, and what counts is $\Phi$, not field strength. Section 5: for GNW synchrony is a sign of broadcast, not the seat of experience. Section 13: dipole fields fall off as $1/r^3$, which rules out field telepathy. [Section 22](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) prices every carrier known to physics, this field among them, and the fall-off is what costs this one its reach: the same field that could bind a brain cannot reach the next room.
 

@@ -1,0 +1,15 @@
+Steady because the whole is vast
+
+   sides in all   in the sliver   starts with   ends near   wobble (theory)
+         20               2          90 %      11.0 %    77.6 % (90.5 %)
+         20               2           0 %      10.1 %    89.7 % (90.5 %)
+        200              20          90 %       9.4 %    29.5 % (29.9 %)
+        200              20           0 %       9.5 %    25.5 % (29.9 %)
+     20,000           2,000          90 %      10.0 %     2.9 % (3.0 %)
+     20,000           2,000           0 %      10.0 %     2.9 % (3.0 %)
+
+   So a sliver that trades isn't stable by itself: its first share is forgotten. What holds it steady
+   is the size of the whole and of the sliver. A sliver that never trades keeps its share for ever,
+   and then nothing outside it can ever tell that it is there.
+
+In one line: with 20,000 sides the sliver settles at 10.0 % and wobbles by 2.9 % of that, wherever it began.

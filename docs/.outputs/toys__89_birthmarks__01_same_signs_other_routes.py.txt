@@ -1,0 +1,18 @@
+peace                 coma over safe 1.09 (0.44 to 2.70); years later over within days 1.08 (0.36 to 3.27)
+out of the body       coma over safe 1.34 (0.72 to 2.53); years later over within days 1.42 (0.61 to 3.29)
+light                 coma over safe 0.59 (0.29 to 1.21); years later over within days 1.10 (0.51 to 2.39)
+altered time          coma over safe 0.66 (0.33 to 1.31); years later over within days 3.50 (1.61 to 7.62)
+another world         coma over safe 1.11 (0.61 to 2.01); years later over within days 1.87 (0.88 to 3.99)
+joy                   coma over safe 0.82 (0.45 to 1.51); years later over within days 2.03 (0.97 to 4.28)
+oneness               coma over safe 0.62 (0.33 to 1.16); years later over within days 2.75 (1.30 to 5.83)
+border                coma over safe 0.98 (0.56 to 1.71); years later over within days 1.05 (0.52 to 2.13)
+sharper senses        coma over safe 0.71 (0.40 to 1.25); years later over within days 3.12 (1.48 to 6.60)
+sudden understanding  coma over safe 1.19 (0.69 to 2.04); years later over within days 3.86 (1.80 to 8.26)
+a presence            coma over safe 0.75 (0.43 to 1.29); years later over within days 1.44 (0.70 to 2.97)
+faster thoughts       coma over safe 1.19 (0.69 to 2.07); years later over within days 2.33 (1.12 to 4.87)
+the dead              coma over safe 1.22 (0.69 to 2.15); years later over within days 0.27 (0.13 to 0.58)
+events elsewhere      coma over safe 1.30 (0.72 to 2.36); years later over within days 2.11 (0.79 to 5.64)
+life review           coma over safe 1.64 (0.83 to 3.24); years later over within days 1.19 (0.51 to 2.75)
+the future            coma over safe 1.04 (0.51 to 2.10); years later over within days 2.81 (0.87 to 9.11)
+widest gap between safe and coma: 9 points; between days and years: 32 points
+move with handling: altered time, oneness, sharper senses, sudden understanding, faster thoughts, the dead

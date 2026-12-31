@@ -1,7 +1,7 @@
 """Level 5 - the four escapes priced, and which one this section can actually buy.
 Status: [Proposed here] for the pricing; the component figures are sourced in the section.
 
-Toy 02 named the four ways physics has got round a quantity that cancels in every
+Toy 36.2 named the four ways physics has got round a quantity that cancels in every
 difference: excite it, unscreen it, go round a loop, or add it up. This toy asks
 what each would cost here, so the section ends with a number rather than a hope.
 

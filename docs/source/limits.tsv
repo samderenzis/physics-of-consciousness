@@ -106,9 +106,9 @@
 21/05	Placeholder anthropic model (uniform prior on Lambda, erfc galaxy fraction calibrated to 0.10); conclusions are model-dependent.
 22/01	Special relativity only, idealised instant links; no mechanism is modelled. The arrival is derived twice, in closed form and event by event, and the two are checked against each other, which is what caught the earlier form. The order-reversal block takes the frame's velocity to lie along the baseline, which is the best case for the effect, and treats the link time as the whole crossing time, so the threshold speeds are the loosest a frame of that speed can give.
 22/02	Preferred frame taken as the microwave-background rest frame; baselines idealised as lying in the equatorial plane; the distance table uses mean or typical distances (Voyager 1 about 170 AU). The speed bound assumes the two measurement events are simultaneous in the lab to within a flat 1 ns window and that the influence must cross the full baseline, so it is a geometric bracket and not a reanalysis of either experiment's data; the published bounds come from the papers.
-22/03	Dipole radiation formula used formally at all frequencies; a brain does not radiate at radio, microwave or optical frequencies this way. The fall-off block compares a Yukawa potential at two radii, so it rules out a static local field in three space dimensions and says nothing about a mechanism in which nothing propagates; the power figure scales the whole 20 W brain budget and so is an upper bound on what a carrier could cost, not an estimate of one. The force ranges follow from the carriers' rest energies alone and ignore the couplings, so they bound the reach and not the strength; the gravity figure takes a 1 g redistribution inside a head, which is generous, and compares the acceleration with the receiver's own weight rather than with any instrument; the extra-dimension exponents are the short-range form, below the compactification scale. The shielding block models conducting shields only, through the skin effect; mu-metal shunts flux instead and is not derived here. The conduction form needs sigma much greater than omega epsilon, which holds below about 1 GHz in seawater, so the optical row is indicative only. The seawater figures assume standard salinity and 15 C throughout the depth, and a plane layer, so a real sea with a thermocline and a curved path would differ. The bulk block takes the most a bulk can shorten a brane path to be the size of the extra dimension itself, which is an upper bound and not a computed geodesic; no warped travel time is worked out here. The two bounds it uses are for a single extra dimension and for gravitational-strength couplings, so a stronger coupling or several dimensions would need the original paper's own curves. The mass-gap reading of the torsion-balance bound assumes the bulk is compact at that radius and that the message rides a bulk field, so it applies to a Kaluza-Klein tower and not to an infinite warped bulk, whose modes form a continuum with no gap and whose suppression sits in the coupling instead; this toy does not price that case, and the gap also says nothing about the zero mode, which is the ordinary four-dimensional field.
-22/04	Two idealised consistency rules for a one-bit loop; not a physical time machine. The closing radius assumes the lead is a fixed interval and the reply travels in a straight line at c, so it is the largest separation a loop could close at, not a practical one; the lead times are group averages from the cited studies and the ramp's onset may not exist on a single trial at all (section 20). The twenty-trial figure assumes each rule holds exactly, with no third possibility and no leakage, so it is the cost of separating two stated rules and not of establishing that a loop exists at all. The frame-safe radius is flat special relativity: it asks only whether light can cross the separation in the lead, so it ignores the Earth's own motion and curvature, both of which change the answer in the twelfth decimal place and neither of which is the point. The lead times are the record's own and inherit its dispute: Schurger et al. 2012 reads the ramp onset as an artefact of averaging backwards from a threshold, which would move the 550 ms figure and with it the radius. The Moon and Mars distances are mean and closest-approach values and vary by a few per cent and a factor of seven respectively.
-22/05	Effect size is section 13's ganzfeld figure; model effect patterns (shielding factor, matched-pair factor) are assumptions; the solar arm's flare and quiet durations (10 and 90 min) are placeholders and real flare statistics are burstier. The timing-resolution figures take the jitter as Gaussian and independent across trials, which flatters the design, and the channel jitters are representative values rather than measurements of any one apparatus; the distance-scaling row assumes the hit-rate excess itself falls with the stated power of distance, which is the carrier reading's assumption and not a measurement. The pooling figures assume independent trials at a fixed rate and ignore dropout, fatigue and session effects, all of which raise the real count. The sample sizes here take alpha = 0.005 two-sided, where sections 13 and 32 take the same alpha one-sided, and they use the pooled null variance in the alpha term where toy 32.5 uses the alternative's variance in both; together those conventions make these figures about 14.5 % larger than section 32's for the same contrast, and the study keeps the larger one for planning. The clock ladder prices each arm against the quantity that arm measures and nothing else: it says what the clock must resolve, not what the experiment must achieve, and the jitter of the person reporting is handled separately above. Both GPS figures are the broadcast's offset from UTC(USNO) rather than a receiver's end-to-end error, which depends on the antenna, the cable and the receiver and has to be measured locally; the 40 ns standard is quoted at second hand through the 2019 performance analysis, because the standard's own table could not be read. The network figure is for a fast local network, and its source states no figure for the public Internet, so the far condition's clock is unpriced here rather than priced loosely. The trial unit for Protocol A is taken as one second, which is a stand-in for the response window rather than a measured quantity.
+22/03	Dipole radiation formula used formally at all frequencies; a brain does not radiate at radio, microwave or optical frequencies this way. The fall-off block compares a Yukawa potential at two radii, so it rules out a static local field in three space dimensions and says nothing about a mechanism in which nothing propagates; the power figure scales the whole 20 W brain budget and so is an upper bound on what a carrier could cost, not an estimate of one. The force ranges follow from the carriers' rest energies alone and ignore the couplings, so they bound the reach and not the strength; the gravity figure takes a 1 g redistribution inside a head, which is generous, and compares the acceleration with the receiver's own weight rather than with any instrument; the extra-dimension exponents are the short-range form, below the compactification scale.
+22/04	Orders of magnitude only. The gravitational-wave figure uses the quadrupole formula without its geometric factor and moves the whole brain, which no brain does; the neutrino cross-section is a single round value at MeV energies. The receiving end treats the whole 20 W as radiated evenly and as a plane wave, which holds only beyond about 1,190 km at 40 Hz, so of the three ranges only the antipodes is priced; the 1 mV/mm it is compared with is a threshold for single cells, and slices of cortex have answered to fields two to four times weaker.
+22/05	The bulk block takes the most a bulk can shorten a brane path to be the size of the extra dimension itself, which is an upper bound and not a computed geodesic; no warped travel time is worked out here. The two bounds it uses are for a single extra dimension and for gravitational-strength couplings, so a stronger coupling or several dimensions would need the original paper's own curves. The mass-gap reading of the torsion-balance bound assumes the bulk is compact at that radius and that the message rides a bulk field, so it applies to a Kaluza-Klein tower and not to an infinite warped bulk, whose modes form a continuum with no gap and whose suppression sits in the coupling instead; this toy does not price that case, and the gap also says nothing about the zero mode, which is the ordinary four-dimensional field. The rate column reads an energy bound as one state per cycle, which is the most generous reading, and the departure from equilibrium takes each claimed effect at its published size.
 23/01	Pure geometry (slices and OR-shadows of voxel objects); no physical mechanism for slicing is implied.
 23/02	Order-of-magnitude ADD relation with numerical factors dropped; the 40 micrometre bound is approximate and stands in for the published limits.
 23/03	Assumed 1 g of blood moving over 5 cm; quadrupole formula to order of magnitude; gravimeter noise is a typical value.
@@ -158,7 +158,7 @@
 32/02	Hard-sphere kinetic theory with one collision diameter at one temperature and pressure; the amplification per collision is a ratio of lengths, not a measured Lyapunov exponent, so the collision count inherits that assumption and is not a measurement. The tidal perturbation is taken across one mean free path, and taking it across a molecular diameter instead moves the count by one collision. The entropy figure is a ceiling on the record and not a count of it: nothing here computes the mutual information between the event and the room.
 32/03	One room, one albedo, one uniform light field; the observer count assumes a hundred photons is enough to see by and that the photons are independent, which they are not exactly.
 32/04	The scene's bit content is an order-of-magnitude figure, not a measurement; the hit rate is the meta-analytic one and inherits every criticism section 13 makes of it. The reporting ceiling takes behavioural throughput from one review's rate table and treats a half-hour session as fully used, which overstates it, so the experiment's six orders are a floor. The scoring comparison assumes five minutes of description and rank-order judging among four targets, which is the common protocol but not the only one. The construction block's gist is a stipulation, not a measurement: ten binary categorical features is a plausible scale for what a four-choice protocol's judging could reward, and the trial count scales inversely with it, so a twenty-feature gist doubles the 560. The scene figure of a million bits is the same order-of-magnitude stipulation used above. The comparison against the 1999 database treats its 1,198 trials as independent samples of one channel, which is what a meta-analysis assumes and what section 13's criticism questions. Nothing here says the construction reading is true; it says what each reading would cost and what each gives up.
-32/05	Standard two-proportion power with no allowance for selective reporting, optional stopping or the scoring problems section 13 lists; the never-witnessed arm assumes machine scoring is possible at all. The false-memory arm assumes the channel is real at the published size, that the sender's own belief is recorded without error, and that lure endorsement and lure share are free parameters, swept rather than taken from one study; the conversion from a four-choice hit rate to a two-choice bias assumes a binary symmetric channel of the same capacity. Its two-arm figures take alpha = 0.005 one-sided and put the alternative's variance in both terms, so they are about 12.7 % smaller than toy 22.5's for the same pair of rates, which is the same gap read from the other end, where toy 22.5's are 14.5 % larger; neither form is wrong and section 32 states both.
+32/05	Standard two-proportion power with no allowance for selective reporting, optional stopping or the scoring problems section 13 lists; the never-witnessed arm assumes machine scoring is possible at all. The false-memory arm assumes the channel is real at the published size, that the sender's own belief is recorded without error, and that lure endorsement and lure share are free parameters, swept rather than taken from one study; the conversion from a four-choice hit rate to a two-choice bias assumes a binary symmetric channel of the same capacity. Its two-arm figures take alpha = 0.005 one-sided and put the alternative's variance in both terms, so they are about 12.7 % smaller than toy 62.5's for the same pair of rates, which is the same gap read from the other end, where toy 62.5's are 14.5 % larger; neither form is wrong and section 32 states both.
 33/01	The demand table is a classification, not a derivation; the speech and report rates are means across speakers and languages, and a channel with a different code could in principle beat them; the belief rate of one per second is a stipulation chosen to be generous to the mind-channel. The effective-theory ladder is a selection, not a survey: six well-known cases chosen because each has a clean small parameter, and a different six would give a different span. Each parameter is quoted in one regime, and most of them vary over orders between regimes, so the span is illustrative. The axis table's ranges are the orders of magnitude over which measurements exist, not uniform coverage: the tested points are dense in some decades and sparse in others, and the claim that a brain sits at no edge survives that, while the 216-order total does not mean 216 orders of equally good tests. The claim that organisation has never been an independent variable in a test of a fundamental law is stated so that one counterexample would settle it, and the search for one was not exhaustive.
 33/02	The holographic bound is applied to the de Sitter horizon as a cap on everything inside it, which is the standard but not the only reading; a complete record is priced at one present-state capacity per stored instant, which is an upper bound and ignores any compression a correlated history would allow; the human ledger's one million bits per scene is an order-of-magnitude figure from section 32, not a measurement. The patch count rests on one measured number, the angular acoustic scale, and one stated approximation, that the particle horizon subtends sqrt(3) times the sound horizon because the early sound speed is c over root three. Baryon loading lowers the sound speed near recombination, so the true horizon is wider, the true patch is larger and the count is an upper bound rather than an estimate; a full calculation integrates the sound speed and gives a figure of the same order. The CMB table's verdicts are this study's own readings of what a shared-view account does with each fact, not measurements, and a reader who disagrees with one changes the score. Three Planck abstracts were read and no Planck paper's body, so the scalar amplitude and the constraint on the constants at recombination are absent rather than quoted, which open check 37 records.
 33/03	The Margolus-Levitin rate uses the whole rest energy of 1.4 kg, which no brain has access to in any mechanism anyone has proposed, so the comparison is a ceiling and not a prediction; the square-root search assumes an amplitude-amplifying search exists for this problem, which nobody has shown; the synaptic and spike rates are order-of-magnitude figures.
@@ -194,3 +194,253 @@
 39/03	The four real themes, their rates and the forty rare features at 3 per cent are illustrative numbers chosen to show the shape of the union problem. The shape is general and the numbers are not measurements of anything. The sample sizes use a normal approximation, which is loose at the small rates where the third row sits.
 39/04	The word counts are this study's paraphrases of messages as the literature reports them, not anybody's verbatim words, because the provenance of the popular literature's quotations could not be checked. A 5,000-word vocabulary and 12 words an episode for the life review are plausible figures rather than measured ones, and the gist estimate moves with both.
 39/05	The cost rests on three rates that vary widely between published studies: arrests a year, survival to interview and the proportion reporting an experience. Doubling any one halves the years. The floor of 0.1 per cent for a blind scorer is an assumption, not a measured false-positive rate, and a looser floor would raise every sample size.
+40/01	The scores and the seven witness checks are this study's own judgement; the new models were drawn up with the nine traits in view, so their totals are not evidence.
+40/02	Compares shapes only. The window from 5 to 80 degrees is chosen, and the fog, sight and drop curves assume a constant rate of ascent, of pressure rise and a viewer who does not move.
+40/03	One front of constant speed reaching sight, pitch and memory is assumed, not shown; the memory network is a 240-unit cartoon and says only which change starts the recall.
+40/04	A shallow river on section 15's representational surface. What flows, how fast and with what loss are free, so only the order of events is a prediction.
+40/05	Sizes come from toy 40.2. Rings, grain, streaks and stars follow each model's rule but their brightness is chosen so that they can be seen.
+41/01	Effect size is the published 32 % and every explanation is given the same size; the heads figure is second-hand; the oscillators are phase models, not brains.
+41/02	The bounds assume the two players cannot communicate and that questions are truly random; a pair may hold a link it cannot use, so a low score bounds only the usable link.
+41/03	All senders equally strong and unrelated, one 100 Hz band; the relaxation time comes from a particle in a box and is carried to tissue by assumption.
+41/04	Alpha frequency stands in for whatever is matched, and the rhythm spreads mix brain regions and tasks; the square-root rule for the bond is a choice.
+41/05	Openings are all or nothing and certainty is perfect; real confidence is noisy, which raises the session count.
+42/01	The 1956 loads were read by a page reader, two pairings are judgement calls, and nearby days and trains are not independent.
+42/02	Feeling, danger and telling rates are chosen for clarity; only the memory advantage is measured.
+42/03	Every input to the chance count is an assumption; the design assumes no-show rates spread by 3 points around 10 %.
+42/04	Treats hits as independent although two people could be credited for one event; the New York figures are second-hand.
+42/05	Strain, noise and push are in model units and no brain has been fitted; the double well is the simplest tipping system, not a model of a decision.
+43/01	The cells are this study's reading of published reports, not data; "awake" for the long gap is by EEG and fMRI pattern with no test of arousal, and the two sleep rows describe a stage and not any one night.
+43/02	The bound on the trace rate assumes that all 12 responders were among the 253 people interviewed, and that forgetting under a drug is a guide to forgetting without one. The 4.6 per cent is a rate per person used as a rate per probe, and probes in one person are not independent.
+43/03	One linear reading with a steady background; a real brain changes in many ways between waking and a gap, so the background would not cancel. The sizes are arbitrary and only the pattern matters.
+43/04	The base rate of 15 per cent is a lifetime rate from an online survey and not the rate in a course; the effect size comes from one trial in which a third finished. Normal approximation, equal groups, no clustering by class.
+43/05	The findings were chosen and scored by this study, not blind, and several come from the same small groups of people. Most findings are about brains, which suits accounts about brains.
+44/01	The events and their two tracks were chosen by this study; group centres for the silences are read from age bands; the survey is 247 self-selected attendees.
+44/02	Random links with no layout, delay or function; the help k is fitted to one dose ratio in mice, and links per unit standing in for dose is an assumption.
+44/03	Simulated children; the marker's spread is the adult one, and no marker with this property is known to work at birth.
+44/04	Simulated people with awareness known exactly; real awareness scores are noisy, which hides a small leftover. The Higgs couplings are calculated from the masses, not measured values.
+44/05	Scores are one judgement by this study, not blind; the dementia groups are small, 18 and 29 people in all.
+45/01	Forty-eight linked parts stand in for a brain, a star, a bell and a storm. A part counts as answering when its average over 40 pokes stands out from its own noise by 3 standard errors, and that line is chosen.
+45/02	That new star matter follows the old laws and new brain cells lack the old links is built into the two bodies, so the toy shows what follows from it and not that it is so.
+45/03	The 200 draws were worked out once and are stored, because they take ten minutes; the toy recomputes the first three. Several measures were mended after a trial run, and the log beside the data lists each change.
+45/04	Every dot and every trait score is one judge's reading of published work. A line drawn between conscious and unconscious people need not hold for a star.
+45/05	The ring is drawn from two measured numbers and is not detector data. The bits held are a reading of the entropy, and the pulse-test score treats a single fading tone as the whole response.
+46/01	Compositions are rounded published values, and trace elements are left out. The dark matter count uses the loosest published limit and assumes dark matter does nothing else.
+46/02	Two-state units on a pull of fixed strength stand in for everything. That a shared order is what a whole mind would look like is assumed.
+46/03	Good to about a power of ten. The count for the frozen white dwarf is one answer per atom, which nothing known could write or read.
+46/04	One rate of wiping, one rule for refilling and five messages of 400 parts. Real synapses are renewed one by one and not by whole-network recall.
+46/05	An unshaded, uncooled person with no spacesuit. The magnetar's X-rays are taken at a round 1e28 W and the harmful levels are single published or textbook values.
+47/01	A toy measure on six nodes with an illustrative wiring; the last-question time is exact for one fall from rest and a partner who does not move.
+47/02	The deadlines inherit section 16's spread in tissue strength, and the time each faculty takes is a single round number from another section.
+47/03	A rigid body, a lever arm of 0.7 m and a threshold from slow sled movements. The pilot pushes along the radius only.
+47/04	Orders of magnitude: the bare glow in photons only, one absorption coefficient, and no shock calculation of its own.
+47/05	The grip and the noise of the bond are illustrative. Only the clock curve is measured physics.
+48/01	Falls from rest in the equatorial plane only, with no matter falling back and no quantum effects.
+48/02	Random matrices stand in for the inside. Nothing here says that a real hole has one final state.
+48/03	The exact two-sided solution. Ordinary entangled holes are only conjectured to have it.
+48/04	The rates are for a hole in an empty universe, and the brain's size in bits is illustrative.
+48/05	The simulation shows mixing against keeping and not a hole. A working memory of 10 s is a round figure.
+49/01	Sixteen principles and all scores are one judge's, chosen after thinking about minds, so the count is a screen and not a test. The phone's figures and the brain's entropy are round numbers; only the sides and the powers of ten carry weight.
+49/02	Placing experience in the "can tell, cannot be entered" box is a reading, not a calculation; the light rays and the 95 % are calculated.
+49/03	Rating noise is an assumed range, the relabellings tried are turns, mirrors and light-dark swaps only, and similarity is taken as distance in CIELAB.
+49/04	Linked oscillators in their quietest state stand in for an empty field; nothing in the toy is a mind and a warm brain is not in that state.
+49/05	One signal speed, one deadline and a straight line of parts; the 28 cm path and 300 ms moment are round figures.
+50/01	Standard cosmology with fixed parameters. The list of what counts as an ingredient of a mind is this study's own.
+50/02	One axis for very different kinds of wiping. The rates come from separate sources with separate errors, and the stardust entry is an upper limit.
+50/03	The families of holes are invented and the fits for the remnant are published formulas used as they stand. The feeding rate of the giants is held constant, which no real hole manages.
+50/04	Two borrowed models with nothing in them about minds. The noise in the second part is half the full height, which was chosen.
+50/05	One sky and one person's brain. The sky is a snapshot across space and the brain a series in time, so the two can be likened and not tested against each other.
+51/01	The ratio rests on one input, the 69 per cent of shared wobble that face movements do not explain in mice. Turning it into channel odds also needs 5 spikes a second, a one-second window, 1,000 cells, 12 gating charges and 25 pA per mV, which are round values. The channel bar is counting precision only and ignores that channels change mode.
+51/02	Identical cells, one common wobble and one yes-or-no rule. At a push share of 100 per cent the match stays under 100 because 400 cells still carry private noise that the formula leaves out.
+51/03	Assumes every near tie starts at exactly 50 per cent and that the push's wanted direction is known. The marked case assumes the push takes the marked moment completely.
+51/04	Fifty independent looks a second is assumed from a membrane time of about 20 ms. The quiet cell's 0.21 mV comes from five cells in resting mice and includes the instrument's own noise. The brain's own field and diffusing chemicals are not modelled.
+51/05	A two-way event with a 55 per cent agreement chosen for display. It shows where each way of steering would be written down, not that any of them happens.
+52/01	A made-up steer in made-up dots. It shows the accounts can balance, not that any such law exists, and it leaves relativity out.
+52/02	Random joining is not how a brain is wired. The curve shows that one viewpoint lags joining, not when a brain gets there.
+52/03	The marks in the table are our own judgement, made knowing which rows ought to fail.
+52/04	Scalp recordings mix many places. A remainder there needs two routes that disagree, not proof of a loop. One data set, 20 people.
+52/05	Shows that an origin is needed to act. A robot has one, so it does not show that an origin is felt.
+53/01	Pattern lifetimes come from sources of very different kinds, from a measured glitch to a textbook figure, and the longest pattern known in a thing is not the longest it could have.
+53/02	Round textbook figures for one star of 25 Suns. A different mass or make-up moves every stage.
+53/03	Equal stars, softened pulls and small crowds, so the growth with number is slower than the textbook rule. Crowds above 128 were run once and are stored.
+53/04	All but two of the 20 scores are one judge's reading of published work. The gap between living things and stars survives random shifts, and gaps between kinds of star do not.
+53/05	The catalogue is too large to ship, so the shares for real stars are read from a table worked out once. Measuring error is mixed into what is left over.
+54/01	The mind is invented, and the pushes are five times the body's normal jitter, far stronger than real flares.
+54/02	The full table was worked out once and is stored. The toy works out three pass marks again for two of the stars.
+54/03	One hundred settings, each moved by up to a factor of two, were run once and are stored; the toy repeats one. The star with a near twin's picture passes 41 times, so part of the rule fixed beforehand was not met.
+54/04	One setting is moved at a time, so settings that matter only together are not seen.
+54/05	Published star numbers in round figures. What a picture of itself would need is taken from the toy and not from any real mind.
+55/01	The cells are this study's reading of published reports, not data. Hypnosis and possession vary widely between people, and one row stands for each; the sleep and anaesthesia rows leave out the dreams and answers that sometimes occur in them.
+55/02	The two-choice share is worked out from group hit and false-alarm rates by the usual equal-spread model, and was not measured as choices. Hypnotic forgetting is asked for, so it is only a guide to a blank after a ceremony. The blank rates come from different questions put to different people.
+55/03	The ratings are of one remembered trance and one remembered meal in 17 trained people, and the upper bounds treat the published effects as paired differences. Each half of a meditation and trance row comes from different people.
+55/04	The signals are made up, and the strong rhythm is an assumption about what could lower variety and not something the trance study reported. The table counts one person as much as 27.
+55/05	The findings were chosen and scored by this study, not blind, and several come from the same small groups. Most findings are about brains and reports, which suits accounts about brains.
+56/01	The known formulas are textbook; each new term is one choice among many, with a strength picked here. Returning the old answer at zero is a low bar.
+56/02	One activity stands for a whole workspace. Six tenths late and an input of 0.3 are chosen, and another mix gives other times.
+56/03	Three possible subjects with made-up integration values. It shows how a soft rule behaves, not what beta is.
+56/04	Two needs, smooth random days, and a turning strength of 0.5. No feeling was measured.
+56/05	The settling time, the starting surprise and the price of time are chosen. Only the shape of the trade is general.
+57/01	The marks for 36 ideas were given by one reader. A finer table might score better than chance; this one did not.
+57/02	Settling to agreement is taken as being one mind, which is the theory and not a finding. The 25 ms exchange and the way the wiring map was prepared both move the times by two or three times.
+57/03	The test on mice missed its bar. The later pattern was found after the fact and did not carry over to sleep in one rat.
+57/04	A ring of idealised cells. Nothing shows that "me" is such a ring.
+57/05	One settling per judgement is assumed. The answer runs from 3 to 19 bits a second as the wiring map and the bridge are treated differently.
+58/01	A prediction from a colour formula fitted to small differences. No one was tested.
+58/02	A chain of idealised rhythms. That awareness is such a winding is assumed.
+58/03	The 0.3 s window comes from one study of the rubber hand, and the memory size is a common guess.
+58/04	Being able to exchange a signal is not being one mind. No evidence bears on it.
+58/05	The price per turn is a conjecture with numerical support. The copies model does not know what a self is stored in.
+59/01	The eight gaps, their marks and the framework scores are this study's own judgement and not blind. The five results are examples and not a survey, and "digits" compares unlike things.
+59/02	The counting of moving parts is textbook. The shared root is one made-up state, the sheet is a model material, and no gauge is known to measure a level of awareness.
+59/03	The ring is put in by hand and recovered. One satellite's 7-year map on coarse patches with the galaxy cut out, with other zones tried besides the published one and all of them shown.
+59/04	The remote viewing effects come from 36 studies, none registered in advance. Witness rates rest on 2 people of 101, and the near-death groups were asked in different ways.
+59/05	The brain-cable figures are round estimates at one bit a second a fibre. The drift of 0.02 a decade is assumed, and IQ stands in for any trait measured for a long time.
+60/01	Sources disagree on several dates by a year or two, and the money is one published total and not an audited sum.
+60/02	The share of loose statements that fit any place is assumed. Real statements are not independent of each other, which makes marvels commoner than shown.
+60/03	The model treats a clue as giving a transcript away completely. Real clues helped by degrees, and nobody knows exactly how many the first judge used.
+60/04	The Princeton methods came one after another, so better scoring and passing time cannot be separated. The spread check assumes every try was a fresh fair draw, as the paper says.
+60/05	One person set up, judged and recorded every try. The file was copied by hand from a web page, and 11 more tries are marked right than the paper's percentage implies.
+61/01	The ticks are one reader's judgement from short extracts and translations, and the Inuit light comes from a secondary account.
+61/02	The size of the lift is chosen for the picture. Only the pattern is a prediction, and it assumes the viewer's aim is at the true target.
+61/03	The cards are plain drawings. Real scenes would be richer, and the sixteen mixes must be kept exactly even whatever pictures are used.
+61/04	Each answer is treated as equally likely to be right. An ability that comes and goes needs more sessions than shown.
+61/05	The scorer knows the strength of the effect beforehand and only three routes compete, so these are the fewest sessions possible.
+62/01	Two idealised consistency rules for a one-bit loop; not a physical time machine. The twenty-trial figure assumes each rule holds exactly, with no third possibility and no leakage, so it is the cost of separating two stated rules and not of establishing that a loop exists at all.
+62/02	The closing radius assumes the lead is a fixed interval and the reply travels in a straight line at c, so it is the largest separation a loop could close at, not a practical one; the lead times are group averages from the cited studies and the ramp's onset may not exist on a single trial at all (section 20). The frame-safe radius is flat special relativity: it asks only whether light can cross the separation in the lead, so it ignores the Earth's own motion and curvature, both of which change the answer in the twelfth decimal place and neither of which is the point. The lead times are the record's own and inherit its dispute: Schurger et al. 2012 reads the ramp onset as an artefact of averaging backwards from a threshold, which would move the 550 ms figure and with it the radius. The Moon and Mars distances are mean and closest-approach values and vary by a few per cent and a factor of seven respectively.
+62/03	It models conducting shields only, through the skin effect; mu-metal shunts flux instead and is not derived here. The conduction form needs sigma much greater than omega epsilon, which holds below about 1 GHz in seawater, so the optical row is indicative only. The seawater figures assume standard salinity and 15 C throughout the depth, and a plane layer, so a real sea with a thermocline and a curved path would differ.
+62/04	The timing-resolution figures take the jitter as Gaussian and independent across trials, which flatters the design, and the channel jitters are representative values rather than measurements of any one apparatus; the distance-scaling row assumes the hit-rate excess itself falls with the stated power of distance, which is the carrier reading's assumption and not a measurement. The pooling figures assume independent trials at a fixed rate and ignore dropout, fatigue and session effects, all of which raise the real count. The clock ladder prices each arm against the quantity that arm measures and nothing else: it says what the clock must resolve, not what the experiment must achieve, and the jitter of the person reporting is handled separately in the timing block. Both GPS figures are the broadcast's offset from UTC(USNO) rather than a receiver's end-to-end error, which depends on the antenna, the cable and the receiver and has to be measured locally; the 40 ns standard is quoted at second hand through the 2019 performance analysis, because the standard's own table could not be read. The network figure is for a fast local network, and its source states no figure for the public Internet, so the far condition's clock is unpriced here rather than priced loosely. The trial unit for Protocol A is taken as one second, which is a stand-in for the response window rather than a measured quantity.
+62/05	Effect size is section 13's ganzfeld figure; model effect patterns (shielding factor, matched-pair factor) are assumptions; the solar arm's flare and quiet durations (10 and 90 min) are placeholders and real flare statistics are burstier. The sample sizes here take alpha = 0.005 two-sided, where sections 13 and 32 take the same alpha one-sided, and they use the pooled null variance in the alpha term where toy 32.5 uses the alternative's variance in both; together those conventions make these figures about 14.5 % larger than section 32's for the same contrast, and the study keeps the larger one for planning.
+63/01	The fit is to group averages from one survey and any account that adds up year by year gives the same line. Short spans are not explained.
+63/02	Evenly spread switches are a guess, and no person was tested. One set of studies on breaks points the other way.
+63/03	The jamming values are those of grains. Nothing shows that load and pressure in a mind enter in this way.
+63/04	Round numbers for water and a made-up store of heat. The one set of patient numbers found leans against it.
+63/05	A crowd of idealised rhythms. Two listeners showed no echo at waits of 0.7 to 1.8 s; shorter waits were not tried.
+64/01	The theorem is exact. That a sense of direction is a smooth field on a closed ball is assumed.
+64/02	Independent random patterns and a made-up scene. Ten dream images a second for two hours is a choice, not a measurement.
+64/03	One noise level, picked where the gap shows. The largest still sheet had not settled. No long-range links.
+64/04	A lossless wave on a square sheet. Real brain waves lose energy, which weakens the effect.
+64/05	The first minute of two recordings for each person. It rules out the simplest form only.
+65/01	Thirty cases picked by one person from the history of physics. The false alarms are the famous ones, so quiet mistakes are missing and the 37 % is a floor. The years are dates of acceptance, which are arguable to within a few years in most cases.
+65/02	Twelve people, 30 s a level, three fixed levels rather than a slow ramp, so the edge may not be bracketed. The awake condition has eyes closed. The two control measures were chosen after the miss. Most people woken from this sedation told of an experience, so it wasn't a clean state without one.
+65/03	The index is a deflate-packed length, not a true Lempel-Ziv count. Ten seconds of recording. The largest size uses all channels while smaller sizes average over random subsets, and the index climbs with size on its own, which is why the surrogate carries the result.
+65/04	Scalp channels are not a lattice, and a run of file indices is only roughly a patch of scalp. Volume conduction smears neighbours and could make a perimeter law by itself; the surrogate keeps each spectrum but not the smearing. The correlation matrix is pulled 1 % towards the identity so that near-copied channels cannot make it singular.
+65/05	Null systems chosen by hand. A sign that survives these nulls can still fail on a null nobody thought of, and the field numbers for the same signs are far worse than the simulated ones.
+66/01	One survey of bereaved carers who each told of up to two memorable moments. Hours at the bedside were not recorded. A few hundred on-off cells. The strengths for an ordinary day and for a surge were chosen, not measured.
+66/02	The waiting times use one rule of thumb for chemistry in the cold and one round figure for warmth. A rule on a grid, not a body. Real mixing is far more thorough.
+66/03	People per square kilometre, death rate and years searched are round figures. Real statements differ in how much they say. The share of visions of someone gravely ill is unknown. The toy shows only what it would have to be.
+66/04	Counts from one study, and two witnesses is a very small number to build a rate on. The best score comes from one laboratory and is taken at face value. Readings are treated as independent.
+66/05	One reader gave every mark, after seeing the headline numbers. The multiplying is a choice.
+67/01	Reads saved results. The bands for what the theory expects come from made-up data with effect sizes chosen here.
+67/02	Looked at after the plan was fixed and not scored. Scalp level, 25 people, wide ranges, no correction for six measures.
+67/03	Made-up awakenings with a depth gauge spread evenly around the middle. Real ones are uneven and grouped by person.
+67/04	The two curves are drawn, not measured. The counts assume every tone is heard and the hand still works.
+67/05	Three groups were found by looking. The top group may be people who tick everything.
+68/01	One machine reader. Kinds are marked with different care, and near-death stories are longer than the dreams, so gaps between columns are partly gaps in length.
+68/02	A yes when asked may be prompted. The other five features are a comparison, not a standard. The culture sum takes every culture to have the average number of accounts. Treats a yes when asked as true. The published pair are two different groups of people from the same team.
+68/03	Closeness is self-reported and the lowest steps come mostly from a different collection. The dashed part has no accounts behind it and can have none. The visits: a curve through two points, tested on one. The cases were collected by appeal, and the bereaved figures come through a review.
+68/04	Reasons are one label a person, though some gave two. The Indian series was collected and sorted differently.
+68/05	The made-up life is smooth, which suits a hologram. A life of fine detail would survive less well. It shows what such a record would do, not that one exists.
+69/01	One reader sorted the kinds and knew the guess. The floor is far too low when most kinds are rare.
+69/02	The order told may not be the order lived. Outlines of the rival roads are ours. Steps home are 1 or 3, by where the turn is put.
+69/03	One diary, times often rounded, kept by hopeful listeners. "Loud" is our mark.
+69/04	The retold crowds are made up. A third retelling one story could hide.
+69/05	Mostly repeats the parts of the questionnaire, helped by question order. The archive half has 34 people. Depth alone gives the same score.
+70/01	A small ring and a made-up clock. In an endless system the faintest touch can make the whole pick a side.
+70/02	The threads and the judge are invented. It shows that one can look like many, not that minds do.
+70/03	A theorem about collections. That the source grows by taking itself in is assumed.
+70/04	The simplest kinds of habit only. A cleverer habit could hide.
+70/05	Published amounts, good to a factor of a few. Counting disorder as success is the portrait's idea, not a fact.
+71/01	Shares of the visible universe, not of the source. Starlight and the horizon's room are rough.
+71/02	The source is treated as a space with directions and things as random pieces. Neither is known.
+71/03	Made-up leftovers. Anything ordinary that touches both sides gives the same match.
+71/04	The boxes were filled in by this study and nobody else has checked them.
+71/05	Standard cosmology used as a likeness. Nothing says a share of consciousness would follow it.
+72/01	A model sheet, not the early universe. In quantum physics no nudge is needed, and then the whole stays even.
+72/02	One ball at a time on invented ground. It shows the theorem at work and doesn't prove it.
+72/03	Five counts chosen here. Only charge is kept by a law, and stretching fades by itself.
+72/04	Rounded inputs, a rough count for the dog, and a measure that was repaired after it failed. It doesn't measure consciousness.
+72/05	Made-up answers. The brain alone could give either shape.
+73/01	Found by trying, so the counts are lower limits. Worlds as directions is a picture.
+73/02	One guess at how minds follow the sliver. One world is one draw, so nobody can check it.
+73/03	Treats each decay as one fair chance to slip away. Rules could keep slivers apart and the searches would then say nothing.
+73/04	The boxes were filled in by this study.
+73/05	Two published sets, mostly people who came forward. The guess came first and the sorting after the counts were seen.
+74/01	Twelve cartoons with two sizes of nudge chosen here. Two rows are answered by definition and not by a sum.
+74/02	The sliver is a set of directions and the trading is random. A real source need not trade at all.
+74/03	School mechanics. It shows that shaping without being shaped is possible, not that consciousness does it.
+74/04	Rests on section 51's animal data. The looks needed assume that the ordinary wobble is known exactly, and it is not.
+74/05	A made-up self that fades at a chosen rate. It shows that a feeling of sameness needs no fixed part, not that there is none.
+75/01	Forty shells and one faded ring. The neck is one link long, so its smooth sides are drawn between readings, and ordinary shared chance gives the same neck.
+75/02	Surfaces have two directions, not three, and roundness is assumed. The share of people with a neck changes a lot from one world to the next.
+75/03	There is no space in the toy. Reading width as a round opening is a choice, and gates become very rare as the world widens.
+75/04	The pipe size, the block's shape and the stopping time are chosen. The web ends as a delta, not one road.
+75/05	The lit patch and its edge are put in, and plain walking makes the same light. Only the timing of the growth differs. Empty space that stretches exactly evenly in two directions. A slightly uneven stretch spoils the round light.
+76/01	A small box, one value for glow and blocking, and tubes only a few cells wide. Most tubes bend too soon to look like a tunnel.
+76/02	The straight line from sliver to whole and the sheen of the wall are put in. A wall that sends back 95 % of the light hides the tunnel.
+76/03	Nobody knows of a reason why light should be slower on one side. The size of the light does not change with movement, which most reports have.
+76/04	Light is followed in straight lines through an even glow. The one-way chain is checked, the full three-dimensional wave is not. One lattice, one ball size drawn, and a traveller near the middle. Other places were tried by dice.
+76/05	Simple rules on small blocks, seen at five degrees a dot. Another family of worlds would give another number. The scores are judgements by the hand that built the toys.
+77/01	The coin is caught in the air. A bounce on a table would magnify small differences, and that isn't modelled.
+77/02	It uses economists' definition of suspense. The factor depends on the number of steps.
+77/03	The watchers were built by hand, so this shows what follows from each kind, not that any of them exists.
+77/04	How strongly people expect turns was set by us at 60 %.
+77/05	The people always repeat what worked and never go back to check. Real people sometimes do.
+78/01	Which answer is true. Every layer was invented.
+78/02	Nothing here shows that anything leaks.
+78/03	The real findings come from one monk and from 12 long-term meditators.
+78/04	Life here is one number. In the real study of this, people told by the coin to change were happier six months later.
+78/05	Character here is only where the mind spends its time. With very weak flips the wandering is slow, and in one of three repeats the copies had not evened out.
+79/01	It says a true fortune exists. It says nothing about anyone being able to find it.
+79/02	Our universe shows no sign of a fixed end. The idea is L. S. Schulman's; the toy only redraws it.
+79/03	One simple rule was used to guess the direction. A cleverer reader might do better on the churning mind.
+79/04	The plan used is the best found by searching a small house, not a proven best for a large one.
+79/05	We see nobody living backwards, so by this count there are as many minds as people.
+80/01	The dreamer is a pile of dots that copies itself, not a brain.
+80/02	Memories here are random patterns in a simple network. A person is more than a store.
+80/03	Nothing shows that near-death experiences happen in a curved space.
+80/04	The mind here is a simple learner. The delay effects in people are real; the rhythm result is only this toy's.
+80/05	Early populations are guesses, and the number of souls was simply picked to fit the largest crowd expected.
+81/01	It knows only 303 words, so it finds real words easily. It cannot show what a real board does.
+81/02	There is no telepathy in it. A shared plan does all the work.
+81/03	The people are perfect reasoners. Real ones are not.
+81/04	Nothing suggests that real laws bend to belief.
+81/05	The slip rate was picked. Only the direction of the result is general.
+82/01	It does not say that our world is made this way. It says where to look if it were.
+82/02	The moods are colours on a grid. An older paper worked out 14 for a flat sheet.
+82/03	The dots choose nothing. The rule is the whole story.
+82/04	The ants' rule can be run backwards, which is known, and that is why it can happen. Minds are not known to work this way.
+82/05	The link to itself was built in or left out by hand. It did not discover itself.
+83/01	Fitted to three averages from one paper and it failed on that paper's second experiment. Gaps are taken as evenly spaced in ratio. The slow pot's limit rests on a bar of 5 points chosen here.
+83/02	The learner is a simple running guess, and one share of the stream reacts to it perfectly. Real worlds react late and by halves.
+83/03	The spread of strengths and the speed of the bar were chosen. The order of events holds, the factor 3.2 depends on the choice.
+83/04	Lap times and speeds for brains and machines are round figures from general knowledge.
+83/05	The bits held by each sense are rough counts from general knowledge. The ranking matters more than the digits.
+84/01	Arrangements are equally likely and all equally far apart. The price on choosing is set to match button-press times, which practice shortens.
+84/02	The pairs and detectors are perfect. The lean is assumed, not derived.
+84/03	The changing winner uses this study's own small measure on 40 random nets of five cells with 5 % noise. The left panel uses the published formula. The two disagree about perfect machines.
+84/04	The skin's power comes from 82 brain regions and is stretched to single cells. Nothing sets the cost of skin.
+84/05	A theorem about chains. That minds are chains is assumed. The random chains are of one made-up kind, so the 19 % is a share of those.
+85/01	The margin is one number, and the day and the escape are drawn by hand.
+85/02	Five parts and hand-set thresholds. Three rules were corrected after a first run, which moved the agreement from 4 states to 7.
+85/03	Inherits every verdict of 85.2. One reading in ten is taken to be wrong, everywhere alike.
+85/04	One reader's ratings. The awareness-only column turns some clashes into silence by rule.
+85/05	One reader's ratings of twelve chosen results. Other results would give other odds. One of the twelve, the undivided split brain, is now contested; without it the lead changes.
+86/01	The five choices and the rules that sink a version are this study's. Counting versions says nothing about how likely any one is.
+86/02	The height of the floor and the crowding were chosen. The sleep shares were read by eye off a published chart of 7 sleepers, and poorer memory in deep sleep would give the same fall.
+86/03	Counting superconducting pairs as joined parts is a reading. The limits are on slow drift and on differences, so a push that is the same everywhere would stay hidden.
+86/04	Made-up people with six independent qualities. Real felt qualities are linked for ordinary reasons, and that would have to be taken out first.
+86/05	People who post their scores are not all players, and time of day and hints matter. Only waves lasting about a minute to ten minutes would be seen.
+87/01	All readers are made up. The published size is quoted and not recomputed.
+87/02	Later solvers may have had hints and may be different people, so this record can't support the idea and can only limit it.
+87/03	One reader sorted the 57 accounts and the count was known beforehand. Silence about a second tunnel is not proof that there was none.
+87/04	Ordinary optics borrowed as a picture. Nothing says that a barrier before the fundamental would bend light.
+87/05	Hours are rough and leave out planning, approval and the million solvers.
+88/01	How strongly people nod along is a guess: about 35 in 100 do. Real people were not asked.
+88/02	The share of people who can answer each question is a guess from public accounts.
+88/03	The four worlds are this study's own pictures. If they are wrong the sheet can name the wrong one with confidence.
+88/04	Assumes that a list plants features at a fixed rate. The told-unasked shares rest on few people, give or take 11 points for stopped time.
+88/05	Assumes that both readers are equally good and make their mistakes independently.
+89/01	The later group came forward by itself and the earlier group was asked in hospital, so time and choosing are mixed. Everyone counted had scored 7 or more on the same list.
+89/02	The shares are made up. Real shares are seldom known to within 5 points, and witnesses who have read each other are not separate witnesses.
+89/03	The clock starts at waking, so a mark made by the brain during the event counts as there from the start. The law of growth is assumed.
+89/04	Eight choices, a slip of 1 in 10 and an 80 % pull towards useful details are chosen. A shared source may be a film.
+89/05	Everyone in it is made up. Real people would have to rate how aware they were, and one questionnaire can fake a meeting point.

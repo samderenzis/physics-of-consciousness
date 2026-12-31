@@ -1,0 +1,4 @@
+measuring error 2 %: found in 100 % of tries with 20 people, 100 % of tries with 40 people, 100 % of tries with 60 people, 100 % of tries with 100 people, 100 % of tries with 200 people
+measuring error 5 %: found in 97 % of tries with 20 people, 100 % of tries with 40 people, 100 % of tries with 60 people, 100 % of tries with 100 people, 100 % of tries with 200 people
+measuring error 10 %: found in 46 % of tries with 20 people, 97 % of tries with 40 people, 100 % of tries with 60 people, 100 % of tries with 100 people, 100 % of tries with 200 people
+measuring error 15 %: found in 12 % of tries with 20 people, 54 % of tries with 40 people, 79 % of tries with 60 people, 98 % of tries with 100 people, 100 % of tries with 200 people

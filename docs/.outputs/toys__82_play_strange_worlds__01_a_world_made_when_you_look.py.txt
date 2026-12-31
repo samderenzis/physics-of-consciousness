@@ -1,0 +1,10 @@
+How rough the line where two explorers meet is, beside the rest (1 = no different)
+
+  looks this far   beside one hill (5)   two explorers   one explorer
+         1              0.2                  3.21           0.99
+         2              0.4                  2.94           0.89
+         3              0.6                  2.56           1.04
+         5              1.0                  1.72           0.95
+         8              1.6                  1.23           0.86
+        12              2.4                  0.98           0.83
+        16              3.2                  1.09           1.06

@@ -1,0 +1,15 @@
+The even sheet
+
+   nudge        evenness lasts
+   0e+00        for ever (never moved)
+   1e-15          39.6
+   1e-12          32.3
+   1e-09          24.8
+   1e-06          17.2
+   1e-03           9.9
+
+   each nudge a thousand times smaller buys only 7.5 more units of time
+   a perfectly even start obeying an even rule can never become uneven. That is Curie's rule (1894).
+   So this start needs a nudge from somewhere, and the source has no somewhere.
+
+In one line: evenness with no nudge lasts for ever; with a nudge of one part in 10^15 it lasts 40.

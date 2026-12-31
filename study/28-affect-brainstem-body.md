@@ -47,6 +47,24 @@ This section holds that affect and the brainstem carry the core of experience an
 - Heartbeat-detection tasks are confounded by prior beliefs about heart rate and by the counting method, so evidence linking interoception to feeling is less firm than often claimed.
 - Brainstem views explain arousal and basic affect better than detailed content; they need the cortical theories for the rest.
 
+### Further in
+
+**What this section left out.** The edge. The formula measures how far each need is from its set point. It treats a step toward comfort in the middle of the range much like a step back from death.
+
+**Newer results.**
+- **Peer-reviewed.** **[C]** Devor and Baron (2026, abstract read) argue from pain that experience is made in the brainstem, with the cortex adding detail.
+- **Peer-reviewed.** **[C]** The thalamus result in section 5 fits this theory better than it fits the workspace.
+- **Peer-reviewed.** **[E]** A review finds the good-or-bad side of experience almost absent from tests of theories: in at most 4 of 30 publications (Svet & Perera Molligoda Arachchige 2026, abstract read).
+- **Preprint.** **[S]** Two close relatives of the new term here are already in print. One ties feeling to the logarithm of how much an agent's options grow or shrink (Balduzzi 2026, arXiv:2610.26350 [preprint], abstract read). The other ties it to distance from the edge of survival, without the logarithm.
+
+**Strongest case.** It says what experience is *for*, and it starts where life does. In the odds toy it comes out on top most often, 24 % of the time, but half of that rests on a split-brain result now in dispute. Without it the figure is 10 %.
+
+**Worst problem.** Its best evidence, children and animals without a cortex who act as if they feel, can't be checked by asking them.
+
+**One term further.** Toy 85.1 measures feeling by distance from the edge. **[P]**
+
+**Beside the author's picture.** It clashes on two points as a theory of consciousness and on none as a theory of awareness. It agrees that consciousness is older than the self and comes in levels.
+
 ### Constraint ledger
 
 Against the [physics held fixed](../README.md#physics-held-fixed):
@@ -62,6 +80,8 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** It is the free-energy principle (section 6) applied to the body's own variables. G-LOC (sections 16 and 17) is a case in point: when blood leaves the brain under high g, experience changes in a fixed order, a direct effect of body physiology on consciousness. The hypoxic cortical model of near-death tunnels (section 14) makes the same link between bodily state and experience in a dying brain.
 
 **Where it conflicts.** With every cortical theory, global workspace (section 5), higher-order (section 25) and recurrent processing (section 26), on where consciousness begins. With illusionism (section 27), for which feelings are representations of bodily states with no extra felt quality. With machine-consciousness claims (section 30): if consciousness needs a body with something at stake, a system without homeostatic needs lacks its root.
+
+**Added in version 1.10.0.** On $V=-dF/dt$ any stretch of time that ends where it began adds up to exactly nothing, whatever happened in it. That is a fact about the formula and has not been stated here before. Section 56 adds the smallest term that would let order count, and section 58 follows what it would mean for a day.
 
 ### Toys
 

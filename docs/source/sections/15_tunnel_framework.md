@@ -123,7 +123,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **What it shares.** Section 14's cylinder far from the throat. The coupling $\kappa$ plays the role of Kastrup's dissociation strength (section 9) and of a $\Phi$-like quantity (section 2). In section 10's terms it models awareness, not why the stream is experienced. The throat law $b\propto\sqrt{1-\kappa/\kappa_c}$ is the same onset law as sections 4, 14 and 29.
 
-**Where it conflicts.** Section 17: P6 is formally a Morris-Thorne redshift hill, which pushes an infaller back, against the reported pull. Section 14: the cortical model gives the same far-field geometry with no throat. The sweeps below show the onset comes before loss of consciousness only if $\kappa_c>0.40$.
+**Where it conflicts.** Section 40: its best new model has something flowing through the throat, which makes the viewpoint speed up toward it, against P4's constant speed. Section 47: a fall into a black hole ends long before this throat could open. Section 17: P6 is formally a Morris-Thorne redshift hill, which pushes an infaller back, against the reported pull. Section 14: the cortical model gives the same far-field geometry with no throat. The sweeps above show the onset comes before loss of consciousness only if $\kappa_c>0.40$.
 
 ### Toys
 

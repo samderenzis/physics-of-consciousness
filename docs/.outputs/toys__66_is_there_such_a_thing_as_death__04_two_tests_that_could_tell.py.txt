@@ -1,0 +1,33 @@
+Two tests that could tell: a hidden picture, and a key nobody else has 
+
+  The first study, step by step:
+    hearts that stopped       2060
+    lived                      330
+    interviewed                140
+    interviewed in full        101
+    saw or heard the room        2
+    expected to have had a picture above them: 0.44 of a person
+  If leaving the body were real and never missed, the chance of a blank was still 61%.
+
+  Arrests needed, with a picture in every room, before a blank counts against it (19 times in 20):
+    if 100% of those who look down would notice it: 3,084
+    if 50% of those who look down would notice it: 6,170
+    if 20% of those who look down would notice it: 15,427
+    if 10% of those who look down would notice it: 30,855
+
+  The other way: a planned stop, and every patient picks 1 of 4 pictures afterwards.
+    if 20% really perceived it: 191 patients, pass at 68 right (luck gives 48)
+    if 10% really perceived it: 703 patients, pass at 213 right (luck gives 176)
+    if 5% really perceived it: 2,711 patients, pass at 749 right (luck gives 678)
+    if 2% really perceived it: 16,542 patients, pass at 4,309 right (luck gives 4,136)
+
+  Sealed tests whose owner has died: 7. Opened by a message: 0.
+  That still allows up to 35% of the dead to be able to do it, so it proves little.
+
+  Best published blind score: 65.5% where luck gives 50 %. That carries 0.071 bits a reading.
+  A key of 20 yes-or-no answers: a blind guess opens it 1 time in 1,048,576.
+    15 readings for each answer, 300 in all: opens 11% of the time if that score is real
+    45 readings for each answer, 900 in all: opens 73% of the time if that score is real
+    75 readings for each answer, 1,500 in all: opens 94% of the time if that score is real
+  One opened key settles whether information gets through. It would not show where it came from,
+  so half the keys should belong to people who are still alive.

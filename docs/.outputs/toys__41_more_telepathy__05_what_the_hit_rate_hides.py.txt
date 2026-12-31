@@ -1,0 +1,25 @@
+the same 32% hit rate, read three ways
+  thin and steady: 0.0178 bits a trial
+  rare and clear:  9.3% of trials fully open, 0.187 bits a trial, 10.5 times more
+  rare, unmarked:  the same information as thin and steady, because nobody knows which to trust
+
+cheapest tests (one-sided, 0.5 % false alarms, 80 % power)
+  count every trial:                       482 sessions
+  let people say 'I am sure' or pass:      58 sessions, all of the first 4 sure answers right
+  simulation: a rare-and-clear link passes 80% of the time, luck 0.39% once 4 sure answers are given
+
+two-key link over 400,000 simulated trials: receiver one 25.0%, receiver two 25.0%, together 32.0%
+  the usual scoring calls this a failure. Scoring the pair needs 482 sessions,
+  and none at all where two people already guessed the same target in old data
+
+majority vote on one of four targets, each person at 32 %
+     1 people: 31.7% right
+    25 people: 52.6% right
+    50 people: 64.1% right
+   100 people: 78.1% right
+   200 people: 91.4% right
+   300 people: 96.5% right
+   400 people: 98.6% right
+   600 people: 99.7% right
+  so about 300 guesses a digit give 95 % accuracy, if there is a message at all
+  five four-choice digits right in a row is one chance in 1,024

@@ -1,0 +1,8 @@
+THEORIES FROM REAL DATA, TESTED ON UNSEEN DATA
+  first part 1,447 right of 2,661 = 54.38%, z +4.52;  very sure: 184 of 287 = 64.1%
+  set aside  1,549 right of 3,010 = 51.46%, z +1.60;  very sure: 32 of 58 = 55.2%
+  the same small lift on every try                 gain over luck: first part +10.21, set aside  -3.86
+  rare clear moments the viewer can feel           gain over luck: first part +18.58, set aside  -5.75
+  a memory of the future that fades with the wait  gain over luck: first part +10.77, set aside  -3.53
+  a leak that slowly closes                        gain over luck: first part +10.56, set aside  +0.34
+  if the first-half lift were real, the second half would do this badly in 0.0007 of 100,000 repeats

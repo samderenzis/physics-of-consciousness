@@ -1,0 +1,16 @@
+EIGHT FINDINGS, FIVE ACCOUNTS (+1 expected, 0 silent, -1 against)
+  aware, but no sense of “me”                    +1 -1 +1  0  0
+  aware, with almost no content                   0 -1 +1 -1  0
+  brain change tracks how far the self fades     +1 +1  0 +1  0
+  body edges fade with no teaching at all        +1  0  0  0  0
+  simple lights match the visual brain           +1 +1  0  0  0
+  some people report a complete gap              +1 +1 -1  0 +1
+  brain signals get richer as content fades       0  0  0 +1  0
+  no brain activity in meditators after death    +1 +1  0  0  0
+  the brain makes it, self is one part           +6  (+5 to +6 when any one finding is dropped)
+  the brain makes it by thinking about itself    +2  (+1 to +3 when any one finding is dropped)
+  always on, under everything                    +1  (+0 to +2 when any one finding is dropped)
+  the brain filters it                           +1  (+0 to +2 when any one finding is dropped)
+  gathered from small pieces                     +1  (+0 to +1 when any one finding is dropped)
+  counting 'it feels universal' as evidence: the brain makes it, self is one part +6; the brain makes it by thinking about itself +2; always on, under everything +2; the brain filters it +2; gathered from small pieces +1
+  only the better-supported findings (rows 1, 3, 4, 5): the brain makes it, self is one part +4; the brain makes it by thinking about itself +1; always on, under everything +1; the brain filters it +1; gathered from small pieces +0

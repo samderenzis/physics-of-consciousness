@@ -1,0 +1,11 @@
+One bit of news over 9 steps, 400000 people
+
+  way                  total movement   suspense   surprise
+  All at the landing          0.250         0.50       0.50
+  Even drips                  0.250         1.50       0.78
+  Best of nine flips          0.250         1.23       1.23
+  Told early                  0.250         0.50       0.50
+  Two-headed coin             0.000         0.00       0.00
+
+  drips against one landing: 3.0 times the suspense
+  best of nine against one landing: 2.5 times

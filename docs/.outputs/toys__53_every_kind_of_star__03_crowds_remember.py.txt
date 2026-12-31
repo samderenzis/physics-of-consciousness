@@ -1,0 +1,9 @@
+stars   likeness to the start after 20 crossings   crossings until 1/e is left   run
+   32   0.248   20   here
+   64   0.287   21   here
+  128   0.402   25   here
+  256   0.515   37   stored
+  512   0.652   54   stored
+ 1024   0.772   79   stored
+largest difference between the runs made here and the stored ones: 0.0e+00
+memory grows as (number of stars) to the power 0.41; the textbook N / ln N gives 0.80 over this range

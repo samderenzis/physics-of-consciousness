@@ -1,0 +1,25 @@
+Inward: what a mind does to the hole it falls into (10 Msun)
+  if the layer carries energy
+    a whole person adds 3.5e-30 of the hole's mass; mergers balance to about 1.6% (3.1 suns leave as waves, as predicted)
+    nearer home, a one-watt gap over a night's sleep is 28800 J, or 3.2e-13 kg: any energy that comes and
+    goes with awareness is below that, 5e-15 of the body, so the hole cannot notice
+  if it carries information
+    a brain's wiring map         1.0e+15 bits cannot enter for less than 5.9e-17 J (6.6e-34 kg)
+    the most a brain could hold  2.9e+42 bits cannot enter for less than 1.7e+11 J (1.9e-06 kg)
+    the body's own mass already adds 1.1e+50 bits of entropy, so a mind's bits are lost in the count
+    a layer with information and no energy at all would break the second law for holes: a real, if remote, test
+  if it carries neither
+    mass, spin and tone are untouched. Real tones match two-number holes to about 2%, so no third quantity shows,
+    and a layer like this could never be caught by any black hole
+
+Outward: could a hole have a mind of its own?
+  hole       room (bits)  one whole moment  simple memory  memory/moment  moments in its life
+  10 Msun        1.5e+79          0.0358 s     0.000197 s         0.0055              1.0e+79
+  Sgr A*         2.8e+90        1.76e+04 s         84.7 s         0.0048              1.7e+90
+  M87*           6.4e+96        2.85e+07 s     1.28e+05 s         0.0045              3.5e+96
+  a person: one moment 0.3 s, working memory about 10 s: ratio 33, and lifelong memory is billions
+  Room: yes, more than anything. Acting as one: yes. Time: yes. Keeping anything in mind: no.
+  It forgets a simple mark about 200 times faster than it can respond as a whole.
+
+One written bit, read by a simple vote: mixer 1.00 at the start, 0.77 after 4 steps, 0.49 after 24; keeper 1.00 after 24
+  the mixer never destroys the bit (every gate can be undone); it only makes it unreadable by anything simple

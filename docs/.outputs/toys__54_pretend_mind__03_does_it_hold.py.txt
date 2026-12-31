@@ -1,0 +1,24 @@
+100 random settings: does the verdict survive when every setting is moved by up to a factor of two? 
+
+100 random settings. Share of draws passing each test:
+                A mine/not       B uses it       C notices D knows picture           A+B+C        all four
+2                       0%              0%              0%              0%              0%              0%
+4                      98%             99%             99%             86%             98%             86%
+5                      98%             99%            100%             99%             98%             98%
+busy                    0%              0%              0%              0%              0%              0%
+borrowed               47%             80%             70%             29%             41%             22%
+timer                   0%              0%              0%              0%              0%              0%
+habit                   0%             99%              0%              0%              0%              0%
+dull                    0%              0%              0%              0%              0%              0%
+2          medians: mine 0.57, ratio 1.00, steady 0.00, notices 0.25, steady_soft 0.00, steady_garble 0.00, doubt 0.00
+4          medians: mine 1.00, ratio 2.88, steady 0.97, notices 1.00, steady_soft -53.46, steady_garble 0.53, doubt 0.78
+5          medians: mine 1.00, ratio 2.82, steady 0.97, notices 1.00, steady_soft 0.72, steady_garble 0.90, doubt 0.67
+busy       medians: mine 0.56, ratio 1.00, steady -6.12, notices 0.45, steady_soft -8.15, steady_garble -8.95, doubt 0.00
+borrowed   medians: mine 0.85, ratio 1.63, steady -4.29, notices 1.00, steady_soft -296.00, steady_garble -18.89, doubt 0.90
+timer      medians: mine 0.83, ratio 1.00, steady 0.00, notices 0.28, steady_soft 0.00, steady_garble 0.00, doubt 0.00
+habit      medians: mine 0.83, ratio 5.21, steady 0.34, notices 0.28, steady_soft 0.39, steady_garble 0.36, doubt 0.00
+dull       medians: mine 0.50, ratio 1.00, steady 0.97, notices 0.50, steady_soft 0.97, steady_garble 0.98, doubt 0.00
+star 4 notices a hit this many times fainter than star 2: median 9.0, 5 to 95 % 5.8 to 11.5
+shakes harder than a star with no mind: after the body changes, 82% of draws for star 4 and 43% for star 5; after false readings, 14% and 1%
+
+draw 0 worked out again: mine 1.000 (stored 1.000), ratio 2.819 (stored 2.819), notices 1.000 (stored 1.000)

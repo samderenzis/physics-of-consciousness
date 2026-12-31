@@ -1,0 +1,19 @@
+A thousand equal small flips push as far as one flip 32 times bigger
+If the side did not matter and every flip simply added up, it would be 1000
+
+Leaking in drips until it tips, at 20 times a typical flip
+  events                  tips after   blamed flip bigger than ...   ordinary flip blamed
+  all alike                  312 flips            63% of all flips                 82%
+  some matter more           350 flips            94% of all flips                 39%
+  a few matter hugely        951 flips           100% of all flips                  6%
+  (ordinary: not among the biggest tenth)
+
+With a threshold instead, only flips above the bar get in
+  bar at  3 times a typical flip: one flip in 57 gets in, and the blamed flip is always among the biggest 1.77%
+  bar at 10 times a typical flip: one flip in 2,532 gets in, and the blamed flip is always among the biggest 0.04%
+
+Controls and healing, events that matter unequally
+  an edge that can't be reached: 0% tip
+  heals 0.0% per flip: 100% have tipped after 5,000 flips
+  heals 0.1% per flip: 100% have tipped after 5,000 flips
+  heals 1.0% per flip:  83% have tipped after 5,000 flips

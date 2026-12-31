@@ -5,8 +5,8 @@ A lawless layer, and a Big Bang that came out of it
    a constant steady to 1 part in 1e3  needs about 1e+06 averaged events
    a constant steady to 1 part in 1e5  needs about 1e+10 averaged events
    a constant steady to 1 part in 1e10 needs about 1e+20 averaged events
-   the fine structure constant is known to 1 part in 1.6e+10,
-   so about 3e+20 events would account for its steadiness
+   the fine structure constant is known to 1 part in 6.3e+09,
+   so about 4e+19 events would account for its steadiness
 
    This is only the law of large numbers, and that is the point. A
    layer with no rules at all, averaged over enough of itself, gives
@@ -65,10 +65,10 @@ A lawless layer, and a Big Bang that came out of it
      survives because: there is no prior moment for anything to be destroyed in
      would be checked by: the spectrum of the earliest ripples
 
-   Every one of the four answers the destruction worry, and three of
-   the four predict something on the microwave sky. The consciousness
+   Every one of the four answers the destruction worry, and two of
+   the four predict marks on the microwave sky. The consciousness
    step is the one with nothing attached to it, which is where the
    work would have to go.
 
-[figure] law from noise needs about 3e+20 events and bounded spread; a mind from noise is suppressed by exp(-1e26);
+[figure] law from noise needs about 4e+19 events and bounded spread; a mind from noise is suppressed by exp(-1e26);
          all 4 prior-universe models survive making one, at 7.64e-10 J per cubic metre left behind

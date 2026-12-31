@@ -289,7 +289,7 @@ a screenable electromagnetic one and an unscreenable quantum-outcome one, in whi
 case the two phenomena are not the same thing and the study should stop treating them
 as one; or one of the two report sets is wrong about shielding.
 
-Section 92 shows that the shielding record does not settle it: four of the five studies
+[The interface page](#the-interface-where-anything-from-elsewhere-would-have-to-arrive) shows that the shielding record does not settle it: four of the five studies
 bounded a band their shields were good at, leaving the low-frequency band open, and
 the one study that closed it rests on two sessions. So the tension is not resolved by
 anything published, and one shielded run on each phenomenon, at the open band, would

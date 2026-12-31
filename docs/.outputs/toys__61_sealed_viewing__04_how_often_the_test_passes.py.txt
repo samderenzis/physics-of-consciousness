@@ -1,0 +1,7 @@
+THE TEST: 250 sessions, 1,000 answers, pass at 538 right (luck gets there 0.88%)
+  no ability, strong habits: passes 0.92% of 20,000 tests; if you may stop when ahead: 6.7%
+  really right 51.5% (as in the half set aside): passes 7%; sessions for an 80 % chance of passing about 2,950
+  really right 52.8% (as in the whole record): passes 28%; sessions for an 80 % chance of passing about 790
+  really right 54.4% (as in the first half): passes 66%; sessions for an 80 % chance of passing about 330
+  really right 55.0% (one point in 20): passes 79%; sessions for an 80 % chance of passing about 260
+  really right 60.0% (strong): passes 100%; sessions for an 80 % chance of passing about 70

@@ -1,0 +1,14 @@
+Does the mind slow down as it approaches the edge of consciousness?
+  people with all three levels: 12
+  TEST FIXED BEFOREHAND, lag-1 autocorrelation of the 1 to 45 Hz signal
+    awake  median 0.9826   range 0.9619 to 0.9858
+    sed    median 0.9755   range 0.9509 to 0.9855
+    sed2   median 0.9801   range 0.9611 to 0.9895
+    awake -> sedated: up in 4 of 12 people, median rise -0.0032
+    pass mark: 9 of 12 and a rise of +0.05  ->  MISSED
+    recorded, not part of the pass: the deeper level goes further the same way in 8 of 12, turns back in 4
+    a peak at the middle level, which is the shape of an edge being crossed: 2 of 12
+    variance: up in 7 of 12, median change +13109 uV^2
+  CONTROLS, added after seeing the result
+    autocorrelation of the amplitude envelope: up in 8 of 12, median change +0.0011
+    autocorrelation of what an AR(2) fit leaves over: up in 10 of 12, median change +0.0859

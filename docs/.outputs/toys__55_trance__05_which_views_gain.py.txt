@@ -1,0 +1,16 @@
+EIGHT FINDINGS, SIX ACCOUNTS (+1 expected, 0 silent, -1 against)
+  control goes, awareness stays                              +1 +1  0  0 +1 +1
+  easily hypnotised people notice their intentions late      +1 +1  0  0  0  0
+  control and viewpoint are lost in different practices      +1 -1  0  0 +1  0
+  a full blank can be a locked memory                        +1  0 +1  0 +1  0
+  “someone else moved me” can be made by suggestion          +1 +1  0  0  0 -1
+  richer reports with a simpler signal                        0  0  0 -1  0  0
+  whether the blank comes follows the setting                +1  0  0  0  0 -1
+  an unbroken inner stream while the body speaks unheard     +1  0 -1  0 +1 +1
+  the brain builds a model of me         +7  (+6 to +7 when any one finding is dropped)
+  thinking about one's own mind          +2  (+1 to +3 when any one finding is dropped)
+  a shared workspace                     +0  (-1 to +1 when any one finding is dropped)
+  variety of signals means richness      -1  (-1 to +0 when any one finding is dropped)
+  awareness is always on                 +4  (+3 to +4 when any one finding is dropped)
+  another mind acts through the body     +0  (-1 to +1 when any one finding is dropped)
+  findings an always-on awareness expects and the ordinary view does not: 0

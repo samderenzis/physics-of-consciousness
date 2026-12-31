@@ -1,0 +1,9 @@
+a 25-Sun star's life stretched to 80 human years:
+  hydrogen    74.6606789 years =   2356111839.0 seconds
+  helium       5.3329056 years =    168293702.8 seconds
+  carbon       0.0063995 years =       201952.4 seconds
+  neon         0.0000107 years =          336.6 seconds
+  oxygen       0.0000053 years =          168.3 seconds
+  silicon      0.0000000 years =            0.9 seconds
+  the collapse, under 1 s:   1.1e-05 seconds
+the Sun at 4.57 of about 11 billion years is 33 in an 80-year life

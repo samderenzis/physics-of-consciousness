@@ -1,0 +1,25 @@
+What the self-picture depends on: late news, long ringing, and how much of the picture is left 
+
+kind cut, value 0, mine 0.988, steady 0.978
+kind cut, value 0.050, mine 0.989, steady 0.976
+kind cut, value 0.100, mine 0.898, steady 0.960
+kind cut, value 0.250, mine 0.612, steady 0.893
+kind cut, value 0.500, mine 0.490, steady -8.777
+kind cut, value 1.000, mine 0.512, steady -217.256
+kind delay, value 0.020, steady2 0.673, ratio2 1.000, faint2 3.575, steady4 0.989, ratio4 1.229, faint4 0.373
+kind delay, value 0.250, steady2 0.000, ratio2 1.000, faint2 3.489, steady4 0.987, ratio4 1.712, faint4 0.367
+kind delay, value 0.500, steady2 0.000, ratio2 1.000, faint2 3.521, steady4 0.985, ratio4 2.225, faint4 0.383
+kind delay, value 1.000, steady2 0.001, ratio2 1.000, faint2 3.540, steady4 0.978, ratio4 3.670, faint4 0.362
+kind delay, value 2.000, steady2 0.000, ratio2 1.000, faint2 3.549, steady4 0.964, ratio4 3.456, faint4 0.378
+kind delay, value 3.000, steady2 0.000, ratio2 1.000, faint2 3.477, steady4 0.950, ratio4 4.963, faint4 0.375
+kind ring, value 0.050, steady2 0.001, ratio2 1.000, faint2 2.884, steady4 0.589, ratio4 3.048, faint4 1.002
+kind ring, value 0.150, steady2 0.004, ratio2 1.000, faint2 2.761, steady4 0.848, ratio4 3.389, faint4 0.675
+kind ring, value 0.500, steady2 -0.002, ratio2 1.000, faint2 3.617, steady4 0.954, ratio4 3.516, faint4 0.569
+kind ring, value 1.000, steady2 0.001, ratio2 1.000, faint2 3.540, steady4 0.978, ratio4 3.670, faint4 0.362
+kind ring, value 2.000, steady2 0.012, ratio2 1.000, faint2 3.630, steady4 0.988, ratio4 2.562, faint4 0.340
+kind ring, value 4.000, steady2 0.000, ratio2 1.000, faint2 3.647, steady4 0.993, ratio4 1.649, faint4 0.363
+
+worked out again here:
+  cut 0: mine 0.988 (stored 0.988), steady 0.978 (stored 0.978)
+  cut 1.0: mine 0.512 (stored 0.512), steady -217.256 (stored -217.256)
+  cut 0.5: mine 0.490 (stored 0.490), steady -8.777 (stored -8.777)

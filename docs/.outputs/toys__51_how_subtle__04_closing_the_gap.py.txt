@@ -1,0 +1,15 @@
+Which measurement would shrink the hiding place most? 
+
+  Route 1. Shared wobble explained    near ties that could still follow the push
+                31.0%                          81%
+                60.0%                          72%
+                90.0%                          60%
+                99.0%                          53%
+                99.9%                          51%
+
+  Route 2. One quiet cell, animal deciding
+             200 trials: sees a lean of 28.0 microvolts; leaves 60% to 61%
+            1000 trials: sees a lean of  8.8 microvolts; leaves 55% to 56%
+            5000 trials: sees a lean of  3.3 microvolts; leaves 52% to 54%
+           simulated check at 1,000 trials: caught 82% of the time (planned 80 %)
+           silencing removed 98.7% of the wobble in the five cells measured (1.86 to 0.21 mV)

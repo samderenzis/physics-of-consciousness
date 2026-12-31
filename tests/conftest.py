@@ -1,0 +1,5 @@
+"""One thread for the linear algebra, set before any test loads numpy. See toys/_common.py."""
+import os
+
+for _name in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
+    os.environ.setdefault(_name, "1")

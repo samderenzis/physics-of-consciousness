@@ -1,0 +1,16 @@
+  light that brings heatstroke in an hour 2,031 W/m^2, in a minute 26,614; Earth gets 1,361
+  the Sun: surface at 695,700 km, clocks there slow by 2e-06, head-to-foot pull 1e-07 g
+      heatstroke in an hour            1.22e+08 km       0.82 AU
+      in a minute                      3.38e+07 km       0.23 AU
+  white dwarf: surface at 8,835 km, clocks there slow by 1e-04, head-to-foot pull 4e-02 g
+      heatstroke in an hour            7.18e+06 km      0.048 AU
+      in a minute                      1.98e+06 km      0.013 AU
+  magnetar: surface at 12 km, clocks there slow by 2e-01, head-to-foot pull 4e+07 g
+      X-rays disable in an hour        2.39e+10 km    1.6e+02 AU
+      heatstroke in an hour            6.26e+08 km        4.2 AU
+      in a minute                      1.73e+08 km        1.2 AU
+      field as in a 7 T scanner        2.91e+04 km    0.00019 AU
+      gravity pulls blood away         2.39e+03 km    1.6e-05 AU
+      atoms deform                      1.2e+03 km      8e-06 AU
+      clocks 1 % slow                       207 km    1.4e-06 AU
+  Neptune is at 30 AU. Earth's distance changes by 3.4 % a year and its sunlight by 6.9 %

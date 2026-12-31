@@ -1,0 +1,11 @@
+radius of the light (deg) at 15, 50 and 85 % of the episode:
+  N3 throat with a wind               5.4    7.1   13.1
+  N1 one front, many maps (= S8)      7.8   20.8   53.6
+  N2 lost station                     9.0   30.6   69.5
+  N4 climb out of a well             21.4   51.4   72.8
+  N7 merging drops                   65.5   76.0   79.2
+the outward rule: size of the bright region, going in and then coming out (deg)
+  at 1.001 r_s: held still   4.7, leaving at escape speed  0.07; clocks far above run  31.6 times faster
+  at 1.010 r_s: held still  14.8, leaving at escape speed  0.74; clocks far above run  10.0 times faster
+  at 1.100 r_s: held still  45.4, leaving at escape speed  7.39; clocks far above run   3.3 times faster
+  fifty years above for ten seconds below needs a start 4e-17 r_s above the horizon

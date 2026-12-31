@@ -90,8 +90,8 @@ def price_block():
     print("  the body is a tenth of one cell thick, and the layer that breaks a bond is 31 nm,")
     print("  about a synaptic cleft. A free-faller crosses the first in 3.9 fs. Whether the")
     print("  horizon is smooth or a firewall therefore cannot change an experience: a synaptic")
-    print(f"  delay of 1.5 ms is {1.5e-3 / unruh_height(T_BODY)[2]:.2g} crossings of the body-heat layer and")
-    print(f"  {1.5e-3 / unruh_height(T_BOND)[2]:.2g} of the bond-breaking one. The difference is real, and it is")
+    print(f"  delay of 1 ms is {1.0e-3 / unruh_height(T_BODY)[2]:.2g} crossings of the body-heat layer and")
+    print(f"  {1.0e-3 / unruh_height(T_BOND)[2]:.2g} of the bond-breaking one. The difference is real, and it is")
     print("  in the information, not in anything anyone could feel.")
 
 

@@ -81,10 +81,32 @@ def computed():
     # anywhere in a bullet rather than opening it, and four of them do, so a private
     # pattern in this gate counted 226 where the real figure is 231. One definition of
     # "graded line" for the whole study, in the gate that owns it.
-    sys.path.insert(0, str(ROOT / "tools"))
+    if str(ROOT / "tools") not in sys.path:
+        sys.path.insert(0, str(ROOT / "tools"))
     import check_grades
     graded, elsewhere, _absent, _checked, _problems = check_grades.tally()
     out["graded lines"] = graded + elsewhere
+
+    # The front page counts the corrections, the gates and the labelled claims, and nothing
+    # held any of the three: it said 43, 22 and 961 where the study held 53, 25 and 966.
+    running = (SRC / "98_running.md").read_text(encoding="utf-8")
+    record = running[running.index("### Corrections"):]
+    record = record[:record.index("\n### ", 1)]
+    out["corrections"] = sum(
+        1 for line in record.split("\n")
+        if line.startswith("| ") and not line.startswith("| Where |"))
+
+    # A gate is a check the workflow runs and lets fail the build, so the reporters, which
+    # the workflow runs with "|| true", are not counted.
+    workflow = (ROOT / ".github" / "workflows" / "ci.yml").read_text(encoding="utf-8")
+    out["automated checks"] = len({
+        name for line in workflow.split("\n") if "|| true" not in line
+        and not line.lstrip().startswith("#")
+        for name in re.findall(r"python tools/(check_\w+\.py)", line)})
+
+    out["labelled claims"] = sum(
+        len(re.findall(r"\*\*\[[ECSP]\]\*\*", pathlib.Path(p).read_text(encoding="utf-8")))
+        for p in sections)
     return out
 
 
@@ -102,6 +124,10 @@ PHRASES = {
     "toys": (r"(\d[\d,]*) toys in all", r"all (\d[\d,]*) toys"),
     "sections": (r"across all (\d[\d,]*) sections of the study",),
     "idea map rows": (r"(\d[\d,]*) plain questions mapped to the page",),
+    "corrections": (r"record holds (\d[\d,]*) corrections so far",
+                    r"(\d[\d,]*) published corrections"),
+    "automated checks": (r"(\d[\d,]*) automated checks",),
+    "labelled claims": (r"(\d[\d,]*) labelled claims",),
 }
 
 
@@ -110,9 +136,16 @@ def main():
     pages = sorted(glob.glob(str(SRC / "*.md")) + glob.glob(str(SRC / "parts" / "*.md")))
     problems = []
     checked = 0
-    for path in pages:
-        name = os.path.basename(path)
-        text = pathlib.Path(path).read_text(encoding="utf-8")
+    # The front page's own text is written in the build script and not in docs/source, so
+    # this gate never read it until 1.8.5. It is read from there rather than from README.md
+    # so that a stale count fails before the rebuild as well as after it.
+    import build_readme
+    texts = [(os.path.basename(p), pathlib.Path(p).read_text(encoding="utf-8")) for p in pages]
+    texts.append(("the front page", build_readme.PLAYGROUND))
+    for name, text in texts:
+        # the corrections record quotes the old counts on purpose
+        if name == "98_running.md":
+            text = text.split("### Corrections")[0]
         for quantity, patterns in PHRASES.items():
             for pattern in patterns:
                 for stated in re.findall(pattern, text):
@@ -134,7 +167,7 @@ def main():
     print("Figures the study states about itself, computed from the thing itself:")
     for quantity, value in sorted(values.items()):
         print(f"    {quantity:20} {value:,}")
-    print(f"{checked} statement(s) across {len(pages)} top-level pages agree with them, "
+    print(f"{checked} statement(s) across {len(texts)} top-level pages agree with them, "
           f"and {len(DATED)} are recorded as stating an earlier round's figure.")
     return 0
 

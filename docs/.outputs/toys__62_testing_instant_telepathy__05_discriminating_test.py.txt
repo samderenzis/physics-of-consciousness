@@ -1,0 +1,28 @@
+predicted hit rate per cell
+cell                                               null       ordinary carrier   shared mode (tuning) preferred-frame signal
+near / open / matched                             0.250                  0.320                  0.320                  0.320
+near / open / unmatched                           0.250                  0.320                  0.264                  0.320
+near / shielded / matched                         0.250                  0.254                  0.320                  0.320
+near / shielded / unmatched                       0.250                  0.254                  0.264                  0.320
+far / open / matched                              0.250                  0.250                  0.320                  0.320
+far / open / unmatched                            0.250                  0.250                  0.264                  0.320
+far / shielded / matched                          0.250                  0.250                  0.320                  0.320
+far / shielded / unmatched                        0.250                  0.250                  0.264                  0.320
+
+trials per cell to separate two models (largest single-cell contrast)
+null                     vs ordinary carrier        :     1106
+null                     vs shared mode (tuning)    :     1106
+null                     vs preferred-frame signal  :     1106
+ordinary carrier         vs shared mode (tuning)    :     1106
+ordinary carrier         vs preferred-frame signal  :     1106
+shared mode (tuning)     vs preferred-frame signal  :     1754
+
+timing arm: instant vs light speed at antipodes (42.5 ms), jitter 30 ms: about 14 correct trials per arm
+
+remote viewing the Sun: light delay 8.32 min, flare-state correlation time 9.0 min (placeholder durations); state 8.32 min apart correlates 0.40
+  response-state correlation 0.05: about   19576 sessions to tell 'now' from 'as the light left'
+  response-state correlation 0.10: about    4894 sessions to tell 'now' from 'as the light left'
+  response-state correlation 0.20: about    1224 sessions to tell 'now' from 'as the light left'
+  response-state correlation 0.30: about     544 sessions to tell 'now' from 'as the light left'
+  simulation check at correlation 0.20 with 1224 sessions: power 0.80 (target 0.80)
+  a feedback-bound link instead matches the state shown in the feedback, at whatever lag that image has

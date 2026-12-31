@@ -1,0 +1,22 @@
+the ladder, worked out rather than quoted
+  CHSH game:    no link 0.7500   entangled 0.8536   perfect link 1.0000
+  magic square: no link 0.8889   entangled 1.0000
+  order game:   fixed order 0.7500   no fact about order 0.8536
+  the entangled player's own answers move by 0.0e+00 when the other question changes: no message
+
+what a guessing test sees of an entangled pair: nothing, at any number of trials
+what a game sees of a message as thin as the published effect (0.0178 bits)
+  the score rises from 0.7500 to 0.7893
+
+rounds needed (exact one-sided test, 0.5% false alarms, 80% power)
+  CHSH, entangled-strength link                   180 rounds, pass at 150 wins
+  CHSH, thin message                             1361 rounds, pass at 1062 wins
+  CHSH, perfect link                               19 rounds, pass at 19 wins
+  magic square, entangled-strength link            45 rounds, pass at 45 wins
+  CHSH, beyond quantum: 100 % against 85.4 %       34 rounds, pass at 34 wins
+  simulation at 180 rounds: a no-link pair passes 0.3%, an entangled pair 81.2%
+
+what it would cost inside a brain
+  the best case anyone has worked out for a molecule in the body holds entanglement for at most 37 minutes
+  (Player & Hore 2018), so this kind of link should fade with time since the pair last met,
+  and not with the distance between them. No other candidate predicts that

@@ -23,7 +23,12 @@ DERIVED HERE (what the best-known ganzfeld null excludes):
     99.99 % power, so this null does refute the claimed effect;
   * but the smallest rate it could catch with 80 % power is 28.15 %, three
     points above chance, and reaching 80 % power against 28 % needs 1,321
-    trials. A real effect of three points or less would have been missed.
+    trials. A real effect of three points or less would have been missed;
+  * the hits themselves, 327 of the 1,198 (Utts, reported in Tressoldi & Storm
+    2024), give 27.30 % and not 25.88 %, because a Stouffer z counts a small
+    study as heavily as a large one. Counted that way the result is just above
+    chance (exact p = 0.037) and the upper bound rises to 29.49 %. The 32 % is
+    refuted on either reading; a rate between 25 and 29 % is not.
 """
 import os
 import sys
@@ -81,6 +86,7 @@ Z_POWER = {0.8: 0.841621, 0.95: 1.644854}
 MW_STUDIES = 30
 MW_TRIALS = 1198
 MW_STOUFFER_Z = 0.70
+MW_HITS = 327            # the count behind the paper, given by Tressoldi & Storm (2024)
 MW_MEAN_ES = 0.013
 CHANCE_4 = 0.25
 CLAIMED_RATE = 0.32
@@ -99,6 +105,25 @@ def rate_bound(z_obs, n, p0=CHANCE_4, z_crit=Z_POWER[0.95]):
     """Observed rate and a one-sided upper bound on the true rate, from a z score."""
     se0 = np.sqrt(p0 * (1 - p0) / n)
     return p0 + z_obs * se0, p0 + (z_obs + z_crit) * se0
+
+
+def binom_cdf(k, n, p):
+    """P(X <= k) for a binomial count."""
+    return float(sum(np.exp(log_binom_pmf(i, n, p)) for i in range(k + 1)))
+
+
+def count_bound(hits=None, n=None, p0=CHANCE_4):
+    """Hit rate, exact one-tailed p against chance and exact 95 % upper bound, from the count."""
+    hits = MW_HITS if hits is None else hits
+    n = MW_TRIALS if n is None else n
+    lo, hi = hits / n, 0.6
+    for _ in range(60):
+        mid = 0.5 * (lo + hi)
+        if binom_cdf(hits, n, mid) > 0.05:
+            lo = mid
+        else:
+            hi = mid
+    return hits / n, 1.0 - binom_cdf(hits - 1, n, p0), 0.5 * (lo + hi)
 
 
 def smallest_detectable(n, p0=CHANCE_4, alpha=0.05, target=0.8):
@@ -152,6 +177,12 @@ def ganzfeld_null_block():
     print("  and any true rate inside that band is one this database can neither rule")
     print("  out nor be trusted to have found: the null is silent exactly there.")
     assert 0.0 < band < 0.01, "the band must be a fraction of a point wide"
+    rate, tail, up_n = count_bound()
+    print(f"  but the count itself, {MW_HITS} hits, is {rate * 100:.2f} %, with an exact p of"
+          f" {tail:.3f} against chance")
+    print(f"  and an exact 95 % upper bound of {up_n * 100:.2f} %. The z of {MW_STOUFFER_Z} gives every study")
+    print("  the same weight whatever its size. The 32 % is out on either reading, and a rate")
+    print("  between 25 and 29 % is not.")
     return up_z, sd, need, band
 
 

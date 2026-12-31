@@ -1,0 +1,6 @@
+USING A REPORTED GAP AS THE ZERO (true size of the awareness part: 1.0; scatter of a mean 0.047)
+  the brain makes it, and it stops           subtracting the gap finds 1.00 +/- 0.07; subtracting a true zero finds 1.00 +/- 0.07
+  half of it stays on                        subtracting the gap finds 0.50 +/- 0.07; subtracting a true zero finds 1.00 +/- 0.07
+  it is always on, only memory stops         subtracting the gap finds 0.00 +/- 0.07; subtracting a true zero finds 1.00 +/- 0.07
+  An always-on awareness disappears when the gap is subtracted, because the gap contains it too.
+  So a gap can count against 'always on', if it is real, but can never be the reference that reveals it.

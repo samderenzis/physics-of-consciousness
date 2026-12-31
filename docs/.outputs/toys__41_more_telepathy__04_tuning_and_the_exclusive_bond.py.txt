@@ -1,0 +1,20 @@
+A. matched rhythm
+  link 1.0 Hz, difference 0.0 Hz: equations 0.500, formula 0.500
+  link 1.0 Hz, difference 1.0 Hz: equations 0.250, formula 0.250
+  link 0.5 Hz, difference 2.0 Hz: equations 0.029, formula 0.029
+  two strangers' rhythms differ by 4.16 Hz (SD), a matched pair's by 1.27 Hz
+  the published 32% fixes the link at 0.71 Hz
+  so the model must give matched pairs 42.6%, which is 0.106 bits a trial against 0.0178
+  pairs chosen 6 Hz apart should drop to 25.8%
+  trials an arm: matched against random pairs 552; matched against mismatched 212
+  if instead rhythm does not matter, all three arms stay at 32%
+  the crowd: this link turns a stranger down by at most 73 times, and the crowd problem needs 563, so rhythm alone cannot pick one person out
+
+B. an exclusive bond
+  monogamy over random three-party states: the sum never beats the limit (closest -0.0045)
+  senders looking at the same target:          1       2       4       8      16
+  signals add up (a carrier):              32.0%   34.9%   39.0%   44.8%   53.0%
+  a shared pool (no carrier, no bond):     32.0%   32.0%   32.0%   32.0%   32.0%
+  an exclusive bond split between them:    32.0%   29.9%   28.5%   27.5%   26.8%
+  trials an arm to tell one sender from four: bond 4585, adding signals 1243
+  one sender from sixteen: bond 2003, adding signals 146

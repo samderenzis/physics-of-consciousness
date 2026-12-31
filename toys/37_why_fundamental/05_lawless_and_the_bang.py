@@ -12,7 +12,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import C, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 
-ALPHA_PRECISION = 1.6e10          # the fine structure constant, 1 part in this
+ALPHA_PRECISION = 6.3e9           # the fine structure constant, 1 part in this (CODATA 2022: 1.6e-10)
 RHO_CRIT = 8.5e-27                # kg/m3
 R_OBSERVABLE = 4.4e26             # m
 BRAIN_MOLECULES = 4.68e25         # a 1.4 kg brain, water equivalent
@@ -124,8 +124,8 @@ def survival_block():
         print(f"     survives because: {why}")
         print(f"     would be checked by: {check}")
     print()
-    print("   Every one of the four answers the destruction worry, and three of")
-    print("   the four predict something on the microwave sky. The consciousness")
+    print("   Every one of the four answers the destruction worry, and two of")
+    print("   the four predict marks on the microwave sky. The consciousness")
     print("   step is the one with nothing attached to it, which is where the")
     print("   work would have to go.")
     return len(PRIOR_MODELS), density

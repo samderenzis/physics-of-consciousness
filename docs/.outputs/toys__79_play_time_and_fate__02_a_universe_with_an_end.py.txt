@@ -1,0 +1,11 @@
+
+Ordinary universe, tidy start only
+  poke      changed before the poke   changed after the poke   (most of the crowd moved, %)
+  early                0.00                    11.47
+  middle               0.00                     1.35
+  late                 0.00                     0.16
+Universe with a fixed end
+  poke      changed before the poke   changed after the poke   (most of the crowd moved, %)
+  early                0.11                    11.38
+  middle               1.35                     1.33
+  late                11.57                     0.11

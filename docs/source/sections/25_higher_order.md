@@ -28,7 +28,7 @@ PRM adds one more criterion: a signal with source feature $f$ is tagged "real" w
 
 ### What it shares with the first-person account, and what the pair predicts [S]
 
-Section 10 records this study's author describing a component that knows you exist, always present and unvarying. Higher-order theories make exactly that knowing a separate representation of a first-order state, rather than something built into the state itself, and that is the whole dispute between them and the reflexive view. The two sections share the question and neither states the shared prediction: if the knowing is a separate representation, it should be disruptable on its own, leaving the content intact but unaccompanied, and if it is built in, nothing should be able to separate them. Toy 10.4 prices the measurement, since any measure of the self-present component has to agree between states within 0.85 of its own standard deviation, which costs 22 subjects an arm. So the higher-order claim has a test it does not currently cite, and the first-person account has a literature it does not currently answer to.
+Section 10 records this study's author describing a component that knows you exist, always present and unvarying. Higher-order theories make exactly that knowing a separate representation of a first-order state, rather than something built into the state itself, and that is the whole dispute between them and the reflexive view. The two sections share the question and neither states the shared prediction: if the knowing is a separate representation, it should be disruptable on its own, leaving the content intact but unaccompanied, and if it is built in, nothing should be able to separate them. Toy 10.4 prices the measurement, since any measure of the self-present component has to agree between states within 0.85 of its own standard deviation, which costs 24 subjects an arm. So the higher-order claim has a test it does not currently cite, and the first-person account has a literature it does not currently answer to.
 
 ### Predictions and falsifiers
 
@@ -49,6 +49,22 @@ Section 10 records this study's author describing a component that knows you exi
 - Higher-order theories face the "targetless" problem: if the higher-order state misrepresents a first-order state that does not exist, what is experienced? Rosenthal says the higher-order state alone fixes experience, which critics find hard to square with the theory's own motivation.
 - As with global workspace theory (section 5), critics say the theory explains report and confidence rather than experience (section 10).
 
+### Further in
+
+**What this section left out.** Experiences that feel *realer* than real. The theory says a signal counts as real when it clears a bar. It says nothing about a signal that clears it by far too much, which people report after coming close to death. Eight such patients' memories were richer than their memories of real events (Thonnard et al. 2013, abstract read).
+
+**Newer results.**
+- **Peer-reviewed.** **[E]** The bar has been found. In 26 people, activity in one mid-level visual area added up what was seen and what was imagined, and when the sum was strong enough people took imagination for sight. A region at the front of the insula went with the decision (Dijkstra et al. 2025, abstract read).
+- **Preprint.** **[C]** Rival camps ran four experiments together, thirty people in each. Unattended things looked stronger than people's performance on them warranted, and did so exactly when attention helped performance more than it helped visibility (Tian et al. 2025 [preprint], abstract read, later version through a reading tool). The authors say it constrains the theories and doesn't settle between them.
+
+**Strongest case.** It is the only theory that explains why seeing, imagining, hallucinating and guessing right with no sense of seeing feel different when the same visual areas are at work.
+
+**Worst problem.** Take the watcher away and it says there is nobody home. Infants, most animals and people absorbed in something all press on that.
+
+**One term further.** Toy 83.3 lets the bar move. **[P]**
+
+**Beside the author's picture.** It clashes on three points. One is the point the author holds most firmly: this theory builds consciousness out of a kind of self-awareness. Read as a theory of awareness, the clashes go, and it becomes a good account of the part the author says *varies*.
+
 ### Constraint ledger
 
 Against the [physics held fixed](#physics-held-fixed):
@@ -64,6 +80,8 @@ Against the [physics held fixed](#physics-held-fixed):
 **What it shares.** With global workspace theory (section 5) it places important machinery in prefrontal cortex and treats report seriously. With the attention schema and illusionism (section 27) it treats awareness as a model the brain builds of its own states. With predictive processing (section 6) PRM shares the idea of precision on a sensory signal; a reality tag is close to a precision estimate.
 
 **Where it conflicts.** Recurrent processing theory (section 26) says local recurrence in sensory cortex is enough and prefrontal cortex is needed only for report: this is the sharpest disagreement in the field. IIT (section 2) places experience in a posterior hot zone and denies that a higher-order representation is needed. Block's overflow (section 10) says experience can outrun any higher-order access.
+
+**Added in version 1.10.0.** One theory of hypnosis says that it is an intention one is not aware of having, and easily hypnotised people do place the moment of deciding later (section 55). Section 56 extends knowing that one knows into a ladder that loses a share at each rung, section 58 follows it, and section 54 has a model with a picture of itself and no claim to feeling.
 
 ### Toys
 

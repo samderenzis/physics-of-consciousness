@@ -1,0 +1,12 @@
+How much of everything is awake
+
+   by how long people have existed        1 part in 10^4.7
+   by power, against starlight            1 part in 10^36.8
+   by weight, against ordinary matter     1 part in 10^43.1
+   by room taken up                       1 part in 10^73.5
+   by what brains can store               1 part in 10^98.0
+
+   Counting every living thing by its carbon, 550 billion tonnes, gives 1 part in 10^38.4 by weight.
+   The five sticks disagree by 10^93. So 'a small sliver' is right on every stick, and no stick says how small.
+
+In one line: brains are 1 part in 10^43 of ordinary matter by weight, but 'how small' depends on the stick by a factor of 10^93.

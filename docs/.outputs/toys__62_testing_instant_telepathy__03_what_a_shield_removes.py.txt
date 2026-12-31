@@ -1,0 +1,21 @@
+
+what a shield actually removes, band by band
+  (amplitude loss in dB; a conducting layer, so skin effect governs)
+  band               f (Hz)    0.5 mm Cu    100 m sea
+  alpha 10 Hz            10        0.2 dB      11.3 dB
+  gamma 40 Hz            40        0.4 dB      22.6 dB
+  radio 1 MHz         1e+06       65.7 dB    3575.1 dB
+  microwave 1 GHz      1e+09     2078.2 dB  113056.0 dB
+  light 500 THz       5e+14  1469494.5 dB 79942674.9 dB
+
+  to reach    3 dB the copper sheet needs f >  2.08e+03 Hz, the water f >   0.704 Hz (ratio   2960)
+  to reach   20 dB the copper sheet needs f >  9.26e+04 Hz, the water f >    31.3 Hz (ratio   2960)
+  to reach   60 dB the copper sheet needs f >  8.34e+05 Hz, the water f >     282 Hz (ratio   2960)
+
+  so the water is the better test by a wide margin, and it is the only
+  one of the two that reaches the brain's own rhythms at all.
+  (the conduction form holds while sigma >> omega epsilon: below about
+   1 GHz in water, so the last row is indicative only.)
+  (the ratio is the same at every target: 2960)
+
+[figure] the water reaches any given loss at a frequency 2960 times lower than the copper sheet does

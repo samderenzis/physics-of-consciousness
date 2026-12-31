@@ -35,7 +35,7 @@ section 3 gives.
 
 | Claim | Section | Channel it needs | Where it would land | What should block it |
 |---|---|---|---|---|
-| Real-time telepathy | 13, 22 | electromagnetic is ruled out by fall-off and power; what is left is the quantum gap | the receiver's cortex | nothing, if the quantum gap; a Faraday cage, if electromagnetic |
+| Real-time telepathy | 13, 22, 62 | electromagnetic is ruled out by fall-off and power; what is left is the quantum gap | the receiver's cortex | nothing, if the quantum gap; a Faraday cage, if electromagnetic |
 | Remote viewing of a place | 13, 32 | would have to read the world, so it needs the world-channel of section 32 | the viewer's cortex | a Faraday cage around the viewer, if electromagnetic |
 | Knowing a past event | 32 | a surviving record, read by one of the four | the viewer's cortex | whatever blocks the channel the record is read through |
 | Information in a near-death account | 14, 32 | nothing, if the content comes from the person's own brain; otherwise as for remote viewing | the patient's cortex | as above, and the destroyed-record arm of section 32 separates the two |
@@ -50,7 +50,7 @@ Sorting the claims this way produces consequences none of them states on its own
 
 - **Shielding has to agree.** The remote-viewing literature claims that a Faraday cage does
   not degrade performance (Puthoff & Targ 1976) and that seawater did not either (Puthoff
-  1996, with no depth, salinity or attenuation figure given, which section 22 records as
+  1996, with no depth, salinity or attenuation figure given, which section 62 records as
   unchecked). Electronic voice phenomena, on the other hand, are claimed to arrive in a
   recorder's electronics, which a cage does block. Both cannot be the same channel. Either
   the viewing claim is not electromagnetic, in which case the cage result was never
@@ -86,7 +86,7 @@ The shielding row above rests on five experiments that are quoted as agreeing wi
 
 **What the arithmetic does to that list.** A Faraday cage is excellent against an electric field and against anything above about a megahertz, and nearly transparent to a magnetic field below a kilohertz. Half a millimetre of copper attenuates a 100 Hz magnetic field by 0.7 dB, which is nothing, and a 1 kHz field by 2.1 dB. That is why submarines are reached at 76 Hz and not at 76 MHz. So a null inside a cage does not rule out an electromagnetic carrier. It rules out the part of the spectrum the cage is good at, and leaves the whole of the band below a kilohertz open.
 
-Exactly one of the five closes that band. At 76 Hz, the frequency the United States Navy used to reach submarines, 170 m of seawater is 6.6 skin depths, or 57.2 dB; at 100 Hz it is 7.6 depths and 65.6 dB; at 1 kHz, 23.9 depths and 207.5 dB. Deep Quest is therefore the only one of the five that tests what all five are said to test, and it rests on two sessions.
+Exactly one of the five closes that band. At 76 Hz, the frequency the United States Navy used to reach submarines, 170 m of seawater is 6.6 skin depths, or 57.2 dB; at 100 Hz it is 7.6 depths and 65.6 dB; at 1 kHz, 23.9 depths and 207.5 dB. Deep Quest is therefore the only one of the five that tests what all five are said to test, and it rests on two sessions. A target drawn after the answers are sealed makes the shield irrelevant, because nothing exists yet to leak, so the test in [section 61](61-sealed-viewing.md#61-sealed-viewing-a-version-built-to-be-tested) comes before any new shielded room.
 
 **Where that leaves the shielding row.** The famous results constrain the megahertz band and above, which no account of telepathy proposes anyway. The band they leave open, below a kilohertz, is the one with almost no information capacity, by section 13's figures. So the carrier that survives the shielding is the carrier that cannot carry the data, and the carrier that could carry the data is the one the cages already excluded. Two claims that are usually quoted together turn out to squeeze the electromagnetic channel from both ends, and nothing of it is left in the middle.
 

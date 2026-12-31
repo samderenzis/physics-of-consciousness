@@ -1,0 +1,10 @@
+PRINCETON, 653 TRIALS
+  scored after the fact        n  59  effect +0.754 +- 0.255  z +5.79
+  first fixed yes/no list      n 168  effect +0.354 +- 0.151  z +4.59
+  later use of same list       n 109  effect +0.124 +- 0.188  z +1.29
+  four-step answers            n 167  effect +0.134 +- 0.152  z +1.73
+  ten-step answers             n 150  effect -0.009 +- 0.160  z -0.11
+  last three pooled: +0.081, z +1.67
+SPREAD CHECK, 32 four-way choices per person
+  non-believers  average 8.31 (luck 8), reported spread 1.768, fair draws need 2.48; lowest in 20,000 pretend groups 2.12
+  believers      average 10.09 (luck 8), reported spread 1.889, fair draws need 2.63; lowest in 20,000 pretend groups 2.20

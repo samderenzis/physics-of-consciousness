@@ -1,0 +1,9 @@
+They can meet only if both let go within 0.0835 r_s of the horizon at matching moments (r_0 < 1.0835 r_s)
+  Sgr A*   that is 1.06e+06 km above it
+  M87*     that is 1.6e+09 km above it
+  TON 618  that is 9.86e+09 km above it
+  released at 1.0001 r_s: first word heard after 0.040 r_s/c of 1.571; 27 messages pass before the end; time in earshot Sgr A* 64.9 s  M87* 9.8e+04 s  TON 618 6.03e+05 s
+  released at 1.0100 r_s: first word heard after 0.412 r_s/c of 1.594; 2 messages pass before the end; time in earshot Sgr A* 50.1 s  M87* 7.57e+04 s  TON 618 4.66e+05 s
+  released at 1.0300 r_s: first word heard after 0.761 r_s/c of 1.642; 1 messages pass before the end; time in earshot Sgr A* 37.3 s  M87* 5.64e+04 s  TON 618 3.47e+05 s
+  Nothing said inside can reach either outside, so F1 and F2 are untouched: contact with no witness.
+  Ordinary holes are not entangled pairs; making one would need every quantum of one hole's radiation.

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The sliver and the whole</title>
+<meta name="claude:search" content="An interactive toy about a small sliver inside something vast. A light wanders through 120 places on a spiral; a few coral places are the sliver. Change the sliver's size and arrangement and the habits of the whole, and see when the sliver's moments hold more news than the whole's. A switch shows the view from inside, where the gaps vanish. Deep green ground with coral and sea-glass colors.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap">
+<style>
+:root{--bg:#08302f;--deep:#052221;--line:#2a5a56;--glass:#9ad4c8;--ink:#eaf6f1;--soft:#b4d3cb;--hot:#ff7457;--cream:#ffe8d8;--dark:#2b0d06}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.5 Figtree,system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:14px 16px 48px}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(25px,5vw,44px)}h2{font-size:24px;margin:36px 0 10px}
+p{margin:6px 0;max-width:62ch}.soft{color:var(--soft)}
+canvas{display:block;width:100%;touch-action:manipulation}
+#field{aspect-ratio:1;max-width:460px;margin:auto;cursor:pointer}
+#tape{height:128px;background:var(--deep);border-radius:12px;margin-top:8px}
+.seg{display:flex;gap:4px;background:var(--deep);border-radius:14px;padding:4px}
+button{font:600 16px/1.2 Figtree,system-ui,sans-serif;color:var(--ink);background:none;border:0;border-radius:11px;min-height:44px;padding:8px 10px;cursor:pointer}
+.seg button{flex:1;padding:8px 4px;font-size:15px}.seg [aria-pressed=true]{background:var(--glass);color:var(--deep)}
+.row{display:flex;gap:8px;margin-top:8px}.row .seg:first-child{flex:1}
+:focus-visible{outline:3px solid var(--cream);outline-offset:2px}
+#verdict{position:sticky;top:0;z-index:2;margin:10px -16px 0;padding:10px 16px 12px;background:var(--deep);color:var(--ink);transition:background .35s,color .35s}
+#verdict.win{background:var(--hot);color:var(--dark)}
+#big{font:700 clamp(21px,5.8vw,30px)/1.15 Figtree,system-ui,sans-serif;margin:0}
+.bar{display:grid;grid-template-columns:52px minmax(0,1fr) 72px;gap:8px;align-items:center;font-size:15px;margin-top:5px}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}.bar i{display:block;height:12px;border-radius:6px;min-width:2px;transition:width .3s}
+#bw{background:var(--glass)}#bs{background:var(--hot)}.win #bw{background:#8a3a28}.win #bs{background:var(--cream)}
+.ctl{margin-top:24px}.ctl>label,.ctl>.lab{display:flex;justify-content:space-between;gap:10px;font-weight:700;margin-bottom:6px}
+.ctl output{color:var(--hot);text-align:right}.ctl p{font-size:15px}
+#chart{height:190px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;display:block}
+input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--line)}
+input::-moz-range-track{height:6px;border-radius:3px;background:var(--line)}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-13px;border-radius:50%;background:var(--hot);border:3px solid var(--cream)}
+input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--hot);border:3px solid var(--cream)}
+#wild::-webkit-slider-thumb{background:var(--glass)}#wild::-moz-range-thumb{background:var(--glass)}
+#tries{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+#tries button{text-align:left;background:var(--deep);padding:12px 14px;border-radius:14px}
+#tries span{display:block;font-weight:400;font-size:15px;line-height:1.4;color:var(--soft);margin-top:3px}
+.two{display:grid;gap:0 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+a{color:var(--glass)}
+@media(min-width:860px){.play{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:0 48px;align-items:start}#verdict{margin:14px 0 20px;padding:14px 20px 16px;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main>
+<h1>The sliver and the whole</h1>
+<p class="soft">A light wanders through a vast whole. The coral places are the sliver, and it has a moment only when the light lands on one.</p>
+<div id="toy">
+<div id="verdict"><p id="big" aria-live="polite"></p>
+<div class="bar"><span>Sliver</span><i id="bs"></i><b id="ns"></b></div>
+<div class="bar"><span>Whole</span><i id="bw"></i><b id="nw"></b></div></div>
+<div class="play"><div>
+<canvas id="field" role="img" aria-label="120 places on a spiral with a light wandering through them. Tap a place to add it to the sliver or take it out."></canvas>
+<div class="row"><div class="seg" id="view"><button data-v="0">From outside</button><button data-v="1">From inside</button></div></div>
+<canvas id="tape" role="img" aria-label="Two running strips: every step of the whole, and the sliver's own moments. Taller marks were harder to guess."></canvas>
+<p id="count" class="soft" style="font-size:15px;min-height:3em"></p>
+<div class="row"><div class="seg" id="speed"><button data-v="0">Pause</button><button data-v="1">Slow</button><button data-v="2">Fast</button></div></div>
+</div><div>
+<p class="soft" style="font-size:15px">News in one moment: how hard it is to guess what comes next. One bit is one fair coin toss.</p>
+<div class="ctl"><label for="size">Sliver’s size <output id="so" for="size"></output></label>
+<canvas id="chart" role="img" aria-label="How rich the sliver's moments are at every size, against the whole's"></canvas>
+<input type="range" id="size" min="0" max="18" step="1"></div>
+<div class="ctl"><div class="lab">How the sliver is arranged</div>
+<div class="seg" id="arr"><button data-v="spread">Spread out</button><button data-v="side">Side by side</button><button data-v="scatter">Scattered</button></div>
+<p class="soft" id="arrnote"></p></div>
+<div class="ctl"><div class="lab">What the whole does</div>
+<div class="seg" id="kind"><button data-v="path">Follows a path</button><button data-v="home">Comes home</button><button data-v="wild">Wild</button></div>
+<p class="soft" id="kindnote"></p></div>
+<div class="ctl"><label for="wild">How often it leaps anywhere <output id="wo" for="wild" style="color:var(--glass)"></output></label>
+<input type="range" id="wild" min="0" max="12" step="1"></div>
+</div></div></div>
+<h2>Things to try</h2><div id="tries"></div>
+<div class="two"><div><h2>What this shows</h2>
+<p>In made-up worlds of chance, a small part can have richer moments than the whole it belongs to. Being small doesn't make it so. It only raises the limit. Where the sliver sits, and how calm the whole is, decide the rest.</p>
+<p>The gaps are never felt, because the sliver has no moment in which to feel them.</p>
+<p>“Rich” means hard to guess. It doesn't mean deep, happy or better. And counted over the whole's time, not moment by moment, no sliver ever has more news than the whole.</p>
+</div><div><h2>What it doesn't show</h2>
+<p>That people are like this. The math is about chains of chance, and using it for a person is a wild guess. It gives no way to show that any gaps are there.</p>
+<p>The idea of a small mind as a big one seen only now and then comes from Hoffman, Prakash and Chattopadhyay (2024). In their math the whole is itself a mind. The author of this study hasn't said that.</p>
+<p>Nothing here is about self-awareness, which is knowing that you are there. That is a separate question.</p>
+</div></div>
+</main>
+<script id="core">
+// The math. The study's Python toy does the same sums its own way, and the two are tested against each other.
+const N = 120, SIZES = [1,2,3,4,5,6,8,10,12,15,20,25,30,40,50,60,80,100,119], LEAPS = [0,.01,.02,.03,.05,.07,.1,.15,.2,.3,.5,.7,1];
+function dice(seed) { // mulberry32
+  let a = seed | 0;
+  return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+}
+function world(kind, w, seed) { // P[i][j]: chance that place j follows place i
+  const r = dice(seed);
+  return Array.from({ length: N }, (_, i) => {
+    const b = new Float64Array(N);
+    if (kind === "path") b[(i + 1) % N] = 1;
+    else if (kind === "home") { if (i) b[0] = 1; else for (let j = 1; j < N; j++) b[j] = 1 / (N - 1); }
+    else { let s = 0; for (let j = 0; j < N; j++) { const z = Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r()); s += b[j] = Math.exp(5 * z); } for (let j = 0; j < N; j++) b[j] /= s; }
+    for (let j = 0; j < N; j++) b[j] = (1 - w) * b[j] + w / N;
+    return b;
+  });
+}
+function shuffled(seed) { const r = dice(seed), a = Array.from({ length: N }, (_, i) => i); for (let i = N - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function members(kind, arr, k, seed, own) {
+  if (arr === "own") return own.slice(0, k);
+  if (arr === "scatter") return shuffled(seed).slice(0, k);
+  const lo = kind === "home" ? 1 : 0, L = N - lo; // when the whole keeps coming home, the middle is left out
+  return Array.from({ length: k }, (_, i) => lo + (arr === "side" ? (60 + i) % L : Math.floor(i * L / k)));
+}
+function fold(P, s, left) { // take place s out and join up the paths that ran through it
+  let d = 0; for (const j of left) d += P[s][j];
+  for (const i of left) { const f = P[i][s] / d; if (f) for (const j of left) P[i][j] += f * P[s][j]; }
+}
+function settled(P0) { // long-run share of time in each place
+  const P = P0.map(r => r.slice()), D = [];
+  for (let n = P.length - 1; n > 0; n--) { let d = 0; for (let j = 0; j < n; j++) d += P[n][j]; D[n] = d; for (let i = 0; i < n; i++) { const f = P[i][n] / d; if (f) for (let j = 0; j < n; j++) P[i][j] += f * P[n][j]; } }
+  const pi = [1]; let t = 1;
+  for (let n = 1; n < P.length; n++) { let s = 0; for (let i = 0; i < n; i++) s += pi[i] * P[i][n]; t += pi[n] = s / D[n]; }
+  return pi.map(x => x / t);
+}
+function part(P0, keep) { // the chain as the sliver has it: only its own places, gaps closed
+  const P = P0.map(r => r.slice()), inn = new Set(keep); let left = P.map((_, i) => i);
+  for (let s = P.length - 1; s >= 0; s--) if (!inn.has(s)) { left = left.filter(x => x !== s); fold(P, s, left); }
+  return keep.map(i => Float64Array.from(keep, j => P[i][j]));
+}
+function news(P, pi) { let h = 0; P.forEach((r, i) => { let e = 0; for (const p of r) if (p > 0) e -= p * Math.log2(p); h += pi[i] * e; }); return h; }
+function sliver(P, pi, keep) { const mu = keep.reduce((s, i) => s + pi[i], 0), A = part(P, keep); return { mu, A, h: Math.max(0, news(A, keep.map(i => pi[i] / mu))) }; }
+</script>
+<script>
+{
+const $ = id => document.getElementById(id), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const C = { bg: "#08302f", deep: "#052221", line: "#2a5a56", glass: "#9ad4c8", hot: "#ff7457", cream: "#ffe8d8", ink: "#eaf6f1", soft: "#b4d3cb" };
+const START = { kind: "path", w: .01, arr: "spread", k: 4, seed: 3, throwNo: 1, own: [], inside: 0, speed: calm ? 0 : 1 };
+const TRY = [
+  ["Four places, far apart", "The sliver has 3% of the time, and its moments blaze.", { kind: "path", w: .01, arr: "spread", k: 4 }],
+  ["The same four, side by side", "Same size, same share of the time. The whole wins.", { kind: "path", w: .01, arr: "side", k: 4 }],
+  ["One place only", "As small as it gets. Is it the richest?", { kind: "path", w: .01, arr: "spread", k: 1 }],
+  ["Always coming home", "10 places lose. Slide to 12.", { kind: "home", w: 0, arr: "spread", k: 10 }],
+  ["Take in the middle", "100 places win easily. Now tap the middle one too.", { kind: "home", w: 0, arr: "spread", k: 100 }],
+  ["A whole that is all surprise", "No sliver can win here, whatever you do.", { kind: "path", w: 1, arr: "spread", k: 4 }]];
+let S, P, pi, h, A, sl, ceil, curve = [], keep = [], inn = new Int32Array(N), wasInside = 0;
+let at = 0, last = -1, trail = [], W = [], M = [], T = 0, felt = 0, passed = 0, flash = new Float64Array(N), mix = 0, acc = 0, curveJob = 0, rand = Math.random;
+const spot = Array.from({ length: N }, (_, i) => { const r = Math.sqrt((i + .25) / N) * .89, t = Math.sqrt(4 * Math.PI * (i + .25)); return i ? [r * Math.cos(t), r * Math.sin(t)] : [0, 0]; });
+
+const ratio = () => h > 1e-9 ? sl.h / h : NaN;
+const pct = x => (x < .1 ? (100 * x).toFixed(1) : Math.round(100 * x)) + "%";
+const times = r => r >= 10 ? r.toFixed(0) : r >= 1.095 ? r.toFixed(1) : r.toFixed(2);
+
+function pick(row) { let u = rand(), j = 0; while (j < row.length - 1 && (u -= row[j]) > 0) j++; return j; }
+function step() {
+  const to = pick(P[at]); T++; if (S.inside) passed++;
+  W.push([T, -Math.log2(P[at][to])]); if (W.length > 200) W.shift();
+  const k = inn[to]; at = to;
+  if (k >= 0) { const bits = last >= 0 ? Math.max(0, -Math.log2(sl.A[last][k])) : 0; M.push([T, bits]); if (M.length > 200) M.shift(); last = k; felt++; if (S.inside) passed--; flash[to] = 1; }
+  return k >= 0;
+}
+function remake(full) { // full: the whole itself changed
+  if (full) { P = world(S.kind, S.w, S.seed); pi = settled(P); h = news(P, pi); if (h < 1e-9) h = 0; }
+  keep = members(S.kind, S.arr, S.k, S.throwNo, S.own); inn.fill(-1); keep.forEach((i, n) => inn[i] = n);
+  sl = sliver(P, pi, keep); if (sl.h < 1e-9) sl.h = 0;
+  W = []; M = []; trail = []; last = -1; at = keep[0]; T = 0;
+  for (let n = 0; n < 4000; n++) step();
+  while (S.inside && inn[at] < 0) step();
+  felt = passed = 0; flash.fill(0); trail = [at]; show();
+  clearTimeout(curveJob); curveJob = setTimeout(plot, 30);
+}
+function plot() {
+  const order = S.arr === "own" ? S.own : null;
+  curve = SIZES.map(k => { const s = sliver(P, pi, members(S.kind, S.arr, k, S.throwNo, order)); return { k, r: h ? s.h / h : NaN, top: 1 / s.mu }; });
+  drawChart();
+}
+function show() {
+  const r = ratio(), win = r > 1.005, even = Math.abs(r - 1) <= .005;
+  $("verdict").className = win ? "win" : "";
+  $("big").textContent = !h ? "Nothing is ever a surprise" : !sl.h ? "One same moment: no news" : win ? "Sliver’s moments: " + times(r) + "× as rich" : even ? "About even" : "The whole’s moments are richer";
+  const m = Math.max(h, sl.h, 1e-9);
+  $("bs").style.width = 100 * sl.h / m + "%"; $("bw").style.width = 100 * h / m + "%";
+  $("ns").textContent = sl.h.toFixed(2) + " bits"; $("nw").textContent = h.toFixed(2) + " bits";
+  $("so").textContent = S.k + (S.k > 1 ? " places" : " place") + ", " + pct(sl.mu) + " of the time";
+  let n = 0; while (n < SIZES.length - 1 && SIZES[n + 1] <= S.k) n++;
+  $("size").value = n; $("size").setAttribute("aria-valuetext", $("so").textContent);
+  $("wild").value = LEAPS.indexOf(S.w); $("wo").textContent = S.w ? Math.round(100 * S.w) + "%" : "never"; $("wild").setAttribute("aria-valuetext", $("wo").textContent);
+  for (const [id, v] of [["arr", S.arr], ["kind", S.kind], ["view", S.inside], ["speed", S.speed]]) for (const b of $(id).children) b.setAttribute("aria-pressed", b.dataset.v === String(v));
+  $("arrnote").textContent = S.arr === "own" ? "Your own choice. Tap any place to add it or take it out." : S.arr === "scatter" ? "Press Scattered again for a new throw. Or tap places to choose your own." : "Or tap any place on the spiral to choose your own.";
+  $("kindnote").textContent = { path: "It goes round and round one long path.", home: "It returns to the middle after every step out.", wild: "Every place has its own lopsided habits. Press Wild again for a new one." }[S.kind];
+  tell();
+}
+function tell() {
+  $("count").textContent = S.inside ? "From in here: " + felt.toLocaleString("en-US") + " moments, one after another, no gaps. Outside, " + passed.toLocaleString("en-US") + " more steps went by."
+    : "The sliver gets a moment every " + (1 / sl.mu).toFixed(1).replace(".0", "") + " steps, on average. In between, it has none.";
+}
+function fit(c) { const d = Math.min(devicePixelRatio || 1, 3), w = c.clientWidth, H = c.clientHeight; if (c.width !== Math.round(w * d) || c.height !== Math.round(H * d)) { c.width = Math.round(w * d); c.height = Math.round(H * d); } const x = c.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); x.clearRect(0, 0, w, H); return [x, w, H]; }
+const glow = document.createElement("canvas"); glow.width = glow.height = 128;
+{ const g = glow.getContext("2d"), r = g.createRadialGradient(64, 64, 4, 64, 64, 64); r.addColorStop(0, "rgba(255,150,110,.95)"); r.addColorStop(.35, "rgba(255,116,87,.38)"); r.addColorStop(1, "rgba(255,116,87,0)"); g.fillStyle = r; g.fillRect(0, 0, 128, 128); }
+const dot = (x, a, b, r) => { x.beginPath(); x.arc(a, b, r, 0, 7); };
+function drawField() {
+  const [x, w] = fit($("field")), R = w / 2, X = i => R + spot[i][0] * R, Y = i => R + spot[i][1] * R, d = R * .162, win = ratio() > 1.005, out = 1 - mix * .93;
+  if (S.kind === "path") { x.globalAlpha = .55 * out; x.strokeStyle = C.line; x.lineWidth = 1.5; x.beginPath(); spot.forEach((_, i) => i ? x.lineTo(X(i), Y(i)) : x.moveTo(X(0), Y(0))); x.stroke(); }
+  x.lineCap = "round"; x.strokeStyle = C.cream;
+  for (let n = 1; n < trail.length; n++) { x.globalAlpha = .6 * n / trail.length; x.lineWidth = 1 + 2 * n / trail.length; x.beginPath(); x.moveTo(X(trail[n - 1]), Y(trail[n - 1])); x.lineTo(X(trail[n]), Y(trail[n])); x.stroke(); }
+  x.globalAlpha = out; x.fillStyle = C.glass;
+  for (let i = 0; i < N; i++) if (inn[i] < 0) { dot(x, X(i), Y(i), d * .13); x.fill(); }
+  x.globalAlpha = 1;
+  for (const i of keep) {
+    const f = flash[i];
+    if (win) { const g = d * (keep.length > 30 ? 1.1 : 1.9) * (1 + .7 * f); x.globalAlpha = .65 + .35 * f; x.drawImage(glow, X(i) - g, Y(i) - g, 2 * g, 2 * g); x.globalAlpha = 1; }
+    dot(x, X(i), Y(i), d * (.27 + .1 * f));
+    x.fillStyle = f > .5 ? C.cream : win ? C.hot : "#5b332b"; x.fill();
+    x.strokeStyle = C.hot; x.lineWidth = 2; x.stroke();
+  }
+  x.fillStyle = "#fff"; dot(x, X(at), Y(at), d * .24); x.fill(); x.globalAlpha = .3; dot(x, X(at), Y(at), d * .46); x.fill(); x.globalAlpha = 1;
+}
+function drawTape() {
+  const [x, w, H] = fit($("tape")), tall = b => Math.max(3, 34 * Math.sqrt(Math.min(b, 9) / 9)), y1 = 60, y2 = H - 7, dx = 4, dy = 7, e = mix * mix * (3 - 2 * mix);
+  x.font = "600 13px Figtree,system-ui,sans-serif"; x.textBaseline = "top"; x.fillStyle = C.glass; x.globalAlpha = 1 - .55 * e;
+  x.fillText(mix > .5 ? "The whole: out of sight from in here" : "The whole, every step", 12, 7);
+  x.globalAlpha = 1 - .88 * e;
+  for (const [t, b] of W) { const a = w - 12 - (T - t) * dx; if (a > 8) x.fillRect(a, y1 - tall(b), 2.5, tall(b)); }
+  x.globalAlpha = 1; x.fillStyle = C.hot; x.fillText(mix > .5 ? "The sliver, moment after moment" : "The sliver, only when the light lands on it", 12, 68);
+  const L = M.length;
+  for (let n = L - 1; n >= 0; n--) { const [t, b] = M[n], a = w - 12 - (1 - e) * (T - t) * dx - e * (L - 1 - n) * dy; if (a > 8 && a < w) x.fillRect(a, y2 - tall(b), 2.5 + 1.5 * e, tall(b)); }
+}
+function drawChart() {
+  const [x, w, H] = fit($("chart")); if (!curve.length) return;
+  const pad = 16, hi = Math.log(130), lo = Math.log(.12), Y = r => { const v = r > 0 ? Math.min(hi, Math.max(lo, Math.log(r))) : lo; return 8 + (H - 16) * (hi - v) / (hi - lo); }, X = n => pad + n * (w - 2 * pad) / (SIZES.length - 1), y1 = Y(1);
+  const line = f => { x.beginPath(); curve.forEach((c, n) => n ? x.lineTo(X(n), Y(f(c))) : x.moveTo(X(n), Y(f(c)))); };
+  x.fillStyle = C.deep; x.beginPath(); x.roundRect(0, 0, w, H, 12); x.fill();
+  if (h) {
+    for (const [col, a, b] of [[C.hot, 0, y1], [C.glass, y1, H]]) { x.save(); x.beginPath(); x.rect(0, a, w, b - a); x.clip(); line(c => c.r); x.lineTo(X(18), y1); x.lineTo(X(0), y1); x.closePath(); x.globalAlpha = .4; x.fillStyle = col; x.fill(); x.globalAlpha = 1; line(c => c.r); x.strokeStyle = col; x.lineWidth = 3; x.lineJoin = "round"; x.stroke(); x.restore(); }
+    x.setLineDash([2, 5]); x.lineCap = "round"; line(c => c.top); x.strokeStyle = C.cream; x.lineWidth = 2; x.stroke(); x.setLineDash([]);
+  }
+  x.strokeStyle = C.soft; x.lineWidth = 1; x.beginPath(); x.moveTo(0, y1); x.lineTo(w, y1); x.stroke();
+  x.font = "600 13px Figtree,system-ui,sans-serif"; x.textBaseline = "middle"; x.textAlign = "right";
+  if (h) { x.fillStyle = C.cream; x.fillText("dots: the limit for each size", w - 12, 18); }
+  x.fillStyle = C.soft; x.fillText(h ? "same as the whole" : "no news anywhere, so nothing to compare", w - 12, y1 + 12);
+  let n = 0; while (n < 18 && SIZES[n + 1] <= S.k) n++;
+  const f = n < 18 ? (S.k - SIZES[n]) / (SIZES[n + 1] - SIZES[n]) : 0, r = ratio();
+  if (h) { x.fillStyle = C.cream; dot(x, X(n + f), Y(r), 7); x.fill(); x.fillStyle = r > 1.005 ? C.hot : C.glass; dot(x, X(n + f), Y(r), 4.5); x.fill(); }
+}
+let was = 0;
+function frame(t) {
+  const dt = Math.min(.1, (t - was) / 1000 || 0); was = t;
+  const goal = S.inside ? 1 : 0; mix = calm ? goal : mix + Math.sign(goal - mix) * Math.min(Math.abs(goal - mix), dt * 1.6);
+  for (let i = 0; i < N; i++) flash[i] = Math.max(0, flash[i] - dt * 2.2);
+  if (S.speed) {
+    acc += dt * (S.inside ? [0, 3, 10] : [0, 12, 70])[S.speed]; let moved = false;
+    while (acc >= 1) { acc--; moved = true; if (S.inside) { let n = 0; while (!step() && n++ < 50000); } else step(); trail.push(at); if (trail.length > (S.inside ? 4 : 14)) trail.shift(); }
+    if (moved && S.inside) tell();
+  }
+  drawField(); drawTape(); requestAnimationFrame(frame);
+}
+function own(i) { // a tap adds a place or takes it out
+  const now = keep.slice(), n = now.indexOf(i);
+  if (n >= 0) { if (now.length < 2) return; now.splice(n, 1); } else { if (now.length > N - 2) return; now.push(i); }
+  const has = new Set(now); S.own = now.concat(shuffled(S.throwNo).filter(j => !has.has(j))); S.arr = "own"; S.k = now.length; remake();
+}
+const on = (id, f) => $(id).addEventListener("click", e => { const b = e.target.closest("button"); if (b) f(b.dataset.v); });
+$("field").addEventListener("click", e => { const b = $("field").getBoundingClientRect(), R = b.width / 2, x = (e.clientX - b.left - R) / R, y = (e.clientY - b.top - R) / R; let m = 0, d = 9; spot.forEach((s, i) => { const q = Math.hypot(s[0] - x, s[1] - y); if (q < d) { d = q; m = i; } }); if (d < .13) own(m); });
+$("size").addEventListener("input", e => { S.k = SIZES[e.target.value]; remake(); });
+$("wild").addEventListener("input", e => { S.w = LEAPS[e.target.value]; remake(true); });
+on("arr", v => { if (v === "scatter" && S.arr === v) S.throwNo++; S.arr = v; remake(); });
+on("kind", v => { if (v === "wild" && S.kind === v) S.seed++; S.kind = v; remake(true); });
+on("speed", v => { S.speed = +v; show(); });
+on("view", v => { S.inside = +v; felt = passed = 0; trail = []; acc = 0; if (S.inside) { while (inn[at] < 0) step(); felt = passed = 0; } trail = [at]; show(); });
+$("tries").innerHTML = TRY.map((t, n) => `<button data-v="${n}">${t[0]}<span>${t[1]}</span></button>`).join("");
+on("tries", v => { Object.assign(S, TRY[v][2]); if (!S.speed && !calm) S.speed = 1; remake(true); scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" }); });
+const ro = new ResizeObserver(() => drawChart()); ro.observe($("chart"));
+let begun = false;
+const begin = d => { if (begun) return; begun = true; S = { ...START, ...(d && d.kind ? d : {}) }; mix = S.inside; remake(true); requestAnimationFrame(frame); };
+window.claude?.hot?.snapshot?.(() => S);
+if (window.claude?.hot?.ready) { window.claude.hot.ready(begin); setTimeout(begin, 1500); } else begin(window.claude?.hot?.data);
+}
+</script></body></html>

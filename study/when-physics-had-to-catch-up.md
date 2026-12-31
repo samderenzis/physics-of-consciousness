@@ -9,9 +9,9 @@ time, and the thing that eventually separated them was not how strange the claim
 ### Five that turned out to be new physics
 
 **Mercury's orbit.** Le Verrier reported in 1859 that the point where Mercury comes closest to
-the Sun was moving by about 43 arcseconds a century more than Newton's gravity allowed, once
-every other planet's pull was accounted for. The number was small, it was measured carefully,
-and it would not go away. For decades the favoured explanation was an undiscovered planet,
+the Sun was moving by about 38 arcseconds a century more than Newton's gravity allowed, once
+every other planet's pull was accounted for. Newcomb refined that to about 43 in 1882. The
+number was small, it was measured carefully, and it would not go away. For decades the favoured explanation was an undiscovered planet,
 Vulcan, which nobody found. General relativity gave the 43 arcseconds in 1915, as a consequence
 of the theory rather than an adjustment to it, 56 years after the measurement.
 

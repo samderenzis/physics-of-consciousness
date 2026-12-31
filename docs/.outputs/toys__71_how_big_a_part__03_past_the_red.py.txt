@@ -1,0 +1,14 @@
+Past the red
+
+   visible light: 0.98 octaves out of 87 we have now measured, 1.1 %
+
+   hidden share of each leftover   trials needed   found in a trial run
+                   30 %                    68             80 %
+                   10 %                   617             81 %
+                    3 %                 6,871             81 %
+                    1 %                61,851             82 %
+
+   with nothing hidden, the test still says yes 5 % of the time, as it should
+   Anything ordinary that touches both sides, such as a warm room, does the same. It has to be ruled out first.
+
+In one line: a hidden thing behind 1 % of both leftovers would take about 61,851 careful trials to see.

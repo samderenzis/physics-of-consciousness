@@ -1,0 +1,15 @@
+Careful watcher, middle number of flips before it speaks up
+
+  a 90% coin:       12
+  a 80% coin:       19
+  a 70% coin:       47
+  a 60% coin:      204
+  a 55% coin:      953
+  a real thumb, 50.8 %:   58,000
+
+A perfectly fair coin, wrongly accused
+  within    50 flips: careful   2.1%   expects turns  13.8%
+  within   100 flips: careful   2.5%   expects turns  25.0%
+  within   200 flips: careful   2.7%   expects turns  47.4%
+  within   500 flips: careful   2.9%   expects turns  91.2%
+  within  1000 flips: careful   3.1%   expects turns  99.9%

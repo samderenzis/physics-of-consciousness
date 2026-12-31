@@ -1,0 +1,10 @@
+Awareness that comes in whole numbers 
+
+  noise   turns left (started with 6)   largest distance from a whole number
+   0.05               6.00                              2.7e-15
+   0.15               3.19                              2.7e-15
+   0.25               0.12                              2.7e-15
+   0.35              -0.04                              2.7e-15
+   0.50               0.09                              3.1e-15
+
+  At noise 0.15, 100% of changes are by exactly one turn, each within one step.

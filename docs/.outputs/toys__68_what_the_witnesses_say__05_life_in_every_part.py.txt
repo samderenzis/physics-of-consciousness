@@ -1,0 +1,12 @@
+A whole life read from the feet
+  piece   1.0 %: ordinary keeps   2 % of chapters (likeness 0.01), spread keeps   8 % (likeness 0.39)
+  piece   2.0 %: ordinary keeps   2 % of chapters (likeness 0.02), spread keeps  53 % (likeness 0.59)
+  piece   3.5 %: ordinary keeps   5 % of chapters (likeness 0.04), spread keeps  92 % (likeness 0.71)
+  piece   7.0 %: ordinary keeps   8 % of chapters (likeness 0.08), spread keeps 100 % (likeness 0.85)
+  piece  15.0 %: ordinary keeps  16 % of chapters (likeness 0.15), spread keeps 100 % (likeness 0.95)
+  piece  30.0 %: ordinary keeps  30 % of chapters (likeness 0.30), spread keeps 100 % (likeness 0.98)
+  piece  60.0 %: ordinary keeps  61 % of chapters (likeness 0.60), spread keeps 100 % (likeness 0.99)
+  piece 100.0 %: ordinary keeps 100 % of chapters (likeness 1.00), spread keeps 100 % (likeness 1.00)
+  a life as a gist: 44,000 bits; one cell's genome holds 140,909 such gists
+  a full replay needs 19 genomes' worth in every part
+  to read all of it from one foot, the body must hold it 29 times over

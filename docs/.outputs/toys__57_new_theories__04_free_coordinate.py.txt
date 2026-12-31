@@ -1,0 +1,15 @@
+Here, now and facing: the setting nothing holds in place 
+
+  Nothing holding it: the setting wanders 27 degrees in 600 time constants,
+  growing as time to the power 0.53 (a free direction gives 0.50).
+  With a landmark 20 times weaker than the ring's own drive: 7 degrees, and it stops growing.
+
+  link between two rings   how well the two settings agree at the end (1 = perfectly)
+                    0.0%                         0.00
+                    0.1%                         0.48
+                    0.3%                         0.88
+                    1.0%                         0.99
+                    3.0%                         1.00
+
+  About 1 part in 1,000 is needed here. The faint 7.8 Hz field that two distant heads share is
+  1.4e14 times too weak at a nerve cell (toy 41.3), so it falls short about 1e+11 times.

@@ -1,0 +1,25 @@
+# The fresh accounts for the prediction test (O1b). Same rule. id = second half of the year . position
+2014.506|dark.void;light.bright;move.tolight;move.fly;move.fast;know.download;obj.globe/planet;place.space/stars at edge;feel.peace;feel.joy;feel.love;know.mindtalk;being.presence/higher;know.where;being.lights/loved ones;know.change;ret.notwant;ret.toldback;ret.reenter
+2014.516|light.enter/white;self.nopain;sense.wind;know.dead;move.fast;body.follow/rest room;feel.joy;self.weightless;feel.nofear;self.expand;feel.oneness;place.temple/pyramid;being.animals/butterfly;being.deadkin/grandfather;ret.nottime;place.garden;obj.plant/tomato;body.kin/at table;body.unheard;know.future;place.room/office;obj.table/council;review.life;ret.mission;ret.family;ret.reenter;ret.heavy
+2014.526|move.fly;place.trees/wood;place.field/grain;ret.pulled;ret.wake
+2014.536|feel.fear;place.other/luminous;place.mist;light.enter;place.funfair/merry-go-round;feel.calm;self.younger;self.alone;feel.joy;being.touch/hand from nowhere;body.self;ret.choice;ret.family;ret.wake
+2014.546|being.figures/shadowy;body.self;ret.heavy;ret.reenter
+2014.556|know.slow;body.float;body.scene;self.pray;feel.peace;ret.reenter
+2017.506|place.mist;light.bright/white-gold;place.sky/blue-gold;place.meadow/short grass;sense.smell/blossom;place.flowers;sense.wind;feel.calm;self.notemperature;sound.silence;feel.peace;feel.joy;feel.relief;self.alone;being.voice/genderless;ret.toldback;sound.voices/shouting;ret.notwant;ret.fade;ret.wake
+2017.516|tunnel.tunnel;self.nobody;know.dead;ret.struggle;self.strong;light.bright;being.voice;ret.choice;ret.reenter
+2017.526|body.ceiling;body.scene;body.self;tunnel.tunnel/winding;self.nopain;feel.calm;review.life;review.others;light.bright;feel.love;being.figures;ret.border/tunnel end;ret.nottime;being.touch/hand;ret.pushed;ret.reenter
+2017.536|body.out;light.bright;feel.love;review.life/flipped photos;being.voice;know.change;review.others;being.lights/people as colors;obj.map;feel.compassion
+2017.546|light.bright/warm;know.rightness;move.tolight;being.livingkin/father;know.insight;ret.family;ret.wake
+2017.556|light.enter;self.noself;being.god;feel.love;feel.joy;being.pair;feel.oneness;obj.shapes/fractal;know.download;feel.homesick;ret.fade
+2020.506|place.other/formless;light.colors;light.enter;self.light;feel.oneness;feel.peace;self.nobody;know.forget;ret.pulled/sucking;feel.loss;ret.notwant;ret.reenter
+2020.516|dark.void;place.window;body.kin/mother;body.scene;body.self;feel.peace;being.presence;being.voice;ret.choice;ret.must;ret.reenter
+2020.526|dark.void;feel.curious;feel.anger;know.dead;being.presence;self.nopain;feel.calm;being.loving;feel.love;know.familiar;ret.family;ret.choice;ret.wake
+2020.536|place.space;place.clouds/pink;obj.rings/metal;being.presence/two;know.mindtalk;know.forget;move.swirl;tunnel.tunnel;self.light;move.fast;sense.heat;light.bright;feel.calm;ret.wake
+2020.546|body.float;body.self;light.bright;body.scene;body.hearstaff;feel.joy;feel.calm;feel.peace;self.nopain;know.rightness;ret.reenter
+2020.556|tunnel.tunnel;light.bright;being.stranger/man;being.touch/hand on head;ret.toldback;ret.nottime;being.voice;know.notyet
+2023.506|light.colors/yellow;place.mist;move.anywhere;feel.peace;self.light/transparent;place.corridor/stone;self.alone;body.float;obj.stones;dark.black;place.window/stained glass;place.valley;light.bright/portal;place.portal;being.childlike;being.robed;know.mindtalk;being.corpses;feel.fear;being.voice;being.reptile;being.alien/gray;self.stuck;ret.pulled;ret.reenter
+2023.516|body.float;self.nobreath;feel.fear;move.up;self.clear;body.seethrough;body.self;body.scene;know.mindtalk;ret.must;ret.reenter
+2023.526|dark.void;self.noself;body.float;feel.joy;feel.peace;feel.safe;being.lights/orbs;move.undertow;feel.awe;feel.nofear;being.stranger/man in danger;sense.rough;know.dead;ret.fade
+2023.536|place.portal/blue;feel.peace;being.deadkin/brother;know.mindtalk;ret.toldback;being.crowd/people in white;ret.reenter
+2023.546|feel.fear;body.out;body.float;body.self;place.space;dark.void;self.stuck/under ice;sense.pain;place.shelter;know.dead;ret.family;feel.sorry;feel.peace;feel.safe;know.timeless;sense.warm;being.presence;place.door;move.up;ret.wake
+2023.556|place.room/white;light.bright;being.stranger/man smiling;feel.peace;know.mindtalk;ret.toldback;ret.pushed;ret.notwant;ret.reenter

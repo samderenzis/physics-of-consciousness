@@ -1,0 +1,19 @@
+Two worlds that put the light in the wrong place: easier one way, and a slice that gets thinner
+does a one-way chain lean? strength gained per step with the pull, less that against it
+  lean 0.0: measured -0.000, expected +0.000
+  lean 0.1: measured +0.200, expected +0.200
+  lean 0.3: measured +0.600, expected +0.600
+halfway along, the brightest thing ahead is 1.3e-05 of the brightest thing behind
+  carried with the pull, looking ahead         no tunnel (too wide; 0 of 40 frames pass)
+  carried with the pull, looking back          TUNNEL in 35 of 40 frames, light radius 44.8 to 15.4 deg, does not grow
+  walking back against the pull, looking ahead TUNNEL in 35 of 40 frames, light radius 15.4 to 44.8 deg, grows
+  dull: no lean                                no tunnel (too wide; 0 of 40 frames pass)
+lean, fading and size by dice: going with the pull 0 of 300 show a tunnel ahead; coming back 108 do, 42 with a growing light
+7643 points within reach at full thickness
+  slice                                        no tunnel (many lights; 0 of 40 frames pass)
+    separate openings in the half sky as it thins: 3, 197, 1, 1
+  dull: plain crystal                          no tunnel (too wide; 0 of 40 frames pass)
+    separate openings in the half sky as it thins: 9, 81, 4, 1
+  dull: scattered                              no tunnel (too wide; 0 of 40 frames pass)
+    separate openings in the half sky as it thins: 33, 75, 2, 1
+places, directions and ball sizes by dice: 0 of 30 make a tunnel

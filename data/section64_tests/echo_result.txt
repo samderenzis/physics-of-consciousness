@@ -1,0 +1,17 @@
+map.npz tones 840 gaps [0.66 0.93 1.17]
+  gate: plain response peaks at 0.11 s; height 1.28 noise units
+  pairs 839
+  echo score 0.0404, shuffled -0.0015 +- 0.0565, p = 0.217
+  planted echo of 2 % of a tone response: beats 83 % of shuffles
+  planted echo of 5 % of a tone response: beats 92 % of shuffles
+  planted echo of 10 % of a tone response: beats 100 % of shuffles
+  planted echo of 20 % of a tone response: beats 100 % of shuffles
+aef1.npz tones 240 gaps [0.82 1.27 1.81]
+aef2.npz tones 240 gaps [0.81 1.33 1.81]
+  gate: plain response peaks at 0.175 s; height 1.54 noise units
+  pairs 476
+  echo score 0.1649, shuffled 0.0243 +- 0.1010, p = 0.083
+  planted echo of 2 % of a tone response: beats 94 % of shuffles
+  planted echo of 5 % of a tone response: beats 100 % of shuffles
+  planted echo of 10 % of a tone response: beats 100 % of shuffles
+  planted echo of 20 % of a tone response: beats 100 % of shuffles

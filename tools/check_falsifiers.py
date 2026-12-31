@@ -76,6 +76,26 @@ ONE_SHOT = {
         "a counting argument, proved in the section rather than measured",
     (33, "returns the truth value of a belief"):
         "an existence challenge: one procedure settles it",
+    (45, "More pattern than its tones"):
+        "already falsified for the two recordings tried, on a measure fixed beforehand",
+    (52, "No steer for free will at no cost"):
+        "a consistency requirement on three claims, not a measurement",
+    (64, "a telepathy test that works, with receivers who gain"):
+        "an existence challenge: one working test settles it",
+    (66, "found to have almost no wiring left"):
+        "one person who becomes clear without the wiring refutes it",
+    (66, "**No key opens.**"):
+        "one sealed key opened by a message settles it",
+    (71, "one true gap, tested while it lasts"):
+        "one gap in awareness shown while it lasts refutes the thread",
+    (71, "a cause is ever found that makes one arrangement conscious"):
+        "a question of whether such a cause exists, not of how large it is",
+    (71, "with no change at all in the brain"):
+        "one such change settles it",
+    (72, "goes missing for good"):
+        "one lost charge, or one lost amount of energy, settles it",
+    (72, "**The mirror half.**"):
+        "one detection of early ripples, or of a third weight, settles it",
 }
 
 
@@ -123,7 +143,9 @@ def main():
     checks = (SRC / "95_open_checks.md").read_text(encoding="utf-8")
     problems = []
     # Spelled, because the methods page writes this one count in words.
-    SPELLED = {6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten"}
+    SPELLED = {6: "Six", 7: "Seven", 8: "Eight", 9: "Nine", 10: "Ten",
+               11: "Eleven", 12: "Twelve", 13: "Thirteen", 14: "Fourteen", 15: "Fifteen",
+               16: "Sixteen"}
     spelled = SPELLED.get(len(none), str(len(none)))
     for phrase in (f"list {total} of them", f"{len(sized)} state a number or",
                    f"{spelled} say outright that nothing is predicted",

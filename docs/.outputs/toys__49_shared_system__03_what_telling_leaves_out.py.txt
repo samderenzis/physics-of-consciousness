@@ -1,0 +1,10 @@
+  candidate relabellings: ring 24, scale 2, real colours 140
+  best false relabellings of real colours, root-mean-square misfit as a share of the largest distance:
+    turn 90, mirrored, light and dark swapped: 0.058
+    turn 80, mirrored, light and dark swapped: 0.061
+    turn 20: 0.062
+    turn 340: 0.062
+  at noise 0.1: 27 judgements make the truth 100 times likelier than the best false one
+  at noise 0.2: 109 judgements make the truth 100 times likelier than the best false one
+  at noise 0.4: 435 judgements make the truth 100 times likelier than the best false one
+  bits left private after a million judgements: ring 4.58, scale 1.00, real colours -0.00; a 63-sun hole 5e+80

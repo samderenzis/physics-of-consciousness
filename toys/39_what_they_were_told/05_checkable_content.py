@@ -187,7 +187,7 @@ def main(quick=False):
     print()
     print(f"[figure] {steps} steps, {outcomes} outcomes, and within five years a"
           f" {NETWORK}-hospital network")
-    print(f"         could bound the rate below {reach * 100:.1f} per cent, which"
+    print(f"         could catch a rate as low as {reach * 100:.1f} per cent, which"
           f" nothing published does")
     return steps, per_hospital, rows, outcomes, reach
 

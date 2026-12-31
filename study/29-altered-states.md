@@ -56,7 +56,8 @@ and REBUS says psychedelics lower $\pi_{\rm prior}$ at the top of the hierarchy.
 - REBUS is a reading of the data through the free-energy framework; the precision of a "high-level prior" has not been measured directly.
 - Connectome-harmonic results depend on the chosen connectome and on how activity is projected onto it.
 - The slowing exponent this section contributes to the synthesis is not a measurement. The amplitude equation $\dot A = rA - \tfrac32 A^3$ has a closed-form time to reach 90 % of its steady value, $t=(1/2r)\ln[(2r/3a_0^2-1)/(1/0.81-1)]$, so the time scales as $1/r$ times a logarithm of wherever the amplitude started. Fitting a power law to it returns $z=1-1/(\ln r+C)$, which is 0.914 from $a_0=10^{-3}$, 0.855 from $10^{-2}$ and 0.938 from $10^{-4}$, so the 0.91 in the synthesis records a starting amplitude nobody measured and the exponent itself is 1 (`tools/recurring_structure.py`, **Derived here**).
-- Meditation reports come from trained, motivated practitioners, and minimal phenomenal experience is defined by report alone.
+- Meditation reports come from trained, motivated practitioners. Minimal phenomenal experience is still defined by report, though a brain signal has now been shown to go with one part of it, the loss of a viewpoint (Trautwein et al. 2024).
+- **[C]** Signal variety is not a simple reading of how rich experience is. It rose as content fell in one practitioner of deep absorption (Chowdhury et al. 2025) and in monks (Pascarella et al. 2025), against what this section expects of emptier states (section 43).
 
 ### Constraint ledger
 
@@ -73,6 +74,8 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** REBUS is the free-energy principle (section 6) with one parameter changed. The form constants are section 14's cortical model of near-death tunnels, and lab tunnels are section 15's tests T2 and T4. Complexity measures are cousins of IIT's $\Phi$ (section 2) and of PCI. Ketamine and dreams are cases of experience without behaviour, which section 10 needs. The onset of form constants at a gain threshold is one more onset in "Recurring unexplained structure".
 
 **Where it conflicts.** REBUS and FEP use the same mathematics for different targets: FEP says brains minimise prediction error, REBUS says psychedelics let it run high on purpose. Complexity-based readings conflict with global workspace theory (section 5), which ties consciousness to a stable broadcast rather than to diversity. The throat framework (section 15) is in direct conflict wherever lab tunnels match near-death tunnels.
+
+**Added in version 1.10.0.** Section 55 has a case that counts against variety as a gauge of richness: reports of trance ran nearly three times as long as reports of rest while the variety of the signal fell.
 
 ### Toys
 

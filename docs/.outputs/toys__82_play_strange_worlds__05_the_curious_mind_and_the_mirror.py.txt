@@ -1,0 +1,13 @@
+Share of the last third of a life spent at one spot out of 100
+
+  No odd spot                      1.0%   (whole life 1.0%)
+  Television, static             100.0%   (whole life 94.8%)
+  Mirror, not recognised         100.0%   (whole life 95.1%)
+  Mirror, recognised               7.3%   (whole life 6.7%)
+  Static, but wants to improve     0.8%   (whole life 0.6%)
+
+Television with only a few pictures, in random order
+  1 picture: 1.0% of its time
+  2 pictures: 100.0% of its time
+  3 pictures: 100.0% of its time
+  8 pictures: 100.0% of its time

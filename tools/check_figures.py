@@ -1,6 +1,6 @@
 """Every figure a published page shows must exist, and every figure must be shown.
 
-Sam asked for the figure images to go into the repository so the pages have a visual
+The author asked for the figure images to go into the repository so the pages have a visual
 side, which makes a broken image a visible fault rather than a silent one: a reader
 sees an empty box and cannot tell whether the picture is missing or the finding is.
 So this gate fails on either half of the mismatch.
@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = os.path.join(ROOT, "study")
 FIGURES = os.path.join(ROOT, "figures")
-BUDGET_MB = 40.0            # room to grow; the study sat at 16 MB when this was written
+BUDGET_MB = 45.0  # 40 until version 1.13.0, whose four sections took the total past it
 IMAGE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 
 

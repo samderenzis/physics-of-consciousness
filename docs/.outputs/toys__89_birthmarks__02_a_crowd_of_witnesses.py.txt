@@ -1,0 +1,5 @@
+origin gives it in 40 %, the ordinary route in 40 %: never, however many
+origin gives it in 40 %, the ordinary route in 38 %: 5461 witnesses for 100 to 1
+origin gives it in 40 %, the ordinary route in 30 %: 204 witnesses for 100 to 1
+origin gives it in 40 %, the ordinary route in 10 %: 15 witnesses for 100 to 1
+40 against 30 %, but the ordinary share known only to within 5 points: 1131 to 1 after a million

@@ -1,0 +1,49 @@
+# Ordinary dreams of college students, 1940s-50s, read by hand, coded by the same rule as the accounts. id = f or m + the bank's own number
+f0262|place.hill;place.country/mexico;feel.beauty;place.sky/dawn;sense.wind;being.peasants;feel.joy;sound.screams;being.crowd;being.riders;being.animals/horses;event.expelled;place.ditch;being.child;obj.dolls
+f0263|being.livingkin/mother sister;being.friend;place.home/kitchen;being.drunk;feel.shame;obj.box;obj.flowers/orchid;obj.letter;feel.joy
+f0007|obj.car/red;being.friend;being.touch/arm round;place.railroad;being.stranger;feel.fear;event.stolen;being.worker/railroad man;event.chase
+f0383|place.town;being.friend;place.house;place.cliff;place.sea;self.clothes/dress;obj.ring;obj.divingboard;feel.fear;event.jump;event.swim;obj.changed/ring
+f0252|event.gang;event.chase;feel.excited;being.friend;being.lover;event.hide;place.building/bank;being.police;event.shooting;feel.safe
+f0065|being.friend;being.lover;being.servant;being.uniform;obj.ring;obj.tickets;event.invited;being.name;place.dorm
+f0297|event.show;being.famous;place.restaurant;being.doctor;event.job;feel.anger;place.room/dressing;obj.hair
+f0187|event.captive;being.criminal;obj.guns;place.building;event.escape;place.shop;event.party;know.told/dead since;event.chase;place.house;event.engaged;feel.joy
+f0151|place.school;place.stairs;being.police;event.job;place.closet;sound.music;being.crowd;being.friend;event.dance;being.touch
+f0144|event.dying/told;being.doctor;feel.uneasy;being.figures/vague;being.livingkin/mother;body.blisters;feel.disbelief
+f0009|place.room/desk;obj.pen;being.stranger/man in closet;feel.fear;being.friend;place.closet;event.chase;place.stairs;event.fall
+f0488|feel.sorry/depression;feel.fear;place.dorm;being.lover;event.rejected;obj.bracelet;place.park;feel.jealous;event.cry;event.run
+f0324|being.friend;event.shopping;place.shop;obj.tie;obj.sweater;obj.paper;being.worker/salesgirl;event.sneak
+f0456|place.garage;obj.car/blue;obj.hose;being.livingkin/father;event.criticized;feel.fear
+f0237|obj.car;being.friend;place.snow;event.stuck;obj.truck;being.lover;event.embarrassed;feel.amused
+f0309|place.school;obj.tree/lit;being.teacher;sense.cold;event.test;event.lie;feel.sorry;being.lover;being.touch/hand;feel.joy
+f0464|place.street;place.house/old;place.room;sound.steps;event.hide;being.stranger;self.naked;being.pregnant;event.moving
+f0475|place.home;being.uniform/deserter;place.cellar;obj.food;event.war;obj.bombs;event.stuck;obj.cart;event.hide;being.enemy;event.walk
+f0254|being.friend;place.bathroom;dark.dim;feel.uneasy;being.animals/rat;event.kill;feel.sorry;obj.changed/rat
+f0085|being.teacher;event.party;event.rejected;being.friend;obj.gifts;feel.puzzled
+f0338|event.drive;event.lost;place.snow;being.child;obj.glasses;event.broken;feel.anger;sense.cold;being.livingkin/father;being.lover;obj.keys;feel.joy
+f0342|place.theater;being.lover;sound.music;event.show;being.stranger;being.kiss;being.giant
+f0032|obj.phone;being.livingkin/father;event.death/mother;event.fishing;feel.disbelief;event.cry;place.cemetery;being.deadkin/face
+f0337|being.livingkin/mother;place.home/flat;being.widow;obj.furniture;place.sea/lake;obj.food;place.clouds;sense.wind;place.beach;feel.disapproval
+m0330|place.building;place.corridor;place.room;obj.machine;obj.lamps;event.search;being.friend;place.snow;obj.truck;event.drive;feel.uneasy;event.crash
+m0090|being.lover;obj.bicycle;event.lost;place.street;place.house/shacks;place.sea/lake;feel.uneasy;being.crowd;being.stranger/old man
+m0099|obj.boat;being.crowd;event.shooting/arrows;place.shop;place.island;event.lost/fight;being.worker/owner;obj.arrows
+m0369|event.party;self.clothes/derby;obj.umbrella;place.bar;obj.drink;being.stranger/big man;place.shop;event.shopping;being.stranger/old man
+m0015|place.beach;place.storm;being.friend;being.livingkin/son;place.stairs;event.climb;place.house;being.livingkin/father;feel.uneasy;event.rescued;place.cliff
+m0274|place.room/bedroom;obj.aircraft/blimp;place.clouds;place.field;being.uniform;being.friend;feel.awe
+m0145|place.hill;being.friend;event.meal;obj.car;place.trees;being.animals/bear;place.river;feel.anger
+m0171|being.criminal;event.shooting;self.other/became him;event.run;event.kill;feel.relief;event.suicide;body.pain;feel.joy;being.police
+m0261|place.pool;being.lover/many;self.naked;event.sex;event.swim;being.touch;sound.music
+m0258|being.friend;place.room;event.picnic;being.livingkin/parents;obj.tv;being.stranger/couples;feel.anger
+m0225|place.school;being.friend;obj.forms;event.test;event.stuck;being.teacher;obj.glasses
+m0018|event.drive;place.street/country;dark.night;being.stranger/old man;event.crash;event.kill;being.police;obj.paper;place.sinking;feel.puzzled
+m0401|place.hill/mountain;event.climb;place.trees;dark.night;sense.cold;place.mist;place.snow;feel.safe/confident;feel.joy;feel.awe
+m0219|being.livingkin/parents;event.meal;place.street;being.animals/snakes;obj.car;place.field;obj.keys;event.search;event.criticized;event.show;place.country/korea
+m0471|being.livingkin/brother;event.war;place.airport;feel.joy;obj.numbers;obj.aircraft;being.uniform
+m0154|place.street;being.friend;obj.knife;being.enemy;being.uniform;event.war;place.hill;obj.guns;event.shooting;obj.machine;event.captive;self.observer;obj.aircraft
+m0041|event.job;being.criminal;event.captive;event.escape;being.police;obj.gas;obj.picture
+m0049|place.dorm;being.friend;feel.anger;being.lover;event.rejected;being.touch
+m0444|being.friend;place.country/occupied;dark.night;place.railroad;being.enemy;obj.gas;event.kill;event.captive;event.escape;being.animals/small;obj.food
+m0469|place.country/orient;being.friend;being.uniform;place.cave;being.crowd/prisoners;tunnel.tunnel;obj.pass;event.lost;feel.fear;event.escape
+m0215|place.school;body.pain/finger;obj.thread;body.worm;light.soft/glowing head;place.desert;event.chores;obj.bicycle;being.doctor
+m0217|being.friend;place.sea;obj.boat;event.fishing;being.animals/fish;obj.changed/fish to bear;event.fight;feel.joy;feel.sorry
+m0148|place.river;place.house/barn;move.instant;being.child;event.swallowed;obj.machine/pump;sound.silence;event.faint;feel.awe
+m0405|place.room/bedroom;sound.steps;body.paralysis;feel.fear;being.stranger/man;obj.guns;being.child;event.embarrassed

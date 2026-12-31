@@ -44,6 +44,22 @@ $$y_t=A_{t-1-\delta}+\varepsilon_t,\quad \varepsilon_t\sim N(0,R),\qquad \hat A_
 - AST explains why we *say* we are aware; Graziano accepts that it does not explain experience in the strong sense and calls that the point (section 10). For anyone who takes experience as the one datum that cannot be doubted, this is giving up, not explaining.
 - The control benefit is not specific to attention: any controller with delayed feedback benefits from a forward model (toy 27.1 shows this). AST needs evidence that the brain's model of attention is also the source of reports of awareness, which the control result does not give.
 
+### Further in
+
+**What this section left out.** That it can be made to give a number. If the mystery comes from reports that are poorer than the states they report, the size of the mystery is the size of the gap.
+
+**Newer results.**
+- **Peer-reviewed.** **[S]** Graziano (2026, *PNAS*, abstract read) widens the account from one inner sketch to five. A mind as it knows itself is a society of simplified models: of attention, of deciding, of emotion, of the body and of character. The paper adds that machines may already have some of these.
+- **Preprint.** **[C]** Ji and colleagues (2023, arXiv:2302.06403 [preprint]) work out ineffability as information lost between a rich state and its report. They stop short of tying it to how puzzling the state seems. Toy 83.5 takes that step.
+
+**Strongest case.** It is the only theory that explains, with nothing added, why *every* theory seems to leave something out.
+
+**Worst problem.** The one everybody raises: seeming to feel pain is already feeling something. A second is less often raised. By its own measure the felt mystery of colour, pitch and pain should line up with how badly each is put into words, and nobody has checked.
+
+**One term further.** Toy 83.5 sizes the puzzle and names the check. **[P]**
+
+**Beside the author's picture.** The worst fit: five clashes. It denies the thing the author says is part of the fundamental. No re-reading helps.
+
 ### Constraint ledger
 
 Against the [physics held fixed](../README.md#physics-held-fixed):
@@ -59,6 +75,8 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** With higher-order theories (section 25) it treats awareness as the brain's model of its own states; with predictive processing (section 6) it treats experience as the content of a model; with section 10 it shares AST and the access side of the distinction. Its treatment of reports fits the psychology of section 20.
 
 **Where it conflicts.** Directly with panpsychism (section 7), consciousness-first views (section 9) and hidden properties (section 24), all of which take phenomenal consciousness as the one thing that cannot be an illusion and build on it. With IIT (section 2), whose axioms start from experience as self-evident. With recurrent processing theory (section 26), which needs unreportable phenomenal content to exist.
+
+**Added in version 1.10.0.** A trance can take the driver and leave the viewpoint, and some meditators report the reverse, which is what a model of oneself with separate entries would show if it lost one at a time (section 55). Section 54 builds such a model into a star, where it is what makes the star act as if it knew itself.
 
 ### Toys
 

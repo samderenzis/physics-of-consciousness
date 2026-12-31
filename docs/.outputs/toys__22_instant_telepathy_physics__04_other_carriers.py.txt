@@ -1,0 +1,62 @@
+
+If something travels, what could it be
+  The blocks above take the carrier to be electromagnetic, because that is
+  what 'a frequency' means. Three other carriers exist in known physics. Each
+  fails, and the interesting part is that each fails for a different reason.
+
+  1. The static gravitational field of one brain
+     at       1 m   9.344e-11 m/s2         93.4 times a gravimeter's resolution
+     at      1 km   9.344e-17 m/s2     9.34e-05 times a gravimeter's resolution
+     at antipodes   5.755e-25 m/s2     5.76e-13 times a gravimeter's resolution
+     Gravity is the one carrier nothing shields, which is why it is the most
+     interesting candidate here, and at a metre a brain's pull is about ninety
+     times what the best instrument built can resolve. It fails on two other
+     counts. It falls as 1/r^2, so the antipodal field is 14 orders down. And
+     the mass of a brain does not move while it thinks, so there is nothing to
+     modulate: the one unshieldable carrier is the one that carries no signal.
+
+  2. Gravitational radiation from a brain
+     whole mass moved 10 cm at 40 Hz radiates   1.361e-42 W
+     seconds to radiate one bit's worth of energy   2.179e+21
+     which is 6.905e+13 years, and with a head at 1 m taking
+     1.592e-03 of it, 4.339e+16 years for one bit,
+     before the receiver's absorption, which for a gravitational wave is
+     smaller again by many orders. This one fails on power alone.
+
+  3. Neutrinos
+     a 70 kg body emits about 4400 a second, from potassium-40 decay
+     chance that one crossing a head interacts   9.00e-20
+     neutrinos needed for a single interaction   1.11e+19
+     at that emission rate, undiluted            8.00e+07 years
+     with the 1/4 pi r^2 dilution at 1 m         5.03e+10 years
+     And the rate is set by radioactive decay, not by thought, so a brain has
+     no way to modulate it. This one fails twice over, on cross-section and on
+     having nothing to vary.
+
+  For comparison, if the whole brain's 20 W went into some new carrier and
+  spread isotropically, a head would receive
+     at       1 m   3.183e-02 W
+     at      1 km   3.183e-08 W
+     at antipodes   1.961e-16 W
+
+  Granted all of that, the other end still has to detect it. Taking the whole
+  20 W as radiation is nine orders more generous than the dipole figure above,
+  so what follows is a ceiling and not a claim that any such field is there.
+     a plane-wave reading only holds past 1.19e+06 m at 40 Hz,
+     so of the three ranges only the antipodes at 1.27e+07 m qualifies
+     density there 9.803e-15 W/m2, which is a field of 2.718e-06 mV/mm
+     cortex responds at 1.00 mV/mm, so that is 3.68e+05 times too small
+     a shark's organ responds at 5.0e-07 mV/mm, which this field clears 5.4 times over
+  So at planetary range the binding bound is the receiver, not the transmitter.
+  The most generous transmitter anyone could ask for still leaves a field that
+  a shark's ampullae would register and that cortex is five orders short of
+  resolving. What the carrier readings are missing is an organ, and anatomy
+  can check that in a way no physics argument can.
+  so even a perfect carrier of the brain's entire power budget delivers about
+  0.2 of a femtowatt across the Earth. Nothing here forbids a mechanism. What
+  these numbers say is that it cannot be any carrier now known, which is why
+  the section's candidates are all shared modes and shortcuts rather than
+  things that travel.
+
+[figure] with all 20 W radiated, the field across the Earth is 3.68e+05 times under what
+         cortex answers to; a brain's own gravitational waves carry 1.4e-42 W

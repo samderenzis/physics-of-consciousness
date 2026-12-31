@@ -11,7 +11,10 @@ The docstring first line wrapped; the caption took line 1 only, so the published
 alt text was half a sentence.  08/04, 13/03, 13/04, 13/05, 14/05.
 Joined. Gates 0 failing, 339 tests pass. A gate would stop this recurring.
 
-## Fault A: caption and figure disagree   12 found, NOT yet fixed
+## Fault A: caption and figure disagree   12 found, 11 fixed in 1.7.0
+
+Status checked against the programs on 26 December 2026. Types 1 and 2 are fixed. The one
+left is toy 01/05, Type 3, which still draws no lattice. The tables below are as found.
 
 ### Type 1 - computed, printed, never plotted  (8)
 The toy works out both sides of the comparison its caption names, prints both,

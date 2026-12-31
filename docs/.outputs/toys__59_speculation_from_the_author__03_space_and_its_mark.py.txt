@@ -1,0 +1,47 @@
+A space built from nothing but relations, and whether spacetime left a mark when it came out
+
+24 parts, labels shuffled. Given only how much each pair has in common,
+  the rebuilt space puts the true two neighbours nearest for 24 of 24 parts.
+
+  Part 0 against its opposite number across the ring (alike inside) and against its
+  next-door neighbour (different inside):
+
+    w      to the far twin   to the near stranger   nearer
+    0.00   3.94              0.30                   stranger
+    0.05   3.74              0.48                   stranger
+    0.10   3.55              0.66                   stranger
+    0.20   3.15              1.03                   stranger
+    0.30   2.76              1.39                   stranger
+    0.50   1.97              2.12                   twin
+    1.00   0.00              3.94                   twin
+
+  They swap at w = 0.48. Ordinary physics is w = 0, and every test of locality says
+  w is far too small to notice for lifeless things. Only parts alike inside gain.
+
+In one line: space comes back from relations alone, and likeness would win from w = 0.48.
+
+Zone of silence, against 5,000 ordinary random skies:
+
+  zone (degrees)   real sky   typical random sky   random skies as silent   with a hidden slope allowed
+   45 to 135             51               149                 1.6 %                      4.4 %  <- predicted
+   30 to 150             65               144                 3.9 %                      5.8 %
+   60 to 120             33               151                 0.8 %                      4.0 %
+   60 to 180             29               153                 0.1 %                      0.1 %
+   10 to 45             164               329                 5.1 %                      5.0 %
+
+  Size is in millionths of a degree, squared. A small share means an unusually silent sky.
+
+Smallest change in ripple strength that one perfect sky could show (three errors clear):
+
+  patches wider than   separate ripples   smallest change
+    36.0 degrees                32             75.0 %
+    18.0 degrees               117             39.2 %
+     6.0 degrees               957             13.7 %
+     1.8 degrees            10,197              4.2 %
+     0.2 degrees         1,001,997              0.4 %
+
+Tilt of the ripples in space itself: strings +0.030, ordinary inflation -0.0047 or closer to 0
+  one perfect sky tells them apart by 1.2 errors, which is not enough
+  a detector in space at one wave a second would see 4.1 times the strength under strings
+
+In one line: 1.6 % of ordinary skies are as silent at 45 to 135 degrees; tilt 1.2 errors from the sky, 4.1 times from space.

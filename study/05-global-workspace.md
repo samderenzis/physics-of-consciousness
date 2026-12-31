@@ -35,7 +35,7 @@ With $w=1$, $\theta=0.5$, $T=0.08$ the system has two stable states for inputs b
 - **[C]** **Access latency should scale with conduction delay.** If ignition takes a fixed number of recurrent loops, then slowing conduction should stretch the latency by the same factor: in demyelinating disease, where conduction velocity is measurably reduced, and under cooling, which lengthens conduction time, access latency should rise in proportion while the loop count stays put (toy 5.2). Falsified if latency is unchanged where conduction is measurably slower.
 - **[C]** **The access latency should follow the distance from threshold, not the loop count.** Measured against drive above the detection threshold rather than against raw intensity, and with the threshold pinned to about 0.1 %, latency should fall as a power of that distance, near $-0.63$ over the 100 to 500 ms window and approaching $-1/2$ only much closer to threshold (toy 5.1). Falsified if latency is flat in that distance, or if the fitted exponent stays near $-0.63$ when the measurement window is moved much closer to threshold, where the fold requires it to shallow out toward $-1/2$.
 - **[C]** **The blink's recovery limb should be the distribution of the first target's own processing time.** Serial access says the second target is reported once the workspace is free, so the rising limb is the cumulative distribution of however long the first target holds it, and that distribution is separately measurable as the first target's reaction times in the same subjects. Falsified if the two distributions differ in shape where both are measured, which no part of this study has checked (toy 5.4).
-- **[C]** The prefrontal cortex should carry the conscious content, including all its features. **Sized here:** this section already works the number out and the falsifier had not cited it. Read brain by brain, the 31 patients of the adversarial test bound the share showing no offset ignition only at 9.21 %, and ruling out one brain in 100 needs 299 with none, more than the 237 the test had across all three methods. Read site by site, its 655 electrodes already bound the share at one in 219. So the falsifier has two readings, one of them run and one of them not (**Derived here**, toy 5.5).
+- **[C]** The prefrontal cortex should carry the conscious content, including all its features. **Sized here:** the test of 2025 found some features of the content there and not others, and the next line gives the numbers for how large a null has to be before it counts (**Derived here**, toy 5.5).
 - **[C]** **A brain-level reading of ignition needs patients, not electrodes.** If ignition is a property of a brain, the number that matters is how many brains showed none, and 31 bound the share only at 9.21 %. Ruling out one brain in 100 needs 299 patients with no offset ignition in any of them, which is nearly ten times the iEEG sample of this test and more than its 237 participants across all three methods. Read site by site instead, the existing 655 already bound the share at one in 219, so the two readings are not two strengths of the same test but two different tests, and only one of them has been run (toy 5.5).
 - **[C]** In the Cogitate test, GNW predicted ignition at stimulus offset in prefrontal cortex (toy 5.5).
 - **[C]** Visibility near threshold should be bimodal: on a continuous rating scale, intermediate ratings should be rare, and late activity should jump rather than grow in proportion to visibility. A graded distribution at threshold with late activity scaling smoothly would count against ignition. The test is sharpest in the masking band where recurrent processing and the workspace give different verdicts (section 26, toy 26.4), and it is the access side of recurring structure 1.
@@ -59,6 +59,24 @@ With $w=1$, $\theta=0.5$, $T=0.08$ the system has two stable states for inputs b
 - **The arm that produced the strongest null was the one with no held-out set.** The MEG and fMRI arms of the 2025 test were split into an optimisation third and a replication two-thirds, and the analysis pipelines were fixed on the first before being applied to the second (MEG $n=65$, fMRI $n=73$). The paper states that this procedure was not used for the iEEG data, because of the serendipitous nature of the recording and electrode placement. The 655-electrode offset null is an iEEG result, so it is the headline finding that was not protected that way, and no power analysis or sample-size justification is given anywhere in the paper (Cogitate Consortium 2025).
 - As a theory of access it says nothing about why accessed information is experienced (section 10).
 
+### Further in
+
+**What this section left out.** What becomes of a flash that fails to ignite. In this section it is gone. In the laboratory failed flashes add up: a hidden word named 11.9 % of the time after one showing was named 43.1 % after five and 48.9 % after ten (Pang & Elntib 2021, full text read).
+
+**Newer results.**
+- **Preprint.** **[C]** A second look at the public recordings finds the signal at the *end* of a picture that the main test missed. Feedback from the front of the brain was needed 300 to 500 ms after a picture came on and from 400 ms after it went off, in about 100 people and in both halves of the data (Bandara, Rowe & Garrido 2026 [preprint], read through a reading tool).
+- **Peer-reviewed.** **[C]** Another re-analysis, with 246 measures of connection, finds ignition whether or not the picture mattered to the task, and calls its support for the theory tentative (Bryant & Whyte 2026, abstract read).
+- **Peer-reviewed.** **[C]** Against that, a study with magnetic recording found the front of the brain involved only when people had to report (He et al. 2026, abstract read).
+- **Peer-reviewed.** **[C]** In five patients with electrodes deep in the brain, parts of the thalamus went with awareness earlier and more strongly than the front of the brain did (Fang et al. 2025, read in a news release). The fire may be lit from below.
+
+**Strongest case.** No other theory explains so many ordinary failures of seeing with one mechanism: masking, the blink, and not noticing what is in plain view.
+
+**Worst problem.** Its two best-known signatures come and go with the analysis and with whether anyone has to answer. What may be ignition of *awareness* may be ignition of *telling*.
+
+**One term further.** Toy 83.1 adds the sparks that failed. **[P]**
+
+**Beside the author's picture.** As a theory of consciousness it clashes on three points. Read as a theory of awareness only, which the author keeps apart, every clash goes. It would then say how the flame rises, and leave open what burns.
+
 ### Constraint ledger
 
 Against the [physics held fixed](../README.md#physics-held-fixed):
@@ -74,6 +92,8 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 **What it shares.** Section 6 recasts selection as precision weighting; section 4 shares the synchrony. In section 10's terms GNW is a theory of access (awareness). Its access time sets section 16's "last 0.3 s", and the readiness potential of section 20 is a result about the same timing. The percolation model links ignition to an approximate $\Phi$ (section 2).
 
 **Where it conflicts.** Section 2 on posterior against prefrontal cortex, and the two theories did not lose equally there: the offset null carries $\mathrm{BF}_{01}>3$ at every one of 655 electrodes, while section 2's synchrony null bottoms out at 1.15, which leaves that null at 53.5 % from even odds (toy 5.5). Section 6: free energy has no threshold. Section 10: Block's overflow says experience outruns access. Section 9 treats access as a late, brain-level step. Within the threshold models of this study, GNW is the only discontinuous one: it switches with hysteresis, while sections 4, 14, 15 and 29 switch continuously (section 7's subject count jumps, by its exclusion rule) (toy in "Recurring unexplained structure").
+
+**Added in version 1.10.0.** Section 56 adds the time an answer takes to come back, so that a flash too short to meet its own echo is not seen. Section 57 asks a workspace to explain why people think at about ten bits a second, and answers 3 to 19 by how the wiring map is treated. Section 59 is the opposite view, in which the brain does not make awareness.
 
 ### Toys
 

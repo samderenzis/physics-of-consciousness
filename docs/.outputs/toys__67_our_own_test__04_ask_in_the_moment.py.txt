@@ -1,0 +1,4 @@
+true rate in the deepest state 10%: 346 tones, theory passes at 28 squeezes or more
+true rate in the deepest state 15%: 108 tones, theory passes at 12 squeezes or more
+true rate in the deepest state 20%: 57 tones, theory passes at 8 squeezes or more
+true rate in the deepest state 30%: 25 tones, theory passes at 5 squeezes or more

@@ -1,0 +1,15 @@
+Dimmer, or the same light?
+
+   both shapes miss by 44 degrees on average
+
+   dots shown   right when awareness is dim   right when it is rare
+        10                  92 %                          66 %
+        20                  94 %                          88 %
+        40                  98 %                          98 %
+        80                  99 %                         100 %
+       160                  98 %                         100 %
+
+   about 40 dots from one person settle which shape fits.
+   A caution: the brain could make either shape by itself. 'Rare' would fit the source view, not prove it.
+
+In one line: dim and rare miss by the same 44 degrees, and 40 dots tell them apart 95 times in 100.

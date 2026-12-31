@@ -1,0 +1,9 @@
+VARIETY OF MADE-UP SIGNALS (shuffled signal = 1)
+  background steepness        0.8  1.0  1.2  1.4  1.6
+  10 Hz rhythm   0 % of power   0.728  0.710  0.679  0.644  0.604
+  10 Hz rhythm  30 % of power   0.697  0.679  0.651  0.621  0.595
+  10 Hz rhythm  60 % of power   0.672  0.649  0.630  0.606  0.585
+  flattening the background from 1.2 to 1.0 changes variety from 0.679 to 0.710 with no rhythm
+  the same flattening with a strong rhythm appearing (0 to 60 %) takes it from 0.679 to 0.649
+REPORT LENGTH: trance 0.79 against rest 0.27, 2.9 times as long; imagining a trance 0.55
+VARIETY AS A GAUGE OF RICHNESS: fits 2 (psychedelic drugs, fast breathing), fails 3 (deep absorption, 1 person, self-started trance, shamanic drumming (gamma))

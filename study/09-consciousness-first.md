@@ -52,6 +52,23 @@ The fitness-beats-truth argument (Hoffman, Singh & Prakash 2015) compares a perc
 - If physics is only an interface, it is unclear why it is so precise and so universal across species.
 - Idealism must explain why the universal mind follows mathematical laws and why it dissociates.
 
+### Further in
+
+**What this section left out.** The sharpest recent mathematics of the family, and a mistake in it.
+
+- **Preprint.** **[C]** Hoffman, Prakash and Chattopadhyay (2024 [preprint], read through a reading tool) define a smaller mind as one that watches a larger one: it takes a step only when the larger passes through its own few states. Minds then form an order under a rule much like logic. They conjecture that the smaller mind's rate of news is never above the larger's.
+- **[P]** **The conjecture is false as stated.** Three states settle it. Let 1 and 2 always lead to 3, and let 3 toss a coin between 1 and 2. The whole gets half a bit a step, because every second step is certain. The part living in 1 and 2 only gets a full bit a step. Among 20,000 random chains the part beats the whole in 19 %. What holds instead is that the part's *share of the time* times its rate is never above the whole's rate (toy 84.5). Whether the authors have since corrected it is not known here.
+
+**Strongest case.** It starts from the only thing nobody can doubt and doesn't have to conjure it from something else.
+
+**Worst problem.** Eleven of the twelve recent results weighed in toy 85.5 say nothing about it. It gives up being wrong in order not to be wrong.
+
+**One term further.** Toy 84.5 turns the corrected law into a statement about slivers. **[P]**
+
+**Beside the author's picture.** The best fit of the eleven: eight of nine points. The ninth is the author's own. Here consciousness is *all* of the fundamental. For the author it is a small sliver of it. That one difference is enough that the author's picture should not be filed under this heading.
+
+**A nearer neighbour.** Algom and colleagues (2026, *Neuroscience of Consciousness*, abstract read) revive Spinoza. There is one substance, and mind and matter are two of its sides. They tie it to brains poised at a tipping point. One thing beneath, with mind and matter as faces of it, is closer to the author than anything else found. It differs in that Spinoza's mind is a complete side, running all the way through, and not a sliver.
+
 ### Constraint ledger
 
 Against the [physics held fixed](../README.md#physics-held-fixed):

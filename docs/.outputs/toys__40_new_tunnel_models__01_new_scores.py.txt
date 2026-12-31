@@ -1,0 +1,39 @@
+totals of 18, as scored and harshly (S1 to S9 are section 17's own scores, unchanged):
+  N3 throat with a wind      14   harsh 12
+  N1 one front, many maps    13   harsh 10
+  N4 climb out of a well     13   harsh 10
+  N2 lost station            11   harsh  8
+  N7 merging drops           11   harsh  9
+  S2 hovering                10
+  N5 sight coming back       10   harsh  7
+  N6 rising through fog      10   harsh  6
+  S5 inner horizon            9
+  S8 cortical map             9
+  S1 wormhole                 8
+  S6 high speed               8
+  N10 lost reference          8   harsh  4
+  S4 ER bridge                6
+  S9 tunnel vision            6
+  N8 bubble                   6   harsh  4
+  S3 free fall                5
+  S7 photon rings             4
+  N9 walker reads its wake    4   harsh  2
+share of draws won when every cell may slip by a point (20 % down, 20 % up):
+  N3 47 %, N4 21 %, N1 21 %, N2 5 %, N7 3 %
+best pairs taken together (section 17's best pair, S8 with S5, covers 15):
+  N1 one front, many maps + N4 climb out of a well: 18 of 18, harsh 13
+  S5 inner horizon + N1 one front, many maps: 17 of 18, harsh 15
+  N1 one front, many maps + N3 throat with a wind: 17 of 18, harsh 14
+  N1 one front, many maps + N7 merging drops: 17 of 18, harsh 13
+against witness counts the scoring did not use:
+  N1 one front, many maps    predicts 3 of 7; holds up
+  N2 lost station            predicts 2 of 7; holds up
+  N3 throat with a wind      predicts 5 of 7; holds up
+  N4 climb out of a well     predicts 3 of 7; fails: some go back through, fully reversed; border comes after the light
+  N5 sight coming back       predicts 1 of 7; fails: tunnel comes early, not last
+  N6 rising through fog      predicts 3 of 7; fails: mostly level, seldom upward
+  N7 merging drops           predicts 3 of 7; fails: some go back through, fully reversed; border comes after the light
+  N8 bubble                  predicts 1 of 7; fails: the light does not grow; moving toward the light, not it toward them; some go back through, fully reversed
+  N9 walker reads its wake   predicts 0 of 7; fails: the light does not grow
+  N10 lost reference         predicts 2 of 7; fails: the light does not grow
+held up: 3 of 10: N1 one front, many maps, N2 lost station, N3 throat with a wind

@@ -1,23 +1,25 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.8.4, built 2026-12-26.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
+**Working draft v1.13.0, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
 ## What this study asks
 
 What can established physics say about where consciousness comes from, and what can
-it not say? Thirty-nine sections take one idea each, from Orch OR and integrated
+it not say? Eighty-nine sections take one idea each, from Orch OR and integrated
 information through the electromagnetic field theories and on to near-death reports,
-telepathy and hauntings. Each gives its idea the strongest form it has, works out what
+telepathy, remote viewing, hauntings, black holes, trance, stars, death and a coin flip. Each gives its idea the strongest form it has, works out what
 would have to be physically true for it to hold, and names the observation that would
 prove it wrong.
 
 It is written with AI assistance. It is a working draft, it is not peer reviewed, and
 no human specialist has read it. It does not claim to have settled anything. What it
-offers is narrower: every figure in it is printed by a program you can run, every claim
-says how well it is supported, and every figure the study has had to withdraw is still
-on the page next to what it used to say.
+offers is narrower. Its numbers are meant to be traceable: each should cite a source, be
+printed by a program you can run, or show its arithmetic in the text, and [Open
+checks](study/open-checks.md) lists the ones known to fall short. Every claim says how
+well it is supported, and every figure the study has had to withdraw is still listed next
+to what replaced it.
 
 ![Six renderings of candidate tunnel structures, five of them scored, with a chart of how the bright region changes as the observer moves inward](figures/17_tunnel_physics_comparison/05_side_by_side_and_looming.png)
 
@@ -30,39 +32,47 @@ the weight here. One corpus has ever coded the trait: Drab (1981), where 22 of t
 tunnel cases that mentioned a light said it grew larger, in a sample that was not
 NDE-specific and that this study has read second-hand. The optics of each structure is
 established physics; the scoring, the comparison and the reading of the reports are this
-study's own work and open to rescoring ([section 17](study/tunnel-physics-comparison.md)).*
+study's own work and open to rescoring ([section 17](study/17-tunnel-physics-comparison.md)).*
 
 ## One argument, from the equation to the falsifier
 
 The cemi field theory holds that the brain's electromagnetic field is where conscious
 information lives. That requires the field to be strong enough to affect the firing of
-the neurons producing it. The brain's own field runs at about 1 mV/mm.
+the neurons producing it. This study puts that field at about 1 mV/mm.
 
-Johnson-Nyquist noise across a 100 megohm membrane in a 100 Hz band at 310 K comes to
-13.1 microvolts, and the gradient whose drop across a 10 micrometre soma equals that is
-1.31 mV/mm. So the field is already at the thermal floor rather than above it.
+A field acts on a neuron by moving the voltage across its membrane. How far has been
+measured: 0.12 mV for each mV/mm in rat hippocampus (Bikson and colleagues 2004), and
+about twice that in ferret cortex (Fröhlich and McCormick 2010). That has to compete with
+the neuron's own noise. Heat is no obstacle, since the field clears thermal noise about
+nine times over. The whole noise is larger: 0.19 to 0.54 mV, measured in cells of rat
+cortex (Jacobson and colleagues 2005).
 
-But the thermal floor is not the floor that matters. Channel noise runs about three
-orders of magnitude above it (Faisal, Selen and Wolpert 2008), and the review does not
-say whether that figure compares variances or amplitudes. The first reading puts the
-real floor near 41 mV/mm, the second near 1.31 V/mm. The study prints both, because the
-source will not settle it, and the conclusion survives either way: the endogenous field
-is below the floor, by about forty times on the kinder reading.
+So in one cell at one moment the field is somewhere between 4.5 times under the noise and
+3 times over it, depending on whose measurements are used. Networks do better than single
+cells. Slices of ferret cortex began to respond at between 0.25 and 0.5 mV/mm, which is
+less than the brain makes for itself. The physical step the theory needs is therefore
+open. Its larger claim, that the field is where experience happens, gains nothing from
+this, because any theory that cares about when neurons fire can use the same effect.
 
-The falsifier is stated so it can fail: an intracerebral measurement in a living human
-showing a conventional stimulation protocol reaching 1 mV/mm after all
-([section 4](study/cemi-field.md)).
+Until version 1.8.5 this page said the field was about forty times too weak. That rested
+on a guess about how a cell collects a field, and the measurement has replaced it.
+
+The falsifier is stated so it can fail. Record the field in a living, awake cortex, play
+back an equal and opposite one, and leave the synapses alone. In slices, halving the
+field that way made the phases of the rhythm vary 11 % more in length. If the same thing
+in an awake cortex changes neither the timing of spikes nor the rhythm, in a sample large
+enough to have seen that 11 %, the step fails ([section 4](study/04-cemi-field.md)).
 
 ## What it has got wrong
 
-Forty-three figures have been withdrawn and corrected so far. Each is listed with what
-it said, what it says now, and whether the conclusion it was supporting survived, so a
-reader who quoted an earlier version can find out. Three of them:
+The record holds 95 corrections so far. Each is listed with what it said, what it says
+now, and whether the conclusion it was supporting survived, so a reader who quoted an
+earlier version can find out. Three of them:
 
 | Where | It said | It says now | Conclusion |
 |---|---|---|---|
-| 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.47 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.08 | Survives, and strengthens |
-| 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the thermal floor, which is the wrong floor, and the field is below the real one | Does not survive as stated |
+| 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.48 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.01 | Survives, and strengthens |
+| 4, the noise floor | The brain's own field is about forty times too weak to be felt over a neuron's own noise | Within a factor of a few of it. The old figure guessed how far a field moves a cell's voltage, and the measured value is twelve times larger | Does not survive |
 | 94, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
 
 Every gate in this repository passed every one of these. That is the useful fact about
@@ -77,14 +87,14 @@ machinery is there to make the work checkable, not to make it true.
 
 | | |
 |---|---|
-| 39 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
-| 195 runnable programs | every figure and every number in the study is printed by one of them |
-| 961 labelled claims | Established, Contested, Speculative, or Proposed here |
-| 22 automated checks | run on every push, with a rebuild that fails if any byte of the built pages differs |
-| 43 published corrections | with the figure each one replaced |
+| 89 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
+| 445 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
+| 2,482 labelled claims | Established, Contested, Speculative, or Proposed here |
+| 26 automated checks | run on every push, with a rebuild that fails if anything but the date differs in the built pages |
+| 95 published corrections | with the figure each one replaced |
 
 None of that establishes that anything here is correct. It establishes that the figures
-match the programs, that the pages match their sources, and that the record of what
+the checks can reach match the programs, that the pages match their sources, and that the record of what
 changed is complete. Whether the physics is right is a separate question, and an open
 one: no specialist has reviewed this.
 
@@ -94,14 +104,15 @@ Pick the line that sounds like what you came for.
 
 | If you want to | Go to |
 | --- | --- |
-| Look up an idea you have been wondering about | [Find your idea](study/find-your-idea.md), 240 plain questions mapped to the page that takes each apart |
+| Look up an idea you have been wondering about | [Find your idea](study/find-your-idea.md), 324 plain questions mapped to the page that takes each apart |
 | See the whole picture at a glance | [Synthesis](study/synthesis.md), which marks every pair of sections as sharing, clashing or untouched |
 | Check what the study is actually claiming | [The claims this study rests on](study/claims.md), every figure with its source, label and grade |
 | Try some exploratory maths | [Sampler equations](study/samplers.md), five written here, each with a limit check and a number |
 | See what two areas predict together | [New concepts from cross-links](study/cross-links.md), five pairs and what each pair predicts alone |
 | Read about consciousness itself | Part I below, from Orch OR and IIT through to where consciousness came from |
 | Read about telepathy, near-death reports or hauntings | Part II below, each one treated as if true and then tested |
-| Read the speculative constructions | Part III below, including whether it only looks faint from in here |
+| Read the speculative constructions | Part III below, including people beside stars, what a fundamental consciousness would be like, how the author's own view did when it was tested, and the choices it still has to make |
+| Play | Part IV below, twenty strange ideas built to see what they do |
 | Run something | `python run_toys.py 1`, or any section number |
 | Know what is still wrong with it | [Open checks](study/open-checks.md) and [Limitations](study/limitations.md) |
 | Add to it, as a person or as an AI | [AGENTS.md](AGENTS.md), which says where everything lives and what the checks enforce |
@@ -161,7 +172,7 @@ evidence either way, and **Proposed here** for something worked out in this stud
 that nobody has tested. An idea labelled Speculative is not being advanced as true.
 It is being taken seriously enough to find out what would make it false.
 
-**Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-one sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, and one on where consciousness came from. Part II tests nine anomalous claims against physics, and Part III builds nine constructions of its own: the eighth asks whether consciousness is faint here or strong where it resides, and the ninth asks why anyone should take it as fundamental at all and what kind of thing it would be. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 195 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
+**Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-seven sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, one on where consciousness came from, one on what meditators perceive, one on trance, one on where a fundamental consciousness would enter a human life, two that take the main theories one term further and one that sets them all before the same mind. Part II tests twenty-one anomalous claims against physics, among them the full record of remote viewing, a version of it built to be tested, the evidence about death, accounts of hauntings and near-death experiences read by rules fixed first, and a question sheet for asking new people. Part III builds thirty-seven constructions of its own. They ask what sort of thing consciousness could be, set people beside every kind of star, take black holes further, trace the universe backwards, add one new term to each of twelve known formulas and grow twenty new theories from crossing the old ones. One of them sets out the view of this study's author, one tests it, where it won none of its tests, and five ask what its fundamental thing would be like. Two more set out the choices it still has to make and the boldest versions that could lose, and one asks of every sign whether it came with consciousness or was made on the way. Part IV is play. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 445 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
 It is a working draft toward a paper. Every claim in a section's properties, predictions and evidence lists carries one of four labels, and so do each section's status line and each toy. The plain summaries and the criticism lists report context and objections in prose and carry no tags. The labels matter more than the prose:
 
@@ -172,7 +183,7 @@ It is a working draft toward a paper. Every claim in a section's properties, pre
 | **Speculative** | Coherent and sometimes testable, but with little or no supporting data. |
 | **Proposed here** | New in this study. Extrapolation or model-building, not a finding. |
 
-In lists and tables the labels are shortened to tags at the start of a claim: **[E]** Established, **[C]** Contested, **[S]** Speculative, **[P]** Proposed here. Sections 11 and 13 keep their own status lines (Historical; Not supported by current evidence), which are not raised by any tag inside them. Sections 16, 18, 19 and 20 are "mixed, labelled line by line", section 12 is "mixed" and section 17 is "analysis of this study"; their claims carry the four labels.
+In lists and tables the labels are shortened to tags at the start of a claim: **[E]** Established, **[C]** Contested, **[S]** Speculative, **[P]** Proposed here. Sections 11 and 13 keep their own status lines (Historical; Not supported by current evidence), which are not raised by any tag inside them. Many sections are "mixed" and marked line by line, and section 17 is "analysis of this study"; their claims carry the four labels.
 
 ### Scope and stance
 
@@ -189,7 +200,7 @@ Anomalous claims and speculative ideas are included as stress tests of physics, 
 | F5 | Born-rule statistics | Quantum outcomes occur with the probabilities quantum mechanics gives; no mind biases them. |
 | F6 | Field fall-off | Fields weaken with distance and can be shielded as their known laws say: a dipole field falls as $1/r^3$, radiated intensity and gravity as $1/r^2$. |
 
-Every section has a **constraint ledger** against this box, just before its "In light of the others" subsection: which items it keeps, which it bends, and the cost of bending them. A constraint can appear in both columns, and in eleven sections it does: an idea can keep a constraint on one reading and bend it on another, so the ledger names the reading. Section 3 keeps F5 for the interpretations and bends it only for consciousness-dependent collapse; section 13 keeps F5 except in the non-equilibrium framework. Four ledgers do not use those three columns at all, because the question they answer is per constraint rather than per theory: sections 32 and 33 set each constraint against each reading of the claim, and sections 34 and 35 set each against what it rules out and what survives. A ledger that reads "none, provided" or "none, unless" is a conditional none, and its cost column says what the condition owes.
+Every section has a **constraint ledger** against this box, just before its "In light of the others" subsection: which items it keeps, which it bends, and the cost of bending them. A constraint can appear in both columns, and in about twenty sections it does: an idea can keep a constraint on one reading and bend it on another, so the ledger names the reading. Section 3 keeps F5 for the interpretations and bends it only for consciousness-dependent collapse; section 13 keeps F5 except in the non-equilibrium framework. Four ledgers do not use those three columns at all, because the question they answer is per constraint rather than per theory: sections 32 and 33 set each constraint against each reading of the claim, and sections 34 and 35 set each against what it rules out and what survives. A ledger that reads "none, provided" or "none, unless" is a conditional none, and its cost column says what the condition owes.
 
 Sources are cited as (Author year) and listed in [Sources](study/sources.md#sources). Earlier drafts marked entries `*verify*` where a detail had been cited from background knowledge and not re-read; this draft carries none, and the gate `python tools/check_verify.py --reconcile` fails while any remain and also checks the text and Sources against each other in both directions. Where a source still could not be read, its entry in Sources says so in plain words.
 
@@ -225,6 +236,12 @@ Sources are cited as (Author year) and listed in [Sources](study/sources.md#sour
   - [31. Measured correlations: which physical quantities track conscious states](study/31-measured-correlations.md)
   - [34. Older ideas of mind, refined into something testable](study/34-older-ideas-refined.md)
   - [35. Where consciousness came from: three clocks, two shapes, and what would settle it](study/35-where-consciousness-came-from.md)
+  - [43. What meditators perceive, and what it says about consciousness](study/43-what-meditators-perceive.md)
+  - [44. Where a fundamental consciousness would enter a human life](study/44-entry-point.md)
+  - [55. Trance, and what it does to the mind](study/55-trance.md)
+  - [83. What the brain theories do, one term further](study/83-what-the-brain-theories-do.md)
+  - [84. What consciousness is, one term further](study/84-what-consciousness-is.md)
+  - [85. One mind, many judges](study/85-one-mind-many-judges.md)
 - [Part II: Anomalous claims tested against physics](study/part-ii.md)
   - [13. Telepathy and remote viewing, treated as if true](study/13-telepathy-remote-viewing.md)
   - [14. The near-death tunnel](study/14-nde-tunnel.md)
@@ -235,6 +252,18 @@ Sources are cited as (Author year) and listed in [Sources](study/sources.md#sour
   - [33. If the whole package were true, which universe would it have to be](study/33-which-universe.md)
   - [38. Hauntings, taken apart](study/38-hauntings.md)
   - [39. What people were told](study/39-what-they-were-told.md)
+  - [40. New models for where the tunnel comes from](study/40-new-tunnel-models.md)
+  - [41. More ways minds could match: sixteen readings, and the arms that separate them](study/41-more-telepathy.md)
+  - [42. When awareness flips: warnings, sudden turns and lucky escapes](study/42-flips-of-awareness.md)
+  - [60. Remote viewing: the record, and what its data say on their own](study/60-remote-viewing-record.md)
+  - [61. Sealed viewing, a version built to be tested](study/61-sealed-viewing.md)
+  - [62. Testing instant telepathy: what would settle it, and what each test costs](study/62-testing-instant-telepathy.md)
+  - [66. Is there such a thing as death?](study/66-is-there-such-a-thing-as-death.md)
+  - [68. What the witnesses say](study/68-what-the-witnesses-say.md)
+  - [69. Odd ways to look at the accounts](study/69-odd-ways-to-look.md)
+  - [75. Tunnels made of links](study/75-tunnels-made-of-links.md)
+  - [76. Tunnels in a changed state](study/76-tunnels-in-a-changed-state.md)
+  - [88. A question sheet for the way there and back](study/88-question-sheet.md)
 - [Part III: Constructions proposed in this study](study/part-iii.md)
   - [15. A proposed base mathematics for the tunnel](study/15-tunnel-framework.md)
   - [16. Consciousness and the black hole: what happens to a mind that falls in](study/16-black-hole.md)
@@ -245,6 +274,39 @@ Sources are cited as (Author year) and listed in [Sources](study/sources.md#sour
   - [24. Properties of consciousness we can only partly observe](study/24-hidden-properties.md)
   - [36. Subtle here, or strong where it resides](study/36-subtle-or-sampled.md)
   - [37. Why fundamental at all, and what it would be](study/37-why-fundamental.md)
+  - [45. People and stars, side by side](study/45-people-and-stars.md)
+  - [46. Ingredient or arrangement: what people, stars and the universe are made of](study/46-ingredient-or-arrangement.md)
+  - [47. Black hole, further in: five answers on physics nobody disputes](study/47-black-hole-further-in.md)
+  - [48. Black hole, further in: answers on disputed physics, and the ideas that failed](study/48-black-hole-disputed.md)
+  - [49. What a mind and a black hole could share](study/49-shared-system.md)
+  - [50. Black holes and stars traced backwards, and what the oldest light teaches](study/50-backwards-trace.md)
+  - [51. How subtle would it have to be, and is it subtle at all?](study/51-how-subtle.md)
+  - [52. Consciousness is neither matter nor energy: a hypothesis, and what survives of it](study/52-neither-matter-nor-energy.md)
+  - [53. Every kind of star, set beside us](study/53-every-kind-of-star.md)
+  - [54. A pretend mind in a model star](study/54-pretend-mind.md)
+  - [56. The basic formulas, and one new term in each](study/56-basic-formulas.md)
+  - [57. New theories from crossing the old ones](study/57-new-theories.md)
+  - [58. Wilder theories, from colour to the sky](study/58-wilder-theories.md)
+  - [59. Speculation from the author](study/59-speculation-from-the-author.md)
+  - [63. The same curve in two places](study/63-the-same-curve-twice.md)
+  - [64. Shapes that must exist](study/64-shapes-that-must-exist.md)
+  - [65. How subtle things announce themselves](study/65-how-subtle-things-show.md)
+  - [67. Our own test of the author's view](study/67-our-own-test.md)
+  - [70. What a fundamental consciousness would be like](study/70-what-the-fundamental-would-be-like.md)
+  - [71. How big a part of the fundamental is consciousness?](study/71-how-big-a-part.md)
+  - [72. If everything comes from it, and by degrees](study/72-everything-from-it.md)
+  - [73. One vast source, and other universes](study/73-other-universes.md)
+  - [74. How stable would it be, and what would that mean?](study/74-how-stable.md)
+  - [77. One coin flip, followed all the way](study/77-a-coin-and-its-watcher.md)
+  - [78. Does the coin reach consciousness, or only awareness?](study/78-does-the-coin-reach.md)
+  - [86. Where the author's theory has to choose](study/86-where-the-theory-must-choose.md)
+  - [87. Bolder versions: the book, the mark and the passage](study/87-book-mark-and-passage.md)
+  - [89. Birthmarks and later marks](study/89-birthmarks.md)
+- [Part IV: Play](study/part-iv.md)
+  - [79. Play: time and fate](study/79-play-time-and-fate.md)
+  - [80. Play: who am I?](study/80-play-who-am-i.md)
+  - [81. Play: what crowds know](study/81-play-crowds.md)
+  - [82. Play: strange worlds](study/82-play-strange-worlds.md)
 - [New concepts from cross-links](study/cross-links.md)
 - [Synthesis: where the theories meet, where they clash, and what a unified account must explain](study/synthesis.md)
 - [The claims this study rests on](study/claims.md)

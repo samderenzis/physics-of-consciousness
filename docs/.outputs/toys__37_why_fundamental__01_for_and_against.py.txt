@@ -8,7 +8,7 @@ The one objection that can be priced
   shifting it by fifty per cent    4.7e-21 J  =   1.099 kT
 
   nudging EVERY channel in the brain, every time it gates:
-    1e+14 channels x 1e+03 Hz x 8.56e-23 J = 8.56e-06 W
+    1e+14 channels x 1e+03 Hz x 8.56e-23 J = 8.56e-06 W, or 8.56 uW
   the brain spends 20 W over 1.4 kg (14.3 W/kg), so that is 0.000043 % of its budget
   a careful metabolic measurement hides 1.0 W, which is 1.17e+05 times more
 

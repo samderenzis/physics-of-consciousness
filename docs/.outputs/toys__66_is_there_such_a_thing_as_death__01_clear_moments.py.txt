@@ -1,0 +1,36 @@
+Clear moments near the end: when they come, and what has to be left for them 
+
+  Share of clear moments that came in the last seven days of life:
+    collected cases (Batthyány & Greyson)            115 of 123 = 93%
+    bereaved carers (Griffin)                        50 of 279 = 18%
+    filmed in a hospice (Gilmore-Bykovskyi)          0 of 9 = 0%
+
+  Griffin's 279, per day of life, all people together:
+    last day               16 episodes  16.00 a day  (95 % range 9.00 to 24.00)
+    days 2-3               11 episodes   5.50 a day  (95 % range 2.50 to 9.00)
+    days 4-7               23 episodes   5.75 a day  (95 % range 3.50 to 8.25)
+    1 week to 6 months     95 episodes   0.54 a day  (95 % range 0.43 to 0.65)
+
+  The last day beats an ordinary day of the last six months by 29 times.
+  Days 4 to 7 beat it by 11 times.
+  Extra watching that would make the peak with no change in the person at all:
+    family used to be there 0.5 h a day, then round the clock: 48 times
+    family used to be there 1.0 h a day, then round the clock: 24 times
+    family used to be there 2.0 h a day, then round the clock: 12 times
+    family used to be there 4.0 h a day, then round the clock: 6 times
+  So watching alone is enough only if they used to be there 0.8 h a day or less.
+  share of links cut | worn out: old, recent | in a surge: old, recent
+          0%         |    0.03, 0.01      |   1.00, 1.00
+         12%         |    0.01, 0.01      |   1.00, 1.00
+         24%         |    0.01, 0.01      |   1.00, 0.99
+         35%         |    0.01, 0.00      |   1.00, 0.98
+         47%         |    0.01, 0.01      |   1.00, 0.91
+         59%         |    0.01, 0.00      |   0.98, 0.18
+         71%         |    0.00, 0.00      |   0.91, 0.05
+         82%         |    0.00, 0.00      |   0.24, 0.02
+         94%         |    0.00, 0.00      |   0.00, 0.00
+
+  Worn out, the network recalls 0.03 of an old memory with no link cut at all.
+  A surge brings old memories back until about 82% of the links are gone,
+  and recent ones only until about 55%.
+  Beyond that no surge helps, because there is nothing left to wake.

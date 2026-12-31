@@ -1,0 +1,7 @@
+ 30 people a road: four separate births caught 44 %, a true meeting wrongly denied 6 %, a number seen where none is 8 %
+ 60 people a road: four separate births caught 62 %, a true meeting wrongly denied 7 %, a number seen where none is 6 %
+120 people a road: four separate births caught 82 %, a true meeting wrongly denied 6 %, a number seen where none is 5 %
+240 people a road: four separate births caught 92 %, a true meeting wrongly denied 5 %, a number seen where none is 4 %
+480 people a road: four separate births caught 96 %, a true meeting wrongly denied 6 %, a number seen where none is 5 %
+drawn, one birth value: chance of being this far apart if they meet 0.421; shared value 1.03 give or take 0.18
+drawn, each road its own: chance of being this far apart if they meet 0.000; shared value 1.31 give or take 0.18

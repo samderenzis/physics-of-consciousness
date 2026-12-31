@@ -1,0 +1,12 @@
+Awake as an upside-down pendulum, and the recordings that sank it 
+
+  shake at 0.60 of the limit: falls
+  shake at 0.80 of the limit: falls
+  shake at 0.90 of the limit: falls
+  shake at 0.95 of the limit: falls
+  shake at 1.05 of the limit: stands
+  shake at 1.10 of the limit: stands
+  shake at 1.30 of the limit: stands
+
+  Real people, sedated against awake: shaking lower in 0 of 20 (needed 15)
+  shaking changed by 3.21 times, its mean square frequency by 0.63 times

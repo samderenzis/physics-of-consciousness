@@ -1,0 +1,5 @@
+STUNNING HITS FROM LUCK ALONE (26,000 trials, 20 statements each)
+  each statement right by luck 25%: sessions with 12 or more right     24.3;  15 or more     0.10
+  each statement right by luck 33%: sessions with 12 or more right    337.3;  15 or more     4.35
+  each statement right by luck 50%: sessions with 12 or more right   6544.8;  15 or more   538.06
+  one pretend programme of 26,000 trials with no ability at all: best session 16 of 20 right

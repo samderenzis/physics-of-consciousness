@@ -1,0 +1,19 @@
+House of 100 doors, no clues
+  chalk numbers   days to get out
+          1           99.9
+          2           99.0
+          3           98.2
+          5           96.0
+         10           91.4
+         20           82.7
+         50           63.3
+        100           50.5
+  forgets, and has fixed habits: tries the same door for ever
+
+House with a three-digit lock that gives clues
+  digits written down   days to get out
+             0             998.4
+             1             103.1
+             2              17.9
+
+  all of the memory helps 1.98 times without clues, 56 times with them

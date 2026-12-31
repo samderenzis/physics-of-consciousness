@@ -1,0 +1,18 @@
+5 people, all marked, and all of them really did hear
+
+  how it was said        night each person leaves     levels of 'everyone knows that...'
+  nothing said           [0, 0, 0, 0, 0]              4
+  out loud               [5, 5, 5, 5, 5]              no end
+  one may have dozed     [0, 0, 0, 0, 0]              4
+  whispered to each      [0, 0, 0, 0, 0]              4
+
+  out loud, by size of island: 1 people leave on night 1, 2 people leave on night 2, 3 people leave on night 3, 4 people leave on night 4, 5 people leave on night 5
+
+  If being 95 % sure is enough, by how often a listener dozes
+    0%: all leave on night 5
+    1%: all leave on night 5
+    2%: all leave on night 5
+    3%: all leave on night 5
+    5%: all leave on night 5
+   10%: nobody ever leaves
+   20%: nobody ever leaves

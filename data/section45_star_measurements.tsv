@@ -1,0 +1,59 @@
+kind of star	quantity	value	uncertainty or range	unit	source	how read
+Sun	mass	1.988e30		kg	NASA Sun Fact Sheet	table read
+Sun	radius	695700		km	NASA Sun Fact Sheet	table read
+Sun	luminosity	3.828e26		W	NASA Sun Fact Sheet	table read
+Sun	power per kilogram	1.925e-4		W/kg	NASA Sun Fact Sheet	table read
+Sun	age	4.57e9		years	standard value	not opened here
+Sun	rotation at 16 degrees latitude	25.4		days	NASA Sun Fact Sheet (609.12 h)	table read
+Sun	field, sunspots	0.3		T	NASA Sun Fact Sheet (3,000 G)	table read
+Sun	field, poles	1e-4 to 2e-4		T	NASA Sun Fact Sheet (1 to 2 G)	table read
+Sun	spacing of ringing tones	134.9		microhertz	GOLF, one year of data, computed in toys/03_real_star.py	computed from data
+Sun	time for sound to cross	2.06		hours	1 / spacing (arXiv:1212.4754 for the relation)	derived
+Sun	life of a ringing tone	20	at 2 mHz	days	arXiv:astro-ph/9612120	text read
+Sun	number of tones	millions		count	arXiv:astro-ph/9612120	text read
+Sun	frequency shift from tones acting on each other	0.5	at 3 mHz	microhertz	Kumar, Goldreich and Kerswell 1994	abstract read
+Sun	small magnetic patches, life	10.7	mean	minutes	arXiv:1307.4019	text read
+Sun	small magnetic patches, seen at once	1262 to 4647	by instrument	count per image	Parnell et al. 2009, Table 2	table read
+Sun	small magnetic element, size and field	100 km or less, 0.15 to 0.16 T			arXiv:1405.2837	text read
+Sun	sunspot groups, typical life	12		days	arXiv:2106.04917	text read
+Sun	sunspot cycle length	10.96	1.62 (spread)	years	yearly sunspot numbers 1700 to 2008, computed here	computed from data
+Sun	one cycle's peak against the next	0.37	p about 0.015, 28 cycles	correlation	same, computed here	computed from data
+Sun	one cycle's peak against the one after next	0.00	p 0.42	correlation	same, computed here	computed from data
+Sun	polar field memory	half to one cycle		cycles	arXiv:2303.12648 (review)	text read
+Sun	flare, length	tens of seconds to several hours	median 6 to 11 minutes		Wikipedia, Solar flare	text read
+Sun	flare setting off another flare	5	percent	within 1.5 h, about 30 degrees apart	arXiv:2412.10143	text read
+Sun	sunquake wave speed	10 rising to 100		km/s	arXiv:1402.1249	text read
+Sun	edge where waves can no longer return	18.8		solar radii	NASA on Parker Solar Probe, 28 April 2021	release read
+Sun-like (KIC 6603624)	spacing of ringing tones	110.3		microhertz	Kepler, 3.1 years, computed in toys/03_real_star.py	computed from data
+Sun-like (KIC 6603624)	time for sound to cross	2.52		hours	1 / spacing	derived
+Sun-like pair (KOI-54)	tones driven by the companion	90 and 91 times the orbit	42-day orbit, eccentricity 0.83		arXiv:1706.05054	text read
+Red dwarf (Proxima)	mass	0.1221	0.0022	solar masses	Wikipedia, Proxima Centauri	text read
+Red dwarf (Proxima)	radius	0.1542	0.0045	solar radii	Wikipedia, Proxima Centauri	text read
+Red dwarf (Proxima)	luminosity	0.001567	0.00002	solar luminosities	Wikipedia, Proxima Centauri	text read
+Red dwarf (Proxima)	power per kilogram	2.5e-6		W/kg	luminosity / mass	derived
+Red dwarf (Proxima)	rotation	84.9	0.6	days	Wikipedia, Proxima Centauri	text read
+Red dwarf (Proxima)	activity cycle	442 days, or about 7 years	sources disagree		Wikipedia; arXiv:1610.03447 (title)	text read; title only
+Red dwarf (Proxima)	superflare energy	10^26.5		J	arXiv:1804.02001 (10^33.5 erg)	text read
+Red dwarf (Proxima)	superflare length and brightening	about 1 hour, 68 times			arXiv:1804.02001	text read
+Red dwarf (Proxima)	superflares a year	5.2	+0.2, -3.0	count	arXiv:1804.02001	text read
+Red giant	strongest tone	10 to 250		microhertz	arXiv:1010.4566	text read
+Red giant	spacing of tones	1.5 to 10		microhertz	arXiv:1010.4566	text read
+Red giant	time for sound to cross	1.2 to 7.7		days	1 / spacing	derived
+Massive (Betelgeuse)	mass now	16.5 to 19		solar masses	arXiv:2306.09449 (review)	text read
+Massive (Betelgeuse)	radius	750		solar radii	arXiv:2306.09449	text read
+Massive (Betelgeuse)	main pulse	416		days	arXiv:2306.09449	text read
+Massive (Betelgeuse)	field	1e-4		T	arXiv:2306.09449 (about 1 G)	text read
+Massive (Betelgeuse)	mass loss	1e-6 to 4e-6		solar masses a year	arXiv:2306.09449	text read
+Massive (Betelgeuse)	power per kilogram	0.9	assumes 3,600 K	W/kg	radius, temperature and mass	derived
+Massive (Betelgeuse)	pulse after the 2019 to 2020 outburst	missing for over 2 years			arXiv:2208.01676	abstract read
+Massive (Eta Carinae)	mass thrown off in the 1840s	more than 10		solar masses	NASA	release read
+White dwarf (G117-B15A)	main tone	215.197	0.0000006	s	arXiv:2010.16062	text read
+White dwarf (G117-B15A)	drift of the tone	5.12e-15	0.82e-15	s per s (1 s in 6.2 million years)	arXiv:2010.16062	text read
+White dwarf (G117-B15A)	mass	0.53 to 0.60		solar masses	arXiv:2010.16062	text read
+White dwarf	core freezes solid	over about a billion years			arXiv:1908.00370	abstract read
+White dwarf	power per kilogram	1.1e-6	assumes 12,400 K, 0.0127 solar radii	W/kg	derived in toys/05_numbers.py	derived
+Magnetar	field	1e9 to 1e11		T	Wikipedia, Magnetar	text read
+Magnetar (SGR 1806-20)	tones after the 2004 flare	17.9, 25.7, 29, 92.5, 150.3, 625.5, 1837		Hz	arXiv:astro-ph/0608463	table read
+Magnetar (SGR 1806-20)	how long the tones were seen	up to about 350		s	arXiv:astro-ph/0608463	table read
+Magnetar	distance inside which its field kills	1000		km	R. Duncan, University of Texas page	text read
+Magnetar	power per kilogram	3.6e-3	assumes 1e28 W in X-rays, 1.4 solar masses	W/kg	derived in toys/05_numbers.py	derived

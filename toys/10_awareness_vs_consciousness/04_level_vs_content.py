@@ -68,7 +68,10 @@ def simulate(g, beta, sigma, sens_gain, gen, trials, N=20, T=60):
 # margin has to be measured against, so the pricing below is parametric: it
 # says what each margin costs in subjects, whatever the spread turns out to be.
 MARGINS_IN_SD = (1.70, 0.85, 0.43, 0.28)
-Z_ALPHA, Z_POWER = 1.96, 0.84  # 95 per cent, 80 per cent power
+# Showing agreement takes two one-sided tests at 5 per cent, each with half of the 20 per
+# cent miss rate, so 80 per cent power uses 1.645 and 1.2816. Until v1.10.1 this used the
+# 1.96 and 0.84 of a test for a difference, which priced the wrong question about a tenth low.
+Z_ALPHA, Z_POWER = 1.6449, 1.2816
 
 
 def subjects_for_margin_sd(margin_sd):
@@ -99,7 +102,7 @@ def spread_from_range(low, high, n):
 
 
 def measured_invariance_block():
-    """Price Sam's invariance claim against the measured distributions.
+    """Price the author's invariance claim against the measured distributions.
 
     The claim is that one component never varies and cannot be diminished, whatever the
     state. The index is the closest measured proxy for that component rather than for

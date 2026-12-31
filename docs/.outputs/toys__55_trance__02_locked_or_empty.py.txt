@@ -1,0 +1,19 @@
+A NEARLY COMPLETE BLANK OVER A COMPLETE MEMORY (Kihlstrom 2021)
+  experiment 1: 16 people, recalled 3 % while blank, 100 % after the signal; picking the right word from two while blank: 71 % (guessing is 50 %)
+  experiment 2: 24 people, recalled 8 % while blank, 94 % after the signal; picking the right word from two while blank: 90 % (guessing is 50 %)
+  experiment 3: 24 people, recalled 1 % while blank, 99 % after the signal; picking the right word from two while blank: 73 % (guessing is 50 %)
+
+THE TEST: plant words during the trance, ask afterwards
+  one person, if their blank is locked like the weakest of the three experiments: 35 pairs, 23 or more right
+  check by simulation: a locked blank passes 82 % of the time, an empty one 4 %
+  what each history predicts        answers during   picks right word   signal brings it back
+    experienced, stored, locked             yes              yes                yes
+    experienced, never stored               yes               no                 no
+    nothing experienced                      no              no*                 no
+  * unless words leave a trace without being experienced, which a second list played under deep sedation would measure
+
+HOW OFTEN THE BLANK COMES
+  possession drama, Bali (possessed players): 7 of 7 (100 %)
+  same drama (players not possessed): 0 of 5 (0 %)
+  spiritualist mediums, US: 7 of 18 (39 %)
+  clinical trance and possession cases: 80 of 402 (20 %)

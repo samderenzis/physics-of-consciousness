@@ -1,0 +1,8 @@
+The one surprise that can't be predicted away is yourself
+  share 0.00 about itself: left over 0.0002 bits if it goes against the lean, 0.0002 if it goes along
+  share 0.10 about itself: left over 0.0986 bits if it goes against the lean, 0.0002 if it goes along
+  share 0.25 about itself: left over 0.2448 bits if it goes against the lean, 0.0002 if it goes along
+  share 0.50 about itself: left over 0.5031 bits if it goes against the lean, 0.0002 if it goes along
+  share 0.75 about itself: left over 0.7548 bits if it goes against the lean, 0.0002 if it goes along
+  share 1.00 about itself: left over 1.0036 bits if it goes against the lean, 0.0000 if it goes along
+  largest gap from the rule 'left over = share': 0.0052 bits

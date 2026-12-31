@@ -320,3 +320,55 @@ def test_rounding_within_a_part_in_ten_thousand_passes(toy_tree):
 def test_the_real_repository_constants_agree():
     """Not a sandbox: the actual toys against the actual registry."""
     assert load_const_gate().main() == 0
+
+
+# --- links that lead nowhere ---
+#
+# Two links in the front page's own text named pages that do not exist, through every
+# version up to 1.8.4. The build places links written as headings and never looked
+# at links written as file paths.
+
+def load_link_gate():
+    spec = importlib.util.spec_from_file_location(
+        "check_links", os.path.join(ROOT, "tools", "check_links.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+@pytest.fixture
+def site(tmp_path):
+    (tmp_path / "study").mkdir()
+    (tmp_path / "study" / "04-cemi-field.md").write_text(
+        "## 4. The field\n\nBack to [the front](../README.md#front).\n", encoding="utf-8")
+    return tmp_path
+
+
+def front(folder, body):
+    (folder / "README.md").write_text("# Front\n\n" + body + "\n", encoding="utf-8")
+
+
+def test_good_links_pass(site):
+    front(site, "[a](study/04-cemi-field.md) [b](study/04-cemi-field.md#4-the-field) "
+                "[c](https://example.org/x.md)")
+    problems, checked = load_link_gate().broken_links(str(site))
+    assert problems == [] and checked == 3
+
+
+def test_a_link_to_a_missing_page_is_caught(site):
+    """Exactly what the front page carried."""
+    front(site, "[section 4](study/cemi-field.md)")
+    problems, _ = load_link_gate().broken_links(str(site))
+    assert [p[1] for p in problems] == ["study/cemi-field.md"]
+
+
+def test_a_link_to_a_missing_heading_is_caught(site):
+    front(site, "[section 4](study/04-cemi-field.md#5-the-field)")
+    problems, _ = load_link_gate().broken_links(str(site))
+    assert len(problems) == 1
+
+
+def test_a_link_inside_code_is_left_alone(site):
+    front(site, "```text\n[x](study/nowhere.md)\n```")
+    problems, _ = load_link_gate().broken_links(str(site))
+    assert problems == []

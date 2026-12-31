@@ -1,0 +1,16 @@
+A remembered experience as a bent piece of metal 
+
+  Peak 0.8, end 0.3: mark 0.390. Exact: 0.390.
+  The same, ten times as long: 0.390. Length leaves no trace.
+
+  Two hours with the same moments, the same worst, the same end and the same length:
+  the break comes before the worst: 0.560
+  the break comes after the worst:  0.320, which is 43% less
+  no break at all, worst 0.9 and end 0.4: 0.560. A break before the worst changes nothing.
+  How deep the break after the worst has to be:
+    down to 0.35: mark 0.520
+    down to 0.25: mark 0.440
+    down to 0.10: mark 0.320
+    down to 0.00: mark 0.240
+
+  Fitting 'so much peak plus so much end' to the metal: 0.39 of peak, 0.82 of end, match 0.97

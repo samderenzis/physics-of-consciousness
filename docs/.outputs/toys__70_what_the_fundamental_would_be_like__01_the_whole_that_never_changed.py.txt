@@ -1,0 +1,20 @@
+The whole that never changed
+
+Part 1. 12 needles in a ring. The weaker the sideways push, the stronger the pull.
+
+   push h   the whole leans   two opposite needles agree
+    3.00      -6.9e-18             50.0 %
+    2.00      +0.0e+00             50.4 %
+    1.50      +0.0e+00             52.2 %
+    1.20      +0.0e+00             58.9 %
+    1.00      +0.0e+00             73.1 %
+    0.80      +1.7e-16             88.1 %
+    0.60      +0.0e+00             94.7 %
+    0.40      +5.6e-17             97.9 %
+    0.20      +0.0e+00             99.5 %
+
+Part 2. A whole with a clock of 12 readings and a pointer inside it.
+   step everything once: the whole matches what it was to 100.000000 %
+   what the clock part finds the pointer doing: 0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330 degrees
+
+In one line: the whole never leans (at most 2e-16), its parts agree up to 99 %, and a whole that never changes (100 % the same) holds a moving pointer.

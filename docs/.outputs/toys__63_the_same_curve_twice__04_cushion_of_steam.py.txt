@@ -1,0 +1,18 @@
+Numb with shock: the boiling curve as a curve of feeling 
+
+     10 above boiling:      41 kW/m2 gets through
+     20 above boiling:     326 kW/m2 gets through
+     30 above boiling:    1100 kW/m2 gets through
+    120 above boiling:      40 kW/m2 gets through
+    200 above boiling:      59 kW/m2 gets through
+    400 above boiling:      99 kW/m2 gets through
+
+  size of injury   wait before the burst   peak felt at once   peak felt later
+        25              0.0                0.58                0.58
+       130              4.9                0.04                1.00
+       200             32.3                0.05                1.00
+       400             79.4                0.09                1.00
+  (times in units set by the made-up size of the store of heat)
+
+  The model says worse injuries wait longer. In the one study found, deep injuries waited less often
+  (28 % had a pain-free spell) than skin injuries (53 %), which counts against it.

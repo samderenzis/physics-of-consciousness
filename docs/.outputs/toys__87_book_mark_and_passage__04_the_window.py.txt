@@ -1,0 +1,7 @@
+time 0: light 5 degrees in radius
+time 1: light 11 degrees in radius
+time 2: light 24 degrees in radius
+time 3: light 40 degrees in radius
+time 4: light 56 degrees in radius
+with the sides 3 to 1, the window is 19.5 degrees; the outer third of the far side sits in its last 14 % (one part in 7)
+the first third of the far side fills 49 % of the radius

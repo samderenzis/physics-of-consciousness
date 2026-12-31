@@ -1,0 +1,7 @@
+57 accounts tell the return; 31 of them went out by a tunnel, a dark or a pull; 1 pass one again on the way home
+  if the way is open both ways and 76 % tell it twice, that few happens 6.1e-16 % of the time
+  if the way is open both ways and 40 % tell it twice, that few happens 0.00029 % of the time
+  if the way is open both ways and 25 % tell it twice, that few happens 0.15 % of the time
+test T4: LOSS for a two-way passage
+closing, traveller holds 0 % open: 68 % still fit back through; first light 13 degrees across the middle half 5 to 23
+closing, traveller holds 15 % open: 86 % still fit back through; first light 16 degrees across the middle half 9 to 25

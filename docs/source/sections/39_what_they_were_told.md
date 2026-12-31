@@ -6,15 +6,15 @@
 
 The request behind this section is specific. Not what people made of the experience afterwards, but the words they report being told, and whether the pieces can be assembled into a whole. Four results came out of it, and the order of them matters.
 
-**The feature that could carry a message is the only one that crosses cultures.** Kellehear's census of non-Western accounts covers 274 to 354 cases in 11 cultures. Meeting a being is present in 11 of 11. The life review is present in 4 of 11. The tunnel, the feature most famous in the West, is present in 0 of 11 and questionable in 6. A sign test over eleven paired cultures puts a clean sweep at $p = 9.8\times10^{-4}$, which is the most the census's presence-or-absence table supports (toy 01).
+**The feature that could carry a message is the only one that crosses cultures.** Kellehear's census of non-Western accounts covers 274 to 354 cases in 11 cultures. Meeting a being is present in 11 of 11. The life review is present in 4 of 11. The tunnel, the feature most famous in the West, is present in 0 of 11 and questionable in 6. A sign test over eleven paired cultures puts a clean sweep at $p = 9.8\times10^{-4}$, which is the most the census's presence-or-absence table supports (toy 39.1).
 
 That ordering is backwards for the cultural-expectation account's clearest prediction. If these experiences are assembled from what a culture expects, the Western feature everyone has heard of should travel best, and it travels worst.
 
-**The record is interpretation-heavy exactly where the words are wanted.** Greyson had 100 researchers and 100 experiencers describe a near-death experience. Meaning and interpretation appeared in 22 of the researchers' descriptions and 41 of the experiencers', a ratio of 1.86 ($p = .004$). Physical circumstances went the other way, 77 against 26. So one literature reaches for the circumstances and the other for the significance, and what was actually said sits between them with nobody reaching for it (toy 02).
+**The record is interpretation-heavy exactly where the words are wanted.** Greyson had 100 researchers and 100 experiencers describe a near-death experience. Meaning and interpretation appeared in 22 of the researchers' descriptions and 41 of the experiencers', a ratio of 1.86 ($p = .004$). Physical circumstances went the other way, 77 against 26. So one literature reaches for the circumstances and the other for the significance, and what was actually said sits between them with nobody reaching for it (toy 39.2).
 
-**Pooling the fragments makes the picture worse, not better.** A composite built by taking every feature any account mentions collects more of the rare features as the pool grows: in the model of toy 03, all 40 rare features by 465 accounts, which is the size of the largest published pool. The composite then describes someone who reported everything, which is nobody. The honest method is frequency with a stated threshold, and the threshold is the whole of the method.
+**Pooling the fragments makes the picture worse, not better.** A composite built by taking every feature any account mentions collects more of the rare features as the pool grows: in the model of toy 39.3, all 40 rare features by 465 accounts, which is the size of the largest published pool. The composite then describes someone who reported everything, which is nobody. The honest method is frequency with a stated threshold, and the threshold is the whole of the method.
 
-**And the messages themselves are the cheapest claim in this study.** "It is not your time" is five words, or 61 bits at $\log_2 5{,}000$ a word. Every bandwidth objection this study has raised is an objection to carrying detail, and these carry almost none (toy 04). That cuts for the reports rather than against them, and it is worth saying because almost nothing else here does.
+**And the messages themselves are the cheapest claim in this study.** "It is not your time" is five words, or 61 bits at $\log_2 5{,}000$ a word. Every bandwidth objection this study has raised is an objection to carrying detail, and these carry almost none (toy 39.4). That cuts for the reports rather than against them, and it is worth saying because almost nothing else here does.
 
 ### What the published record holds
 
@@ -51,11 +51,11 @@ So the request for the actual words is answerable for the subset that came in wo
 
 **The tunnel row was checked again at source, and it holds with one caveat worth stating.** Kellehear's Table 2 does show the tunnel present in none of the eleven, questionable in six and absent in five, and his text calls the tunnel and the life review culture-specific while saying the tunnel "was not described in most non-Western accounts". The caveat is inside his own discussion: one Chinese study reported a tunnel-like dark region, and he notes it came in answer to a prompt, so it is unclear whether it was volunteered. Later writers dispute the wider claim, and at least one calls the absence of the tunnel from non-Western accounts insupportable. None of that moves the row, which reports what his table reports, but anyone leaning on it should know that the zero is a judgement about prompted answers rather than a count of silence.
 
-What each account has to do with that ordering:
-
-**The review this section leans on contradicts its own table, and that is worth stating.** A fact-check of the sources found it. According to PubMed, the same 2023 systematic review whose conclusion this section quotes, that the content of the patterns is similar across cultures while the differences lie in the explanation, also names "passing through a tunnel" among the common core it reports, beside out-of-body experiences and heightened senses ([DOI](https://doi.org/10.3389/fpsyg.2023.1048929)). The table above has the tunnel present in none of eleven non-Western cultures. Both cannot be read as claims about the same population.
+**The review this section leans on contradicts its own table, and that is worth stating.** According to PubMed, the same 2023 systematic review whose conclusion this section quotes, that the content of the patterns is similar across cultures while the differences lie in the explanation, also names "passing through a tunnel" among the common core it reports, beside out-of-body experiences and heightened senses ([DOI](https://doi.org/10.3389/fpsyg.2023.1048929)). The table above has the tunnel present in none of eleven non-Western cultures. Both cannot be read as claims about the same population.
 
 The likeliest reconciliation is the samples. The review took case reports and qualitative studies from 1980 to 2022 with no language restriction, which in practice means a literature written mostly in and about the West, while the census was assembled specifically from non-Western accounts. On that reading the tunnel is common in the reported literature and rare in the non-Western subset, which is what both sources say once the populations are kept apart. But this study cannot check the review's sample composition from its abstract, so the reconciliation is a reading and not a finding, and the honest position is that the sharpest cross-cultural claim in this section rests on one census whose result a later review does not reproduce. Anyone weighing the tunnel row should weigh that too.
+
+What each account has to do with the ordering in the table:
 
 - **The cultural-expectation account** keeps the result but loses its sharpest prediction. The being is also the figure every culture has a template for, so universality is expected on this account too; what is not expected is the tunnel's absence, since the tunnel is the piece of Western folklore most widely transmitted.
 - **The conveyed-information account** gets a necessary condition and no more. A universal encounter is required for a universal message. It is not evidence of one, and the census does not test whether what is conveyed is the same.
@@ -67,7 +67,7 @@ Identification, by contrast, tracks culture closely: the being is named by the e
 
 The assembly problem has a shape and the shape is measurable.
 
-Taking the union of features across a pool collects rare features in proportion to the pool's size. In toy 03's model, with four real themes and forty rare ones at a 3 % rate, a union collects 3 of the 40 rare features from 5 accounts, 17 from 20, 38 from 100 and all 40 from 465. The method that looks most generous to the reports distorts them most.
+Taking the union of features across a pool collects rare features in proportion to the pool's size. In toy 39.3's model, with four real themes and forty rare ones at a 3 % rate, a union collects 3 of the 40 rare features from 5 accounts, 17 from 20, 38 from 100 and all 40 from 465. The method that looks most generous to the reports distorts them most.
 
 A frequency threshold above the noise rate removes all forty at once. So the method is: report each feature with the fraction of accounts that gave it, set the threshold above the floor, and state the threshold.
 
@@ -83,7 +83,7 @@ How many accounts a theme needs before it counts, at one-sided $\alpha = 0.005$ 
 
 ### A message that arrives without words
 
-Reported messages are short. At $\log_2 5{,}000 = 12.3$ bits a word, "it is not your time" is 61 bits, "there is still work for you to do" is 98, and the five reported messages in toy 04 come to 342 bits between them.
+Reported messages are short. At $\log_2 5{,}000 = 12.3$ bits a word, "it is not your time" is 61 bits, "there is still work for you to do" is 98, and the five reported messages in toy 39.4 come to 344 bits between them.
 
 This is where the study's usual objection stops applying. Section 13's capacity arithmetic rules channels out by how much they must carry, and tens of bits an episode is not where that argument bites. A channel too thin for a photograph carries "it is not your time" without difficulty. The cheapest version of any claim in this study is this one, and it is the version the reports describe.
 
@@ -115,7 +115,7 @@ What it costs. A large hospital sees of order 100 cardiac arrests a year, of whi
 
 The headline is the first row. **29 experiencers, which is half a year across a 25-hospital network**, and that is well under the scale of studies that have already run in this field. The floor is a known rate rather than a second sampled arm, so the test is a one-sample binomial one, and at a floor of 0.1 % the normal approximation is useless: two hits in 29 experiencers would already be decisive. The expensive thing has never been the sample size. It is that nobody has placed a target fact to be told.
 
-Within five years such a network could bound the rate below 4.1 per cent, and nothing published bounds it at all.
+Within five years such a network could catch a rate as low as 1.3 per cent, and nothing published bounds it at all.
 
 ### Core formula
 
@@ -123,11 +123,11 @@ Two relations carry the section. The information in a reported message,
 
 $$I = n \log_2 V$$
 
-for $n$ words from a vocabulary of $V$, and the sample size for one proportion against a floor,
+for $n$ words from a vocabulary of $V$, and the sample size for a rate $p_1$ against a known floor $p_0$, which is the smallest $N$ with
 
-$$N = \frac{\left(z_\alpha\sqrt{2\bar{p}(1-\bar{p})} + z_\beta\sqrt{p_1(1-p_1)+p_0(1-p_0)}\right)^2}{(p_1-p_0)^2}$$
+$$P(X\ge k \mid N,p_1)\ge 0.8, \qquad k=\min\lbrace k : P(X\ge k \mid N,p_0)\le 0.005\rbrace,$$
 
-with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a feature at rate $r$ over $n$ accounts, which is why pooling collects noise.
+where $X$ is a binomial count. The usual normal formula is not used, because with one or two hits expected it is far off. The composite's union rate is $1-(1-r)^n$ for a feature at rate $r$ over $n$ accounts, which is why pooling collects noise.
 
 ### Extrapolated properties
 
@@ -138,12 +138,12 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 
 ### Predictions and falsifiers
 
-- **[S]** **The encounter travels and the tunnel does not.** Any new non-Western census should find beings more often than tunnels. Falsified by a census of comparable size in which the tunnel is present in more cultures than the encounter (**Peer-reviewed**, toy 01).
-- **[S]** **The words-or-knowing split is measurable.** One interview question would give the fraction. Falsified as a gap if any published study already reports it, which this study could not find (**Derived here**, toy 02).
-- **[S]** **A union composite collects noise in proportion to pool size.** At a 3 % rare-feature rate, a pool of 465 collects essentially all of them. Falsified if a union over a large published pool contains no more rare features than a union over a small one (**Derived here**, toy 03).
-- **[S]** **Capacity does not discriminate here.** At 61 bits a message, no capacity argument separates a conveyed message from a composed one. Falsified if a reported message is ever shown to carry detail beyond a few hundred bits, which the life-review question could do (**Derived here**, toy 04).
-- **[S]** **29 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 05).
-- **[P]** **A measured null is worth having.** No published work bounds the rate at which conveyed facts are reported. Falsified as a gap by any study that places a target fact and reports a rate, and this study found none (**Derived here**, toy 05).
+- **[S]** **The encounter travels and the tunnel does not.** Any new non-Western census should find beings more often than tunnels. Falsified by a census of comparable size in which the tunnel is present in more cultures than the encounter (**Peer-reviewed**, toy 39.1).
+- **[S]** **The words-or-knowing split is measurable.** One interview question would give the fraction. Falsified as a gap if any published study already reports it, which this study could not find (**Derived here**, toy 39.2).
+- **[S]** **A union composite collects noise in proportion to pool size.** At a 3 % rare-feature rate, a pool of 465 collects essentially all of them. Falsified if a union over a large published pool contains no more rare features than a union over a small one (**Derived here**, toy 39.3).
+- **[S]** **Capacity does not discriminate here.** At 61 bits a message, no capacity argument separates a conveyed message from a composed one. Falsified if a reported message is ever shown to carry detail beyond a few hundred bits, which the life-review question could do (**Derived here**, toy 39.4).
+- **[S]** **29 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 39.5).
+- **[P]** **A measured null is worth having.** No published work bounds the rate at which conveyed facts are reported. Falsified as a gap by any study that places a target fact and reports a rate, and this study found none (**Derived here**, toy 39.5).
 - **[S]** **The honest failure mode.** If the fraction arriving in words turns out to be near zero, this section's whole question is unanswerable as posed, and it would say so rather than substitute interpretations for words.
 
 ### Evidence for
@@ -152,8 +152,8 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 - **Peer-reviewed.** **[E]** According to PubMed, a systematic review of 54 studies and 465 experiencers concludes that the content of the patterns is similar across cultures and religions while the differences lie in the explanation and the interpretation (Hashemi et al. 2023).
 - **Peer-reviewed.** **[E]** In a survey of 100 researchers and 100 experiencers, meaning and interpretation appeared in 22 researcher descriptions and 41 experiencer descriptions, $p = .004$, while physical circumstances appeared in 77 and 26 (Greyson 2023).
 - **Peer-reviewed.** **[E]** Greyson records that the earliest researchers found most experiencers call these experiences ineffable, and his own survey has 7 experiencers raising it unprompted, which is the obstacle no better interviewing can remove (Greyson 2023).
-- **Derived here.** **[E]** A reported message of five words is 61 bits, so no capacity argument in this study bears on it (toy 04).
-- **Derived here.** **[E]** 29 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals at the published arrest and experience rates (toy 05).
+- **Derived here.** **[E]** A reported message of five words is 61 bits, so no capacity argument in this study bears on it (toy 39.4).
+- **Derived here.** **[E]** 29 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals at the published arrest and experience rates (toy 39.5).
 
 ### Criticism
 
@@ -181,5 +181,9 @@ with $\bar{p} = (p_1+p_0)/2$. The composite's union rate is $1-(1-r)^n$ for a fe
 **With section 36.** The reports of a fuller, more detailed awareness are what section 36's sampling picture would predict, and the life-review question is the test: a replay of a life is the expensive version and a gist is the cheap one, and section 36's own arithmetic cannot tell them apart either.
 
 **With section 27.** Illusionism's account covers the second outcome of the protocol exactly, and this section states that the second outcome is the likely one. What would separate them is not available in the existing record and is available in a two-year study.
+
+**Added in version 1.12.0.** A zero in the census is about reports. [Section 68](#68-what-the-witnesses-say) works out how many tunnels could be hiding behind it, and counts what people were told on being sent back.
+
+**Added in version 1.13.0.** A sign that an ordinary route makes just as often carries no news, however many people tell it. [Section 89](#89-birthmarks-and-later-marks) asks that of being sent back, of words without speech and of the border, and [section 88](#88-a-question-sheet-for-the-way-there-and-back) has a sheet that hears the story before it asks anything.
 
 <!-- TOYS 39 -->

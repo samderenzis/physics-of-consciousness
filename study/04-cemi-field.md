@@ -30,13 +30,14 @@ Synchrony itself can arise through the field. Toy 4.4 uses the Kuramoto model, i
 ### Predictions and falsifiers
 
 - **[C]** Conscious perception should correlate with long-range synchrony more than with firing rate (McFadden 2020).
-- **[C]** Weak, phase-matched external fields should alter perception or decisions; the field needed should match the brain's endogenous field strength (roughly 1 mV/mm or less).
+- **[C]** Weak, phase-matched external fields should alter perception or decisions; the field needed should match the brain's endogenous field strength (about 1 mV/mm, and 2 to 4 mV/mm at the peaks of the slow oscillation in anaesthetised ferret cortex, Fröhlich & McCormick 2010).
 - **[C]** Disrupting field coupling without disrupting synapses should disrupt consciousness. Toy 4.3 prices it from both edges. A field above 1 mV/mm is such an intervention, and reaching it in a human brain needs 4 to 6 mA at the scalp, while conventional tACS and tDCS use 1 to 2 mA, so the usual dose falls short by a factor of 2 to 6 and a null below 4 mA tests the protocol rather than the theory. A second intracranial measurement puts the requirement lower: in ten epilepsy patients, 2 mA produced cortical fields reaching 0.8 V/m, which the authors call the lower limit of effectiveness in animal studies, so 1 mV/mm would take 2.5 mA, 1.6 to 2.4 times less than the first figure (Huang et al. 2017, abstract read). The likely reason is peak against target, since a peak somewhere in cortex is easier to reach than a stated field at a chosen place. Both readings are given because the conclusion survives either: a conventional 2 mA protocol falls short on both. The other edge cuts this theory: at a dose that does arrive, the field is changing spike timing directly, which every theory that cares about spiking also predicts, so a positive result is ambiguous as well. What separates them is the shape of the dose response, with the spiking change held fixed while the field's geometry is varied, and awareness expected to follow the geometry. That experiment has not been run, and this falsifier as it was written does not ask for it.
+- **[C]** The brain's own field should act on its own neurons at its own strength, which is the step everything else here needs. The test is to take the field away and leave the synapses alone: record from cortex, play back an equal and opposite field, and watch the rhythm. In ferret slices, feedback of that kind cut the field's peak from 0.95 to 0.46 mV/mm and made the lengths of the rhythm's active and silent phases vary 11 % more (Fröhlich & McCormick 2010, 8 slices). **Refuted** if the same halving in an intact, awake cortex leaves spike timing and the rhythm's regularity unchanged in a sample that would have shown that 11 % at 80 % power. This tests whether the field matters at all, and scalp stimulation does not test it.
 
 ### Evidence for
 
 - **Replicated.** **[E]** Ephaptic coupling is real: weak extracellular fields of the size the brain produces can entrain spike timing in cortical slices, most strongly below about 8 Hz (Anastassiou et al. 2011), and slow periodic activity in a mouse hippocampal slice crossed a complete cut at unchanged speed, failing only when the gap was widened to about 400 µm (Chiang et al. 2019). Modelling of auditory brainstem neurons finds field coupling "small but not negligible": millivolt-scale extracellular potentials shift spike thresholds and timing (Goldwyn & Rinzel 2016, arXiv:1508.01741). Toy 4.3 shows the mechanism: two leaky integrate-and-fire neurons whose spike-time offset falls from 13.6 ms to 0.8 ms as field coupling rises.
-- **Peer-reviewed.** **[E]** In ferret neocortical slices, weak sinusoidal and naturalistic fields within the range of in vivo field strengths enhanced and entrained the slow oscillation, and a field fed back from the network's own activity changed that activity, direct evidence of a loop between neurons and their own field (Fröhlich & McCormick 2010).
+- **Peer-reviewed.** **[E]** In ferret neocortical slices, weak sinusoidal and naturalistic fields within the range of in vivo field strengths enhanced and entrained the slow oscillation, and a field fed back from the network's own activity changed that activity, direct evidence of a loop between neurons and their own field (Fröhlich & McCormick 2010). The full text gives the sizes: a field recorded in a living brain and played to the slices worked from 0.5 mV/mm and not at 0.25, against a natural peak of 2 to 4 mV/mm in the living animal.
 - **Replicated.** **[E]** Conscious perception does correlate with long-range gamma synchrony in many studies, though this is also what GNW predicts (section 5).
 
 ### What the decisive test actually requires
@@ -57,11 +58,14 @@ Vöröslakos et al. (2018) measured both halves of it in the same study, accordi
   it, a conventional 1 mA protocol delivers 0.17 to 0.25 mV/mm and a 2 mA protocol 0.33 to
   0.50 mV/mm: between a sixth and a half of the threshold, a shortfall of 2 to 6 times (toy
   4.3). Falsifier: an intracerebral measurement in a living human showing a conventional
-  protocol reaching 1 mV/mm after all.
+  protocol reaching 1 mV/mm after all. This one is about the dose, and says nothing about
+  whether the brain's own field is strong enough.
 
 What this settles. The mixed record of weak transcranial stimulation is what this arithmetic
 predicts, so it is not evidence either way: a null result below about 4 mA tests the protocol
-and not the theory. It also tells anyone who wants to run the test what to build, which is the
+and not the theory, where the measure is single-cell spiking. For a network rhythm the margin is
+thinner. Ferret slices began to respond between 0.25 and 0.5 mV/mm, and a 2 mA protocol delivers
+0.33 to 0.50, so a well-powered null on a rhythm at 2 mA would count for more than one on spiking. It also tells anyone who wants to run the test what to build, which is the
 intersectional short pulse method the same paper describes, or any other way of putting 4 to
 6 mA into the cortex without burning the scalp. Until something does, prediction 2 stands
 untested rather than failed, and this section's status stays where it is.
@@ -69,44 +73,80 @@ untested rather than failed, and this section's status stays where it is.
 ### Why the threshold sits where it does
 
 The 1 mV/mm figure reads as a quirk of one experiment until you ask what sets it. A neuron is
-a measuring instrument, and no instrument resolves a signal below its own noise. The lowest
-floor there is comes from Johnson-Nyquist noise across the membrane's resistance,
-$V_{\mathrm{rms}}=\sqrt{4k_BTRB}$.
+a measuring instrument, and no instrument resolves a signal below its own noise in a single
+look. Comparing the two needs a conversion: how far a field of 1 mV/mm moves the voltage across
+a neuron's membrane. This page guessed that until 26 December 2026, by taking the drop across a
+10 µm cell body, which is 0.01 mV. It has been measured, and the answer is about twelve times
+larger, because a neuron is not a ball: its dendrites run for hundreds of micrometres and the
+whole cell collects the field along them.
 
-- **Derived here.** **[E]** Across 100 M$\Omega$ in a 100 Hz band at 310 K that is 13.1 $\mu$V,
-  and the gradient whose drop across a 10 µm soma equals it is 1.31 mV/mm (toy 4.3). Read
-  mV/mm and V/m as the same number, because both are $10^{-3}$ V over $10^{-3}$ m.
-- **Derived here.** **[C]** Over the textbook spread of input resistance (50 to 300 M$\Omega$),
-  membrane bandwidth (30 to 300 Hz) and soma size (10 to 30 µm), the thermal gradient runs
-  0.17 to 3.93 mV/mm, geometric mean 0.81. The measured threshold sits inside that range, near
-  its middle. An intracellular recording in rat cortex and $k_BT$ with textbook values land
-  within a factor of a few of each other, by two routes that share no assumptions.
+- **Peer-reviewed.** **[E]** A steady field of 1 mV/mm along the cell moves the soma of a rat
+  CA1 pyramidal neuron by 0.12 $\pm$ 0.05 mV (Bikson et al. 2004), according to PubMed
+  ([DOI](https://doi.org/10.1113/jphysiol.2003.055772)), and of a CA3 one by 0.18 mV (Deans,
+  Powell & Jefferys 2007, [DOI](https://doi.org/10.1113/jphysiol.2007.137711)). In deep-layer
+  ferret neocortex 2 mV/mm moved it 0.49 $\pm$ 0.12 mV, which is 0.245 mV for each mV/mm
+  (Fröhlich & McCormick 2010, [DOI](https://doi.org/10.1016/j.neuron.2010.06.005)), and the most
+  sensitive layer 5 cell in rat motor cortex reached 0.49 (Radman et al. 2009,
+  [DOI](https://doi.org/10.1016/j.brs.2009.03.007)). All of these are slices and steady fields.
+  At 50 to 60 Hz the coupling falls to about 0.4 of its steady value (Deans et al. 2007).
+- **Derived here.** **[E]** The lowest floor there is comes from Johnson-Nyquist noise across the
+  membrane's resistance, $V_{\mathrm{rms}}=\sqrt{4k_BTRB}$. Across 100 M$\Omega$ in a 100 Hz band
+  at 310 K that is 13.1 $\mu$V, which at the CA1 coupling is a field of 0.11 mV/mm (toy 4.3). Over
+  the textbook spread of input resistance (50 to 300 M$\Omega$) and membrane bandwidth (30 to
+  300 Hz), and the $\pm$0.05 on the coupling, it runs 0.03 to 0.56 mV/mm. So a field of 1 mV/mm
+  is about nine times above the thermal floor, not at it.
 - **Peer-reviewed.** **[E]** Thermal noise is the floor only in principle. Channel noise, from
   the random gating of ion channels, is the dominant electrical noise in CNS neurons, and
   Johnson and shot noise are reported three orders of magnitude below it by Faisal, Selen &
   Wolpert (2008), according to PubMed ([DOI](https://doi.org/10.1038/nrn2258)), summarising the channel-noise review it points to
-  ([DOI](https://doi.org/10.1016/S0166-2236(99)01521-0)). The floor a real neuron has to clear
-  is therefore above the thermal one, not at it.
-- **Peer-reviewed.** **[E]** Nothing downstream recovers a signal that arrives below the floor.
-  The data-processing inequality holds that no later stage, even a noiseless one, extracts more
-  information than its input carries, and the same review draws that conclusion for perceptual
-  thresholds in so many words (same source).
+  ([DOI](https://doi.org/10.1016/S0166-2236(99)01521-0)). The review does not say
+  whether the three orders compare variances or amplitudes.
+- **Peer-reviewed.** **[E]** The noise itself has been measured. At the soma of layer 4 to 5
+  pyramidal cells in slices of rat neocortex the membrane voltage wanders with a standard
+  deviation of 0.19 mV at -75 mV and 0.54 mV at -55 mV, from every source together (Jacobson et
+  al. 2005), according to PubMed ([DOI](https://doi.org/10.1113/jphysiol.2004.080903)). In waking
+  mice the wobble falls from 1.86 to 0.21 mV when the local network is silenced, in five cells
+  (Fernandez, Rahsepar & White 2018), so the quiet floor is close to the slice figure and most of
+  a waking cell's wobble is ordinary input.
+- **Derived here.** **[C]** That measurement settles which reading of the three orders these cells
+  allow. Read as amplitudes, channel noise alone would be 13.1 mV, 24 to 69 times everything
+  measured. Read as variances it is 0.41 mV, inside the measured range (toy 4.3).
+- **Derived here.** **[C]** The brain's own field is then close to one cell's noise, and which side
+  it falls on depends on whose measurements are used. At the 1 mV/mm this page uses and the CA1
+  coupling it moves the soma 0.12 mV, which is 3.4 times below the channel-noise figure (2.4 to
+  5.9 over the $\pm$0.05) and 1.6 to 4.5 times below the measured noise. But the field has been
+  measured in the visual cortex of anaesthetised ferrets, at an average peak of 2.29 mV/mm
+  (Fröhlich & McCormick 2010), and at the ferret coupling that moves the soma 0.56 mV, which is
+  1.0 to 3.0 times the measured noise (toy 4.3). That is the slow oscillation, the largest rhythm
+  cortex makes; at 50 to 60 Hz the weaker coupling would widen the 3.4 to 8.6.
+- **Peer-reviewed.** **[E]** Networks respond to fields that one cell cannot resolve. Played a
+  field recorded from a living brain, the ferret slices began to respond between 0.25 and 0.5
+  mV/mm (Fröhlich & McCormick 2010, read in full), although a constant field of 0.5 or 1 mV/mm did
+  nothing in the same slices. In rat hippocampus a 50 Hz field of 1 V/m peak to peak shifted
+  spike timing in 71 % of slices and 0.5 V/m in 20 %, a shift of about 70 $\mu$V at the soma that
+  its authors describe as below the noise of a single neuron (Deans et al. 2007).
+- **Argument.** **[E]** One cell's noise is therefore a limit on one look and not a wall. The
+  data-processing inequality says no later stage extracts more information than its input
+  carries; it does not say that a signal smaller than the noise carries none. Averaging recovers
+  it, and a shortfall of 3.4 takes 12 independent looks, spread over time or over cells
+  (toy 4.3). Noise shared between neighbours raises that number.
 
-What this settles. The threshold is a property of neural tissue and not of the stimulator, so
-better electrodes will not lower it, and the 4 to 6 mA price above is not a temporary
-engineering problem. It also makes this section's own position uncomfortable rather than
-refuted: the endogenous field, at roughly 1 mV/mm or less, sits at the *thermal* floor, and the
-bullet above says the floor a real neuron has to clear is higher than that one. How much higher
-turns on whether the three orders of magnitude is a ratio of variances or of amplitudes, which
-the source does not settle here: read as variances it puts the channel-noise floor near 40 mV/mm,
-and as amplitudes near 1,300 mV/mm. Either way the field is below the floor rather than at it, by
-a factor of about forty on the kinder reading. Until v1.3.0 this page said it sat at the floor,
-which took the thermal figure for the real one and contradicted the bullet directly above it. A
-mechanism operating below the floor is weaker than marginal. It
-is not ruled out, because a signal at the floor still shifts a threshold crossing some of the
-time, which is what toy 4.1 and the stochastic-resonance literature describe. But it cannot be
-comfortable, and any version of this theory that needs the field to carry much influence is
-asking it to do something the arithmetic does not allow.
+What this settles. The measured threshold for spiking, 1 mV/mm, does sit where a neuron's own
+noise is: the measured noise is 1.6 to 4.5 mV/mm at the CA1 coupling and 0.8 to 2.2 at the ferret
+one. What sets it is ion channels and synapses, not $k_BT$. This page used to say that the threshold
+fell in the middle of the thermal range, an agreement between two routes that share no
+assumptions, and that agreement was made by the 10 µm guess and is withdrawn. The threshold is
+still a property of tissue and not of the stimulator, so better electrodes will not lower it.
+
+It also changes this section's own position, in the theory's favour. Until 26 December 2026 this
+page said the brain's own field was below the real floor by about forty times on the kinder
+reading, and that any version of the theory needing the field to carry much influence was asking
+for something the arithmetic did not allow. Both statements are withdrawn. The field is
+within a factor of a few of one cell's noise, on one side or the other, and networks have been
+seen to respond at two to four times less than the 1 mV/mm used here. So the physical step the
+theory needs, that the field can act back on the neurons making it, is open and has slice evidence
+behind it. What the theory adds, that the field is where experience happens, gains nothing from
+this: any theory that cares about spike timing can use the same coupling.
 
 ### What a dedicated organ buys, and what cortex lacks
 
@@ -124,10 +164,11 @@ not: it shows what beating the floor costs.
   response supplies 100 of them in time, leaving about 700 receptor cells to average over,
   which an ampulla has (toy 4.3).
 - **[C]** So a field detector needs two things: a long conductive antenna with a direction, and
-  noise that averages independently. Cortex has neither. It works at the 10 µm scale, and
-  its noise is correlated between neighbours through shared channels, shared extracellular
-  space and recurrent connections, so it builds up with the number of neurons rather than
-  cancelling as the square root. Falsifier: an anatomical structure in the human head with an
+  noise that averages independently. Cortex has little of either. A cell collects a field over
+  about 0.12 mm, 833 times less than the canal (toy 4.3), and its noise is correlated between
+  neighbours through shared extracellular space and recurrent connections, so pooling stops
+  helping long before it would for independent cells. Slice networks do beat the single cell, by a
+  factor of 2 to 4 and not by a million. Falsifier: an anatomical structure in the human head with an
   ampulla's geometry, which human anatomy is mapped well enough to have found.
 
 This is why biology built a separate organ instead of listening with the brain, and it is the
@@ -159,7 +200,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 **What only this view says.** The unity of experience is the physical unity of the brain's electromagnetic field. It is the only view that locates experience in a field rather than in neurons or abstract causal structure, and so the only one predicting that external fields of the right shape could change experience directly, and that a digital computer without such a field is not conscious whatever it computes.
 
-**What it shares.** The noise floor derived above is shared with section 22, which uses it on an arriving signal rather than an endogenous one, so the two sections conflict on what a field can do at a distance while resting on the same arithmetic. Synchrony is predicted by both CEMI and GNW (section 5), and the Kuramoto locking of toy 4.4 is the same onset law as section 14's stripes and section 15's throat (see "Recurring unexplained structure"). It gives physically what IIT's $\Phi$ gives abstractly (section 2).
+**What it shares.** The measured 1 mV/mm threshold and the noise behind it are shared with section 22, which uses it on an arriving signal rather than an endogenous one, so the two sections conflict on what a field can do at a distance while resting on the same arithmetic. Synchrony is predicted by both CEMI and GNW (section 5), and the Kuramoto locking of toy 4.4 is the same onset law as section 14's stripes and section 15's throat (see "Recurring unexplained structure"). It gives physically what IIT's $\Phi$ gives abstractly (section 2).
 
 **Where it conflicts.** Section 2: for IIT the field is one more causal substrate, and what counts is $\Phi$, not field strength. Section 5: for GNW synchrony is a sign of broadcast, not the seat of experience. Section 13: dipole fields fall off as $1/r^3$, which rules out field telepathy. [Section 22](22-instant-telepathy-physics.md#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) prices every carrier known to physics, this field among them, and the fall-off is what costs this one its reach: the same field that could bind a brain cannot reach the next room.
 
@@ -385,8 +426,22 @@ R_INPUT = 1.0e8            # ohm, input resistance of a cortical pyramidal neuro
 BAND = 100.0               # Hz, bandwidth the membrane passes
 R_RANGE = (5.0e7, 3.0e8)   # ohm, the textbook spread of cortical input resistance
 BAND_RANGE = (30.0, 300.0)  # Hz
-SOMA_RANGE = (1.0e-5, 3.0e-5)   # m, the spread of cortical soma diameters
 CHANNEL_OVER_JOHNSON = 1.0e3    # Faisal et al. 2008 put channel noise this far above Johnson
+# How far a uniform field moves the soma's membrane voltage, in mV per mV/mm. The unit
+# is a length in mm, because the whole cell collects the field along its dendrites and
+# not only across its cell body. Measured, in slices, with steady fields.
+COUPLING = 0.12            # rat hippocampus CA1 (Bikson et al. 2004)
+COUPLING_SPREAD = 0.05     # the +- the same paper gives
+COUPLING_CA3 = 0.18        # rat hippocampus CA3 (Deans et al. 2007)
+COUPLING_BEST = 0.49       # the most sensitive layer 5 cell of rat motor cortex (Radman 2009)
+FERRET_SHIFT, FERRET_FIELD = 0.49, 2.0   # mV of shift at mV/mm, deep-layer ferret neocortex
+AC_FACTOR = 0.4            # coupling at 50 to 60 Hz over the steady value (Deans et al. 2007)
+# Everything that moves a resting cell's voltage, measured at the soma of layer 4 to 5
+# pyramidal cells in rat neocortex: standard deviation at -75 mV and at -55 mV
+MEMBRANE_NOISE = (0.19e-3, 0.54e-3)      # V (Jacobson et al. 2005)
+FIELD_USED = 1.0           # mV/mm, the figure this study uses for the brain's own field
+FIELD_FERRET = 2.29        # mV/mm, average peak in anaesthetised ferret V1 (Frohlich 2010)
+NETWORK_BAND = (0.25, 0.5)  # mV/mm, between which a ferret slice network began to respond
 SHARK_FIELD = 5.0e-7       # V/m, gradient that elicited a feeding response (Kalmijn 1982)
 AMPULLA_LENGTH = 0.10      # m, canal length of an ampulla in a large shark
 SHARK_RESPONSE_TIME = 1.0  # s, the scale of the behavioural response
@@ -397,12 +452,13 @@ def johnson_volts(r=R_INPUT, b=BAND, temp=T_BODY):
     return np.sqrt(4.0 * KB * temp * r * b)
 
 
-def volts_to_field(v, length):
-    """The gradient whose drop across `length` equals `v`.
+def volts_to_field(v, coupling=COUPLING):
+    """The field in mV/mm that moves the soma's membrane by `v` volts.
 
-    Read in mV/mm, which is the same number as V/m, since both are 1e-3 V over 1e-3 m.
+    `coupling` is the measured shift, in mV per mV/mm. Read mV/mm and V/m as the same
+    number, since both are 1e-3 V over 1e-3 m.
     """
-    return v / length
+    return v * 1e3 / coupling
 
 
 def samples_to_resolve(signal, noise):
@@ -411,27 +467,71 @@ def samples_to_resolve(signal, noise):
 
 
 def noise_floor_block():
+    """Put the brain's own field and a neuron's own noise in the same units."""
     print()
-    print("the floor the field has to clear: a neuron's own noise")
+    print("a neuron's own noise, in the units of a field")
+    weak, strong = COUPLING - COUPLING_SPREAD, COUPLING + COUPLING_SPREAD
+    ferret = FERRET_SHIFT / FERRET_FIELD
+    print("  what 1 mV/mm along the cell does to the soma, as measured:")
+    print("    rat CA1 %.2f +- %.2f mV, rat CA3 %.2f mV, ferret neocortex %.3f mV,"
+          % (COUPLING, COUPLING_SPREAD, COUPLING_CA3, ferret))
+    print("    best layer 5 cell in rat motor cortex %.2f mV" % COUPLING_BEST)
     vj = johnson_volts()
-    print("  Johnson noise across %.0f Mohm in %.0f Hz at %.0f K is %.1f uV"
+    thermal = volts_to_field(vj)
+    print("  thermal: Johnson noise across %.0f Mohm in %.0f Hz at %.0f K is %.1f uV,"
           % (R_INPUT / 1e6, BAND, T_BODY, vj * 1e6))
-    centre = volts_to_field(vj, SOMA_RANGE[0])
-    print("  across a %.0f um soma that is a gradient of %.2f mV/mm"
-          % (SOMA_RANGE[0] * 1e6, centre))
-    lo = volts_to_field(johnson_volts(R_RANGE[0], BAND_RANGE[0]), SOMA_RANGE[1])
-    hi = volts_to_field(johnson_volts(R_RANGE[1], BAND_RANGE[1]), SOMA_RANGE[0])
-    print("  over the textbook spread of resistance, bandwidth and size: %.2f to %.2f mV/mm"
+    print("    which is a field of %.2f mV/mm (%.2f to %.2f over the +-)"
+          % (thermal, volts_to_field(vj, strong), volts_to_field(vj, weak)))
+    lo = volts_to_field(johnson_volts(R_RANGE[0], BAND_RANGE[0]), strong)
+    hi = volts_to_field(johnson_volts(R_RANGE[1], BAND_RANGE[1]), weak)
+    print("    over the textbook spread of resistance and bandwidth as well: %.2f to %.2f mV/mm"
           % (lo, hi))
-    print("  measured threshold for changing spiking: %.2f mV/mm" % E_NEEDED)
-    print("  so the measured threshold sits inside the thermal range, near its middle")
-    print("  (geometric mean of the range %.2f mV/mm)" % np.sqrt(lo * hi))
-    assert lo < E_NEEDED < hi, \
-        "the measured threshold has to fall inside the thermal range for the claim to hold"
-    print("  and thermal is the floor only in principle: channel noise, the real")
-    print("  dominant source, is reported %.0e above it, so the true floor is higher"
-          % CHANNEL_OVER_JOHNSON)
-    print("  no later stage recovers a signal below it, by the data-processing inequality")
+    print("    so a field of %.0f mV/mm is %.1f times above the thermal floor"
+          % (FIELD_USED, FIELD_USED / thermal))
+    assert hi < E_NEEDED, "the thermal range must sit below the measured threshold"
+    # The review gives channel noise as three orders above thermal without saying of what.
+    as_variance = vj * np.sqrt(CHANNEL_OVER_JOHNSON)
+    as_amplitude = vj * CHANNEL_OVER_JOHNSON
+    quiet, busy = MEMBRANE_NOISE
+    print("  channel noise, reported %.0e above thermal: %.2f mV read as a ratio of variances,"
+          % (CHANNEL_OVER_JOHNSON, as_variance * 1e3))
+    print("    %.1f mV read as a ratio of amplitudes" % (as_amplitude * 1e3))
+    print("  measured membrane noise from every source: %.2f mV at -75 mV, %.2f mV at -55 mV"
+          % (quiet * 1e3, busy * 1e3))
+    print("    so the amplitude reading is %.0f to %.0f times too large to be true of these"
+          % (as_amplitude / busy, as_amplitude / quiet))
+    print("    cells, and the variance reading falls inside what was measured")
+    assert quiet < as_variance < busy < as_amplitude, \
+        "the measurement must pick out the variance reading for the claim to hold"
+    print("  the brain's own field against that noise, in one cell and one look:")
+    used = FIELD_USED * COUPLING * 1e-3
+    print("    %.0f mV/mm at the CA1 coupling moves the soma %.2f mV, which is %.1f times below"
+          % (FIELD_USED, used * 1e3, as_variance / used))
+    print("    the channel-noise figure (%.1f to %.1f over the +-) and %.1f to %.1f times below"
+          % (as_variance / (FIELD_USED * strong * 1e-3),
+             as_variance / (FIELD_USED * weak * 1e-3), quiet / used, busy / used))
+    print("    the measured noise")
+    seen = FIELD_FERRET * ferret * 1e-3
+    print("    %.2f mV/mm, the peak measured in ferret cortex, at the ferret coupling moves it"
+          % FIELD_FERRET)
+    print("    %.2f mV, which is %.1f to %.1f times the measured noise"
+          % (seen * 1e3, seen / busy, seen / quiet))
+    print("    at 50 to 60 Hz the coupling falls to %.1f of its steady value, so against the"
+          % AC_FACTOR)
+    print("    same noise the first shortfall is %.1f times there and not %.1f"
+          % (as_variance / (used * AC_FACTOR), as_variance / used))
+    print("  as a field, the measured noise is %.1f to %.1f mV/mm at the CA1 coupling and"
+          % (volts_to_field(quiet), volts_to_field(busy)))
+    print("    %.1f to %.1f at the ferret one, and the measured threshold for spiking is %.0f"
+          % (volts_to_field(quiet, ferret), volts_to_field(busy, ferret), E_NEEDED))
+    print("  one cell's noise is not a wall: averaging recovers a signal under it, and a")
+    print("    shortfall of %.1f takes %.0f independent looks, over time or over cells"
+          % (as_variance / used, np.ceil(samples_to_resolve(used, as_variance))))
+    print("  and networks do go lower: a ferret slice began to respond between %.2f and %.2f"
+          % NETWORK_BAND)
+    print("    mV/mm, which is %.0f to %.0f times below the %.0f mV/mm used here for the brain's"
+          % (FIELD_USED / NETWORK_BAND[1], FIELD_USED / NETWORK_BAND[0], FIELD_USED))
+    print("    own field")
 
 
 def detector_block():
@@ -456,8 +556,10 @@ def detector_block():
     assert n / (BAND * SHARK_RESPONSE_TIME) < 1e4, \
         "the cell count the arithmetic demands must be one an ampulla could have"
     print("  a detector needs a long conductive antenna and independent averaging")
-    print("  cortex has a %.0f um scale and noise that is correlated, not independent"
-          % (SOMA_RANGE[0] * 1e6))
+    reach = COUPLING * 1e-3     # m, since mV per mV/mm is a length in mm
+    print("  a cortical cell collects a field over about %.2f mm, %.0f times shorter than the"
+          % (reach * 1e3, AMPULLA_LENGTH / reach))
+    print("  canal, and its noise is correlated with its neighbours', not independent")
     print("  which is why biology built a separate organ rather than using the brain")
 
 
@@ -483,8 +585,13 @@ def applied_field_block():
         "a conventional protocol must fall short of the measured threshold"
     assert MA_ALPHA_BIAS >= MA_NEEDED[0], \
         "the measured alpha effect must sit inside the estimated requirement"
-    print("  so a null result below %.0f mA tests the protocol, not the theory"
+    print("  so a null result below %.0f mA tests the protocol, not the theory, if single-cell"
           % MA_NEEDED[0])
+    print("  spiking is what has to move")
+    top = MA_CONVENTIONAL[1]
+    print("  a %.0f mA protocol does reach %.2f to %.2f mV/mm, which overlaps the %.2f to %.2f"
+          % (top, top * field_per_mA(hi), top * field_per_mA(lo), *NETWORK_BAND))
+    print("  at which a slice network began to respond, so a null on a rhythm says more")
     # Two measurements, and they do not agree, which is worth printing rather than hiding.
     huang_need = HUANG_CURRENT * E_NEEDED / HUANG_FIELD_AT_2MA
     print("  A second intracranial measurement puts it lower: %.1f V/m at %.0f mA peak over"
@@ -596,7 +703,10 @@ what the applied-field test of a field theory has to deliver
   a conventional 2 mA protocol reaches 0.33 to 0.50 mV/mm, that is 33 to 50 % of the threshold
   the shortfall is a factor of 2 to 6
   and the one human reading that did move needed above 4.5 mA
-  so a null result below 4 mA tests the protocol, not the theory
+  so a null result below 4 mA tests the protocol, not the theory, if single-cell
+  spiking is what has to move
+  a 2 mA protocol does reach 0.33 to 0.50 mV/mm, which overlaps the 0.25 to 0.50
+  at which a slice network began to respond, so a null on a rhythm says more
   A second intracranial measurement puts it lower: 0.8 V/m at 2 mA peak over
   cortex, so 1.00 mV/mm would need 2.5 mA, which is 1.6 to 2.4 times less than
   the figure above. The likely reason is peak against target: a peak somewhere in
@@ -614,16 +724,34 @@ what the applied-field test of a field theory has to deliver
   fixed while varying the field's geometry should still move awareness.
   That experiment has not been run, and the falsifier does not ask for it.
 
-the floor the field has to clear: a neuron's own noise
-  Johnson noise across 100 Mohm in 100 Hz at 310 K is 13.1 uV
-  across a 10 um soma that is a gradient of 1.31 mV/mm
-  over the textbook spread of resistance, bandwidth and size: 0.17 to 3.93 mV/mm
-  measured threshold for changing spiking: 1.00 mV/mm
-  so the measured threshold sits inside the thermal range, near its middle
-  (geometric mean of the range 0.81 mV/mm)
-  and thermal is the floor only in principle: channel noise, the real
-  dominant source, is reported 1e+03 above it, so the true floor is higher
-  no later stage recovers a signal below it, by the data-processing inequality
+a neuron's own noise, in the units of a field
+  what 1 mV/mm along the cell does to the soma, as measured:
+    rat CA1 0.12 +- 0.05 mV, rat CA3 0.18 mV, ferret neocortex 0.245 mV,
+    best layer 5 cell in rat motor cortex 0.49 mV
+  thermal: Johnson noise across 100 Mohm in 100 Hz at 310 K is 13.1 uV,
+    which is a field of 0.11 mV/mm (0.08 to 0.19 over the +-)
+    over the textbook spread of resistance and bandwidth as well: 0.03 to 0.56 mV/mm
+    so a field of 1 mV/mm is 9.2 times above the thermal floor
+  channel noise, reported 1e+03 above thermal: 0.41 mV read as a ratio of variances,
+    13.1 mV read as a ratio of amplitudes
+  measured membrane noise from every source: 0.19 mV at -75 mV, 0.54 mV at -55 mV
+    so the amplitude reading is 24 to 69 times too large to be true of these
+    cells, and the variance reading falls inside what was measured
+  the brain's own field against that noise, in one cell and one look:
+    1 mV/mm at the CA1 coupling moves the soma 0.12 mV, which is 3.4 times below
+    the channel-noise figure (2.4 to 5.9 over the +-) and 1.6 to 4.5 times below
+    the measured noise
+    2.29 mV/mm, the peak measured in ferret cortex, at the ferret coupling moves it
+    0.56 mV, which is 1.0 to 3.0 times the measured noise
+    at 50 to 60 Hz the coupling falls to 0.4 of its steady value, so against the
+    same noise the first shortfall is 8.6 times there and not 3.4
+  as a field, the measured noise is 1.6 to 4.5 mV/mm at the CA1 coupling and
+    0.8 to 2.2 at the ferret one, and the measured threshold for spiking is 1
+  one cell's noise is not a wall: averaging recovers a signal under it, and a
+    shortfall of 3.4 takes 12 independent looks, over time or over cells
+  and networks do go lower: a ferret slice began to respond between 0.25 and 0.50
+    mV/mm, which is 2 to 4 times below the 1 mV/mm used here for the brain's
+    own field
 
 what a dedicated organ buys, and what cortex lacks
   cortex responds at 1.00 mV/mm; a shark responds at 5.0e-07 mV/mm
@@ -633,7 +761,8 @@ what a dedicated organ buys, and what cortex lacks
   so it needs 6.85e+04 independent samples; at 100 Hz for 1 s that is 1e+02
   leaving about 7e+02 receptor cells to average over, which an ampulla has
   a detector needs a long conductive antenna and independent averaging
-  cortex has a 10 um scale and noise that is correlated, not independent
+  a cortical cell collects a field over about 0.12 mm, 833 times shorter than the
+  canal, and its noise is correlated with its neighbours', not independent
   which is why biology built a separate organ rather than using the brain
 
 the single-photon case, priced against thermal energy

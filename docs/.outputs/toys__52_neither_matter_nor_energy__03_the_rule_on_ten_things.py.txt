@@ -1,0 +1,14 @@
+The round-trip rule tried on ten things, a rock and a computer among them
+  two-way links, nothing driving them: net news round below 1e-7, whatever is left over by going round
+  fully one-way: net news round 2.07 per link time with a 60 degree remainder, 1.56 with none
+  round-trip amount = net news round x remainder (degrees): at rest below 1e-7, driven but nothing left over 0.0, driven with 60 degrees 123.9
+  Rock                   weakest link 0.0
+  Bent paperclip         weakest link 0.0
+  Hard disk, unplugged   weakest link 0.0
+  Whirlpool              weakest link 0.0
+  The Sun                weakest link 0.0
+  Cerebellum alone       weakest link 0.5
+  Computer, running      weakest link 0.5
+  Brain, deep sleep      weakest link 0.5
+  Brain, anaesthetic     weakest link 0.5
+  Brain, awake           weakest link 1.0

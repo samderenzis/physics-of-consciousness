@@ -34,17 +34,17 @@ status and the falsifiers are reproduced beside each concept for exactly that re
 
 ### How to read a section
 
-Each of the 39 sections has the same shape, and you can enter at whichever part suits you.
+Each of the 89 sections has the same shape, and you can enter at whichever part suits you.
 
-- **Plain summary** — the idea in ordinary language, no mathematics.
-- **Core formula** — the mathematics, with every symbol defined.
-- **Extrapolated properties** — what would follow if the idea held, each line labelled.
-- **Predictions and falsifiers** — what the idea forbids, and what result would sink it.
-- **Evidence for** — what has actually been measured, with the study design and the numbers.
-- **Criticism** — the strongest objections, in prose and untagged.
-- **Constraint ledger** — which fixed piece of physics the section bends, if any, and the cost.
-- **In light of the others** — how it stands against the rest of the study.
-- **Toys** — five runnable Python programs that produce the section's figures.
+- **Plain summary**: the idea in ordinary language, no mathematics.
+- **Core formula**: the mathematics, with every symbol defined.
+- **Extrapolated properties**: what would follow if the idea held, each line labelled.
+- **Predictions and falsifiers**: what the idea forbids, and what result would sink it.
+- **Evidence for**: what has actually been measured, with the study design and the numbers.
+- **Criticism**: the strongest objections, in prose and untagged.
+- **Constraint ledger**: which fixed piece of physics the section bends, if any, and the cost.
+- **In light of the others**: how it stands against the rest of the study.
+- **Toys**: five runnable Python programs that produce the section's figures.
 
 ### How to check a number
 

@@ -1,0 +1,27 @@
+  the first 3 of the 200 stored draws were worked out again and agree
+  middle value over the draws
+  measure               person   asleep     star     bell     rock    storm
+  reach                   0.54     0.12     1.00     1.00     0.62     0.29
+  lasting                 0.32     0.00     0.98     0.99     0.08     0.04
+  complexity              0.06     0.01     0.63     0.31     0.06     0.03
+  more than sum           0.20     0.00     0.22     0.00     0.00     0.00
+  keeps it                0.65     0.00     0.02     0.00     0.00     0.00
+  recovers level          0.58     1.00     0.92     0.93     0.99     1.00
+  loses history           0.43     0.00     0.00     0.00     0.00     0.00
+  readable outside        0.00     0.00     0.55     0.03     0.25     0.00
+  alignment with the waking person-like body: 5th, 50th and 95th percentile
+    asleep   0.42  0.57  0.84
+    star     0.46  0.59  0.73
+    bell     0.43  0.61  0.74
+    rock     0.45  0.61  0.87
+    storm    0.45  0.62  0.83
+  the star beats the best control in 8 % of the draws; the rule needs 95 %
+  with the varied-answer measure put back it is 4 %
+  leaving one measure out (middle score: star, best control)
+    without reach             0.61  0.68
+    without lasting           0.59  0.68
+    without more than sum     0.55  0.65
+    without keeps it          0.62  0.72
+    without recovers level    0.60  0.69
+    without loses history     0.60  0.70
+    without readable outside  0.59  0.66

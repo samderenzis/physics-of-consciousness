@@ -1,0 +1,8 @@
+if 65 in 100 answer one way: 76 clear answers, pass at 46; light grew: 380 people in all, went through a tunnel or dark: 238 people in all, tells the return: 173 people in all, met a border: 212 people in all
+if 70 in 100 answer one way: 42 clear answers, pass at 27; light grew: 210 people in all, went through a tunnel or dark: 132 people in all, tells the return: 96 people in all, met a border: 117 people in all
+if 80 in 100 answer one way: 18 clear answers, pass at 13; light grew: 90 people in all, went through a tunnel or dark: 57 people in all, tells the return: 41 people in all, met a border: 50 people in all
+clear answers needed at 7 in 10: 42
+light grew: chance of settling it with 220 people 81 %
+went through a tunnel or dark: chance of settling it with 220 people 95 %
+tells the return: chance of settling it with 220 people 99 %
+met a border: chance of settling it with 220 people 97 %

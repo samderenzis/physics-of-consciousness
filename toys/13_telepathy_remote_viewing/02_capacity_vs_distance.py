@@ -38,7 +38,7 @@ ETA0 = 376.730313412      # ohm, the impedance of free space
 P_BRAIN = 20.0            # W, the whole brain's power budget
 L_EARTH = 1.2742e7        # m, the antipodal baseline
 # The antipodal ceiling field, derived rather than copied, so that this toy and
-# toy 22.3 read one number: the whole 20 W radiated into 4 pi r squared.
+# toy 22.4 read one number: the whole 20 W radiated into 4 pi r squared.
 CEILING_FIELD = np.sqrt(2.0 * ETA0 * P_BRAIN / (4.0 * np.pi * L_EARTH ** 2))
 GANZFELD_K = 4            # options per trial in the standard protocol
 GANZFELD_H = 0.32         # hit rate reported by the meta-analyses
@@ -302,8 +302,9 @@ def accuracy_and_speed_block(rate=0.0178):
     trials = SENTENCE_BITS / rate
     print(f"    At the measured {rate} bits a trial, a {SENTENCE_BITS:.0f}-bit sentence takes"
           f" {trials:,.0f} trials,")
-    print(f"    which at thirty seconds a trial is {trials * 30 / 3600:.1f} hours for one"
-          f" sentence.")
+    hours = trials * 0.5
+    print(f"    which at one trial per half-hour session is {hours:,.0f} hours, or"
+          f" {hours / 24:.0f} days, for one sentence.")
     for latency, label in ((1.0, "one second"), (10.0, "ten seconds"), (60.0, "one minute")):
         print(f"    Delivering it within {label:12s} asks"
               f" {SENTENCE_BITS / latency:7.2f} bits a second.")

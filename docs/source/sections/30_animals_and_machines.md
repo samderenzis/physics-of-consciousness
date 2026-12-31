@@ -54,7 +54,7 @@ arrangement measure the account names.
 
 ### The leftovers: what is actually unexplained in animals
 
-This study's author asked the right question of his own hypothesis. If consciousness is fundamental, it should reach every conscious creature, so there ought to be subtler clues in animals: things present that should not be. Six candidates were checked at their sources, and they sort into a pattern that is more interesting than any one of them.
+This study's author asked the right question of the hypothesis itself. If consciousness is fundamental, it should reach every conscious creature, so there ought to be subtler clues in animals: things present that should not be. Six candidates were checked at their sources, and they sort into a pattern that is more interesting than any one of them.
 
 The sorting principle is not how strange a report sounds. It is whether anyone measured how often the behaviour happens on an ordinary day. Without that number a report cannot be evidence of anything, however many reports there are, because there is nothing to compare them with. Three of the six have it and three do not.
 

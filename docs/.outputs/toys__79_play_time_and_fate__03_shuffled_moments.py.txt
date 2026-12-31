@@ -1,0 +1,8 @@
+200 minds of each kind, 150 shuffled moments each
+
+  mind                          order found   direction right
+  Churns, nothing comes in           97.1%            50.0%
+  Struck, forgets slowly             96.7%            99.0%
+  Struck, forgets at once             1.3%            50.0%
+
+  by luck the order would be 1.3% right and the direction 50 %

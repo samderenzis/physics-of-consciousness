@@ -1,0 +1,6 @@
+asked in the moment: 0.13 % awake, 20 % in the deepest state, 148 times more
+asked afterwards: most at depth 0.80, where 1.5 % tell it; 0 % in the deepest state
+dreaming sleep  of about 29 awakenings with nothing to tell, 64 % say they were aware (give or take 17)
+light sleep     of about 196 awakenings with nothing to tell, 65 % say they were aware (give or take 7)
+deep sleep      of about 195 awakenings with nothing to tell, 53 % say they were aware (give or take 7)
+test T1: TIE (deep sleep is 12 points under light sleep)

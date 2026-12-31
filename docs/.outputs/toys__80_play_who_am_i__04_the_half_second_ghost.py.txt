@@ -1,0 +1,19 @@
+Share of the touch the mind cannot explain (0 = all mine, 1 or more = someone else)
+
+  delay                                      before   worst   end of the delay   worst after it is removed
+  All at once                                 0.01    1.37         0.01               1.29
+  Creeping in                                 0.01    0.57         0.29               0.23
+  Random every second                         0.01    1.72         0.95               0.63
+  All at once, but stroking twice a second    0.01    0.25         0.01               0.02
+
+  just after the delay is removed the mind still expects the touch 0.50 s after
+  the stroke, so a touch that is on time feels 0.50 s too early
+  the sudden ghost lasts about 12 seconds
+
+A steady rhythm and a sudden half-second delay: worst share, by the time between strokes
+  0.25 s: 0.02
+  0.40 s: 0.23
+  0.50 s: 0.01
+  0.60 s: 0.12
+  0.75 s: 0.33
+  1.00 s: 0.43

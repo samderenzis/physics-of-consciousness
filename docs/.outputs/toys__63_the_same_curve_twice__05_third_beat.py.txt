@@ -1,0 +1,13 @@
+The echo: order that is hidden and not lost 
+
+  Right after the first kick the crowd shows 0.402.
+  Just before the second kick the crowd shows 0.004: it looks dead.
+  It comes back to 0.038 at 2.01 waits, with nobody kicking it.
+  with true loss 0.1 per wait the echo is 0.032
+  with true loss 0.3 per wait the echo is 0.021
+  with true loss 1.0 per wait the echo is 0.005
+
+  Looked for in two people listening to tones (magnetic recordings, bar fixed first: p below 0.05 in both):
+  first listener: p = 0.217
+  second listener: p = 0.083
+  Missed. An echo a tenth the size of a normal tone response would have been caught.

@@ -1,0 +1,31 @@
+How far away a hand can be and still be yours 
+
+  carried by          a self could reach
+  slow nerve, 5 m/s                0.75 m
+  fast nerve, 50 m/s               7.50 m
+  sound in air                    51.45 m
+  light or radio              44,969 km
+
+  place                          round trip   inside one self?
+  own fingertips, by nerve            0.04 s   yes
+  robot hand in the next town    0.0001334 s   yes
+  far side of the Earth             0.1334 s   yes
+  high-orbit satellite              0.2402 s   yes
+  the Moon                           2.562 s   no
+  Mars at its nearest                366.9 s   no
+
+  link                                  shares one item (2.6 bits)   shares a whole memory (1e15 bits)
+  a talk, at 39 bits a second                   0.067 s                    812,453 years
+  a talk, at 10 bits a second                    0.26 s                  3,168,568 years
+  the bridge between your own halves          1.3e-09 s                           6 days
+  (the bridge is taken as 200 million fibres at 10 bits a second each)
+
+  News told on at a steady rate, one telling a day by each person who has it, reaches 8.2 billion people in about 23 days.
+  If every exchange between neighbours loses 1 % of a pattern it reaches 10 neighbours deep; if 0.01 %, 100.
+
+  5,000 years of history hold 80,003 such moments; a person has that many in 6.6 hours.
+  A galaxy with 200,000 years for a round trip has had 65,000, a person's 5.3 hours.
+  A 30 m body at 50 m/s answers its own tail in 1.2 s.
+  Held by 10 body reports a second, a spread-out presence would reach 4.1 cm.
+  Held by 3 body reports a second, a spread-out presence would reach 7.5 cm.
+  Held by 1.7 body reports a second, a spread-out presence would reach 9.9 cm.

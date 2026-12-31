@@ -1,0 +1,13 @@
+Edge at strain 0.385; push 0.01 is 2.6 % of it; noise D = 0.06
+  strain 0.05: mean wait   155.2 exact,  134.7 simulated (93 % crossed in time); crossing takes 4.4, 2.8 % of the wait
+  strain 0.10: mean wait    80.6 exact,   82.4 simulated (100 % crossed in time); crossing takes 4.3, 5.4 % of the wait
+  strain 0.20: mean wait    27.9 exact,   27.1 simulated (100 % crossed in time); crossing takes 3.9, 14.1 % of the wait
+Chance of a flip in one critical moment: rested 5.96 %, at strain 0.18 45 %
+  the same push adds 0.962 points at rest and 3.17 points at strain 0.18: 3 times more
+  at that strain the push changes 32 moments to 1; at rest 104 to 1
+  quieter mind, D = 0.03: strain 0.27 gains 4.6 points against 0.0389 at rest, 117 times more
+  quieter mind, D = 0.02: strain 0.30 gains 5.7 points against 0.0010 at rest, 5,544 times more
+Flip rate before danger divided by flip rate on ordinary days, everyone at that strain:
+  push that knows nothing: 1.00; push only when danger is coming: 1.07
+  size of a knowing push -> ratio a full count would find: 0.01: x1.07, 0.02: x1.14, 0.05: x1.35, 0.1: x1.65
+  for comparison, doctors' gut feeling before serious infection: 13 of 21 against 107 of 3,869, x22.4 (Van den Bruel et al. 2012), with cues in plain view
