@@ -18,7 +18,7 @@ day = lambda m, d, h=0: (dt.date(1897, m, d) - D0).days + h / 24
 rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(DATA, "haunting_log_1897.tsv"), encoding="utf-8") if l.startswith("1897")]
 t = np.array([(dt.date.fromisoformat(q[0]) - D0).days + float(q[1]) / 24 for q in rows])
 loud = np.array([q[3] == "1" for q in rows])
-loud, t = loud[np.argsort(t)], np.sort(t)
+loud, t = loud[np.argsort(t, kind="stable")], np.sort(t)
 STAYS = [(day(2, 3, 18), day(3, 16, 9)), (day(3, 20, 18), day(4, 9, 9)), (day(4, 28, 19), day(5, 14, 9))]
 nights = np.array([k for a, b in STAYS for k in range(int(a), int(b))])
 count = lambda x: np.array([((x >= k + .5) & (x < k + 1.5)).sum() for k in nights])

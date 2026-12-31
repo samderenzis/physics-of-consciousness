@@ -3,14 +3,16 @@ Status: [Proposed here].
 
 In Hoffman's theory a mind is a chain of experiences, and a smaller mind watches part of a bigger one: it
 sees a step only when the big one passes through its own few states. Hoffman, Prakash and Chattopadhyay
-(2024) guess that the part's rate of news is never above the whole's. The toy looks for exceptions, tests
-the law that holds instead, and measures the gaps that the part never notices.
+(2024) guessed that the part's rate of news is never above the whole's. Their own institute has since
+printed a correction, with an example like the one here. The toy finds how often the guess fails, tests
+the law that holds instead, shows where the missing news goes, and measures the gaps that the part never
+notices.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, toy_title  # noqa: E402
 from _weird import BLUE, ORANGE, PINK, SOFT, faint_grid, finish  # noqa: E402
 
 
@@ -36,23 +38,49 @@ def part(p, keep):
     return a + b @ np.linalg.solve(np.eye(len(out)) - c, d)
 
 
+def unseen(p, keep):
+    """News hidden in the gaps, bits per step of the whole: how uncertain the way through the unseen states
+    still is once both ends of the gap are known. Worked out from the gaps alone, without the law."""
+    out = [i for i in range(len(p)) if i not in keep]
+    if not out:
+        return 0.0
+    bits = lambda q: float(-(q[q > 0] * np.log2(q[q > 0])).sum())  # noqa: E731
+    pi, seen = settled(p), part(p, keep)
+    stay = np.eye(len(out)) - p[np.ix_(out, out)]
+    total = 0.0
+    for col, j in enumerate(keep):
+        back = np.linalg.solve(stay, p[out, j])                 # chance that the gap ends in j, from each unseen state
+        live = [k for k in range(len(out)) if back[k] > 0]
+        ahead = np.array([[p[out[k], out[m]] * back[m] / back[k] for m in live] for k in live]).reshape(len(live), len(live))
+        toss = [bits(np.r_[p[out[k], j] / back[k], ahead[a]]) for a, k in enumerate(live)]
+        still = np.linalg.solve(np.eye(len(live)) - ahead, toss) if live else np.zeros(0)
+        for row, i in enumerate(keep):
+            if seen[row, col] > 0:
+                first = np.r_[p[i, j], [p[i, out[k]] * back[k] for k in live]] / seen[row, col]
+                total += pi[i] * seen[row, col] * (bits(first) + float(first[1:] @ still))
+    return total
+
+
 def main(quick=False):
     print(toy_title(__file__))
     p = np.array([[0, 0, 1.0], [0, 0, 1.0], [0.5, 0.5, 0]])
     print(f"  three states, 1 and 2 always lead to 3, and 3 tosses a coin between 1 and 2: whole {news(p):.3f} bits a step")
-    print(f"  the part that lives in 1 and 2 only: {news(part(p, [0, 1])):.3f} bits a step. The guess fails")
+    print(f"  the part that lives in 1 and 2 only: {news(part(p, [0, 1])):.3f} bits a step. The 2024 guess fails")
     lazy = 0.98 * p + 0.02 * np.eye(3)
     print(f"  with a little waiting added, so that it never locks in step: whole {news(lazy):.3f}, part {news(part(lazy, [0, 1])):.3f}")
     r, tries = rng(9), (2000 if quick else 20000)
-    share, ratio = np.empty(tries), np.empty(tries)
+    share, ratio, off = np.empty(tries), np.empty(tries), 0.0
     for i in range(tries):
         n = int(r.integers(3, 13))
         q = r.dirichlet(np.full(n, 10 ** r.uniform(-1.3, 0.5)), n) * 0.999 + 0.001 / n
         keep = sorted(r.choice(n, int(r.integers(2, n)), replace=False).tolist())
         share[i] = settled(q)[keep].sum()
         ratio[i] = news(part(q, keep)) / news(q)
+        if i < 2000:
+            off = max(off, abs(news(q) - share[i] * news(part(q, keep)) - unseen(q, keep)))
     print(f"  {tries:,} random chains: the part has more news per step than the whole in {100 * (ratio > 1 + 1e-9).mean():.0f} %")
     print(f"  share times part, over whole: never above {(share * ratio).max():.6f} (the law says 1)")
+    print(f"  what is missing is hidden in the gaps: whole = share times part + gaps, in the first 2,000 chains, off by {left_over(off, 1e-9)}")
     print(f"  largest found: a part with a share of {100 * share[ratio.argmax()]:.1f} % and {ratio.max():.1f} times the news of the whole")
     # gaps: a share s is away for 1/s steps on average, and has no step in which to notice
     q = r.dirichlet(np.full(40, 0.5), 40)

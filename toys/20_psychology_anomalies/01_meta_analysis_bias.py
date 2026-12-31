@@ -108,23 +108,22 @@ def one_study(g, n, flexible, stopping):
         d = x.mean() / x.std(ddof=1)
         se = 1 / np.sqrt(len(x))
         return d, se, p_one_sided(d / se)
-    nmax = n
+    def best(x):
+        opts = [test(x[:, 0])]
+        if flexible:
+            opts.append(test(x[:, 1]))
+            opts.append(test((x[:, 0] + x[:, 1]) / np.sqrt(2)))
+            for col in (0, 1):
+                keep = np.abs(x[:, col] - x[:, col].mean()) < 2 * x[:, col].std()
+                opts.append(test(x[keep, col]))
+        return min(opts, key=lambda r: r[2])
+    x = g.normal(size=(n, 2))
     if stopping:
-        x = g.normal(size=(nmax, 2))
-        for k in range(10, nmax + 1, 10):
-            r = test(x[:k, 0])
+        for k in range(10, n + 1, 10):
+            r = best(x[:k])
             if r[2] < 0.05:
                 return r
-        return test(x[:, 0])
-    x = g.normal(size=(n, 2))
-    opts = [test(x[:, 0])]
-    if flexible:
-        opts.append(test(x[:, 1]))
-        opts.append(test((x[:, 0] + x[:, 1]) / np.sqrt(2)))
-        for col in (0, 1):
-            keep = np.abs(x[:, col] - x[:, col].mean()) < 2 * x[:, col].std()
-            opts.append(test(x[keep, col]))
-    return min(opts, key=lambda r: r[2])
+    return best(x)
 
 
 def literature(g, k, flexible, stopping, pub_bias, n_range=(20, 100)):

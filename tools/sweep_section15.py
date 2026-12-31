@@ -125,7 +125,7 @@ def main():
     ax[0].legend(fontsize=8)
     for v, row in zip(vs, loom):
         ax[1].loglog(b0s, row, "o-", label=f"v = {v}")
-    ax[1].set(xlabel="throat radius b", ylabel="peak looming rate (deg/s)", title="Looming is capped at v / b for all values")
+    ax[1].set(xlabel="throat radius b", ylabel="peak looming rate (deg/s)", title="With the throat held fixed, looming is capped at v / b")
     ax[1].legend(fontsize=8)
     im = ax[2].imshow(stretch, origin="lower", cmap="viridis",
                       extent=[-0.5, len(ells) - 0.5, -0.5, len(b0s) - 0.5])

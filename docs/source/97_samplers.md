@@ -50,9 +50,7 @@ stand 4.66 times its noise, which is 6.7 dB and not faint at all. The record's m
 bits a trial has to be put on the same clock before it can be compared, and the standard
 protocol runs one trial per half-hour session, so it is $9.89\times10^{-6}$ bits a second and
 needs a signal-to-noise ratio of $1.71\times10^{-6}$. The claim and the record therefore differ
-by a factor of about $2.7\times10^{6}$ in signal-to-noise. Until 25 December 2026 this page
-compared bits a trial with bits a second and reported a factor of 1,500, which understated the
-gap by about 1,800 times; the corrected figure is the larger one. That is the sharpest form this
+by a factor of about $2.7\times10^{6}$ in signal-to-noise. That is the sharpest form this
 study has found of the gap between what is claimed and what is measured, and it joins sections
 13 and 22 through a quantity neither states. **What the 4 Hz is, and is not.** It is the width
 of the alpha band, which is the bandwidth a carrier modulated inside that band would have, and
@@ -60,7 +58,7 @@ not a bandwidth anyone has shown such a channel to possess. The gap is insensiti
 choice, because capacity grows only as the logarithm of the signal: at 100 Hz the required
 ratio falls from 4.66 to 0.072 and the gap is still $1.0\times10^{6}$. So the conclusion holds
 for any band a brain rhythm could plausibly supply, and the number quoted is conditional on the
-band, which this page did not say until 25 December 2026.
+band.
 
 ### 3. The two-component account, as an equation
 

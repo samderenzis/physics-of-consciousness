@@ -1,4 +1,4 @@
-"""Level 2 - Counting what nobody has reported yet, the way ecologists count unseen species.
+"""Level 1 - Counting what nobody has reported yet, the way ecologists count unseen species.
 
 Status: [Proposed here] The reading and sorting are ours. Good-Turing coverage and Chao2 are standard.
 Question: of the next 100 things someone tells, how many has somebody told before?
@@ -43,7 +43,7 @@ def main(quick=False):
         new = [m for k in kinds for m in mentions(fresh, k)]
         print(f"24 fresh accounts, {label}: {sum(m in known for m in new)} of {len(new)} already on the list")
     rows = [("body", "Out of the body"), ("ret", "Coming back"), ("feel", "Feelings"), ("being", "Beings"), ("place", "Places"), ("obj", "Objects")]
-    tries = 300 if quick else 3000
+    tries = 300 if quick else 20000
     a = [100 * next_known(first + fresh, k, tries) for k, _ in rows]
     d = [100 * next_known(dreams, k, tries) if len(mentions(dreams, k)) >= 20 else np.nan for k, _ in rows]
     for (k, n), x, y in zip(rows, a, d):

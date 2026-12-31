@@ -46,7 +46,7 @@ def main(quick=False):
         says.append(s)
     yes, says = np.array(yes).T, np.array(says)
     bits = np.array([worth(yes[:, i]) for i in range(len(names))])
-    order = np.argsort(-bits)
+    order = np.argsort(-bits, kind="stable")
     for i in order:
         print(f"  {names[i]:20s} {bits[i]:.3f} bits, {'can' if says[i] else 'cannot'} tell you")
     print(f"  correlation of worth with being able to tell: {np.corrcoef(bits, says)[0, 1]:+.2f}")

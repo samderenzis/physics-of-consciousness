@@ -1,6 +1,6 @@
 How many worlds fit in one source
 
-   worlds may overlap by at most 0.4
+   one world may lean along another by at most 0.4
 
    sides   worlds quite separate   worlds nearly separate (found by trying, so at least)
       10                      10             17

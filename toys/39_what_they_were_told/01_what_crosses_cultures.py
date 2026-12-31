@@ -62,9 +62,10 @@ def reading_block():
     print("  to be shown to be the same, and the census does not test that.")
     print()
     print("  For this study, the useful consequence is narrower. Any claim built")
-    print("  on the tunnel is built on a Western feature, which sections 14 and")
-    print("  34 should both say and section 14 does. Any claim built on the")
-    print("  encounter is built on the one feature with cross-cultural support.")
+    print("  on the tunnel is built on a feature told mostly in the West, though a")
+    print("  newer Chinese sample has 6 of 23 (section 59). Any claim built on the")
+    print("  encounter is built on one of the two features the census's author")
+    print("  calls cross-cultural; the other is reaching another realm.")
     return 11.0 / CULTURES
 
 
@@ -110,8 +111,8 @@ def main(quick=False):
     ax.set_yticks(idx)
     ax.set_yticklabels(names, fontsize=9)
     ax.set_xlabel(f"cultures, of {CULTURES}")
-    ax.set_title("The feature that could carry a message is the universal one")
-    ax.legend(fontsize=8, loc="lower right")
+    ax.set_title("The feature that could carry a message is in every culture")
+    ax.legend(fontsize=8, loc="center left", bbox_to_anchor=(1.01, 0.5))
     ax.grid(alpha=0.3, axis="x")
     savefig(fig, __file__)
 

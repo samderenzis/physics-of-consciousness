@@ -11,7 +11,9 @@ thought to silence inhibitory interneurons first, pushing r up. The toy
 integrates the equation on a periodic cortical patch (spectral method),
 reports the settled pattern amplitude (RMS) and wavelength versus r, against
 the steady-state stripe value sqrt(2 r / 3), and maps the final pattern into
-the visual field with the log-polar map. Near onset the pattern settles
+the visual field with the log-polar map. The equation has no preferred
+direction, so whether the stripes are seen as rings, rays or spirals is left to
+chance; with this seed they come out as rays, not as a tunnel. Near onset the pattern settles
 slowly (relaxation time about 1/(2r)), so the run is long enough for r = 0.05
 to settle; a value that has not settled is printed as transient.
 """

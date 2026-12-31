@@ -1,0 +1,21 @@
+The walk round the colours, on one person's measured eyesight
+  turn on coming home, degrees        quadratic           cubic   local, narrow   local, middle     local, wide
+  ring 10: measured eyes                      -3              -1              11               1              -1
+           flat ground, 95 % under              1               2              10               3               1
+           formula (-26), same 25             -3               0               5               0              -1
+           trimmed (-37), same 25             -3              -1              -1              -2              -2
+  ring 20: measured eyes                     -13              -6              19               1              -4
+           flat ground, 95 % under              4               7              23               9               4
+           formula (+49), same 25            -11               0               7              -2              -6
+           trimmed (-56), same 25            -11              -4              -8              -8              -8
+  ring 30: measured eyes                     -30             -13               6              -8             -10
+           flat ground, 95 % under              9              16              28              15               8
+           formula (-10), same 25            -24              -1               6             -10             -14
+           trimmed (-80), same 25            -26              -9             -17             -19             -18
+  ring 40: measured eyes                     -54             -25             -41             -30             -22
+           flat ground, 95 % under             15              30              35              23              14
+           formula (-76), same 25            -44              -2               6             -25             -27
+           trimmed (-90), same 25            -47             -17             -15             -38             -33
+  The number in brackets is the formula itself. Trimmed means without its stretch of pale reds and greens.
+  Widest ring: 4 of 5 fits pass flat ground, all turned the same way: True
+  Fixed mark: 20 degrees or more, one direction, past flat ground at every fit. Not met on every ring: undecided.

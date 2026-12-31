@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from build_readme import anchors, split_fences  # noqa: E402
 
-LINK = re.compile(r"\]\(([^)\s]+)\)")
+LINK = re.compile(r"\]\(([^)\s]+)\)|<a href=\"([^\"]+)\"")
 ELSEWHERE = re.compile(r"^(?:[a-z][a-z0-9+.-]*:|//)", re.I)
 
 
@@ -39,7 +39,7 @@ def links(text):
     """Every link target in the prose of a page."""
     for code, chunk in split_fences(text):
         if not code:
-            yield from LINK.findall(chunk)
+            yield from (a or b for a, b in LINK.findall(chunk))
 
 
 def broken_links(root):

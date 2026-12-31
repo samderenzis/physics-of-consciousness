@@ -21,7 +21,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 
 G2 = 0.652          # weak coupling at the Z mass
 G1 = 0.357          # hypercharge coupling at the Z mass
@@ -49,7 +49,7 @@ def regrouping_block():
     print("Moving parts, universe today:", after, "total", sum(after.values()))
     masses, vectors = neutral_masses(VEV)
     photon = vectors[:, 0] ** 2
-    print(f"  photon: mass {masses[0]:.1e} GeV, {100 * photon[1]:.0f} % hypercharge field and "
+    print(f"  photon: mass {'zero' if masses[0] < 1e-5 else f'{masses[0]:.1e} GeV'}, {100 * photon[1]:.0f} % hypercharge field and "
           f"{100 * photon[0]:.0f} % third weak field")
     print(f"  Z: mass {masses[1]:.1f} GeV; W: mass {0.5 * G2 * VEV:.1f} GeV")
     print("  Nothing was added. The photon exists as a separate thing only in the cold universe,")
@@ -75,9 +75,9 @@ def two_readings_block(size_matter, size_inner, generator):
     print(f"One root with a {size_matter}-way matter side and a {size_inner}-way inner side:")
     print(f"  largest weights, matter side: {np.round(w_matter[:4], 4)}")
     print(f"  largest weights, inner side:  {np.round(w_inner[:4], 4)}")
-    print(f"  largest difference between the two lists: {gap:.0e}")
+    print(f"  largest difference between the two lists: {left_over(gap)}")
     print(f"  the matter side can hold at most {n} non-zero weights, however large it is")
-    print(f"  now stir the matter side: it changes by up to {moved:.3f}, the inner side by {noticed:.0e}")
+    print(f"  now stir the matter side: it changes by up to {moved:.3f}, the inner side: {left_over(noticed)}")
     print("  Matching without contact, and no message.\n")
     return w_matter, w_inner
 

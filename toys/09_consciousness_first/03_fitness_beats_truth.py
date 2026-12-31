@@ -11,6 +11,9 @@ prefers (ties broken at random). Expected payoffs are estimated, then
 replicator dynamics run. The fitness-tuned interface drives the truthful one
 extinct. Hoffman reads this as evidence that perception is an interface, not
 a window on reality; critics reply that it depends on the payoff chosen.
+Here the truth strategy scores exactly what blind choice scores, because its
+one colour boundary sits at the payoff's peak, so "more" tells it nothing
+about payoff. That is built into the set-up and is the worst case for truth.
 """
 import os
 import sys
@@ -44,7 +47,7 @@ def main(quick=False):
         mean = x * pt + (1 - x) * pf
         x = x * pt / mean
         xs.append(x)
-    gen_extinct = int(np.argmax(np.array(xs) < 0.01))
+    gen_extinct = int(np.argmax(np.array(xs) < 0.01)) + 1      # xs[0] is generation 1
     print(f"replicator dynamics from 99 % truth: truth share falls below 1 % after {gen_extinct} generations")
     fig, ax = plt.subplots(figsize=(6.5, 4))
     ax.plot(xs, label="truth")

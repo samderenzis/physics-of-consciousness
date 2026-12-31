@@ -67,7 +67,7 @@ couples to it and granite does not. Five answers are in circulation. Toy 37.2 as
 each for its selectivity, meaning how much more strongly living matter would
 couple than dead matter of the same mass.
 
-- **Far from equilibrium.** A brain dissipates 14.3 W/kg. Granite in a warm room dissipates of order $10^{-12}$ W/kg. That is 13.2 orders of magnitude, and it is the only candidate that separates living from dead by anything like the margin the question needs. It also ranks a bacterial culture above the Sun, which is the answer the idea wants.
+- **Far from equilibrium.** A brain dissipates 14.3 W/kg. Granite, warmed only by its own faint radioactivity, dissipates about $10^{-9}$ W/kg (2.79 µW per cubic metre, the median of 17,827 samples; Hasterok & Webb 2017). That is 10.1 orders of magnitude, and it is the only candidate that separates living from dead by anything like the margin the question needs. It also ranks a bacterial culture above the Sun, which is the answer the idea wants.
 - **Near criticality.** A system sitting 1 % from a critical point gains a factor of 298 in susceptibility at the three-dimensional Ising exponent, and 3,162 at the two-dimensional one, which is the generous bound. Between 2.5 and 3.5 orders of magnitude. Criticality is given as the answer to this question more often than any other, and it is not large enough to be one. It sharpens a coupling that already exists rather than creating a difference in kind.
 - **Integration and recurrence.** Unbounded in words, since a rock's recurrence is nil, but the measure is disputed and uncomputable at brain scale (section 2), so no honest number goes here.
 - **Quantum-sensitive chemistry.** A radical pair in Earth's 50 µT field has a Zeeman energy 4.6 million times under the thermal quantum. It works by spin coherence outlasting the reaction, which is a timing argument and not a coupling-strength one, so it transfers to this question only where the specific chemistry is present.
@@ -232,12 +232,12 @@ $\chi \sim |t|^{-\gamma}$, with $\gamma$ between 1 and 1.75.
 
 ### Predictions and falsifiers
 
-- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-12}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 37.2).
-- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 13.2 (**Derived here**, toy 37.2).
+- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-9}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 37.2).
+- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 10.1 (**Derived here**, toy 37.2).
 - **[S]** **The property-giver predicts a threshold.** If it gives a property rather than a push, systems that couple should have it and systems that do not should not, with no gradient between. Falsified by a smooth gradient across any series of systems where the claim can be put (**Derived here**, toy 37.3).
 - **[S]** **The medium predicts a boundary effect.** If it is a ground state, cutting it should show, as the Casimir effect shows. Falsified by a null at a stated boundary, which nobody has yet stated (**Derived here**, toy 37.3).
 - **[S]** **The second system above one watt is excluded.** Any version delivering more than 1 W into a brain is already ruled out by metabolic measurement. Falsified, as a version, by the measurements already in hand (**Derived here**, toy 37.4).
-- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a thousandfold improvement in metabolic measurement (**Derived here**, toy 37.1).
+- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a five-hundredfold improvement in metabolic measurement (**Derived here**, toy 37.1).
 - **[S]** **The honest failure mode.** Two of the four surviving forms predict nothing new by construction. If the other two are also shown to predict nothing, the whole family becomes untestable and this section says so rather than counting its survivors as support.
 
 ### Evidence for
@@ -245,14 +245,14 @@ $\chi \sim |t|^{-\gamma}$, with $\gamma$ between 1 and 1.75.
 - **Derived here.** **[E]** Nudging every channel in a brain by one per cent costs 8.56 µW against a 20 W budget whose measurement error is 1 W, so the causal closure objection does not constrain this idea at the energy level (toy 37.1).
 - **Textbook.** **[E]** The Higgs field gives mass without exerting a force, which is an existence proof that a fundamental field can confer a property rather than a push (Particle Data Group 2024).
 - **Peer-reviewed.** **[E]** Bohmian mechanics guides particles without carrying energy in the usual sense and is defined only for the whole system, which is the closest precedent physics offers for guidance without force (Bohm 1952; Bohm & Hiley 1993).
-- **Derived here.** **[E]** A brain's power density exceeds granite's by 13.2 orders of magnitude, which is the only candidate selectivity large enough for the question it is asked to answer (toy 37.2).
+- **Derived here.** **[E]** A brain's power density exceeds granite's by 10.1 orders of magnitude, which is the only candidate selectivity large enough for the question it is asked to answer (toy 37.2).
 - **Textbook.** **[E]** Averaged events converge as $1/\sqrt{N}$ when the underlying spread is finite, so a lawless layer within bounds produces stable law at our scale (Feller 1968).
 - **Peer-reviewed.** **[E]** Eternal inflation's parent region expands faster than any bubble within it, so a parent universe survives producing a daughter (Guth 2007; Vilenkin 1983).
 
 ### Criticism
 
 - **Nothing here is evidence that the premise is true.** Retiring one objection is not support. The section's strongest result is negative, and a reader who takes it as positive has misread it.
-- **The dissipation answer may be an artefact of the comparison.** Power density separates living from dead by 13 orders, but so does almost any metabolic quantity, because that is what being alive means. It may be a restatement of the question rather than an answer to it, and the section cannot tell which.
+- **The dissipation answer may be an artefact of the comparison.** Power density separates living from dead by 10 orders, but so does almost any metabolic quantity, because that is what being alive means. It may be a restatement of the question rather than an answer to it, and the section cannot tell which.
 - **Four surviving forms is not a theory.** It is a list of shapes, two of which predict nothing. Section 33's catalogue has the same defect and the same excuse.
 - **The channel-nudge arithmetic assumes the thing acts on channel gating.** If it acts somewhere else, the price is different and probably unknown. The calculation prices one mechanism, not the idea.
 - **"Lawless within bounds" may be incoherent.** A bound is a rule. The section states the arithmetic that forces the bound and does not claim the resulting position is coherent.
@@ -294,6 +294,8 @@ a claim arrives through; this section by asking what the claim could be.
 **Added in version 1.10.0.** What a trance leaves is a witness and not a driver, so an always-on awareness, if there is one, is a poor candidate for what steers a body (section 55).
 
 **Added in version 1.12.0.** [Section 70](70-what-the-fundamental-would-be-like.md#70-what-a-fundamental-consciousness-would-be-like) asks what such a consciousness would be like, once the reasons for one are granted.
+
+### Toys
 
 | Level | File | What it shows |
 |---|---|---|
@@ -338,7 +340,7 @@ ARGUMENTS = (
     ("for", "argument", "Physics gives relations, so something must carry the intrinsic nature",
      "A physics whose terms are not relational, or a reason none is needed"),
     ("for", "argument", "Awareness is reported as always present, with no off state from inside",
-     "A report of its absence from inside, which is a contradiction in terms"),
+     "A report of its absence that cannot be a lost memory (section 43 has reports of gaps)"),
     ("for", "argument", "Strong emergence has no accepted example anywhere else in nature",
      "One uncontested case of a genuinely new power emerging from arrangement"),
     ("against", "experiment", "Anaesthesia, lesions and drugs change experience by changing tissue",
@@ -481,7 +483,7 @@ Each argument, and what would move it
   [for    ] [argument  ] Physics gives relations, so something must carry the intrinsic nature
                          moved by: A physics whose terms are not relational, or a reason none is needed
   [for    ] [argument  ] Awareness is reported as always present, with no off state from inside
-                         moved by: A report of its absence from inside, which is a contradiction in terms
+                         moved by: A report of its absence that cannot be a lost memory (section 43 has reports of gaps)
   [for    ] [argument  ] Strong emergence has no accepted example anywhere else in nature
                          moved by: One uncontested case of a genuinely new power emerging from arrangement
   [against] [experiment] Anaesthesia, lesions and drugs change experience by changing tissue
@@ -541,7 +543,9 @@ POWER_DENSITY = (
     ("human body at rest", 100.0 / 70.0),
     ("bacterial culture", 1.0),
     ("the Sun, mass averaged", 3.828e26 / 1.989e30),
-    ("granite in a warm room", 1e-12),
+    # Its own radioactivity: the median of 17,827 granites, 2.79 uW a cubic metre at
+    # 2,711 kg a cubic metre (Hasterok and Webb 2017).
+    ("granite, its own radioactivity", 2.79e-6 / 2711.0),
 )
 
 # Critical exponents for the susceptibility, chi ~ |t|^-gamma.
@@ -555,9 +559,9 @@ def dissipation_block():
     print()
     brain = POWER_DENSITY[0][1]
     for label, w in POWER_DENSITY:
-        print(f"   {label:26s} {w:12.3g} W/kg   {w / brain:12.3g} x a brain")
+        print(f"   {label:30s} {w:12.3g} W/kg   {w / brain:12.3g} x a brain")
     span = brain / POWER_DENSITY[-1][1]
-    # The ratio works out at 1.4e13, which is 13.2 orders of magnitude. It is
+    # The ratio works out at 1.4e10, which is 10.1 orders of magnitude. It is
     # written here so a reader can check the figure quoted elsewhere without
     # running the toy, and so the figure cannot drift from the computation.
     print()
@@ -684,13 +688,13 @@ Why living matter and not a rock
 
 1. Far from equilibrium: dissipation per kilogram
 
-   human brain                        14.3 W/kg              1 x a brain
-   human body at rest                 1.43 W/kg            0.1 x a brain
-   bacterial culture                     1 W/kg           0.07 x a brain
-   the Sun, mass averaged         0.000192 W/kg       1.35e-05 x a brain
-   granite in a warm room            1e-12 W/kg          7e-14 x a brain
+   human brain                            14.3 W/kg              1 x a brain
+   human body at rest                     1.43 W/kg            0.1 x a brain
+   bacterial culture                         1 W/kg           0.07 x a brain
+   the Sun, mass averaged             0.000192 W/kg       1.35e-05 x a brain
+   granite, its own radioactivity     1.03e-09 W/kg        7.2e-11 x a brain
 
-   brain against granite: a factor of 1.43e+13, about 13 orders of magnitude
+   brain against granite: a factor of 1.39e+10, about 10 orders of magnitude
    This is the only candidate that separates living from dead by
    anything like the margin the question needs. It also makes the Sun
    less of a candidate than a bacterium, which is the right answer.
@@ -727,7 +731,7 @@ Why living matter and not a rock
 
 Where that leaves the question
 
-   dissipation           13.2 orders, and it is measurable today
+   dissipation           10.1 orders, and it is measurable today
    criticality            3.5 orders, and it needs a coupling already there
    integration            n/a  unbounded in words, uncomputable in practice
    radical pairs          n/a  works by coherence time, not by coupling size
@@ -739,12 +743,12 @@ Where that leaves the question
    dissipation should show in a cell culture as readily as in a brain,
    and a culture can be anaesthetised, starved and warmed on a bench.
 
-[figure] dissipation beats the best criticality gain by a factor of 4.52e+09, or 3.8 times as many orders
+[figure] dissipation beats the best criticality gain by a factor of 4.39e+06, or 2.9 times as many orders
 ```
 
 ![Why living matter and not a rock](../figures/37_why_fundamental/02_why_biology.png)
 
-*Limits:* Power density separates living from dead by 13.2 orders because that is what being alive means, so the dissipation answer may restate the question rather than answer it. The toy cannot tell which. Integration gets no number because the measure is uncomputable at this scale, which flatters the candidates that do.
+*Limits:* Power density separates living from dead by 10.1 orders because that is what being alive means, so the dissipation answer may restate the question rather than answer it. The toy cannot tell which. Integration gets no number because the measure is uncomputable at this scale, which flatters the candidates that do.
 
 </details>
 
@@ -1036,6 +1040,8 @@ def ladder_block():
             margin = "n/a"
         elif watts < hidden:
             margin = f"{hidden / watts:.3g} x under the limit"
+        elif watts == hidden:
+            margin = "exactly at the limit"
         else:
             margin = f"{watts / hidden:.3g} x OVER the limit"
         print(f"   {name:32s} {watts:11.3g} W   {margin}")
@@ -1045,7 +1051,7 @@ def ladder_block():
     print()
     print(f"   {visible} of the {len(RUNGS)} rungs would already have been seen."
           f" The other {len(RUNGS) - visible}")
-    print("   are below the floor of any measurement anyone has made on a brain.")
+    print("   are at or below the floor of any measurement anyone has made on a brain.")
     print("   So the honest answer to 'how much could it change things' is:")
     print("   everything about what a brain decides, and nothing about what it spends.")
     return visible
@@ -1122,7 +1128,7 @@ def main(quick=False):
     savefig(fig, __file__)
 
     print()
-    print(f"[figure] {len(RUNGS) - visible} of {len(RUNGS)} rungs sit under the"
+    print(f"[figure] {len(RUNGS) - visible} of {len(RUNGS)} rungs sit at or under the"
           f" measurement floor, and {readings} readings of its own laws all")
     print("         end at the same place, which is the point of contact")
     return visible, readings, len(RUNGS), decided
@@ -1148,7 +1154,7 @@ How strongly it could be coupled before we would know
    tips every channel, always          8.56e-06 W   1.17e+05 x under the limit
      delivers: every gating event biased by one per cent
      bounded by: still 1e5 times under what a metabolic measurement hides
-   carries one visible watt                   1 W   1 x OVER the limit
+   carries one visible watt                   1 W   exactly at the limit
      delivers: a watt arriving from somewhere unaccounted
      bounded by: just at the edge of a careful metabolic measurement
    carries a tenth of the budget              2 W   2 x OVER the limit
@@ -1159,7 +1165,7 @@ How strongly it could be coupled before we would know
      bounded by: ruled out; clocks agree to parts in 1e18 and no budget fails
 
    2 of the 6 rungs would already have been seen. The other 4
-   are below the floor of any measurement anyone has made on a brain.
+   are at or below the floor of any measurement anyone has made on a brain.
    So the honest answer to 'how much could it change things' is:
    everything about what a brain decides, and nothing about what it spends.
 
@@ -1203,7 +1209,7 @@ Does it change the nature of the universe, and how much
    means it cannot be ruled out by one, and anyone claiming it has
    been is pointing at the wrong measurement.
 
-[figure] 4 of 6 rungs sit under the measurement floor, and 3 readings of its own laws all
+[figure] 4 of 6 rungs sit at or under the measurement floor, and 3 readings of its own laws all
          end at the same place, which is the point of contact
 ```
 

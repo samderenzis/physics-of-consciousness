@@ -1,4 +1,4 @@
-"""Level 1 - One bit of news, delivered in different ways, and how much suspense each gives.
+"""Level 2 - One bit of news, delivered in different ways, and how much suspense each gives.
 Status: [Proposed here] for the comparison; the measures of suspense and surprise are Ely, Frankel & Kamenica (2015).
 
 Belief is the chance you give to heads. Suspense at a moment is how far you expect your belief to move next

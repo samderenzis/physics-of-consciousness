@@ -176,7 +176,8 @@ Where the two readings part company
 
 How to read that. It does not show the reports are false. It shows that the
 quantity being claimed and the quantity being measured are not the same
-quantity, and differ by about eight orders of magnitude. A channel that
+quantity, and differ by about six orders of magnitude once the reporting ceiling
+is taken out. A channel that
 delivers a scene would be overwhelming in a forced-choice test, scoring near
 ceiling rather than at 32 %. A channel that scores 32 % cannot deliver a scene
 in a lifetime of sittings. Any account of witnessing has to say which of those

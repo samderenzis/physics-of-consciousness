@@ -103,7 +103,7 @@ def spreading(r, quick):
     got = {}
     for k, label in (("plane", "flat disc, near neighbours"), ("far", "brain-like, far links")):
         s, d = res[k]
-        a = tail_slope(s, 30, 3000 if k == "far" else 3000)
+        a = tail_slope(s, 30, 3000)
         b = tail_slope(d, 10, tmax // 3)
         got[k] = (a, b)
         print(f"  {label:30s} {a:5.2f} ({TAU[k]:.2f})        {b:5.2f} ({ALPHA[k]:.2f})")

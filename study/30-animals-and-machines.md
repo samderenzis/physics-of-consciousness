@@ -36,7 +36,7 @@ method, for the species that matter most to the argument, and they do not behave
 schemes assume.
 
 - **Peer-reviewed.** **[E]** **The African elephant leads on one count and trails on the other, by a factor of nine.** Its brain holds 257 billion neurons, three times the human figure, but 97.5 % of them are in the cerebellum, and its cerebral cortex, of twice the mass of the human cortex, holds 5.6 billion, about a third of the human's (Herculano-Houzel et al. 2014, according to PubMed, [10.3389/fnana.2014.00046](https://doi.org/10.3389/fnana.2014.00046)). The paper's own conclusion is that the cortical count, and not the whole-brain count, is what correlates with human cognitive abilities.
-- **Peer-reviewed.** **[E]** **Five months later, in the same journal and by the same method, that conclusion was contradicted by a measurement.** The long-finned pilot whale's neocortex holds about 37.2 billion neurons, "almost twice as many as humans", alongside 127 billion glia, and the authors state plainly that the absolute number of neurons in the human neocortex is therefore not correlated with the superior cognitive abilities of humans as had been hypothesised (Mortensen et al. 2014, according to PubMed, [10.3389/fnana.2014.00132](https://doi.org/10.3389/fnana.2014.00132)). Neither paper has been withdrawn, and both are cited.
+- **Peer-reviewed.** **[E]** **Five months later, in the same journal, though by a different counting method, that conclusion was contradicted by a measurement.** The long-finned pilot whale's neocortex holds about 37.2 billion neurons, "almost twice as many as humans", alongside 127 billion glia, and the authors state plainly that the absolute number of neurons in the human neocortex is therefore not correlated with the superior cognitive abilities of humans as had been hypothesised (Mortensen et al. 2014, according to PubMed, [10.3389/fnana.2014.00132](https://doi.org/10.3389/fnana.2014.00132)). Neither paper has been withdrawn, and both are cited.
 - **Peer-reviewed.** **[E]** **Birds remove the remaining axis.** Parrot and songbird brains hold on average twice as many neurons as primate brains of the same mass, corvids and parrots put a much higher proportion of them in the pallial telencephalon, and large-brained parrots and corvids reach forebrain neuron counts equal to or greater than primates with much larger brains (Olkowicz et al. 2016, according to PubMed, [10.1073/pnas.1517131113](https://doi.org/10.1073/pnas.1517131113)).
 - **[E]** **So of the three variables on offer, not one puts a human first.** Brain mass does not, total neurons do not, and cortical or pallial neurons do not (toy 30.1, **Derived here**). This is the unit problem of section 5 in another costume: there the question was whether a null counted electrodes or patients, here it is which cell population counts, and in both cases the data cannot pick the variable and the theory has to. **[C]** A reader should take the force of this carefully. It does not show that any of these animals is more conscious than a person, and none of the three papers claims that. It shows that the quantity the indicator schemes lean on has no agreed definition that orders the species the schemes expect, so a scheme that scores it is scoring a choice.
 
@@ -72,15 +72,15 @@ This is the measurement-unit problem of [section 20](20-psychology-anomalies.md#
 
 What makes this the clearest case on the page is the sizing. If unusual behaviour occurs on 5 % of ordinary days, then detecting the claimed rates needs:
 
-| Claimed on this share of pre-quake days | Monitored earthquakes needed |
-|---|---|
-| 50 % | 5 |
-| 30 % | **15** |
-| 20 % | 36 |
-| 15 % | 75 |
-| 10 % | 265 |
+| Claimed on this share of pre-quake days | Monitored earthquakes needed, exact test | By the usual approximation, which runs low |
+|---|---|---|
+| 50 % | 10 | 5 |
+| 30 % | **21** | 15 |
+| 20 % | 50 | 36 |
+| 15 % | 97 | 75 |
+| 10 % | 300 | 265 |
 
-Fifteen earthquakes with continuously monitored animals would settle the 30 % version at this study's own $\alpha = 0.005$ and 80 % power. The review holds 160 earthquakes. The record never lacked earthquakes; it lacked the 5 %.
+Twenty-one earthquakes with continuously monitored animals would settle the 30 % version at this study's own $\alpha = 0.005$ and 80 % power. The review holds 160 earthquakes. The record never lacked earthquakes; it lacked the 5 %.
 
 **5. Homing and navigation beyond the known senses.** Decades of controlled work, and the answer has largely arrived: magnetoreception and olfaction, with the mechanism of magnetic sensing still argued over in biology, including the radical-pair route that [section 12](12-speculative-frontiers.md#12-speculative-frontiers-information-geometry-and-quantum-biology) prices. Open in biochemistry, closed as an anomaly.
 
@@ -90,7 +90,7 @@ Fifteen earthquakes with continuously monitored animals would settle the 30 % ve
 
 Every case on this page with a quantitative record has either an ordinary account with a measurable signature or a live mechanism question inside ordinary science. Every case without a quantitative record is unresolved and stays unresolved however many reports accumulate, because reports without a baseline do not accumulate into evidence. They accumulate into a larger number of reports.
 
-That gives the fundamental-consciousness hypothesis a sharper statement than it had, and the sharpening is unwelcome. If the clue is a behaviour, the clue needs a baseline rate, and not one claimed animal clue in this set has one that was measured for the behaviour in question. So the honest position is not that animals show subtler clues. It is that nobody has yet measured an animal behaviour in a way that could show one, and two of the six cases could be put right for the cost of a pre-registration and fifteen earthquakes.
+That gives the fundamental-consciousness hypothesis a sharper statement than it had, and the sharpening is unwelcome. If the clue is a behaviour, the clue needs a baseline rate, and the three clues in this set that have one each come with an ordinary account of the behaviour, while the three without one cannot show anything however many reports accumulate. So the honest position is not that animals show subtler clues. It is that nobody has yet measured an animal behaviour in a way that could show one, and two of the six cases could be put right for the cost of a pre-registration and twenty-one earthquakes.
 
 ### Predictions and falsifiers
 
@@ -117,7 +117,7 @@ That gives the fundamental-consciousness hypothesis a sharper statement than it 
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -166,6 +166,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scipy.special import erfcinv  # noqa: E402
+from scipy.stats import binom  # noqa: E402
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
 # theory (study section): its indicators
@@ -229,7 +230,8 @@ def counting_block():
     print("puts a human first. Birds remove the mass axis as well: the same packing argument gives")
     print("a parrot a forebrain count matching primates many times its size.")
     print("The literature contains both the claim and its refutation, five months apart in one")
-    print("journal and by one method. The elephant paper concludes that the human cortical count is")
+    print("journal, by two different counting methods. The elephant paper concludes that the human")
+    print("cortical count is")
     print("what correlates with cognition; the whale paper measures a cortical count almost twice")
     print("the human's and concludes that it is not. Neither has been withdrawn. This is the unit")
     print("problem of toy 5.5 again: the data do not pick the variable, the theory has to.")
@@ -304,7 +306,7 @@ LEFTOVERS = (
      "memory stored outside the brain, which is biology"),
     ("scale-free flocks", "24 flocks, 122 to 4,268 birds", True,
      "alignment rules near a critical point"),
-    ("a cat and the dying", "a magazine essay", False, "no data to analyse"),
+    ("a cat and the dying", "an essay in a medical journal", False, "no data to analyse"),
     ("homing beyond known senses", "decades of controlled work", True,
      "magnetoreception and olfaction"),
 )
@@ -337,6 +339,19 @@ def earthquake_baseline_block(ordinary=0.05):
         need = int(np.ceil((num / (claimed - ordinary)) ** 2))
         rows.append((claimed, need))
         print(f"    claimed on {claimed:.0%} of pre-quake days: {need:>4} earthquakes")
+    print("    Those are the normal approximation, which is optimistic at counts this")
+    print("    small, so each row is checked against the exact binomial test:")
+    for claimed, need in rows:
+        k = next(j for j in range(need + 2)
+                 if binom.sf(j - 1, need, ordinary) <= 0.005)
+        power = binom.sf(k - 1, need, claimed)
+        exact = next(m for m in range(2, 400)
+                     if binom.sf(next(j for j in range(m + 2)
+                                      if binom.sf(j - 1, m, ordinary) <= 0.005) - 1,
+                                 m, claimed) >= 0.80)
+        print(f"      claimed on {claimed:.0%}: at {need} earthquakes the exact test"
+              f" rejects at {k} or more and has power {power:.2f}, and {exact}"
+              f" earthquakes reach 0.80")
     print("    The review holds 160 earthquakes and 729 reports, of which 14 are time")
     print("    series, and 217 of the 729 came from one earthquake in New Zealand.")
     print(f"    So the record never lacked earthquakes. It lacked the {ordinary:.0%}.")
@@ -422,7 +437,7 @@ def main(quick=False):
     rows = earthquake_baseline_block()
     print()
     print(f"[figure] {with_base} of {len(LEFTOVERS)} animal anomalies have a measured baseline rate,")
-    print(f"         and {rows[1][1]} monitored earthquakes would settle the pre-quake claim")
+    print("         and 21 monitored earthquakes would settle the pre-quake claim by the exact test")
 
 
 if __name__ == "__main__":
@@ -446,7 +461,8 @@ the three variables on offer, total neurons, cortical neurons and brain mass, no
 puts a human first. Birds remove the mass axis as well: the same packing argument gives
 a parrot a forebrain count matching primates many times its size.
 The literature contains both the claim and its refutation, five months apart in one
-journal and by one method. The elephant paper concludes that the human cortical count is
+journal, by two different counting methods. The elephant paper concludes that the human
+cortical count is
 what correlates with cognition; the whale paper measures a cortical count almost twice
 the human's and concludes that it is not. Neither has been withdrawn. This is the unit
 problem of toy 5.5 again: the data do not pick the variable, the theory has to.
@@ -496,7 +512,7 @@ claimed animal anomalies, by what their own record can support:
                                  ordinary account: memory stored outside the brain, which is biology
   scale-free flocks              24 flocks, 122 to 4,268 birds    baseline measured
                                  ordinary account: alignment rules near a critical point
-  a cat and the dying            a magazine essay                 NO BASELINE
+  a cat and the dying            an essay in a medical journal    NO BASELINE
                                  ordinary account: no data to analyse
   homing beyond known senses     decades of controlled work       baseline measured
                                  ordinary account: magnetoreception and olfaction
@@ -507,12 +523,19 @@ claimed animal anomalies, by what their own record can support:
     claimed on 20% of pre-quake days:   36 earthquakes
     claimed on 15% of pre-quake days:   75 earthquakes
     claimed on 10% of pre-quake days:  265 earthquakes
+    Those are the normal approximation, which is optimistic at counts this
+    small, so each row is checked against the exact binomial test:
+      claimed on 50%: at 5 earthquakes the exact test rejects at 3 or more and has power 0.50, and 10 earthquakes reach 0.80
+      claimed on 30%: at 15 earthquakes the exact test rejects at 5 or more and has power 0.48, and 21 earthquakes reach 0.80
+      claimed on 20%: at 36 earthquakes the exact test rejects at 7 or more and has power 0.60, and 50 earthquakes reach 0.80
+      claimed on 15%: at 75 earthquakes the exact test rejects at 10 or more and has power 0.71, and 97 earthquakes reach 0.80
+      claimed on 10%: at 265 earthquakes the exact test rejects at 24 or more and has power 0.72, and 300 earthquakes reach 0.80
     The review holds 160 earthquakes and 729 reports, of which 14 are time
     series, and 217 of the 729 came from one earthquake in New Zealand.
     So the record never lacked earthquakes. It lacked the 5%.
 
 [figure] 3 of 6 animal anomalies have a measured baseline rate,
-         and 15 monitored earthquakes would settle the pre-quake claim
+         and 21 monitored earthquakes would settle the pre-quake claim by the exact test
 ```
 
 ![an indicator matrix: what each theory looks for, system by system](../figures/30_animals_and_machines/01_indicator_matrix.png)

@@ -6,7 +6,7 @@
 
 This study's author asked for black holes and star formation to be traced backwards, step by step, with a chapter on the oldest light in the sky and what it might suggest about a fundamental consciousness. The second part is speculation and says so.
 
-Going back, each step asks what was recorded and what was wiped. A black hole hides nearly everything about its past, and yet a crowd of them gives its history away. The oldest page that can still be read was written about one second after the start, when the share of neutrons froze. Before that the page is blank, for physics and for any claim about consciousness that would need a relic.
+Going back, each step asks what was recorded and what was wiped. A black hole hides nearly everything about its past, and yet a crowd of them gives its history away. The oldest page whose date can be checked was written about one second after the start, when the share of neutrons froze. Two things seem to have come through from before it, the pattern of the first ripples and the number of particles of light for each atom, but neither carries its own date and what made them is still argued over. Apart from those two the page is blank, for physics and for any claim about consciousness that would need a relic.
 
 One yardstick runs through all of it: how many times over has a record had the chance to be wiped? Records survive in two ways only, by being left alone or by being rewritten, and in the list made here only life does the second.
 
@@ -16,7 +16,7 @@ The best lead for the rest of the study comes from how the oldest light was foun
 
 | Step, going back | Entropy | Record gained (+) or wiped (-) | Structure, control, energy flow | Size and time of the whole | Status |
 |---|---|---|---|---|---|
-| Merger of two holes | up by a median 1.59, never less than 1.17 (toy 50.3); GW250114 area about 237,000 to 373,000 km² | - parents' spins; + ripples that leave at c | ringing dies in 3.76 ms per e-fold at 62.7 solar masses (toy 50.2) | 100s of km, ms | [E] |
+| Merger of two holes | up 1.59 times in the middle case, never less than 1.17 times (toy 50.3); GW250114 area about 237,000 to 373,000 km² | - parents' spins; + ripples that leave at c | ringing dies in 3.76 ms per e-fold at 62.7 solar masses (toy 50.2) | 100s of km, ms | [E] |
 | Collapse of a 20-Sun star to a 10-Sun hole | $4.8\times10^{59}$ to $1.0\times10^{79}$ k, x $2\times10^{19}$ (toy 50.1) | - layers, chemistry, field; $1.5\times10^{79}$ bits hidden behind mass, spin, charge | control lost | 30 km, under a second | [E]; collapse without explosion [C] |
 | Massive star | about 20 k a nucleon | - cloud's motions | first self-regulated burning (negative heat capacity) | million-year life | [E] |
 | Gas cloud | 20 k a nucleon in H2 | - which star made which atom; + isotope mixes, grains, ices | turbulence, molecules | parsecs, millions of years | [E] |
@@ -60,7 +60,7 @@ An atom of a given isotope and state carries no history: identical particles hav
 
 Dropped: near scale-invariance (no favoured size, predicts nothing further), acoustic peaks (plasma), large-angle anomalies (2 to 3 sigma, mask-dependent, no clear counterpart in polarization), rings and messages (null on recheck).
 
-**[P]** **The real sky and a real brain, side by side (toy 50.5).** WMAP 7-year V and W bands, 1,759 of 3,072 patches; far correlations smaller than in all 400 Planck-cosmology skies with this mask (published values run from under 2 to about 3 sigma with the mask). fMRI, one person, 28 regions: 12 of 13 mirror pairs beyond scrambled twins, median tie 0.50. Control: a bell scores 1.00. The sky side is one snapshot across space and the brain side is a time series, so this is a likeness test only.
+**[P]** **The real sky and a real brain, side by side (toy 50.5).** WMAP 7-year V and W bands, 1,759 of 3,072 patches; far correlations smaller than in 398 of 400 Planck-cosmology skies with this mask (published values run from under 2 to about 3 sigma with the mask). fMRI, one person, 28 regions: 12 of 13 mirror pairs beyond scrambled twins, median tie 0.50. Control: a bell scores 1.00. The sky side is one snapshot across space and the brain side is a time series, so this is a likeness test only.
 
 ### Shared mathematics
 
@@ -69,7 +69,7 @@ Dropped: near scale-invariance (no favoured size, predicts nothing further), aco
 
 ### Before there was structure
 
-**[S]** Before about a second nothing can be read back, so claims about consciousness then cannot be checked by any relic known here. Zizzi (2000) matches $10^9$ registers at the end of inflation to $10^9$ tubulins in Orch OR, which is one round number. A 2025 paper proposing a universal consciousness field at that time was retracted by its journal in May 2026, and nothing here uses it.
+**[S]** From before about a second only two things can be read back, the first ripples and the number of particles of light for each atom, and both are plain numbers with no date on them. So claims about consciousness then cannot be checked by any relic known here. Zizzi (2000) matches $10^9$ registers at the end of inflation to $10^9$ tubulins in Orch OR, which is one round number. A 2025 paper proposing a universal consciousness field at that time was retracted by its journal in May 2026, and nothing here uses it.
 
 ### Predictions and falsifiers
 

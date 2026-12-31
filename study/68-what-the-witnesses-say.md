@@ -6,7 +6,7 @@
 
 The author proposes two ways to learn more about consciousness: take data straight from firsthand accounts, and extrapolate ([section 59](59-speculation-from-the-author.md#59-speculation-from-the-author), idea 11). This section tries both. It uses 183 people's accounts and 90 ordinary dreams, all public, marked by rules written before they were read.
 
-- **The light is what holds up.** At least a quarter mention it in four different kinds of experience, in both halves of the accounts. In dreams it is 1 in 90. It is told more often the closer to death people say they were: 36 % in no danger, 74 % after a stopped heart or being declared dead. In what people *answer* when asked, that rise doesn't hold, and a larger study from 2014 disagrees, so it is a lead and not a finding.
+- **The light is what holds up.** At least a quarter mention it in three kinds of experience, near-death, out of the body and visits from the dead, in both halves of the accounts. A fourth kind passes in each half, but not the same one: old ghost cases in one half, hauntings in the other. In dreams it is 1 in 90. It is told more often the closer to death people say they were: 36 % in no danger, 74 % after a stopped heart or being declared dead. In what people *answer* when asked, that rise doesn't hold, and a larger study from 2014 disagrees, so it is a lead and not a finding.
 - **Followed one step past the last witness,** the line gives 80 %, with a range of 63 to 90 %. It says how common a light would be, not what the light is.
 - **What the author's theory cares about most goes unsaid.** Of those who say time stopped, only 20 % had put it in their story. For being part of something larger it is 26 %. Collections of stories undercount both.
 - **The tunnel is missed, but less than other things.** Of 51 people who told of no tunnel, 8 said yes when asked. That is the smallest share of six features.
@@ -54,7 +54,7 @@ The author suggests that some people simply miss that there was a tunnel.
 - **[P]** *Sent back.* Of 105 near-death and out-of-body accounts, 49 tell of being sent back or turning back. The reasons (toy 68.4): not your time or not ready 13, someone needs you 12, my own choice 7, none told 6, work left to do 5, you can't stay 5, a mistake 1.
 - **[P]** *Who says it.* For "not your time" it was a being in 6, someone who had died in 3 and a voice in 4. Nine heard it as words, three understood it without speech, and one only felt it.
 - **[P]** *"It's not what you think".* Five of the 87 near-death accounts have something like it: that death is an illusion, that we have it all backwards, that life down here is make-believe, and twice that the person was not dead or dying. It is there, and it is rare.
-- **[C]** *Elsewhere.* In a series from Hoskote in India, 33 of 37 were sent back because of a mistake. Another table in the same paper files these as "mistake or not yet time", so the two can't be fully separated. In 34 published interviews, 5 were told to go or were sent back. A website list of 118 accounts gives 49 "not your time", 53 "work to do" and 8 "a mistake", but it was picked by theme, so it gives no rate.
+- **[C]** *Elsewhere.* In a series from Hoskote in India (Pasricha 2008), 33 of 37 were sent back because of a mistake. Another table in the same paper files these as "mistake or not yet time", so the two can't be fully separated. In 34 published interviews, 5 were told to go or were sent back. A website list of 118 accounts gives 49 "not your time", 53 "work to do" and 8 "a mistake", but it was picked by theme, so it gives no rate.
 - **[S]** *What that suggests.* The turning back is shared and the reason is local. If something is being conveyed, it is "go back", and the words may be the person's own mind filling in.
 - **[E]** *Only those who came back can tell.* Everyone who tells a story was, by definition, sent back or returned. No count here says what happens to anyone else.
 
@@ -69,7 +69,7 @@ The author suggests that some people simply miss that there was a tunnel.
 
 **2. Visits from the dead, against time since the death** (toy 68.3)
 
-- **[P]** In 337 collected cases, 7 % came within an hour of the death, 14 % within a day and 51 % within a year (Haraldsson 2009). A curve through the first two gives 51 % for the third. That looks striking, but with so few early cases anything from 28 to 96 % would have been allowed.
+- **[P]** In 337 collected cases, 7 % came within an hour of the death, 14 % within a day and 51 % within a year (Haraldsson 2009). The paper gives the 14 % for cases where the time of death was known, and counts a day either side of it, so the three shares do not rest on quite the same base. A curve through the first two gives 51 % for the third. That looks striking, but with so few early cases anything from 28 to 96 % would have been allowed.
 - **[S]** Followed on, the curve reaches every case at about 23 years. So visits would thin out steadily, fast at first and then ever more slowly, with no day on which they stop.
 - **[C]** Grief and memory fade in a similar way, so the ordinary view expects this too. A second line, from surveys of bereaved people, missed other studies by 10 points on average and is not followed.
 
@@ -137,7 +137,7 @@ In the near-death collection alone the slope is $b=0.59$ a step, with a range of
 ### Evidence for
 
 - **First-person report.** **[C]** 183 people's public accounts, against 90 dreams.
-- **Derived here.** **[P]** The light passes the mark in four kinds of experience, in both halves. It is in 1 of 90 dreams.
+- **Derived here.** **[P]** The light passes the mark in three kinds of experience in both halves, and in a fourth that differs between the halves. It is in 1 of 90 dreams.
 - **Peer-reviewed.** **[C]** The order in which features are told and asked agrees with two published counts (Martial et al. 2017; Charland-Verville et al. 2014).
 
 ### Questions for the next people
@@ -160,7 +160,7 @@ In the near-death collection alone the slope is $b=0.59$ a step, with a range of
 - **[C]** People chose to post these accounts, mostly in English, often many years later (median 13 years).
 - **[P]** Closeness to death is the person's own word. No records were checked.
 - **[P]** Near-death stories run longer than the dreams did, and long stories have room for more features.
-- **[P]** The hauntings, old cases and sleep paralysis accounts are few and coarsely marked. No faints and no set of invented stories were found to compare with.
+- **[P]** The hauntings, old cases and sleep paralysis accounts are few and coarsely marked. No set of invented stories was found to compare with. For faints there is one count of 22 volunteers, set beside near-death accounts in [section 89](89-birthmarks.md#89-birthmarks-and-later-marks).
 - **[P]** About 43 trends with closeness were tried. One or two would pass the first half by luck, and few of those would pass the second.
 
 ### Constraint ledger
@@ -303,7 +303,7 @@ What recurs across kinds of experience, and what doesn't
 <summary><b>Level 2: <code>02_told_or_asked.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Told or only admitted: do people leave out the tunnel, and what else do they leave out?
+"""Level 2 - Told or only admitted: do people leave out the tunnel, and what else do they leave out?
 
 Status: [Proposed here]
 Two ways round the same table. Of the people who tell no tunnel in their own story, how many say yes when
@@ -380,7 +380,7 @@ def telling(feature):
 
 def ranks(v):
     """Rank of each value, smallest first."""
-    return np.argsort(np.argsort(v))
+    return np.argsort(np.argsort(v, kind="stable"), kind="stable")
 
 
 def told_at_all(quick, ax):
@@ -485,7 +485,7 @@ Told or only admitted: do people leave out the tunnel, and what else do they lea
 <summary><b>Level 3: <code>03_two_lines_followed.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Two lines followed past the last account: the light, and visits from the dead.
+"""Level 3 - Two lines followed past the last account: the light, and visits from the dead.
 
 Status: [Speculative]
 The first fits a line (on the log-odds scale) to how often people tell of the light, using every step of
@@ -665,7 +665,7 @@ Two lines followed past the last account: the light, and visits from the dead
 <summary><b>Level 4: <code>04_not_your_time.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - What people were told when they were sent back.
+"""Level 4 - What people were told when they were sent back.
 
 Status: [Proposed here]
 Counts the reasons given in accounts where the person is sent back or turns back,
@@ -756,7 +756,7 @@ What people were told when they were sent back
 <summary><b>Level 5: <code>05_life_in_every_part.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - A whole life read from the feet.
+"""Level 5 - A whole life read from the feet.
 
 Status: [Speculative]
 Stores a made-up life in two ways: chapter by chapter, and spread over every part

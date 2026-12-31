@@ -1,4 +1,4 @@
-"""Level 1 - Aware, but nothing to tell: does it look like a dream or like a blank?
+"""Level 2 - Aware, but nothing to tell: does it look like a dream or like a blank?
 Status: [Proposed here] a second look at public recordings, not scored.
 
 For each patch of the scalp, places the slow waves before "I was aware but can't say

@@ -116,8 +116,6 @@ def main(quick=False):
           f"{finale:.0f} ms,")
     print(f"  against the ~300 ms that conscious access takes (section 5): a factor of "
           f"{300 / finale:.0f} too short.")
-    print("  Earlier drafts put the finale at 290 ms, from an unsourced 1 g threshold;")
-    print("  the sourced thresholds make it shorter, which only strengthens the point.")
     print()
 
     # Minimum mass for a crossing at each threshold: k(r_s) = c^6 / (4 G^2 M^2).
@@ -140,8 +138,8 @@ def main(quick=False):
         print(f"{hname:8s} k(horizon) = {2 * G * M / rs**3:9.3g} s^-2")
         print("         " + "; ".join(parts))
     print()
-    print("A 10 Msun hole tears the brain apart about 85 r_s outside its horizon. Crossing")
-    print("with the brain working needs an intermediate-mass hole of a few thousand Msun,")
+    print("A 10 Msun hole stops the brain working about 85 to 95 r_s outside its horizon. Crossing")
+    print("with the brain working needs a hole of about 9,300 Msun or more,")
     print("and crossing without feeling the tides at all needs some 4 x 10^4 Msun.")
 
     ms = np.logspace(0, 11, 200)
@@ -150,8 +148,8 @@ def main(quick=False):
     lines = [("felt (derived here)", k_felt)] + [(n, k_for_strain(e)) for n, e in STRAINS.items()]
     fig, ax = plt.subplots(1, 2, figsize=(11, 4))
     ax[0].loglog(ms, 2 * G * M / rs**3, label="gradient at the horizon")
-    for name, k in lines:
-        ax[0].axhline(k, ls=":", lw=0.9, label=name)
+    for i, (name, k) in enumerate(lines, 1):
+        ax[0].axhline(k, ls=":", lw=1.2, color=f"C{i}", label=name)
     ax[0].fill_between(ms, k_for_strain(0.13, E_LOW), k_for_strain(0.34, E_HIGH),
                        color="0.8", alpha=0.4, label="injury band (modulus range)")
     ax[0].set(xlabel="black hole mass (Msun)", ylabel="k (s^-2)",

@@ -505,7 +505,8 @@ def main(quick=False):
 
     print("\nHow to read that. It does not show the reports are false. It shows that the")
     print("quantity being claimed and the quantity being measured are not the same")
-    print("quantity, and differ by about eight orders of magnitude. A channel that")
+    print("quantity, and differ by about six orders of magnitude once the reporting ceiling")
+    print("is taken out. A channel that")
     print("delivers a scene would be overwhelming in a forced-choice test, scoring near")
     print("ceiling rather than at 32 %. A channel that scores 32 % cannot deliver a scene")
     print("in a lifetime of sittings. Any account of witnessing has to say which of those")

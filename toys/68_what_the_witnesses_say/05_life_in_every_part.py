@@ -1,4 +1,4 @@
-"""Level 2 - A whole life read from the feet.
+"""Level 5 - A whole life read from the feet.
 
 Status: [Speculative]
 Stores a made-up life in two ways: chapter by chapter, and spread over every part

@@ -28,8 +28,8 @@ the candidates already on the shelf. A specification is more honest than a guess
 later proposed can be held against it.
 
 Several of the principles here need more work than they have had. The speculative material is
-labelled **[S]** throughout, and the label table in the methods says exactly what each label
-claims. The open checks page lists what is unfinished, with the reason, and the limitations page
+labelled **[S]** throughout, and the label table at the top of the study says exactly what each
+label claims. The open checks page lists what is unfinished, with the reason, and the limitations page
 says where the study is weakest. None of that is hidden in footnotes, because a reader deciding
 how much to trust this needs it as much as the results.
 

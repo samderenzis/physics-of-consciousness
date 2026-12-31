@@ -1,4 +1,4 @@
-"""Level 2 - Why the floor under sleep could not be tested, and what could test it.
+"""Level 3 - Why the floor under sleep could not be tested, and what could test it.
 Status: [Proposed here] made-up sleepers only.
 
 Invents awakenings in which 30 % of the deepest ones truly hold some experience, and asks how

@@ -103,7 +103,7 @@ does.
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -115,9 +115,9 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 **What it shares.** With section 5, attention as selection (here, precision). With section 18, priors and precision drive mechanism M6 (rendering on the receiver's side). With section 16 and section 19 (parallel 5), the blanket meets the horizon and the holographic screen. With section 20, expectation (a prior) is the ordinary explanation of presentiment. With section 9, perception is a model and not a copy.
 
-**Where it conflicts.** Section 5: no threshold. Section 2: function is not enough for IIT. Section 9: Hoffman says fitness beats truth, while free energy rewards models that track hidden causes. Section 19: the cosmic horizon has no active states, so it is not a blanket in this sense.
+**Where it conflicts.** Section 5: no threshold. Section 2: function is not enough for IIT. Section 9: Hoffman says fitness beats truth, while free energy rewards models that track hidden causes. Section 19: the cosmic horizon lets nothing in, so it has no sensory states and is not a blanket in this sense.
 
-**Added in version 1.10.0.** Section 56 puts a price on felt time, which gives a moment a best length. Section 55 has trances in which the guess "I am doing this" fails and awareness stays. Section 59 disagrees at the root.
+**Added in version 1.10.0.** Section 56 puts a price on felt time, which gives a moment a best length. Section 55 has trances in which the guess "I am doing this" fails and awareness stays. Section 59 disagrees at the root if this is a theory of consciousness. Read as a theory of awareness alone, the two can stand together.
 
 ### Toys
 

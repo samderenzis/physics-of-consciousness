@@ -17,7 +17,7 @@ was never what stood in the way. Michelson and Morley's rig settled its question
 because the prediction was fixed before the instrument ran. Where the place to look
 is chosen afterwards, a more sensitive instrument offers more places and so raises
 the bar. The block prices that for the two-site EEG design of Wackermann et al.
-(2003), which is the ancestor of the two-site protocols in sections 13, 22 and 32.
+(2003), which is the ancestor of the two-site protocols in sections 13, 32 and 62.
 """
 import math
 import os

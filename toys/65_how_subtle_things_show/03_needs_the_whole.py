@@ -1,4 +1,4 @@
-"""Level 2 - does the measure need the whole, or is it an average?
+"""Level 3 - does the measure need the whole, or is it an average?
 Status: [Proposed here]; the two shapes it tests between are [Established] in physics.
 
 Temperature is an average: measure it on a thousand molecules and you have it, and a

@@ -29,6 +29,14 @@ What a frequency threshold does instead
   say what the threshold was. The threshold is the whole of the method,
   and a composite published without one cannot be read.
 
+How many accounts a theme needs, in each of two groups
+
+  a real theme against a rare one           35% against   3%:   34
+  a real theme against a common artefact    35% against  20%:  206
+  a rare theme against noise                10% against   3%:  289
+  A pool of 465 splits into two groups of 232, which clears the first
+  two and not the third.
+
 Where the accounts conflict
 
   "the return was chosen"
@@ -39,7 +47,7 @@ Where the accounts conflict
     identification tracks the culture, the encounter does not
   "the message came in words"
     against "the message came as direct knowing"
-    nobody has published the split, so neither side has a number
+    the only count found is section 68's 13 people
 
   A composite that smooths these picks one side silently. Shown side
   by side they are data: the first pair says the return is not one

@@ -62,7 +62,7 @@ def recover(pts):
 # case is what a test has to be designed for.
 SIGMA = 0.15               # spread of a neuropsychological score, as a fraction of range
 F_CRIT = 0.6               # where the threshold model puts its edge
-SHARPNESS = (200.0, 40.0, 15.0, 8.0, 4.0, 2.0)
+SHARPNESS = (200.0, 40.0, 15.0, 8.0, 6.0, 5.0, 4.8, 4.0, 3.0, 2.0)
 
 
 def graded_loss(fraction):
@@ -75,7 +75,7 @@ def threshold_loss(fraction, edge=F_CRIT, sharpness=40.0):
     return 1.0 / (1.0 + np.exp(sharpness * (fraction - edge)))
 
 
-def widest_gap(sharpness, steps=99):
+def widest_gap(sharpness, steps=999):
     """The largest vertical distance between the two shapes, and where it falls."""
     fractions = np.arange(1, steps + 1) / (steps + 1.0)
     gaps = np.abs(threshold_loss(fractions, F_CRIT, sharpness) - graded_loss(fractions))
@@ -99,7 +99,7 @@ def shape_block():
         print(f"    sharpness {sharpness:6.1f}: widest gap {gap:.3f} at a removed"
               f" fraction of {where:.2f}, {need:>3} patients")
     worst = min(rows, key=lambda r: r[1])
-    print(f"    The worst case is a sharpness of {worst[0]:.0f}, where the logistic most")
+    print(f"    The worst case is a sharpness of {worst[0]:.1f}, where the logistic most")
     print(f"    resembles the line: the gap bottoms out at {worst[1]:.3f} and the test")
     print(f"    needs {worst[3]} patients measured to a spread of {SIGMA}.")
     print("    Both sharper and flatter thresholds are easier, so that is the design")
@@ -162,7 +162,7 @@ def main(quick=False):
     print()
     print(f"[figure] telling a threshold loss from a graded one costs"
           f" {worst[3]} patients at its worst case,")
-    print(f"         a sharpness of {worst[0]:.0f} where the gap is only"
+    print(f"         a sharpness of {worst[0]:.1f} where the gap is only"
           f" {worst[1]:.3f} of the score's range")
 
 

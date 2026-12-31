@@ -1,4 +1,4 @@
-"""Level 1 - The one test that could decide the sharp form: ask at the time, not afterwards.
+"""Level 4 - The one test that could decide the sharp form: ask at the time, not afterwards.
 Status: [Proposed here] exact counting, no simulation.
 
 People agree to squeeze a hand to a soft tone if they are aware of anything or of nothing

@@ -83,7 +83,7 @@ def main(quick=False):
         t = np.clip(A + g.choice([-1, 0, 1], size=A.shape, p=[0.2, 0.6, 0.2]), 0, 2).sum(1)
         top[t == t.max()] += 1.0 / np.sum(t == t.max())
     print("share of draws won when every cell may slip by a point (20 % down, 20 % up):")
-    print("  " + ", ".join(f"{names[i].split()[0]} {100 * top[i] / draws:.0f} %" for i in np.argsort(-top)[:5]))
+    print("  " + ", ".join(f"{names[i].split()[0]} {100 * top[i] / draws:.0f} %" for i in np.argsort(-top, kind="stable")[:5]))
 
     pairs = [(np.maximum(A[i], A[j]).sum(), np.maximum(B[i], B[j]).sum(), names[i], names[j])
              for i in range(len(names)) for j in range(i + 1, len(names))]

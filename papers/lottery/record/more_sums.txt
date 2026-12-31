@@ -1,0 +1,8 @@
+Both games, one shared lean: +0.027 give or take 0.240, ceiling 0.423; weights 0.60 and 0.40
+  leaving out one calendar quarter at a time from both at once (42 quarters): errors 0.269 and 0.350, correlation between games -0.04, error of the shared lean 0.209, ceiling 0.379; the games differ by 0.94 errors
+French Loto: equivalence p at 1 %: 0.006, at 0.5 %: 0.177 | Bayes factor for zero, prior SD 1 %: 2.7, 2 %: 5.2 | leans toward the numbers only: 1.8, 3.5
+EuroMillions: equivalence p at 1 %: 0.024, at 0.5 %: 0.252 | Bayes factor for zero, prior SD 1 %: 2.3, 2 %: 4.4 | leans toward the numbers only: 4.3, 8.4
+Both: equivalence p at 1 %: 0.000, at 0.5 %: 0.025 | Bayes factor for zero, prior SD 1 %: 4.3, 2 %: 8.3 | leans toward the numbers only: 3.9, 7.7
+Ceiling for hand-picked tickets, exact sums, if machines pick 0, 30, 50 or 70 % and machine tickets can't lean
+  French Loto: 0.73, 1.03, 1.43, 2.35
+  EuroMillions: 0.38, 0.54, 0.76, 1.25

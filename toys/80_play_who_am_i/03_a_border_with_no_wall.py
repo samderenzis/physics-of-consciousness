@@ -1,4 +1,4 @@
-"""Level 2 - A point of no return with no wall anywhere, and the cord that beats it.
+"""Level 3 - A point of no return with no wall anywhere, and the cord that beats it.
 Status: [Speculative] as a picture of the border some near-death reports describe; the
 mathematics of wandering in curved space is textbook.
 
@@ -74,7 +74,7 @@ def main(quick=False):
     grid = fig.add_gridspec(2, 1, height_ratios=[1.6, 1])
     ax = fig.add_subplot(grid[0])
     ax.add_patch(plt.Circle((0, 0), 1, fc="#fafafa", ec=SOFT, lw=1.5))
-    for k in np.argsort(home):
+    for k in np.argsort(home, kind="stable"):
         ax.plot(paths[:, k].real, paths[:, k].imag, lw=1.0, color=ORANGE if home[k] else BLUE,
                 alpha=0.9 if home[k] else 0.55)
     ax.add_patch(plt.Circle((0, 0), np.tanh(HOME / 2), fc="white", ec=ORANGE, lw=2))

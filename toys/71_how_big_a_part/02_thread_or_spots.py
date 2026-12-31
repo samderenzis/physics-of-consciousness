@@ -35,7 +35,7 @@ def main(quick=False):
     print(toy_title(__file__) + "\n")
     gen = rng(820)
     share, count = 0.01, 400 if quick else 4000
-    print(f"   The sliver is 1 % of the source each time. {count:,} random pieces.\n")
+    print(f"   The sliver is 1 % of the source each time. {count:,} random pieces, a quarter as many for the last row.\n")
     print("   sides in the sliver   sides in all   spread (theory)      pieces with almost none (under 1/20 of average)")
     kept = {}
     for k in (1, 10, 100, 1000):

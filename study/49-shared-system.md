@@ -136,7 +136,7 @@ A gentle counterpart would be hard to find. That can explain why it was missed. 
 | Neptune | Uranus's path, by a known law | found in 1846 where predicted |
 | Vulcan | Mercury's path, by the same method and the same astronomer | does not exist; the law was wrong, by 43 arcseconds a century, until 1915 |
 | Neutrino | energy missing from a decay, 1930 | detected in 1956. Pauli wrote that one should have seen it already if it existed |
-| Microwave background | 3.5 K of antenna noise left after every known source, 1965 | real, and a few degrees had been predicted in 1949 |
+| Microwave background | 3.5 K of antenna noise left after every known source, 1965 | real, and a few degrees had been predicted in 1948 |
 | 17 keV neutrino | a kink in a decay spectrum, 1985 | errors found and better searches saw nothing |
 | Dark matter | galaxies' motion | something is missing, still unidentified. One unexplained detector event was reported in the news in September 2026; its team does not claim a discovery |
 
@@ -169,7 +169,7 @@ A gentle counterpart would be hard to find. That can explain why it was missed. 
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -638,7 +638,7 @@ def main(quick=False):
     d_scale, p_scale = scale(12)
     d_col, p_col, names = colours(4 if quick else 5, 30 if quick else 10)
     m_ring, m_scale, m_col = misfits(d_ring, p_ring), misfits(d_scale, p_scale), misfits(d_col, p_col)
-    order = np.argsort(m_col)
+    order = np.argsort(np.round(m_col, 9), kind="stable")     # equal misfits keep their listed order on every machine
     print(f"  candidate relabellings: ring {len(p_ring)}, scale {len(p_scale)}, real colours {len(p_col)}")
     print("  best false relabellings of real colours, root-mean-square misfit as a share of the largest distance:")
     for k in order[1:5]:

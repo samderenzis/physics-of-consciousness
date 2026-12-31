@@ -11,21 +11,21 @@ Earth without life           neither   11.0           9.5 to 12.5
 Old pulsar                   star      10.0           8.5 to 11.5
 Galaxy                       group     10.0 to 11.0   8.5 to 11.5
 Newborn star                 star       9.5           8.0 to 11.0
-Young pulsar                 star       9.5           8.0 to 11.0
 Sun                          star       9.5           8.0 to 11.0
+Young pulsar                 star       9.5           8.0 to 11.0
+Pulsing star                 star       9.0           7.5 to 10.5
 Red supergiant               star       9.0           7.5 to 10.5
 Feeding pair (dwarf nova)    star       9.0           7.5 to 10.5
-Pulsing star                 star       9.0           7.5 to 10.5
 Red giant                    star       8.5           7.0 to 10.0
 Hot magnetic star            star       8.0           6.5 to 9.5
-Flame                        neither    7.5           6.5 to 9.5
 Red dwarf                    star       7.5 to 8.5   6.0 to 9.5
-Close pair                   group      7.0           5.5 to 9.0
+Flame                        neither    7.5           6.5 to 9.5
 White dwarf                  star       7.0           6.0 to 9.0
 Magnetar                     star       7.0           6.0 to 9.0
+Close pair                   group      7.0           5.5 to 9.0
 Magnetic rock                neither    6.5           5.5 to 8.5
-Star cluster                 group      6.0           4.5 to 8.0
 Black hole                   star       6.0 to 7.0   5.0 to 8.0
+Star cluster                 group      6.0           4.5 to 8.0
 Brown dwarf                  star       4.5 to 5.5   3.5 to 6.5
 Great Red Spot               neither    4.5           3.5 to 6.5
 Exploding star               star       4.0           3.5 to 6.5

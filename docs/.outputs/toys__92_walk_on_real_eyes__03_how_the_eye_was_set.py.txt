@@ -1,0 +1,16 @@
+The answer depends on how the eye was set, and on which formula is asked
+  chroma of the ring                10      20      30      40
+  1994                             -35     -45     -42     -34
+  2000, without one term           -37     -56     -80     -90
+  2000, whole                      -26      49     -10     -76
+
+  measured people                              eye                          ring 0.4  ring 0.6
+  Hong and others 2026, mean                   used to one grey                  3       122
+  Koenderink and others 2026, middle field     used to each colour in turn       9        21
+  Brown and MacAdam 1949, first                matching lights by hand          -1        -2
+  Brown and MacAdam 1949, second               matching lights by hand          -1        -3
+  MacAdam 1942                                 matching lights by hand          -9       -22
+  Wyszecki and Fielder 1971, first             matching lights by hand           5        15
+  Wyszecki and Fielder 1971, second            matching lights by hand          -6       -16
+  Wyszecki and Fielder 1971, third             matching lights by hand         -10       -24
+  The six older people turn by -9 on average on ring 0.6, 5 of 6 against the walk.

@@ -12,7 +12,7 @@ Five theories say what a brain *does* when somebody is home: it broadcasts, it p
 - **What is a loop for?** Using the same cells again. But by that measure a laptop is a god.
 - **How big is the mystery?** As big as what you feel and can't say.
 
-Two of the five came out against the guess in part, and one was built to fail and did.
+One of the five failed on the first data it met, two came out partly against the guess, and one was built to fail and did.
 
 ### Core formula
 
@@ -24,7 +24,7 @@ The new terms are $z$: sparks left by failed flashes; $k$: the share of the worl
 
 **Known [E].** Activity feeds on itself and either catches or dies: $\tau\dot x=-x+S(wx+I-\theta)$.
 
-**What is left on the floor.** A flash that fails to catch is gone from the formula. In people it isn't. A hidden word named 11.9 % of the time after one showing is named 43.1 % after five and 48.9 % after ten (Pang & Elntib 2021).
+**What is left on the floor.** A flash that fails to catch is gone from the formula. In people it isn't. A hidden letter named 11.9 % of the time after one showing is named 43.1 % after five and 48.9 % after ten (Pang & Elntib 2021).
 
 **New [P]: the drive keeps what failed.**
 
@@ -110,6 +110,8 @@ $$Z=\frac{2^{-m}-2^{-n}}{1-2^{-n}},\qquad \text{unsaid}=\frac{n-m}{n}$$
 
 **Seen before.** Ineffability as lost information has been worked out (Ji et al. 2023, arXiv:2302.06403 [preprint]). Tying it to how *puzzling* a sense seems, with a ranking to test, was not found.
 
+**A first look.** Beside the word "qualia", research papers name colour 26 times, sound 18, pain 13, smell 2 and number once. The other four fall in the order this idea wants. Smell, the hardest to put into words, should have come first and came near the end. So how familiar a sense is has to be in the formula too. Only 60 mentions were found, so this settles nothing ([section 91](91-the-bets-pushed.md#91-the-bets-pushed-until-they-give), toy 91.4).
+
 ### Extrapolated properties
 
 - **[S]** From 1 and 3 together: a long silence lowers the bar for realness while a slow pot goes on filling. The first thing to tip over after a retreat would be both a stranger and very real.
@@ -154,6 +156,8 @@ Gathered from above, cheapest first.
 **Where it conflicts.** With any reading of "realer than real" as proof that something was realer. It shows one way it could seem so with nothing extra there. It doesn't show that this is what happens.
 
 **Beside the author's picture.** Everything here is about awareness and self-awareness, the parts the author says vary. None of it touches consciousness as a small sliver of something vast ([section 59](59-speculation-from-the-author.md#59-speculation-from-the-author), idea 12). It can all be true inside that picture.
+
+**Added in version 1.15.0.** [Section 90](90-which-to-bet-on.md#90-which-bold-ideas-to-bet-on) puts the size of the unsaid among the seven ideas most worth testing. Section 91 takes the first look, and section 92 asks how far two qualities of colour disturb each other.
 
 ### Toys
 

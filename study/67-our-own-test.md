@@ -221,7 +221,7 @@ Score for the theory: 0 wins, 3 losses, 1 tie
 <summary><b>Level 2: <code>02_where_it_sits.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Aware, but nothing to tell: does it look like a dream or like a blank?
+"""Level 2 - Aware, but nothing to tell: does it look like a dream or like a blank?
 Status: [Proposed here] a second look at public recordings, not scored.
 
 For each patch of the scalp, places the slow waves before "I was aware but can't say
@@ -291,7 +291,7 @@ twelve patches of scalp: -0.32 to +0.16
 <summary><b>Level 3: <code>03_how_big_a_study.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Why the floor under sleep could not be tested, and what could test it.
+"""Level 3 - Why the floor under sleep could not be tested, and what could test it.
 Status: [Proposed here] made-up sleepers only.
 
 Invents awakenings in which 30 % of the deepest ones truly hold some experience, and asks how
@@ -370,7 +370,7 @@ the tie found in the real recordings: 0.17
 <summary><b>Level 4: <code>04_ask_in_the_moment.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The one test that could decide the sharp form: ask at the time, not afterwards.
+"""Level 4 - The one test that could decide the sharp form: ask at the time, not afterwards.
 Status: [Proposed here] exact counting, no simulation.
 
 People agree to squeeze a hand to a soft tone if they are aware of anything or of nothing
@@ -440,7 +440,7 @@ true rate in the deepest state 30%: 25 tones, theory passes at 5 squeezes or mor
 <summary><b>Level 5: <code>05_switch_or_dimmer.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Does a near-death experience switch on, or brighten?
+"""Level 5 - Does a near-death experience switch on, or brighten?
 
 Status: [Proposed here] Borrowed from how physicists tell freezing (a jump) from fading (a slope).
 A switch means two kinds of people. A dimmer means one slope. Each model predicts people it has not seen.
@@ -505,7 +505,7 @@ def main(quick=False):
     b, sd, _ = rasch_fit(X)
     w, P = kinds(X, None, 2)
     w3, P3 = kinds(X, None, 3, 10)
-    o = np.argsort(P3.sum(1))
+    o = np.argsort(P3.sum(1), kind="stable")
     print("the three kinds: shares", np.round(w3[o], 2), "and mean number of yes out of 16", np.round(P3[o].sum(1), 1), "| the same order on", int((np.diff(P3[o], axis=0) > 0).all(0).sum()), "of 16 questions")
     won, third = [0, 0], []
     n = 2 if quick else 8

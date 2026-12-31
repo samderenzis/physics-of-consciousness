@@ -47,7 +47,7 @@ the power to recognise a step and say nothing about a true ramp. The Akaike
 comparison is lopsided: charging the step one extra parameter is a light
 penalty, so a true ramp is mistaken for a step far more often than the reverse.
 The toy now simulates both truths. At d = 1 and n = 48 a true step is picked
-about 85 % of the time and a true ramp only about 37 %, so the test as priced
+about 88 % of the time and a true ramp only about 36 %, so the test as priced
 would have called most continuum correlates thresholds. Shifting the decision
 to a balanced threshold rather than Akaike's gets both above 80 % at about
 n = 128, and that is the figure a reader should plan on. Leaving the criterion

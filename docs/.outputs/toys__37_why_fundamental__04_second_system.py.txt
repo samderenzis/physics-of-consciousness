@@ -11,7 +11,7 @@ How strongly it could be coupled before we would know
    tips every channel, always          8.56e-06 W   1.17e+05 x under the limit
      delivers: every gating event biased by one per cent
      bounded by: still 1e5 times under what a metabolic measurement hides
-   carries one visible watt                   1 W   1 x OVER the limit
+   carries one visible watt                   1 W   exactly at the limit
      delivers: a watt arriving from somewhere unaccounted
      bounded by: just at the edge of a careful metabolic measurement
    carries a tenth of the budget              2 W   2 x OVER the limit
@@ -22,7 +22,7 @@ How strongly it could be coupled before we would know
      bounded by: ruled out; clocks agree to parts in 1e18 and no budget fails
 
    2 of the 6 rungs would already have been seen. The other 4
-   are below the floor of any measurement anyone has made on a brain.
+   are at or below the floor of any measurement anyone has made on a brain.
    So the honest answer to 'how much could it change things' is:
    everything about what a brain decides, and nothing about what it spends.
 
@@ -66,5 +66,5 @@ Does it change the nature of the universe, and how much
    means it cannot be ruled out by one, and anyone claiming it has
    been is pointing at the wrong measurement.
 
-[figure] 4 of 6 rungs sit under the measurement floor, and 3 readings of its own laws all
+[figure] 4 of 6 rungs sit at or under the measurement floor, and 3 readings of its own laws all
          end at the same place, which is the point of contact

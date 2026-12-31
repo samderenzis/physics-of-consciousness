@@ -29,10 +29,11 @@ How would the fundamental relate to a multiverse? Sections 21, 23 and 33 already
 
 ### Core formula
 
-**Room for worlds.** Think of a world as one direction in a source of $n$ sides. Only $n$ directions are quite separate. If two may overlap by up to $\varepsilon$, then
+**Room for worlds.** Think of a world as one direction in a source of $n$ sides. Only $n$ directions are quite separate. If one direction may lean along another by up to $\varepsilon$ (0 is not at all, 1 is the same direction), then
 
 $$N\sim e^{\,c\,n\,\varepsilon^2},\qquad\text{and two random worlds overlap by about}\quad\frac1n .$$
 
+- The overlap on the right is the share that two worlds have in common, which is the lean multiplied by itself.
 - $c$ is a plain number that depends on how the worlds are chosen. With $\varepsilon=0.4$, a source of 60 sides holds at least 3,701 nearly separate worlds, and the number grows tenfold for about every 23 more sides (toy 73.1).
 - **[P]** This is one formula for two things people wonder at: why there could be so many worlds, and why none of them ever shows.
 
@@ -95,7 +96,7 @@ People near death speak of another world. Our guess, written down before the cou
 ### Does any observation bear on it?
 
 - **[E]** **Curve of space.** A small inward curve, above 1 part in 10,000, would rule out eternal inflation and its bubbles (Kleban and Schillo 2012). Today it reads 0.001 give or take 0.002, which is too coarse to say.
-- **[E]** **Scars.** One careful search of the oldest light found no sign of many bubble collisions (2013).
+- **[E]** **Scars.** One careful search of the oldest light found no sign of a collision with another bubble (Osborne, Senatore and Smith 2013).
 - **[E]** **Missing things.** None, as above.
 - **[P]** **None of these tests the source.** They would add or remove rooms in the house. They don't dig under it.
 
@@ -151,12 +152,12 @@ People near death speak of another world. Our guess, written down before the cou
 <summary><b>Level 1: <code>01_how_many_worlds_fit.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - How many worlds fit in one source.
+"""Level 1 - How many worlds fit in one source.
 Status: [Proposed here]. The geometry is textbook; reading directions as worlds is ours.
 
 Think of a world as one direction in a source with n independent sides. Two worlds with nothing in
-common are at right angles, and only n of those fit. But let them be ALMOST at right angles, with an
-overlap no bigger than e, and the number that fits explodes:
+common are at right angles, and only n of those fit. But let them be ALMOST at right angles, leaning
+along each other by no more than e, and the number that fits explodes. (The overlap is the lean squared.)
 
     worlds that fit ~ exp( c n e^2 ) ,    chance of finding one inside another = overlap^2 ~ 1 / n .
 
@@ -193,7 +194,7 @@ def main(quick=False):
     print(toy_title(__file__) + "\n")
     gen, limit = rng(1010), 0.4
     sides = (10, 20, 30, 40, 50) if quick else (10, 20, 30, 40, 50, 60)
-    print(f"   worlds may overlap by at most {limit}\n")
+    print(f"   one world may lean along another by at most {limit}\n")
     print("   sides   worlds quite separate   worlds nearly separate (found by trying, so at least)")
     found = []
     for n in sides:
@@ -229,7 +230,7 @@ Output of `python run_toys.py 73/01 -v`:
 ```text
 How many worlds fit in one source
 
-   worlds may overlap by at most 0.4
+   one world may lean along another by at most 0.4
 
    sides   worlds quite separate   worlds nearly separate (found by trying, so at least)
       10                      10             17
@@ -255,7 +256,7 @@ In one line: a source with 60 sides holds 3,701 nearly separate worlds, not 60, 
 <summary><b>Level 2: <code>02_the_typical_observer.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The typical observer.
+"""Level 2 - The typical observer.
 Status: [Proposed here]. Observer selection is a standard, disputed argument; applying it to slivers is ours.
 
 Many universes are drawn from one source. Each gets a random amount f of the mind sliver. If minds
@@ -342,7 +343,7 @@ In one line: with a one-sided sliver the typical observer sees 3.0 times the ave
 <summary><b>Level 3: <code>03_what_goes_missing.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - What goes missing.
+"""Level 3 - What goes missing.
 Status: [Proposed here]. The measured limits are published; turning them into a size for the source is ours.
 
 If other slivers lie across ours here and now, then once in a while something of ours should end up in
@@ -443,7 +444,7 @@ In one line: nothing is seen to go missing, so if other slivers cross ours, ours
 <summary><b>Level 4: <code>04_kinds_of_other_universe.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Eight kinds of other universe, and the author's view.
+"""Level 4 - Eight kinds of other universe, and the author's view.
 Status: [Proposed here]. The physics of each kind is described as the literature has it; the fit is this study's judgement.
 
 Each kind is asked six questions about the author's view: one vast source, consciousness a small
@@ -541,7 +542,7 @@ In one line: six cannot pass a message and two are open, none has been seen, 4 o
 <summary><b>Level 5: <code>05_another_place_or_beneath.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Another place, or beneath?
+"""Level 5 - Another place, or beneath?
 Status: [Proposed here]. The counts are published (Charland-Verville and others 2014); the sorting is ours.
 
 People near death describe many things. Which picture do the commonest ones suit? The guess, that

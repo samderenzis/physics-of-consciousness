@@ -8,7 +8,7 @@ The even sheet
    1e-06          17.2
    1e-03           9.9
 
-   each nudge a thousand times smaller buys only 7.5 more units of time
+   each nudge a thousand times smaller buys only about 7 more units of time
    a perfectly even start obeying an even rule can never become uneven. That is Curie's rule (1894).
    So this start needs a nudge from somewhere, and the source has no somewhere.
 

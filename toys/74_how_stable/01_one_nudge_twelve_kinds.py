@@ -1,11 +1,12 @@
-"""Level 2 - One nudge, twelve kinds of thing.
+"""Level 1 - One nudge, twelve kinds of thing.
 Status: [Proposed here]. Each little model is textbook; lining them up as forms of the source is ours.
 
 Twelve things get the same two nudges, a small one (0.02) and a large one (3). Every run has a twin
 that is left alone, with the same luck. A nudge leaves a lasting change if, long afterwards, the
 two differ by more than a half. We also ask whether the thing changes when nobody touches it.
 Two rows need no sums: something outside time has no afterwards, and something undecided is, by
-definition, settled by the first thing that asks.
+definition, settled by the first thing that asks. Two more, the kept amount and the thing with no
+handle, can come out only one way, because what is asked about cancels in the sum.
 """
 import os
 import sys

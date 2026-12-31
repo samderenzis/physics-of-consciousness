@@ -16,7 +16,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig  # noqa: E402
 from scipy.stats import norm  # noqa: E402
 
 BLUE, ORANGE = "#257de0", "#f47230"
@@ -67,7 +67,7 @@ def main(quick=False):
     b = growth(t, 0.1)
     growth_reading = (awareness(t) / b) * b         # gain and base both change
     print("ONE MEASURE")
-    print(f"  largest difference between the two stories' readings: {np.max(abs(base_reading - growth_reading)):.1e}")
+    print(f"  largest difference between the two stories' readings: {left_over(np.max(abs(base_reading - growth_reading)))}")
     print("  A reading of gain times base cannot say which of the two grew, however many children are measured.")
 
     print("\nTWO MEASURES: add a marker that reads the base directly")

@@ -1,0 +1,8 @@
+# The exact versions the pages were last built with, for the automatic checks on GitHub.
+# Anything at or above requirements.txt runs the toys; these keep a new release of one of them
+# from changing a printed digit and failing a push that has nothing wrong with it.
+# When you raise one, rebuild the pages with it in the same commit.
+numpy==2.6.0
+matplotlib==3.11.2
+scipy==1.18.1
+pytest==9.2.0

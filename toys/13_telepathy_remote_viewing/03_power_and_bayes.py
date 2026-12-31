@@ -16,7 +16,7 @@ DERIVED HERE (what the best-known ganzfeld null excludes):
   They gave no confidence interval and no power calculation, so the paper
   says what was not found and not what is ruled out. Both are computable:
   * the two figures imply slightly different hit rates, 25.88 % from the
-    Stouffer z and 25.56 % from the mean effect size, 0.32 points apart;
+    Stouffer z and 25.56 % from the mean effect size, 0.31 points apart;
   * the one-sided 95 % upper bound on the true rate is 27.93 %, so any
     rate above about 28 % is excluded;
   * against the 32 % the positive meta-analyses report, 1,198 trials carry

@@ -8,7 +8,7 @@ by two raters, each working alone on a copy of the sheet
     data/section17_rescoring_rater_b.csv
 
 (columns: structure, trait, score; the raters see neither the study's scores
-nor each other's). The scoring rules are in section 17 of README.md ("Blind rescoring").
+nor each other's). The scoring rules are in section 17 ("Blind rescoring").
 
 Once both sheets are filled, run from the repository root:
 

@@ -1,0 +1,8 @@
+French Loto: 1535 draws, 2 without an Ap value; Ap from 0 to 271, middle value 6
+  Ap <  5:  500 quiet, lean -0.08 give or take 0.52, ceiling 0.77 | 1035 others, +0.37 give or take 0.38 | quiet minus others -0.45 give or take 0.64, z -0.71
+  Ap < 10: 1041 quiet, lean +0.17 give or take 0.39, ceiling 0.81 |  494 others, +0.34 give or take 0.56 | quiet minus others -0.17 give or take 0.70, z -0.24
+  no cut: rank correlation of Ap with the share of hits +0.015 (the claim wants a minus), one-sided p = 0.714
+EuroMillions: 948 draws, 0 without an Ap value; Ap from 0 to 116, middle value 6
+  Ap <  5:  315 quiet, lean -0.11 give or take 0.73, ceiling 1.10 |  633 others, -0.31 give or take 0.44 | quiet minus others +0.20 give or take 0.85, z +0.24
+  Ap < 10:  662 quiet, lean +0.12 give or take 0.47, ceiling 0.91 |  286 others, -1.03 give or take 0.54 | quiet minus others +1.15 give or take 0.69, z +1.67
+  no cut: rank correlation of Ap with the share of hits -0.037 (the claim wants a minus), one-sided p = 0.126

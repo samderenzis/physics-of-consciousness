@@ -35,7 +35,7 @@ One step is surprisingly solid. A source with no special place and no special mo
 
 **[P]** Turn it round. A source with no place, no moment and no direction has no way to mark one from another. What comes out of it would have exactly these laws, and could have nothing less. They would be the fingerprints of something with no features.
 
-Toy 72.2 rolls 400 balls over bumpy ground. Each time the bumps are made ten times lower, the law holds ten times better. With no bumps at all, nothing whatever is lost.
+Toy 72.2 rolls 400 balls over bumpy ground. Once the bumps are small, making them ten times lower makes the law hold ten times better. With no bumps at all, nothing whatever is lost.
 
 **[C]** Victor Stenger argued much the same from physics alone in 2006, with no consciousness in it, and took it to mean that the laws need no author. The sums can't choose between that reading and this one.
 
@@ -113,13 +113,13 @@ Both agree that a tired, drugged or distracted mind has less. They differ over w
 
 ### Core formula
 
-$$\frac{d}{dt}(\text{what is kept})=-\,\frac{\partial(\text{unevenness})}{\partial(\text{what it varies with})},\qquad p(e)=\frac{g}{360}+(1-g)\,M(e)$$
+$$\frac{dp}{dt}=-\frac{\partial V}{\partial x},\qquad\frac{dE}{dt}=\frac{\partial V}{\partial t},\qquad p(e)=\frac{g}{360}+(1-g)\,M(e)$$
 
-- The first line is Noether's result in words: no unevenness, no loss. The second is the test. $e$ is how far off the answer is in degrees, $g$ the share of blind guesses, and $M$ a bell curve whose width is the blur. A dimmer light widens $M$. The same light raises $g$ and leaves $M$ alone.
+- The first two are Noether's result for one ball on uneven ground. $V$ is the height of the ground in energy, $x$ the place and $t$ the moment. The ball's motion $p$ changes only if $V$ differs from place to place, and its energy $E$ only if $V$ differs from moment to moment. No unevenness, no loss. The third is the test, where $p(e)$ is the chance of each answer. $e$ is how far off the answer is in degrees, $g$ the share of blind guesses, and $M$ a bell curve whose width is the blur. A dimmer light widens $M$. The same light raises $g$ and leaves $M$ alone.
 
 ### What it says about minds and near death
 
-- **[P]** **The chain in reverse.** If a mind is built from step 1 up to step 9, losing it should run from step 9 down: self, then world, then place, then time. Near-death accounts report altered time (75 %) and oneness (69 %) most, and keep a *me* who is there to report. So people come back from the upper steps.
+- **[P]** **The chain in reverse.** If a mind is built from step 1 up to step 9, losing it should run from step 9 down: self, then world, then place, then time. Near-death accounts often report altered time (75 %) and oneness (69 %), and keep a *me* who is there to report. So people come back from the upper steps.
 - **[P]** **On the second reading, something in it isn't lost.** It is also the part with no name, no past and nobody's face.
 
 ### Extrapolated properties
@@ -176,7 +176,7 @@ $$\frac{d}{dt}(\text{what is kept})=-\,\frac{\partial(\text{unevenness})}{\parti
 <summary><b>Level 1: <code>01_the_even_sheet.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - The even sheet.
+"""Level 1 - The even sheet.
 Status: [Established] physics in a simple model; the reading as a first difference is ours.
 
 A sheet starts perfectly even, at zero everywhere. Each spot would rather be +1 or -1, and each
@@ -232,7 +232,7 @@ def main(quick=False):
         print(f"   {eps:<8.0e}     " + (f"{t:6.1f}" if t else "for ever (never moved)"))
     x = np.log(1 / np.array(nudges[1:]))
     slope = np.polyfit(x, times[1:], 1)[0]
-    print(f"\n   each nudge a thousand times smaller buys only {slope * np.log(1000):.1f} more units of time")
+    print(f"\n   each nudge a thousand times smaller buys only about {slope * np.log(1000):.0f} more units of time")
     print("   a perfectly even start obeying an even rule can never become uneven. That is Curie's rule (1894).")
     print("   So this start needs a nudge from somewhere, and the source has no somewhere.")
     print(f"\nIn one line: evenness with no nudge lasts for ever; with a nudge of one part in 10^15 it lasts {times[1]:.0f}.")
@@ -269,7 +269,7 @@ The even sheet
    1e-06          17.2
    1e-03           9.9
 
-   each nudge a thousand times smaller buys only 7.5 more units of time
+   each nudge a thousand times smaller buys only about 7 more units of time
    a perfectly even start obeying an even rule can never become uneven. That is Curie's rule (1894).
    So this start needs a nudge from somewhere, and the source has no somewhere.
 
@@ -286,7 +286,7 @@ In one line: evenness with no nudge lasts for ever; with a nudge of one part in 
 <summary><b>Level 2: <code>02_laws_from_sameness.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Laws from sameness.
+"""Level 2 - Laws from sameness.
 Status: [Established]. Noether's theorem (1918) in a toy; the reading of it as the mark of a featureless source is ours.
 
 If nothing marks one place from another, motion cannot be lost: momentum is kept. If nothing marks
@@ -396,7 +396,7 @@ In one line: halve the unevenness and the law is twice as good; take it all away
 <summary><b>Level 3: <code>03_do_the_books_balance.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Do the books balance?
+"""Level 3 - Do the books balance?
 Status: [Proposed here]. Every measured value is published; the test is ours.
 
 If the source favoured nothing, then whatever can be counted for or against should add up to nothing
@@ -498,7 +498,7 @@ In one line: 3 of 5 books balance; matter wins by 6.1e-10 per ray of old light, 
 <summary><b>Level 4: <code>04_how_far_from_the_source.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - How far from the source.
+"""Level 4 - How far from the source.
 Status: [Proposed here]. The amounts are published or rounded; the measure is ours.
 
 Call something far from the source if many choices had to be made, and kept, before it could be
@@ -613,7 +613,7 @@ In one line: by choices used, a person is about 10^12 times further from the sou
 <summary><b>Level 5: <code>05_dimmer_or_the_same_light.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Dimmer, or the same light?
+"""Level 5 - Dimmer, or the same light?
 Status: [Proposed here]. The two models are standard in memory research; using them on the source is ours.
 
 If awareness comes in degrees, a faint experience is a DIM one: everything is seen, but blurred. If

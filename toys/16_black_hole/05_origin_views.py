@@ -38,7 +38,7 @@ from _phi import copy_of, majority_of, phi, xor_of  # noqa: E402
 M_SUN = 1.98847e30
 YEAR = 3.156e7
 HOLES = {"10 Msun": 10, "Sgr A*": 4.3e6, "M87*": 6.5e9, "TON 618": 4e10}
-TAU_INJURY = 2 / 3 / np.sqrt(30 * 9.80665 / 1.8)           # from toy 02
+TAU_INJURY = 2 / 3 / np.sqrt(30 * 9.80665 / 1.8)           # 52 ms, as toy 02's optimal strain gives
 
 
 def ledger(m):
@@ -62,7 +62,8 @@ def main(quick=False):
         print(f"{name:8s} {L['exp_smooth']:13.3g} s {0:7d} s {L['S_bits']:10.2g} {L['t_page'] / YEAR:8.2g} yr "
               f"{L['t_scr']:8.3g} s {L['t_price']:9.3g} s")
     print("smooth horizon: a stellar-mass hole kills before the horizon (0 s inside); supermassive ones")
-    print("allow seconds to hours of ordinary experience inside, ending in a ~0.3 s tidal finale.")
+    print("allow seconds to days of ordinary experience inside. The tides are first felt about")
+    print("0.29 s from the end and stop the brain about 0.05 to 0.06 s from it (toy 16.2).")
 
     nets = {
         "brain-like (recurrent majority)": [majority_of(1, 2, 3), majority_of(0, 2, 3),

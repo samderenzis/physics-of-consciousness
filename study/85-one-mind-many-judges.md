@@ -62,9 +62,11 @@ Yes, no, or no say about *this* picture (a dash). Orch OR and the last three spe
 
 - **[P]** The guess was that the best tests are the ones nobody can report. The link is -0.05, which is none. The guess was wrong because of the copy, which talks freely.
 - **[P]** The best three together, cortex removed, quiet empty mind and one-way copy, give 1.29 of the 3.32 bits it would take to pick out one theory in ten. **No set of tests on this list can finish the job.** Panpsychism and consciousness first answer yes to everything here, so nothing on the list can part them.
-- **[P]** Of the best four, only the quiet mind can be had on request in a healthy person. A survey found 1,403 people who describe pure awareness (Gamma & Metzinger 2021, section 43), and one teacher has been recorded in it (Winter et al. 2020).
+- **[P]** Of the best four, only the quiet mind can be had on request in a healthy person. A survey found 1,403 people who describe pure awareness (Gamma & Metzinger 2021, section 43), one teacher has been recorded in it (Winter et al. 2020), and so have 22 long-term meditators (Boly et al. 2024 [preprint]).
 
 **The experiment [P].** Practised meditators press a button on *leaving* a contentless state, never during it. In the seconds before, a magnetic pulse is given and its echo scored. The workspace, free energy, recurrent, higher-order and illusionist accounts, as read here, expect an echo like dreamless sleep. Integrated information, affect and Orch OR expect one like waking. If it comes out like waking, five theories must say why, and the likeliest answer is that the state wasn't empty. So the button should be followed at once by one question, always the same: was there anything there?
+
+**[C]** **Half of it has been done.** Boly and others (2024 [preprint]) recorded 22 long-term meditators of two traditions who clicked a mouse on coming out of such a state. The slow waves of dreamless sleep were missing: their strength was well below that of dreamless sleep. The fast waves that go with busy cells were low too, lower than in any other waking state they tried. The authors read it as a cortex that is awake and nearly silent, as integrated information expects. **[P]** That leans the way of waking. But no pulse was given, so the echo, which is what the theories disagree about, is still unmeasured. The comparison with sleep was partly between different people.
 
 ### One term further: relief at the edge
 
@@ -80,7 +82,7 @@ $$V=\frac{d\ln M}{dt}$$
 
 **What would prove it wrong.** Peace that comes while the margin is still *falling*. By this rule falling can only feel bad. Many people report calm during the fall itself, so either the margin was already turning, or the brain's estimate of it was, or the rule is wrong. **This may be its undoing already.** Accounts that place the calm in time would settle it, and those of [section 68](68-what-the-witnesses-say.md#68-what-the-witnesses-say) could be read for that.
 
-**Seen before.** Feeling as the logarithm of growing or shrinking options is in print (Balduzzi 2026, arXiv:2610.26350 [preprint], abstract read), and so is distance to the edge of survival, without the logarithm. The two joined, with the sum over a life, were not found.
+**Seen before.** Feeling as the rate at which a body's power to respond grows or shrinks, on a log scale, is in print (Balduzzi 2026, arXiv:2610.26350 [preprint], abstract read), and so is distance to the edge of survival, without the logarithm. The two joined, with the sum over a life, were not found.
 
 ### What the last two years did to the odds
 
@@ -395,7 +397,7 @@ def main(quick=False):
         says.append(s)
     yes, says = np.array(yes).T, np.array(says)
     bits = np.array([worth(yes[:, i]) for i in range(len(names))])
-    order = np.argsort(-bits)
+    order = np.argsort(-bits, kind="stable")
     for i in order:
         print(f"  {names[i]:20s} {bits[i]:.3f} bits, {'can' if says[i] else 'cannot'} tell you")
     print(f"  correlation of worth with being able to tell: {np.corrcoef(bits, says)[0, 1]:+.2f}")
@@ -566,7 +568,7 @@ def main(quick=False):
     share = np.exp(logodds - logodds.max(1, keepdims=True))
     share /= share.sum(1, keepdims=True)
     top = np.bincount(share.argmax(1), minlength=len(THEORIES)) / n
-    order = np.argsort(-np.median(share, 0))
+    order = np.argsort(-np.median(share, 0), kind="stable")
     for i in order:
         lo, mid, hi = np.percentile(100 * share[:, i], (5, 50, 95))
         print(f"  {THEORIES[i]:20s} net {e[:, i].sum():+.0f} from {int((e[:, i] != 0).sum())} results; share {mid:.0f} % ({lo:.0f} to {hi:.0f}); on top in {100 * top[i]:.0f} %")

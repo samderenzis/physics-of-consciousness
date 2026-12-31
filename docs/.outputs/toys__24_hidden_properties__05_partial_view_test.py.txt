@@ -8,19 +8,19 @@ Control, a 1-variable map seen in full: 0.0 % false neighbours with 1 coordinate
 Same network, two different intrinsic labellings: largest difference in any observable 0.0e+00
 
 consciousness as something already in physics, scored by whether it predicts
-    4 of 10 add a prediction:
+    5 of 10 add a prediction:
         the measurement step: an added coupling to Phi is bounded by the collapse measurements, so it predicts
-        Born-rule randomness: a bias is bounded at a hundredth of the two-path term, so a claim here is testable
+        Born-rule randomness: any extra interference term is bounded at a hundredth of the two-path one, so a claim here is testable
+        vacuum fluctuations: Keppler's zero-point-field proposal states a condition that could fail, though no laboratory bound pins it
         information and negentropy: the Landauer cost makes any information-moving claim pay an energy bill, which binds
         criticality: avalanche exponents differ between states, so a claim tied to them can fail
-    6 of 10 add a name only:
+    5 of 10 add a name only:
         the arrow of time: entropy production is already what it is; naming it experience changes no expectation
         the moving now: causal-set growth gives a becoming, but nothing differs from a block description
         entanglement and contextuality: no-signalling means a reinterpretation adds nothing an experiment could see
-        vacuum fluctuations: no proposal here survived a search of the literature, so there is nothing to score
         symmetry breaking: it explains structure appearing in stages and says nothing about experience
         the dark sector: its couplings are gravitational, so it cannot distinguish a brain from its atoms
-    the four that predict all do so for the same reason: each already carries a
+    four of the five that predict do so for the same reason: each already carries a
     measured bound, so an identification inherits the bound and can be wrong
-    the six that do not are not refuted, they are idle, which is a different fault
-    so 4 of ten identifications can be wrong, which is the test
+    the five that do not are not refuted, they are idle, which is a different fault
+    so 5 of ten identifications can be wrong, which is the test

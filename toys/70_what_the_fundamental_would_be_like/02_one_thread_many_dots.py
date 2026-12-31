@@ -1,4 +1,4 @@
-"""Level 1 - One thread, many dots.
+"""Level 2 - One thread, many dots.
 Status: [Proposed here]. The counting of loops is textbook; the use for minds is ours.
 
 Threads run up through a tall room and join up again, top to bottom, out of sight. People who
@@ -114,7 +114,7 @@ def main(quick=False):
     ax.set_ylim(40, 100)
     ax.set_xlabel("how much of the way round you watch, %")
     ax.set_ylabel("right about one or many, %")
-    ax.set_title("From inside, nobody can tell")
+    ax.set_title("From inside, it can hardly be told")
     faint_grid(ax)
     finish(fig, __file__, "One thread can look like a crowd, and no dot can find out by looking.")
 

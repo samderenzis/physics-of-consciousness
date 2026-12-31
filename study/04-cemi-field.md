@@ -16,7 +16,7 @@ and the amplitude of $N$ oscillating sources with phases $\phi_k$,
 
 $$A_N=\Big|\sum_{k=1}^{N}e^{i\phi_k}\Big|\ \approx\ \begin{cases}N & \text{synchronous}\\ \sqrt N & \text{random phases}\end{cases}$$
 
-- $\sigma$: tissue conductivity, 0.3 S/m for grey matter; $\mathbf p_k$: current dipole moment of neuron $k$, in A m; $r_k$: distance. A neural source is a current dipole and not a charge dipole, and putting A m into the $1/4\pi\varepsilon_0$ form does not even give V/m, which is the error this page carried until v1.3.0.
+- $\sigma$: tissue conductivity, 0.3 S/m for grey matter; $\mathbf p_k$: current dipole moment of neuron $k$, in A m; $r_k$: distance. A neural source is a current dipole and not a charge dipole, and putting A m into the $1/4\pi\varepsilon_0$ form does not even give V/m, so the two forms can't be swapped.
 - $A_N$: summed field amplitude; for $N=10^6$ synchrony gives a thousandfold stronger field (toy 4.1 shows the same $N$ against $\sqrt N$ scaling up to $N\approx3\times10^4$).
 
 Synchrony itself can arise through the field. Toy 4.4 uses the Kuramoto model, in which oscillators with spread of natural frequencies $\sigma$ (Gaussian) lock above a coupling $K_c=2\sigma\sqrt{2\pi}/\pi$; with $\sigma=1$ the toy finds the order parameter rising from 0.05 below $K_c=1.596$ to 0.98 at strong coupling.
@@ -31,7 +31,7 @@ Synchrony itself can arise through the field. Toy 4.4 uses the Kuramoto model, i
 
 - **[C]** Conscious perception should correlate with long-range synchrony more than with firing rate (McFadden 2020).
 - **[C]** Weak, phase-matched external fields should alter perception or decisions; the field needed should match the brain's endogenous field strength (about 1 mV/mm, and 2 to 4 mV/mm at the peaks of the slow oscillation in anaesthetised ferret cortex, Fröhlich & McCormick 2010).
-- **[C]** Disrupting field coupling without disrupting synapses should disrupt consciousness. Toy 4.3 prices it from both edges. A field above 1 mV/mm is such an intervention, and reaching it in a human brain needs 4 to 6 mA at the scalp, while conventional tACS and tDCS use 1 to 2 mA, so the usual dose falls short by a factor of 2 to 6 and a null below 4 mA tests the protocol rather than the theory. A second intracranial measurement puts the requirement lower: in ten epilepsy patients, 2 mA produced cortical fields reaching 0.8 V/m, which the authors call the lower limit of effectiveness in animal studies, so 1 mV/mm would take 2.5 mA, 1.6 to 2.4 times less than the first figure (Huang et al. 2017, abstract read). The likely reason is peak against target, since a peak somewhere in cortex is easier to reach than a stated field at a chosen place. Both readings are given because the conclusion survives either: a conventional 2 mA protocol falls short on both. The other edge cuts this theory: at a dose that does arrive, the field is changing spike timing directly, which every theory that cares about spiking also predicts, so a positive result is ambiguous as well. What separates them is the shape of the dose response, with the spiking change held fixed while the field's geometry is varied, and awareness expected to follow the geometry. That experiment has not been run, and this falsifier as it was written does not ask for it.
+- **[C]** Disrupting field coupling without disrupting synapses should disrupt consciousness. Toy 4.3 prices it from both edges. A field above 1 mV/mm is such an intervention, and reaching it in a human brain needs 4 to 6 mA at the scalp, while conventional tACS and tDCS use 1 to 2 mA, so the usual dose falls short by a factor of 2 to 6 and a null below 4 mA tests the protocol rather than the theory. A second intracranial measurement puts the requirement lower: in ten epilepsy patients, 2 mA produced cortical fields reaching 0.8 V/m, which the authors call the lower limit of effectiveness in animal studies, so 1 mV/mm would take 2.5 mA, 1.6 to 2.4 times less than the first figure (Huang et al. 2017, abstract read). The likely reason is peak against target, since a peak somewhere in cortex is easier to reach than a stated field at a chosen place. Both readings are given because the conclusion survives either: a conventional 2 mA protocol falls short on both. The other edge cuts this theory: at a dose that does arrive, the field is changing spike timing directly, which every theory that cares about spiking also predicts, so a positive result is ambiguous as well. What separates them is the shape of the dose response, with the spiking change held fixed while the field's geometry is varied, and awareness expected to follow the geometry. That experiment has not been run, and it is what this falsifier asks for.
 - **[C]** The brain's own field should act on its own neurons at its own strength, which is the step everything else here needs. The test is to take the field away and leave the synapses alone: record from cortex, play back an equal and opposite field, and watch the rhythm. In ferret slices, feedback of that kind cut the field's peak from 0.95 to 0.46 mV/mm and made the lengths of the rhythm's active and silent phases vary 11 % more (Fröhlich & McCormick 2010, 8 slices). **Refuted** if the same halving in an intact, awake cortex leaves spike timing and the rhythm's regularity unchanged in a sample that would have shown that 11 % at 80 % power. This tests whether the field matters at all, and scalp stimulation does not test it.
 
 ### Evidence for
@@ -48,9 +48,10 @@ Vöröslakos et al. (2018) measured both halves of it in the same study, accordi
 
 - **Peer-reviewed.** **[E]** At least 1 mV/mm is needed to change neuronal spiking and
   subthreshold currents, measured with intracellular and extracellular recordings in rats.
-- **Peer-reviewed.** **[E]** Applying current to the shaved scalp instead of under it lost
-  80 $\pm$ 5 % of it, and the loss did not depend on the intensity: 2.14 mV/mm per mA
-  transcutaneously against 17.01 mV/mm per mA subcutaneously, in 20 preparations each.
+- **Peer-reviewed.** **[E]** In rats, applying current to the shaved scalp instead of under it
+  lost 80 $\pm$ 5 % of it, and the loss did not depend on the intensity: a median of 2.14 mV/mm
+  per mA through the skin against 17.01 mV/mm per mA under it, in 20 preparations each. The
+  medians alone would give 87 %. In human cadavers the loss was about 75 %.
 - **Peer-reviewed.** **[E]** In human cadavers the same comparison put the requirement at 4 to
   6 mA applied at the scalp to reach 1 mV/mm in brain tissue, and in living volunteers more
   than 4.5 mA was needed before occipital alpha amplitude moved reliably.
@@ -75,8 +76,8 @@ untested rather than failed, and this section's status stays where it is.
 The 1 mV/mm figure reads as a quirk of one experiment until you ask what sets it. A neuron is
 a measuring instrument, and no instrument resolves a signal below its own noise in a single
 look. Comparing the two needs a conversion: how far a field of 1 mV/mm moves the voltage across
-a neuron's membrane. This page guessed that until 26 December 2026, by taking the drop across a
-10 µm cell body, which is 0.01 mV. It has been measured, and the answer is about twelve times
+a neuron's membrane. The drop across a 10 µm cell body would be 0.01 mV.
+It has been measured, and the answer is about twelve times
 larger, because a neuron is not a ball: its dendrites run for hundreds of micrometres and the
 whole cell collects the field along them.
 
@@ -133,15 +134,10 @@ whole cell collects the field along them.
 
 What this settles. The measured threshold for spiking, 1 mV/mm, does sit where a neuron's own
 noise is: the measured noise is 1.6 to 4.5 mV/mm at the CA1 coupling and 0.8 to 2.2 at the ferret
-one. What sets it is ion channels and synapses, not $k_BT$. This page used to say that the threshold
-fell in the middle of the thermal range, an agreement between two routes that share no
-assumptions, and that agreement was made by the 10 µm guess and is withdrawn. The threshold is
-still a property of tissue and not of the stimulator, so better electrodes will not lower it.
+one. What sets it is ion channels and synapses, not $k_BT$. The threshold is
+a property of tissue and not of the stimulator, so better electrodes will not lower it.
 
-It also changes this section's own position, in the theory's favour. Until 26 December 2026 this
-page said the brain's own field was below the real floor by about forty times on the kinder
-reading, and that any version of the theory needing the field to carry much influence was asking
-for something the arithmetic did not allow. Both statements are withdrawn. The field is
+This speaks in the theory's favour. The brain's own field is
 within a factor of a few of one cell's noise, on one side or the other, and networks have been
 seen to respond at two to four times less than the 1 mV/mm used here. So the physical step the
 theory needs, that the field can act back on the neurons making it, is open and has slice evidence
@@ -190,7 +186,7 @@ something else.
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -350,7 +346,7 @@ disordered: |E| at 1 cm = 9.277e-07, at 1 m = 1.604e-12 (ratio 5.8e+05)
 
 ![the field of a neural assembly: superposed dipoles, aligned versus disordered](../figures/04_cemi_field/02_dipole_field_map.png)
 
-*Limits:* Point dipoles in free space; no skull, tissue anisotropy or real geometry.
+*Limits:* Point dipoles in a uniform conducting medium; no skull, tissue anisotropy or real geometry.
 
 </details>
 

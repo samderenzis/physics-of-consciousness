@@ -26,9 +26,15 @@ What it would cost
   one in a hundred                          551 experiencers     8.6 years across 25 hospitals
 
   The headline is the first row: 29 experiencers, which is 0.5 years
-  across a 25-hospital network. That is the scale of studies
-  that have already run. The expensive part of this field has never
-  been the sample size; it has been that nobody placed a target fact.
+  across a 25-hospital network, on those textbook rates.
+
+  What the studies that really tried got:
+    AWARE      2060 arrests, 101 interviewed, 9 experiencers: 0.44 per 100 arrests against 2.55 assumed
+              at that yield 29 experiencers takes 6,638 arrests, 2.7 years of every arrest in the network
+    AWARE II    567 arrests,  28 interviewed, 6 experiencers: 1.06 per 100 arrests against 2.55 assumed
+              at that yield 29 experiencers takes 2,740 arrests, 1.1 years of every arrest in the network
+  So the sample size is a large part of the cost after all. The other
+  part is that nobody has placed a target fact.
 
 What each outcome would mean
 

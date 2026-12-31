@@ -6,20 +6,20 @@ weak here as gravity does. What size would R have to be?
   true scale 1 TeV
     n = 1: R = 1.17e+12 m   excluded by the solar system
     n = 2: R = 0.00048 m   excluded: 12 times the torsion-balance reach
-    n = 3: R = 3.57e-09 m   1.08e+04 times smaller than any test reaches
-    n = 4: R = 9.74e-12 m   3.96e+06 times smaller than any test reaches
-    n = 6: R = 2.65e-14 m   1.45e+09 times smaller than any test reaches
+    n = 3: R = 3.57e-09 m   1.08e+04 times under the balance's reach, but excluded by colliders
+    n = 4: R = 9.74e-12 m   3.96e+06 times under the balance's reach, but excluded by colliders
+    n = 6: R = 2.65e-14 m   1.45e+09 times under the balance's reach, but excluded by colliders
 
   true scale 10 TeV
     n = 1: R = 1.17e+09 m   excluded by the solar system
-    n = 2: R = 4.8e-06 m   8.03 times smaller than any test reaches
-    n = 3: R = 7.69e-11 m   5.02e+05 times smaller than any test reaches
-    n = 4: R = 3.08e-13 m   1.25e+08 times smaller than any test reaches
-    n = 6: R = 1.23e-15 m   3.13e+10 times smaller than any test reaches
+    n = 2: R = 4.8e-06 m   8.03 times under the balance's reach
+    n = 3: R = 7.69e-11 m   5.02e+05 times under the balance's reach
+    n = 4: R = 3.08e-13 m   1.25e+08 times under the balance's reach
+    n = 6: R = 1.23e-15 m   3.13e+10 times under the balance's reach
 
-So the picture is measurable for n = 2 and unmeasurable from n = 3 up,
-which is the shape of every dilution story: it predicts something only
-while the hidden volume is large enough to be ruled out.
+So a balance tests n = 2 and colliders test the rest, and every version at
+1 TeV is gone. That is the shape of every dilution story: it predicts
+something only when it names a scale, and then it can be ruled out.
 
 Read as an analogy, the arithmetic says what such an account owes.
 Two numbers fix everything: a true scale and a volume. Fix the apparent

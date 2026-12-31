@@ -1,7 +1,7 @@
 """Level 5 - does the reception rule change what a multiverse predicts?
 Status: [Proposed here] (labels as in the README's label table).
 
-Weinberg used observer selection to predict a small cosmological constant
+Weinberg used observer selection to set an upper limit on the cosmological constant
 (section 19). This toy repeats the logic with a simple model and asks what
 changes if one consciousness is received by universes under different rules.
 

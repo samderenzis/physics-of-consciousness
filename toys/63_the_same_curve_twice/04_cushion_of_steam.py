@@ -1,4 +1,4 @@
-"""Level 2 - numb with shock: the boiling curve as a curve of feeling.
+"""Level 4 - numb with shock: the boiling curve as a curve of feeling.
 Status: [Proposed here] (labels as in the README's label table).
 
 Drop water on a hot pan and it boils off at once. On a much hotter pan it skates about for a minute,

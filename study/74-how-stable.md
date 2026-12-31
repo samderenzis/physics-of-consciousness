@@ -6,7 +6,7 @@
 
 > Wouldn't consciousness have to be highly stable, fundamentally? It could also be that it is not highly stable, or that there is something beyond those two.
 
-This section takes all three. It sets twelve kinds of thing side by side, gives them the same two nudges, and then follows what a steady base would mean for consciousness itself.
+This section takes all three. It sets fifteen kinds of stability side by side, gives twelve small models the same two nudges, and then follows what a steady base would mean for consciousness itself.
 
 - **If it lies beneath time, it is more than stable.** A stable thing resists change. This couldn't have any. That trait is forced, not guessed ([section 70](70-what-the-fundamental-would-be-like.md#70-what-a-fundamental-consciousness-would-be-like)).
 - **The best fit has two layers.** A base that never changes, and awareness on top that keeps itself going, like a flame. A coin flip, a drug or a blow reaches the flame ([section 78](78-does-the-coin-reach.md#78-does-the-coin-reach-consciousness-or-only-awareness) follows the coin). The author's split between consciousness and awareness is just this.
@@ -205,14 +205,15 @@ $$\text{news}=I(\text{base};\text{brain})=0\ \text{ bits if the base never chang
 <summary><b>Level 1: <code>01_one_nudge_twelve_kinds.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - One nudge, twelve kinds of thing.
+"""Level 1 - One nudge, twelve kinds of thing.
 Status: [Proposed here]. Each little model is textbook; lining them up as forms of the source is ours.
 
 Twelve things get the same two nudges, a small one (0.02) and a large one (3). Every run has a twin
 that is left alone, with the same luck. A nudge leaves a lasting change if, long afterwards, the
 two differ by more than a half. We also ask whether the thing changes when nobody touches it.
 Two rows need no sums: something outside time has no afterwards, and something undecided is, by
-definition, settled by the first thing that asks.
+definition, settled by the first thing that asks. Two more, the kept amount and the thing with no
+handle, can come out only one way, because what is asked about cancels in the sum.
 """
 import os
 import sys
@@ -502,7 +503,7 @@ In one line: with 20,000 sides the sliver settles at 10.0 % and wobbles by 2.9 %
 <summary><b>Level 3: <code>03_the_rail.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The rail: acting without being acted on.
+"""Level 3 - The rail: acting without being acted on.
 Status: [Established] mechanics; the use for consciousness is ours.
 
 "What can't be affected can't affect anything." Is that so? A ball of weight 1 meets a smooth rail
@@ -599,7 +600,7 @@ In one line: a rail a billion times heavier turns the ball by 90 degrees and tak
 <summary><b>Level 4: <code>04_how_much_give.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - How much give?
+"""Level 4 - How much give?
 Status: [Proposed here]. The two ends come from section 51, which rests on animal recordings.
 
 A base that never changes is the same whether you are awake or asleep, so nothing that happens can
@@ -627,7 +628,7 @@ SMALLEST, ROOM = 0.000987, 0.69
 
 def news(strength, change, samples, gen):
     """Bits that pass from the base to what the brain does: correlation turned into bits."""
-    base = strength * (1 + change * gen.choice([-1.0, 1.0], samples))
+    base = strength * (1 + change * gen.normal(size=samples))
     out = base + gen.normal(size=samples)
     if base.std() < 1e-12:
         return 0.0
@@ -687,9 +688,9 @@ How much give?
 
    bits of news passed on, by how strong the base is and how much it changes
    strength     never changes     changes by 1 %     changes by 100 %
-         1         0.000              0.000              0.497
-       100         0.000              0.498              6.644
-    10,000         0.000              6.643             13.286
+         1         0.000              0.000              0.501
+       100         0.000              0.502              6.638
+    10,000         0.000              6.648             13.284
 
    room for a push that does something and hasn't been noticed: from 1 to 26 times the smallest that counts
 
@@ -716,8 +717,8 @@ In one line: a base with no give passes on 0 bits however strong it is; one with
 <summary><b>Level 5: <code>05_the_same_person.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The same person all along.
-Status: [Proposed here]. A made-up self, set to fade at a rate that suits published personality scores.
+"""Level 5 - The same person all along.
+Status: [Proposed here]. A made-up self that fades at a rate chosen here.
 
 Most people feel that they are the same person at 80 as at 8. Does that need a part that never
 changes? Here a self is 2,000 traits that each drift a little every day, so likeness falls as

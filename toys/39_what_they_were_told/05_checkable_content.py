@@ -19,6 +19,13 @@ SURVIVE_TO_INTERVIEW = 0.15
 NDE_RATE = 0.17                 # of survivors, the middle of the reported range
 NETWORK = 25                    # hospitals in a study like AWARE-II
 
+# What the two studies that really tried got: arrests, people interviewed in full, and
+# experiencers among them (Parnia et al. 2014, 9 % of 101; Parnia et al. 2023, 6 of 28).
+REAL_STUDIES = (
+    ("AWARE", 2060, 101, 9),
+    ("AWARE II", 567, 28, 6),
+)
+
 
 def z_for(tail):
     """Normal deviate for a one-sided tail, by bisection on erfc."""
@@ -120,9 +127,19 @@ def sizing_block():
     best = rows[0]
     print(f"  The headline is the first row: {best[1]} experiencers, which is"
           f" {best[2]:.1f} years")
-    print(f"  across a {NETWORK}-hospital network. That is the scale of studies")
-    print("  that have already run. The expensive part of this field has never")
-    print("  been the sample size; it has been that nobody placed a target fact.")
+    print(f"  across a {NETWORK}-hospital network, on those textbook rates.")
+    print()
+    print("  What the studies that really tried got:")
+    for name, arrests, talked, found in REAL_STUDIES:
+        need = best[1] * arrests / found
+        print(f"    {name:9s} {arrests:5d} arrests, {talked:3d} interviewed,"
+              f" {found} experiencers: {100.0 * found / arrests:.2f} per 100 arrests"
+              f" against {per_hospital:.2f} assumed")
+        print(f"              at that yield {best[1]} experiencers takes"
+              f" {need:,.0f} arrests, {need / ARRESTS_PER_HOSPITAL / NETWORK:.1f}"
+              " years of every arrest in the network")
+    print("  So the sample size is a large part of the cost after all. The other")
+    print("  part is that nobody has placed a target fact.")
     return per_hospital, rows
 
 

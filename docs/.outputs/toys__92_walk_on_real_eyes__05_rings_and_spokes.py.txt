@@ -1,0 +1,7 @@
+Rings and spokes: a test anyone can do on a screen, tried on made-up people first
+  made-up person    exact settings     1 rounds   2 rounds   4 rounds   8 rounds  14 rounds   (settings that miss by 20 %)
+  level ground             0           -25+-65    -17+-46    -13+-31     -7+-22     -7+-18 
+  1994 formula           -45           -74+-71    -79+-54    -63+-32    -50+-20    -49+-18 
+  a globe                147           130+-62    128+-39    139+-24    145+-17    147+-13 
+  Four rounds are 96 settings and leave about 31 degrees of doubt either way.
+  To see a turn of 91 halve between two ways of judging, at two standard errors: about 15 rounds of each way.

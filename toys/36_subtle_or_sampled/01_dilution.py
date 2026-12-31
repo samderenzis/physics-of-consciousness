@@ -19,10 +19,12 @@ each against the shortest distance at which the inverse-square law has been
 tested, which section 22 gives as 38.6 micrometres from a torsion balance.
 
 The result is the useful part of the analogy, and it cuts against the idea as
-often as for it. One extra dimension is excluded by the solar system, by thirteen
-orders. Two are excluded by the torsion balance. From three upward the required
-size drops below anything a laboratory reaches, so the picture survives only by
-becoming unmeasurable, which is the same fate a diluted consciousness would face.
+often as for it. One extra dimension is excluded by the solar system. Two are
+excluded by the torsion balance at a true scale of 1 TeV. From three upward the
+size drops below anything a balance reaches, and colliders take over: ATLAS (2021)
+excludes true scales below 11.2 TeV for two dimensions and 5.9 TeV for six. The
+picture survives only by moving its scale up, which is what a diluted
+consciousness that names no scale does from the start.
 
 What the analogy says, read honestly, is that a dilution story owes two numbers:
 a true scale and a volume. Give both and it predicts a deviation at a stated
@@ -39,6 +41,7 @@ HBARC = 1.97327e-7       # eV m
 M_PL = 2.435e27          # eV, the reduced Planck mass, section 23's convention
 TORSION = 38.6e-6        # m, shortest distance the inverse-square law is tested to
 SOLAR = 1.0e9            # m, a generous bound from solar-system dynamics
+LHC_TEV = 5.9            # TeV, ATLAS 2021's weakest published bound (six dimensions; 11.2 for two)
 DIMENSIONS = (1, 2, 3, 4, 6)
 SCALES_TEV = (1.0, 10.0)
 
@@ -63,14 +66,16 @@ def dilution_block():
             elif r > TORSION:
                 verdict = f"excluded: {r / TORSION:.0f} times the torsion-balance reach"
             else:
-                verdict = f"{TORSION / r:.3g} times smaller than any test reaches"
+                verdict = f"{TORSION / r:.3g} times under the balance's reach"
+                if tev < LHC_TEV:
+                    verdict += ", but excluded by colliders"
             print(f"    n = {n}: R = {r:.3g} m   {verdict}")
             if tev == 1.0 and n == 2:
                 two = r
         print()
-    print(f"So the picture is measurable for n = 2 and unmeasurable from n = 3 up,")
-    print(f"which is the shape of every dilution story: it predicts something only")
-    print(f"while the hidden volume is large enough to be ruled out.\n")
+    print("So a balance tests n = 2 and colliders test the rest, and every version at")
+    print("1 TeV is gone. That is the shape of every dilution story: it predicts")
+    print("something only when it names a scale, and then it can be ruled out.\n")
     return two
 
 

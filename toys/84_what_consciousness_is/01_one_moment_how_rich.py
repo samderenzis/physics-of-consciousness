@@ -57,7 +57,7 @@ def main(quick=False):
     ax.set(xlabel="how much is settled in the moment, bits", ylabel="how long the moment lasts")
     ax.axhline(300, color=SOFT, lw=0.8, ls=":")
     faint_grid(ax)
-    finish(fig, __file__, "Choosing between two ways or a million takes gravity the same time. A moment has a length and no depth", 74)
+    finish(fig, __file__, "Two ways or a million, gravity settles it in much the same time. A moment has a length and no depth", 74)
 
 
 if __name__ == "__main__":

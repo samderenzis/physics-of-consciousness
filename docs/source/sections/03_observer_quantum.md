@@ -30,7 +30,7 @@ For strong collapse ($\gamma\gg\Omega$) the transitions between conscious states
 
 ### What it shares with the telepathy sections [S]
 
-This section and section 22 both touch the same measured constraint: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds the normalised three-path term below a hundredth of the two-path term (Sinha et al. 2010; $\kappa=0.0034\pm0.0038$ on the attenuated-laser run, read in full for this study). Until v1.8.2 this subsection read that one number as constraining both areas at once, concluded that an observer-collapse mechanism could not be the carrier for the telepathy sections, and offered a tighter multi-path measurement as the joint falsifier. None of that follows. The Sorkin parameter bounds one specific kind of departure, multi-path interference, and is an approximate measure of Born-rule violation rather than a general one, so it does not bound a mind biasing which outcome occurs: a bias that produced no extra interference would leave $\kappa$ untouched. What the two sections share is a suggestive overlap and not a joint limit. A joint falsifier would need an experiment that bounds outcome bias itself, and neither section cites one. Section 20 has the nearest thing, the experiments that asked random devices to lean, and they found no such bias.
+This section and section 22 both touch the same measured constraint: how far the probabilities of quantum outcomes may depart from the Born rule. The three-slit experiment bounds the normalised three-path term below a hundredth of the two-path term (Sinha et al. 2010; $\kappa=0.0034\pm0.0038$ on the attenuated-laser run, read in full for this study). It is tempting to read that one number as constraining both areas at once. It does not. The Sorkin parameter bounds one specific kind of departure, multi-path interference, and is an approximate measure of Born-rule violation rather than a general one, so it does not bound a mind biasing which outcome occurs: a bias that produced no extra interference would leave $\kappa$ untouched. What the two sections share is a suggestive overlap and not a joint limit. A joint falsifier would need an experiment that bounds outcome bias itself, and neither section cites one. Section 20 has the nearest thing, the experiments that asked random devices to lean, and they found no such bias.
 
 ### Predictions and falsifiers
 
@@ -66,7 +66,7 @@ The second is a consequence. Every idea here that lets noticing change the odds,
 
 **Strongest case.** Nobody has a settled account of what a measurement is, and tests with ever better stand-ins for an observer keep showing that "everyone's facts are simply facts" can't be held together with two other plain assumptions.
 
-**Worst problem.** It must choose. Either noticing changes nothing, and the idea can't be tested, or it changes something, and messages outrun light.
+**Worst problem.** It must choose. If noticing changes the odds of an outcome, messages outrun light. If it only ends a superposition and leaves the odds alone, no message gets through and the idea can be tested, but then it must say what counts as noticing and why a watched brain doesn't freeze.
 
 **One term further.** Toy 84.2 gives outcomes a pull toward being noticed and sizes the search. **[P]**
 
@@ -78,11 +78,11 @@ Against the [physics held fixed](#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
-| F1 to F6 for the interpretations (von Neumann's movable cut, QBism, relational views) | F5, only in consciousness-dependent collapse models (Chalmers & McQueen 2021): a collapse rate set by a measure of consciousness predicts departures from unitary evolution in brain-like systems. | New dynamics that no experiment has seen; Wigner's-friend tests constrain the joint assumptions but have found no departure. |
+| F1 to F6 for the interpretations (von Neumann's movable cut, QBism, relational views) | F5, only in consciousness-dependent collapse models (Chalmers & McQueen 2021): a collapse rate set by a measure of consciousness predicts departures from unitary evolution in brain-like systems. A version in which noticing shifts the odds also bends F1 and F2 (section 84, toy 84.2). | New dynamics that no experiment has seen; Wigner's-friend tests constrain the joint assumptions but have found no departure. |
 
 ### In light of the others
 
-**What only this view says.** Consciousness takes part in measurement itself: on the von Neumann-Wigner reading it completes the collapse, and in the Chalmers-McQueen model the collapse rate is $\gamma=\lambda\Delta\Phi^2$. It is the only view in which mind acts on physics rather than riding on it, and so the only one with a direct bench-top test of mind on matter.
+**What only this view says.** Consciousness takes part in measurement itself: on the von Neumann-Wigner reading it completes the collapse, and in the Chalmers-McQueen model the collapse rate is $\gamma=\lambda\Delta\Phi^2$. Of the theories in Part I it is the only one in which mind acts on physics rather than riding on it, and so the only one of them with a direct bench-top test of mind on matter.
 
 **What it shares.** With section 1, that collapse is real and tied to mind (in the opposite direction). With section 2, $\Phi$ as the variable that decides. With section 12, QBism and relational quantum mechanics also put observers at the centre, without requiring that they be conscious. Adlam's relational version meets its own combination problem (section 7). The double-slit and random-generator studies of section 20 are this view's experiments.
 

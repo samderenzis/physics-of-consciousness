@@ -29,7 +29,7 @@ ARGUMENTS = (
     ("for", "argument", "Physics gives relations, so something must carry the intrinsic nature",
      "A physics whose terms are not relational, or a reason none is needed"),
     ("for", "argument", "Awareness is reported as always present, with no off state from inside",
-     "A report of its absence from inside, which is a contradiction in terms"),
+     "A report of its absence that cannot be a lost memory (section 43 has reports of gaps)"),
     ("for", "argument", "Strong emergence has no accepted example anywhere else in nature",
      "One uncontested case of a genuinely new power emerging from arrangement"),
     ("against", "experiment", "Anaesthesia, lesions and drugs change experience by changing tissue",

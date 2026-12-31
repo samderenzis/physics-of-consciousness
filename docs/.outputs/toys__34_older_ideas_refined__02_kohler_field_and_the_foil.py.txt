@@ -24,13 +24,13 @@ the tangential field is back to half at 167 micrometres, which is 6.7 % of corti
   is the component running along pyramidal apical dendrites
 
 what the 1951 result can and cannot support
-  it removed the tangential field in the top 7 % of the cortical sheet
-  and left it standing, within a few per cent, in the other 93 %
+  it more than halved the tangential field in the top 7 % of the cortex's depth
+  and left at least half of it standing in the other 93 %, nearly all of it below half a millimetre
   a field account that puts the work at any depth below 0.17 mm predicts exactly what was seen
-  so the experiment refuted the surface version and was read as refuting all of them
-  the refined claim states a depth and a component, which makes it testable: a
-  conductor spanning the full 2.5 mm, not a foil on the pia, is the
-  experiment the theory has still not had, and it is the same shielding logic
-  section 62 applies to a telepathic carrier
+  so the foil refuted the surface version and was read as refuting all of them
+  the refined claim states a depth and a component, which makes it testable by
+  conductors through the full 2.5 mm. About a dozen pins were tried in 1951, with
+  no loss of sight and no check that they disturbed the field; closely spaced ones,
+  with the field measured, are the experiment still owed
   the threshold the shunt has to cross is section 4's 1 mV/mm, which is
   a property of tissue, so a weaker field is not rescued by a better conductor

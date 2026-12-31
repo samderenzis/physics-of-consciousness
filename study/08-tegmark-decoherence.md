@@ -31,7 +31,7 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 
 - **[E]** Any claimed quantum effect relevant to consciousness must show coherence times near neural timescales in warm tissue. Measuring such times directly would refute the objection. **Sized here:** the gap is this section's own central figure and the falsifier had not stated it. Tegmark's $10^{-13}$ to $10^{-20}$ s against 1 to 100 ms of neural dynamics is 10 orders of magnitude at the most favourable reading of both and 19 at the least, so a measurement refutes the objection only if it closes at least 10 (**Derived here**).
 - **[C]** Photosynthesis and bird navigation are the two places where quantum effects in warm biology have been claimed to matter (section 12). If either turns out to rely on coherence lasting far longer than a decoherence estimate for its own environment gives, the method behind the estimates needs revising, not only their inputs.
-- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 13 or more in temperature, which is the shallowest the measured $Q_{10}$ values allow once the one published uncertainty is carried through, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.3 to 1.1 eV those same values imply on that reading. Both thresholds stood higher, at 20 and at 0.6 to 1.2 eV, until v1.8.2: each floor came from the central $Q_{10}$ values alone, and the 0.6 was already wrong there, since the lowest of the three central energies is 0.54 eV. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
+- **[C]** The temperature argument above is falsified by either of two measurements: a decoherence channel in tissue whose coherence time has an effective exponent of 13 or more in temperature, which is the shallowest the measured $Q_{10}$ values allow once the one published uncertainty is carried through, or a demonstration that the step a given quantum proposal needs in order to prepare or read its state has an activation energy well below the 0.3 to 1.1 eV those same values imply on that reading. A proposal can also answer it rather than refute it, by conceding that cooling kills the chemistry that serves the coherent state rather than the coherence; that answer costs it the claim that the quantum step is where consciousness lives, since the temperature data then bear only on the classical machinery.
 - **[S]** The perceptronium principles predict that systems lacking any one of them (for example, a highly integrated but memory-less system) are not conscious; this is not yet testable.
 
 ### Evidence for
@@ -43,12 +43,13 @@ The formula also fixes how the estimate answers to temperature. At fixed ion den
 ### Criticism
 
 - Tegmark's estimate assumes a memoryless (Markovian) environment. A 2026 single-author preprint argues that a bath with a correlation time $\tau_c$ gives quadratic short-time decay and a decoherence time growing like $\sqrt{\tau_c}$; for neuronal cytoplasm ($\tau_c\sim10^{-14}$ to $10^{-13}$ s) this changes nothing, while for microtubules it depends on a memory time nobody has measured (Dewan 2026, arXiv:2601.07689 [preprint]). Treat as a preprint needing checking.
+- **The temperature rule itself is disputed.** Hagan, Hameroff and Tuszynski (2002, abstract read) objected that a coherence time which grows with heat goes against what is seen in real coherent systems, and took it as a sign that Tegmark's formula doesn't fit here. So "cooling shortens this time" holds for his formula alone. The argument from cooling in this section survives, because it allows either direction and needs only that the change is small.
 - Defenders of Orch OR argue Tegmark modelled the wrong superposition (a whole soliton rather than electrons or nuclear spins).
 - The perceptronium principles are proposals without a derivation of which principles are necessary.
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -81,7 +82,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 ```python
 """Level 1 - Tegmark's (2000) estimate, and how it answers to temperature.
-Status: [Established] for the published figures, [Conjecture] for the comparisons drawn from them.
+Status: [Established] for the published figures, [Proposed here] for the comparisons drawn from them.
 
 A neuron that is "firing" and "not firing" at once differs in where about
 N ~ 1e6 Na+ ions are. Collisions with other ions in the warm, wet brain
@@ -231,8 +232,8 @@ def main(quick=False):
                                                              slope_hi / n_coulomb]
     print(f"  across every interval and that spread: ratio {min(ratios_all):.0f} to"
           f" {max(ratios_all):.0f}, Ea {min(eas_all):.2f} to {max(eas_all):.2f} eV")
-    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, below the 20 this"
-          f" section's falsifier asked a decoherence channel to reach")
+    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, which is why this"
+          f" section's falsifier asks a decoherence channel for 13 or more")
     drop = metabolic_drop()
     print(f"  37 C -> 17.8 C: cerebral oxygen consumption falls {drop:.1f}-fold"
           f" (to {100 / drop:.0f} % of normal)")
@@ -289,7 +290,7 @@ how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
   those three ratios use the central Q10 values. Only the 13 to 7 C value is published with a spread, Q10 = 2.19 +/- 0.59:
     Ea = 0.32 to 0.71 eV, slope = 13.3 to 28.9, ratio = 8.9 to 19.3 against 14.8 at the central value
   across every interval and that spread: ratio 9 to 30, Ea 0.32 to 1.12 eV
-  at the low end of that spread the slope is 13.3, below the 20 this section's falsifier asked a decoherence channel to reach
+  at the low end of that spread the slope is 13.3, which is why this section's falsifier asks a decoherence channel for 13 or more
   37 C -> 17.8 C: cerebral oxygen consumption falls 9.0-fold (to 11 % of normal)
   against a factor of 1.10 in either coherence time
   kT itself is 0.027 eV, so every decoherence slope here
@@ -298,7 +299,7 @@ how steeply brain function answers to it (Michenfelder & Milde 1991, 1992)
 
 ![Tegmark's (2000) estimate, and how it answers to temperature](../figures/08_tegmark_decoherence/01_ion_decoherence_time.png)
 
-*Limits:* Order-of-magnitude estimate from Tegmark (2000); the critique by Hagan et al. is discussed in the text, not modelled. The temperature comparison holds the ion density and the number of displaced ions fixed, which ignores the 0.2 % that water's density changes over this range, and it treats two channels as bracketing the possibilities, which no measurement in tissue establishes. The three Q10 values come from dogs and from oxygen consumption, not from a human conscious state. The spectral-exponent figures come from two abstracts, one of which does not say over which band the exponent was fitted, so the toy states that comparison per decade of frequency rather than per band; the relaxation reading of an exponent near 2 is a reading, not a measurement, since neither paper's abstract reports a knee.
+*Limits:* Order-of-magnitude estimate from Tegmark (2000); the critique by Hagan et al. is discussed in the text, not modelled. The temperature comparison holds the ion density and the number of displaced ions fixed, which ignores the 0.2 % that water's density changes over this range, and it treats two channels as bracketing the possibilities, which no measurement in tissue establishes. The three Q10 values come from dogs and from oxygen consumption, not from a human conscious state.
 
 </details>
 

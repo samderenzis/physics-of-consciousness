@@ -83,7 +83,7 @@ def main(quick=False):
     d_scale, p_scale = scale(12)
     d_col, p_col, names = colours(4 if quick else 5, 30 if quick else 10)
     m_ring, m_scale, m_col = misfits(d_ring, p_ring), misfits(d_scale, p_scale), misfits(d_col, p_col)
-    order = np.argsort(m_col)
+    order = np.argsort(np.round(m_col, 9), kind="stable")     # equal misfits keep their listed order on every machine
     print(f"  candidate relabellings: ring {len(p_ring)}, scale {len(p_scale)}, real colours {len(p_col)}")
     print("  best false relabellings of real colours, root-mean-square misfit as a share of the largest distance:")
     for k in order[1:5]:

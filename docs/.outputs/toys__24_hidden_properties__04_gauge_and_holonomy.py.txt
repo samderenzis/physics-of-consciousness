@@ -1,5 +1,5 @@
 Random gauge change on a 32x32 lattice: 100 % of link values change;
-  largest change of any plaquette phase 4.4e-15 rad; of a 16x16 loop 7.1e-15 rad
+  largest change of any plaquette phase: rounding only; of a 16x16 loop: rounding only
   enclosed flux 0.00 h/e: pattern shifted by 0.00 of a fringe (0.0 microradians), field on the paths = 0
   enclosed flux 0.25 h/e: pattern shifted by 0.25 of a fringe (12.5 microradians), field on the paths = 0
   enclosed flux 0.50 h/e: pattern shifted by 0.50 of a fringe (25.0 microradians), field on the paths = 0

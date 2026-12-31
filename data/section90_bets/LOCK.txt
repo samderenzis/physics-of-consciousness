@@ -1,0 +1,13 @@
+072b91a1f3d75983985c37258886747cfffb508fbaa2c9d70d82ea39096269f0  ledger.tsv
+4049b7aad9a2e64638f6ddebe6600de6e1e74358794b4252cd5868cc005c8267  rules.md
+Thu Dec 31 03:28:11 UTC 2026
+378c9cb91339aa626cbd8d249e3398b1ce54afb55f858c2e551282ba349bcc50  scores.tsv
+50418e646a0f1754c0fab0b24e5f6260df769b65480d4cca001b84087829c931  rank.py
+scores locked Thu Dec 31 03:29:42 UTC 2026. Seven ideas tie at 9; top five by rule are B06 C10 A12 C09 B08. Decided now, before any push: all seven at 9 are pushed (B07, C18 added), then A01.
+34399efc4efa47cfe620c57d71e7a7f240f8d06e5ee7ec25040a3be6f0fa9238  pass-marks.md
+Thu Dec 31 03:31:02 UTC 2026
+3c6c1f2a3b0ba7a706b08ec661cee174abf57062f5c4fe7890245dd03c7452e9  pass-marks.md
+3cb7493157d6789a150a755d29c0eb4468ade7d7e03c213dc209c6fbb1a73db2  settle.py
+Thu Dec 31 03:33:21 UTC 2026
+c16e7fdc52ec6ee49a3999c36a5adedd9f3acbcf6bf661ac7dde72204e25ff9b  pass-marks.md
+Thu Dec 31 03:34:23 UTC 2026

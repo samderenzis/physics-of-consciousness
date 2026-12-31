@@ -1,4 +1,4 @@
-"""Level 1 - what is hard to explain away, by fixed rules.
+"""Level 5 - what is hard to explain away, by fixed rules.
 Status: [Proposed here] (labels as in the README's label table).
 
 Eighteen lines of evidence are marked by rules fixed before the papers were opened. Five marks say how
@@ -41,7 +41,7 @@ def main(quick=False):
     solid = marks.sum(1)
     score, base = solid * left, places(solid, left)
     drops = np.array([places(np.delete(marks, q, 1).sum(1), left) for q in range(5)])
-    order = np.argsort(base)
+    order = np.argsort(base, kind="stable")
     print("  place  solid  left over  score  if one question is dropped  line")
     for i in order:
         d = drops[:, i]

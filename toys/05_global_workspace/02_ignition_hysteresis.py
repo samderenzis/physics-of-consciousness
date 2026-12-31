@@ -22,7 +22,7 @@ theory that arrives at 25 ms has therefore matched the brain's wiring
 rather than predicted anything, which is the deflationary reading the
 synthesis takes. The one combination the arithmetic does rule out is the
 interhemispheric route at the slow measured velocities, which costs
-141 ms a loop, seven times the tau used above.
+142 ms a loop, seven times the tau used above.
 Ringo et al. (1994) make the same point from fibre diameters: the
 average myelinated fibre between the human temporal lobes carries a
 one-way delay of over 25 ms, which is why they argue time-critical work

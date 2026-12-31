@@ -1,4 +1,4 @@
-"""Level 1 - Told or only admitted: do people leave out the tunnel, and what else do they leave out?
+"""Level 2 - Told or only admitted: do people leave out the tunnel, and what else do they leave out?
 
 Status: [Proposed here]
 Two ways round the same table. Of the people who tell no tunnel in their own story, how many say yes when
@@ -75,7 +75,7 @@ def telling(feature):
 
 def ranks(v):
     """Rank of each value, smallest first."""
-    return np.argsort(np.argsort(v))
+    return np.argsort(np.argsort(v, kind="stable"), kind="stable")
 
 
 def told_at_all(quick, ax):

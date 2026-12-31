@@ -1,6 +1,6 @@
 How many minds are in one head, by how long you look 
 
-  Largest push on the average: from the pull 2.6e-14, from the steer 0.0e+00 (rounding).
+  Largest push on the average, from the pull or the steer: none, to rounding.
   steer / pull   cost, kT a moment   watts at body heat   fastest turning   whole settles in
            0.0                   0              0.0e+00          0.0 /s             0.29 s
            0.1                25.8              3.7e-19          0.6 /s             0.23 s

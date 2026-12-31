@@ -26,7 +26,7 @@ DERIVED HERE (what the two nulls actually exclude):
   * the synchrony null runs from BF01 = 1.15 to 4.9, so at its weakest end it
     leaves the null at 53.5 % from even odds, against at least 75 % for the
     offset null (BF01 > 3 at every prefrontal electrode). The offset null
-    carries at least 2.61 times the weight of the weakest synchrony null.
+    has a Bayes factor at least 2.61 times the weakest synchrony null's.
   * the synchrony that was found lasted up to 0.75 s, which is longer than the
     shortest stimulus used. So only 2 of the 3 durations can bear on a
     prediction of synchrony lasting as long as the experience; on the 0.5 s

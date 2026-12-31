@@ -51,7 +51,8 @@ $\theta$ is the radius of the round light, and $n$ is how unlike the two sides a
 |---|---|---|
 | Two-way passage | 57 accounts that tell the return | **Sunk, but not blind.** 31 went out by a tunnel, a dark or a pull, and 1 passes one again. Even if only 1 in 4 bothered to tell it twice, so few would happen 0.15 % of the time. The count was known before the test was set |
 | Kept mark | 19 daily puzzles, early against late solvers | **Not sunk.** Later solvers need 0.016 fewer guesses, give or take 0.019. This test could never be a win, since hints and different people would give the same sign |
-| Finished book | 72 published studies with a fixed set of answers, 1987 to 2010 (Storm, Tressoldi and Di Risio 2012) | **Tie.** Targets not yet chosen are read no worse than fixed ones. The mean effect is 0.01, which the paper calls weak but significant, and is close to luck |
+| Finished book | 72 published studies with a fixed set of answers, 1987 to 2010 (Storm, Tressoldi and Di Risio 2012) | **Tie.** Targets not yet chosen are read no worse than fixed ones. The mean effect is 0.01. The paper calls it weak but significant, and by its sums luck alone would do that less than once in a million. An effect that small can also come from small faults in the studies |
+| Finished book, read by a crowd | 1,537 French lottery draws with about 6.5 billion tickets, and 948 EuroMillions draws with about 25 billion ([section 91](#91-the-bets-pushed-until-they-give)) | **Lost.** The crowd leans toward the coming numbers by +0.21 % a ball, give or take 0.31, and by -0.25, give or take 0.38. The mark was 1 % |
 | Closing passage, Window | nobody has asked | wait for [section 88](#88-a-question-sheet-for-the-way-there-and-back) |
 
 **[C]** **The puzzle idea was not new.** Black, Butzer and Sheldrake (2026) tried it on the same kind of puzzle. Their first study found nothing, a second found more quick solves by evening, and a third failed to repeat it.
@@ -60,7 +61,7 @@ $\theta$ is the radius of the round light, and $n$ is how unlike the two sides a
 
 - **[P]** **Finished book.** Six kinds of coin: landed or still to be flipped, and seen by you, by others or by nobody. All that someone will see are read equally well. At an edge of 5 points it takes 6,851 tries of each kind. **Falsifier:** landed coins are read and unflipped ones aren't, or only coins you yourself will see.
 - **[P]** **Kept mark.** Two new puzzles of equal difficulty are locked away. One, chosen by lot, is given to a million people. Fresh people then find that one easier. **Falsifier:** no difference with 933 fresh people a puzzle, which would catch a mark of 0.01.
-- **[P]** **Closing passage.** The light grows with things passing at the sides, the return is sudden, and some tell of the way shutting. **Falsifier:** fewer than 27 of 42 say things passed them, and almost nobody tells of the way changing ([section 88](#88-a-question-sheet-for-the-way-there-and-back)).
+- **[P]** **Closing passage.** The light grows with things passing at the sides, the return is sudden, and some tell of the way shutting. **Falsifier:** things pass at the sides no more often than half the time, and almost nobody tells of the way changing ([section 88](#88-a-question-sheet-for-the-way-there-and-back)).
 - **[P]** **Window.** The light grows with nothing passing, and is busiest at its rim. **Falsifier:** 27 or more of 42 people whose light grew say things passed them.
 - **[P]** **Two-way passage.** Sunk here, at 1 of 31. **Falsifier of that verdict:** a fresh and blind count in which 8 or more of 31 pass it again, which is what being told twice by 1 in 4 would give.
 
@@ -74,10 +75,10 @@ $\theta$ is the radius of the round light, and $n$ is how unlike the two sides a
 | Tide | lost one test | the 2016 record, which exists | 0 |
 | Felt form | tie | 57 tones in the deepest anaesthesia | 240 |
 | Kept mark | open | two locked puzzles | 35, and a million solvers |
-| Rail | open | six qualities, each to 5 % | 180 |
+| Rail | open | six qualities, each to 5 %, in two groups of 40 | 240 |
 | Closing passage | open | the question sheet | 220 |
 | Window | open | the same sheet | 220 |
-| Finished book | tie | two kinds of coin, at an edge of 5 points | 1,400 |
+| Finished book | tie with single guessers, lost with a lottery crowd | two kinds of coin, at an edge of 5 points | 1,400 |
 | Spots | open | a rule for what makes a spot | |
 
 ### Evidence for
@@ -105,6 +106,8 @@ $\theta$ is the radius of the round light, and $n$ is how unlike the two sides a
 **What only this section says.** A page needs a reader; a mark fades; a traveller props the door; a barrier's two sides grow alike. Each one can lose.
 
 **What it shares.** The window is [section 76](#76-tunnels-in-a-changed-state)'s, and the space that comes apart is [section 75](#75-tunnels-made-of-links)'s. The finished book is the second way never to change in [section 74](#74-how-stable-would-it-be-and-what-would-that-mean). The six coins extend [section 61](#61-sealed-viewing-a-version-built-to-be-tested), which draws its target after the answer. The accounts of the way back are [section 69](#69-odd-ways-to-look-at-the-accounts)'s. That section counts 5 of 57 who pass something again, by any way out. Here only the 31 who went out by a passage are counted, and 1 passes one again. Both are right.
+
+**Added in version 1.15.0.** [Section 90](#90-which-bold-ideas-to-bet-on) ranks the finished book among the seven ideas most worth testing. Section 91 gives it the lottery test, which it loses. Every draw is seen by somebody, so the switch between seen and never seen is still untried.
 
 **Where it conflicts.** With section 59, where the author believes in an actual tunnel, but only in one form: a tunnel walked both ways. A closing one is untouched.
 

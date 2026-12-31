@@ -73,7 +73,7 @@ The rules were written before the papers were opened, though after the headline 
 
 **3. Mediums in blind tests**
 
-- **[C]** A review of 18 experiments put mediums 18 points above luck (Sarraf et al. 2021). In the largest single study, sitters picked their own reading from two in 38 of 58 tries (Beischel et al. 2015). In another, 30 of 38 placed their own in the top half (Kelly & Arcangel 2011).
+- **[C]** A review of 18 experiments put mediums 18 points above luck (Sarraf et al. 2021). In the largest single study, sitters picked their own reading from two in 38 of 58 tries (Beischel et al. 2015). In another, 30 of 38 placed their own in the top half, after a smaller first study by the same team had found nothing (Kelly & Arcangel 2011).
 - **[C]** Two other teams found nothing. In one, sitters rated their own readings lower than other people's, with one exception (O'Keeffe & Wiseman 2005). In the other, none of seven sitters rated their own highest (Jensen & Cardeña 2009).
 - *Strongest ordinary explanation:* small studies, many ways to score, and mediums picked for having done well before (Battista et al. 2015).
 - **[P]** *Even a true hit would not show survival.* The facts are always known to someone living, so mind-reading would do as well. The authors of the best study say so themselves.
@@ -87,7 +87,7 @@ The rules were written before the papers were opened, though after the headline 
 **5. Seen at the hour of death**
 
 - **[C]** In 1894 a survey of about 17,000 people found that 1 vision in 43 of a person they knew fell within twelve hours of that person's death. By luck it should be 1 in 19,000 (Sidgwick and committee, as told by Podmore 1908).
-- **[P]** Luck is out: the finding is over 400 times too large. But if 16 % of the visions were of someone known to be gravely ill, and people's dates were good to within three days, the number comes out (toy 66.3). The account read here gives no count of who knew.
+- **[P]** Luck is out: the finding is over 400 times too large. But if 16 % of the visions were of someone known to be gravely ill, one in 20 of whom die on any given day, and people's dates were good to within three days, the number comes out (toy 66.3). The account read here gives no count of who knew.
 
 **6. True things seen or heard during arrest**
 
@@ -118,9 +118,9 @@ The rules were written before the papers were opened, though after the headline 
 
 ### The one test built for this
 
-**[E]** Starting in 1890, people left sealed notes, ciphers and set locks, to be opened by a message after death. One review describes 12 such tests, and none was opened by a message. The psychiatrist who began the child studies died in 2007, and the lock left behind has not been opened. Three ciphers left by a British researcher were solved, all by code-breakers.
+**[E]** Starting in 1890, people left sealed notes, ciphers and set locks, to be opened by a message after death. One review describes about a dozen such tests, and none was opened by a message. The psychiatrist who began the child studies died in 2007, and the lock left behind has not been opened. Three ciphers left by a British researcher were solved, all by code-breakers.
 
-**[P]** The silence says less than it seems. With seven tests and no success, up to 35 % of the dead could still be able to do it (toy 66.4). But the mediums' own results make a better version possible, and it is the first test below.
+**[P]** The silence says less than it seems. The review names seven people who left such a test and have since died. With seven people and no success, up to 35 % of the dead could still be able to do it (toy 66.4). But the mediums' own results make a better version possible, and it is the first test below.
 
 ### What physics is said to promise
 
@@ -180,7 +180,7 @@ With $g^*=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent ones (
 ### What would settle it
 
 **Test 1. The box that only the owner can open.** **[P]**
-- *What:* 200 volunteers each let a machine pick 20 yes-or-no answers, learn them, and tell nobody. A scrambled fingerprint of each key is published, so anyone can check a claim and nobody can work the key out. Half the keys are tried after their owners have died. The other half belong to people still living, and nobody running the test knows which is which.
+- *What:* 200 volunteers each let a machine pick 20 yes-or-no answers, learn them, and tell nobody. A scrambled fingerprint of each key, mixed with a long secret number that is kept under seal, is published. When a claim comes in, the number is released and anyone can check it. Without that number the test would leak: a computer can try all 1,048,576 possible keys against a bare fingerprint in about a second. Half the keys are tried after their owners have died. The other half belong to people still living, and nobody running the test knows which is which.
 - *Size:* 45 blind readings for each answer, 900 for each key.
 - *Pass mark:* one key opened. A blind guess opens one in 1,048,576.
 - *Why it is fair:* if the best published score is real, one key opens 73 % of the time. Four keys tried would leave less than a 1 % chance of a blank.

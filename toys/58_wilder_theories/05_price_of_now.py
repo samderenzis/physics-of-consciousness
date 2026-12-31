@@ -2,7 +2,8 @@
 Status: [Proposed here].
 
 Anything that goes round and round without being pushed is impossible at rest temperature:
-the going round has to be paid for. Barato and Seifert (2017) conjecture the price: a wheel
+the going round has to be paid for. Barato and Seifert (2017) proposed the price, and Ohga, Ito
+and Kolchinsky (2023) proved it: a wheel
 of N steps driven by an energy A (in units of kT) keeps its beat for at most
 cot(pi/N) tanh(A/2N) / (2 pi) turns. The toy checks real little wheels against that, prices
 a felt second, and works out how often a remembered self must be rewritten to stay itself.
@@ -35,7 +36,7 @@ def beat(n, drive, gen=None):
 
 
 def bound(n, drive):
-    """The conjectured ceiling on turns kept."""
+    """The ceiling on turns kept."""
     return np.tanh(drive / (2 * n)) / np.tan(np.pi / n) / (2 * np.pi)
 
 
@@ -54,8 +55,8 @@ def main(quick=False):
         print(f"  {a:10d} {beat(100, a):31.2f} {some:23.2f} {bound(100, a):9.2f}")
     kt = KB * 310
     price = 4 * np.pi ** 2 * kt
-    print(f"\n  So one kept turn costs at least {4*np.pi**2:.1f} kT = {price:.2e} J at body heat: about {price/(20.5*kt):.1f} ATP molecules.")
-    print(f"  A brain's 20 W could pay for {20/price:.1e} kept turns a second. At rest (drive 0) the number is exactly 0.\n")
+    print(f"\n  So a loop that keeps one turn costs at least {4*np.pi**2:.1f} kT a lap = {price:.2e} J at body heat: about {price/(20.5*kt):.1f} ATP molecules.")
+    print(f"  A brain's 20 W could pay for {20/price:.1e} such laps a second. At rest (drive 0) the number is exactly 0.\n")
     bits = 80 * 365.25 * 86400
     grain = 1e-6 * 9.81 * 1e-3
     print(f"  One free bit a second for 80 years: {bits:.2e} bits, at least {bits * kt * np.log(2):.1e} J to write down,")

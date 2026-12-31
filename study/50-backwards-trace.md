@@ -6,7 +6,7 @@
 
 This study's author asked for black holes and star formation to be traced backwards, step by step, with a chapter on the oldest light in the sky and what it might suggest about a fundamental consciousness. The second part is speculation and says so.
 
-Going back, each step asks what was recorded and what was wiped. A black hole hides nearly everything about its past, and yet a crowd of them gives its history away. The oldest page that can still be read was written about one second after the start, when the share of neutrons froze. Before that the page is blank, for physics and for any claim about consciousness that would need a relic.
+Going back, each step asks what was recorded and what was wiped. A black hole hides nearly everything about its past, and yet a crowd of them gives its history away. The oldest page whose date can be checked was written about one second after the start, when the share of neutrons froze. Two things seem to have come through from before it, the pattern of the first ripples and the number of particles of light for each atom, but neither carries its own date and what made them is still argued over. Apart from those two the page is blank, for physics and for any claim about consciousness that would need a relic.
 
 One yardstick runs through all of it: how many times over has a record had the chance to be wiped? Records survive in two ways only, by being left alone or by being rewritten, and in the list made here only life does the second.
 
@@ -16,7 +16,7 @@ The best lead for the rest of the study comes from how the oldest light was foun
 
 | Step, going back | Entropy | Record gained (+) or wiped (-) | Structure, control, energy flow | Size and time of the whole | Status |
 |---|---|---|---|---|---|
-| Merger of two holes | up by a median 1.59, never less than 1.17 (toy 50.3); GW250114 area about 237,000 to 373,000 km² | - parents' spins; + ripples that leave at c | ringing dies in 3.76 ms per e-fold at 62.7 solar masses (toy 50.2) | 100s of km, ms | [E] |
+| Merger of two holes | up 1.59 times in the middle case, never less than 1.17 times (toy 50.3); GW250114 area about 237,000 to 373,000 km² | - parents' spins; + ripples that leave at c | ringing dies in 3.76 ms per e-fold at 62.7 solar masses (toy 50.2) | 100s of km, ms | [E] |
 | Collapse of a 20-Sun star to a 10-Sun hole | $4.8\times10^{59}$ to $1.0\times10^{79}$ k, x $2\times10^{19}$ (toy 50.1) | - layers, chemistry, field; $1.5\times10^{79}$ bits hidden behind mass, spin, charge | control lost | 30 km, under a second | [E]; collapse without explosion [C] |
 | Massive star | about 20 k a nucleon | - cloud's motions | first self-regulated burning (negative heat capacity) | million-year life | [E] |
 | Gas cloud | 20 k a nucleon in H2 | - which star made which atom; + isotope mixes, grains, ices | turbulence, molecules | parsecs, millions of years | [E] |
@@ -60,7 +60,7 @@ An atom of a given isotope and state carries no history: identical particles hav
 
 Dropped: near scale-invariance (no favoured size, predicts nothing further), acoustic peaks (plasma), large-angle anomalies (2 to 3 sigma, mask-dependent, no clear counterpart in polarization), rings and messages (null on recheck).
 
-**[P]** **The real sky and a real brain, side by side (toy 50.5).** WMAP 7-year V and W bands, 1,759 of 3,072 patches; far correlations smaller than in all 400 Planck-cosmology skies with this mask (published values run from under 2 to about 3 sigma with the mask). fMRI, one person, 28 regions: 12 of 13 mirror pairs beyond scrambled twins, median tie 0.50. Control: a bell scores 1.00. The sky side is one snapshot across space and the brain side is a time series, so this is a likeness test only.
+**[P]** **The real sky and a real brain, side by side (toy 50.5).** WMAP 7-year V and W bands, 1,759 of 3,072 patches; far correlations smaller than in 398 of 400 Planck-cosmology skies with this mask (published values run from under 2 to about 3 sigma with the mask). fMRI, one person, 28 regions: 12 of 13 mirror pairs beyond scrambled twins, median tie 0.50. Control: a bell scores 1.00. The sky side is one snapshot across space and the brain side is a time series, so this is a likeness test only.
 
 ### Shared mathematics
 
@@ -69,7 +69,7 @@ Dropped: near scale-invariance (no favoured size, predicts nothing further), aco
 
 ### Before there was structure
 
-**[S]** Before about a second nothing can be read back, so claims about consciousness then cannot be checked by any relic known here. Zizzi (2000) matches $10^9$ registers at the end of inflation to $10^9$ tubulins in Orch OR, which is one round number. A 2025 paper proposing a universal consciousness field at that time was retracted by its journal in May 2026, and nothing here uses it.
+**[S]** From before about a second only two things can be read back, the first ripples and the number of particles of light for each atom, and both are plain numbers with no date on them. So claims about consciousness then cannot be checked by any relic known here. Zizzi (2000) matches $10^9$ registers at the end of inflation to $10^9$ tubulins in Orch OR, which is one round number. A 2025 paper proposing a universal consciousness field at that time was retracted by its journal in May 2026, and nothing here uses it.
 
 ### Predictions and falsifiers
 
@@ -339,7 +339,7 @@ def main(quick=False):
         mid = 0.5 * (lo + hi)
         lo, hi = (mid, hi) if wipes_since(mid) < 1 else (lo, mid)
     t1 = seconds(lo)
-    print(f"  one wipe since T = {lo:.2f} MeV, age {t1:.2f} s: before that the page is blank")
+    print(f"  one wipe since T = {lo:.2f} MeV, age {t1:.2f} s: before that this page is blank")
     xf = neutron_story(1 / (1 + math.exp(Q / 5.0)), 5.0, 0.2)
     left = xf * math.exp(-(seconds(0.075) * 1.78 - seconds(0.2)) / TAU_N)
     print(f"  neutron share left by helium time {left:.3f}, so helium is {2 * left:.3f} of the mass (measured about 0.245)")
@@ -416,7 +416,7 @@ The oldest legible page: the neutron share in the first seconds
               1.0      0.74          1.29   0.1120 / 0.1987   gap kept 0.289
               0.8      1.15          0.75   0.0932 / 0.2421   gap kept 0.496
               0.6      2.05          0.39   0.0855 / 0.2984   gap kept 0.710
-  one wipe since T = 0.90 MeV, age 0.91 s: before that the page is blank
+  one wipe since T = 0.90 MeV, age 0.91 s: before that this page is blank
   neutron share left by helium time 0.123, so helium is 0.246 of the mass (measured about 0.245)
 
 A 62.7 solar-mass hole's own ringing dies in 3.76 ms per e-fold
@@ -795,7 +795,7 @@ def spreading(r, quick):
     got = {}
     for k, label in (("plane", "flat disc, near neighbours"), ("far", "brain-like, far links")):
         s, d = res[k]
-        a = tail_slope(s, 30, 3000 if k == "far" else 3000)
+        a = tail_slope(s, 30, 3000)
         b = tail_slope(d, 10, tmax // 3)
         got[k] = (a, b)
         print(f"  {label:30s} {a:5.2f} ({TAU[k]:.2f})        {b:5.2f} ({ALPHA[k]:.2f})")
@@ -962,7 +962,8 @@ def twins(vec, cl, n, r):
         before, now = now, ((2 * l - 1) * cosg * now - (l - 1) * before) / l     # Legendre recurrence
         cov += (2 * l + 1) / (4 * math.pi) * cl[l] * math.exp(-l * (l + 1) * smooth ** 2) * now
     w, u = np.linalg.eigh(cov)
-    return (r.normal(size=(n, len(vec))) * np.sqrt(np.clip(w, 0, None))) @ u.T
+    root = (u * np.sqrt(np.clip(w, 0, None))) @ u.T       # the one symmetric root, the same whichever way u's columns point
+    return r.normal(size=(n, len(vec))) @ root
 
 
 def ties(a, b, bins, k):
@@ -1094,22 +1095,22 @@ Output of `python run_toys.py 50/05 -v`:
 ```text
 SKY: 1759 patches used of 3072; ripple 48.7 millionths of a degree,
   or 1 part in 55,983 of 2.725 K; two separate detectors agree at r = 0.995
-  random skies ripple by 53.6 (95 %: 48.8 to 60.4), so the real sky is on the quiet side
+  random skies ripple by 53.8 (95 %: 48.8 to 61.2), so the real sky is on the quiet side
   separation (deg)   how much two patches go together   95 % of scrambled twins
-      0 to    6                   0.53                   0.51 to 0.69
-      6 to   10                   0.30                   0.30 to 0.53
-     10 to   15                   0.17                   0.18 to 0.42
+      0 to    6                   0.53                   0.52 to 0.70
+      6 to   10                   0.30                   0.30 to 0.54
+     10 to   15                   0.17                   0.19 to 0.43
      15 to   20                   0.07                   0.09 to 0.34
-     20 to   30                   0.01                   0.01 to 0.23
-     30 to   40                  -0.06                  -0.05 to 0.12
-     40 to   60                  -0.05                  -0.09 to 0.01
+     20 to   30                   0.01                   0.00 to 0.23
+     30 to   40                  -0.06                  -0.04 to 0.12
+     40 to   60                  -0.05                  -0.10 to 0.01
      60 to   80                  -0.00                  -0.14 to -0.01
-     80 to  100                   0.02                  -0.15 to 0.01
-    100 to  120                  -0.00                  -0.09 to 0.05
+     80 to  100                   0.02                  -0.14 to 0.02
+    100 to  120                  -0.00                  -0.08 to 0.06
     120 to  140                   0.00                  -0.03 to 0.07
-    140 to  180                  -0.00                  -0.03 to 0.19
-  far ties (over 60 deg) weaker than in 100.0 % of twins (the known 'lack of correlation')
-  shape of the spread (kurtosis): sky +0.025, twins -0.290 to +0.308
+    140 to  180                  -0.00                  -0.03 to 0.18
+  far ties (over 60 deg) weaker than in 99.5 % of twins (the known 'lack of correlation')
+  shape of the spread (kurtosis): sky +0.025, twins -0.285 to +0.332
 
 BRAIN: 28 regions, 250 scans, slow drift and whole-brain signal removed
   mirror regions, left and right half (13 pairs): typical tie 0.50, 12 of 13 beyond the twins

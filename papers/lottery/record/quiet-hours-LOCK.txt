@@ -1,0 +1,5 @@
+2026-12-31 14:48:54 UTC  rules and program written, no value of these joined to any draw yet
+8b3738ad97ab75f130e5e44351b247efeaa28c0b92718252511090c315ffd622  record/quiet-hours-before-running.md
+3fe646bc6f24df76ec2f13eced9bc2a81d6ea9e87f81167e810f5c6229c300d6  code/quiet_hours.py
+Index: data/kp-daily.csv (SHA-256 41d6f277cf92292dd658a5fb0c477c224f087809383cf0728c03bf6e77c94be2) and data/kp-3-hourly.csv (SHA-256 3b6ef1c85a4a2fb6ed1864a00d7e4fd396f78aca18069b0adb5b95832399bae6) of github.com/datasets/kp-index, commit b209e35460fbf889f98d72a6b483ac2dbbe486c2.
+Run once, straight after this lock; the output is quiet_hours.txt. The program was not changed afterwards.

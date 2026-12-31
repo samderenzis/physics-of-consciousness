@@ -1,4 +1,4 @@
-"""Level 2 - Does a near-death experience switch on, or brighten?
+"""Level 5 - Does a near-death experience switch on, or brighten?
 
 Status: [Proposed here] Borrowed from how physicists tell freezing (a jump) from fading (a slope).
 A switch means two kinds of people. A dimmer means one slope. Each model predicts people it has not seen.
@@ -63,7 +63,7 @@ def main(quick=False):
     b, sd, _ = rasch_fit(X)
     w, P = kinds(X, None, 2)
     w3, P3 = kinds(X, None, 3, 10)
-    o = np.argsort(P3.sum(1))
+    o = np.argsort(P3.sum(1), kind="stable")
     print("the three kinds: shares", np.round(w3[o], 2), "and mean number of yes out of 16", np.round(P3[o].sum(1), 1), "| the same order on", int((np.diff(P3[o], axis=0) > 0).all(0).sum()), "of 16 questions")
     won, third = [0, 0], []
     n = 2 if quick else 8

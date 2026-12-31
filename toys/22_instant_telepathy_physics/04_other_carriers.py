@@ -72,7 +72,7 @@ def far_field_begins(f=F_GAMMA):
 def receiver_block():
     """Granted the most generous transmitter, could anything in a head detect it?"""
     print("\n  Granted all of that, the other end still has to detect it. Taking the whole")
-    print("  20 W as radiation is nine orders more generous than the dipole figure above,")
+    print("  20 W as radiation is some 28 orders more generous than the dipole figure above,")
     print("  so what follows is a ceiling and not a claim that any such field is there.")
     edge = far_field_begins()
     print(f"     a plane-wave reading only holds past {edge:.2e} m at {F_GAMMA:.0f} Hz,")

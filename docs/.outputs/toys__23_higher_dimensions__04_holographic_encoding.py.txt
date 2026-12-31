@@ -11,20 +11,24 @@ Shamir (4,7) code over GF(257): 300/300 recovered from 4 pieces; 1/300 from 3 (c
   combinations of 4 out of 7 pieces that hold the bulk value: 35
 
 (c) threshold against graded loss, which the falsifier never sized:
-    sharpness  200.0: widest gap 0.568 at a removed fraction of 0.57,   2 patients
+    sharpness  200.0: widest gap 0.569 at a removed fraction of 0.57,   2 patients
     sharpness   40.0: widest gap 0.483 at a removed fraction of 0.51,   2 patients
     sharpness   15.0: widest gap 0.358 at a removed fraction of 0.43,   3 patients
     sharpness    8.0: widest gap 0.233 at a removed fraction of 0.38,   5 patients
-    sharpness    4.0: widest gap 0.164 at a removed fraction of 0.99,  10 patients
-    sharpness    2.0: widest gap 0.304 at a removed fraction of 0.99,   3 patients
-    The worst case is a sharpness of 4, where the logistic most
-    resembles the line: the gap bottoms out at 0.164 and the test
-    needs 10 patients measured to a spread of 0.15.
+    sharpness    6.0: widest gap 0.169 at a removed fraction of 0.38,  10 patients
+    sharpness    5.0: widest gap 0.131 at a removed fraction of 0.41,  16 patients
+    sharpness    4.8: widest gap 0.127 at a removed fraction of 1.00,  17 patients
+    sharpness    4.0: widest gap 0.168 at a removed fraction of 1.00,  10 patients
+    sharpness    3.0: widest gap 0.231 at a removed fraction of 1.00,   5 patients
+    sharpness    2.0: widest gap 0.309 at a removed fraction of 1.00,   3 patients
+    The worst case is a sharpness of 4.8, where the logistic most
+    resembles the line: the gap bottoms out at 0.127 and the test
+    needs 17 patients measured to a spread of 0.15.
     Both sharper and flatter thresholds are easier, so that is the design
     figure. It is a floor: the threshold shape fits two free parameters,
     its edge and its sharpness, which a real comparison would have to pay
     for. And the statistics were never the obstacle. Calibrated partial
     lesions are, which is why a century of lesion work has not settled it.
 
-[figure] telling a threshold loss from a graded one costs 10 patients at its worst case,
-         a sharpness of 4 where the gap is only 0.164 of the score's range
+[figure] telling a threshold loss from a graded one costs 17 patients at its worst case,
+         a sharpness of 4.8 where the gap is only 0.127 of the score's range

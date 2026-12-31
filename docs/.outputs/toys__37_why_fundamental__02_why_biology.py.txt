@@ -2,13 +2,13 @@ Why living matter and not a rock
 
 1. Far from equilibrium: dissipation per kilogram
 
-   human brain                        14.3 W/kg              1 x a brain
-   human body at rest                 1.43 W/kg            0.1 x a brain
-   bacterial culture                     1 W/kg           0.07 x a brain
-   the Sun, mass averaged         0.000192 W/kg       1.35e-05 x a brain
-   granite in a warm room            1e-12 W/kg          7e-14 x a brain
+   human brain                            14.3 W/kg              1 x a brain
+   human body at rest                     1.43 W/kg            0.1 x a brain
+   bacterial culture                         1 W/kg           0.07 x a brain
+   the Sun, mass averaged             0.000192 W/kg       1.35e-05 x a brain
+   granite, its own radioactivity     1.03e-09 W/kg        7.2e-11 x a brain
 
-   brain against granite: a factor of 1.43e+13, about 13 orders of magnitude
+   brain against granite: a factor of 1.39e+10, about 10 orders of magnitude
    This is the only candidate that separates living from dead by
    anything like the margin the question needs. It also makes the Sun
    less of a candidate than a bacterium, which is the right answer.
@@ -45,7 +45,7 @@ Why living matter and not a rock
 
 Where that leaves the question
 
-   dissipation           13.2 orders, and it is measurable today
+   dissipation           10.1 orders, and it is measurable today
    criticality            3.5 orders, and it needs a coupling already there
    integration            n/a  unbounded in words, uncomputable in practice
    radical pairs          n/a  works by coherence time, not by coupling size
@@ -57,4 +57,4 @@ Where that leaves the question
    dissipation should show in a cell culture as readily as in a brain,
    and a culture can be anaesthetised, starved and warmed on a bench.
 
-[figure] dissipation beats the best criticality gain by a factor of 4.52e+09, or 3.8 times as many orders
+[figure] dissipation beats the best criticality gain by a factor of 4.39e+06, or 2.9 times as many orders

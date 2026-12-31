@@ -21,7 +21,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, rng, savefig, C, G, HBAR, KB  # noqa: E402
+from _common import left_over, np, plt, rng, savefig, C, G, HBAR, KB  # noqa: E402
 
 M_SUN = 1.98847e30
 M_BRAIN = 1.4              # kg
@@ -142,7 +142,7 @@ def scrambling_block():
         worst = max(worst, abs(ratio - closed) / closed)
         print(f"  {label:9s} ln S {lnS:7.2f}   t_scr {scramble:10.4g} s   tau_max {tau_max:10.4g} s"
               f"   ratio {ratio:7.1f}")
-    print(f"  the ratio is (4 / pi) ln S at every mass, to {worst:.1e} relative")
+    print(f"  the ratio is (4 / pi) ln S at every mass; difference: {left_over(worst)}")
     print("  In units of the light-crossing time r_s / c the interior lasts pi / 2 = 1.571 and")
     print("  scrambling takes 2 ln S, so the hole never finishes mixing an infaller in before")
     print("  the singularity ends them, by a factor of 232 at 10 Msun rising to 289 at TON 618.")

@@ -40,7 +40,7 @@ The greatest number of distinguishable states a system of energy $E$ above its g
 
 $$\nu_\perp \le \frac{2E}{h} = \frac{E}{\pi \hbar}.$$
 
-The trials needed to see a timing swing of amplitude $A$ against arrival-time jitter $\sigma$:
+The trials needed to see a timing swing of amplitude $A$ against arrival-time jitter $\sigma$, taken at the hours when the swing is widest, where $z$ is how many standard errors the swing must stand clear of zero (2.807 in toy 33.5):
 
 $$n = \left(\frac{z\sigma}{A}\right)^2.$$
 
@@ -57,11 +57,13 @@ Any universe that hosts the package owes four things, and the catalogue is grade
 
 This is the number section 32's universal-memory entry was missing, and it is decisive in one direction and permissive in the other.
 
-The holographic capacity of our own de Sitter horizon, radius $c/H_0$ with $H_0 = 67.4$ km/s/Mpc, is $3.27\times10^{122}$ bits. A complete record of every state of the universe at every Planck tick needs that capacity once per tick, and there have been $8.07\times10^{60}$ ticks, so the ledger needs $10^{183.4}$ bits against a capacity of $10^{122.5}$: over by 61 orders. Coarsening does not rescue it. One snapshot per second is still over by 17.6 orders, and one per day by 12.7. The reason is structural rather than numerical: one stored instant costs what the present state costs, so a universe at its own bound has room for its present and nothing besides.
+The holographic capacity of a sphere of our own Hubble radius, $c/H_0$ with $H_0 = 67.4$ km/s/Mpc, is $3.27\times10^{122}$ bits. A complete record of every state of the universe at every Planck tick needs that capacity once per tick, and there have been $8.07\times10^{60}$ ticks, so the ledger needs $10^{183.4}$ bits against a capacity of $10^{122.5}$: over by 61 orders. Coarsening does not rescue it at that price: one snapshot per second is still over by 17.6 orders, and one per day by 12.7. The reason is structural: one stored instant costs what the present state costs, so a universe at its own bound has room for its present and nothing besides.
+
+Two things soften that, and both matter to anyone who likes the idea. Our universe is nowhere near its bound. Its entropy is put at about $3.1\times10^{104}$ in units of $k_B$, nearly all of it in black holes (Egan & Lineweaver 2010), so a ledger of what is really there, at every Planck tick, is over by 43 orders rather than 61, and one snapshot a second would just fit (toy 33.2). And the whole argument is about a ledger kept beside the world. If the basic laws can be run backwards, as quantum theory says, the present state already fixes every past one and nothing extra has to be stored. What stands in the way then is reading it, because the past is scrambled through everything, which is the difficulty [section 16](16-black-hole.md#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in) prices for a hole.
 
 A record of everything a person could ever ask to witness is a different object. Every square metre of the Earth's surface, once a second, for the age of the Earth, at the richness of one seen scene, is $7.3\times10^{37}$ bits, which fits inside the bound with 85 orders to spare. Writing it costs $1.9\times10^{15}$ J at the microwave background temperature, three millionths of a year of world energy use. So neither storage nor the energy to write it rules out a usable record.
 
-That is the honest split. The record idea fails outright only in its strongest form, as a complete history, and in the form anyone would actually want it the obstacle lies elsewhere.
+That is the honest split. The record idea fails outright only in its strongest form, as a complete history written out moment by moment, and in the form anyone would actually want it the obstacle lies elsewhere.
 
 ### Where it actually lies: addressing, with a number
 
@@ -78,11 +80,11 @@ A distance-independent instant channel links events outside each other's light c
 Toy 33.4 measures the window. For an antipodal baseline and the solar system's 369.82 km/s through the microwave background (Planck Collaboration 2020), two frames disagree about simultaneity by 52.4 microseconds. The comparison against instruments cuts both ways:
 
 - A conscious moment is 5,722 times coarser than the window, and a gamma cycle 477 times. So nobody inside the experiment could notice the ambiguity, and the question cannot be settled by asking the people involved.
-- A GPS-disciplined clock is 5,243 times finer. So the question can be settled cheaply, and never has been.
+- A GPS-disciplined clock is 5,243 times finer. So a clock could settle it, but only through a receiver with no person in it: a person's own timing is out by thousandths of a second, not millionths, and [section 62](62-testing-instant-telepathy.md#62-testing-instant-telepathy-what-would-settle-it-and-what-each-test-costs) prices that at more than a hundred thousand trials.
 
 It also closes off one explanation of the before-the-thought case in section 62. A signal arriving half a second before the sender's own awareness, on the scale of section 20's readiness potential, is four orders wider than the widest frame window. Relativity of simultaneity cannot produce it, so a model that wants the precedence has to put it in its physics.
 
-A universe that wants one true order has to serialise, which is a preferred frame, whose sidereal signature toy 22.2 already prices. A universe that does not serialise has, for $n$ events inside the window, $n!$ orderings and no fact about which is right.
+A universe that wants one true order has to serialise, which is a preferred frame, whose sidereal signature toy 22.2 already prices. A universe that does not serialise has, for $n$ events inside the window, up to $n!$ orderings and no fact about which is right.
 
 ### The catalogue of model universes
 
@@ -103,7 +105,7 @@ Each entry is **[S]**: a model is listed for what it would have to assume and wh
 |---|---|---|---|---|---|
 | a global now | no | assumed | yes, by frame | pointed at | 1 of 2 |
 | information-first | yes, on the boundary | derived | no | indexed | 2 of 2 |
-| a panpsychist coupling | no | assumed | no | pointed at | 2 of 2 |
+| a panpsychist coupling | no | assumed | no | pointed at | 2 of 2, if everything is minded |
 | a complete record | yes, if selective | assumed | no | indexed | 1 of 2 |
 | nonlocal hidden variables | no | assumed | yes, by foliation | pointed at | 1 of 2 |
 | retrocausal | yes, as a boundary | assumed | no | pointed at | 2 of 2 |
@@ -123,7 +125,7 @@ The ranking is not by plausibility, which nobody can measure. It is by decidabil
 5. **Information-first, or holographic.** Delivers both halves and has no test at all. It is underdetermined in the strong sense: more data of the kinds now collected would not move it.
 6. **A global now.** Delivers one half, and the sidereal arm reaches it.
 7. **Nonlocal hidden variables.** Delivers one half, and Born-rule tests reach it.
-8. **A complete record.** Ruled out at full resolution by 61 orders; in its selective form it is entry 4's problem without entry 4's test.
+8. **A complete record.** Ruled out at full resolution by 61 orders; in its selective form it assumes its own index, delivers one half, and its test, the never-witnessed arm, is among the dearest here.
 
 Entries 1, 2, 3 and 5 fit our universe as measured, so far as anyone can tell. That is the honest answer to the question this section is named for: more data is needed, and the data that would help is not more of what has been collected.
 
@@ -133,12 +135,12 @@ Four arms, none of which has been run:
 
 | arm | what it separates | cost |
 |---|---|---|
-| sidereal timing, at 0.1 ms of jitter | a frame-locked channel from a frame-free one | 29 trials |
+| sidereal timing, at 0.1 ms of jitter, so with no person in the loop | a frame-locked channel from a frame-free one | 29 trials |
 | the loop-closing test | a closed loop from a merely fast channel | 20 trials |
 | the pool-size curve at 64 choices | a channel of limited capacity from a pointed one | 245 trials |
 | the false-memory arm | a mind-channel from a world-channel | 1,724 trials |
 
-Two thousand trials in total, which is smaller than several single published databases. The timing arm is the one to run first: at any jitter a clock can resolve it costs tens of trials, and it is the only arm that touches the question of whether "real time" names anything.
+Two thousand trials in total, which is smaller than several single published databases. The timing arm is the only one that touches the question of whether "real time" names anything, and it is cheap only on paper. The 29 trials need a receiver whose own timing is good to a tenth of a millisecond. At one millisecond it is 2,866 trials (toy 33.5), and with a person answering it is more than a hundred thousand, which is why section 62 says not to run it on people. Run the other three first; they come to 1,989 trials.
 
 ### Is physics itself the surface layer?
 
@@ -146,9 +148,9 @@ A fair question about everything above is whether the physics it leans on is the
 It plainly is not, and the history of that is worth putting as numbers rather than as a
 mood, because it says where a deeper layer could and could not be hiding.
 
-- **[E]** **Every effective theory in physics has hidden its parent behind one dimensionless number.** Galilean kinematics hid special relativity behind $v^2/c^2$, which is $9.9\times10^{-9}$ at the Earth's orbital speed; Newtonian gravity hid general relativity behind $GM/rc^2$, $7.0\times10^{-10}$ at the Earth's surface; Fermi's weak theory hid the electroweak theory behind $E^2/M_W^2$, $1.7\times10^{-6}$ at muon decay; continuum elasticity hid atoms behind $a/L$, $3\times10^{-8}$ for a centimetre of metal; thermodynamics hid statistical mechanics behind $1/\sqrt{N}$, $1.3\times10^{-12}$ for a mole; chemistry hid quantum mechanics behind $(m_e/M_p)^{1/4}$, which is 0.15 and the least hidden of the six (toy 33.1, **Derived here**). The parameters span $1.2\times10^{11}$, and in every case the parent was found by making the number large, not by looking harder at the same regime. So "physics is a small part of something larger" is not a fringe thought; it is what has happened every time, and it comes with a method.
+- **[E]** **Every effective theory in physics has hidden its parent behind one dimensionless number.** Galilean kinematics hid special relativity behind $v^2/c^2$, which is $9.9\times10^{-9}$ at the Earth's orbital speed; Newtonian gravity hid general relativity behind $GM/rc^2$, $7.0\times10^{-10}$ at the Earth's surface; Fermi's weak theory hid the electroweak theory behind $E^2/M_W^2$, $1.7\times10^{-6}$ at muon decay; continuum elasticity hid atoms behind $a/L$, $3\times10^{-8}$ for a centimetre of metal; thermodynamics hid statistical mechanics behind $1/\sqrt{N}$, $1.3\times10^{-12}$ for a mole; chemistry hid quantum mechanics behind $(m_e/M_p)^{1/4}$, which is 0.15 and the least hidden of the six (toy 33.1, **Derived here**). The parameters span $1.2\times10^{11}$. A parent shows itself in one of two ways: where the number is large, or where a measurement is fine enough to catch it while the number is still small. Michelson and Morley were looking for $v^2/c^2$ at $10^{-8}$ in 1887 (section 11), and Mercury's orbit gave Newton's gravity away at $GM/rc^2$ of $2.5\times10^{-8}$ (toy 33.1). So "physics is a small part of something larger" is not a fringe thought; it is what has happened every time, and it comes with a method.
 - **[E]** **That method asks one question, and for a brain the answer is awkward.** Which dimensionless number is small everywhere physics has been measured and large in a brain? Taking the axes along which laws have actually been tested, a brain sits inside every one of them and near the middle of most: 310 K on a temperature axis tested from a nanokelvin to $2\times10^{12}$ K, 0.027 eV of thermal motion on an energy axis tested over 26 orders, 1.4 kg on a mass axis tested over 75, nanometres to 0.2 m on a length axis tested over 46, $10^{-13}$ T outside the skull on a field axis tested over 26, and 14 W/kg on a power-density axis tested over 21. The six together span 216 orders of magnitude and the brain is at no edge of any of them (toy 33.1, **Derived here**). Its temperature is the most measured point in the whole of physics.
-- **[P]** **So the quantity would have to be the arrangement, and no tested law has a term for arrangement.** This is the sharpest version of the question and it cuts both ways. Against the hypothesis: there is no small parameter of the usual kind waiting to be made large in a head, so the usual route to a deeper layer is closed here. For it: organisation is the one quantity that has never been an independent variable in any test of a fundamental law. No published experiment has varied how its apparatus is arranged while holding mass, composition and energy fixed, and asked whether the law changed. **[S]** That is an untested axis in a way the others are not, and the claim is worth stating in a falsifiable form: a counterexample would be a single such experiment, and this study has not found one.
+- **[P]** **So the quantity would have to be the arrangement, and no tested law has a term for arrangement.** This is the sharpest version of the question and it cuts both ways. Against the hypothesis: there is no small parameter of the usual kind waiting to be made large in a head, so the usual route to a deeper layer is closed here. For it: organisation of the kind a brain has, many parts passing signals in a working order, has not been the thing varied in any test of a fundamental law that this study knows of. Arrangement in the simplest sense has been. Left-handed and right-handed quartz crystals are the same atoms in the same amounts, one arranged as the other's mirror image, and they fall alike to a few parts in $10^{13}$ (Zhu et al. 2018). **[S]** So the axis is tested at its simple end and empty at its complicated end, and the claim that is left can still be lost: one experiment that compared a working network with the same matter not working, held mass, composition and energy fixed, and asked whether a law changed.
 - **[C]** **The standard reply, and why it is strong but not final.** In effective field theory the coefficient of a term does not know what the matter is arranged into; the arrangement enters only as the expectation value of that term in the state. A brain and a rock of the same atoms at the same density have the same fields, so any low-dimension coupling takes nearly the same value in both, and what differs between them is correlations across macroscopic distances, which enter only through high-point functions and are suppressed accordingly. That is why a new force coupling to matter shows up in torsion balances rather than in biology. It is a strong argument and it is not a proof, because it assumes the deeper layer couples through an operator built from the fields we know.
 
 ### Could another set of laws interact with ours?
@@ -157,7 +159,7 @@ The multiverse readings in section 21 and the brane readings in section 23 both 
 and the catalogue is short enough to lay out in full. What matters is not whether another
 set of laws exists but what a connection between two sets of laws can couple to.
 
-- **[E]** **Seven of the eight known kinds of connection couple to a field, to geometry or to the quantum state.** Kinetic mixing joins a dark photon to electric charge; the Higgs portal joins a scalar to mass; the neutrino portal joins a sterile state to lepton number; the axion portal joins a pseudoscalar to electromagnetic fields; gravity shared between branes joins to stress-energy, which is what the 30 µm torsion-balance bound constrains (section 22); a bubble collision in eternal inflation joins through the metric once, and a search of the microwave background for the disc-shaped signature found none (Feeney et al. 2011, as in section 21); and a nonlinear term in quantum mechanics joins to the state itself, which Polchinski showed would allow communication between Everett branches and which experiment holds below $2.4\times10^{-26}$ eV (section 22). **[E]** None of these can tell a brain from a rock of the same atoms, because the fields are the same fields (toy 33.5, **Derived here**).
+- **[E]** **Seven of the eight known kinds of connection couple to a field, to geometry or to the quantum state.** Kinetic mixing joins a dark photon to electric charge; the Higgs portal joins a scalar to mass; the neutrino portal joins a sterile state to lepton number; the axion portal joins a pseudoscalar to electromagnetic fields; gravity shared between branes joins to stress-energy, which is what the 30 µm torsion-balance bound constrains (section 22); a bubble collision in eternal inflation joins through the metric once, and a search of the microwave background for the disc-shaped signature found none (Feeney et al. 2011, as in section 21); and a nonlinear term in quantum mechanics joins to the state itself, which Polchinski showed would allow communication between Everett branches and which experiment holds below $2.4\times10^{-20}$ eV, 4 parts in $10^{27}$ of the nucleus's binding energy per particle (Bollinger et al. 1991, section 22). **[E]** None of these can tell a brain from a rock of the same atoms, because the fields are the same fields (toy 33.5, **Derived here**).
 - **[C]** **The eighth couples to the arrangement, and it is already spent.** In the many-interacting-worlds model the worlds interact by mutual repulsion and each world's properties are "determined by the classical configuration of its particles and fields" (Hall, Deckert & Wiseman 2014, abstract read). That is a coupling to a configuration rather than to a field, which is the shape this hypothesis needs. The difficulty is that the coupling is fully occupied: the model reproduces Ehrenfest's theorem, wavepacket spreading, barrier tunnelling and zero-point energy, the wave function returns as a derived object in the limit of many worlds, and the abstract claims no prediction that differs from standard quantum mechanics. **[S]** So the one connection in the catalogue with the right form has nothing left over to carry a channel between minds, and giving it something left over means giving up the agreement with quantum mechanics that is its whole achievement. Whether a finite number of worlds leaves measurable room is not settled here; the paper's full text was not read.
 
 ### What the microwave background does to a consciousness-first universe
@@ -184,34 +186,34 @@ Putting every exclusion in this study as a requirement, and scoring the classes 
 mechanism against all six at once, is a cheap exercise and it has a single answer.
 
 - **[P]** **One class of mechanism meets all six requirements, and only one.** The requirements are: no travelling carrier, no fall-off with distance, arrival faster than light, high accuracy, no trace in any instrument without a mind in it, and no usable causal paradox. A travelling carrier meets one. A preferred-frame signal meets four and a retrocausal channel three, both failing the instrument requirement. A hidden-sector portal meets three. Many interacting worlds as published meets four. Shared access to a layer whose coupling is to configuration meets all six (toy 33.5, **Derived here**).
-- **[S]** **That is a shape rather than a theory, and each of its four parts is forced.** It is access rather than transmission, because every carrier reading fails the energy and shielding arms. Its coupling is to the arrangement, because a coupling to a field would have shown up in every experiment ever run. It is read-only with respect to matter, because anything that moved matter would have been measured. And it needs a second coupling to supply the address, because section 32 shows the target cannot be found by searching. Readers who came here through the invented universes will recognise the shape: a single shared layer, one present across it, and bodies as the places it is read from.
+- **[S]** **That is a shape rather than a theory, and each of its four parts is forced.** It is access rather than transmission, because every carrier reading fails the energy and shielding arms. Its coupling is to the arrangement, because a coupling to a field would have shown up in every experiment ever run. It is read-only with respect to matter, because anything that moved matter enough to see would have been measured. [Section 37](37-why-fundamental.md#37-why-fundamental-at-all-and-what-it-would-be) shows how small a push inside a brain could still have been missed, so this part is the least forced of the four. And it needs a second coupling to supply the address, because section 32 shows the target cannot be found by searching. The invented universes below, and elsewhere in this study, keep arriving at the same shape: a single shared layer, one present across it, and bodies as the places it is read from.
 - **[P]** **Its cost is that it explains the absence of evidence by construction, which is what an unfalsifiable account does.** Read-only means no instrument without a mind in it can ever register the effect, so every null result in the physics literature is predicted and none of them bears on it. A reader should hold that against the shape rather than for it. **[P]** One thing survives as a test. If a second coupling supplies the address, accuracy has to track how well the target is specified rather than what the target physically is, so a protocol that varies the addressing while holding the target fixed separates this shape from every account on which the target's own properties matter. That experiment has not been run, and it is cheaper than any arm in section 62.
 
 ### Five universes that keep the microwave background [S]
 
 This study's author asked for something deliberately odd: universes that keep the cosmic microwave background exactly as it is measured, while running on principles taken from the rest of this study rather than from standard cosmology. The author framed it as for argument's sake. The exercise is labelled speculative throughout, and it turned out to be more disciplined than it sounds, because the background is not a vague backdrop. It is five numbers measured to stated precision and one shape, and a model has only two ways to meet them: derive them, or hit them.
 
-Pricing that choice first changes what the exercise is worth. Toy 33.5 takes the five parameters this study already cites and multiplies their fractional precisions: an angular acoustic scale known to one part in 3,470, a tilt to one part in 241, an optical depth to one part in 8, a matter density to one part in 45 and a Hubble constant to one part in 135. Doubled for two-sided bands they multiply to 8.17e-10, so a universe that reproduces all five without deriving any of them has to hit a target one part in 1,224,296,650 wide, across five numbers at once. The shape is the harder half. The sound horizon subtends 0.5965 degrees, which sets an acoustic scale of 302 multipoles. The measured peaks stand at 220.6, 538.1 and 809.8 (Planck Collaboration 2020, paper I), roughly that far apart and all shifted down from whole multiples of it by the pull of the matter the sound moves through. That evenly spaced series is the signature of a fluid of photons and baryons with a sound speed of c over root three, 0.5774 c. So the dichotomy is sharp. Either an invented universe contains that fluid, in which case its new principles are decoration on standard cosmology and change nothing the background tests, or it does not, and then it owes the series as well as the numbers by coincidence.
+Pricing that choice first changes what the exercise is worth. Toy 33.5 takes the five parameters this study already cites and multiplies their fractional precisions: an angular acoustic scale known to one part in 3,470, a tilt to one part in 241, an optical depth to one part in 8, a matter density to one part in 45 and a Hubble constant to one part in 135. Doubled for two-sided bands they multiply to 8.17e-10, so a universe that reproduces all five without deriving any of them has to hit a target one part in 1,224,296,650 wide, across five numbers at once. That treats the five as independent, which overstates it somewhat: the matter density and the Hubble constant are read out of the same peaks and move together. The shape is the harder half. The sound horizon subtends 0.5965 degrees, which sets an acoustic scale of 302 multipoles. The measured peaks stand at 220.6, 538.1 and 809.8 (Planck Collaboration 2020, paper I), roughly that far apart and all shifted down from whole multiples of it by the pull of the matter the sound moves through. That evenly spaced series is the signature of a fluid of photons and baryons with a sound speed of c over root three, 0.5774 c. So the dichotomy is sharp. Either an invented universe contains that fluid, in which case its new principles are decoration on standard cosmology and change nothing the background tests, or it does not, and then it owes the series as well as the numbers by coincidence.
 
 With that priced, here are five, each stated at its strongest and then scored in toy 33.2.
 
 - **A readout rather than a relic.** The sky is not light left over from a hot early universe but a readout of the deeper layer's own state, in the way a holographic bulk is encoded on a boundary. Its advantage is that it can match anything, which is also its weakness: a readout has no reason to produce a harmonic series, so the peaks have to be copied rather than explained. The measurement that separates it already exists, and it is not the peaks but the temperature climb: the background's temperature has been measured at higher redshift and rises as one plus redshift, which a relic predicts and a readout must simply reproduce.
-- **A boundary condition with no early times.** There is no early universe to leave a relic; the background's correlations are a boundary condition on the whole history, in the spirit of a no-boundary state. It gets the uniformity, the peaks and the statistics free, because they are correlation functions and a boundary condition is free to set them. It owes the same temperature climb, since a universe with no early times still has to produce the one that is measured at redshift.
-- **Our part as a marginal of a larger state.** The universe we see is one part of a larger whole, which is where section 36 already stands. It gets the uniformity free and Gaussianity for an honest reason, since marginals of a large entangled state are Gaussian by the central limit theorem. It owes the tilt, and its one distinctive prediction, departures from Gaussianity at order one over the number of parts, is already limited by the measured bound, which is why Gaussianity cannot tell this model from inflation.
+- **A boundary condition with no early times.** There is no early universe to leave a relic; the background's correlations are a boundary condition on the whole history, in the spirit of a no-boundary state. It gets the uniformity, the peaks, the tilt and the statistics free, because they are correlation functions and a boundary condition is free to set them. It owes the same temperature climb, since a universe with no early times still has to produce the one that is measured at redshift.
+- **Our part as a marginal of a larger state.** The universe we see is one part of a larger whole, which is where section 36 already stands. It gets the uniformity free and Gaussianity for an honest reason, since anything summed over many nearly independent parts comes out Gaussian by the central limit theorem. It owes the tilt, and its one distinctive prediction, departures from Gaussianity at order one over the number of parts, is already limited by the measured bound, which is why Gaussianity cannot tell this model from inflation.
 - **Correlation without contact.** Distant regions are correlated without ever having been in causal contact, which is the same principle the telepathy sections assume. Its best card is the uniformity, which it gets without inflation and without a horizon problem at all. Its trouble is the opposite of what one expects: the measured large-angle correlation function is anomalously low, not high, so a universe built to put correlations where contact never reached predicts an excess exactly where the data show a deficit.
-- **Observation fixing the initial conditions.** The initial conditions are fixed by later observation, a participatory universe in Wheeler's sense. It can buy the tilt with a parameter, as inflation does, and it assumes observers rather than explaining them. Its distinctive prediction, that the large-angle alignments appear in polarization too, has already been looked for at full sensitivity and was not found.
+- **Observation fixing the initial conditions.** The initial conditions are fixed by later observation, a participatory universe in Wheeler's sense. It can buy the tilt with a parameter, as inflation does, and it assumes observers rather than explaining them. Its distinctive prediction, that the large-angle alignments appear in polarization too, has already been looked for at Planck's sensitivity and was not found.
 
-Scored across four features each, the twenty judgements come out 13 free, 4 borrowed, 1 bought and 2 refused. That is not a success for the new principles. What comes free comes free to inflation too, what is borrowed is borrowed from the photon-baryon fluid these universes were supposed to replace, and what is refused is the tilt, which is the one feature that distinguishes any model from scale invariance. Every one of the five is separated by a measurement that has already been made.
+Scored across four features each, the twenty judgements come out 13 free, 4 borrowed, 1 bought and 2 refused. That is not a success for the new principles. What comes free comes free to inflation too, what is borrowed is borrowed from the photon-baryon fluid these universes were supposed to replace, and what is refused is the tilt, which is the one feature that distinguishes any model from scale invariance. For every one of the five the measurement that bears on it has already been made.
 
 The most interesting result is the one the exercise was not designed to produce. The author's own framework for what any universe needs before anyone is in it to notice names four things: stable structure, an energy gradient, an arrow of time with memory, and local causation with connectivity. Scoring the five against that list, the two that depart furthest from standard physics are exactly the two that put an observer in doubt. A readout with no history has nowhere for memory to sit, and a universe where correlation does not require contact has given up the locality that lets causes be traced. So a universe loose enough to explain the phenomena this study takes seriously may be too loose to hold anyone who could have them, which is a constraint from the inside rather than from the data, and the only one here that does not come from the microwave background.
 
 ### Predictions and falsifiers
 
 - **[C]** If the channel is a world-channel, the false-memory arm returns the truth rather than the sender's error. If it is a mind-channel, it returns the error. A null result on both arms at 1,724 trials leaves no version of B standing.
-- **[C]** If any model with a global now is right, arrival times swing with the sidereal day by up to 52.4 microseconds on an antipodal baseline. No swing at 0.1 ms of jitter over 29 trials removes every frame-locked entry.
+- **[C]** If any model with a global now is right, arrival times swing with the sidereal day by up to 52.4 microseconds on an antipodal baseline. No swing at 0.1 ms of jitter over 29 trials removes every entry locked to the microwave background's frame; a frame the Earth hardly moves through would swing less and escape.
 - **[C]** No search-based account of addressing survives unless a brain is shown to process at $10^{34}$ times its measured rate. This is the sharpest falsifier in the section, because the rate is measured and the bound is a theorem.
-- **[C]** A complete record of the universe's own past cannot exist inside it. Any account that needs one is finished, whatever else it gets right.
-- **[C]** **Falsifier for the five invented universes.** Each of the five is separated by a measurement that already exists, so each is already falsified or already borrowing. A readout with no relic and a boundary condition with no early times both owe the temperature climb, measured as one plus redshift; a marginal of a larger state owes departures from Gaussianity at order one over the number of parts, bounded at 10.2 either way; correlation without contact predicts an excess in the large-angle correlation function where the measurement shows a deficit; and observation fixing the initial conditions predicts large-angle alignments in polarization, already searched for at full sensitivity and absent. What would overturn the whole scoring is a single invented universe that derives the tilt rather than buying it with a parameter, since that is the one feature none of the five gets free.
+- **[C]** A complete record of the universe's own past, written out state by state beside the present, cannot exist inside it. Any account that needs one is finished, whatever else it gets right. An account on which the present state itself holds the past, scrambled, is not touched by this.
+- **[C]** **Falsifier for the five invented universes.** Each of the five is separated by a measurement that already exists, so each is already falsified or already borrowing. A readout with no relic and a boundary condition with no early times both owe the temperature climb, measured as one plus redshift; a marginal of a larger state owes departures from Gaussianity at order one over the number of parts, bounded at 10.2 either way; correlation without contact predicts an excess in the large-angle correlation function where the measurement shows a deficit; and observation fixing the initial conditions predicts large-angle alignments in polarization, already searched for at Planck's sensitivity and absent. What would overturn the whole scoring is a single invented universe that derives the tilt, since none of the five does: two put it in by hand as part of what they are given, one buys it with a parameter and two are refused it.
 - **[C]** **Falsifier for the section's own reduction.** Produce a procedure that returns the truth value of a belief from the believer's physical state alone, with no access to the world the belief is about. If that exists, B is independent of C and the catalogue needs rebuilding from the start.
 
 ### Evidence for
@@ -220,8 +222,8 @@ The most interesting result is the one the exercise was not designed to produce.
 - **Peer-reviewed.** **[E]** The bound on how fast a system can step through distinguishable states is $2E/h$, depending only on the energy above the ground state (Margolus and Levitin 1998, *Physica D* **120**, 188, doi:10.1016/S0167-2789(98)00054-2). Toy 33.3 reproduces the paper's own worked figure of about $3\times10^{33}$ operations per second per joule.
 - **Peer-reviewed.** **[E]** Speech carries 39.15 bits/s, SD 5.10, measured across 17 languages and 170 speakers (Coupé, Oh, Dediu and Pellegrino 2019, *Science Advances* **5**, eaaw2594, doi:10.1126/sciadv.aaw2594). This is the number that makes the mind-channel redundant once the world-channel is granted.
 - **Peer-reviewed.** **[E]** $H_0 = 67.4 \pm 0.5$ km/s/Mpc and an age of $13.787 \pm 0.020$ Gyr (Planck Collaboration 2020, *Astron. Astrophys.* **641**, A6), which set the horizon capacity and the number of Planck ticks.
-- **Derived here.** **[C]** The reduction of three assumptions to two, the 61-order shortfall of a complete record, the 85 orders of room for a selective one, the 1.26 factor by which the ultimate rate clears a square-root search, the 34.5-order shortfall at synaptic rates, the 52-microsecond window and the four-arm battery all follow from the formulas above and are computed in the toys.
-- **[P]** No evidence either way for any entry in the catalogue. Not one of the four arms has been run, and five of the eight models have no measurement that touches them at all. The section is a map of what would decide things, not a report of anything decided.
+- **Derived here.** **[C]** The reduction of three assumptions to two, the 61-order shortfall of a complete record, the 85 orders of room for a selective one, the 1.26 factor by which the ultimate rate clears a square-root search, the 34.5-order shortfall at synaptic rates, the 52-microsecond window and the cost of the timing arm follow from the formulas above and are computed in the toys; the other three costs are carried over from the sections that work them out.
+- **[P]** No evidence either way for any entry in the catalogue. Not one of the four arms has been run, and four of the eight models fit everything measured so far. The section is a map of what would decide things, not a report of anything decided.
 
 ### Criticism
 
@@ -229,7 +231,7 @@ The reduction is the load-bearing step, and it is a philosophical argument with 
 
 The scoring is coarse. Counting broken bounds treats F1 through F6 as equally weighted, which they are not: breaking no-signalling and breaking field fall-off are not comparable failures. The table is a sorting aid and should not be read as a measure.
 
-Ranking by decidability rather than plausibility will strike some readers as the wrong order, since it puts a computed universe first, and a computed universe is the entry that explains least. That is the intended reading. A model that reproduces everything by construction earns its place at the top of this list only because its one distinctive claim is cheap to test, and if the test comes back negative it is the first to go.
+Ranking by decidability rather than plausibility will strike some readers as the wrong order, since it puts a computed universe first, and a computed universe is the entry that explains least. That is the intended reading. A model that reproduces everything by construction earns its place at the top of this list only because it breaks the fewest rules and its one distinctive claim can be tested at all, by the timing arm, and if that test comes back negative it is the first to go.
 
 The catalogue is not exhaustive, and cannot be. It covers the families that recur in the literature and in the way the claim is usually put.
 
@@ -343,10 +345,10 @@ R_UNIVERSE = 4.40e26    # m, comoving radius of the observable universe (toy 32.
 # what turned up when the number was pushed).
 LADDER = [
     ("Galilean kinematics inside special relativity", "v^2/c^2 at the Earth's orbit",
-     (29.78e3 / 2.99792458e8) ** 2, "Mercury's perihelion, 43 arcsec a century"),
+     (29.78e3 / 2.99792458e8) ** 2, "Michelson and Morley's null, 1887"),
     ("Newtonian gravity inside general relativity", "GM/rc^2 at the Earth's surface",
      6.67430e-11 * 5.9722e24 / (6.371e6 * 2.99792458e8 ** 2),
-     "light bent 1.75 arcsec at the Sun's limb"),
+     "Mercury's perihelion, 43 arcsec a century"),
     ("Fermi's weak theory inside the electroweak theory", "E^2/M_W^2 at muon decay",
      (0.1057 / 80.377) ** 2, "the W and Z themselves, at 80 and 91 GeV"),
     ("continuum elasticity on top of atoms", "a/L for a centimetre of metal",
@@ -356,6 +358,9 @@ LADDER = [
     ("chemistry on top of quantum mechanics", "(m_e/M_p)^(1/4), Born and Oppenheimer",
      (1.0 / 1836.15267) ** 0.25, "isotope effects on reaction rates"),
 ]
+
+# The Sun's GM/c^2 over Mercury's orbital radius, where the 43 arcseconds were found.
+MERCURY = 1476.6 / 5.791e10
 
 # Where a brain sits on each axis along which physics has been tested. The brain
 # column is the brain's own value; the tested column is the measured range.
@@ -379,8 +384,9 @@ def effective_theory_block():
     smallest = min(LADDER, key=lambda r: r[2])
     assert biggest[2] / smallest[2] > 1e10, "the parameters span more than ten orders"
     print(f"\nThe numbers span {biggest[2] / smallest[2]:.3g}, from {smallest[2]:.3g} to"
-          f" {biggest[2]:.2g}, and in every case the parent was")
-    print("found by making the number big rather than by looking harder at the same regime. So a")
+          f" {biggest[2]:.2g}. A parent shows up where the number")
+    print("is big, or where a measurement is fine enough to catch it while the number is small:")
+    print(f"Mercury gave Newton's gravity away at GM/rc^2 = {MERCURY:.2g}. So a")
     print("deeper layer under physics is not an odd idea; it is what has happened every time. The")
     print("question it forces is the useful one: which dimensionless number is small everywhere")
     print("physics has been measured, and large in a brain?")
@@ -406,6 +412,7 @@ def where_it_could_hide_block():
     print("be made large there. That is the real force of the question: if something deeper reaches")
     print("through at a brain and nowhere else, the quantity it responds to cannot be any of these.")
     print("It would have to be the arrangement itself, and no tested law has a term for arrangement.")
+    print("Mirror-image crystals do fall alike (Zhu et al. 2018), so the simplest arrangement is out.")
     return total
 
 
@@ -516,15 +523,16 @@ What each assumption demands of a universe
 
 Physics as a surface layer: what every case of that has looked like
 the effective theory, and its parent               the number that hid it                      value  what turned up
-Galilean kinematics inside special relativity      v^2/c^2 at the Earth's orbit             9.87e-09  Mercury's perihelion, 43 arcsec a century
-Newtonian gravity inside general relativity        GM/rc^2 at the Earth's surface           6.96e-10  light bent 1.75 arcsec at the Sun's limb
+Galilean kinematics inside special relativity      v^2/c^2 at the Earth's orbit             9.87e-09  Michelson and Morley's null, 1887
+Newtonian gravity inside general relativity        GM/rc^2 at the Earth's surface           6.96e-10  Mercury's perihelion, 43 arcsec a century
 Fermi's weak theory inside the electroweak theory  E^2/M_W^2 at muon decay                  1.73e-06  the W and Z themselves, at 80 and 91 GeV
 continuum elasticity on top of atoms               a/L for a centimetre of metal               3e-08  X-ray diffraction, and the low-temperature specific heat
 thermodynamics on top of statistical mechanics     1/sqrt(N) for a mole                     1.29e-12  Brownian motion, measured by Perrin
 chemistry on top of quantum mechanics              (m_e/M_p)^(1/4), Born and Oppenheimer       0.153  isotope effects on reaction rates
 
-The numbers span 1.19e+11, from 1.29e-12 to 0.15, and in every case the parent was
-found by making the number big rather than by looking harder at the same regime. So a
+The numbers span 1.19e+11, from 1.29e-12 to 0.15. A parent shows up where the number
+is big, or where a measurement is fine enough to catch it while the number is small:
+Mercury gave Newton's gravity away at GM/rc^2 = 2.5e-08. So a
 deeper layer under physics is not an odd idea; it is what has happened every time. The
 question it forces is the useful one: which dimensionless number is small everywhere
 physics has been measured, and large in a brain?
@@ -545,6 +553,7 @@ quantity a known law refers to, and no small parameter of the usual kind is wait
 be made large there. That is the real force of the question: if something deeper reaches
 through at a brain and nowhere else, the quantity it responds to cannot be any of these.
 It would have to be the arrangement itself, and no tested law has a term for arrangement.
+Mirror-image crystals do fall alike (Zhu et al. 2018), so the simplest arrangement is out.
 
 Why B and C are one assumption
   B needs the truth of a belief. Truth is a relation between the belief
@@ -571,7 +580,7 @@ What checking one belief costs
 
 ![what the three assumptions demand, and why two of them are one](../figures/33_which_universe/01_three_assumptions.png)
 
-*Limits:* The demand table is a classification, not a derivation; the speech and report rates are means across speakers and languages, and a channel with a different code could in principle beat them; the belief rate of one per second is a stipulation chosen to be generous to the mind-channel. The effective-theory ladder is a selection, not a survey: six well-known cases chosen because each has a clean small parameter, and a different six would give a different span. Each parameter is quoted in one regime, and most of them vary over orders between regimes, so the span is illustrative. The axis table's ranges are the orders of magnitude over which measurements exist, not uniform coverage: the tested points are dense in some decades and sparse in others, and the claim that a brain sits at no edge survives that, while the 216-order total does not mean 216 orders of equally good tests. The claim that organisation has never been an independent variable in a test of a fundamental law is stated so that one counterexample would settle it, and the search for one was not exhaustive.
+*Limits:* The demand table is a classification, not a derivation; the speech and report rates are means across speakers and languages, and a channel with a different code could in principle beat them; the belief rate of one per second is a stipulation chosen to be generous to the mind-channel. The effective-theory ladder is a selection, not a survey: six well-known cases chosen because each has a clean small parameter, and a different six would give a different span. Each parameter is quoted in one regime, and most of them vary over orders between regimes, so the span is illustrative. The axis table's ranges are the orders of magnitude over which measurements exist, not uniform coverage: the tested points are dense in some decades and sparse in others, and the claim that a brain sits at no edge survives that, while the 216-order total does not mean 216 orders of equally good tests. The remark that arrangement is untested holds only for working networks: mirror-image crystals of the same atoms have been compared and fall alike, and the search for other cases was not exhaustive.
 
 </details>
 
@@ -592,8 +601,8 @@ boundary, one bit per four Planck areas:
 
     S = A / (4 l_p^2)  nats,   l_p = sqrt(hbar G / c^3).
 
-Applied to the de Sitter horizon of our own universe, radius c/H_0, that is
-the largest capacity anything inside it can have. The toy computes it, then
+Applied to a sphere of our own Hubble radius, c/H_0, that is the largest
+capacity anything inside it can have. The toy computes it, then
 compares three kinds of ledger against it.
 
     complete    every state of the whole universe, at every Planck tick
@@ -608,7 +617,11 @@ The third is everything a person could ever ask to witness.
 The answers are not close to each other, and that is the result. A complete
 record needs more capacity than the universe has by sixty-one orders, because
 each stored instant costs as much as the present state does, so a universe at
-its own bound has room for its present and nothing besides. A human-history
+its own bound has room for its present and nothing besides. Ours is far below
+its bound, so the toy also prices each instant at the entropy it really holds:
+over by forty-three orders at every Planck tick, and one snapshot a second just
+fits. Neither price touches a universe whose present state already fixes its
+past, which needs no ledger. A human-history
 ledger costs eighty-five orders less than the bound, so capacity rules nothing
 out there at all.
 
@@ -633,6 +646,7 @@ AGE_EARTH = 4.54e9 * 3.15576e7        # s
 EARTH_SURFACE = 5.100e14              # m^2
 SCENE_BITS = 1.0e6                    # bits, a scene as sight delivers one
 T_CMB = 2.72548                       # K, Fixsen 2009
+ENTROPY_NOW = 3.1e104                 # in units of k_B, Egan and Lineweaver 2010, mostly black holes
 WORLD_ENERGY_YEAR = 6.0e20            # J, order of a year of world primary energy
 
 
@@ -641,7 +655,7 @@ def planck_length():
 
 
 def horizon_bits():
-    """The holographic capacity of our own de Sitter horizon, in bits."""
+    """The holographic capacity of a sphere of our own Hubble radius, in bits."""
     h0 = H0_KM_S_MPC * 1.0e3 / MPC
     radius = C / h0
     area = 4.0 * math.pi * radius ** 2
@@ -738,6 +752,11 @@ def ledger_block(cap, tp):
         print(f"  {label:38} {n:.3e} snapshots -> 10^{math.log10(need):.2f} bits,"
               f" over by 10^{over:.2f}")
         out[label] = over
+    held = ENTROPY_NOW / math.log(2.0)
+    print(f"  priced at what the universe holds, {held:.2e} bits, instead of what it could hold:")
+    for label, n in rows:
+        gap = math.log10(held * n / cap)
+        print(f"  {label:38} {'over' if gap > 0 else 'fits, under'} by 10^{abs(gap):.2f}")
     cells = EARTH_SURFACE * AGE_EARTH
     human = cells * SCENE_BITS
     spare = math.log10(cap) - math.log10(human)
@@ -798,7 +817,7 @@ INVENTED = {
         "owes": "nothing it cannot buy with a parameter",
         "observers": "assumed: the model needs them to exist first",
         "separator": "the large-angle alignments in polarization, already looked for at"
-                     " full sensitivity and not found",
+                     " Planck's sensitivity and not found",
     },
 }
 # What the author's own framework says any universe needs before anyone is there.
@@ -836,7 +855,7 @@ def scoring_block(table=INVENTED):
     print("    what comes free comes free to inflation too, what is borrowed is borrowed")
     print("    from the photon-baryon fluid, and what is refused is the tilt, which is the")
     print("    one feature that tells a model from scale invariance.")
-    print(f"    Every one of the five is separated by a measurement that already exists.")
+    print("    For every one of the five the measurement that bears on it already exists.")
     print(f"    And on the author's four requirements ({', '.join(NEEDS)}),")
     print("    the two that change the most, a readout with no history and a link without")
     print("    contact, are the two that put an observer in doubt, which is the pattern")
@@ -854,7 +873,7 @@ def main(quick=False):
     free, borrowed, bought, refused = scoring_block()
 
     print("\nWhat this settles")
-    print(f"  A complete record is impossible inside the universe it records,")
+    print("  A complete ledger of full snapshots is impossible inside the universe it records,")
     print(f"  short by {out['complete, every Planck tick']:.0f} orders, because one stored"
           f" instant costs what the present costs.")
     print("  A record of everything a person could ask to witness is not ruled out")
@@ -934,6 +953,11 @@ What each kind of ledger would cost
   coarse, a snapshot per one gamma cycle 1.740e+19 snapshots -> 10^141.75 bits, over by 10^19.24
   coarse, a snapshot per one second      4.351e+17 snapshots -> 10^140.15 bits, over by 10^17.64
   coarse, a snapshot per one day         5.036e+12 snapshots -> 10^135.22 bits, over by 10^12.70
+  priced at what the universe holds, 4.47e+104 bits, instead of what it could hold:
+  complete, every Planck tick            over by 10^43.04
+  coarse, a snapshot per one gamma cycle over by 10^1.38
+  coarse, a snapshot per one second      fits, under by 10^0.23
+  coarse, a snapshot per one day         fits, under by 10^5.16
   human, every m2 of Earth every second  7.307e+31 cells  -> 10^37.86 bits (7.307e+37), spare 10^84.65
 
 What writing the human ledger would cost
@@ -966,14 +990,14 @@ five universes that keep the background, scored
         uniformity free, peaks borrowed, tilt bought, Gaussianity free
         owes: nothing it cannot buy with a parameter
         observers: assumed: the model needs them to exist first
-        what separates it: the large-angle alignments in polarization, already looked for at full sensitivity and not found
+        what separates it: the large-angle alignments in polarization, already looked for at Planck's sensitivity and not found
     Across 5 universes and four features each, 20 scores: 13 come free,
     4 are borrowed from the standard picture, 1 is bought with a parameter
     and 2 are refused outright. Nothing here is a success for the new principles:
     what comes free comes free to inflation too, what is borrowed is borrowed
     from the photon-baryon fluid, and what is refused is the tilt, which is the
     one feature that tells a model from scale invariance.
-    Every one of the five is separated by a measurement that already exists.
+    For every one of the five the measurement that bears on it already exists.
     And on the author's four requirements (stable structure, an energy gradient, an arrow of time with memory, local causation with connectivity),
     the two that change the most, a readout with no history and a link without
     contact, are the two that put an observer in doubt, which is the pattern
@@ -981,7 +1005,7 @@ five universes that keep the background, scored
     loose to hold anyone who could have them.
 
 What this settles
-  A complete record is impossible inside the universe it records,
+  A complete ledger of full snapshots is impossible inside the universe it records,
   short by 61 orders, because one stored instant costs what the present costs.
   A record of everything a person could ask to witness is not ruled out
   by capacity at all, with 85 orders to spare, nor by the
@@ -994,7 +1018,7 @@ What this settles
 
 ![how much past a universe can keep, and what that rules out](../figures/33_which_universe/02_what_a_universe_can_record.png)
 
-*Limits:* The holographic bound is applied to the de Sitter horizon as a cap on everything inside it, which is the standard but not the only reading; a complete record is priced at one present-state capacity per stored instant, which is an upper bound and ignores any compression a correlated history would allow; the human ledger's one million bits per scene is an order-of-magnitude figure from section 32, not a measurement. The patch count rests on one measured number, the angular acoustic scale, and one stated approximation, that the particle horizon subtends sqrt(3) times the sound horizon because the early sound speed is c over root three. Baryon loading lowers the sound speed near recombination, so the true horizon is wider, the true patch is larger and the count is an upper bound rather than an estimate; a full calculation integrates the sound speed and gives a figure of the same order. The CMB table's verdicts are this study's own readings of what a shared-view account does with each fact, not measurements, and a reader who disagrees with one changes the score. Three Planck abstracts were read and no Planck paper's body, so the scalar amplitude and the constraint on the constants at recombination are absent rather than quoted, which open check 37 records.
+*Limits:* The holographic bound is applied to a sphere of the Hubble radius as a cap on everything inside it, which is the standard but not the only reading; a complete record is priced first at the full capacity per stored instant and then at the entropy the universe is estimated to hold, itself an estimate, and both ignore any compression a correlated history would allow, and reversible laws, under which the present already fixes the past; the human ledger's one million bits per scene is an order-of-magnitude figure from section 32, not a measurement. The patch count rests on one measured number, the angular acoustic scale, and one stated approximation, that the particle horizon subtends sqrt(3) times the sound horizon because the early sound speed is c over root three. Baryon loading lowers the sound speed near recombination, so the true horizon is wider, the true patch is larger and the count is an upper bound rather than an estimate; a full calculation integrates the sound speed and gives a figure of the same order. The CMB table's verdicts are this study's own readings of what a shared-view account does with each fact, not measurements, and a reader who disagrees with one changes the score. Three Planck abstracts were read and no Planck paper's body, so the scalar amplitude and the constraint on the constants at recombination are absent rather than quoted, which open check 37 records.
 
 </details>
 
@@ -1251,8 +1275,9 @@ The comparison is the useful part, and it cuts both ways.
                            ever notice the ambiguity. The question cannot be
                            settled by asking the people involved.
     against a clock        the window is thousands of times coarser than a
-                           GPS-disciplined clock resolves, so the question can
-                           be settled cheaply, and never has been.
+                           GPS-disciplined clock resolves, so a clock could
+                           settle it, through a receiver with no person in it
+                           (section 62 prices the arm with one).
 
 It also closes one explanation off. The before-the-thought case in section 62
 has the signal arriving half a second before the sender's own awareness, on
@@ -1263,7 +1288,7 @@ physics, not in the choice of frame.
 
 Last, the toy counts orderings. With no global now, n events inside the window
 have no single history, and the number of orderings the parties could each
-regard as correct grows as n!, which is the ordinary consistency problem of
+regard as correct can grow as fast as n!, which is the ordinary consistency problem of
 any shared store without a global clock.
 """
 
@@ -1339,7 +1364,7 @@ def precedence_block(dt):
 def ordering_block():
     print("\nHow many histories a universe without a global now allows")
     for n in (2, 3, 5, 10):
-        print(f"  {n:2} events inside the window -> {math.factorial(n):,} orderings,"
+        print(f"  {n:2} events inside the window -> up to {math.factorial(n):,} orderings,"
               f" none of them the true one")
     print("  A model that wants one true order has to serialise, and serialising")
     print("  is a preferred frame, whose signature toy 22.2 already prices.")
@@ -1364,9 +1389,9 @@ def main(quick=False):
     for label, v in VELOCITIES:
         Ls = np.logspace(0.0, 7.2, 240)
         ax.loglog(Ls, [window(v, L) for L in Ls], label=label)
-    for label, tau in INSTRUMENTS:
+    for k, (label, tau) in enumerate(INSTRUMENTS):
         ax.axhline(tau, color="0.6", lw=0.8, ls=":")
-        ax.text(1.3, tau * 1.15, label, fontsize=7, color="0.35")
+        ax.text(1.3 * (10 ** (2.3 * k) if tau > 0.1 else 1), tau * 1.15, label, fontsize=7, color="0.35")
     ax.set_xlabel("baseline (m)")
     ax.set_ylabel("ordering window (s)")
     ax.set_title("How wide the disagreement about order is, and what could see it")
@@ -1403,10 +1428,10 @@ Whether a frame choice could explain the before-the-thought case
   so the precedence has to be in the physics, not in the frame.
 
 How many histories a universe without a global now allows
-   2 events inside the window -> 2 orderings, none of them the true one
-   3 events inside the window -> 6 orderings, none of them the true one
-   5 events inside the window -> 120 orderings, none of them the true one
-  10 events inside the window -> 3,628,800 orderings, none of them the true one
+   2 events inside the window -> up to 2 orderings, none of them the true one
+   3 events inside the window -> up to 6 orderings, none of them the true one
+   5 events inside the window -> up to 120 orderings, none of them the true one
+  10 events inside the window -> up to 3,628,800 orderings, none of them the true one
   A model that wants one true order has to serialise, and serialising
   is a preferred frame, whose signature toy 22.2 already prices.
 ```
@@ -1463,9 +1488,9 @@ a range of jitters, using the ordinary two-sided test
 
     n = (z sigma / A)^2,  z = 2.807 at alpha = 0.005.
 
-That is the one new cost here, and it is the reason the timing arm is worth
-running first: at any jitter a clock could resolve, it is the cheapest arm in
-the battery.
+That is the one new cost here. It is small only for a receiver with no person
+in it: at one millisecond of jitter the arm already costs thousands of trials,
+and section 62 prices it with a person answering and says not to run it.
 """
 
 import math
@@ -1728,7 +1753,7 @@ def main(quick=False):
     bx.text(1.2e-8, 2.1e3, "the false-memory arm, 1,724 trials", fontsize=7, color="0.35")
     bx.set_xlabel("arrival-time jitter (s)")
     bx.set_ylabel("trials for the sidereal arm")
-    bx.set_title("Why the timing arm is the one to run first")
+    bx.set_title("The timing arm is cheap only below 1 ms of jitter", fontsize=9)
     savefig(fig, __file__)
 
 
@@ -1850,6 +1875,6 @@ what keeping the microwave background costs a universe with other principles
 
 ![the ledger of model universes, and the cheapest way to tell them apart](../figures/33_which_universe/05_which_models_survive.png)
 
-*Limits:* Parts delivered and bounds broken are counted, not weighted, so the two columns treat unlike failures alike; the trial counts are each computed elsewhere in the study under their own assumptions, and adding them assumes the arms are run independently; the sidereal arm's cost uses a jitter that nobody has measured, because no such channel has been timed. The portal catalogue lists the kinds of connection that are standard in the literature and makes no claim to completeness; a connection nobody has written down is exactly what the hypothesis would need, and its absence from a catalogue is weak evidence. The classification into field, geometry, state and configuration is the toy's own and turns on reading each coupling's leading term. The elimination table's entries are judgements made by this study from its own sections, not measurements: each one could be argued, and a reader who flips a single cell changes which class wins. Its value is that it forces the exclusions to be stated together rather than one at a time, and that it makes the surviving shape's unfalsifiability explicit instead of leaving it implied.
+*Limits:* Parts delivered and bounds broken are counted, not weighted, so the two columns treat unlike failures alike; the trial counts are each computed elsewhere in the study under their own assumptions, and adding them assumes the arms are run independently; the sidereal arm's cost uses a jitter that nobody has measured, because no such channel has been timed, asks for a swing 2.807 standard errors clear of zero with no extra margin, and counts only trials taken when the swing is widest. The portal catalogue lists the kinds of connection that are standard in the literature and makes no claim to completeness; a connection nobody has written down is exactly what the hypothesis would need, and its absence from a catalogue is weak evidence. The classification into field, geometry, state and configuration is the toy's own and turns on reading each coupling's leading term. The elimination table's entries are judgements made by this study from its own sections, not measurements: each one could be argued, and a reader who flips a single cell changes which class wins. Its value is that it forces the exclusions to be stated together rather than one at a time, and that it makes the surviving shape's unfalsifiability explicit instead of leaving it implied.
 
 </details>

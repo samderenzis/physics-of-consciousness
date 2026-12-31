@@ -6,7 +6,8 @@ ESTABLISHED GENERAL RELATIVITY (Schwarzschild black hole, no rotation):
   * proper time from horizon to singularity, falling from rest far away
                               tau_in = (2/3) r_s / c
   * the longest anyone can survive inside, by falling from rest at the
-    horizon (rockets only shorten it; Lewis & Kwan 2007)
+    horizon (rockets only shorten that path; someone who fell from far away
+    can use them to come closer to it; Lewis & Kwan 2007)
                               tau_max = pi G M / c^3 = (pi/2) r_s / c
   * seen from far away, the infaller's light is redshifted by a factor that
     grows like exp(t / (2 r_s / c)): the image freezes and fades at the

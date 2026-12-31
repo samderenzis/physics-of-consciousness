@@ -3,9 +3,9 @@
   life      memories each   way        first person   second person
   thin            10        fade             100%           100%
   medium          20        fade             100%           100%
-  rich            40        fade              10%            13%
+  rich            40        fade              11%            14%
   thin            10        swap cells        99%           100%
-  medium          20        swap cells        42%            49%
-  rich            40        swap cells         0%             0%
+  medium          20        swap cells        43%            48%
+  rich            40        swap cells         0%             1%
 
   rich lives, fading: neither person answers half their hints from 50% to 50% of the way

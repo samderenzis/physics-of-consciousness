@@ -81,7 +81,7 @@ If the property is everywhere and constant, what difference could anyone detect?
 
 ### Both directions
 
-- **[C]** **Dementia fits the two tracks.** In severe Alzheimer's disease every patient tested noticed a mark on their own hand while only half still knew their face in a mirror; in the last stage none did (Biringer et al. 1988; Biringer & Anderson 1992 found 75 % at the severe stage). Responding outlasts recognising. The groups are small.
+- **[C]** **Dementia fits the two tracks.** In severe Alzheimer's disease every patient tested noticed a mark on their own hand while only half still knew their face in a mirror; in the last stage none did (Biringer et al. 1988; Biringer & Anderson 1992 found 75 % at the severe stage). Responding outlasts recognising. The milder group spoils the neatness: all six knew their face, and only half reacted to the mark on the hand. The groups are small.
 - **[E]** **Anaesthesia does not run in the order of growing up.** Executive function returned first and not last (Mashour et al. 2021).
 - **[C]** **Dying.** Two of four patients showed a surge of linked fast activity after ventilation stopped (Xu et al. 2023). Nothing is known of what they experienced. On the gathered account the pieces scatter and the property stays in the matter, which is not survival of a person (section 35).
 - **[P]** **The tally.** On eight facts, by this study's own scoring: made by the brain +4; gathered and snaps, and switched on, +3; plain gathering, tuned in and narrowed +1; full in every state -1 (toy 44.5). Dropping any one fact moves a total by at most one.
@@ -89,15 +89,15 @@ If the property is everywhere and constant, what difference could anyone detect?
 ### Criticism
 
 - **[E]** With one measure the two stories cannot be told apart. A full base with growing awareness and a base that grows give the same curve to rounding error (toy 44.3).
-- **[C]** The best marker of the base fails where it is needed. Response complexity is higher in newborn sleep than in newborn waking, so it cannot yet be read as a base marker at birth.
-- **[S]** A base that stays full in dreamless sleep, which section 10 records as the author's view, is silent on seven of the eight facts and is contradicted by the marker on the eighth. The version that survives says the base is there whenever it is gathered.
+- **[C]** The best marker of the base fails where it is needed. Response complexity in newborns leans higher in sleep than awake, clearly so only in bursts of sleep activity, so it cannot yet be read as a base marker at birth.
+- **[S]** A base that stays full in dreamless sleep, which is one reading of the author's words in section 10, is silent on seven of the eight facts and is contradicted by the marker on the eighth. The version that survives says the base is there whenever it is gathered.
 - **[S]** The joining rule is the whole of the combination problem (section 7) and is assumed here, not solved.
 - **[P]** The 34 to 37 week bunch was picked out by this study from what was found. It has not been tested against chance.
 - **[C]** Preterm infants are not fetuses: the womb is low in oxygen and sedating, so capacity may be there and unused until birth (Bayne et al. 2023).
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -544,7 +544,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig  # noqa: E402
 from scipy.stats import norm  # noqa: E402
 
 BLUE, ORANGE = "#257de0", "#f47230"
@@ -595,7 +595,7 @@ def main(quick=False):
     b = growth(t, 0.1)
     growth_reading = (awareness(t) / b) * b         # gain and base both change
     print("ONE MEASURE")
-    print(f"  largest difference between the two stories' readings: {np.max(abs(base_reading - growth_reading)):.1e}")
+    print(f"  largest difference between the two stories' readings: {left_over(np.max(abs(base_reading - growth_reading)))}")
     print("  A reading of gain times base cannot say which of the two grew, however many children are measured.")
 
     print("\nTWO MEASURES: add a marker that reads the base directly")
@@ -656,7 +656,7 @@ Output of `python run_toys.py 44/03 -v`:
 
 ```text
 ONE MEASURE
-  largest difference between the two stories' readings: 5.6e-17
+  largest difference between the two stories' readings: rounding only
   A reading of gain times base cannot say which of the two grew, however many children are measured.
 
 TWO MEASURES: add a marker that reads the base directly
@@ -929,6 +929,7 @@ def main(quick=False):
         print(f"  Alzheimer's, {lab.replace(chr(10), ' ')}: {v}{extra}")
     print("  In the severe stage every person noticed the mark on their hand while up to half did not know their own face,")
     print("  so responding outlasts recognising yourself. That is the order the two-track idea expects.")
+    print("  The milder group does not fit it: all knew their face and only half reacted to the hand mark.")
     print("  Coming round from anaesthesia does not run in that order: planning skills came back first (Mashour 2021).")
 
     fig, ax = plt.subplots(1, 2, figsize=(16.2, 6.2), width_ratios=[1.75, 1])
@@ -1007,6 +1008,7 @@ KNOWING YOURSELF IN A MIRROR, FROM BOTH ENDS OF LIFE
   Alzheimer's, very severe: 0 %
   In the severe stage every person noticed the mark on their hand while up to half did not know their own face,
   so responding outlasts recognising yourself. That is the order the two-track idea expects.
+  The milder group does not fit it: all knew their face and only half reacted to the hand mark.
   Coming round from anaesthesia does not run in that order: planning skills came back first (Mashour 2021).
 ```
 

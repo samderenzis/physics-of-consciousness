@@ -1,4 +1,4 @@
-"""Level 2 - Your own touch, half a second late, feels like someone else.
+"""Level 4 - Your own touch, half a second late, feels like someone else.
 Status: [Contested] that this is how a felt presence arises; the delay effects are measured.
 
 A hand strokes; a moment later the touch arrives. The mind learns to expect the touch from the

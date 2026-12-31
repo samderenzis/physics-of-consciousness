@@ -62,7 +62,7 @@ $$y_t=A_{t-1-\delta}+\varepsilon_t,\quad \varepsilon_t\sim N(0,R),\qquad \hat A_
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|

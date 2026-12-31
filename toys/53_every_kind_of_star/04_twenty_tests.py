@@ -1,4 +1,4 @@
-"""Level 2 - every kind of star, three kinds of group and twelve other things on 20 written tests.
+"""Level 4 - every kind of star, three kinds of group and twelve other things on 20 written tests.
 Status: [Proposed here].
 
 The tests were written before the scoring (data/section53_fixed_rules.md). Scores are one
@@ -68,7 +68,7 @@ def main(quick=False):
     S = shifted(lo, 500 if quick else 10000)
     tot = lo.sum(0)
     print("score out of 20 (range if the unknowns came true), and the middle 95 % when judged scores are shifted")
-    for i in np.argsort(-tot):
+    for i in np.argsort(-tot, kind="stable"):
         a, b = np.percentile(S[:, i], [2.5, 97.5])
         g = "star" if i in STARS else "group" if i in GROUPS else "living" if i in LIVING else "neither"
         print(f"{KINDS[i]:28s} {g:8s} {tot[i]:5.1f}" + (f" to {hi.sum(0)[i]:.1f}" if hi.sum(0)[i] > tot[i] else " " * 8) + f"   {a:.1f} to {b:.1f}")

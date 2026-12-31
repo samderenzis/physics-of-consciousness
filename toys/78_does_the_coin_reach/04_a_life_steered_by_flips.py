@@ -1,4 +1,4 @@
-"""Level 2 - A life steered by a coin against a life steered by choice.
+"""Level 4 - A life steered by a coin against a life steered by choice.
 Status: [Proposed here] The life is a cartoon: one number for how good things are, and an offer every month.
 
 Each month something new is offered. You can see only roughly how good it is. A chooser moves when it looks

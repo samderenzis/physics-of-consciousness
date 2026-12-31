@@ -1,0 +1,20 @@
+1537 draws, 2017-03-06 to 2026-12-30
+tickets with the right Chance number: 645,097,859; times 10 = 6.451 billion tickets
+  the same worked back from the smallest prize alone: 6.451 billion
+  4 balls, planned    :    74,994 tickets, times fair 1.0077, lean +0.211 % a ball, give or take 0.326, 95 % ceiling 0.748
+  4 balls, all tickets:    74,994 tickets, times fair 1.0076, lean +0.218 % a ball, give or take 0.330, 95 % ceiling 0.761
+  3 balls, planned    : 3,204,838 tickets, times fair 1.0014, lean +0.055 % a ball, give or take 0.276, 95 % ceiling 0.509
+  3 balls, all tickets: 3,204,838 tickets, times fair 1.0014, lean +0.057 % a ball, give or take 0.277, 95 % ceiling 0.512
+  2 balls, planned    : 44,818,749 tickets, times fair 1.0004, lean +0.022 % a ball, give or take 0.259, 95 % ceiling 0.449
+  2 balls, all tickets: 44,818,749 tickets, times fair 1.0003, lean +0.022 % a ball, give or take 0.259, 95 % ceiling 0.448
+  all five balls: 3,371 tickets, 3,383 expected
+    2017: 129 draws, 0.588 billion tickets, 4 balls 0.974 times fair
+    2018: 157 draws, 0.652 billion tickets, 4 balls 0.990 times fair
+    2019: 155 draws, 0.648 billion tickets, 4 balls 1.012 times fair
+    2020: 157 draws, 0.631 billion tickets, 4 balls 0.969 times fair
+    2021: 156 draws, 0.664 billion tickets, 4 balls 1.026 times fair
+    2022: 157 draws, 0.690 billion tickets, 4 balls 0.993 times fair
+    2023: 156 draws, 0.652 billion tickets, 4 balls 1.051 times fair
+    2024: 157 draws, 0.655 billion tickets, 4 balls 1.053 times fair
+    2025: 157 draws, 0.646 billion tickets, 4 balls 1.009 times fair
+    2026: 156 draws, 0.624 billion tickets, 4 balls 0.993 times fair

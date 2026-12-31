@@ -6,18 +6,17 @@ block           2.89        3.04
 shortcuts        n/a         n/a  (ball grows x1.27 per step: exponential, no finite dimension)
 
 (c) the state comparison the falsifier asks for, modelled at three sizes:
-     1000 nodes: with long-range links 1.115 +- 0.306, with only local links 0.946,
-                 so the fall is 0.168 and the fall over the spread is 0.55
-     2744 nodes: with long-range links 0.989 +- 0.077, with only local links 0.946,
-                 so the fall is 0.043 and the fall over the spread is 0.55
-     8000 nodes: with long-range links 1.053 +- 0.109, with only local links 0.946,
-                 so the fall is 0.107 and the fall over the spread is 0.98
-    The fall ranges over 0.043 to 0.168 and the ratio over 0.55 to 0.98,
-    so neither is stable under the model's own scale. The falsifier cannot
-    be given a sample size from this model, and saying so is the result.
-    What does hold at every size is the bound: the fall is no larger than
-    the spread the shortcuts themselves create, so this measurement's noise
-    is at least as big as its signal. That counts against the route.
+     1000 nodes: with long-range links 1.041 +- 0.033, with only local links 0.946,
+                 so the fall is 0.095 and the fall over the spread is 2.83
+     2744 nodes: with long-range links 1.051 +- 0.041, with only local links 0.946,
+                 so the fall is 0.105 and the fall over the spread is 2.58
+     8000 nodes: with long-range links 1.055 +- 0.029, with only local links 0.946,
+                 so the fall is 0.109 and the fall over the spread is 3.81
+    The fall ranges over 0.095 to 0.109 and the ratio over 2.58 to 3.81.
+    The fall is several times its own spread at every size, so the
+    comparison can be sized. That needs the average over twenty starting
+    nodes: from one node, most of the spread is that node's own wiring,
+    and it buries the fall.
 
-[figure] the modelled fall in dimension is 0.168 to 0.107 across the three sizes,
-         and the fall over the spread stays between 0.55 and 0.98, so the noise is as big as the signal
+[figure] the modelled fall in dimension is 0.095 to 0.109 across the three sizes,
+         and the fall over the spread stays between 2.58 and 3.81, so the fall is several times the noise

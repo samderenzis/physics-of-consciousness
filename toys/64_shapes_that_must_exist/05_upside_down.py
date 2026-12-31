@@ -1,10 +1,11 @@
-"""Level 2 - awake as an upside-down pendulum, and the recordings that sank it.
+"""Level 5 - awake as an upside-down pendulum, and the recordings that sank it.
 Status: [Proposed here] (labels as in the README's label table).
 
 Shake the pivot of a pendulum fast enough and it stands on its head, stable, with nothing holding it
 (Kapitza 1951). The idea: being awake is such a state, and stops when the brain's shaking falls below
 a limit. The limit is on the mean square speed of the shake. In 20 people given propofol that number
-went up and not down, so the idea fails. Data: OpenNeuro ds005620, data/shaking_result.tsv.
+went up and not down, so the idea fails. Data: OpenNeuro ds005620,
+data/section64_tests/shaking_result.tsv.
 """
 import os
 import sys
@@ -39,6 +40,7 @@ def main(quick=False):
     for s in grid:
         print(f"  shake at {s:.2f} of the limit: {'stands' if stands(s, t_end=15.0 if quick else 30.0) else 'falls'}")
     d = np.loadtxt(TABLE, delimiter="\t", skiprows=1)
+    d[:, 1:] /= 100  # the recordings store tenths of a microvolt; this puts the table in microvolts
     j = d[:, 4] / d[:, 3]
     f = j / (d[:, 2] / d[:, 1])
     print(f"\n  Real people, sedated against awake: shaking lower in {(j < 1).sum()} of {len(j)} (needed 15)")

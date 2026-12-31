@@ -10,7 +10,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 from _cross_tools import BLUE, GREEN, INK, ORANGE, clean  # noqa: E402
 
 
@@ -37,7 +37,7 @@ def main(quick=False):
     new = np.array([feelings(x, y, 1.0) for x, y in days])
     back = np.array([feelings(x[::-1], y[::-1], 1.0) for x, y in days])
     print(f"  {len(days):,} random days that end where they began")
-    print(f"  known formula: the largest leftover is {np.abs(known).max():.0e}")
+    print(f"  known formula: the largest leftover is {left_over(np.abs(known).max())}")
     print(f"  with the turning term: leftovers spread by {new.std():.2f}, and average {new.mean():+.2f}")
     print(f"  the same day lived in reverse order leaves the opposite: correlation {np.corrcoef(new, back)[0, 1]:.2f}\n")
     if quick:

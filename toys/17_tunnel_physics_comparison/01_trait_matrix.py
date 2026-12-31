@@ -70,7 +70,7 @@ def main(quick=False):
     for r, i in enumerate(order):
         for j in range(len(TRAITS)):
             ax.text(j, r, M[i, j], ha="center", va="center", fontsize=8)
-    ax.set_title("NDE tunnel traits versus candidate structures (0 absent, 1 partial, 2 full)")
+    ax.set_title("Nine traits, nine structures (0 absent, 1 partial, 2 full)")
     fig.colorbar(im, ax=ax, fraction=0.03)
     savefig(fig, __file__)
 

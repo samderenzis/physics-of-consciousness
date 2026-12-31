@@ -1,4 +1,4 @@
-"""Level 2 - How many flips before a rigged coin, or a real thumb, gives itself away.
+"""Level 4 - How many flips before a rigged coin, or a real thumb, gives itself away.
 Status: [Proposed here] for the watchers; the 50.8 % lean is measured (Bartos et al. 2023).
 
 A careful watcher weighs "fair" against "leans by some unknown amount" and speaks up when the second is

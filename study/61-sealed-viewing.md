@@ -60,7 +60,7 @@ Known physics says $\varepsilon=0$ for a target drawn after the answer. Everythi
 
 $$\varepsilon_{\text{future eyes}}=\varepsilon_0\,S\,e^{-t/\tau},\qquad \varepsilon_{\text{author's level}}=\varepsilon_0\ \text{ for every } S,\,t,\,d .$$
 
-**In the brain.** If the nudge has size $s$ and the noise is $\sigma$, then $p=\Phi(s/2\sigma)$. Being right 55 % of the time needs a nudge of only a quarter of the noise. Quiet can help only by lowering $\sigma$.
+**In the brain.** If the nudge has size $s$ and the noise is $\sigma$, then $p=\Phi(s/2\sigma)$, where $\Phi$ is the running total of the normal curve and not section 2's integrated information. Being right 55 % of the time needs a nudge of only a quarter of the noise. Quiet can help only by lowering $\sigma$.
 
 **How many answers.** To pass at 1 in 100 with an 80 % chance of success, about $N=(3.17/\varepsilon)^2$ answers. For 55 % right that is about 1,000.
 

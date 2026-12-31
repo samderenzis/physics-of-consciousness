@@ -10,7 +10,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
 N, START = 80, 6
@@ -42,7 +42,7 @@ def main(quick=False):
     for q in levels:
         w = run(q, steps, copies, gen)
         runs[q] = w
-        print(f"  {q:5.2f} {w[-steps // 5:].mean():18.2f} {np.abs(w - np.round(w)).max():36.1e}")
+        print(f"  {q:5.2f} {w[-steps // 5:].mean():18.2f} {left_over(np.abs(w - np.round(w)).max()):>36s}")
     slow = runs[0.15]
     jumps = np.abs(np.diff(np.round(slow), axis=0))
     print(f"\n  At noise 0.15, {np.mean(jumps[jumps > 0] == 1):.0%} of changes are by exactly one turn, each within one step.\n")

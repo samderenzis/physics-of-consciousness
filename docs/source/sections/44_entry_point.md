@@ -81,7 +81,7 @@ If the property is everywhere and constant, what difference could anyone detect?
 
 ### Both directions
 
-- **[C]** **Dementia fits the two tracks.** In severe Alzheimer's disease every patient tested noticed a mark on their own hand while only half still knew their face in a mirror; in the last stage none did (Biringer et al. 1988; Biringer & Anderson 1992 found 75 % at the severe stage). Responding outlasts recognising. The groups are small.
+- **[C]** **Dementia fits the two tracks.** In severe Alzheimer's disease every patient tested noticed a mark on their own hand while only half still knew their face in a mirror; in the last stage none did (Biringer et al. 1988; Biringer & Anderson 1992 found 75 % at the severe stage). Responding outlasts recognising. The milder group spoils the neatness: all six knew their face, and only half reacted to the mark on the hand. The groups are small.
 - **[E]** **Anaesthesia does not run in the order of growing up.** Executive function returned first and not last (Mashour et al. 2021).
 - **[C]** **Dying.** Two of four patients showed a surge of linked fast activity after ventilation stopped (Xu et al. 2023). Nothing is known of what they experienced. On the gathered account the pieces scatter and the property stays in the matter, which is not survival of a person (section 35).
 - **[P]** **The tally.** On eight facts, by this study's own scoring: made by the brain +4; gathered and snaps, and switched on, +3; plain gathering, tuned in and narrowed +1; full in every state -1 (toy 44.5). Dropping any one fact moves a total by at most one.
@@ -89,8 +89,8 @@ If the property is everywhere and constant, what difference could anyone detect?
 ### Criticism
 
 - **[E]** With one measure the two stories cannot be told apart. A full base with growing awareness and a base that grows give the same curve to rounding error (toy 44.3).
-- **[C]** The best marker of the base fails where it is needed. Response complexity is higher in newborn sleep than in newborn waking, so it cannot yet be read as a base marker at birth.
-- **[S]** A base that stays full in dreamless sleep, which section 10 records as the author's view, is silent on seven of the eight facts and is contradicted by the marker on the eighth. The version that survives says the base is there whenever it is gathered.
+- **[C]** The best marker of the base fails where it is needed. Response complexity in newborns leans higher in sleep than awake, clearly so only in bursts of sleep activity, so it cannot yet be read as a base marker at birth.
+- **[S]** A base that stays full in dreamless sleep, which is one reading of the author's words in section 10, is silent on seven of the eight facts and is contradicted by the marker on the eighth. The version that survives says the base is there whenever it is gathered.
 - **[S]** The joining rule is the whole of the combination problem (section 7) and is assumed here, not solved.
 - **[P]** The 34 to 37 week bunch was picked out by this study from what was found. It has not been tested against chance.
 - **[C]** Preterm infants are not fetuses: the womb is low in oxygen and sedating, so capacity may be there and unused until birth (Bayne et al. 2023).

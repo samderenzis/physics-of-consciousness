@@ -1,0 +1,21 @@
+The finished book, tried on billions of lottery tickets
+  1,537 French draws, about 6.45 billion tickets (worked back from the smallest prize)
+  74,994 tickets had 4 balls and the Chance number, 1.0077 times the fair number: a lean of +0.21 % a ball
+  From its 10 yearly totals alone the error is 0.26, and the lean is at most 0.69. The mark fixed first was 1: ruled out.
+  0 of the 5 balls were 31 or lower in    6 draws: 0.89 times the fair number of 4-ball winners
+  1 of the 5 balls were 31 or lower in   82 draws: 0.67 times the fair number of 4-ball winners
+  2 of the 5 balls were 31 or lower in  298 draws: 0.72 times the fair number of 4-ball winners
+  3 of the 5 balls were 31 or lower in  532 draws: 0.86 times the fair number of 4-ball winners
+  4 of the 5 balls were 31 or lower in  472 draws: 1.14 times the fair number of 4-ball winners
+  5 of the 5 balls were 31 or lower in  147 draws: 1.91 times the fair number of 4-ball winners
+  Made-up draws with no foresight and favourites like these: draw by draw finds -1.7 %, totals find +0.0 %
+
+  every count so far, from the full tables     lean a ball, %   at most   against the mark of 1 %
+  American, first run     16 draws, draw by draw  -1.15 +- 1.89   +2.17    undecided
+  American, 39 draws      39 draws, totals        +0.30 +- 0.91   +1.87    undecided
+  French Loto          1,537 draws, draw by draw  -1.22 +- 0.28   -0.75    lost
+  French Loto          1,537 draws, totals        +0.21 +- 0.31   +0.73    lost
+  EuroMillions           948 draws, draw by draw  -1.28 +- 0.31   -0.78    lost
+  EuroMillions           948 draws, totals        -0.25 +- 0.38   +0.38    lost
+  All this is for a lean that every ticket shares. Half are reported to be filled in by machine.
+  If only the other half can lean, the limit for them is 1.4 % (French Loto) and 0.8 % (EuroMillions).

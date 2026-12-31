@@ -24,6 +24,6 @@ honest, all studies published         -0.001   -0.1     6%   0.02     0%
 publication bias only                  0.082    6.0    35%   0.59   100%
 flexible analysis only                 0.109    7.9    19%   0.80   100%
 optional stopping only                 0.003    0.2    15%   1.88     0%
-all three together                     0.157    8.9    65%   3.36   100%
-decline, for one of these literatures: pooled d as large preregistered replications (n 400 to 800) are added: 0.165, 0.128, 0.101, 0.087, 0.073, 0.062
-the replications on their own: pooled d = 0.001
+all three together                     0.356   16.8    91%   3.29   100%
+decline, for one of these literatures: pooled d as large preregistered replications (n 400 to 800) are added: 0.338, 0.223, 0.165, 0.125, 0.099, 0.090
+the replications on their own: pooled d = -0.010

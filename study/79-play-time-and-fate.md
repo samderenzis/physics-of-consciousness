@@ -392,7 +392,7 @@ Universe with a fixed end
 <summary><b>Level 3: <code>03_shuffled_moments.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Shuffle a mind's moments like cards, and ask them what order they go in.
+"""Level 3 - Shuffle a mind's moments like cards, and ask them what order they go in.
 Status: [Proposed here] for reading it as felt time; the network is a standard random one.
 
 A mind here is 120 linked cells. Its moments are snapshots, thrown into a random order. A
@@ -442,7 +442,7 @@ def chain(pile):
     """Join snapshots by likeness: always link the closest pair of loose ends."""
     n = len(pile)
     d = ((pile[:, None] - pile[None]) ** 2).sum(-1)
-    order = np.argsort(d[np.triu_indices(n, 1)])
+    order = np.argsort(d[np.triu_indices(n, 1)], kind="stable")
     rows, cols = np.triu_indices(n, 1)
     links = [[] for _ in range(n)]
     group = list(range(n))
@@ -562,7 +562,7 @@ Output of `python run_toys.py 79/03 -v`:
 <summary><b>Level 4: <code>04_the_same_day_for_ever.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The same day for ever, forgetting every night.
+"""Level 4 - The same day for ever, forgetting every night.
 Status: [Proposed here]
 
 One day repeats until the right door is opened. There are 100 doors and one try a day. The
@@ -681,7 +681,7 @@ House with a three-digit lock that gives clues
 <summary><b>Level 5: <code>05_one_mind_going_back_and_forth.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Everyone is one mind, going back and forth in time.
+"""Level 5 - Everyone is one mind, going back and forth in time.
 Status: [Speculative] after a remark of Wheeler's about electrons, told by Feynman (1965).
 
 One line runs from the far past to the far future, but doubles back on the way. Cut across it at

@@ -8,7 +8,7 @@ Several pictures of the near-death tunnel would be told apart by things that nob
 
 The made-up ones catch a kind of politeness. Many people nod along to a list. If 17 in 100 say yes to a bell that no one has ever reported, then about 17 in 100 of the other yeses are worth nothing either, and they can be taken off. About 220 people would settle the main questions.
 
-The sheet also says what to do if the person is upset, since some of these experiences are frightening or empty (Bush & Greyson 2014). Of 167 people who had one, 64 % looked for support, and how the first listener reacted mattered (University of Virginia 2025, a press summary). [The whole sheet](docs/question-sheet.md) has the consent page, the care page and the scoring rules.
+The sheet also says what to do if the person is upset, since some of these experiences are frightening or empty (Bush & Greyson 2014). Of 167 people who had one, 64 % looked for support, and those whose first listener reacted well more often found the support helpful (Pehlivanova et al. 2025). [The whole sheet](docs/question-sheet.md) has the consent page, the care page and the scoring rules.
 
 ### The order, and why
 

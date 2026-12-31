@@ -2,10 +2,12 @@
 Status: [Speculative] (labels as in the README's label table).
 
 A thought takes time to form. If a link delivers it a lead L before its sender is
-aware of it, two distances follow from L and the speed of light alone. Inside c L / 2
-the receiver can tell the sender about it by an ordinary reply before the thought
-arrives, so the loop closes with a telephone. Inside c L every observer agrees that
-the message came first. The leads are the ones on record: the reported urge and the
+aware of it, one distance follows from L and the speed of light alone. Inside c L the
+receiver can tell the sender about it by an ordinary reply before the thought arrives,
+so the loop closes with a telephone. Inside the same c L every observer agrees that
+the message came first: both ask only whether light can cross the gap within the lead.
+A sender who has to read the reply and react to it needs a longer lead, and the toy
+prices that too. The leads are the ones on record: the reported urge and the
 readiness ramp of Libet et al. (1983), and the imaging of Soon et al. (2008).
 """
 import os
@@ -15,7 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, C  # noqa: E402
 
 EARTH_D = 1.2742e7            # m, Earth's diameter
-GEO = 4.2164e7                # m, geostationary orbital radius
+REACT = 0.25                  # s, a simple human reaction (round figure, for illustration)
 LEADS = [("reported urge before the act (Libet et al. 1983)", 0.200),
          ("ramp onset to reported urge (Libet et al. 1983)", 0.350),
          ("ramp onset before the act (Libet et al. 1983)", 0.550),
@@ -25,8 +27,12 @@ MARS_CLOSEST = 5.46e10        # m, Mars at its closest approach
 
 
 def closing_radius(lead):
-    """Largest separation (m) at which an ordinary light-speed reply still beats the lead."""
-    return C * lead / 2.0
+    """Largest separation (m) at which an ordinary light-speed reply still beats the lead.
+
+    The receiver has the message at T - L, where T is when the sender's thought forms.
+    The reply sets out then and lands at T - L + r / c, which is before T when r < c L.
+    """
+    return C * lead
 
 
 def frame_safe_radius(lead):
@@ -39,11 +45,9 @@ def frame_safe_radius(lead):
     that the two events are spacelike separated, their order is a matter of frame,
     and "before the thought formed" stops being a fact about the world.
 
-    Note what this is not: it is not the closing radius. Closing the loop needs a
-    reply as well as a message, so it asks for c L / 2, which is half of this. Any
-    separation at which the bilking test of toy 62.1 can be run therefore has an
-    unambiguous ordering with a factor of two to spare, and that factor is exactly
-    the return leg.
+    This is the closing radius again, and that is no accident: a reply can beat the
+    thought exactly when light can cross the gap within the lead. Any separation at
+    which the bilking test of toy 62.1 can be run therefore has an unambiguous ordering.
     """
     return C * lead
 
@@ -56,28 +60,28 @@ def lead_block():
         r = closing_radius(lead)
         print(f"{name:48s} {lead * 1e3:6.0f} ms {r / 1e3:13.0f} km {r / EARTH_D:17.1f}")
     assert closing_radius(0.200) > EARTH_D, "even the shortest lead reaches past the Earth"
-    assert closing_radius(0.200) < GEO, "but not as far as geostationary orbit"
-    there_and_back = 2.0 * EARTH_D / C
-    assert there_and_back < min(L for _, L in LEADS)
-    print("every lead in the record closes the loop anywhere on Earth, because"
-          f" {there_and_back * 1e3:.0f} ms there and back is")
-    print("well inside 200 ms; the shortest lead stops short of geostationary orbit, so an orbital arm is")
-    print("the one place the loop would open again (toy 22.1 for the ordering, section 20 for the ramp,")
-    print("whose onset Schurger et al. 2012 reads as an artefact of averaging backwards from a threshold)")
+    assert closing_radius(0.550) < MOON < closing_radius(7.0), "the Moon separates the leads"
+    one_way = EARTH_D / C
+    left = min(L for _, L in LEADS) - one_way
+    print("every lead in the record closes the loop anywhere on Earth, because the reply takes at most"
+          f" {one_way * 1e3:.1f} ms;")
+    print("the Moon is out of reach of the three short leads and inside the longest, so it separates them")
+    print(f"at the shortest lead {left * 1e3:.1f} ms is left for the sender, less than a simple reaction"
+          f" of about {REACT * 1e3:.0f} ms,")
+    print("so with a person in the loop the test needs one of the longer leads")
+    assert left < REACT < 0.350 - one_way, "the shortest lead is too short for a person, the next is not"
+    print("(toy 22.1 for the ordering, section 20 for the ramp, whose onset Schurger et al. 2012 reads")
+    print("as an artefact of averaging backwards from a threshold)")
 
 
 def frame_ordering_block():
     print("\nif the arrival beats the thought by a lead L, how far apart can the two people be")
     print("and still have every observer agree which came first? Only inside r = c L.")
-    print(f"{'lead time':48s} {'lead':>8s} {'frame-safe radius':>19s} {'Earth diameters':>17s}"
-          f" {'loop radius':>14s}")
+    print(f"{'lead time':48s} {'lead':>8s} {'frame-safe radius':>19s} {'Earth diameters':>17s}")
     for name, lead in LEADS:
         r = frame_safe_radius(lead)
-        print(f"{name:48s} {lead * 1e3:6.0f} ms {r / 1e3:16.4g} km {r / EARTH_D:17.1f}"
-              f" {closing_radius(lead) / 1e3:11.4g} km")
-    for _, lead in LEADS:
-        assert abs(frame_safe_radius(lead) / closing_radius(lead) - 2.0) < 1e-12, (
-            "the loop-closing condition is exactly twice as strict as frame-safe ordering")
+        print(f"{name:48s} {lead * 1e3:6.0f} ms {r / 1e3:16.4g} km {r / EARTH_D:17.1f}")
+    print("(the same distances as above: a reply can beat the thought exactly when the order is agreed)")
     earth_light = EARTH_D / C
     moon_light = MOON / C
     mars_light = MARS_CLOSEST / C
@@ -110,11 +114,12 @@ def frame_ordering_block():
 def main(quick=False):
     lead_block()
     frame_ordering_block()
-    print(f"\n[figure] a lead of 200 ms closes the loop out to {closing_radius(0.200) / 1e3:,.0f} km and keeps its order out to twice that")
+    print(f"\n[figure] a lead of 200 ms closes the loop, and keeps its order, out to {closing_radius(0.200) / 1e3:,.0f} km")
     leads = np.logspace(-2, 1.3, 40 if quick else 120)
     fig, ax = plt.subplots(figsize=(6.5, 4))
-    ax.loglog(leads, frame_safe_radius(leads) / 1e3, label="everyone agrees it came first")
-    ax.loglog(leads, closing_radius(leads) / 1e3, label="an ordinary reply closes the loop")
+    ax.loglog(leads, closing_radius(leads) / 1e3, label="a reply closes the loop, and all agree on the order")
+    slow = leads[leads > REACT * 1.01]
+    ax.loglog(slow, closing_radius(slow - REACT) / 1e3, label="the same, with 250 ms left for the sender to react")
     for name, d in (("Earth's width", EARTH_D), ("the Moon", MOON), ("Mars, closest", MARS_CLOSEST)):
         ax.axhline(d / 1e3, color="k", lw=0.5, ls="--")
         ax.text(0.011, d / 1e3 * 1.15, name, fontsize=8)

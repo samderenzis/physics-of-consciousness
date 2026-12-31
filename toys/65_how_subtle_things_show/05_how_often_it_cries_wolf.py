@@ -1,4 +1,4 @@
-"""Level 1 - how often each sign cries wolf.
+"""Level 5 - how often each sign cries wolf.
 Status: [Proposed here] for the calibration; every sign tested is [Established] physics.
 
 A sign is only worth reading if it stays quiet when there is nothing to find. Each test in the

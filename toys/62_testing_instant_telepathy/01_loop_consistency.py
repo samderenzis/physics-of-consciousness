@@ -69,8 +69,8 @@ def sample_size_block():
         n_hits, n_bilk = trials_to_separate_rules(q)
         print(f"{q:22.2f} {n_hits:10d} {n_bilk:13d} {max(n_hits, n_bilk):15d}")
     assert max(trials_to_separate_rules(0.5)) <= 20, "at q = 0.5 twenty trials should do it"
-    print("at one chance in a million, twenty trials settle it at q = 0.5, because each rule predicts an")
-    print("unbroken run of one outcome and a run is the cheapest thing in statistics to rule out. The")
+    print("at one chance in a million, twenty trials settle it at q = 0.5, because post-selection predicts an")
+    print("unbroken run, and a run is the cheapest thing in statistics to rule out. The")
     print("arm costs nothing next to the timing arm's millions (toy 62.4), and what it buys is not")
     print("whether telepathy is real but which consistency rule nature uses, if the loop exists at all")
 

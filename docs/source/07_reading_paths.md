@@ -1,6 +1,6 @@
 ## Reading paths
 
-Three routes through the same 89 sections, by background rather than by topic. Nothing here is
+Three routes through the same 92 sections, by background rather than by topic. Nothing here is
 new material: each entry links to a section that already exists, and every claim keeps the
 label it carries there. If you would rather enter by subject, [Find your idea](#find-your-idea)
 maps ordinary ways of putting an idea to the section that deals with it.
@@ -32,7 +32,10 @@ and skip the formula; the summaries are written to stand alone.
    one on what the evidence about dying shows and one on the smallest event there is.
 10. [89. Birthmarks and later marks](#89-birthmarks-and-later-marks): added in version 1.13.0, on how to tell
     a sign of where something came from, from a mark it picked up on the way.
-11. [Limitations](#limitations): what the study cannot do.
+11. [90. Which bold ideas to bet on](#90-which-bold-ideas-to-bet-on) and
+    [91. The bets, pushed until they give](#91-the-bets-pushed-until-they-give): added in version 1.15.0. One asks which of
+    the study's wildest ideas could lose a test, and the other tries to make them.
+12. [Limitations](#limitations): what the study cannot do.
 
 ### Intermediate
 
@@ -73,7 +76,9 @@ For a reader who wants the mathematics, the provenance and the places the study 
    [57. New theories from crossing the old ones](#57-new-theories-from-crossing-the-old-ones),
    [58. Wilder theories, from colour to the sky](#58-wilder-theories-from-colour-to-the-sky),
    [59. Speculation from the author](#59-speculation-from-the-author) with
-   [67. Our own test of the author's view](#67-our-own-test-of-the-authors-view) and [71. How big a part of the fundamental is consciousness?](#71-how-big-a-part-of-the-fundamental-is-consciousness),
+   [67. Our own test of the author's view](#67-our-own-test-of-the-authors-view),
+   [71. How big a part of the fundamental is consciousness?](#71-how-big-a-part-of-the-fundamental-is-consciousness) and
+   [86. Where the author's theory has to choose](#86-where-the-authors-theory-has-to-choose),
    [61. Sealed viewing, a version built to be tested](#61-sealed-viewing-a-version-built-to-be-tested),
    [21. One fundamental consciousness, many universes: a hypothesis
    examined](#21-one-fundamental-consciousness-many-universes-a-hypothesis-examined) and

@@ -1,4 +1,4 @@
-"""Level 2 - Two lines followed past the last account: the light, and visits from the dead.
+"""Level 3 - Two lines followed past the last account: the light, and visits from the dead.
 
 Status: [Speculative]
 The first fits a line (on the log-odds scale) to how often people tell of the light, using every step of

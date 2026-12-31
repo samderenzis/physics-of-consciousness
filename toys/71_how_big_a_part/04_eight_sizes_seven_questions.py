@@ -1,4 +1,4 @@
-"""Level 1 - Eight sizes, seven questions.
+"""Level 4 - Eight sizes, seven questions.
 Status: [Proposed here]. What each size predicts is this study's own reading, written out so anyone can change it.
 
 Eight answers to "how big a part is consciousness of the fundamental?" are asked seven yes-or-no

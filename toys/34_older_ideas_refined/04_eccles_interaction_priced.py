@@ -58,7 +58,8 @@ CHANCE_RATE = 0.25     # four alternatives
 GANZFELD_N = 1198      # trials in the 1999 meta-analysis this study already uses
 CHILD_RATES = (0.50, 0.45, 0.40, 0.37, 0.35)
 EQUIV_MARGINS = (0.10, 0.07, 0.05)
-Z_ALPHA_2 = 1.959964   # two-sided alpha of 0.05, for the equivalence arm
+Z_ALPHA_2 = 1.959964   # two-sided alpha of 0.05, for the brain-size interval
+Z_HALF_BETA = 1.281552  # 80 per cent power at true equality, as in toy 30.1
 # Villmoare & Grabowski (2022), Frontiers in Ecology and Evolution 10, article 963568:
 # a reassessment of DeSilva et al. (2021) on the same 987 fossil and museum specimens.
 HOLOCENE_SLOPE = 2.78e-5       # their cranial size units a year, over the last 300 ka
@@ -74,7 +75,7 @@ def n_two_proportions(p1, p2, z_a=Z_ALPHA, z_b=Z_BETA):
     return int(np.ceil(num / (p1 - p2) ** 2))
 
 
-def n_for_agreement(p, margin, z_a=Z_ALPHA_2, z_b=Z_BETA):
+def n_for_agreement(p, margin, z_a=Z_ALPHA, z_b=Z_HALF_BETA):
     """Per-arm trials to show two age bands agree within a margin."""
     return int(np.ceil(2 * p * (1 - p) * (z_a + z_b) ** 2 / margin ** 2))
 
@@ -103,7 +104,7 @@ def filter_block():
     strong = rows[0][1]
     assert strong < GANZFELD_N, "the strong reading must cost less than the record already holds"
     print(f"\n  So the strong reading, a filter wide open in childhood, needs {strong} trials an")
-    print(f"  age band, which is a {GANZFELD_N / strong:.1f}th of what has already been spent in this")
+    print(f"  age band, and the record already holds {GANZFELD_N / strong:.1f} times that, spent in this")
     print("  literature without recording anyone's age. The weak readings are the expensive ones.")
 
     whole = ADULT_RATE - CHANCE_RATE
@@ -171,20 +172,18 @@ def cost_block():
 
 def trials_block():
     """Trials to see the shift at one synapse, by the study's own power formula."""
-    num = (Z_ALPHA * np.sqrt(P_BASE * (1 - P_BASE))
-           + Z_BETA * np.sqrt(P_SHIFT * (1 - P_SHIFT)))
-    n = int(np.ceil(num ** 2 / (P_SHIFT - P_BASE) ** 2))
+    n = n_two_proportions(P_SHIFT, P_BASE)
     print(f"\nseeing the shift at one synapse, at the study's alpha of 0.005 and 80 per cent"
           f" power")
-    print(f"  {n:,} trials an arm, by the same formula sections 13 and 32 use")
+    print(f"  {n:,} trials an arm, both rates being measured, as in section 32's two-arm counts")
     print(f"{'stimulation':>14s} {'recording time':>16s}")
     for r in RATES:
         hours = n / r / 3600.0
         unit = f"{hours:.2f} hours" if hours < 48 else f"{hours / 24:.1f} days"
         print(f"{f'{r:g} Hz':>14s} {unit:>16s}")
-    print("  paired recordings run in this range, so the whole measurement is somewhere")
-    print("  between an afternoon and a few days at a single synapse")
-    assert 2e4 < n < 2.3e4, "the trial count should land near twenty-two thousand"
+    print("  an arm. Paired recordings run in this range, so the two arms together take")
+    print("  between an afternoon and ten days at a single synapse")
+    assert 4.4e4 < n < 4.5e4, "the trial count should land near forty-four thousand"
     return n
 
 
@@ -311,9 +310,7 @@ def main(quick=False):
 
     shifts = np.linspace(0.251, 0.33, 60 if quick else 400)
     bits_each = np.array([relative_entropy(p, P_BASE) for p in shifts])
-    num = (Z_ALPHA * np.sqrt(P_BASE * (1 - P_BASE))
-           + Z_BETA * np.sqrt(shifts * (1 - shifts)))
-    trials = num ** 2 / (shifts - P_BASE) ** 2
+    trials = np.array([n_two_proportions(p, P_BASE) for p in shifts])
 
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.0, 4.2))
     ax.plot(shifts, bits_each * SYNAPSES * MEAN_RATE * landauer_j(), color="steelblue")

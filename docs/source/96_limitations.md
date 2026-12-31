@@ -3,16 +3,17 @@
 What follows is this study's own account of where it is weakest. It is deliberately specific, because a general disclaimer tells a reader nothing.
 
 **The gates check consistency, not correctness, and version 1.1.0 is what showed how much that
-leaves open.** Twenty-five faults were found over two rounds by recomputing the worst-affected
+leaves open.** Twenty-four faults were found over two rounds by recomputing the worst-affected
 pages from scratch, and every gate in this repository had passed every one of them, because a
 gate holds a figure to the toy that computes it and nothing here asks whether the toy's physics
 is right, whether the units on two sides of a comparison match, whether a model produces what the
 prose says it predicts, or whether a sample size supports the sentence it appears in. Five of the
-twenty-five came from four of the five exploratory equations on the samplers page, which is the
+twenty-four came from four of the five exploratory equations on the samplers page, which is the
 worst rate of any page, and eight more from the study's own constructions in sections 15, 22, 32
-and 35. Nothing taken from the literature has yet failed an audit here; everything that failed was
-written for this study, which is the single most useful thing a reader can know about which parts
-to trust. One fault was a figure that is not reproducible between machines at all, and one was a
+and 35. In those two rounds nothing taken from the literature failed; everything that failed was
+written for this study. That stopped being true in version 1.12.0: the papers behind sections 40
+to 61 were opened again, and 22 of 125 statements taken from them needed a change. So a reader
+should trust neither kind unchecked. One fault was a figure that is not reproducible between machines at all, and one was a
 wall-clock timing printed into a generated page, which meant the build step that is supposed to
 prove the pages match the code could not pass on any machine. The audit itself was two AI reviews and a recomputation, with no human specialist
 involved, so it should be read as a first pass and not as peer review.
@@ -32,7 +33,7 @@ program or the lines of arithmetic that produced it, and no further.
 
 **The constructions in Part III are not findings and are not peer reviewed, and Part IV is play.** They are labelled **Proposed here** throughout. Their purpose is to make a vague idea precise enough to be wrong, and that is all a reader should take from them.
 
-**The synthesis grid is a judgement.** Its 762 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
+**The synthesis grid is a judgement.** Its 785 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
 
 **Labels are this study's calls.** Nobody else has reviewed them. The label table under the abstract defines what each one claims, so a reader can disagree with a specific label rather than with the scheme.
 
@@ -92,7 +93,7 @@ the split moves with it.
 **The 1951 experiment is reassessed from a review's quotations, not from the paper.** PubMed
 holds no abstract for Lashley, Chow and Semmes (1951) or for Sperry, Miner and Myers (1955),
 and no open copy of either was reachable, so what section 34 says about how those experiments
-were built comes from a 2026 review that quotes them. The quoted wording is enough to place
+were built comes from a 2026 review that quotes them and from an earlier one (Pockett 2013), which adds the gold pins. The quoted wording is enough to place
 the conductor on the cortical surface, which is what the calculation turns on, but a reader
 who wants the geometry exactly should read the originals. The calculation itself is
 independent of them.
@@ -129,7 +130,7 @@ measurement.
 
 **Three clocks give brackets, not a date.** Section 35 answers "where did consciousness come
 from" with a frame and two settled unit questions, not with an origin. The cosmic bracket is
-open for almost its whole length, so it excludes almost nothing; the evolutionary bracket
+open for almost all of the past, so it excludes almost nothing; the evolutionary bracket
 depends on which lineages are claimed, and that comes from two expert declarations rather
 than from measurements; and the developmental bracket is drawn from post-mortem anatomy
 rather than from a correlate measured in a living fetus. A reader looking for the date should
@@ -149,11 +150,8 @@ separating the two stated hypotheses, not of recovering the true curve.
 
 **The nulls in this study are not priced except where it says so.** Sections 2 and 5 now say what
 the 2025 adversarial test's two headline nulls exclude, and the arithmetic changed how both should
-be read. Every other null quoted in this study is still passed on as the source stated it, with no
-bound on what it rules out: the ganzfeld meta-analysis that found no significant effect, the blind
-mediumship study that found no evidence, the entanglement tests that found no hidden influence,
-the 1951 gold foil experiment, and the arXiv search that found no paper supporting the tunnel
-throat. A null with no denominator is a claim about what was looked for, not about what is there,
+be read. Most other nulls quoted in this study are still passed on as the source stated them, with no
+bound on what they rule out. A null with no denominator is a claim about what was looked for, not about what is there,
 and the three things that set its strength, the denominator, the unit that is really independent
 and the evidential weight, are rarely reported together. Pricing the rest is the obvious next piece
 of work, and until it is done a reader should not take two nulls in this study as equally strong
@@ -168,7 +166,7 @@ set by a starting amplitude the code accepted and discarded, and section 31's fu
 quoted without the published uncertainty that was sitting in the same file. Both are corrected above
 and in those sections. Neither was wrong in a way a reader could have caught, which is the point: the
 figures were reproducible, internally consistent and derived from the sources, and still carried a
-parameter nobody had chosen. Other classes of the same kind are not gated. A function may return a
-value its caller never reads, a toy may compute a quantity it never prints, and a figure may recompute
-what the printed table already holds. None of those can state a wrong number, but each can make a
+parameter nobody had chosen. A second class is gated since: `tools/check_ignored_returns.py` fails if a function returns a value
+that nothing reads. Two others are not. A toy may compute a quantity it never prints, and a figure may
+recompute what the printed table already holds. Neither can state a wrong number, but either can make a
 reader believe a figure was used where it was not.

@@ -41,7 +41,10 @@ def capacities():
     R = C * t_u
     E = rho_c * C ** 2 * 4 / 3 * np.pi * R ** 3
     ops_u = 2 * E * t_u / (np.pi * HBAR)
-    s_gamma = 2.89e9                                         # CMB entropy density, k_B per m^3
+    s_gamma = 2.89e9                                         # entropy density of the microwave
+    #                                                        background and the cosmic neutrinos
+    #                                                        together, k_B per m^3; photons alone
+    #                                                        are 1.48e9
     bits_u = s_gamma * 4 / 3 * np.pi * R ** 3 / np.log(2)
     m_b, P_b, T_b = 1.35, 20.0, 310.0
     ml_b = 2 * m_b * C ** 2 / (np.pi * HBAR)
@@ -49,7 +52,7 @@ def capacities():
     syn_b = 8.6e10 * 4.0 * 7e3                                # neurons x rate (Hz) x synapses
     print("(a) operations and limits")
     print(f"    universe within c t: E = {E:.2e} J; Margolus-Levitin ops since the Big Bang {ops_u:.1e}; "
-          f"photon entropy {bits_u:.1e} bits")
+          f"radiation entropy {bits_u:.1e} bits")
     print(f"    brain: ML limit {ml_b:.1e} ops/s; Landauer limit at 20 W {land_b:.1e} bit erasures/s; "
           f"synaptic events about {syn_b:.1e}/s")
     print(f"    the brain runs {syn_b / land_b:.0e} of its Landauer limit and {syn_b / ml_b:.0e} of its ML limit")
@@ -62,6 +65,10 @@ def capacities():
     print(f"      brain, ~10 brain-wide cycles per second for 80 years: {cyc_brain:.1e}")
     print(f"      10 Mpc filament, at light speed over the age of the universe: {cyc_light:.0f}")
     print(f"      10 Mpc filament, at galaxy speeds (300 km/s): {cyc_dyn:.2f}")
+    r_comoving = 4.40e26                                      # m, comoving radius of the
+    #                                                         observable universe, as section 32
+    print(f"      10 Mpc filament, counted in comoving units, since the filament was smaller"
+          f" in the past: {r_comoving / fil:.0f}")
     return {"ops_u": ops_u, "bits_u": bits_u, "ml_b": ml_b, "land_b": land_b,
             "syn_b": syn_b, "life": life, "cyc_brain": cyc_brain,
             "cyc_light": cyc_light, "cyc_dyn": cyc_dyn}

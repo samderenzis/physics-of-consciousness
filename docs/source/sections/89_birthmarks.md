@@ -12,7 +12,8 @@ Four questions were fixed before any sign was sorted. Does an ordinary route mak
 - **Three were made on the way:** oneness, the evenness of the oldest light, and matching with no message.
 - **One passes as a birthmark: the numbers that are the same everywhere,** such as the strength of the electric force. It is a birthmark of the laws of physics. It says nothing about consciousness, but it shows that the questions can be passed.
 - **People tell of the same things whether they were in danger or not.** No sign belongs to dying alone.
-- **Years of handling change some signs and not others.** Sudden understanding is told by 26 % within days and 58 % after twenty years. The light stays at 69 and 71 %, the border at 48 and 49 %.
+- **Some signs are told more often after years than within days, by different people.** Sudden understanding is told by 26 % within days and 58 % about twenty years later. The light stays at 69 and 71 %, the border at 48 and 49 %. In 72 people asked about 18 and again about 37 years after, hardly anything moved (Greyson 2007). So if the years add anything, they add it early.
+- **A plain faint gives some of these signs and not others.** Of 22 volunteers who were made to faint and asked at once, 16 felt outside the body and 8 felt one with everything. Two told of a light, and none of a border or of the dead (Martial et al. 2024).
 
 "Made on the way" says that a sign proves no origin. It does not say that there is no origin.
 
@@ -22,13 +23,13 @@ Other fields have met this problem and solved it. **[E]** for what they do, **[P
 
 | Field | What misled them | What they found instead | What it asks of a sign of consciousness |
 |---|---|---|---|
-| Chemistry of rocks | a ratio of two kinds of atom, which heat and water can shift | a third kind of atom. Ordinary processes move all three in step, so a step out of line can't be made by them | a third number, out of step with the first two |
+| Chemistry of rocks | a ratio of two kinds of atom, which heat and water can shift | a third kind of atom. Nearly all ordinary processes move all three in step, so they hardly ever make a step out of line | a third number, out of step with the first two |
 | Dating rocks | not knowing what a rock held when it formed | many samples on one line, read back to the point where nothing had been added yet | several roads that run back to the same value |
 | Old manuscripts | copies that agree because the text is right | shared mistakes that nobody would make twice by themselves | a pointless detail shared by strangers |
 | Family trees of species | eyes and wings, which arose many times because they are useful | shared leftovers with no use, in the same place | the same |
 | Crime scenes | a match, taken as proof of the deed | asking how the trace got there, and how often it gets there innocently | how often an ordinary route gives the same sign |
 
-**[P]** *Three warnings come with them.* A mark that can't be made can still be wiped, since oxygen leaks back in. Two mixed sources can fake a straight line. And a pointless detail proves a shared source, which may be a film that both people saw. (On the three kinds of atom, Miller et al. 2002; on leftovers shared between species, Jorritsma 2021; on how a trace got there, Fonneløp et al. 2021.)
+**[P]** *Three warnings come with them.* A mark that can't be made can still be wiped, since oxygen leaks back in. Two mixed sources can fake a straight line. And a pointless detail proves a shared source, which may be a film that both people saw. (On the three kinds of atom, and one odd case where baking a carbonate rock does shift them a little, Miller et al. 2002; on leftovers shared between species, Jorritsma 2021; on how a trace got there, Fonneløp et al. 2021.)
 
 ### A stone that shows both kinds of mark
 
@@ -42,7 +43,7 @@ Other fields have met this problem and solved it. **[E]** for what they do, **[P
 2. **One grain, core to edge.** The same trend shows inside a single grain as it grew. So it isn't two kinds of stone mixed together.
 3. **The end of the line.** The last mineral to form came from water whose carbon was nearly ordinary, 2.3 parts per thousand, give or take 5.5. If the asteroid had started from heavy ice, the end should have stayed heavy.
 
-**And one number that held.** The balance of three kinds of oxygen barely changes: the gauge accounts for 9 % of it. Ordinary processes shift all three together, so they can't make a step out of line. That is what a birthmark looks like, though this one belongs to the rock that the water met and not to the ice.
+**And one number that held.** The balance of three kinds of oxygen barely changes: the gauge accounts for 9 % of it. Nearly all ordinary processes shift all three together, so they hardly ever make a step out of line. That is what a birthmark looks like, though this one belongs to the rock that the water met and not to the ice.
 
 **What it can't carry.** It is one stone. The authors say their list of explanations is not complete, and that the carbon "may" not come from ice. It says nothing about consciousness. It is here as a worked example of a mark that was misread.
 
@@ -94,7 +95,7 @@ The table behind it is `data/section89_birthmarks/sorting.tsv`.
 | evenness of the oldest light | one thing everywhere | ordinary cosmology, which foretold the ripples in numbers | nothing left to tell | 33, 50 |
 | matching with no message | one root under two things | ordinary quantum theory, which foretold it in numbers | nothing left to tell | 22, 59 |
 
-**[P]** *Oneness needs care.* A drug gives it as strongly as near-death experiences do (1.31 against 1.08, on a scale of 0 to 2), and it is told by 50 % within days and 73 % years later. That meets the rule. But half already told of it within days, so the years didn't make all of it.
+**[P]** *Oneness needs care.* A drug gives it as strongly as near-death experiences do (1.31 against 1.08, on a scale of 0 to 2), and it is told by 50 % within days and 73 % years later. That meets the rule. But half already told of it within days, so the years didn't make all of it. Nor does it need years: 8 of 22 volunteers told of it within minutes of a faint (Martial et al. 2024). The share within days and the share years later come from different people, so the growth isn't certain. The ordinary routes are.
 
 **Can't tell, open**
 
@@ -110,7 +111,7 @@ The table behind it is `data/section89_birthmarks/sorting.tsv`.
 | that anything is felt at all | it is the fundamental, showing | nobody can say how it would be made | a gauge of awareness that needs no report | 37, 59 |
 | silence of that light at the widest angles | a mark of space coming out | luck, 1.6 to 4.4 in 100 | there is only one sky, so maybe never | 59 |
 | space and time from something deeper | everything comes from one thing | an idea so far, not a sight | a mark in ripples of space | 59 |
-| unexplained shared wobble of brain cells | a push from beneath | body movements, already 31 % of it | the rest leans with the choice | 51 |
+| unexplained shared wobble of brain cells | a push from beneath | face movements, already 31 % of it | the rest leans with the choice | 51 |
 
 **[P]** *Two stand out.* **That anything is felt at all** is the only sign from people with no known ordinary route. It is also the one nobody can vary, so no test touches it yet. **Bare awareness** is the sign the bold formula is built for: of people woken with nothing to tell, 53 to 65 % say they were aware but can't say of what, and they were asked within seconds.
 
@@ -141,15 +142,34 @@ The table behind it is `data/section89_birthmarks/sorting.tsv`.
 
 - **[P]** *The planned test* looked at 79 accounts by years since, and 69 by whether the person had heard of such things. Of 26 tries, 23 came out "not known". Three moved, and two or three would by luck. Two of those went the wrong way for planting: people who had heard of near-death experiences told of the light and the tunnel *less*.
 - **[P]** *Read back to the first telling* (toy 89.3, not planned), 12 of 13 signs were there from the start, the light and the tunnel among them. Years of retelling did not make them. Only oneness can't be told from something that grew.
-- **[C]** *An unplanned find.* One study sets 45 people who told of it about 20 years later beside 42 who were asked within days, all after a lack of oxygen. By the rule already fixed, six of 16 signs move, where one or two would by luck. Sudden understanding, sharper senses, oneness, altered time and faster thoughts grow. Meeting the dead shrinks, 57 to 27 %. **[P]** Oneness, understanding and meeting the dead hold when the largest or the oddest of the early studies is left out. Altered time and faster thoughts don't.
-- **[P]** *What this can't show.* The late group came forward by itself, and the early group was asked in hospital. And the clock starts on waking. A mark made by the brain in the minutes of the event is there "from the start" too.
+- **[C]** *An unplanned find.* One study sets 45 people who told of it about 20 years later beside 42 who were asked within days, all after a lack of oxygen. By the rule already fixed, six of 16 signs move, where one or two would by luck. Sudden understanding, sharper senses, oneness, altered time and faster thoughts grow. Meeting the dead shrinks, 57 to 27 %. **[P]** Oneness, understanding and meeting the dead hold when the largest or the oddest of the early studies is left out. Altered time, faster thoughts and sharper senses don't.
+- **[P]** *What this can't show.* The late group came forward by itself, and the early group was asked in hospital. One study did ask the same 72 people twice, and the averages hardly moved (Greyson 2007). But the first asking came 18 years after the event on average, and the second 19 years after that. So it shows that old stories hold still, and says nothing of the first years, as its author points out. And the clock starts on waking. A mark made by the brain in the minutes of the event is there "from the start" too.
+
+**And a first count of the ordinary rate** (not planned)
+
+This section asks for one number above all: how often an ordinary faint gives a light. A first count is in print. Twenty-seven healthy volunteers were made to faint, and 22 gave good recordings. They were out for about 22 seconds and were asked at once, with the same 16 questions (Martial et al. 2024).
+
+| Sign | After a faint, all 22 | The 8 who reached the usual mark | Asked within days of a lack of oxygen, 42 |
+|---|---|---|---|
+| altered time | 20 | 8 | 21 |
+| leaving the body | 16 | 8 | 31 |
+| peace | 15 | 7 | 37 |
+| oneness | 8 | 5 | 21 |
+| another world | 4 | 4 | 25 |
+| **the light** | **2** | **2** | **29** |
+| the border | 0 | 0 | 20 |
+| the dead | 0 | 0 | 24 |
+
+- **[P]** *What it says.* A faint gives peace, oneness and leaving the body as readily as a brush with death does. The light, the border and the dead are rarer after a faint, even among the eight. Luck would give a gap that wide 1 time in 24 for the light, 1 in 65 for the border and 1 in 230 for the dead.
+- **[P]** *What it can't say.* Eight people are few, and 2 of 22 allows anything from 1 to 29 %. The faint was short, safe and expected. People who think they are dying may meet a border and the dead for that reason alone. So the light stays under "can't tell", with one ordinary route looking weaker than it did.
+- **[C]** An older study made 42 people faint fully, and 60 % saw or heard things. In some it was only haze, coloured patches or bright lights, and it gives no count for the lights. Four left the body (Lempert et al. 1994).
 
 ### Predictions and falsifiers
 
 - **[S]** **Lines that meet.** Four roads, 120 people each, two ways of asking, some asked at once and some after weeks. **Falsifier:** the four starting points differ, at 1 chance in 20, in both ways of asking. Or they meet at zero.
 - **[P]** **The useless detail.** Eight pointless details, each with eight choices, drawn up before anyone is asked: which side things came from, what the edge was like, which hand. **Falsifier of a shared source:** strangers agree on them no more than luck. Rare details in 69 accounts are shared exactly as luck would have it so far.
 - **[P]** **The fresh fifteen.** Ask people within a month, unprompted. **Falsifier of "the light came with it":** fewer than 1 in 10 of those asked at once tell of a light.
-- **[P]** **The ordinary rate.** Ask 200 people who fainted the same open question. **Falsifier of the light as a birthmark:** they tell of it as often.
+- **[P]** **The ordinary rate.** Ask 200 people who fainted the same open question. **Falsifier of the light as a birthmark:** they tell of it as often. Of the first 22, two did.
 
 ### Evidence for
 

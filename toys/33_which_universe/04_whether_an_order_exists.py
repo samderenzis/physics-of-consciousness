@@ -31,8 +31,9 @@ The comparison is the useful part, and it cuts both ways.
                            ever notice the ambiguity. The question cannot be
                            settled by asking the people involved.
     against a clock        the window is thousands of times coarser than a
-                           GPS-disciplined clock resolves, so the question can
-                           be settled cheaply, and never has been.
+                           GPS-disciplined clock resolves, so a clock could
+                           settle it, through a receiver with no person in it
+                           (section 62 prices the arm with one).
 
 It also closes one explanation off. The before-the-thought case in section 62
 has the signal arriving half a second before the sender's own awareness, on
@@ -43,7 +44,7 @@ physics, not in the choice of frame.
 
 Last, the toy counts orderings. With no global now, n events inside the window
 have no single history, and the number of orderings the parties could each
-regard as correct grows as n!, which is the ordinary consistency problem of
+regard as correct can grow as fast as n!, which is the ordinary consistency problem of
 any shared store without a global clock.
 """
 
@@ -119,7 +120,7 @@ def precedence_block(dt):
 def ordering_block():
     print("\nHow many histories a universe without a global now allows")
     for n in (2, 3, 5, 10):
-        print(f"  {n:2} events inside the window -> {math.factorial(n):,} orderings,"
+        print(f"  {n:2} events inside the window -> up to {math.factorial(n):,} orderings,"
               f" none of them the true one")
     print("  A model that wants one true order has to serialise, and serialising")
     print("  is a preferred frame, whose signature toy 22.2 already prices.")
@@ -144,9 +145,9 @@ def main(quick=False):
     for label, v in VELOCITIES:
         Ls = np.logspace(0.0, 7.2, 240)
         ax.loglog(Ls, [window(v, L) for L in Ls], label=label)
-    for label, tau in INSTRUMENTS:
+    for k, (label, tau) in enumerate(INSTRUMENTS):
         ax.axhline(tau, color="0.6", lw=0.8, ls=":")
-        ax.text(1.3, tau * 1.15, label, fontsize=7, color="0.35")
+        ax.text(1.3 * (10 ** (2.3 * k) if tau > 0.1 else 1), tau * 1.15, label, fontsize=7, color="0.35")
     ax.set_xlabel("baseline (m)")
     ax.set_ylabel("ordering window (s)")
     ax.set_title("How wide the disagreement about order is, and what could see it")

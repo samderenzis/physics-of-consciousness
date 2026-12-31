@@ -35,7 +35,7 @@ One step is surprisingly solid. A source with no special place and no special mo
 
 **[P]** Turn it round. A source with no place, no moment and no direction has no way to mark one from another. What comes out of it would have exactly these laws, and could have nothing less. They would be the fingerprints of something with no features.
 
-Toy 72.2 rolls 400 balls over bumpy ground. Each time the bumps are made ten times lower, the law holds ten times better. With no bumps at all, nothing whatever is lost.
+Toy 72.2 rolls 400 balls over bumpy ground. Once the bumps are small, making them ten times lower makes the law hold ten times better. With no bumps at all, nothing whatever is lost.
 
 **[C]** Victor Stenger argued much the same from physics alone in 2006, with no consciousness in it, and took it to mean that the laws need no author. The sums can't choose between that reading and this one.
 
@@ -113,13 +113,13 @@ Both agree that a tired, drugged or distracted mind has less. They differ over w
 
 ### Core formula
 
-$$\frac{d}{dt}(\text{what is kept})=-\,\frac{\partial(\text{unevenness})}{\partial(\text{what it varies with})},\qquad p(e)=\frac{g}{360}+(1-g)\,M(e)$$
+$$\frac{dp}{dt}=-\frac{\partial V}{\partial x},\qquad\frac{dE}{dt}=\frac{\partial V}{\partial t},\qquad p(e)=\frac{g}{360}+(1-g)\,M(e)$$
 
-- The first line is Noether's result in words: no unevenness, no loss. The second is the test. $e$ is how far off the answer is in degrees, $g$ the share of blind guesses, and $M$ a bell curve whose width is the blur. A dimmer light widens $M$. The same light raises $g$ and leaves $M$ alone.
+- The first two are Noether's result for one ball on uneven ground. $V$ is the height of the ground in energy, $x$ the place and $t$ the moment. The ball's motion $p$ changes only if $V$ differs from place to place, and its energy $E$ only if $V$ differs from moment to moment. No unevenness, no loss. The third is the test, where $p(e)$ is the chance of each answer. $e$ is how far off the answer is in degrees, $g$ the share of blind guesses, and $M$ a bell curve whose width is the blur. A dimmer light widens $M$. The same light raises $g$ and leaves $M$ alone.
 
 ### What it says about minds and near death
 
-- **[P]** **The chain in reverse.** If a mind is built from step 1 up to step 9, losing it should run from step 9 down: self, then world, then place, then time. Near-death accounts report altered time (75 %) and oneness (69 %) most, and keep a *me* who is there to report. So people come back from the upper steps.
+- **[P]** **The chain in reverse.** If a mind is built from step 1 up to step 9, losing it should run from step 9 down: self, then world, then place, then time. Near-death accounts often report altered time (75 %) and oneness (69 %), and keep a *me* who is there to report. So people come back from the upper steps.
 - **[P]** **On the second reading, something in it isn't lost.** It is also the part with no name, no past and nobody's face.
 
 ### Extrapolated properties

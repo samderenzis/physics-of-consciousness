@@ -1,4 +1,4 @@
-"""Level 2 - Do the features hang together: a map, and one road or a bag of loose pieces?
+"""Level 5 - Do the features hang together: a map, and one road or a bag of loose pieces?
 
 Status: [Proposed here] Depth is taken out first: someone who says yes a lot links everything with everything.
 What is left over is tested against worlds where depth is all there is. Then a question from island ecology:
@@ -86,7 +86,7 @@ def the_map(quick, ax):
 
 
 def road(X):
-    X = X[:, np.argsort(-X.mean(0))]
+    X = X[:, np.argsort(-X.mean(0), kind="stable")]
     return 1 - (X != (np.arange(X.shape[1])[None] < X.sum(1)[:, None])).mean()
 
 

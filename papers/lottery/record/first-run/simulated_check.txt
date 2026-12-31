@@ -1,0 +1,2 @@
+planted 0.0 %: way 1 -1.47, way 2 +0.03 (spread of one run 0.40, error of this mean 0.02)
+planted 1.0 %: way 1 -0.52, way 2 +0.96 (spread of one run 0.41, error of this mean 0.02)

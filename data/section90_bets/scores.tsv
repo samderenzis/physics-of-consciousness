@@ -1,0 +1,113 @@
+id	size	testability	odds	reason
+A01	5	0	3	as worded no result counts against it
+A02	5	0	2	matching without a message is seen only afterwards, and no rate is given
+A03	4	0	2	no rate or threshold is named
+A04	5	1	2	one true gap would sink it, and no gauge of a true gap exists
+A05	4	1	2	no rule for what counts as a part
+A06	5	2	1	needs a body recorded far more fully than now
+A07	5	0	2	a base that never changes predicts nothing
+A08	5	3	1	tones and hand squeezes under deep anaesthesia, about 240 hours but special
+A09	4	4	2	six felt qualities in 40 people, about 180 hours
+A12	5	4	0	two kinds of coin, 1,400 hours; precognition stands at chance in the largest registered work
+A13	5	3	0	two locked puzzles and a million solvers
+A14	3	4	2	a question sheet, about 220 people
+A15	3	4	2	the same sheet
+A16	5	3	1	matched pairs against strangers, needs an effect first
+A17	4	4	4	colour dots while falling asleep, 30 people
+A18	5	0	2	mathematics with no test of its own
+A19	5	0	2	as above
+A20	4	0	3	ordinary physics expects the same laws
+A21	5	1	1	slivers that never touch cannot be tested
+A22	5	3	1	480 people by four roads, two ways of asking
+A23	4	3	2	fresh accounts, eight details fixed beforehand
+B01	5	3	2	recordings of trained people exist, the flat pattern has to be measured properly
+B02	4	3	2	timing in split and joined brains, few cases
+B04	4	4	3	flotation tank, ask where people are
+B05	5	3	1	1,000 leans with no change in input
+B06	5	4	1	two sealed rooms, no common signal
+B07	4	5	3	settling time and speed in the same people, open data
+B08	4	5	4	an afternoon at a good screen
+B09	4	3	2	count windings during slow anaesthesia
+B10	4	4	3	a robot hand with a steady delay
+B11	5	2	1	no way yet to match energy use through loops
+B12	4	1	1	the formula counts wholes and says nothing on feeling
+B13	5	0	1	nothing to observe
+B14	3	3	2	long records of dementia against cell loss
+B15	3	4	3	the same events in two orders
+B16	4	4	3	confidence in confidence, 100 people
+B17	5	3	1	slow the body's reports and ask about the edge
+B18	4	1	2	a thermostat has a loop
+B19	4	1	1	a rock forgets more slowly
+B20	5	0	1	nothing to observe
+B21	3	3	2	walk couples round the colours ten years apart
+B22	3	4	3	count real firsts and ask how fast the years went
+B23	3	5	3	two cold-water sessions with the break moved
+B24	2	5	3	take load off with the stakes unchanged
+B25	2	3	1	the one clinic study points the other way
+B27	3	5	2	ask 50 people what was behind them
+B28	4	3	2	wake 20 sleepers 50 times each
+B29	3	3	2	look for waves that stop in people awake
+B30	4	3	1	tidiness of waves in 30 meditators
+B32	5	1	1	needs a telepathy test that works first
+B33	3	3	2	compare feeling with speed of change of state
+B34	3	3	2	turn one route down by a tenth, or off
+B35	1	4	3	faint noise and joining features
+B36	3	2	2	no such threshold has been looked for
+B37	3	2	2	no agreed way to say a short cut is missing
+B38	2	3	1	deja vu for long scenes and brief ones
+B39	3	4	1	long personality records exist
+B40	2	4	2	the same records
+B41	2	4	2	mood diaries exist
+B42	4	3	0	needs telepathy scores that stand
+B43	3	3	2	choices with clashing values
+B44	3	2	0	crows seem to see consciously without a layered sheet
+B45	3	4	3	recovery curves in open trial data
+C01	4	4	2	slow the links by 20 per cent and measure the shortest seen flash
+C02	4	1	2	no measure of a fainter subject
+C03	5	2	1	two devices of equal mass and different wiring
+C04	3	2	2	no gauge of the price
+C05	3	2	2	no gauge of the turn on each lap
+C06	5	3	1	look for a gap near one electronvolt in cells
+C07	5	3	1	agreement between strangers against their own memory loss
+C08	2	4	2	recordings read by group totals
+C09	5	4	0	practice shortens the time a bit takes, which a constant cannot do
+C10	5	4	1	linked pairs, a machine at the far end, two million tries
+C11	4	2	2	needs a leading set that can be watched
+C12	5	2	1	no size below which awareness always collapses has been sought
+C13	5	1	2	it offers no way to show the gaps are there
+C14	4	4	2	155 hidden pictures over a day, two groups of 1,562
+C15	3	5	3	two games in 34 people
+C16	3	5	4	an hour of silence and plain objects, 34 people
+C18	4	5	3	rank five senses by mystery, 64 people
+C19	3	5	2	dated accounts exist
+D02	5	2	0	a chip copy of a living network, and it clashes with relativity
+D03	3	2	3	few patients
+D04	3	3	3	silence one direction in an animal
+D05	3	3	4	remove control and leave the senses
+D06	4	2	2	the Earth version tests rhythm only
+D07	4	0	1	nobody outside could know
+D08	4	4	4	two first cases exist, more can be built from reports
+D09	5	0	2	fails on the gap between going under and coming back
+D10	3	3	3	look for a natural system that rewrites a message
+D11	4	1	3	needs a law that says how much
+D12	3	3	3	awake against asleep in one brain
+D13	3	2	2	no example outside life
+D14	3	4	4	already shown in a model
+D15	4	2	1	only the joining can be seen
+D16	5	3	1	silence the cells round one cell while the animal decides
+D17	4	3	1	needs an effect first
+D18	4	4	1	58 sessions with a pass or sure button
+D19	4	4	1	482 paired sessions, or old ones rescored
+D20	3	4	2	ask how fast the light opened
+D21	4	4	1	count warnings for two kinds of danger
+D22	4	2	1	a warning that never comes cannot be counted
+D23	5	1	1	two of four routes look the same as genuinely faint
+D24	5	2	1	no agreed effect to grade from culture to brain
+D25	5	1	1	no law written
+D26	4	3	1	refit both by the same steps
+D27	4	4	0	250 sessions, needs an effect first
+D28	4	3	2	count links left in people who became clear
+D29	2	4	2	ask fainters the same way
+D30	5	0	1	toy only
+D31	2	3	4	toy, ordinary memory of groups
+D32	2	5	4	a known puzzle that a class can run

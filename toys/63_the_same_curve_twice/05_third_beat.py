@@ -1,4 +1,4 @@
-"""Level 3 - the echo: order that is hidden and not lost.
+"""Level 5 - the echo: order that is hidden and not lost.
 Status: [Proposed here] (labels as in the README's label table).
 
 Many rhythms of slightly different speed, started together, drift apart until nothing is left to see.
@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
-LISTENERS = (("first listener", 0.217), ("second listener", 0.083))  # from data/echo_result.txt
+LISTENERS = (("first listener", 0.217), ("second listener", 0.083))  # from data/section64_tests/echo_result.txt
 
 
 def kick(theta, d):

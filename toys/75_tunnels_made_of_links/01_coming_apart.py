@@ -1,4 +1,4 @@
-"""Level 2 - Coming apart: when the links under space fade round a small ball, the space there becomes a neck.
+"""Level 1 - Coming apart: when the links under space fade round a small ball, the space there becomes a neck.
 Status: [Proposed here] The borrowed physics is established or proposed by others; using it for a tunnel is this study's play.
 
 Space is read off a real quantum ground state and nothing is drawn. The state is a

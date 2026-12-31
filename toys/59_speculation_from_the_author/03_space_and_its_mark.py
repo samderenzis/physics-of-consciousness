@@ -87,7 +87,7 @@ def rebuild_block(parts_count, generator):
     d, flat = geometry(info)
     right = 0
     for a in range(parts_count):
-        near = set(order[np.argsort(d[a])[1:3]])
+        near = set(order[np.argsort(d[a], kind="stable")[1:3]])
         right += near == {(order[a] - 1) % parts_count, (order[a] + 1) % parts_count}
     print(f"{parts_count} parts, labels shuffled. Given only how much each pair has in common,")
     print(f"  the rebuilt space puts the true two neighbours nearest for {right} of {parts_count} parts.\n")
@@ -171,7 +171,8 @@ def random_skies(vec, n, generator):
         before, now = now, ((2 * l - 1) * cosg * now - (l - 1) * before) / l
         cov += (2 * l + 1) / (4 * math.pi) * cl[l] * math.exp(-l * (l + 1) * smooth ** 2) * now
     w, u = np.linalg.eigh(cov)
-    return level((generator.normal(size=(n, len(vec))) * np.sqrt(np.clip(w, 0, None))) @ u.T, vec)
+    root = (u * np.sqrt(np.clip(w, 0, None))) @ u.T       # the one symmetric root, the same whichever way u's columns point
+    return level(generator.normal(size=(n, len(vec))) @ root, vec)
 
 
 def matching_curves(vec, skies, first, second, edges):
@@ -259,7 +260,7 @@ def main(quick=False):
     shuffled = rng(4).random((n, 2))
     for ax, xy, title in ((axes[0], shuffled, "Given: parts in no order at all"),
                           (axes[1], flat, "Rebuilt from shared information alone")):
-        where = np.argsort(order)
+        where = np.argsort(order, kind="stable")
         loop = np.append(where, where[0])
         ax.plot(xy[loop, 0], xy[loop, 1], color="grey", lw=0.6, alpha=0.6)
         ax.scatter(xy[:, 0], xy[:, 1], c=order, cmap="twilight", s=70, edgecolor="k", lw=0.4)

@@ -15,8 +15,7 @@ the author's claim that one component never changes, priced as a test
         agreeing within 0.43 SD: 93 subjects an arm
         agreeing within 0.28 SD: 219 subjects an arm
     the margin must be smaller than the separation the measure already achieves,
-    and the published within-group spread was not verified at source here, so the
-    cost is given per standard deviation rather than in the measure's own units
+    or it tests nothing; the next block repeats this with the spread the paper gives
 
 the complexity index by condition, from the paper's own Table 1:
   waking     median 0.53, range 0.39 to 0.70, n = 102, spread about 0.062  [conscious side of 0.31]

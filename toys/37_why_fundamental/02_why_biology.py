@@ -24,7 +24,9 @@ POWER_DENSITY = (
     ("human body at rest", 100.0 / 70.0),
     ("bacterial culture", 1.0),
     ("the Sun, mass averaged", 3.828e26 / 1.989e30),
-    ("granite in a warm room", 1e-12),
+    # Its own radioactivity: the median of 17,827 granites, 2.79 uW a cubic metre at
+    # 2,711 kg a cubic metre (Hasterok and Webb 2017).
+    ("granite, its own radioactivity", 2.79e-6 / 2711.0),
 )
 
 # Critical exponents for the susceptibility, chi ~ |t|^-gamma.
@@ -38,9 +40,9 @@ def dissipation_block():
     print()
     brain = POWER_DENSITY[0][1]
     for label, w in POWER_DENSITY:
-        print(f"   {label:26s} {w:12.3g} W/kg   {w / brain:12.3g} x a brain")
+        print(f"   {label:30s} {w:12.3g} W/kg   {w / brain:12.3g} x a brain")
     span = brain / POWER_DENSITY[-1][1]
-    # The ratio works out at 1.4e13, which is 13.2 orders of magnitude. It is
+    # The ratio works out at 1.4e10, which is 10.1 orders of magnitude. It is
     # written here so a reader can check the figure quoted elsewhere without
     # running the toy, and so the figure cannot drift from the computation.
     print()

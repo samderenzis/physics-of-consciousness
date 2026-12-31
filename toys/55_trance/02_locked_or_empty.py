@@ -3,7 +3,7 @@ Status: [Proposed here].
 
 Kihlstrom (2021) gave 64 easily hypnotised people word lists and the suggestion
 to forget them. Straight afterwards they recalled 1 to 8 per cent. After an
-agreed signal they recalled 91 to 100 per cent. So a nearly complete blank can
+agreed signal they recalled 94 to 100 per cent. So a nearly complete blank can
 sit on top of a complete memory. Three histories end in the same words, "I
 remember nothing", and three questions together tell them apart: did the person
 answer during it, can they pick the right word from two, and does the signal

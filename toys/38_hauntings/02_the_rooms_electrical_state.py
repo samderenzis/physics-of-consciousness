@@ -21,9 +21,9 @@ CHARGES_SEAWATER = 6e25        # per m3, dissociated sodium and chloride
 
 # Each mechanism, what it needs, and what it predicts for salt and for smoke.
 MECHANISMS = (
-    ("screening", "a conductor many skin depths thick",
+    ("screening", "a continuous conductor without gaps",
      "salt: no (a droplet film is 0.8 dB)", "smoke: no (air stays 1e-14 S/m)",
-     "both fail on arithmetic alone"),
+     "both fail, one on gaps and thinness and the other on being an insulator"),
     ("loss of coherence", "many free charges to scatter off",
      "salt: yes, strongly", "smoke: the WRONG WAY, it removes ions",
      "the two traditions predict opposite effects, which is the test"),
@@ -130,7 +130,7 @@ def main(quick=False):
     ax.set_xlabel("free charges per cubic metre")
     ax.set_ylabel("how long a coherent pattern would last (s, arbitrary scale)")
     ax.set_title("Smoke and salt water move this quantity opposite ways")
-    ax.legend(fontsize=8, loc="upper right")
+    ax.legend(fontsize=8, loc="lower left")
     ax.grid(alpha=0.3, which="both")
     savefig(fig, __file__)
 

@@ -22,6 +22,6 @@ how far above the thermodynamic floor the brain runs (DERIVED HERE):
   erasing one bit costs k_B T ln2 = 2.97e-21 J = 0.0185 eV at 37 C
   so one spike is 2.9e+10 to 5.8e+10 times the cost of one bit erasure
   the brain's 20 W would pay for 6.7e+21 erasures per second at the floor, against 1.2e+11 spikes per second at the measured cost
-  and one spike is 2.0e+10 times k_B T, so thermal noise cannot flip one
+  and one spike is 2.0e+10 to 4.0e+10 times k_B T, so thermal noise cannot flip one
   the floor is real but nowhere near binding: a brain is not a thermodynamically limited computer,
   and nothing here changes the use of the bound as a floor in sections 13, 19 and 22

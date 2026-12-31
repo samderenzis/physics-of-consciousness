@@ -29,10 +29,11 @@ How would the fundamental relate to a multiverse? Sections 21, 23 and 33 already
 
 ### Core formula
 
-**Room for worlds.** Think of a world as one direction in a source of $n$ sides. Only $n$ directions are quite separate. If two may overlap by up to $\varepsilon$, then
+**Room for worlds.** Think of a world as one direction in a source of $n$ sides. Only $n$ directions are quite separate. If one direction may lean along another by up to $\varepsilon$ (0 is not at all, 1 is the same direction), then
 
 $$N\sim e^{\,c\,n\,\varepsilon^2},\qquad\text{and two random worlds overlap by about}\quad\frac1n .$$
 
+- The overlap on the right is the share that two worlds have in common, which is the lean multiplied by itself.
 - $c$ is a plain number that depends on how the worlds are chosen. With $\varepsilon=0.4$, a source of 60 sides holds at least 3,701 nearly separate worlds, and the number grows tenfold for about every 23 more sides (toy 73.1).
 - **[P]** This is one formula for two things people wonder at: why there could be so many worlds, and why none of them ever shows.
 
@@ -95,7 +96,7 @@ People near death speak of another world. Our guess, written down before the cou
 ### Does any observation bear on it?
 
 - **[E]** **Curve of space.** A small inward curve, above 1 part in 10,000, would rule out eternal inflation and its bubbles (Kleban and Schillo 2012). Today it reads 0.001 give or take 0.002, which is too coarse to say.
-- **[E]** **Scars.** One careful search of the oldest light found no sign of many bubble collisions (2013).
+- **[E]** **Scars.** One careful search of the oldest light found no sign of a collision with another bubble (Osborne, Senatore and Smith 2013).
 - **[E]** **Missing things.** None, as above.
 - **[P]** **None of these tests the source.** They would add or remove rooms in the house. They don't dig under it.
 

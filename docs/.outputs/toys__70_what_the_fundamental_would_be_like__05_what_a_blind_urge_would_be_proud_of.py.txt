@@ -3,12 +3,15 @@ What a blind urge would be proud of
    giant black holes              10^104.5   share 1.0e+00
    black holes from stars         10^ 97.8   share 1.9e-07
    the oldest light               10^ 89.7   share 1.7e-15
+   the oldest neutrinos           10^ 89.7   share 1.7e-15
+   dark matter, a guess           10^ 88.3   share 6.5e-17
+   ripples in space, a guess      10^ 87.8   share 2.0e-17
    gas between stars              10^ 81.9   share 2.3e-23
    all the stars                  10^ 81.0   share 3.1e-24
    the Earth, all its life        10^ 54.7   share 1.6e-50
    everyone alive, for 80 years   10^ 41.7   share 1.6e-63
 
-   black holes hold all but 1.7e-15 of it.
-   the published figure is good to a factor of about 2; that moves the leftover share between 5e-16 and 7e-15.
+   black holes hold all but 3.5e-15 of it.
+   the published figure is good to a factor of about 2; that moves the leftover share between 9e-16 and 1e-14.
 
 In one line: a source that only wanted disorder would point to black holes; people are 1 part in 10^63 of its work.

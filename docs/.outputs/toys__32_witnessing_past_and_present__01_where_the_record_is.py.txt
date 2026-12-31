@@ -4,7 +4,7 @@ Where the record is, target by target
   a battle 2000 years ago, 1000 km away           1e+06 m 2000.00 years  light gone        2000.00 years
   the far side of the Earth, 1 second ago      1.27e+07 m     1.00 s  light gone          957.6 ms
   the Moon, 1 second ago                       3.84e+08 m     1.00 s  outside the cone    282.2 ms
-  Mars at its mean distance, now               2.24e+11 m        now  outside the cone    12.5 min
+  Mars, about 1.5 AU from Earth, now           2.24e+11 m        now  outside the cone    12.5 min
   Proxima Centauri b, 2 years ago                4.246 ly 730.50 days  outside the cone  820.35 days
   Proxima Centauri b, 10 years ago               4.246 ly 10.00 years  light gone        5.75 years
 

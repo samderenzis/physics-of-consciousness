@@ -1,4 +1,4 @@
-"""Level 2 - Two tests that could tell: a hidden picture, and a key nobody else has.
+"""Level 4 - Two tests that could tell: a hidden picture, and a key nobody else has.
 Status: [Proposed here] (labels as in the README's label table).
 
 Two hospital studies hid pictures for people who might leave their bodies during a cardiac arrest, and
@@ -20,7 +20,7 @@ FUNNEL = [("hearts that stopped", 2060), ("lived", 330), ("interviewed", 140), (
           ("saw or heard the room", 2)]
 NO_SHELF = 0.78        # share of the arrests that happened in rooms with no hidden picture
 BEST = 38 / 58         # best published blind score, picking the right reading out of two
-SILENT = 7             # tests in the review left by people who then died, never opened by a message
+SILENT = 7             # people named in the review who left a test and then died; none opened by a message
 
 
 def needed(q, power=0.95):
@@ -94,7 +94,7 @@ def opened(bits, readings, p=BEST):
 
 def sealed_key(quick, ax):
     """How often a key of yes-or-no answers opens, by readings per answer."""
-    print(f"  Sealed tests whose owner has died: {SILENT}. Opened by a message: 0.")
+    print(f"  People who left a sealed test and have died: {SILENT}. Opened by a message: 0.")
     print(f"  That still allows up to {1 - 0.05 ** (1 / SILENT):.0%} of the dead to be able to do it, so it proves little.\n")
     h = 1 + BEST * np.log2(BEST) + (1 - BEST) * np.log2(1 - BEST)
     print(f"  Best published blind score: {BEST:.1%} where luck gives 50 %. That carries {h:.3f} bits a reading.")

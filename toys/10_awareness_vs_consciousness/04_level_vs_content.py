@@ -63,10 +63,9 @@ def simulate(g, beta, sigma, sens_gain, gen, trials, N=20, T=60):
 # rather than in units of any one measure. The study's verified figure for a
 # measure that does separate the states is the complexity cutoff PCI* = 0.31,
 # which separated a 150-person benchmark with an area under the ROC curve of
-# 100 per cent (Casarotto et al. 2016, section 31). That fixes the separation
-# but not the within-group spread, and the spread is what an equivalence
-# margin has to be measured against, so the pricing below is parametric: it
-# says what each margin costs in subjects, whatever the spread turns out to be.
+# 100 per cent (Casarotto et al. 2016, section 31). The pricing below is
+# parametric: it says what each margin costs in subjects, whatever the spread
+# of the measure used. MEASURED further down does the same with that paper's spread.
 MARGINS_IN_SD = (1.70, 0.85, 0.43, 0.28)
 # Showing agreement takes two one-sided tests at 5 per cent, each with half of the 20 per
 # cent miss rate, so 80 per cent power uses 1.645 and 1.2816. Until v1.10.1 this used the
@@ -156,8 +155,7 @@ def invariance_block(pts):
     for sd in MARGINS_IN_SD:
         print(f"        agreeing within {sd:.2f} SD: {subjects_for_margin_sd(sd)} subjects an arm")
     print("    the margin must be smaller than the separation the measure already achieves,")
-    print("    and the published within-group spread was not verified at source here, so the")
-    print("    cost is given per standard deviation rather than in the measure's own units")
+    print("    or it tests nothing; the next block repeats this with the spread the paper gives")
     return subjects_for_margin_sd(0.85)
 
 def main(quick=False):

@@ -27,7 +27,7 @@ Consciousness may reside in a higher-dimensional space and propagate to lower di
 | Picture | Extra dimensions | What we would see | What crosses between higher and lower | Experimental status |
 |---|---|---|---|---|
 | Kaluza-Klein (1921 to 1926) | curled up, size $R$ | each field as a tower of masses $m_k=k\hbar/(Rc)$ | nothing new below energy $\hbar c/R$ | survives inside string theory; no tower seen |
-| Large extra dimensions, ADD (1998) | $n$ flat dimensions of size $R$; only gravity enters | gravity stronger than Newton's law below $R$ | gravity only | $n=2$ needs $R$ below about 40 µm (38.6 µm, Lee et al. 2020) and so $M_*\gtrsim3.5$ TeV from torsion balances alone (toy 23.2); supernova SN 1987A and neutron-star heating push it to 8.9 and 36 TeV (Hannestad & Raffelt 2003) |
+| Large extra dimensions, ADD (1998) | $n$ flat dimensions of size $R$; only gravity enters | gravity stronger than Newton's law below $R$ | gravity only | $n=2$ needs $R$ below about 40 µm (38.6 µm, Lee et al. 2020) and so $M_*\gtrsim3.5$ TeV from torsion balances alone (toy 23.2); supernova SN 1987A and neutron-star heating push it to 8.9 and 36 TeV (Hannestad & Raffelt 2003, as corrected by the authors) |
 | Warped, Randall-Sundrum (1999) | one extra dimension, strongly curved | gravity localised near our brane; heavy KK gravitons | gravity only | no KK graviton found at the LHC so far |
 | Holography, AdS/CFT (1998) | the bulk is one dimension higher than its boundary | an exact equivalence: boundary physics equals bulk gravity | nothing travels: the bulk is an encoding of the boundary | established for anti-de Sitter space; our universe is not anti-de Sitter |
 
@@ -99,8 +99,8 @@ of the boundary: half for the centre (toy 23.4).
 
 - **[S]** **Gravity routes:** an extra-dimensional effect would show first in torsion-balance tests of Newton's law below 50 µm and in collider searches for missing energy, not in brains. Current null results already cap the effect (toy 23.2).
 - **[S]** **Slicing route:** predicts that apparently separate minds share hidden structure with no in-space connection; a test is whether two people with no possible contact show above-chance coordination. This is section 13's test, and it would also be needed by section 21.
-- **[P]** **Holographic route:** predicts all-or-nothing loss when too much of the system is removed, rather than graded loss; partial lesions would remove nothing until a threshold. Graded deficits after partial cortical lesions count against it for the content of experience. Sized in toy 23.4: the two shapes are hardest to separate at a logistic sharpness of 4, where the widest gap between them is 0.164 of a score's range and 10 patients measured to a spread of 0.15 would decide it. That is a floor, because the threshold shape fits its edge and its sharpness. The statistics were never the obstacle: calibrated partial lesions are.
-- **[P]** **Emergence route:** predicts that measured topological or spectral dimension of brain networks falls in deep sleep, anaesthesia and coma and returns on waking. A fixed dimension across all states counts against a link. Toy 23.5 models the one change those states agree on, long-range links going while local ones stay, and the result is against the route: the fall in spectral dimension is 0.043 to 0.168 across three graph sizes and the fall divided by the spread stays between 0.55 and 0.98, so the measurement's own noise is as large as the effect it looks for and no sample size can be quoted from the model. What holds at every size is the bound, and the bound is the falsifier: a fall larger than the spread the long-range links themselves create would support the route, and nothing smaller can.
+- **[P]** **Holographic route:** predicts all-or-nothing loss when too much of the system is removed, rather than graded loss; partial lesions would remove nothing until a threshold. Graded deficits after partial cortical lesions count against it for the content of experience. Sized in toy 23.4: the two shapes are hardest to separate at a logistic sharpness of 4.8, where the widest gap between them is 0.127 of a score's range and 17 patients measured to a spread of 0.15 would decide it. That is a floor, because the threshold shape fits its edge and its sharpness. The statistics were never the obstacle: calibrated partial lesions are.
+- **[P]** **Emergence route:** predicts that measured topological or spectral dimension of brain networks falls in deep sleep, anaesthesia and coma and returns on waking. A fixed dimension across all states counts against a link. Toy 23.5 models the one change those states agree on, long-range links going while local ones stay, and the result is for the route rather than against it: the fall in spectral dimension is 0.095 to 0.109 across three graph sizes and the fall divided by the spread stays between 2.58 and 3.81, so the modelled effect is about three times its own noise and the comparison can be sized. Each graph has to be averaged over many starting nodes for this to show: measured from one node, most of the spread is that node's own wiring and it buries the fall. The falsifier is the fall itself: a measured fall of this size or larger, in the same direction, supports the route, and a fixed dimension across states counts against it.
 
 ### Evidence for
 
@@ -117,7 +117,7 @@ of the boundary: half for the centre (toy 23.4).
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -585,7 +585,7 @@ def recover(pts):
 # case is what a test has to be designed for.
 SIGMA = 0.15               # spread of a neuropsychological score, as a fraction of range
 F_CRIT = 0.6               # where the threshold model puts its edge
-SHARPNESS = (200.0, 40.0, 15.0, 8.0, 4.0, 2.0)
+SHARPNESS = (200.0, 40.0, 15.0, 8.0, 6.0, 5.0, 4.8, 4.0, 3.0, 2.0)
 
 
 def graded_loss(fraction):
@@ -598,7 +598,7 @@ def threshold_loss(fraction, edge=F_CRIT, sharpness=40.0):
     return 1.0 / (1.0 + np.exp(sharpness * (fraction - edge)))
 
 
-def widest_gap(sharpness, steps=99):
+def widest_gap(sharpness, steps=999):
     """The largest vertical distance between the two shapes, and where it falls."""
     fractions = np.arange(1, steps + 1) / (steps + 1.0)
     gaps = np.abs(threshold_loss(fractions, F_CRIT, sharpness) - graded_loss(fractions))
@@ -622,7 +622,7 @@ def shape_block():
         print(f"    sharpness {sharpness:6.1f}: widest gap {gap:.3f} at a removed"
               f" fraction of {where:.2f}, {need:>3} patients")
     worst = min(rows, key=lambda r: r[1])
-    print(f"    The worst case is a sharpness of {worst[0]:.0f}, where the logistic most")
+    print(f"    The worst case is a sharpness of {worst[0]:.1f}, where the logistic most")
     print(f"    resembles the line: the gap bottoms out at {worst[1]:.3f} and the test")
     print(f"    needs {worst[3]} patients measured to a spread of {SIGMA}.")
     print("    Both sharper and flatter thresholds are easier, so that is the design")
@@ -685,7 +685,7 @@ def main(quick=False):
     print()
     print(f"[figure] telling a threshold loss from a graded one costs"
           f" {worst[3]} patients at its worst case,")
-    print(f"         a sharpness of {worst[0]:.0f} where the gap is only"
+    print(f"         a sharpness of {worst[0]:.1f} where the gap is only"
           f" {worst[1]:.3f} of the score's range")
 
 
@@ -709,23 +709,27 @@ Shamir (4,7) code over GF(257): 300/300 recovered from 4 pieces; 1/300 from 3 (c
   combinations of 4 out of 7 pieces that hold the bulk value: 35
 
 (c) threshold against graded loss, which the falsifier never sized:
-    sharpness  200.0: widest gap 0.568 at a removed fraction of 0.57,   2 patients
+    sharpness  200.0: widest gap 0.569 at a removed fraction of 0.57,   2 patients
     sharpness   40.0: widest gap 0.483 at a removed fraction of 0.51,   2 patients
     sharpness   15.0: widest gap 0.358 at a removed fraction of 0.43,   3 patients
     sharpness    8.0: widest gap 0.233 at a removed fraction of 0.38,   5 patients
-    sharpness    4.0: widest gap 0.164 at a removed fraction of 0.99,  10 patients
-    sharpness    2.0: widest gap 0.304 at a removed fraction of 0.99,   3 patients
-    The worst case is a sharpness of 4, where the logistic most
-    resembles the line: the gap bottoms out at 0.164 and the test
-    needs 10 patients measured to a spread of 0.15.
+    sharpness    6.0: widest gap 0.169 at a removed fraction of 0.38,  10 patients
+    sharpness    5.0: widest gap 0.131 at a removed fraction of 0.41,  16 patients
+    sharpness    4.8: widest gap 0.127 at a removed fraction of 1.00,  17 patients
+    sharpness    4.0: widest gap 0.168 at a removed fraction of 1.00,  10 patients
+    sharpness    3.0: widest gap 0.231 at a removed fraction of 1.00,   5 patients
+    sharpness    2.0: widest gap 0.309 at a removed fraction of 1.00,   3 patients
+    The worst case is a sharpness of 4.8, where the logistic most
+    resembles the line: the gap bottoms out at 0.127 and the test
+    needs 17 patients measured to a spread of 0.15.
     Both sharper and flatter thresholds are easier, so that is the design
     figure. It is a floor: the threshold shape fits two free parameters,
     its edge and its sharpness, which a real comparison would have to pay
     for. And the statistics were never the obstacle. Calibrated partial
     lesions are, which is why a century of lesion work has not settled it.
 
-[figure] telling a threshold loss from a graded one costs 10 patients at its worst case,
-         a sharpness of 4 where the gap is only 0.164 of the score's range
+[figure] telling a threshold loss from a graded one costs 17 patients at its worst case,
+         a sharpness of 4.8 where the gap is only 0.127 of the score's range
 ```
 
 ![upward by encoding: a lower-dimensional boundary that holds a higher bulk](../figures/23_higher_dimensions/04_holographic_encoding.png)
@@ -764,6 +768,7 @@ from collections import deque
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, rng  # noqa: E402
+from scipy.sparse import csr_matrix  # noqa: E402
 
 
 def build(kind, side, g):
@@ -810,21 +815,28 @@ def growth_dimension(adj, g, rmin, rmax, samples=5):
     return slope, r, N
 
 
-def spectral_dimension(adj, t1, t2):
-    """Return probability of a lazy random walk started at node 0, by exact propagation."""
+def spectral_dimension(adj, t1, t2, starts=1):
+    """Return probability of a lazy random walk, averaged over `starts` starting nodes.
+
+    With starts = 1 the walk begins at node 0, which is what this toy's headline
+    table uses. One node is a sample of one: the return probability depends on how
+    that node happens to be wired, and with shortcuts in the graph that varies a
+    great deal from node to node. The state comparison below therefore averages
+    over starting nodes spread evenly through the graph, which is what makes its
+    spread a property of the graphs rather than of one node.
+    """
     n = len(adj)
-    p = np.zeros(n)
-    p[0] = 1.0
-    ret = []
     deg = np.array([len(a) for a in adj], float)
-    nbrs = [np.fromiter(a, int) for a in adj]
+    rows = np.repeat(np.arange(n), [len(a) for a in adj])
+    cols = np.concatenate([np.fromiter(a, int) for a in adj])
+    walk = 0.5 * csr_matrix((1.0 / deg[rows], (cols, rows)), shape=(n, n))
+    src = np.unique(np.linspace(0, n - 1, starts).astype(int))
+    p = np.zeros((n, len(src)))
+    p[src, np.arange(len(src))] = 1.0
+    ret = []
     for t in range(1, t2 + 1):
-        new = 0.5 * p
-        share = 0.5 * p / deg
-        for u in np.nonzero(p)[0]:
-            new[nbrs[u]] += share[u]
-        p = new
-        ret.append(p[0])
+        p = 0.5 * p + walk @ p
+        ret.append(float(p[src, np.arange(len(src))].mean()))
     ts = np.arange(1, t2 + 1)
     sel = ts >= t1
     return -2 * np.polyfit(np.log(ts[sel]), np.log(np.array(ret)[sel]), 1)[0]
@@ -840,13 +852,13 @@ STATE_SIDES = (10, 14, 20)
 
 def state_dimension(kind, side, reps=STATE_REPS):
     """Spectral dimension of one state's graph, across independent builds."""
-    values = np.array([spectral_dimension(build(kind, side, rng(seed)), 2, 12)
+    values = np.array([spectral_dimension(build(kind, side, rng(seed)), 2, 12, starts=20)
                        for seed in range(reps)], dtype=float)
     return float(values.mean()), float(values.std(ddof=1))
 
 
 def state_block(sides=STATE_SIDES):
-    """What the falsifier would cost, and why no number can be given for it."""
+    """The size of the fall the falsifier looks for, against its own spread."""
     print("(c) the state comparison the falsifier asks for, modelled at three sizes:")
     rows = []
     for side in sides:
@@ -863,12 +875,11 @@ def state_block(sides=STATE_SIDES):
     gaps = [r[3] for r in rows]
     ratios = [r[4] for r in rows]
     print(f"    The fall ranges over {min(gaps):.3f} to {max(gaps):.3f} and the ratio"
-          f" over {min(ratios):.2f} to {max(ratios):.2f},")
-    print("    so neither is stable under the model's own scale. The falsifier cannot")
-    print("    be given a sample size from this model, and saying so is the result.")
-    print("    What does hold at every size is the bound: the fall is no larger than")
-    print("    the spread the shortcuts themselves create, so this measurement's noise")
-    print("    is at least as big as its signal. That counts against the route.")
+          f" over {min(ratios):.2f} to {max(ratios):.2f}.")
+    print("    The fall is several times its own spread at every size, so the")
+    print("    comparison can be sized. That needs the average over twenty starting")
+    print("    nodes: from one node, most of the spread is that node's own wiring,")
+    print("    and it buries the fall.")
     return rows, min(ratios), max(ratios)
 
 
@@ -900,7 +911,7 @@ def main(quick=False):
     print(f"[figure] the modelled fall in dimension is {rows[0][3]:.3f} to"
           f" {rows[-1][3]:.3f} across the three sizes,")
     print(f"         and the fall over the spread stays between {lo:.2f} and {hi:.2f},"
-          f" so the noise is as big as the signal")
+          f" so the fall is several times the noise")
 
 
 if __name__ == "__main__":
@@ -918,21 +929,20 @@ block           2.89        3.04
 shortcuts        n/a         n/a  (ball grows x1.27 per step: exponential, no finite dimension)
 
 (c) the state comparison the falsifier asks for, modelled at three sizes:
-     1000 nodes: with long-range links 1.115 +- 0.306, with only local links 0.946,
-                 so the fall is 0.168 and the fall over the spread is 0.55
-     2744 nodes: with long-range links 0.989 +- 0.077, with only local links 0.946,
-                 so the fall is 0.043 and the fall over the spread is 0.55
-     8000 nodes: with long-range links 1.053 +- 0.109, with only local links 0.946,
-                 so the fall is 0.107 and the fall over the spread is 0.98
-    The fall ranges over 0.043 to 0.168 and the ratio over 0.55 to 0.98,
-    so neither is stable under the model's own scale. The falsifier cannot
-    be given a sample size from this model, and saying so is the result.
-    What does hold at every size is the bound: the fall is no larger than
-    the spread the shortcuts themselves create, so this measurement's noise
-    is at least as big as its signal. That counts against the route.
+     1000 nodes: with long-range links 1.041 +- 0.033, with only local links 0.946,
+                 so the fall is 0.095 and the fall over the spread is 2.83
+     2744 nodes: with long-range links 1.051 +- 0.041, with only local links 0.946,
+                 so the fall is 0.105 and the fall over the spread is 2.58
+     8000 nodes: with long-range links 1.055 +- 0.029, with only local links 0.946,
+                 so the fall is 0.109 and the fall over the spread is 3.81
+    The fall ranges over 0.095 to 0.109 and the ratio over 2.58 to 3.81.
+    The fall is several times its own spread at every size, so the
+    comparison can be sized. That needs the average over twenty starting
+    nodes: from one node, most of the spread is that node's own wiring,
+    and it buries the fall.
 
-[figure] the modelled fall in dimension is 0.168 to 0.107 across the three sizes,
-         and the fall over the spread stays between 0.55 and 0.98, so the noise is as big as the signal
+[figure] the modelled fall in dimension is 0.095 to 0.109 across the three sizes,
+         and the fall over the spread stays between 2.58 and 3.81, so the fall is several times the noise
 ```
 
 ![upward by emergence: higher dimension from the wiring of lower pieces](../figures/23_higher_dimensions/05_emergent_dimension.png)

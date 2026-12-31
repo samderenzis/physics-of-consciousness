@@ -1,4 +1,4 @@
-"""Level 2 - The whole that never changed.
+"""Level 1 - The whole that never changed.
 Status: [Proposed here]. The quantum sums are textbook; reading them as a picture of the source is ours.
 
 Part 1. A ring of quantum needles, each pulled to point the same way as its neighbours, with a
@@ -24,7 +24,7 @@ from _weird import BLUE, INK, ORANGE, SOFT, faint_grid, finish  # noqa: E402
 
 
 def lowest_even_state(n, h):
-    """Lowest state of the ring by repeated squaring-free Lanczos on the full space."""
+    """Lowest state of the ring, by Lanczos on the full space."""
     from scipy.sparse.linalg import LinearOperator, eigsh
     size = 2 ** n
     idx = np.arange(size)
@@ -56,7 +56,8 @@ def ring_block(n, pushes):
         lean.append(float((p * z.mean(axis=1)).sum()))
         c = float((p * z[:, 0] * z[:, n // 2]).sum())
         agree.append((1 + c) / 2)
-        print(f"   {h:5.2f}      {lean[-1]:+.1e}            {100 * agree[-1]:5.1f} %")
+        side = "not at all" if abs(lean[-1]) < 1e-12 else f"{lean[-1]:+.1e}"       # anything smaller is rounding
+        print(f"   {h:5.2f}      {side:>10s}           {100 * agree[-1]:5.1f} %")
     return np.array(lean), np.array(agree)
 
 
@@ -81,7 +82,7 @@ def main(quick=False):
     pushes = (3.0, 2.0, 1.5, 1.2, 1.0, 0.8, 0.6, 0.4, 0.2)
     lean, agree = ring_block(n, pushes)
     same, seen = clock_block(12)
-    print(f"\nIn one line: the whole never leans (at most {np.abs(lean).max():.0e}), its parts agree up to "
+    print(f"\nIn one line: the whole never leans (beyond rounding), its parts agree up to "
           f"{100 * agree.max():.0f} %, and a whole that never changes ({100 * same:.0f} % the same) holds a moving pointer.")
     fig, ax = plt.subplots(1, 2, figsize=(11, 5))
     x = np.arange(len(pushes))

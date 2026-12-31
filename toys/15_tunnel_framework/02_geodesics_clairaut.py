@@ -16,7 +16,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, savefig, quick_flag  # noqa: E402
+from _common import left_over, np, plt, savefig, quick_flag  # noqa: E402
 
 B = 1.0
 
@@ -51,7 +51,7 @@ def main(quick=False):
         rho, th, prho = Y.T
         passed = rho[-1] > 0
         print(f"L = {L:6.4f}: {'passes through' if passed else 'turns back'}; winding {th[-1]/(2*np.pi):.2f} turns; "
-              f"speed drift {abs(prho[-1]**2 + L**2/(rho[-1]**2+B**2) - 1):.1e}")
+              f"speed drift: {left_over(prho[-1]**2 + L**2/(rho[-1]**2+B**2) - 1)}")
         ax.plot(rho, th, label=f"L = {L}")
     ax.axvline(0, color="k", lw=0.8)
     ax.set(xlabel="rho (throat at 0)", ylabel="theta (radians)", title="Geodesics: |L| < b pass, |L| > b turn back")

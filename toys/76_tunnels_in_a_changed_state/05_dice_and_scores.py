@@ -1,4 +1,4 @@
-"""Level 2 - The yardstick and the score sheet: a thousand worlds by dice, and eleven toys against what people report.
+"""Level 5 - The yardstick and the score sheet: a thousand worlds by dice, and eleven toys against what people report.
 Status: [Proposed here] The same hand built the toys and scored them, so the totals lean and are not evidence.
 
 First, how often does a tunnel turn up by plain luck? Each world is a block of cells, 41 on a side, that switch
@@ -146,7 +146,7 @@ def score_sheet(quick, ax):
         t = np.clip(A + g.choice([-1, 0, 1], A.shape, p=[0.2, 0.6, 0.2]), 0, 2).sum(1)
         wins[t == t.max()] += 1 / np.sum(t == t.max())
     print("if every score may slip a point, first place goes to: "
-          + ", ".join(f"{names[i]} {100 * wins[i] / draws:.0f} %" for i in np.argsort(-wins)[:4]))
+          + ", ".join(f"{names[i]} {100 * wins[i] / draws:.0f} %" for i in np.argsort(-wins, kind="stable")[:4]))
     print("traits nothing here gives: " + ", ".join(t for t, c in zip(TRAITS, A.T) if c.max() == 0))
 
     print("who would miss it?")

@@ -1,4 +1,4 @@
-"""Level 3 - the last two points: why a mind closing down might become a tunnel.
+"""Level 1 - the last two points: why a mind closing down might become a tunnel.
 Status: [Proposed here] (labels as in the README's label table).
 
 You cannot comb a hairy ball flat: a smooth field of arrows on a closed surface must stand still
@@ -74,22 +74,24 @@ def calm(n, steps, seed):
 def main(quick=False):
     print(toy_title(__file__), "\n")
     n, steps, runs = (600, 1500, 2) if quick else (2000, 12000, 6)
-    ends, sums, logs = [], [], []
+    ends, sums, logs, apart = [], [], [], []
     for s in range(runs):
         out = calm(n, steps, 911 + s)
         logs.append(out[5])
         ends.append(int(out[5][-1, 1]))
         sums.append((int(out[5][:, 2].min()), int(out[5][:, 2].max())))
+        p, a, b, tri, th, log = out
+        q = still_points(th, p, a, b, tri)
+        c = p[tri[q != 0]].mean(1)
+        c /= np.linalg.norm(c, axis=1, keepdims=True)
+        if len(c) == 2:
+            apart.append(np.degrees(np.arccos(np.clip(c[0] @ c[1], -1, 1))))
     print(f"  {runs} runs from pure confusion on {n} places")
     print(f"  still points at the start: {[int(x[0, 1]) for x in logs]}")
     print(f"  still points at the end:   {ends}")
     print(f"  their signed sum, at every moment of every run: from {min(x[0] for x in sums)} to {max(x[1] for x in sums)}")
-    p, a, b, tri, th, log = out
-    q = still_points(th, p, a, b, tri)
-    c = p[tri[q != 0]].mean(1)
-    c /= np.linalg.norm(c, axis=1, keepdims=True)
-    if len(c) == 2:
-        print(f"  the last two sit {np.degrees(np.arccos(np.clip(c[0] @ c[1], -1, 1))):.0f} degrees apart: as far as they can get is 180")
+    if apart:
+        print(f"  the last two stop {min(apart):.0f} to {max(apart):.0f} degrees apart, held by the grid; on a smooth ball they would reach 180")
     print()
     if quick:
         return

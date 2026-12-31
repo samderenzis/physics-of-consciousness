@@ -1,0 +1,17 @@
+2026-12-31 05:07:52 UTC  plan written, no new draw opened
+5cd43635e97a8196ee318270f09af9704a9971310deda3ffc6be6eaf0300acca  plan.md
+8fc7454da56cc36b995c43328e68018a0c52d633e8a52681d510ff4cf1bfbbce  data/scripts/simulate.py
+c16e7fdc52ec6ee49a3999c36a5adedd9f3acbcf6bf661ac7dde72204e25ff9b  ../boldest-ideas/pass-marks.md
+2026-12-31 05:13:55 UTC  analysis script written; French file built (1,537 draws), nothing worked out from it yet
+195f9d23ca8a3a92225f270dca7d1e6a5f7b655b0089bf8452a237a38fcb7b07  data/scripts/analyse.py
+f950396337cfbacc62212d32181f2eb9f5550f07ad602d89590ce9fec8d578a1  data/scripts/build_france.py
+1f73a353472c4a15146b1a0f50271e66a95db47cb5360ce1436318a2a4d545ff  data/loto_france.tsv
+2026-12-31 05:16:16 UTC  Powerball stopped after 26 draws read again or anew: the page reader caps visits to that site. Decided before anything was worked out from them. EuroMillions could not be read in bulk.
+2026-12-31 05:17:46 UTC  French file checked against the lottery's own page for 30 Dec 2026: balls and all nine counts the same. Extras start here (extras.py); they were thought of after the planned French run.
+2026-12-31 05:21:06 UTC  written up
+1f73a353472c4a15146b1a0f50271e66a95db47cb5360ce1436318a2a4d545ff  data/loto_france.tsv
+06fbfc2d5ed272f5a3ef4674edae366a976f46e70ededfe4b3562efc87886fe0  data/loto_france_2008_2017.tsv
+18818db4a46d164932c3ba50564a4875ea998668eb5f88e4b7c73ed96e8bfbc0  data/powerball.tsv
+1d263e9a1796d48efd61358d2cf78d3b416b66c55b5fbab481eca56cf9d7991c  data/run_extras.txt
+456de94469fed54cd96d640cbb1614c63773b2cbde80bab36b35dbac2358957f  data/run_france.txt
+dddb3cfa8e7d828c085fb90bf808bd0ffce6c95a310d5953e7ced21bc7175a0e  toys/BI_which_to_bet_on/05_six_billion_tickets.py

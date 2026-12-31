@@ -7,7 +7,7 @@ the joint uncertainty product, measured from each window's own moments
         lorentzian   0.7898     0.8839    0.6981            1.40x
        exponential   0.5657     1.2544    0.7096            1.42x
             boxcar   0.6907    10.8947    7.5247           15.05x
-  the floor is 0.5, and the Gaussian sits on it to within 1.1e-16, which is the grid's own arithmetic
+  the floor is 0.5, and the Gaussian sits on it, to rounding
   no other shape reaches it, so a cortex that wanted the best joint code at all
   would have to use this one, which is what was measured thirty years later
 

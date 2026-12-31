@@ -1,0 +1,18 @@
+F: 1537 draws, 2017-03-06 to 2026-12-30, about 6,451 million tickets, 74,994 tickets with 4 balls and the bonus, 0 draws with none
+  Way 1, as written: lean -1.217 % a ball, give or take 0.282, z -4.32, ceiling -0.753 %
+     spread of one draw 11.0 % a ball
+  Way 2, totals    : lean +0.211 % a ball, give or take 0.311, z +0.68, ceiling 0.726 %
+  Shape, way 2
+     3 balls        : lean +0.055 % a ball, give or take 0.261, z +0.21, ceiling 0.487 %
+     2 balls        : lean +0.022 % a ball, give or take 0.240, z +0.09, ceiling 0.419 %
+   2 balls against 4: apart by -0.190, give or take 0.185, z -1.02
+  Favourites: the 4-ball prize against fair, by how many of the 5 balls drawn are 31 or lower
+    0:    6 draws, 0.89 times fair, looks like a lean of -3.1 % a ball
+    1:   82 draws, 0.67 times fair, looks like a lean of -10.5 % a ball
+    2:  298 draws, 0.72 times fair, looks like a lean of -8.6 % a ball
+    3:  532 draws, 0.86 times fair, looks like a lean of -4.0 % a ball
+    4:  472 draws, 1.14 times fair, looks like a lean of +3.6 % a ball
+    5:  147 draws, 1.91 times fair, looks like a lean of +19.8 % a ball
+  Way 1, numbers drawn taken out: lean -2.011 % a ball, give or take 0.202, z -9.94, ceiling -1.678 %
+     the same, half the leftover variance given back: lean -0.875 % a ball, give or take 0.202, z -4.32, ceiling -0.542 %
+  All five balls: 3,371 tickets, 3,382.9 expected; surplus ceiling 0.025 in a million tickets

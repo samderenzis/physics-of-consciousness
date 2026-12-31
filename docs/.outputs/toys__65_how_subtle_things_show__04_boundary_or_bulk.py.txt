@@ -9,4 +9,10 @@ Boundary or bulk: where does the shared information live?
   fitted on the small regions only (2 to 16 channels): median 0.402. The large regions leave little 'rest' to share with, so they bend the fit down.
   sedated minus awake: +0.050 in the exponent; deeper minus awake +0.029
   the exponent moves the same way in 3 of 12 people (down) and 9 (up)
-  with the coupling thrown away, the exponent is 0.744, so the channel spectra alone don't give the low one. Blurring through the skull could
+  with the coupling thrown away, the exponent is 0.744, so the channel spectra alone don't give the low one
+  ADDED IN A LATER REVIEW: does a low exponent need an edge?
+    the raw files read again: neighbours 0.34, channels picked anywhere on the head 0.43; neighbours lower in 12 of 12
+    a made-up scalp with 1 signal(s) reaching every channel and no place in it: 0.28
+    a made-up scalp with 3 signal(s) reaching every channel and no place in it: 0.36
+    a made-up scalp with 6 signal(s) reaching every channel and no place in it: 0.47
+    all of these are under the mark of 0.7, so meeting it does not show an edge

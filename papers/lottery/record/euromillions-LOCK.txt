@@ -1,0 +1,10 @@
+2026-12-31 09:14:47 UTC  EuroMillions script and note written, nothing worked out yet
+6149565b13857971344750aac4a453c64faa4853240a88eda25139e436230bb2  euromillions.py
+195f9d23ca8a3a92225f270dca7d1e6a5f7b655b0089bf8452a237a38fcb7b07  first_analysis.py
+4364775edded6b31de79cf7d5eac44e6e23d99667755697d9f26e1e3586384ec euromillions-before-running.md
+58edc688d1c2becf82a45d6f508e0c59a1a07cd6c8ce80f1470fc27879d92c3b euromillions.tsv
+2026-12-31 09:17:16 UTC  first EuroMillions run counted the draw of 19 August 2022 twice: older copies of the lottery's file date it 18 August. Found by an independent count, fixed by using the lottery's own draw number. Way 1 -1.278 to the figure below, way 2 -0.242 to the figure below.
+d7cb5313aa7931924294be60bf9715673dbe32c32a4407db4ffde8e6ab55a70c  euromillions.py
+51db5332e86f159f4b922dd4e9386f6776c75433cdcee7bdc9691d80adc6c2bd euromillions.tsv
+  Way 1, as written: lean -1.283 % a ball, give or take 0.307, z -4.18, ceiling -0.778 %
+  Way 2, totals    : lean -0.247 % a ball, give or take 0.378, z -0.65, ceiling 0.381 %

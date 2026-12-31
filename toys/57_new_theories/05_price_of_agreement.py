@@ -38,7 +38,7 @@ def main(quick=False):
              "the map's own logarithmic strengths": 1 / rates(np.log1p(w), np.log1p(w).sum(1).mean())[1]}
     slow = w.copy()
     slow[left[:, None] != left[None, :]] *= 25 / 141
-    other["the bridge at section 5's 141 ms an exchange"] = 1 / rates(slow, scale)[1]
+    other["the bridge at section 5's 142 ms an exchange"] = 1 / rates(slow, scale)[1]
     print("  The same sum with the wiring map treated in other ways:")
     for name, s in other.items():
         print(f"    {name:52s} settles in {s:.2f} s, {speed(s):4.1f} bits a second")

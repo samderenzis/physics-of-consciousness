@@ -22,7 +22,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, savefig, quick_flag, rng, HBAR, QE  # noqa: E402
+from _common import left_over, np, plt, savefig, quick_flag, rng, HBAR, QE  # noqa: E402
 
 FLUX_QUANTUM = 2 * np.pi * HBAR / QE   # h / e
 
@@ -63,7 +63,7 @@ def main(quick=False):
     dp = circ(plaquettes(ax_, ay_), plaquettes(bx, by)).max()
     dl = circ(loop_phase(ax_, ay_, 2, 3, n // 2), loop_phase(bx, by, 2, 3, n // 2))
     print(f"Random gauge change on a {n}x{n} lattice: {100 * changed:.0f} % of link values change;")
-    print(f"  largest change of any plaquette phase {dp:.1e} rad; of a {n // 2}x{n // 2} loop {dl:.1e} rad")
+    print(f"  largest change of any plaquette phase: {left_over(dp)}; of a {n // 2}x{n // 2} loop: {left_over(dl)}")
     lam, d = 5e-11, 1e-6
     spacing = lam / d
     for frac in (0.0, 0.25, 0.5, 1.0):

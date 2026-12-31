@@ -1,9 +1,9 @@
-"""Level 1 - A law of nature that is only what everyone expects.
+"""Level 4 - A law of nature that is only what everyone expects.
 Status: [Speculative] after the idea that laws are habits (Peirce, Sheldrake); the sums are textbook.
 
 A coin lands heads as often as people expect it to. People expect what they have seen. So the coin
 obeys the crowd and the crowd obeys the coin. The toy starts forty such universes from nothing,
-then adds one stubborn person who never learns, and then gives everyone a short memory.
+then makes a small share of people stubborn, so that they never learn, and then gives everyone a short memory.
 """
 import os
 import sys

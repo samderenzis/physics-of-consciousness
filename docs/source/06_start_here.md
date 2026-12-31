@@ -1,8 +1,28 @@
 ## Start here
 
-This page is for a reader opening the study for the first time. It says what the study is
-trying to do, how to read one of its sections, and how to check anything in it for yourself.
-It introduces no findings of its own.
+This page is for someone opening the study for the first time. You don't need any mathematics.
+
+### Three pages to read first
+
+1. [Every tunnel, from inside and from the side](#every-tunnel-from-inside-and-from-the-side). Mostly pictures. Each one
+   says in a line why it still stands or why it failed.
+2. [Play: what crowds know](#81-play-what-crowds-know). A spirit board, a hundred people who look telepathic, and a secret
+   that nobody knows.
+3. [Our own test of the author's theory](#67-our-own-test-of-the-authors-view), which it didn't win.
+
+In each section, read the plain summary and look at the pictures. You can stop there and miss very little. The rest of
+this page is about how the study works, for when you want to check it.
+
+### What this study does
+
+It takes the main ideas about where consciousness comes from, and the strange experiences people
+bring to that question, and asks the same things of each. What would physics have to be like for
+this to be true? What speaks for it and against it? What result would sink it?
+
+There are 92 sections in four Parts: theories of consciousness, anomalous claims tested against
+physics, the study's own constructions, and a short Part that is only play. Each section has five
+small programs that work out its numbers and draw its pictures. The author's own view
+is kept apart, in [Speculation from the author](#59-speculation-from-the-author).
 
 ### What this study does not do
 
@@ -13,12 +33,12 @@ theories propose, and where the questions remain open. The competing definitions
 in [Synthesis: where the theories meet, where they clash, and what a unified account must
 explain](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain).
 
-It is also not peer reviewed, and it was written with AI assistance. Four rounds of audit have
+It is also not peer reviewed, and it was written with AI assistance. Several rounds of audit have
 found faults in it, and the record of every correction is in [Running the toys, repository
 layout and citation](#running-the-toys-repository-layout-and-citation). Read the labels, not
 the confidence of the prose.
 
-### The labels are the load-bearing part
+### Every claim says how sure it is
 
 Every claim carries one of four labels: **[E]** Established, **[C]** Contested, **[S]**
 Speculative, **[P]** Proposed here. They are defined at the top of the study, and they mean
@@ -34,11 +54,12 @@ status and the falsifiers are reproduced beside each concept for exactly that re
 
 ### How to read a section
 
-Each of the 89 sections has the same shape, and you can enter at whichever part suits you.
+Each of the 92 sections has much the same shape, and you can enter at whichever part suits you.
 
 - **Plain summary**: the idea in ordinary language, no mathematics.
 - **Core formula**: the mathematics, with every symbol defined.
-- **Extrapolated properties**: what would follow if the idea held, each line labelled.
+- **Extrapolated properties**: what would follow if the idea held, each line labelled. About a
+  third of the sections, most of them later ones, leave this out.
 - **Predictions and falsifiers**: what the idea forbids, and what result would sink it.
 - **Evidence for**: what has actually been measured, with the study design and the numbers.
 - **Criticism**: the strongest objections, in prose and untagged.

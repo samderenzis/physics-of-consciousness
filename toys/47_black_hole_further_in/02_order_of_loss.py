@@ -74,7 +74,7 @@ def main(quick=False):
         print(f"  with the failure time at {fail * 1e3:.0f} ms the window is {(TAU_FELT - fail) * 1e3:.0f} ms, still under 270 to 300 ms")
     print("  On loop theories (135 ms) one moment of it fits. That is a real disagreement between them.")
 
-    print("\nSection 16 says the tunnel framework predicts a throat in the last 290 ms. Its own clock says no:")
+    print("\nCould the tunnel framework's throat open in the last 290 ms? Its own clock says no:")
     print(f"  the throat needs 3.6 s to open and 20.0 s to pass, {3.6 / TAU_FELT:.0f} and {20 / TAU_FELT:.0f} times the time there is.")
     print(f"  Even if tissue failure opened it at once, the viewpoint moves {0.5 * TAU_FAIL:.3f} of a throat radius in {TAU_FAIL * 1e3:.0f} ms.")
 

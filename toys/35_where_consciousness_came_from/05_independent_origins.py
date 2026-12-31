@@ -28,7 +28,7 @@ The toy counts both under parsimony. One origin costs one gain plus a loss in
 every bilaterian lineage nobody claims, and three origins cost three gains and
 no losses, so one origin wins only when
 
-    1 + L c_loss  <  3 c_gain,     break-even  c_loss / c_gain = 2 / L,
+    c_gain + L c_loss  <  3 c_gain,     break-even  c_loss / c_gain = 2 / L,
 
 for L lineages that would have had to lose it. The three claimed lineages sit
 in three phyla (chordates, molluscs, arthropods), so L is the number of
@@ -156,7 +156,7 @@ def figure():
     bx.loglog(ratios, one, color="C0", lw=2, label="one origin")
     bx.axhline(cost_many_origins(), color="C3", ls="--", lw=2,
                label=f"{len(CLAIMED)} origins")
-    bx.axvline(break_even(BILATERIAN_PHYLA), color="C1", ls=":", lw=1.5,
+    bx.axvline(break_even(LOST), color="C1", ls=":", lw=1.5,
                label=f"break-even, {break_even(LOST):.3f}")
     bx.set_xlabel("loss cost / gain cost")
     bx.set_ylabel("total cost, in gains")
@@ -201,8 +201,8 @@ GROUNDS = {
 ENRICHMENT = (
     ("psilocybin imaging", "only decreases in blood flow and signal, "
      "with the largest decrease predicting the strongest experience"),
-    ("terminal lucidity", "124 dementia patients, with over 80 per cent reported as "
-     "briefly returning, most dying within hours or days"),
+    ("terminal lucidity", "124 dementia patients with a clear spell, over 80 per cent of them "
+     "said to be fully back, most dying within hours or days"),
 )
 
 

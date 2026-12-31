@@ -7,7 +7,7 @@ arXiv:1209.1179). Ordered structures that persist far from equilibrium do
 so by passing energy through. Chaisson's measure is
     Phi_m = (power through the system) / (its mass)   [erg s^-1 g^-1],
 and England's bound for a driven system going from state I to state II,
-    ln[ pi(I->II) / pi(II->I) ] + Delta s_int <= beta * <Q>,
+    ln[ pi(I->II) / pi(II->I) ] <= beta * <Q> + Delta s_int,
 says that how irreversibly a structure is made is limited by the heat it
 sheds. This is a real shared mechanism: galaxies, stars, cells and brains
 are all dissipative structures in the same thermodynamic sense.
@@ -97,7 +97,7 @@ def floor_block():
     print(f"  so one spike is {lo / eL:.1e} to {hi / eL:.1e} times the cost of one bit erasure")
     print(f"  the brain's {P_BRAIN:.0f} W would pay for {P_BRAIN / eL:.1e} erasures per second at the floor, "
           f"against {P_BRAIN / hi:.1e} spikes per second at the measured cost")
-    print(f"  and one spike is {lo / (KB * T_BODY):.1e} times k_B T, so thermal noise cannot flip one")
+    print(f"  and one spike is {lo / (KB * T_BODY):.1e} to {hi / (KB * T_BODY):.1e} times k_B T, so thermal noise cannot flip one")
     print("  the floor is real but nowhere near binding: a brain is not a thermodynamically limited computer,")
     print("  and nothing here changes the use of the bound as a floor in sections 13, 19 and 22")
     assert abs(energy_per_spike(2.0e8) / energy_per_spike(1.0e8) - 0.5) < 1e-12

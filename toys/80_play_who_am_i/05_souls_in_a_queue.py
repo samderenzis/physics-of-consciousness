@@ -1,4 +1,4 @@
-"""Level 1 - If souls are reused, how long is the queue?
+"""Level 5 - If souls are reused, how long is the queue?
 Status: [Speculative] arithmetic on an idea found in many traditions, not support for it.
 
 Births and populations are the Population Reference Bureau's estimates (2022), which put about 117

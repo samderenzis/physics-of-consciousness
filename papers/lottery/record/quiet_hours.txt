@@ -1,0 +1,10 @@
+French Loto
+  daily Ap, day before               1536 draws,  504 quiet | quiet minus others -0.93 give or take 0.70, z -1.32 | rank correlation -0.008, p = 0.384
+  daily Ap, draw day                 1535 draws,  500 quiet | quiet minus others -0.45 give or take 0.64, z -0.71 | rank correlation +0.015, p = 0.714
+  daily Ap, day after                1535 draws,  514 quiet | quiet minus others -0.56 give or take 0.65, z -0.87 | rank correlation -0.015, p = 0.279
+  three-hour ap, 18 to 21 h UT       1535 draws,  563 quiet | quiet minus others -0.42 give or take 0.67, z -0.63 | rank correlation +0.010, p = 0.654
+EuroMillions
+  daily Ap, day before               948 draws,  330 quiet | quiet minus others +0.72 give or take 0.76, z +0.94 | rank correlation -0.027, p = 0.198
+  daily Ap, draw day                 948 draws,  315 quiet | quiet minus others +0.20 give or take 0.85, z +0.24 | rank correlation -0.037, p = 0.126
+  daily Ap, day after                948 draws,  323 quiet | quiet minus others +0.04 give or take 0.79, z +0.05 | rank correlation -0.061, p = 0.032
+  three-hour ap, 18 to 21 h UT       948 draws,  371 quiet | quiet minus others +1.03 give or take 0.75, z +1.38 | rank correlation -0.018, p = 0.300

@@ -1,4 +1,4 @@
-"""Level 2 - Say out loud what everyone already knows, and the whole island wakes.
+"""Level 3 - Say out loud what everyone already knows, and the whole island wakes.
 Status: [Established] the public case is a known puzzle; the doze and the whisper are worked out here.
 
 Five people each carry a mark on the forehead that they cannot see, and never speak of it. Whoever

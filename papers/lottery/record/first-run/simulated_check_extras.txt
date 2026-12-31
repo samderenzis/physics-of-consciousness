@@ -1,0 +1,6 @@
+  made-up draws, planted 0.0 %, 4 balls: numbers-taken-out way gives -0.004, spread of one run 0.110, error of this mean 0.014
+  made-up draws, planted 0.0 %, 3 balls: numbers-taken-out way gives -0.001, spread of one run 0.025, error of this mean 0.003
+  made-up draws, planted 0.0 %, 2 balls: numbers-taken-out way gives +0.001, spread of one run 0.011, error of this mean 0.001
+  made-up draws, planted 0.5 %, 4 balls: numbers-taken-out way gives +0.490, spread of one run 0.103, error of this mean 0.013
+  made-up draws, planted 0.5 %, 3 balls: numbers-taken-out way gives +0.506, spread of one run 0.029, error of this mean 0.004
+  made-up draws, planted 0.5 %, 2 balls: numbers-taken-out way gives +0.499, spread of one run 0.012, error of this mean 0.002

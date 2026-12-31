@@ -6,7 +6,7 @@
 
 People who report an NDE tunnel describe a fairly fixed set of traits. Physics has several structures that produce something tunnel-like for an observer: a wormhole throat, the view from just above a black hole, the forward crowding of light at high speed, lensing rings, and, on the neural side, the log-polar map from retina to visual cortex and the narrowing of vision when blood flow fails. This section scores nine traits against nine structures, renders what each structure would look like, and asks which fit best and which traits nothing fits.
 
-The short answer: several structures give **a dark field with a bright disc**, but only two make the light **grow** as you go in, which is what the one corpus that coded the trait reports (Drab 1981, 22 of 30 light-reporters; see the weight this carries below): a traversable wormhole approached from outside, and a wave of excitation spreading across the visual cortex. Every gravitational or high-speed tunnel narrows as it strengthens. **Sounds** and the **life review** are matched fully by nothing in the list; they need memory and auditory mechanisms, not geometry. **A point of no return**, **time distortion** and **a place beyond** are given fully only by spacetime structures, which no purely visual-cortex account supplies.
+The short answer: several structures give **a dark field with a bright disc**, but only two of these nine make the light **grow** as you go in, which is what the one corpus that coded the trait reports (Drab 1981, 22 of 30 light-reporters; see the weight this carries below): a traversable wormhole approached from outside, and a wave of excitation spreading across the visual cortex. Every gravitational or high-speed tunnel narrows as it strengthens. **Sounds** and the **life review** are matched fully by nothing in the list; they need memory and auditory mechanisms, not geometry. **A point of no return**, **time distortion** and **a place beyond** are given fully only by spacetime structures, which no purely visual-cortex account supplies.
 
 ### The checklist and the structures
 
@@ -44,19 +44,19 @@ Sources for the cells: S2, S3 and S5 from section 16 and Hamilton & Polhemus (20
 ### Extrapolated properties: what the table shows
 
 - **[P]** **Best single matches.** Hovering above a horizon scores highest (10), then the inner horizon and the cortical map (9 each), then the wormhole and high speed (8). The ranking is fairly robust: 17 of the 104 possible one-point changes unseat or tie the top structure (toy 17.1).
-- **[P]** **The looming test splits them, conditionally.** Drab (1981) is the only corpus that has coded whether the light grows, and 22 of his 30 light-reporting tunnel cases said it did. That is one source, from a sample that was not NDE-specific, read here second-hand. Everything in this bullet is conditional on it. Rendered side by side (toy 17.5), the bright region grows only for the wormhole (9.5° to 90°) and the cortical front (4.5° to 90°). It **shrinks** for hovering (90° to 4.7°), high speed (half-brightness cone 180° to 2.5°) and tunnel vision. The high-scoring gravitational and kinematic tunnels therefore describe a sequence that runs the wrong way: they match the look of a tunnel but not the experience of travelling down it.
+- **[P]** **The looming test splits them, conditionally.** Drab (1981) is the only corpus that has coded whether the light grows, and 22 of his 30 light-reporting tunnel cases said it did. That is one source, from a sample that was not NDE-specific, read here second-hand. Everything in this bullet is conditional on it. Rendered side by side (toy 17.5), the bright region grows only for the wormhole (9.5° to 90°) and the cortical front (4.5° to 90°). It **shrinks** for hovering (90° to 4.7°), high speed (half-brightness cone 180° to 2.5°) and tunnel vision. The high-scoring gravitational and kinematic tunnels therefore describe a sequence that runs the wrong way: they match the look of a tunnel but not the experience of travelling down it. Played outward, the same views widen, so what fails is going in and not the structure (section 40).
 - **[P]** **Time runs the wrong way too.** Reports of "a lifetime in seconds" need more experienced time than clock time. Gravitational and speed dilation do the opposite: the traveller's clock runs slow, so the outside world seems to rush. In a static gravitational field you are pulled toward where clocks run slow, so **being pulled and having time stretch cannot both come from one static geometry**. **Derived here.**
 - **[P]** **Traits nothing matches fully:** sounds (R5) and the life review (R7). The nearest life-review analogue, the inner horizon, shows the outside universe's future, not the observer's past. Both traits point to auditory and memory systems, not to geometry.
 - **[P]** **Traits only spacetime gives:** time distortion (R6), a point of no return (R8) and a place beyond (R9). The cortical map gives none of them. **Traits only the cortex gives:** none at full strength that spacetime lacks; the cortex wins on combining R1 to R4 with the right looming direction.
-- **[P]** **Two scores worth a second look, left as they are.** Tunnel vision (S9) scores 0 for sounds although failing blood flow also reaches the ear, and the inner horizon's full marks for time distortion rest on seeing the outside's whole future, which section 48 finds is true for some directions of fall and for days at most. Changing either here would be this study marking its own work again, so both wait for the blind raters of open check 6. Section 40 adds ten more structures under the same rule.
+- **[P]** **Two scores worth a second look, left as they are.** Tunnel vision (S9) scores 0 for sounds although failing blood flow also reaches the ear, and the inner horizon's full marks for time distortion rest on seeing the outside's whole future, which section 48 finds is true for some directions of fall and, for as long as a mind could notice, for days. Changing either here would be this study marking its own work again, so both wait for the blind raters of open check 6. Section 40 adds ten more structures under the same rule.
 - **[P]** **Best pair:** the cortical map plus the inner horizon covers 15 of 18 points; the cortical map plus a throat (the combination section 15 already uses) covers 12, missing the point of no return.
-- **[E]** **What the newest coding adds, and what it does not.** Lerner and colleagues have coded 108 visual spaces from 47 people, 28 of them tunnels (2026, doi:10.64898/2026.11.26.769601 [preprint]). Felt self-motion appears in all but one tunnel and is almost always passive, being carried or pulled rather than swimming forward. A companion paper ties a space's geometry to its remembered colour, tunnels coming out colourless against the colour of wide arches (*Frontiers in Psychology* 2026). Neither trait is scored in the matrix above, and both would separate structures that the present traits do not. The *Frontiers* paper codes shape, extent and colour and asked about speed; as far as its text could be searched, it does not code change in the light's size, which is the trait this section's test turns on, and neither does the group's 2025 preprint. The full text of the November 2026 preprint was not reached. A count of the published descriptions themselves found one light that grew among 31, with 29 saying nothing about size (section 14), so the newest and best-coded corpus does not replace Drab's 1981 figures.
+- **[E]** **What the newest coding adds, and what it does not.** Lerner and colleagues have coded 108 visual spaces from 47 people, 28 of them tunnels (2026, doi:10.64898/2026.11.26.769601 [preprint]). Felt self-motion appears in all but one tunnel and is almost always passive, being carried or pulled rather than swimming forward. A companion paper ties a space's shape to its remembered colour (*Frontiers in Psychology* 2026). Of 28 cone-shaped spaces, its nearest thing to a tunnel, 22 were without colour, against 4 of 31 wide arches. That contrast held in every test they ran; the contrasts with the other shapes did not. The counts match the preprint's, so the two papers probably rest on one set of reports. Neither trait is scored in the matrix above, and both would separate structures that the present traits do not. The *Frontiers* paper codes shape, extent and colour and asked about speed; as far as its text could be searched, it does not code change in the light's size, which is the trait this section's test turns on, and neither does the group's 2025 preprint. The full text of the November 2026 preprint was not reached. A count of the published descriptions themselves found one light that grew among 31, with 29 saying nothing about size (section 14), so the newest and best-coded corpus does not replace Drab's 1981 figures.
 - **[E]** **What is not in this comparison, and why.** The leading neuroscientific accounts of near-death experience make no claim about the geometry of the tunnel. REM-sleep intrusion, temporal-lobe and limbic activation, and NMDA or ketamine models all bear on who has these experiences and on their content, not on whether a bright region grows or shrinks as the experiencer moves toward it (Martial et al. 2025 for the current synthesis). They are absent from the table because the table scores one thing they do not address, not because they have been weighed and found wanting.
 - **[P]** **Ring spacing distinguishes them.** Spacetime structures stack thin rings at an edge, each 0.043 times the last (photon sphere or throat), so only one or two would ever be visible. The cortical map gives rings evenly spaced in $\ln r$ across the whole field (ratio 2.85 for toy 17.4's wavenumber). Reports of several evenly spaced rings favour the cortex.
 
 ### Implications for the tunnel framework (section 15)
 
-1. **[P]** **The throat was the right choice.** Of the spacetime structures, only a throat approached from outside gives a light that grows, with a capped rate. Black hole and high-speed analogies fail that test and should not be used to support the framework.
+1. **[P]** **The throat was the right choice.** Of the spacetime structures, only a throat approached from outside gives a light that grows, with a capped rate. Black hole and high-speed analogies fail that test on the way in and should not be used to support the framework.
 2. **[P]** **Time stretch is a separate postulate.** The massless Ellis–Bronnikov metric has no time dilation. P6 is formally a Morris–Thorne redshift function $\Phi_{\rm MT}(\rho)=-\ln N(\rho)$, which is **positive** near the throat: a potential hill. A hill pushes travellers away, so in physics P6 contradicts the pull of R4. The framework should keep P6 as a postulate about experienced time, not a geometric claim. **Proposed here.**
 3. **[P]** **The boundary needs its own postulate.** Nothing in the throat geometry gives a point of no return. A minimal addition, **P8 (proposed here):** below a second threshold $\kappa_r<\kappa_c$ the coupling cannot recover (irreversible damage), and reports of a boundary should correlate with how long and how deep the arrest was. That is testable in prospective arrest studies.
 4. **[P]** **Sounds and life review lie outside the geometry.** The framework should say so and not try to derive them.
@@ -67,7 +67,7 @@ Sources for the cells: S2, S3 and S5 from section 16 and Hamilton & Polhemus (20
 - **[P]** If careful reports show **a light that shrinks** as the experience deepens, the throat and cortical-front accounts are both wrong and the hovering or tunnel-vision pattern fits better. **Sized here:** ruling this out needs 24 tunnel reports to say at the study's $\alpha=0.005$ that a feature present in a fifth of them would have appeared, and 14 reports for a third. A tunnel report arrives about once in 18 cardiac-arrest survivors interviewed, from 18 % with an experience of whom 31 % report a tunnel, so 24 reports means roughly 431 survivors, more than the 344 of the largest prospective study there has been (**Derived here**).
 - **[P]** If reports show **several evenly spaced rings**, spacetime-like ring structure is ruled out for those reports. **Sized here:** one report is enough to refute, because even spacing is not something photon-ring demagnification can produce, but showing that no such report exists takes the same 24 as the bullet above (**Derived here**).
 - **[P]** If reports of a **boundary** do not track the depth or length of arrest, P8 is refuted.
-- **[P]** If sounds or a life review appear **without** any tunnel or light, the two traits are confirmed as separable from the geometry, as this analysis predicts. **Sized here:** this one is cheap, because it needs experiences without a tunnel rather than with one, and those are the majority: 43 of van Lommel's 62. The 16-item scale records the life review and an unidentifiable voice, and has no item for buzzing, rushing or wind, so re-reading case series that exist can test the life review and not the sounds. Versions before 1.9.0 said it could do both (**Derived here**).
+- **[P]** If sounds or a life review appear **without** any tunnel or light, the two traits are confirmed as separable from the geometry, as this analysis predicts. **Sized here:** this one is cheap, because it needs experiences without a tunnel rather than with one, and those are the majority: 43 of van Lommel's 62. The 16-item scale records the life review and an unidentifiable voice, and has no item for buzzing, rushing or wind, so re-reading case series that exist can test the life review and not the sounds (**Derived here**).
 
 ### Evidence for
 
@@ -91,7 +91,7 @@ A ready packet for the raters is in `data/section17_rater_packet/`: the trait de
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -103,7 +103,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 **What it shares.** It scores section 14's neural account and section 15's framework on one sheet, adds P8 and the ring test to section 15, and uses section 16's horizons. Its best structures render a view from a point, the located-view problem of section 18.
 
-**Where it conflicts.** Section 15: P6 is a redshift hill that pushes outward, while reports describe a pull (R4). Section 16: the hovering view scores highest overall but its disc shrinks on descent, the wrong way for R3. Section 14: the wormhole, called there the closest known object, scores 8 against 10 for hovering above a horizon, though it is one of only two structures that loom correctly.
+**Where it conflicts.** Section 15: P6 is a redshift hill that pushes outward, while reports describe a pull (R4). Section 16: the hovering view scores highest overall but its disc shrinks on descent, the wrong way for R3. Section 14: the wormhole, called there the closest known object, scores 8 against 10 for hovering above a horizon, though it is one of only two of the nine that loom correctly.
 
 **Added in version 1.12.0.** Three questions are worth adding for witnesses: was anything behind you ([section 64](64-shapes-that-must-exist.md#64-shapes-that-must-exist)), did you pass the same place on the way back ([section 75](75-tunnels-made-of-links.md#75-tunnels-made-of-links)), and did things pass by at the sides while the light grew ([section 76](76-tunnels-in-a-changed-state.md#76-tunnels-in-a-changed-state))?
 
@@ -193,7 +193,7 @@ def main(quick=False):
     for r, i in enumerate(order):
         for j in range(len(TRAITS)):
             ax.text(j, r, M[i, j], ha="center", va="center", fontsize=8)
-    ax.set_title("NDE tunnel traits versus candidate structures (0 absent, 1 partial, 2 full)")
+    ax.set_title("Nine traits, nine structures (0 absent, 1 partial, 2 full)")
     fig.colorbar(im, ax=ax, fraction=0.03)
     savefig(fig, __file__)
 
@@ -399,7 +399,7 @@ def sweep(L, lo, hi=None, n=2500):
     R2 = rho**2 + 1
     g = L / np.sqrt(R2 * np.clip(R2 - L**2, 1e-300, None)) * 2 * s * ds
     g[0] = 0 if lo**2 + 1 - L**2 > 1e-9 else g[1]
-    return np.trapezoid(g, s)
+    return np.trapezoid(g, q if hi is None else s)          # ds is already in g when the range has no end
 
 
 def table(rho0, n=600):
@@ -454,9 +454,9 @@ if __name__ == "__main__":
 Output of `python run_toys.py 17/03 -v`:
 
 ```text
-rho0 = 6.0: window radius   9.3 deg (formula asin(1/R) =   9.5); rays just outside wind 3.3 times at this grid (unbounded at the edge)
-rho0 = 2.0: window radius  26.4 deg (formula asin(1/R) =  26.6); rays just outside wind 3.4 times at this grid (unbounded at the edge)
-rho0 = 0.5: window radius  63.4 deg (formula asin(1/R) =  63.4); rays just outside wind 3.4 times at this grid (unbounded at the edge)
+rho0 = 6.0: window radius   9.3 deg (formula asin(1/R) =   9.5); rays just outside wind 1.0 times at this grid (unbounded at the edge)
+rho0 = 2.0: window radius  26.4 deg (formula asin(1/R) =  26.6); rays just outside wind 1.1 times at this grid (unbounded at the edge)
+rho0 = 0.5: window radius  63.4 deg (formula asin(1/R) =  63.4); rays just outside wind 1.1 times at this grid (unbounded at the edge)
 rho0 = 0.0: window radius  89.8 deg (formula asin(1/R) =  90.0)
 the window to the other side GROWS as the throat is approached, to a full hemisphere at the throat;
 its looming rate is capped at v/b (section 15), and there is no horizon: the trip can be reversed.

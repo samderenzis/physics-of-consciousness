@@ -25,7 +25,7 @@ $$\text{suspense}_t=\sqrt{E_t\big[(b_{t+1}-b_t)^2\big]},\qquad \text{surprise}_t
 - **[E]** Real flips: 36 to 40 turns a second, about half a second in the air, and a machine-made launch always gives the same side (Diaconis, Holmes & Montgomery 2007).
 - **[E]** A wobble leans the coin toward the side it started on. Predicted: about 51 %. Measured: 50.8 % in 350,757 flips by 48 people, from 48.7 % to 60.1 % between people (Bartoš et al. 2023).
 - **[P]** A thumb that varies by 2 % hides the lean of its own aim. At half a percent it gets the side it wants 94 % of the time (toy 77.1).
-- **[E]** People can learn to steer a flip: 7 of 13 got significantly more heads when asked to, up to 68 % (Clark & Westerberg 2009, read in a news report).
+- **[E]** People can learn to steer a flip: 7 of 13 got significantly more heads when asked to, up to 68 % (Clark & Westerberg 2009, abstract read).
 - **[C]** It has been argued that nerve jitter makes every flip a quantum event (Albrecht & Phillips 2014). **[P]** Their inputs imply 318 turns a second. At the measured 38 the same formula gives 0.054 half-turns, 8 times less, and changes about 4 % of flips. Bounces are not counted, and would add to it.
 - **[E]** There is no evidence that looking changes an ordinary coin.
 
@@ -69,7 +69,7 @@ $$\text{suspense}_t=\sqrt{E_t\big[(b_{t+1}-b_t)^2\big]},\qquad \text{surprise}_t
 ### Evidence for
 
 - **Peer-reviewed.** **[E]** A flip is settled by its launch (Diaconis et al. 2007).
-- **Preprint.** **[E]** Coins land on the side they started from 50.8 % of the time (Bartoš et al. 2023).
+- **Peer-reviewed.** **[E]** Coins land on the side they started from 50.8 % of the time (Bartoš et al. 2023).
 - **Peer-reviewed.** **[E]** Uncertainty itself raises stress (de Berker et al. 2016), and surprise has its own wave in the brain (Mars et al. 2008).
 
 ### Minds and random devices
@@ -265,7 +265,7 @@ One nerve's jitter of 1 ms, with the formula of Albrecht & Phillips (2014)
 <summary><b>Level 2: <code>02_the_shape_of_waiting.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - One bit of news, delivered in different ways, and how much suspense each gives.
+"""Level 2 - One bit of news, delivered in different ways, and how much suspense each gives.
 Status: [Proposed here] for the comparison; the measures of suspense and surprise are Ely, Frankel & Kamenica (2015).
 
 Belief is the chance you give to heads. Suspense at a moment is how far you expect your belief to move next
@@ -408,7 +408,7 @@ One bit of news over 9 steps, 400000 people
 <summary><b>Level 3: <code>03_seven_watchers_one_coin.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The same coin seen by seven kinds of watcher.
+"""Level 3 - The same coin seen by seven kinds of watcher.
 Status: [Proposed here] The watchers are invented, so what each one can do was put in by hand.
 
 Each watcher has a feeling (how stirred it is) and a knowing (what it holds about the coin). The coin lands
@@ -558,7 +558,7 @@ Five steps after the landing the ordinary watcher holds 1.00 bits and the late o
 <summary><b>Level 4: <code>04_how_long_until_you_notice.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - How many flips before a rigged coin, or a real thumb, gives itself away.
+"""Level 4 - How many flips before a rigged coin, or a real thumb, gives itself away.
 Status: [Proposed here] for the watchers; the 50.8 % lean is measured (Bartos et al. 2023).
 
 A careful watcher weighs "fair" against "leans by some unknown amount" and speaks up when the second is
@@ -690,7 +690,7 @@ A perfectly fair coin, wrongly accused
 <summary><b>Level 5: <code>05_a_thousand_flips.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - What a thousand fair flips do to belief, mood and the feeling of luck.
+"""Level 5 - What a thousand fair flips do to belief, mood and the feeling of luck.
 Status: [Proposed here] The watchers are invented. The mood rule has the form of Rutledge et al. (2014): recent
 surprises, fading.
 

@@ -6,7 +6,7 @@
 
 The author holds that something vast lies under space, that a mind is a small sliver of it, and that the tunnel is an actual tunnel, or perhaps a barrier before the fundamental is reached (section 59). What could that picture do by itself? This section and [section 76](#76-tunnels-in-a-changed-state) start from unusual physics that suits a layer under space, and work out what a traveller inside would see. One rule for what counts as a tunnel was fixed before any toy ran. What was put in is only that the far side shines and the near side is dark.
 
-Each toy runs beside a dull version with the odd part taken out. Of the eleven, seven show a tunnel that their dull version does not, and in a thousand worlds picked blind luck gives four.
+Each toy runs beside a dull version with the odd part taken out. Of the eleven, seven show a tunnel ahead that their dull version does not, and an eighth shows one only to someone walking back. In a thousand worlds picked blind, luck gives four.
 
 This section has the worlds made of links. The best is **space coming apart**. Fade the links between here and there, and space narrows to a neck and then closes: a passage that turns into a barrier behind you. That fits something people do tell. Of 57 who describe coming back, only 5 pass anything on the way home ([section 69](#69-odd-ways-to-look-at-the-accounts)).
 

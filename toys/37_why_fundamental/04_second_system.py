@@ -69,6 +69,8 @@ def ladder_block():
             margin = "n/a"
         elif watts < hidden:
             margin = f"{hidden / watts:.3g} x under the limit"
+        elif watts == hidden:
+            margin = "exactly at the limit"
         else:
             margin = f"{watts / hidden:.3g} x OVER the limit"
         print(f"   {name:32s} {watts:11.3g} W   {margin}")
@@ -78,7 +80,7 @@ def ladder_block():
     print()
     print(f"   {visible} of the {len(RUNGS)} rungs would already have been seen."
           f" The other {len(RUNGS) - visible}")
-    print("   are below the floor of any measurement anyone has made on a brain.")
+    print("   are at or below the floor of any measurement anyone has made on a brain.")
     print("   So the honest answer to 'how much could it change things' is:")
     print("   everything about what a brain decides, and nothing about what it spends.")
     return visible
@@ -155,7 +157,7 @@ def main(quick=False):
     savefig(fig, __file__)
 
     print()
-    print(f"[figure] {len(RUNGS) - visible} of {len(RUNGS)} rungs sit under the"
+    print(f"[figure] {len(RUNGS) - visible} of {len(RUNGS)} rungs sit at or under the"
           f" measurement floor, and {readings} readings of its own laws all")
     print("         end at the same place, which is the point of contact")
     return visible, readings, len(RUNGS), decided

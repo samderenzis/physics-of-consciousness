@@ -20,9 +20,9 @@ Whether a frame choice could explain the before-the-thought case
   so the precedence has to be in the physics, not in the frame.
 
 How many histories a universe without a global now allows
-   2 events inside the window -> 2 orderings, none of them the true one
-   3 events inside the window -> 6 orderings, none of them the true one
-   5 events inside the window -> 120 orderings, none of them the true one
-  10 events inside the window -> 3,628,800 orderings, none of them the true one
+   2 events inside the window -> up to 2 orderings, none of them the true one
+   3 events inside the window -> up to 6 orderings, none of them the true one
+   5 events inside the window -> up to 120 orderings, none of them the true one
+  10 events inside the window -> up to 3,628,800 orderings, none of them the true one
   A model that wants one true order has to serialise, and serialising
   is a preferred frame, whose signature toy 22.2 already prices.

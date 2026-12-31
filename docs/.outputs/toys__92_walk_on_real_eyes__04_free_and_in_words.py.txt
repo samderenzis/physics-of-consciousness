@@ -1,0 +1,7 @@
+Free judging and judging in words, beside what curved ground would do
+  free           from 0.15 to 1.53, middle value 0.57   (8 figures)
+  curved ground  from 0.03 to 0.26, middle value 0.10   (16 figures)
+  words          from 0.01 to 0.17, middle value 0.05   (8 figures)
+  Judging freely, people missed by 6 times what curved ground would do.
+  5 of 8 free misses are more than twice the largest that curved ground gives. So they aren't the turn.
+  Judging on two named scales, the misses are smaller than on curved ground.

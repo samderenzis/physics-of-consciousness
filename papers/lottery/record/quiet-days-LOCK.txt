@@ -1,0 +1,6 @@
+2026-12-31 14:23:03 UTC  rules and program written, no Ap value opened yet
+4d4079ef7cf1fb6a9527f355bba9f69c511eb569b9dd39e8aedfc7b5da6ad58a  record/quiet-days-before-running.md
+2d4a278494d11af08ccab2716faacd60c1a7084a864b9639df64f1442561bc5f  code/quiet_days.py
+Index: data/kp-daily.csv of github.com/datasets/kp-index (DataHub's copy of GFZ Potsdam's series, CC BY 4.0), commit b209e35460fbf889f98d72a6b483ac2dbbe486c2 of 28 December 2026, SHA-256 41d6f277cf92292dd658a5fb0c477c224f087809383cf0728c03bf6e77c94be2. Its last 57 days are provisional. December 2026 was compared with GFZ's own page: 1 to 12 and 14 to 26 December are the same, 27 December is 5 here and 4 there. No value yet for 28 and 30 December.
+Run once, straight after this lock; the output is quiet_days.txt. The program was not changed afterwards.
+Correction, written after the run: Zilberman's later paper (2009) is about Ontario's Pick 3, a Canadian lottery and not an American one as the rules say. The cut is as stated there.

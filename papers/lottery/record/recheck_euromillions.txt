@@ -1,0 +1,9 @@
+948 draws, 2016-09-27 to 2025-10-28; 24.71 billion tickets worked back from 1 ball and both stars, 24.36 from 2 balls and no star
+  5 balls and both stars: 178 tickets, 177 by luck, lean +0.187 give or take 1.881, ceiling 3.282
+  4 balls and both stars: 39,459 tickets, 39,752 by luck, lean -0.247 give or take 0.356, ceiling 0.338
+  3 balls and both stars: 1,738,610 tickets, 1,749,103 by luck, lean -0.300 give or take 0.266, ceiling 0.138
+  2 balls and both stars: 25,036,811 tickets, 25,070,482 by luck, lean -0.134 give or take 0.255, ceiling 0.286
+  all five balls, any stars: 11,349, 11,661 by luck
+  1 star: 5 balls 0.9444 times luck, 4 balls 0.9884 times luck, 3 balls 0.9883 times luck, 2 balls 0.9871 times luck
+  0 star: 5 balls 0.9854 times luck, 4 balls 0.9900 times luck, 3 balls 0.9878 times luck, 2 balls 0.9859 times luck
+  stars, 2 balls: both right 1.0123 times luck

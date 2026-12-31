@@ -1,4 +1,4 @@
-"""Level 3 - Clear moments near the end: when they come, and what has to be left for them.
+"""Level 1 - Clear moments near the end: when they come, and what has to be left for them.
 Status: [Proposed here] (labels as in the README's label table).
 
 Three collections of clear moments in severe dementia disagree about how close to death they come. The

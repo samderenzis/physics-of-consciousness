@@ -19,7 +19,7 @@ $$F=\tfrac12\sum_i \pi_i\,(v_i-\mu_i)^2,\qquad V=-\frac{dF}{dt}$$
 
 ### Extrapolated properties
 
-- **[C]** Relief is felt on the way back, not on arrival: in toy 28.1 valence is negative before the peak of a need and positive in the 28 steps after it, while 10 steps after the peak free energy is still 0.88 (hunger) and 0.16 (heat), most of the way from the peak.
+- **[C]** Relief is felt on the way back, not on arrival: in toy 28.1 valence is negative before the peak of a need and positive in the 28 steps after it, while 10 steps after the peak free energy is still 0.88 of a peak of 1.19 for hunger and 0.16 of a peak of 0.31 for heat, so relief starts when the need is only about a quarter and about half of the way back.
 - **[C]** Attention moves to the body when the body is unpredictable: in toy 28.2 the share of updating on body signals rises from 21 % to 67 % as interoceptive volatility rises from 0.01 to 2, with the outside scene unchanged.
 - **[C]** Under the brainstem-first wiring, removing cortex leaves arousal (0.81 against 0.86 intact) and orienting (0.28 against 0.26), while removing the upper brainstem silences an intact cortex (mean activity 0.02) (toy 28.3). These numbers restate the wiring assumed; they are not a test.
 
@@ -31,7 +31,7 @@ This section holds that affect and the brainstem carry the core of experience an
 
 - **[C]** Damage to the upper brainstem (reticular formation, periaqueductal grey) should abolish consciousness even with cortex intact, and large cortical loss should leave affect and orienting. Parvizi and Damasio (2001) review coma-causing brainstem lesions consistent with the first half.
 - **[C]** If people or animals with little or no cortex show no signs of affect or preference under careful testing, the brainstem view fails; if a cortex-sparing brainstem lesion leaves full consciousness, it also fails.
-- **[P]** Neural responses to one's own heartbeat should predict perception and feeling. Toy 28.4 shows why this is tested across groups: a heartbeat-evoked response 50 % larger on detected trials needs about 2741 trials in one person for 80 % power. Toy 28.5: linking heartbeat-tracking accuracy to emotional intensity at a true correlation of 0.3 needs 119 participants with a reliable measure and 216 with a reliability of 0.5.
+- **[P]** Neural responses to one's own heartbeat should predict perception and feeling. Toy 28.4 shows why this is tested across groups: a heartbeat-evoked response 50 % larger on detected trials needs about 2,741 trials in one person for 80 % power. Toy 28.5: linking heartbeat-tracking accuracy to emotional intensity at a true correlation of 0.3 needs 119 participants with a reliable measure and 216 with a reliability of 0.5.
 
 ### Evidence for
 
@@ -67,7 +67,7 @@ This section holds that affect and the brainstem carry the core of experience an
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|

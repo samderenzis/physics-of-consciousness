@@ -34,8 +34,8 @@ MEDIA = (
 CHANNELS = (
     ("an electromagnetic field above a megahertz", True,
      "blocked by any decent conductor, including foil, and by a thick enough film"),
-    ("a magnetic field below a kilohertz", False,
-     "needs mu-metal; a conductor of any thickness is nearly transparent to it"),
+    ("a slow magnetic field, far below a kilohertz", False,
+     "needs mu-metal; an ordinary sheet of conductor is nearly transparent to it"),
     ("a hidden sector mixing with photons", True,
      "partly blocked, in proportion to the mixing, so weakly"),
     ("gravity or a scalar coupled to mass", False,
@@ -150,7 +150,7 @@ def verdict_block(drop):
     print("       than a film of the same absorption, and continuous besides")
     thin = slab_loss_db(DROPLET_M, 5.0, 1e6) / slab_loss_db(DROPLET_M, 0.05, 1e6)
     thick = slab_loss_db(0.01, 5.0, 1e6) / slab_loss_db(0.01, 0.05, 1e6)
-    print(f"    2. fresh water should work measurably, not not at all: a droplet film\n       gives {thin:,.0f} times less than brine and an unbroken 1 cm sheet {thick:.0f} times less")
+    print(f"    2. fresh water should work a little, not zero: a droplet film\n       gives {thin:,.0f} times less than brine and an unbroken 1 cm sheet {thick:.0f} times less")
     print("    3. the protection should lapse when the corner dries")
     print()
     print(f"  Not one of the three has been tested, and a {drop:.2f} dB droplet film")

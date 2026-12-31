@@ -1,4 +1,4 @@
-"""Level 1 - What if looking at something pulled you towards it?
+"""Level 3 - What if looking at something pulled you towards it?
 Status: [Proposed here] a world whose only force is attention.
 
 Three hundred dots, no gravity, one rule: you drift towards whatever you are looking at. What the world

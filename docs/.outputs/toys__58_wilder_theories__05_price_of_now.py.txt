@@ -7,8 +7,8 @@ What a flowing now has to cost, and where its true zero is
          100                            2.34                    1.77      2.34
          400                            4.88                    2.83      4.88
 
-  So one kept turn costs at least 39.5 kT = 1.69e-19 J at body heat: about 1.9 ATP molecules.
-  A brain's 20 W could pay for 1.2e+20 kept turns a second. At rest (drive 0) the number is exactly 0.
+  So a loop that keeps one turn costs at least 39.5 kT a lap = 1.69e-19 J at body heat: about 1.9 ATP molecules.
+  A brain's 20 W could pay for 1.2e+20 such laps a second. At rest (drive 0) the number is exactly 0.
 
   One free bit a second for 80 years: 2.52e+09 bits, at least 7.5e-12 J to write down,
   1,310 times less than lifting a milligram grain by a millimetre.

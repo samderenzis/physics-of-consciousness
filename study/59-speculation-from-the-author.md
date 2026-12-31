@@ -152,7 +152,7 @@ Sections 33 and 50 ask what the background says about a consciousness-first univ
 | From grains of space, loop theory (Ashtekar and colleagues) | weaker matching across wide angles | the right direction, a 2 to 3 sigma hint |
 | From overlapping views, with no fixed places (Hogan and colleagues) | no matching at all between 45 and 135 degrees | tested here, below |
 
-- *The last one on the real sky:* **[C]** the zone is unusually quiet. Only 1.6 % of 5,000 ordinary random skies are as silent there, or 4.4 % if a slope hidden by our own motion is allowed for (toy 59.3). **[P]** But the silence doesn't keep to the zone. From 60 degrees all the way to 180 it is rarer still, 0.1 %, which is the long-known "lack of correlation". So something is odd at wide angles, and this test doesn't single out that model.
+- *The last one on the real sky:* **[C]** the zone is unusually quiet. Only 1.8 % of 5,000 ordinary random skies are as silent there, or 4.1 % if a slope hidden by our own motion is allowed for (toy 59.3). **[P]** But the silence doesn't keep to the zone. From 60 degrees all the way to 180 it is rarer still, 0.1 %, which is the long-known "lack of correlation". So something is odd at wide angles, and this test doesn't single out that model.
 - *Why it may stay open:* **[P]** there is only one sky. Across patches wider than 6 degrees it holds 957 separate ripples, so no instrument could ever show a change in strength smaller than about 14 %. The string mark would differ from ordinary inflation by 1.2 errors in a perfect map of the sky. A detector in space listening at one wave a second would see about 4 times the strength, if both had the same strength on the sky.
 
 *What was the fundamental doing then?* The light set out about 380,000 years in. No mind is known to have existed. Liquid water, and so life as we know it, was not possible before 10 to 17 million years (Loeb 2014). So this is a picture of the fundamental with some faces showing, light, matter and space, and one face not showing as far as anyone knows. Three readings fit the author's view:
@@ -526,7 +526,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 
 G2 = 0.652          # weak coupling at the Z mass
 G1 = 0.357          # hypercharge coupling at the Z mass
@@ -554,7 +554,7 @@ def regrouping_block():
     print("Moving parts, universe today:", after, "total", sum(after.values()))
     masses, vectors = neutral_masses(VEV)
     photon = vectors[:, 0] ** 2
-    print(f"  photon: mass {masses[0]:.1e} GeV, {100 * photon[1]:.0f} % hypercharge field and "
+    print(f"  photon: mass {'zero' if masses[0] < 1e-5 else f'{masses[0]:.1e} GeV'}, {100 * photon[1]:.0f} % hypercharge field and "
           f"{100 * photon[0]:.0f} % third weak field")
     print(f"  Z: mass {masses[1]:.1f} GeV; W: mass {0.5 * G2 * VEV:.1f} GeV")
     print("  Nothing was added. The photon exists as a separate thing only in the cold universe,")
@@ -580,9 +580,9 @@ def two_readings_block(size_matter, size_inner, generator):
     print(f"One root with a {size_matter}-way matter side and a {size_inner}-way inner side:")
     print(f"  largest weights, matter side: {np.round(w_matter[:4], 4)}")
     print(f"  largest weights, inner side:  {np.round(w_inner[:4], 4)}")
-    print(f"  largest difference between the two lists: {gap:.0e}")
+    print(f"  largest difference between the two lists: {left_over(gap)}")
     print(f"  the matter side can hold at most {n} non-zero weights, however large it is")
-    print(f"  now stir the matter side: it changes by up to {moved:.3f}, the inner side by {noticed:.0e}")
+    print(f"  now stir the matter side: it changes by up to {moved:.3f}, the inner side: {left_over(noticed)}")
     print("  Matching without contact, and no message.\n")
     return w_matter, w_inner
 
@@ -727,7 +727,7 @@ Something that emerges, was there already, and never varies: three pieces of ord
 
 Moving parts, hot universe:   {'four massless force fields': 8, 'Higgs components': 4} total 12
 Moving parts, universe today: {'photon': 2, 'W+ and W-': 6, 'Z': 3, 'Higgs particle': 1} total 12
-  photon: mass 0.0e+00 GeV, 77 % hypercharge field and 23 % third weak field
+  photon: mass zero, 77 % hypercharge field and 23 % third weak field
   Z: mass 91.5 GeV; W: mass 80.3 GeV
   Nothing was added. The photon exists as a separate thing only in the cold universe,
   and it is made wholly of what was there before.
@@ -737,9 +737,9 @@ Parts gained or lost in the regrouping: 0
 One root with a 24-way matter side and a 8-way inner side:
   largest weights, matter side: [0.2565 0.2064 0.1626 0.1243]
   largest weights, inner side:  [0.2565 0.2064 0.1626 0.1243]
-  largest difference between the two lists: 1e-16
+  largest difference between the two lists: rounding only
   the matter side can hold at most 8 non-zero weights, however large it is
-  now stir the matter side: it changes by up to 0.051, the inner side by 3e-17
+  now stir the matter side: it changes by up to 0.051, the inner side: rounding only
   Matching without contact, and no message.
 
 40 sheets of 12 by 12 sites at each amount of dirt:
@@ -871,7 +871,7 @@ def rebuild_block(parts_count, generator):
     d, flat = geometry(info)
     right = 0
     for a in range(parts_count):
-        near = set(order[np.argsort(d[a])[1:3]])
+        near = set(order[np.argsort(d[a], kind="stable")[1:3]])
         right += near == {(order[a] - 1) % parts_count, (order[a] + 1) % parts_count}
     print(f"{parts_count} parts, labels shuffled. Given only how much each pair has in common,")
     print(f"  the rebuilt space puts the true two neighbours nearest for {right} of {parts_count} parts.\n")
@@ -955,7 +955,8 @@ def random_skies(vec, n, generator):
         before, now = now, ((2 * l - 1) * cosg * now - (l - 1) * before) / l
         cov += (2 * l + 1) / (4 * math.pi) * cl[l] * math.exp(-l * (l + 1) * smooth ** 2) * now
     w, u = np.linalg.eigh(cov)
-    return level((generator.normal(size=(n, len(vec))) * np.sqrt(np.clip(w, 0, None))) @ u.T, vec)
+    root = (u * np.sqrt(np.clip(w, 0, None))) @ u.T       # the one symmetric root, the same whichever way u's columns point
+    return level(generator.normal(size=(n, len(vec))) @ root, vec)
 
 
 def matching_curves(vec, skies, first, second, edges):
@@ -1043,7 +1044,7 @@ def main(quick=False):
     shuffled = rng(4).random((n, 2))
     for ax, xy, title in ((axes[0], shuffled, "Given: parts in no order at all"),
                           (axes[1], flat, "Rebuilt from shared information alone")):
-        where = np.argsort(order)
+        where = np.argsort(order, kind="stable")
         loop = np.append(where, where[0])
         ax.plot(xy[loop, 0], xy[loop, 1], color="grey", lw=0.6, alpha=0.6)
         ax.scatter(xy[:, 0], xy[:, 1], c=order, cmap="twilight", s=70, edgecolor="k", lw=0.4)
@@ -1106,11 +1107,11 @@ In one line: space comes back from relations alone, and likeness would win from 
 Zone of silence, against 5,000 ordinary random skies:
 
   zone (degrees)   real sky   typical random sky   random skies as silent   with a hidden slope allowed
-   45 to 135             51               149                 1.6 %                      4.4 %  <- predicted
-   30 to 150             65               144                 3.9 %                      5.8 %
-   60 to 120             33               151                 0.8 %                      4.0 %
-   60 to 180             29               153                 0.1 %                      0.1 %
-   10 to 45             164               329                 5.1 %                      5.0 %
+   45 to 135             51               150                 1.8 %                      4.1 %  <- predicted
+   30 to 150             65               146                 4.2 %                      5.7 %
+   60 to 120             33               153                 1.0 %                      4.4 %
+   60 to 180             29               156                 0.1 %                      0.2 %
+   10 to 45             164               335                 5.2 %                      5.0 %
 
   Size is in millionths of a degree, squared. A small share means an unusually silent sky.
 
@@ -1127,7 +1128,7 @@ Tilt of the ripples in space itself: strings +0.030, ordinary inflation -0.0047 
   one perfect sky tells them apart by 1.2 errors, which is not enough
   a detector in space at one wave a second would see 4.1 times the strength under strings
 
-In one line: 1.6 % of ordinary skies are as silent at 45 to 135 degrees; tilt 1.2 errors from the sky, 4.1 times from space.
+In one line: 1.8 % of ordinary skies are as silent at 45 to 135 degrees; tilt 1.2 errors from the sky, 4.1 times from space.
 
 ```
 

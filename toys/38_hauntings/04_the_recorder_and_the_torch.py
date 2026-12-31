@@ -100,7 +100,7 @@ C_MEMBRANE = 100e-12       # whole-cell capacitance of a cortical pyramidal cell
 V_NOISE = 2e-3             # standard deviation of the membrane potential in vivo, V
 V_GAP = 4e-3               # how far the mean sits below threshold, V
 V_QUANTAL = 0.2e-3         # one vesicle's depolarisation at the soma, V
-NEURONS = 1e11             # neurons in a human brain
+NEURONS = 8.6e10           # neurons in a human brain, as registered in shared.tsv
 RHYTHM = 40.0              # a gamma-band rate, Hz
 BRAIN_W = 20.0             # the brain's power budget, W
 

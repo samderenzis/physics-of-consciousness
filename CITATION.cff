@@ -6,9 +6,9 @@ message: >-
 title: "Physics and the origin of consciousness: a working study"
 abstract: >-
   An exploratory study of what established physics can and cannot say about where
-  consciousness comes from. Eighty-nine sections, each isolating one idea, giving
+  consciousness comes from. Ninety-two sections, each isolating one idea, giving
   it its strongest version, working out what would have to be true for it to hold
-  and what stands against it, with 445 runnable Python programs. Every claim
+  and what stands against it, with 460 runnable Python programs. Every claim
   carries a label saying whether it is established, contested, speculative, or
   proposed here, and figures are cited, computed by a program in the
   repository, or worked out in the text. Not peer reviewed.
@@ -16,7 +16,7 @@ type: software
 authors:
   - family-names: DeRenzis
     given-names: Sam
-version: 1.13.0
+version: 1.15.1
 doi: "10.5281/zenodo.25642965"
 date-released: "2026-12-31"
 license:

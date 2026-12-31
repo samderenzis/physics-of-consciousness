@@ -61,7 +61,7 @@ With everyone in, the long spans land on the line. With the teenagers left out, 
 - Glasses can be made young again by warming them. A mind could be too. Psychedelics reopen a closed learning period in mice, and they do so for longer when the trip lasts longer (Nardou and others 2023), much as a glass held warm for longer loses more of its age.
 - The mind would have no natural end point. It would never be finished, only slower.
 
-**What tries to sink it.** Any account in which small losses add up year by year gives the same straight line, so the fit does not single out glass. The rule did not say how to turn a table of age groups into one number; the slope against one over age was chosen after the table was seen. The group averages were read through a summarising tool, twice, with the same figures each time.
+**What tries to sink it.** Any account in which small losses add up year by year gives the same straight line, so the fit does not single out glass. Friedman and Janssen's own data favoured another reason, feeling pressed for time. The rule did not say how to turn a table of age groups into one number; the slope against one over age was chosen after the table was seen. The group averages were read through a summarising tool, twice, with the same figures each time.
 
 **What would prove it wrong.** Ask people of one age how many real firsts their last ten years held, and how fast the decade went. If the two do not go together, the count is not what is felt.
 
@@ -137,11 +137,11 @@ Units: time. Toy 63.4: a large injury is felt at 5 % at first and in full later.
 
 ### 5. The echo [P] (missed)
 
-**Borrowed [E].** Start many rhythms of slightly different speed together and they drift apart until nothing shows. A second kick turns the drift round and the whole comes back by itself, after the same wait again (spin echoes 1950; any crowd of rhythms, Ott and others 2008). **Leap [P].** Memory in dementia is out of step and not gone, and the sudden clear hour some people have shortly before death (Nahm and others 2012) is the echo. **Formula:** size of the return $R(2T)=R_0\,e^{-2T/T_\text{true}}$, which can be large long after everything looks lost.
+**Borrowed [E].** Start many rhythms of slightly different speed together and they drift apart until nothing shows. A second kick turns the drift round and the whole comes back by itself, after the same wait again (spin echoes 1950; any crowd of rhythms, Ott and others 2008). **Leap [P].** Memory in dementia is out of step and not gone, and the sudden clear hour some people have shortly before death (Nahm and others 2012) is the echo. **Formula:** size of the return $R(2T)=R_0\,e^{-2T/T_\text{true}}$, with $R_0$ the return if nothing were truly lost and $T_\text{true}$ the time real loss takes. It can be large long after everything looks lost.
 
 **The test.** If a brain does this, two tones a wait $T$ apart should bring a faint third beat, at $T$ after the second, that nobody played. In two people listening to tones it did not: $p=0.22$ and $0.08$, where both had to be under 0.05. An echo a tenth the size of a normal response would have been caught.
 
-**What is left.** The waits were 0.7 to 1.8 seconds. A first run had passed by accident: the tone list published with one of the two recordings does not belong to it, so the times were wrong. That run is void, and the tone times were then read off the sound itself. Shorter ones were not tried. The idea about dementia is not touched by it either way.
+**What is left.** The waits were 0.7 to 1.8 seconds, and shorter ones were not tried. A first run had passed by accident: the tone list published with one of the two recordings does not belong to it, so the times were wrong. That run is void, and the tone times were then read off the sound itself. The idea about dementia is not touched by it either way.
 
 ### Predictions and falsifiers
 
@@ -154,7 +154,7 @@ Units: time. Toy 63.4: a large injury is felt at 5 % at first and in full later.
 ### Evidence for
 
 - **Derived here.** **[P]** The effect of age on felt speed at 5, 3 and 1 years is 0.47, 0.34 and 0.11 of the effect at ten, where the rule asked for 0.50, 0.30 and 0.10, in 894 people. With adults only it is 0.29, 0.16 and none, which just misses the mark.
-- **Peer-reviewed.** **[E]** Age changes the felt speed of the last ten years and hardly the last year (Friedman & Janssen 2010; Wittmann & Lehnhoff 2005).
+- **Peer-reviewed.** **[E]** Age changes the felt speed of the last ten years and hardly the last year (Friedman & Janssen 2010; Wittmann et al. 2015).
 - **Peer-reviewed.** **[E]** Remembered pain follows the worst and the last moments and hardly the length (Redelmeier & Kahneman 1996).
 - **Peer-reviewed.** **[E]** Of 138 people in an emergency clinic, 37 % felt nothing at first (Melzack et al. 1982).
 

@@ -8,13 +8,13 @@ How do hidden things show themselves in ordinary physics, and would a consciousn
 
 Three numbers from the record are worth keeping. A sign that turned out to be a real new layer went unread for 12 years in the middle case, and for 30 or more in a third of them. A false alarm was usually settled within a year. And at least 37 % of all of them were first blamed on an instrument, a sample or a cause already known.
 
-Three of the signs were then tried on public brain recordings of 12 people, awake and at two depths of propofol, with the marks written down first. **One missed, one is undecided, and one passed.**
+Three of the signs were then tried on public brain recordings of 12 people, awake and at two depths of propofol, with the marks written down first. **One missed. The other two met their marks, but the marks turned out to prove little.**
 
 - **Slowing down near an edge: missed.** The change expected before a tipping point showed in 4 of 12 people.
 - **Needing the whole: undecided.** The mark was met, but the mark turned out to be a poor one.
-- **Living on the edge: passed, as a first look.** What a patch of scalp shares with the rest grows as the 0.31 power of its size, nearer an edge than an area. The skull blurs neighbouring electrodes together, and that alone could cause it.
+- **Living on the edge: not shown.** What a patch of scalp shares with the rest grows as the 0.31 power of its size, which met the mark. But electrodes picked from anywhere on the head, which have no edge at all, meet it too.
 
-Half of the famous signs also cry wolf. A straight line on a plot of event sizes, the best-known argument that the brain sits at a critical point, turns up every time in a system built from three ordinary timescales.
+Half of the checks run on famous signs also cry wolf. A straight line on a plot of event sizes, the best-known argument that the brain sits at a critical point, turns up every time in a system built from three ordinary timescales.
 
 ### Core formula
 
@@ -22,7 +22,7 @@ For a region of $r$ parts inside a whole, the information it shares with the res
 
 $$I(r)\propto r^{\,a},\qquad a\approx\tfrac12\ \text{(an edge)},\qquad a\approx1\ \text{(a bulk)}$$
 
-On a sheet, a region of area $r$ has an edge that goes as $r^{1/2}$. Awake, the scalp gives $a=0.31$. With each channel's rhythm kept and the links between channels destroyed it gives $0.74$ (toy 65.4).
+On a sheet, a region of area $r$ has an edge that goes as $r^{1/2}$. Awake, the scalp gives $a=0.31$. With each channel's rhythm kept and the links between channels destroyed it gives $0.74$. But a low exponent does not need an edge: a few signals that reach every electrode give one too (toy 65.4).
 
 Near a tipping point, a system knocked off balance comes back at a rate $\lambda$ that falls to zero, so its memory of the last moment and its spread both run away:
 
@@ -53,10 +53,10 @@ $$\mathrm{AC}_1\approx e^{-\lambda\Delta t},\qquad \mathrm{Var}=\frac{\sigma^2}{
 | one part has no value at all | temperature: one molecule has none | low | nobody has asked |
 | it needs the whole | a magnet near its critical point | 92 % | undecided (toy 65.3) |
 | same numbers in different stuff | liquids and magnets at critical points | low | not shown: ketamine behaves unlike propofol and xenon |
-| it slows down near its edge | lakes, lasers, fisheries | 0 % in models, 47 % in the field | missed (toy 65.2) |
+| it slows down near its edge | lakes, lasers, fisheries | 0 % in models; in the field, 47 % of all cases | missed (toy 65.2) |
 | something switches on from zero | superconductors | low | partly: networks change abruptly at the loss of responsiveness |
 | a protected number | Hall resistance, flat to one part in a billion | low | nobody has looked |
-| it lives on the edge | topological materials | low | passed, first look (toy 65.4), with blurring through the skull not ruled out |
+| it lives on the edge | topological materials | high, for the exponent alone (toy 65.4) | not shown: electrodes with no edge between them meet the mark too |
 | pieces that shouldn't exist | a third of an electron's charge (Saminadayar et al. 1997) | low | nobody has looked |
 | waves that only the whole has | sound in a solid | low | nobody has looked in this form |
 | crackle in all sizes | clicks from a magnet | 100 % for the straight-line test | shown, but the test is worthless by itself |
@@ -80,7 +80,7 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 
 **Needing the whole: undecided (toy 65.3).** The gap between awake and sedated in a complexity index was still growing at 62 channels, which is what the mark asked for. But toy 65.5 shows that this sign fires on 92 % of systems whose parts aren't linked at all. The solid part is the control: with the links between channels destroyed, only 4 % of the gap was left, so the gap is about links and not about rhythms. The sedated side also scores *higher*, which the steady rhythm of closed eyes explains by itself.
 
-**An edge or a bulk: an edge, first look (toy 65.4).** The exponent was 0.31 awake, from 0.20 to 0.44 across the 12 people, and sedation raised it by 0.05, in 9 of 12. Read plainly, what the waking brain shares with itself is organised more like a surface than a volume, and sedation makes it a little less so. The same warning holds each time: blurring through the skull could produce this by itself, and nothing here rules that out.
+**An edge or a bulk: the mark was met, and it can't tell (toy 65.4).** The exponent was 0.31 awake, from 0.20 to 0.44 across the 12 people, where the mark for an edge was anything under 0.70. Sedation raised it by 0.05, in 9 of 12. That was the mark set in advance, and it was met. A second reading of the recordings added one more control: electrodes picked at random from the whole head, which make no patch and have no edge. They give 0.43 where neighbours in the same reading give 0.34, so they meet the mark as well. So does a made-up scalp where three signals reach every electrode and place means nothing (0.36). A low exponent says that much is shared by all, and not that it lives on an edge. What is left is small and steady: neighbours come out lower than scattered electrodes in 12 of 12 people, and blurring through the skull would do that.
 
 **How often the signs cry wolf (toy 65.5).** Each mark is set to catch 80 % of the true cases.
 
@@ -107,12 +107,12 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 - **[S]** **No minimum size.** If consciousness is already part of the fundamental and only its form emerges, nothing is being built, and there would be no smallest number of parts. Ordinary emergence has one: wetness needs a few hundred molecules. This is the study's reading and not a statement of the author's. *Wrong if* a smallest conscious system is found and holds up.
 - **[S]** **Protected units.** If a mind is a whole of the right kind, something about it is exactly the same in everyone. *Wrong if* a search finds nothing flat to better than one part in a thousand.
 - **[S]** **An edge state.** People near death often report a border. If experience lives on an edge, the inside of a brain would look quite ordinary, and so far it does. *Wrong if* recordings from inside the brain follow a bulk law.
-- **[P]** **Structure and not a switch.** The sign that missed belongs to things about to tip over. The one that passed belongs to things with a shape. If that split holds, models that make consciousness a phase change are reading the wrong sign.
+- **[P]** **Structure and not a switch.** The sign that missed belongs to things about to tip over. The signs that belong to things with a shape are still open. If one of those is ever shown, models that make consciousness a phase change are reading the wrong sign.
 - **[S]** **A second reading of the miss.** Something that is always there never switches on, so it has no edge to slow down at. On that reading the miss is what the author's picture expects. The ordinary view expects it too, so it is not a point for either.
 
 ### Predictions and falsifiers
 
-- **[P]** **The edge law holds inside the brain.** Recordings from within the brain have no skull in the way. **Falsifier:** an exponent above 0.85 in 3 or more awake people.
+- **[P]** **An edge law inside the brain.** Recordings from within the brain have no skull in the way. **Falsifier:** in 10 awake people, neighbouring contacts share no less, for their number, than contacts picked at random.
 - **[P]** **Sedation moves it towards the bulk.** **Falsifier:** no rise in a fresh group of 12.
 - **[P]** **Structure beats tipping.** On the same recordings, measures of shape should tell conscious from unconscious better than measures of slowing. **Falsifier:** slowing wins in 20 people.
 - **[P]** **No surplus carrier.** Divide the spread of the wobble that deciding cells share by its average. **Falsifier:** more than 2 standard errors left over after known spiking. The expected answer is nothing, and the interesting one is the other.
@@ -122,15 +122,15 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 - **Peer-reviewed.** **[E]** Unconsciousness under propofol and xenon moves the brain's activity away from the critical point. Ketamine, with vivid dreams, doesn't (Maschke et al. 2024). Waking activity sits near an edge of its own (Toker et al. 2022).
 - **Peer-reviewed.** **[E]** With a slow ramp of propofol, slowing does come first and then an abrupt change (Pullon et al. 2022). That is the best published support for the sign missed here, and fixed depths may simply have skipped the edge.
 - **Derived here.** **[P]** The gap in complexity at 62 channels is 26 times the gap that is left with the links destroyed.
-- **Derived here.** **[P]** The exponent is 0.31 against 0.74 without the links. Blurring through the skull is not ruled out.
+- **Derived here.** **[P]** The exponent is 0.31 against 0.74 without the links, so much is shared. That it is shared along an edge is not shown: scattered electrodes give 0.43 where neighbours give 0.34.
 
 ### Criticism
 
 - **[C]** Thirty cases picked by one reader are not a sample. Quiet mistakes that nobody wrote up are missing, and in seven cases the first explanation could not be confirmed, so the 37 % is a floor.
 - **[C]** A scalp is not a sheet of crystal. Neighbours in the file are only roughly neighbours on the head.
 - **[C]** Twelve people, 30 seconds each, and closed eyes while awake.
-- **[E]** **Sedated did not mean unaware.** Of the 29 clear answers people gave when woken from this sedation, 24 told of an experience and 5 of none (Bajwa et al. 2025). So all three tests set waking against a sleep that was mostly dreaming, and the miss and the pass both say less about awareness than about the drug.
-- **[P]** Four of the eight checks failed their own mark, and one of the tests above rests on a sign that did.
+- **[E]** **Sedated did not mean unaware.** Of the 29 clear answers people gave when woken from this sedation, 24 told of an experience and 5 of none (Bajwa et al. 2025). So all three tests set waking against a sleep that was mostly dreaming, and all three results say less about awareness than about the drug.
+- **[P]** Four of the eight checks failed their own mark. Of the three tests above, one rests on a sign that did, and the mark of another turned out to be met by things with no edge.
 - **[P]** Every case in the record was measured from outside with instruments. The one thing in question here is not, so a checklist from physics may not apply.
 
 ### Constraint ledger
@@ -141,7 +141,7 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 
 ### In light of the others
 
-**What only this section says.** The signs physics uses divide into signs of a switch and signs of a shape, and consciousness missed the first kind and passed one of the second, with a warning attached.
+**What only this section says.** The signs physics uses divide into signs of a switch and signs of a shape, and here the first kind was missed and the second could not be read.
 
 **What it shares.** Section 36 has the four ways a strong thing can look faint. Section 51 has the shared wobble that the unit test needs. Section 52 lacks a test, and an unexplained conserved quantity would be one. Sections 14, 15 and 17 have the border that people report. [Section 71](#71-how-big-a-part-of-the-fundamental-is-consciousness) uses the 4 of 12 for its own question.
 

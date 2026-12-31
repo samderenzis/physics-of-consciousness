@@ -1,0 +1,8 @@
+What the turn measures: how far one colour dial disturbs the other
+  share m      ring 0.25  ring 0.5   ring 1     ring 1.5   ring 2     ring 3   
+  0               0.0        0.0        0.0        0.0        0.0        0.0 
+  0.25            5.5       21.2       72.9      133.1      187.2      263.2 
+  0.5            10.9       40.0      120.6      192.5      243.4      300.1 
+  1              21.2       72.0      180.0      249.2      288.0      324.0 
+  Full share against the exact answer 360 r^2/(1+r^2): largest miss 0.02 degrees
+  Dials that never disturb each other: largest turn 0.0000 degrees, on every ring.

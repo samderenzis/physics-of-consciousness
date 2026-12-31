@@ -51,7 +51,7 @@ $$U(D)=\begin{cases}c\,|D| & |D|\le c\\ \tfrac12D^2+\tfrac12c^2 & |D|>c\end{case
 
 ### Predictions and falsifiers
 
-- **[P]** **The window.** The light grows and nothing passes at the sides. **Falsifier:** more than half of 50 people say that walls or things went by as the light grew.
+- **[P]** **The window.** The light grows and nothing passes at the sides. **Falsifier:** 27 or more of 42 people whose light grew say that walls or things went by ([section 88](88-question-sheet.md#88-a-question-sheet-for-the-way-there-and-back)).
 - **[P]** **The squeezed link.** Rings have their widest gaps next to the light. **Falsifier:** in 20 careful drawings with rings, most have them bunched round the light.
 - **[P]** **Cracks.** Sudden collapses give more tunnels than slow ones. **Falsifier:** equal rates in a series large enough to see a doubling, about 300 people.
 
@@ -98,7 +98,7 @@ $$U(D)=\begin{cases}c\,|D| & |D|\le c\\ \tfrac12D^2+\tfrac12c^2 & |D|>c\end{case
 <summary><b>Level 1: <code>01_cracks_in_the_freeze.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - Cracks in the freeze: when space freezes out of something older, thin tubes of the old state can be left.
+"""Level 1 - Cracks in the freeze: when space freezes out of something older, thin tubes of the old state can be left.
 Status: [Proposed here] Defects left by a quick change of state are established physics; space as the thing that froze is this study's play.
 
 A field fills a box. Above its freezing point it is nothing in particular: the old, whole
@@ -445,7 +445,7 @@ dislike, length and walls by dice: 242 of 300 make a tunnel, 188 grow
 <summary><b>Level 3: <code>03_fishs_window.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - The fish's window: from inside slow stuff, everything outside is squeezed into one round light.
+"""Level 3 - The fish's window: from inside slow stuff, everything outside is squeezed into one round light.
 Status: [Proposed here] The window is textbook optics and any diver can see it; the tunnel reading is this study's play.
 
 Light bends where its speed changes. Looking up out of water, the whole sky fits in a disc
@@ -579,7 +579,7 @@ where the outside sky lands for n = 3: 0 -> 0.0, 30 -> 9.6, 60 -> 16.8, 80 -> 19
 <summary><b>Level 4: <code>04_light_in_the_wrong_place.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Two worlds that put the light in the wrong place: easier one way, and a slice that gets thinner.
+"""Level 4 - Two worlds that put the light in the wrong place: easier one way, and a slice that gets thinner.
 Status: [Proposed here] One-way media and quasicrystals are established; the tunnel readings are this study's play.
 
 First, a chain where a wave hops more easily one way, so that every wave ends up squeezed against the end it
@@ -799,7 +799,7 @@ places, directions and ball sizes by dice: 0 of 30 make a tunnel
 <summary><b>Level 5: <code>05_dice_and_scores.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - The yardstick and the score sheet: a thousand worlds by dice, and eleven toys against what people report.
+"""Level 5 - The yardstick and the score sheet: a thousand worlds by dice, and eleven toys against what people report.
 Status: [Proposed here] The same hand built the toys and scored them, so the totals lean and are not evidence.
 
 First, how often does a tunnel turn up by plain luck? Each world is a block of cells, 41 on a side, that switch
@@ -947,7 +947,7 @@ def score_sheet(quick, ax):
         t = np.clip(A + g.choice([-1, 0, 1], A.shape, p=[0.2, 0.6, 0.2]), 0, 2).sum(1)
         wins[t == t.max()] += 1 / np.sum(t == t.max())
     print("if every score may slip a point, first place goes to: "
-          + ", ".join(f"{names[i]} {100 * wins[i] / draws:.0f} %" for i in np.argsort(-wins)[:4]))
+          + ", ".join(f"{names[i]} {100 * wins[i] / draws:.0f} %" for i in np.argsort(-wins, kind="stable")[:4]))
     print("traits nothing here gives: " + ", ".join(t for t, c in zip(TRAITS, A.T) if c.max() == 0))
 
     print("who would miss it?")

@@ -8,7 +8,7 @@ The traditions around hauntings carry physical claims, and physical claims can b
 
 Four results came out of the arithmetic, and three of them were not what was expected.
 
-First, **neither tradition screens anything, though not for the reason this study first gave.** The arithmetic here was wrong until 25 December 2026 and is corrected in place. Counting only what the water absorbs, a 1 cm film of seawater takes 0.39 dB off a megahertz field. Counting the reflection at its surface, which is the larger term and was missing, the same unbroken film takes 20.36 dB, so a continuous sheet of brine *would* screen that band. What the practice is not is a continuous sheet: a flicked droplet film of 0.1 mm gives 0.78 dB, and drops land in corners rather than over walls, so a field goes round them as it goes through a window. The conclusion survives and the reason for it changes, from thickness to coverage (toy 38.1). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 38.2). If either practice works, screening is not how.
+First, **neither tradition screens anything, and the reason is gaps, not thin water.** Counting only what the water absorbs, a 1 cm film of seawater takes 0.39 dB off a megahertz field. Counting the reflection at its surface, which is the larger term, the same unbroken film takes 20.36 dB, so a continuous sheet of brine *would* screen that band. What the practice is not is a continuous sheet: a flicked droplet film of 0.1 mm gives 0.78 dB, and drops land in corners rather than over walls, so a field goes round them as it goes through a window (toy 38.1). Room air's conductivity is 2.4 × 10⁻¹⁴ S/m, so smoke changing the ion count changes the room's screening by nothing measurable (toy 38.2). If either practice works, screening is not how.
 
 Second, **the two traditions predict opposite effects** under the mechanism that would otherwise fit best. Seawater holds 1.2 × 10¹⁷ times more free charge per cubic metre than room air, while smoke *removes* small ions. So if a fragile coherent pattern is destroyed by free charges, salt water should work and smoke should make things worse. If both work, that mechanism is out. Two folk practices sitting side by side turn into a discriminating experiment, and that is the most useful thing in this section (toy 38.2).
 
@@ -21,10 +21,10 @@ Fourth, **the torch is not a knife edge.** Closing a 10 µm contact against a li
 Salt is the whole physical content of "salt water, not water": seawater conducts 100 times better than tap water, so its skin depth is 10 times shorter. Beyond that the substance is ordinary, and three things follow that the practice itself does not predict.
 
 - **Foil should work better.** Aluminium foil's skin depth at 1 MHz is 2,646 times shorter than seawater's, and a sheet of it is continuous where a sprinkle is not, so kitchen foil screens what a bucket of brine screens. Foil is the control the practice has never been tested against.
-- **Fresh water should work a little, rather than not at all.** Its skin depth is ten times seawater's, so a droplet film attenuates 96 times less than brine, while an unbroken 1 cm sheet, where reflection dominates, attenuates only 26 times less. Either way the prediction is a graded difference and not an on-or-off one, which is what a blind comparison would show. This read "a tenth as well" until 25 December 2026, which was the ratio of skin depths rather than of attenuations.
+- **Fresh water should work a little, rather than not at all.** Its skin depth is ten times seawater's, so a droplet film attenuates 96 times less than brine, while an unbroken 1 cm sheet, where reflection dominates, attenuates only 26 times less. Either way the prediction is a graded difference and not an on-or-off one, which is what a blind comparison would show.
 - **The protection should lapse when the corner dries.** Dried sodium chloride is an insulator; it conducts only dissolved or molten. A sprinkled corner stops conducting as soon as the water goes.
 
-What a conductor cannot touch at any thickness: a magnetic field below a kilohertz, which needs mu-metal; gravity or any scalar coupled to mass; a neutrino, which 170 m of seawater barely affects; and a quantum outcome, which is not a field in the room for a conductor to act on. Of the six channels in the interface table, a conductor blocks one well, and it is the megahertz band that no account of hauntings proposes.
+What no ordinary sheet of conductor touches is a slow magnetic field, far below a kilohertz, which needs mu-metal or a great thickness of metal. What a conductor cannot touch at any thickness: gravity or any scalar coupled to mass; a neutrino, which 170 m of seawater barely affects; and a quantum outcome, which is not a field in the room for a conductor to act on. Of the six channels in the interface table, a conductor blocks one well, and it is the megahertz band that no account of hauntings proposes.
 
 **Why something so ordinary could matter at all.** Whatever arrives has to act through our physics where it arrives, so ordinary matter is exactly what it meets. Physics catches its most exotic messengers with plain stuff: neutrinos in tanks of water and in ice, dark matter in liquid xenon. The catch runs the other way too. If salt water stops it, it couples electromagnetically, and then ordinary instruments could detect it, which is section 36's dilemma arriving once more.
 
@@ -52,21 +52,21 @@ Seven arms settle it: salt water earthed and insulated, fresh water earthed, foi
 
 ### What would cause a leak, and when
 
-- **A thin spot.** Tunnelling falls exponentially, so on a 1 cm decay length a leak is 4.2 × 10⁻¹⁸ weaker 20 cm away. An exponential has no middle: this predicts a few hard-edged places and not a haunted house. Nobody has published a map of reports to the nearest 10 cm.
+- **A thin spot.** Tunnelling falls exponentially, so on a 1 cm decay length a leak 20 cm away is down to 4.2 × 10⁻¹⁸ of its strength. An exponential has no middle: this predicts a few hard-edged places and not a haunted house. Nobody has published a map of reports to the nearest 10 cm.
 - **Resonance.** The real precedent is hidden-photon conversion, which peaks where a medium's plasma frequency matches the hidden mass. In a room that frequency tracks free-charge density, so humidity and ionisation would tune it. This predicts that the same room works on some days and not others, and that the days correlate with a measurable. A logger would settle it in a month.
 - **An anchor.** A strong pattern on our side acting as an antenna, which predicts clustering around deaths, people and particular objects, and events following a person who moves.
 - **A quiet noise floor.** A weak signal shows when the background drops, which predicts night, stillness and empty houses with no dependence on place at all.
 - **Build and release.** A slow accumulation released suddenly, as in a capacitor, stick-slip or an avalanche.
 
-These are not variations of one claim. A thin spot says place and not time, a quiet floor says time and not place, an anchor says person and neither. A hundred logged cases with locations and timestamps would separate them, and a hundred such cases exist in the popular literature without the locations or the timestamps.
+These are not variations of one claim. A thin spot says place and not time, a quiet floor says time and not place, an anchor says person and neither. A hundred logged cases with locations and timestamps would separate them, and a hundred such cases exist in the popular literature without the locations or the timestamps. One old diary does have them, the 1897 house diary in [section 69](69-odd-ways-to-look.md#69-odd-ways-to-look-at-the-accounts), and it is the only one this study has tried.
 
-**Build and release splits in two, and the split is testable.** A plain store with a threshold gives a typical event size and couples the waiting time to the next event's size at r = +0.96. A system poised at its own critical point, modelled as a critical branching process, gives a genuine heavy tail: cascades from 1 to over 100,000, a ratio above 50,000 to the median, with 38 % stopping at the first step. The heavy tail that gets quoted belongs to the second and not the first, and the branching process is also section 19's model for neuronal avalanches, so the two sections share a mechanism and not merely a word (toy 38.3).
+**Build and release splits in two, and the split is testable.** A plain store with a threshold gives a typical event size and couples the waiting time to the next event's size at r = +0.97. A system poised at its own critical point, modelled as a critical branching process, gives a genuine heavy tail: cascades from 1 to over 100,000, a ratio above 50,000 to the median, with 37 % stopping at the first step. The heavy tail that gets quoted belongs to the second and not the first, and the branching process is also section 19's model for neuronal avalanches, so the two sections share a mechanism and not merely a word (toy 38.3). One real log has since been tried. The 1897 diary in section 69 comes in bursts, but nights and stays explain them, and loud episodes were not followed by more, so it gives no support to a chain of events setting each other off. It records no sizes that could test the plain store.
 
 **How the outline fits it.** The cycle is one mechanism rather than an extra feature. A faint steering, too weak to notice moment to moment, loads a system toward a tipping point: charge in dry air, stress in a joint, tension in a person's nervous system. The system then releases its own stored energy when nudged at that point. Steering without energy, acting at thresholds, and arriving in bursts become one thing, which builds its own tipping points and then tips them. If the store is a person, the cycle predicts events following that person's emotional build-ups, which is testable against any log that records both.
 
 ### The recorder, and the voice nobody heard
 
-The usual argument is that a recorder is far more sensitive than the ear. It is not. Johnson noise in a 2 kΩ input over 20 kHz is 0.814 µV, giving an electrical floor of 3.3 × 10⁻¹⁶ W, which sits 8.3 times *above* the ear's threshold power of 4.0 × 10⁻¹⁷ W over an eardrum (toy 38.4).
+The usual argument is that a recorder is far more sensitive than the ear. It is not. Johnson noise in a 2 kΩ input over 20 kHz is 0.814 µV, giving an electrical floor of 3.3 × 10⁻¹⁶ W, which sits 8.3 times *above* the ear's threshold power of 4.0 × 10⁻¹⁷ W over an eardrum (toy 38.4). The comparison is rough: it sets noise over the whole band against the threshold for one pure tone, which is hard on the recorder, and it lets the microphone turn all the sound it catches into signal, which is far too kind to it.
 
 The better argument is different and predicts more. A leak coupling into the wiring, the capsule's coil or the preamp bypasses the air entirely, so the sensitivity comparison is the wrong comparison: a voice induced in a preamp never moved air, and no ear in the room could have heard it however sensitive. That version predicts the voice should appear on a channel whose microphone is disconnected, and clips of a few words rather than continuous speech, if the coupling is resonant and brief. It also still needs a patterned source, which is the anchor idea and the heaviest part of the claim.
 
@@ -102,7 +102,7 @@ A 100 g cup lifted a metre and thrown at 1 m/s costs 1.031 J, which is 2.5 × 10
 
 Many reported experiences happen while the person is asleep or on the edge of it, and that is the clearest place where the ordinary and the speculative accounts meet.
 
-The ordinary account is sleep paralysis with hypnagogic and hypnopompic imagery: a felt presence, pressure on the chest, a figure in the room, and an inability to move, at sleep onset and on waking. It is common, it is cross-cultural, and the "night hag" appears under different names in many places.
+The ordinary account is sleep paralysis with hypnagogic and hypnopompic imagery: a felt presence, pressure on the chest, a figure in the room, and an inability to move, at sleep onset and on waking. It is common, it is cross-cultural, and the "night hag" appears under different names in many places. In the set that [section 68](68-what-the-witnesses-say.md#68-what-the-witnesses-say) counted, 9 of 27 haunting stories began with the person asleep or in bed.
 
 The speculative account says sleep loosens the filter of section 36, cuts sensory noise so a faint input stands out, and puts the person at a tipping point at the transitions, which matches the profile's "acts at thresholds".
 
@@ -135,9 +135,9 @@ The ordinary accounts are one person's reaction cueing the others, and memory co
 
 **The strongest version.** A coupling written down as a term in a Lagrangian is the same in both directions. That is not a convention but a theorem, and physics keeps meeting it: Newton's third law, detailed balance in statistical mechanics, and Kirchhoff's law of radiation, which says a good absorber at a frequency is an equally good emitter at that frequency. So if a layer couples to our arrangement with some strength, our arrangement couples back with exactly the same strength. Carried through, the symmetric picture says our touches would reach them faint, brief and noise-like, clustered around whatever on our side plays the part a death or a grieving person plays here, with the same quiet build and sudden release, and with the same difficulty of telling the signal from the ordinary noise of their world.
 
-**What reciprocity actually fixes.** One number, and not the one that matters. What a side sees is the coupling divided by that side's own noise, and reciprocity says nothing about the noise. Toy 38.3 prices it: the smallest effect in this section's own reports, closing a barely-open torch contact at 2.5e-9 J, stands 5.84e11 times above our thermal quantum of 4.28e-21 J, which is why it is the kind of thing that could be noticed here at all. Put the same work against a floor a million times quieter or a million times noisier and the same coupling is seen a million times more or less strongly. Add the sampling picture of section 36, where our part is a sample of a greater whole, and each touch is spread across that whole: a whole a thousand times larger takes a thousandth of it. Those two unknowns alone span 1e24, before any difference in where their tipping points sit or how fast their time runs. So the symmetric picture needs three unpinned ratios all to be near one, and nothing in this study pins any of them.
+**What reciprocity actually fixes.** One number, and only where no magnetic field or one-way medium breaks the symmetry, and not the one that matters. What a side sees is the coupling divided by that side's own noise, and reciprocity says nothing about the noise. Toy 38.3 prices it: the smallest effect in this section's own reports, closing a barely-open torch contact at 2.5e-9 J, stands 5.84e11 times above our thermal quantum of 4.28e-21 J, which is why it is the kind of thing that could be noticed here at all. Put the same work against a floor a million times quieter or a million times noisier and the same coupling is seen a million times more or less strongly. Add the sampling picture of section 36, where our part is a sample of a greater whole, and each touch is spread across that whole: a whole a thousand times larger takes a thousandth of it. Those two unknowns alone span 1e24, before any difference in where their tipping points sit or how fast their time runs. So the symmetric picture needs three unpinned ratios all to be near one, and nothing in this study pins any of them.
 
-**Where this study's own conclusions bite.** Section 33 worked out that the only coupling meeting all six of the study's exclusions is read-only with respect to matter, because anything that moved matter would have been measured. Take that seriously and the symmetric answer is wrong in an interesting way rather than merely unsupported: our touches would not be events there at all. We would be continuously and completely legible, which is the opposite of haunting rather than its mirror, and nothing we did would arrive as an anomaly because nothing we did would arrive as an intervention. Take this section's torch and thrown cup seriously instead and the coupling moves matter, which section 33 excluded. The two sections do not agree about the coupling, and the 4.1e8 span between the smallest and largest effects reported here is where the disagreement shows.
+**Where this study's own conclusions bite.** Section 33 worked out that the only coupling meeting all six of the study's exclusions is read-only with respect to matter, because anything that moved matter enough to see would have been measured. Section 37 marks the size of that gap: a push on a brain's channels costing less than about 2 mW would have gone unnoticed, so read-only is the tidy reading and not a proven one. A torch contact or a cup outside a head has no such hiding place. Take read-only seriously and the symmetric answer is wrong in an interesting way rather than merely unsupported: our touches would not be events there at all. We would be continuously and completely legible, which is the opposite of haunting rather than its mirror, and nothing we did would arrive as an anomaly because nothing we did would arrive as an intervention. Take this section's torch and thrown cup seriously instead and the coupling moves matter, which section 33 excluded. The two sections do not agree about the coupling, and the 4.1e8 span between the smallest and largest effects reported here is where the disagreement shows.
 
 **What would make the symmetric picture fail.** It is not a safe default and it carries falsifiers of its own:
 
@@ -152,7 +152,7 @@ The ordinary accounts are one person's reaction cueing the others, and memory co
 
 ### Core formula
 
-Three quantities carry the section. Attenuation through a conductor,
+Three quantities carry the section. Absorption inside a conductor, which is the smaller part of what a thin sheet does,
 
 $$A(\mathrm{dB}) = \frac{20 t}{\delta}\log_{10}e, \qquad \delta = \sqrt{\frac{2}{\omega\mu_0\sigma}}$$
 
@@ -160,11 +160,11 @@ the Landauer-Szilard price of selection,
 
 $$W = N k_B T \ln 2$$
 
-for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In plain words: $t$ is the thickness of the shield and $\delta$ the depth at which a field has fallen to a third of its strength, set by the frequency $\omega$, the permeability $\mu_0$ and the conductivity $\sigma$; $W$ is the least work it takes to pick out $N$ bits of which way to go at temperature $T$; and $m$, $v$ and $h$ are the object's mass, speed and height. Every number in this section comes from one of the three.
+for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In plain words: $t$ is the thickness of the shield and $\delta$ the depth at which a field has fallen to a third of its strength, set by the frequency $\omega$, the permeability $\mu_0$ and the conductivity $\sigma$; $W$ is the least work it takes to pick out $N$ bits of which way to go at temperature $T$; and $m$, $v$ and $h$ are the object's mass, speed and height. Toy 38.1 adds the reflection at a sheet's two faces to the first. The noise, warming, tunnelling and burst figures have formulas of their own, in toys 38.3 and 38.4.
 
 ### Extrapolated properties
 
-- **[S]** Whatever is reported here, it is not screened by anything a room contains, since nothing in a room screens at the thicknesses involved.
+- **[S]** Whatever salt water and smoke do, they do not screen, since a sprinkle has gaps and smoke leaves the air an insulator. Foil or an unbroken sheet would screen the megahertz band.
 - **[S]** It is bursty rather than steady, if build and release is right, and then event size and waiting time are coupled.
 - **[S]** It reaches the perceiver rather than the room, for apparitions at least, since an image that dies on a glance was never light in the air.
 - **[P]** It spans a wide range of strength, from flickers to throws, which the "always faint" reading has to face: either the coupling is usually faint with rare strong bursts, or there are two kinds of event here and they have been filed together.
@@ -175,8 +175,8 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 - **[S]** **Foil beats brine.** If salt water works by screening, aluminium foil should work better, since its skin depth at 1 MHz is 2,646 times shorter and a sheet has no gaps. Falsified as a screening account if foil does nothing where salt water does, in a blind comparison of the two (**Derived here**, toy 38.1).
 - **[S]** **Dried salt should stop working.** Sodium chloride conducts only dissolved. Falsified as a screening account if a dried corner protects as well as a wet one (**Derived here**, toy 38.1).
 - **[S]** **Salt and smoke must disagree.** Seawater raises free charge by 1.2 × 10¹⁷ and smoke lowers the air's ion count tenfold, so a coherence account predicts opposite effects. Falsified, as a coherence account, if both traditions work in the same direction in the seven-arm design (**Derived here**, toy 38.2).
-- **[S]** **A thin spot has sharp edges.** A tunnelling leak falls by 4.2 × 10⁻¹⁸ over 20 cm on a 1 cm decay length. Falsified if a map of reports to the nearest 10 cm shows a smooth gradient across a room rather than hard edges (**Derived here**, toy 38.3).
-- **[S]** **Build and release couples wait to size.** A plain store predicts r near +0.96 between the waiting time and the next event's size, and a typical event size; a near-critical system predicts a heavy tail and a weak coupling. Falsified, as a build-and-release account, by a logged case showing neither (**Derived here**, toy 38.3).
+- **[S]** **A thin spot has sharp edges.** A tunnelling leak falls to 4.2 × 10⁻¹⁸ of itself over 20 cm on a 1 cm decay length. Falsified if a map of reports to the nearest 10 cm shows a smooth gradient across a room rather than hard edges (**Derived here**, toy 38.3).
+- **[S]** **Build and release couples wait to size.** A plain store predicts r near +0.97 between the waiting time and the next event's size, and a typical event size; a near-critical system predicts a heavy tail and a weak coupling. Falsified, as a build-and-release account, by a logged case showing neither (**Derived here**, toy 38.3).
 - **[S]** **The voice appears on a disconnected channel.** If a leak couples into the electronics, it should reach a channel with no microphone attached. Falsified if a disconnected channel is always silent while a connected one is not, which would put the voice back in the air (**Derived here**, toy 38.4).
 - **[S]** **The torch closes itself at 3.6 K.** Falsified as an ordinary account if a contact held at a measured gap with the temperature logged still flickers when the body is held isothermal (**Derived here**, toy 38.4).
 - **[S]** **A cold spot is the wrong size.** One kelvin in a cubic metre is 1,170 times the energy a thrown cup needs. Falsified as a single transaction if both are ever measured together at those magnitudes (**Derived here**, toy 38.5).
@@ -220,6 +220,8 @@ for $N$ bits, and the energy of a thrown object, $E = \tfrac12 m v^2 + mgh$. In 
 **With sections 13, 22 and 62.** The shielding question is the same question. If a haunting is stopped by a conductor and telepathy is not, the two are not on the same channel, and the interface table says one of the two claims has to give. That is the cross-test this section exists to feed.
 
 **With section 27.** Every receiver-route result in this section is also an illusionism result. An image that dies on a glance, a presence felt at sleep onset, a touch with no mark: these are facts about perception either way, and the only thing that distinguishes a leak from an artefact of perception is content nobody could have known.
+
+### Toys
 
 | Level | File | What it shows |
 |---|---|---|
@@ -269,8 +271,8 @@ MEDIA = (
 CHANNELS = (
     ("an electromagnetic field above a megahertz", True,
      "blocked by any decent conductor, including foil, and by a thick enough film"),
-    ("a magnetic field below a kilohertz", False,
-     "needs mu-metal; a conductor of any thickness is nearly transparent to it"),
+    ("a slow magnetic field, far below a kilohertz", False,
+     "needs mu-metal; an ordinary sheet of conductor is nearly transparent to it"),
     ("a hidden sector mixing with photons", True,
      "partly blocked, in proportion to the mixing, so weakly"),
     ("gravity or a scalar coupled to mass", False,
@@ -385,7 +387,7 @@ def verdict_block(drop):
     print("       than a film of the same absorption, and continuous besides")
     thin = slab_loss_db(DROPLET_M, 5.0, 1e6) / slab_loss_db(DROPLET_M, 0.05, 1e6)
     thick = slab_loss_db(0.01, 5.0, 1e6) / slab_loss_db(0.01, 0.05, 1e6)
-    print(f"    2. fresh water should work measurably, not not at all: a droplet film\n       gives {thin:,.0f} times less than brine and an unbroken 1 cm sheet {thick:.0f} times less")
+    print(f"    2. fresh water should work a little, not zero: a droplet film\n       gives {thin:,.0f} times less than brine and an unbroken 1 cm sheet {thick:.0f} times less")
     print("    3. the protection should lapse when the corner dries")
     print()
     print(f"  Not one of the three has been tested, and a {drop:.2f} dB droplet film")
@@ -488,8 +490,8 @@ What a conductor could and could not block
 
   [blocks ] an electromagnetic field above a megahertz
             blocked by any decent conductor, including foil, and by a thick enough film
-  [nothing] a magnetic field below a kilohertz
-            needs mu-metal; a conductor of any thickness is nearly transparent to it
+  [nothing] a slow magnetic field, far below a kilohertz
+            needs mu-metal; an ordinary sheet of conductor is nearly transparent to it
   [blocks ] a hidden sector mixing with photons
             partly blocked, in proportion to the mixing, so weakly
   [nothing] gravity or a scalar coupled to mass
@@ -513,7 +515,7 @@ Where that leaves it
   not make:
     1. kitchen foil should work better, being 2,646 times thinner
        than a film of the same absorption, and continuous besides
-    2. fresh water should work measurably, not not at all: a droplet film
+    2. fresh water should work a little, not zero: a droplet film
        gives 96 times less than brine and an unbroken 1 cm sheet 26 times less
     3. the protection should lapse when the corner dries
 
@@ -561,9 +563,9 @@ CHARGES_SEAWATER = 6e25        # per m3, dissociated sodium and chloride
 
 # Each mechanism, what it needs, and what it predicts for salt and for smoke.
 MECHANISMS = (
-    ("screening", "a conductor many skin depths thick",
+    ("screening", "a continuous conductor without gaps",
      "salt: no (a droplet film is 0.8 dB)", "smoke: no (air stays 1e-14 S/m)",
-     "both fail on arithmetic alone"),
+     "both fail, one on gaps and thinness and the other on being an insulator"),
     ("loss of coherence", "many free charges to scatter off",
      "salt: yes, strongly", "smoke: the WRONG WAY, it removes ions",
      "the two traditions predict opposite effects, which is the test"),
@@ -670,7 +672,7 @@ def main(quick=False):
     ax.set_xlabel("free charges per cubic metre")
     ax.set_ylabel("how long a coherent pattern would last (s, arbitrary scale)")
     ax.set_title("Smoke and salt water move this quantity opposite ways")
-    ax.legend(fontsize=8, loc="upper right")
+    ax.legend(fontsize=8, loc="lower left")
     ax.grid(alpha=0.3, which="both")
     savefig(fig, __file__)
 
@@ -707,10 +709,10 @@ What each practice does to the free charge
 Five ways it could work, and what each predicts
 
   screening
-    needs:      a conductor many skin depths thick
+    needs:      a continuous conductor without gaps
     salt: no (a droplet film is 0.8 dB)
     smoke: no (air stays 1e-14 S/m)
-    predicts:   both fail on arithmetic alone
+    predicts:   both fail, one on gaps and thinness and the other on being an insulator
   loss of coherence
     needs:      many free charges to scatter off
     salt: yes, strongly
@@ -914,9 +916,9 @@ def burst_block(quick):
     print("    2. whether sizes have a typical scale or a heavy tail")
     print("    3. quiet stretches between clusters, not a steady rate")
     print()
-    print("  This study has looked and found no published haunting case with the")
-    print("  timestamps needed to test any of the three. That is not evidence")
-    print("  against the idea; it is the reason the idea has never been tested.")
+    print("  One published case has the timestamps for the third, the 1897 house")
+    print("  diary of toy 69.3: it comes in bursts, but nights and stays explain")
+    print("  them. None was found that records sizes, which the first two need.")
     return sizes, waits, corr
 
 
@@ -981,7 +983,7 @@ def reciprocity_block():
     print("  pins none of them: it fixes the coupling and says nothing about visibility.")
     print("  One case is settled, and it is this study's own. Section 33 concluded the")
     print("  coupling must be read-only with respect to matter, because anything that")
-    print("  moved matter would have been measured. Read one way, our touches are not")
+    print("  moved matter enough to see would have been measured. Read one way, our touches are not")
     print("  events there at all: we are continuously legible to them, which is the")
     print("  opposite of haunting rather than its mirror. Read the other way, section")
     print("  38's own torch and thrown cup move matter, so these two sections do not")
@@ -1085,9 +1087,9 @@ Why in bursts: what stored-then-released looks like
     2. whether sizes have a typical scale or a heavy tail
     3. quiet stretches between clusters, not a steady rate
 
-  This study has looked and found no published haunting case with the
-  timestamps needed to test any of the three. That is not evidence
-  against the idea; it is the reason the idea has never been tested.
+  One published case has the timestamps for the third, the 1897 house
+  diary of toy 69.3: it comes in bursts, but nights and stays explain
+  them. None was found that records sizes, which the first two need.
 
 Each cause, and the pattern it would leave in the reports
 
@@ -1138,7 +1140,7 @@ if they reach us, what would our reaching out look like to them?
   pins none of them: it fixes the coupling and says nothing about visibility.
   One case is settled, and it is this study's own. Section 33 concluded the
   coupling must be read-only with respect to matter, because anything that
-  moved matter would have been measured. Read one way, our touches are not
+  moved matter enough to see would have been measured. Read one way, our touches are not
   events there at all: we are continuously legible to them, which is the
   opposite of haunting rather than its mirror. Read the other way, section
   38's own torch and thrown cup move matter, so these two sections do not
@@ -1262,7 +1264,7 @@ C_MEMBRANE = 100e-12       # whole-cell capacitance of a cortical pyramidal cell
 V_NOISE = 2e-3             # standard deviation of the membrane potential in vivo, V
 V_GAP = 4e-3               # how far the mean sits below threshold, V
 V_QUANTAL = 0.2e-3         # one vesicle's depolarisation at the soma, V
-NEURONS = 1e11             # neurons in a human brain
+NEURONS = 8.6e10           # neurons in a human brain, as registered in shared.tsv
 RHYTHM = 40.0              # a gamma-band rate, Hz
 BRAIN_W = 20.0             # the brain's power budget, W
 
@@ -1475,16 +1477,16 @@ What would separate them
     so at 1.0 pF it costs 8.14 kT
     so at 0.1 pF it costs 0.81 kT
     which is why a built detector can beat a brain: pick a small capacitance.
-    steering every neuron that way at 40 Hz takes 13.48 uW, 6.74e-05 % of 20 W,
+    steering every neuron that way at 40 Hz takes 11.60 uW, 5.80e-05 % of 20 W,
     which section 37 reached independently at 8.56 uW from channel currents.
 
 [figure] the gentlest useful nudge on one neuron is 814 kT, a tenth of it 81 kT, and 0.12 pF would put it at 1 kT;
-         doing it to every neuron at once takes 13.48 uW
+         doing it to every neuron at once takes 11.60 uW
 ```
 
 ![The recorder that hears what nobody heard, and the torch that answers](../figures/38_hauntings/04_the_recorder_and_the_torch.png)
 
-*Limits:* The neuron figures use a 100 pF whole-cell capacitance, 2 mV of membrane noise and a 4 mV gap to threshold, which are representative cortical values rather than any one cell; the conclusion follows from the capacitance alone and a cell twice as large or half as large moves it by the same factor. The noise figures assume a 2 kilohm input over 20 kHz, which is a typical preamp and not any particular recorder; a quieter front end would change the comparison with the ear, though not by the orders of magnitude the usual claim needs. The contact gap, spring constant and barrel length are plausible values for a twist-cap torch and not measurements of one.
+*Limits:* The neuron figures use a 100 pF whole-cell capacitance, 2 mV of membrane noise and a 4 mV gap to threshold, which are representative cortical values rather than any one cell; the conclusion follows from the capacitance alone and a cell twice as large or half as large moves it by the same factor. The noise figures assume a 2 kilohm input over 20 kHz, which is a typical preamp and not any particular recorder, set noise over the whole band against the ear's threshold for one tone, and leave out the microphone's own losses; a quieter front end would change the comparison with the ear, though not by the orders of magnitude the usual claim needs. The contact gap, spring constant and barrel length are plausible values for a twist-cap torch and not measurements of one.
 
 </details>
 
@@ -1656,7 +1658,7 @@ def reconciliation_block(total):
     print("Can one coupling do both? What section 33 settled on, against this section")
     print()
     print("  Section 33 concluded the coupling must read matter without moving it,")
-    print("  because anything that moved matter would have been measured. Steering")
+    print("  because anything that moved matter enough to see would have been measured. Steering")
     print("  looks like the way out, since it supplies direction and borrows the")
     print("  energy. It is not, and the reason is the reading rather than the energy.")
     cup_bits = reading_needed(total)
@@ -1829,7 +1831,7 @@ Which of the three survive
 Can one coupling do both? What section 33 settled on, against this section
 
   Section 33 concluded the coupling must read matter without moving it,
-  because anything that moved matter would have been measured. Steering
+  because anything that moved matter enough to see would have been measured. Steering
   looks like the way out, since it supplies direction and borrows the
   energy. It is not, and the reason is the reading rather than the energy.
     to steer a 1.031 J throw it must read 3.59e+20 bits of the

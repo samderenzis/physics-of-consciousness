@@ -25,7 +25,7 @@ $$\text{suspense}_t=\sqrt{E_t\big[(b_{t+1}-b_t)^2\big]},\qquad \text{surprise}_t
 - **[E]** Real flips: 36 to 40 turns a second, about half a second in the air, and a machine-made launch always gives the same side (Diaconis, Holmes & Montgomery 2007).
 - **[E]** A wobble leans the coin toward the side it started on. Predicted: about 51 %. Measured: 50.8 % in 350,757 flips by 48 people, from 48.7 % to 60.1 % between people (Bartoš et al. 2023).
 - **[P]** A thumb that varies by 2 % hides the lean of its own aim. At half a percent it gets the side it wants 94 % of the time (toy 77.1).
-- **[E]** People can learn to steer a flip: 7 of 13 got significantly more heads when asked to, up to 68 % (Clark & Westerberg 2009, read in a news report).
+- **[E]** People can learn to steer a flip: 7 of 13 got significantly more heads when asked to, up to 68 % (Clark & Westerberg 2009, abstract read).
 - **[C]** It has been argued that nerve jitter makes every flip a quantum event (Albrecht & Phillips 2014). **[P]** Their inputs imply 318 turns a second. At the measured 38 the same formula gives 0.054 half-turns, 8 times less, and changes about 4 % of flips. Bounces are not counted, and would add to it.
 - **[E]** There is no evidence that looking changes an ordinary coin.
 
@@ -69,7 +69,7 @@ $$\text{suspense}_t=\sqrt{E_t\big[(b_{t+1}-b_t)^2\big]},\qquad \text{surprise}_t
 ### Evidence for
 
 - **Peer-reviewed.** **[E]** A flip is settled by its launch (Diaconis et al. 2007).
-- **Preprint.** **[E]** Coins land on the side they started from 50.8 % of the time (Bartoš et al. 2023).
+- **Peer-reviewed.** **[E]** Coins land on the side they started from 50.8 % of the time (Bartoš et al. 2023).
 - **Peer-reviewed.** **[E]** Uncertainty itself raises stress (de Berker et al. 2016), and surprise has its own wave in the brain (Mars et al. 2008).
 
 ### Minds and random devices

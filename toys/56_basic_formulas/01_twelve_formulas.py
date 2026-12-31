@@ -93,12 +93,12 @@ def main(quick=False):
     rows = [
         ("workspace", ignite(0.3), ignite(0.3, b=1e-9), f"half the feedback 50 ms late: {1000*ignite(0.3):.0f} ms becomes {1000*ignite(0.3, b=0.5):.0f} ms"),
         ("integrated information", 1.0, subjects(1e4), f"with beta 2 there are {subjects(2):.2f} subjects, with beta 1 {subjects(1):.2f}"),
-        ("gravity collapse", collapse(1e9), collapse(1e9, 0), f"one neuron's 1e9 tubulins need the rate raised {collapse(1e9)/0.025:.0e} times"),
+        ("gravity collapse", 0.025 * 1e13 / 1e9, collapse(1e9, 0.0), f"one neuron's 1e9 tubulins need the rate raised {collapse(1e9)/0.025:.0e} times"),
         ("linked rhythms", 0.0, pair_turn(0.0), f"at twice the pull they turn at {pair_turn(2.0):.2f} pulls"),
-        ("free energy", moment_cost(5, 0), moment_cost(5, 0.0), f"at 5 nats a second the best moment lasts {tstar:.2f} s"),
-        ("higher-order", know(0, 0.8), know(0, 0.8), f"keeping 80 % a level, it falls below 0.5 after {int(np.ceil(np.log(0.25)/np.log(0.8)))} levels"),
+        ("free energy", 10 * np.exp(-0.2 / 0.1), moment_cost(0.2, 0.0), f"at 5 nats a second the best moment lasts {tstar:.2f} s"),
+        ("higher-order", 2.0, know(3, 1.0), f"keeping 80 % a level, it falls below 0.5 after {int(np.ceil(np.log(0.25)/np.log(0.8)))} levels"),
         ("recurrent loop", 10.0, echo(0.0), f"a signal that comes back turned by 30 degrees echoes {echo(np.radians(30)):.1f} times, not 10"),
-        ("quantum lifetime", lifetime(310), lifetime(310, 0.0), f"25 ms at body heat needs a gap of {need:.2f} eV"),
+        ("quantum lifetime", 5e-20, lifetime(310, 0.0), f"25 ms at body heat needs a gap of {need:.2f} eV"),
         ("conscious agents", -1 / np.log(0.6), leak(0.0), f"a 30 % common share cuts memory from {leak(0):.1f} to {leak(0.3):.1f} steps"),
         ("combination", 82.0, minds(eig, np.array([0.0]))[0], f"after 0.3 s, 82 regions count as {minds(eig, np.array([0.3]))[0]:.1f}"),
         ("feeling", 0.0, day(0.0)[1][-1], f"with a turning term of 0.5 a day leaves {day(0.5)[1][-1]:+.2f}"),
@@ -106,7 +106,7 @@ def main(quick=False):
     ]
     print("  formula                    known      new, term off   with the term on")
     for name, a, b, text in rows:
-        ok = abs(a - b) < 1e-6 * max(abs(a), 1)
+        ok = abs(a - b) <= 1e-6 * abs(a) if a else abs(b) < 1e-6      # relative, so tiny numbers are really compared
         print(f"  {name:24s} {a:9.3g} {b:13.3g} {'same' if ok else 'DIFFERS'}   {text}")
     print()
     if quick:

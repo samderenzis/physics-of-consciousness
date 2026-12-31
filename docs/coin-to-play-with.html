@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>What a coin flip does to a mind</title>
+<meta name="claude:search" content="A playable coin that may or may not be rigged, and a guessing game with six kinds of consciousness hidden in a box. Around them, a coin flip followed from the thumb to the feeling afterward,  an experiment to try at home. Deep green and copper, with a large engraved coin.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1a19);--ink:light-dark(#10201f,#eaf3f0);--soft:light-dark(#4f6361,#a9bdb9);--line:light-dark(#cfdcd9,#29403d);--copper:light-dark(#b34f1b,#f0935c);--bar:light-dark(#0f625c,#4fbfb2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif;overflow-x:clip}
+section,header{padding:clamp(30px,4.5vw,64px) max(5vw,16px)}
+section>*,header>*{max-width:1100px;margin-inline:auto}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,52px);text-wrap:balance}h2{font-size:clamp(29px,4vw,40px);text-wrap:balance}h3{font-size:25px}
+.say{max-width:1100px}.say>*{max-width:66ch}p{margin:12px 0}
+.deep{background:#0b4a46;color:#f2faf8}.copper{background:#e9824a;color:#1b0e06}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(18px,4vw,52px);align-items:center;margin-top:20px}
+@media(max-width:720px){.play{grid-template-columns:minmax(0,1fr)}}
+canvas{display:block;width:100%}
+button{font:700 16px sans-serif;min-height:48px;padding:9px 20px;border-radius:24px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+button.main{background:#e9824a;border-color:#e9824a;color:#1b0e06}.copper button.main{background:#1b0e06;border-color:#1b0e06;color:#fff}
+button:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+:focus-visible{outline:3px solid #ffd27a;outline-offset:3px}section:not(.deep) :focus-visible{outline-color:#0f625c}
+.big{font:400 clamp(24px,3.2vw,32px)/1.15 serif;min-height:2.3em}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600}.check input{width:22px;height:22px;accent-color:#e9824a;flex:none}.copper .check input{accent-color:#1b0e06}
+.strip{display:flex;flex-wrap:wrap;gap:5px;min-height:60px;align-content:flex-start}
+.strip i{width:25px;height:25px;border-radius:50%;font:700 13px/25px Figtree;text-align:center;font-style:normal}
+.strip .h{background:#f2b48e;color:#1b0e06}.strip .t{background:#8fd3c8;color:#062826}
+.time{margin-top:22px;position:relative}
+.time div{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);align-items:center}
+.time b{display:block}.time span{position:relative;height:24px;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat}
+.time u{position:absolute;top:0;height:24px;border-radius:5px;background:var(--bar)}
+.time div.key u{background:var(--copper)}
+.time p{grid-column:2;margin:0;color:var(--soft)}
+@media(max-width:600px){.time div{grid-template-columns:minmax(0,1fr);gap:6px}.time p{grid-column:1}}
+.six{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:30px 44px;margin-top:26px}
+.six p{margin:7px 0}
+.toy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(16px,3vw,40px);padding:28px 0;border-top:1px solid var(--line);align-items:start}
+@media(max-width:640px){.toy{grid-template-columns:minmax(0,1fr)}}
+.toy button{padding:0;border:1px solid var(--line);background:#fff;border-radius:10px;overflow:hidden;width:100%}
+.toy img{display:block;width:100%;height:auto}
+dl{margin:10px 0 0}dt{font-weight:700;margin-top:8px}dd{margin:0}
+.soft{color:var(--soft)}
+a{color:inherit;text-underline-offset:3px}
+ol,ul{padding-left:22px;max-width:68ch}li{margin:9px 0}
+dialog{border:0;padding:0;background:#fff;border-radius:10px;max-width:min(96vw,760px);max-height:94vh;overflow:auto}dialog img{display:block;width:100%}
+dialog button{position:sticky;top:8px;float:right;margin:8px;background:#10201f;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+</style></head><body>
+
+<header class="deep"><h1>Two futures go up. One comes down.</h1>
+<div class="play"><canvas id="coin" role="img" aria-label="A copper coin with an eye on the heads side and a wave on the tails side"></canvas>
+<div><div class="big" id="say" aria-live="polite">Call it before it flips</div>
+<div class="row"><button class="main" id="callh">Heads</button><button class="main" id="callt">Tails</button><button id="ten">Flip 10 for me</button></div>
+<label class="check"><input type="checkbox" id="cover">Keep it covered when it lands</label>
+<p id="note" style="min-height:4.7em">Before you came, another flip decided whether this coin is fair or rigged. After 20 flips, say which.</p>
+<div class="strip" id="strip" aria-label="Results so far"></div>
+<div class="row"><button id="fair" disabled>It's fair</button><button id="rigged" disabled>It's rigged</button><button id="fresh" hidden>New coin</button></div></div></div></header>
+
+<section><h2>The brain has the answer before you do</h2>
+<div class="say"><p>A coin flip was settled half a second before it landed, when it left the thumb. Then the news takes about a quarter of a second more to reach you.</p></div>
+<div class="say"><p><b>In the air</b> you aren't really watching a coin. It shows a new face about 76 times a second, near the limit where the eye sees a flicker melt into a blur. What you're experiencing is a shimmer and your own waiting. Waiting is at its strongest at even odds: in people, stress peaks there, and in monkeys, the brain cells that signal reward climb highest.</p></div>
+<div class="time" id="time"></div>
+<div class="say"><p class="soft">These times come from laboratory studies with words, sounds and small gambles, not coins. Zero is the moment the result can be seen.</p>
+<p><b>What the landing does.</b> It always brings the same amount of news, one yes or no. The difference is how much of your picture of the future hangs on it. If nothing hangs on it, the news arrives and nothing else moves. If where you'll live hangs on it, that same yes or no redraws everything, and a whole future you'd been carrying is dropped at once.</p>
+<p><b>Afterward,</b> your mood follows how the result compared with what you expected, more than the result itself, and that fades. A flip can also show you what you wanted: people feel more strongly about an option once a coin has picked it for them.</p></div></section>
+
+<section class="copper"><h2>Does the flip reach consciousness, or only awareness?</h2>
+<div class="say"><p>One of six kinds of consciousness is hidden in this box. You see only its reports. Flip coins at it, then name it.</p></div>
+<div class="play"><canvas id="box" role="img" aria-label="A plot of the reports, with consciousness hidden underneath"></canvas><div>
+<div class="row"><button class="main" id="small">Ten small flips</button><button class="main" id="huge">One huge flip</button></div>
+<label class="check"><input type="checkbox" id="back">Let something come back up into awareness</label>
+<p style="font-weight:700;margin-bottom:0">Which one is it?</p><div class="row" id="guess" style="margin-top:8px"></div>
+<div id="verdict" aria-live="polite" style="min-height:8em"></div>
+<div class="row"><button id="next">New box</button></div></div></div></section>
+
+<section><h2>Six answers, each with its best case and its worst problem</h2>
+<div class="say"><p>None of them is shown to be true. The picture is the ordinary answer: it needs nothing extra, so any other answer has to do something that it can't.</p></div>
+<div class="six" id="six"></div>
+<div class="say" style="margin-top:26px"><h3 style="margin-top:22px">What could tell them apart</h3>
+<ul><li><b>Something has to come back up.</b> Everything anyone says comes through awareness. If consciousness never pushes back on awareness, no report can ever tell these apart. A push that never changes is no better, because it would show only in a place where it was missing.</li>
+<li><b>Effects that skip awareness.</b> Give people flips they can't recall later. If the flips still leave something behind that ordinary learning can't explain, a leak gains ground. If nothing is left, it loses ground.</li>
+<li><b>What happens when the contents stop.</b> If nothing is there with no contents, that favors the picture. If something is, that favors the others.</li></ul></div></section>
+
+<section><h2>Can a mind move the coin?</h2>
+<div class="say"><p><b>With the thumb, yes.</b> Thirteen doctors were asked to try for heads, 300 flips each. Seven got clearly more heads than chance, and the best reached 68 %. No psychic power was needed, only practice.</p>
+<p><b>By looking, there is no sign of it.</b> A coin has far too much going on around it to wait in two states for someone to look.</p>
+<p><b>By wishing, the evidence went the other way as the studies got bigger.</b> A review of 380 studies found a very small effect, and small studies showed more of it than large ones, which is what you'd see if failures weren't published. Three laboratories then repeated the best-known series and got about a tenth of the effect, too little to count. In 2018, 12,571 people tried on a quantum device and scored 50.02 %.</p></div></section>
+
+<section class="copper"><h2>Try it at home: 80 flips and a notebook</h2>
+<div class="say"><p>This asks whether a flip that matters changes only the moment, or also the one who is watching.</p>
+<ol><li><b>Pick a small stake, with no money.</b> For example, heads means your favorite song and tails means ten squats.</li>
+<li><b>Work in pairs of flips.</b> One flip counts and one doesn't. Flip once more beforehand to decide which comes first.</li>
+<li><b>Right after each flip, write two scores from 0 to 10.</b> Moment: how loud was that? Watcher: how different do I feel, the one who saw it?</li>
+<li><b>Do 40 pairs.</b> Four pairs a day takes ten days.</li>
+<li><b>For each pair, mark which flip scored higher,</b> once for the moment and once for the watcher. If they tie, flip for it.</li></ol>
+<p><b>To pass, the flip that counts must win at least 28 of the 40 pairs.</b> Luck alone does that less than once in 100 tries.</p>
+<ul><li><b>If the moment fails,</b> the stake was too small to feel, and the rest says nothing.</li>
+<li><b>If the moment passes and the watcher gets 26 or less,</b> the flip reached awareness and you saw no sign of it going further. A real effect that wins three pairs in four would hide like this about one time in ten.</li>
+<li><b>If both pass,</b> it feels as if the flip reaches the watcher. That counts for the picture or a leak, but you know which flips matter, so expecting it could do the same.</li></ul></div></section>
+
+<section class="deep"><h2>What this can and can't tell us</h2>
+<div class="say"><p>The physics of the coin and the brain timings are measured. The watchers, the leaks and the ocean are invented, to see what would follow. A toy that acts like a mind isn't evidence of one.</p>
+<p><b>The coin:</b> <a href="https://arxiv.org/abs/2310.04153">350,757 real flips</a>, which landed on the side they started 50.8 % of the time, and the <a href="https://www.stat.berkeley.edu/~aldous/157/Papers/diaconis_coinbias.pdf">physics that predicted it</a>. The claim that <a href="https://arxiv.org/abs/1212.0953">every coin flip is a quantum event</a>. The doctors: Clark and Westerberg 2009, read as an abstract, and in <a href="https://phys.org/news/2009-12-coin-tosses-easily-rigged.html">a news report</a>.</p>
+<p><b>The mind,</b> found through PubMed, mostly read as abstracts: <a href="https://doi.org/10.1126/science.1066893">good or bad news</a>, <a href="https://doi.org/10.1038/nn1549">seen and unseen words</a>, <a href="https://doi.org/10.1523/JNEUROSCI.2925-08.2008">surprise</a>, <a href="https://doi.org/10.1126/science.1077349">waiting at even odds, in monkeys</a>, <a href="https://doi.org/10.1038/ncomms10996">stress at even odds</a>, <a href="https://doi.org/10.1073/pnas.1407535111">mood</a>, and <a href="https://doi.org/10.1037/0033-2909.132.4.497">the 380 studies</a>.</p>
+<p><b>The rest:</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5872141/">the 12,571 people</a> and <a href="https://www.nber.org/papers/w22487">life decisions by coin</a>.</p><p>The ten small programs behind this page are in <a href="https://github.com/samderenzis/physics-of-consciousness/blob/main/study/77-a-coin-and-its-watcher.md">section 77</a> and <a href="https://github.com/samderenzis/physics-of-consciousness/blob/main/study/78-does-the-coin-reach.md">section 78</a>, with their pictures.</p><p> This page keeps nothing and sends nothing. It is part of <a href="https://github.com/samderenzis/physics-of-consciousness">Physics and the origin of consciousness</a>, a working draft written with AI assistance and not peer reviewed. <a href="index.html">More to play with</a></p></div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const rnd=()=>{const a=new Uint32Array(1);crypto.getRandomValues(a);return a[0]/4294967296};
+const gauss=()=>Math.sqrt(-2*Math.log(1-rnd()))*Math.cos(6.283185*rnd());
+
+/* ---- the coin ---- */
+let lean,R=[],C=[],busy=false,hidden=null,over=false,angle=0,lift=0,shown=1,veil=false;
+const newCoin=()=>{lean=rnd()<.5?.5:(rnd()<.5?.75:.25);R=[];C=[];over=false;hidden=null;veil=false};
+newCoin();
+const cv=$('coin'),cx=cv.getContext('2d');
+function face(x,r,side){
+  x.beginPath();x.arc(0,0,r,0,7);x.fillStyle='#c96a35';x.fill();
+  x.beginPath();x.arc(0,0,r*.93,0,7);x.fillStyle='#e9945f';x.fill();
+  x.fillStyle='#b5572a';for(let i=0;i<48;i++){const a=i*Math.PI/24;x.beginPath();x.arc(Math.cos(a)*r*.86,Math.sin(a)*r*.86,r*.02,0,7);x.fill()}
+  x.strokeStyle='#8c3f1b';x.fillStyle='#8c3f1b';x.lineWidth=r*.045;x.lineCap='round';
+  if(side>0){
+    x.beginPath();x.moveTo(-r*.6,0);x.quadraticCurveTo(0,-r*.62,r*.6,0);x.quadraticCurveTo(0,r*.62,-r*.6,0);x.stroke();
+    x.beginPath();x.arc(0,0,r*.23,0,7);x.stroke();x.beginPath();x.arc(0,0,r*.1,0,7);x.fill();
+    for(let i=-3;i<=3;i++){const a=-Math.PI/2+i*.27;x.beginPath();x.moveTo(Math.cos(a)*r*.47,Math.sin(a)*r*.5);x.lineTo(Math.cos(a)*r*.62,Math.sin(a)*r*.66);x.stroke()}
+  }else for(let k=-1;k<=1;k++){x.beginPath();for(let i=0;i<=40;i++){const u=-.58+i*.029,w=Math.abs(k)?.82:1,y=k*.28+.1*Math.sin(u*10.8+k);i?x.lineTo(u*w*r,y*r):x.moveTo(u*w*r,y*r)}x.stroke()}
+}
+function draw(){
+  const w=cv.clientWidth,h=Math.min(w*.94,460),d=devicePixelRatio||1;
+  if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d);cv.style.height=h+'px'}
+  cx.setTransform(d,0,0,d,0,0);cx.clearRect(0,0,w,h);
+  const r=Math.min(w,h)*.36,y0=h*.56,s=1-.4*lift;
+  cx.fillStyle='rgba(0,0,0,.28)';cx.beginPath();cx.ellipse(w/2,h*.95,r*(1-.45*lift),r*.09*(1-.4*lift),0,0,7);cx.fill();
+  cx.save();cx.translate(w/2,y0-lift*h*.3);
+  if(veil){
+    cx.fillStyle='#8fd3c8';cx.beginPath();cx.roundRect(-r*1.08,-r*.95,r*2.16,r*1.95,r*.22);cx.fill();
+    cx.fillStyle='#062826';cx.textAlign='center';cx.font=`400 ${r*.2}px serif`;cx.fillText('It has landed',0,-r*.02);cx.fillText('and you don’t know',0,r*.24);
+  }else{
+    const c=Math.cos(angle),q=Math.max(.04,Math.abs(c));
+    cx.scale(s,s*q);
+    if(q<.98){cx.fillStyle='#8c3f1b';cx.beginPath();cx.arc(0,r*.07/q*Math.sqrt(1-q*q),r,0,7);cx.fill()}
+    face(cx,r,c>=0?shown:-shown);
+  }
+  cx.restore();
+}
+const flipOnce=()=>rnd()<lean?1:-1;
+const strip=()=>{$('strip').innerHTML=R.slice(-60).map(v=>v>0?'<i class="h">H</i>':'<i class="t">T</i>').join('')};
+function run(){let n=1;for(let i=R.length-1;i>0&&R[i]===R[i-1];i--)n++;return n}
+function buttons(){
+  const wait=busy||hidden!==null;
+  for(const i of ['callh','callt','ten'])$(i).disabled=wait||over;
+  $('fair').disabled=$('rigged').disabled=wait||over||R.length<20;$('fresh').hidden=!over;
+}
+function comment(){
+  const n=R.length,k=run(),calls=C.length;
+  if(k>=4)return `${k} in a row. In 20 fair flips, a run of four or more turns up about three times in four.`;
+  if(calls>=8&&calls%4===0){let ch=0;for(let i=1;i<calls;i++)ch+=C[i].c!==C[i-1].c;const hit=C.filter(a=>a.c===a.r).length;
+    return `You've been right ${hit} times out of ${calls}. You changed your call ${ch} times out of ${calls-1}. A coin changes sides about half the time.`}
+  if(n>=20)return `${n} flips: ${R.filter(v=>v>0).length} heads. Fair or rigged? You can keep flipping first.`;
+  return 'One bit of news arrived, the smallest amount there is. The other future is gone.';
+}
+function land(v,call){
+  R.push(v);if(call)C.push({c:call,r:v});strip();
+  const name=v>0?'Heads':'Tails';
+  $('say').textContent=call?(call===v?`${name}. You called it.`:`${name}. Not this time.`):name;
+  $('note').textContent=comment();busy=false;buttons();
+}
+function toss(call){
+  if(busy||over||hidden!==null)return;
+  busy=true;buttons();const v=flipOnce(),from=shown;
+  $('say').textContent='In the air. Both are still true for you.';$('note').textContent='The coin is already settled. The open question is in you.';
+  const T=calm?60:1500,turns=9,t0=performance.now();
+  const step=t=>{const u=Math.min(1,(t-t0)/T);lift=4*u*(1-u);angle=u*Math.PI*(turns*2+(v===from?0:1));draw();
+    if(u<1)return requestAnimationFrame(step);
+    angle=0;lift=0;shown=v;
+    if($('cover').checked){veil=true;hidden={v,call};busy=false;draw();buttons();
+      $('say').textContent='It landed. Does it feel different from the air?';
+      $('note').innerHTML='';const b=document.createElement('button');b.className='main';b.textContent='Uncover it';
+      const p=document.createElement('p');p.textContent='Nothing about the coin can change now. Whatever is still open is open only in you.';
+      b.onclick=()=>{const a=hidden;hidden=null;veil=false;draw();land(a.v,a.call)};$('note').append(p,b);
+    }else{draw();land(v,call)}};
+  requestAnimationFrame(step);
+}
+$('callh').onclick=()=>toss(1);$('callt').onclick=()=>toss(-1);
+$('ten').onclick=()=>{if(busy||over||hidden)return;for(let i=0;i<10;i++)R.push(flipOnce());shown=R[R.length-1];draw();strip();
+  $('say').textContent=`${R.filter(v=>v>0).length} heads in ${R.length}`;
+  $('note').textContent=R.length>=20?'Fair or rigged? You can keep flipping first.':'No calls, no suspense. The same news, and it hardly lands.';buttons()};
+function verdict(saysFair){
+  over=true;const fair=lean===.5,n=R.length,h=R.filter(v=>v>0).length;
+  const lb=(a,b)=>{let s=0;for(let i=1;i<a;i++)s+=Math.log(i);for(let i=1;i<b;i++)s+=Math.log(i);for(let i=1;i<a+b;i++)s-=Math.log(i);return s};
+  const odds=Math.exp(lb(h+1,n-h+1)-n*Math.log(.5));
+  $('say').textContent=saysFair===fair?`Right. It was ${fair?'fair':'rigged'}.`:`No. It was ${fair?'fair':'rigged'}.`;
+  const why=fair?'':` It landed ${lean>.5?'heads':'tails'} three times in four.`;
+  $('note').textContent=`${why} Your ${n} flips gave ${h} heads. `.trimStart()+(odds>=20?'That is strong evidence of rigging, enough for a careful watcher to speak up.':odds>=3?'That leans toward rigged, but a careful watcher would still be waiting.':odds>1/3?'That could go either way, so any feeling of being sure came from you.':'That leans toward fair.');
+  buttons();
+}
+$('fair').onclick=()=>verdict(true);$('rigged').onclick=()=>verdict(false);
+$('fresh').onclick=()=>{newCoin();strip();$('say').textContent='Call it before it flips';$('note').textContent='A new coin. It may be fair, or it may be rigged.';draw();buttons()};
+const roCoin=new ResizeObserver(draw);roCoin.observe(cv);document.fonts?.ready.then(draw);
+
+/* ---- the brain's timeline ---- */
+$('time').innerHTML=[
+ [0,1.2,'The result can be seen','The coin has stopped. Its future was fixed when it left the thumb.',''],
+ [80,200,'First responses','These happen even for things people never notice.',''],
+ [200,300,'Good or bad for you?','The brain already answers differently to a loss than to a gain.',''],
+ [270,300,'You notice','At about 270 ms, the brain’s response to words people saw splits from its response to words they missed.','key'],
+ [300,600,'How surprising was it?','A larger wave, and it grows with the size of the surprise.',''],
+].map(([a,b,n,t,k])=>`<div class="${k}"><b>${n}<small class="soft" style="font-weight:400;display:block">${b<2?'0 ms':a+' to '+b+' ms'}</small></b><span><u style="left:${a/6}%;width:${Math.max(1.4,(b-a)/6)}%"></u></span><p>${t}</p></div>`).join('');
+
+/* ---- the box ---- */
+const SIX=[
+ ['mirror','The mirror','Nothing reaches it. The flip crosses awareness like a picture crosses a mirror.','It fits the feeling that whatever happens, the one who watches it stays the same.','What nothing can move never reacts, so it can’t be caught reacting. It could still steer things, the way a rail steers a train, but a steady push looks the same as no push.'],
+ ['picture','The picture','There is no mirror. Consciousness is only what is in it right now, so every flip changes it.','It is the simplest, and measures of experience do follow what is being experienced.','When the contents stop, nothing should be left. That leaves no room for the feeling of always being there.'],
+ ['drips','The leak, in drips','Every flip leaves a little behind, and it stays.','It could be caught. Lasting change would be found where no memory of the flip is left.','Heads and tails mostly cancel, so 1,000 flips push like one that is 32 times bigger. And ordinary learning looks the same.'],
+ ['threshold','The leak, by threshold','Small flips never get in. A big enough one does, and it stays.','It fits sudden turning points, like the flips of awareness in section 42.','When a few events matter hugely, a slow leak looks exactly the same.'],
+ ['ocean','The ocean','The flip does change it, but it is vast, so the change is spread almost to nothing.','It fits any idea in which each mind is a small part of something vast. Nothing we know has to break.','With a million times more to move, showing it would take about 4 billion flips.'],
+ ['compass','The compass','The flip turns what consciousness points at. How much of it there is never changes.','It explains how something can clearly change while you still feel you are the same one.','It has to say what does the pointing. And a steady amount shows up in no test.'],
+];
+$('six').innerHTML=SIX.map(s=>`<div><h3>${s[1]}</h3><p>${s[2]}</p><p><b>Best case:</b> ${s[3]}</p><p><b>Worst problem:</b> ${s[4]}</p></div>`).join('');
+let kind,deep,last,resid,lane,told;
+const bx=$('box'),bc=bx.getContext('2d');
+function fresh(){kind=SIX[Math.floor(rnd()*6)][0];deep=0;last=0;resid=[];lane=[];told=false;$('verdict').innerHTML='<p>Tip: small flips first, then a huge one, then small ones again.</p>';for(const b of $('guess').children)b.disabled=false;plot()}
+function hit(size){
+  const x=(rnd()<.5?1:-1)*size,up=$('back').checked?.3:0;
+  const inside=kind==='picture'?last:kind==='ocean'?deep/1e6:kind==='drips'||kind==='threshold'?deep:0;
+  resid.push({v:.35*gauss()+up*inside,big:size>2});
+  if(kind==='drips'||kind==='ocean')deep+=.4*x;if(kind==='threshold'&&size>8)deep+=x;last=x;
+  lane.push(kind==='picture'?x:kind==='ocean'?deep/1e6:kind==='drips'||kind==='threshold'?deep:0);
+  if(resid.length>90){resid.shift();lane.shift()}
+}
+function plot(){
+  const w=bx.clientWidth,h=Math.min(430,Math.max(320,w*.8)),d=devicePixelRatio||1;
+  bx.width=w*d;bx.height=h*d;bx.style.height=h+'px';bc.setTransform(d,0,0,d,0,0);
+  const top=h*.52,mid=h*.29,low=h*.79,sx=i=>16+(w-32)*(i+.5)/Math.max(40,resid.length);
+  bc.fillStyle='#fff6ef';bc.beginPath();bc.roundRect(0,0,w,top,12);bc.fill();
+  bc.fillStyle=told?'#0b4a46':'#1b0e06';bc.beginPath();bc.roundRect(0,top+8,w,h-top-8,12);bc.fill();
+  bc.font='600 14px sans-serif';bc.fillStyle='#1b0e06';bc.textAlign='left';bc.fillText('What it reports, with the flip itself taken out',16,24);
+  bc.strokeStyle='#d9b9a2';bc.beginPath();bc.moveTo(16,mid);bc.lineTo(w-16,mid);bc.stroke();
+  const m=Math.max(2.5,...resid.map(r=>Math.abs(r.v))),sc=(top-mid-14)/m;
+  resid.forEach((r,i)=>{bc.fillStyle=r.big?'#0b4a46':'#b34f1b';bc.beginPath();bc.arc(sx(i),mid-r.v*sc,r.big?7:4,0,7);bc.fill()});
+  if(!resid.length){bc.fillStyle='#6b4a37';bc.textAlign='center';bc.fillText('No flips yet',w/2,mid-14)}
+  bc.fillStyle='#fff';bc.textAlign='left';bc.fillText('Consciousness',16,top+32);
+  if(!told){bc.textAlign='center';bc.font='400 54px serif';bc.fillText('?',w/2,low+22);return}
+  const q=Math.max(6,...lane.map(Math.abs)),s2=(h-low-14)/q;bc.strokeStyle='#ffb389';bc.lineWidth=3;bc.beginPath();
+  lane.forEach((v,i)=>{i?bc.lineTo(sx(i),low-v*s2):bc.moveTo(sx(i),low-v*s2)});if(lane.length===1)bc.lineTo(sx(0)+4,low-lane[0]*s2);bc.stroke();bc.lineWidth=1;
+}
+$('guess').innerHTML=SIX.map(s=>`<button data-k="${s[0]}">${s[1].replace('The leak, in drips','Drips').replace('The leak, by threshold','Threshold').replace('The ','').replace(/^./,c=>c.toUpperCase())}</button>`).join('');
+$('guess').onclick=e=>{const k=e.target.dataset?.k;if(!k||told)return;
+  told=true;for(const b of $('guess').children)b.disabled=true;
+  const up=$('back').checked,quiet=['mirror','ocean','compass'],name=SIX.find(s=>s[0]===kind)[1].toLowerCase(),n=resid.length;
+  let t=k===kind?`Yes, it was ${name}.`:`It was ${name}.`;
+  if(!n)t+=' You had no flips to go on, so that was a pure guess.';
+  else if(!up)t+=' Nothing was coming back up, so the reports were the same whichever one it was. Nobody could have done better than luck. Tick the box and try again.';
+  else if(quiet.includes(kind))t+=' Even with a way back, the mirror, the ocean and the compass give the same reports here. You can rule out the other three, and no more.';
+  else t+={picture:' Its sign is one odd report right after a huge flip, and then nothing.',drips:' Its sign is a small step that stays, and slow wandering.',threshold:' Its sign is a big step that stays, and only after a huge flip.'}[kind];
+  const p=document.createElement('p');p.textContent=t;$('verdict').replaceChildren(p);plot()};
+$('small').onclick=()=>{if(told)fresh();for(let i=0;i<10;i++)hit(.6+.8*rnd());plot()};
+$('huge').onclick=()=>{if(told)fresh();hit(15);plot()};
+$('back').onchange=fresh;$('next').onclick=fresh;fresh();
+const roBox=new ResizeObserver(plot);roBox.observe(bx);
+
+/* ---- keep a game going when the page updates ---- */
+const hot=self.claude?.hot;
+hot?.snapshot(()=>({lean,R,C,over,shown}));
+const start=d=>{if(d&&Array.isArray(d.R)&&d.lean){lean=d.lean;R=d.R;C=d.C||[];over=!!d.over;shown=d.shown||1;strip()}draw();buttons()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>

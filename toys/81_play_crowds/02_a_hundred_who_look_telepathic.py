@@ -1,4 +1,4 @@
-"""Level 1 - A hundred people who look telepathic and are not.
+"""Level 2 - A hundred people who look telepathic and are not.
 Status: [Established] the hundred prisoners puzzle (Gal and Miltersen 2003); the reading for tests is ours.
 
 A hundred numbered people. A hundred boxes, each hiding one number. One at a time, each may open

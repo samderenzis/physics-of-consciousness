@@ -1,4 +1,4 @@
-"""Level 1 - Past the red.
+"""Level 3 - Past the red.
 Status: [Proposed here]. The statistics are textbook; the test is ours.
 
 In 1800 Herschel spread sunlight into colours and moved a thermometer past the red end. It rose

@@ -79,8 +79,8 @@ def uncertainty_block(n=8192, span=80.0):
         out[name] = dx * dk
         print(f"{name:>18s} {dx:8.4f} {dk:10.4f} {dx * dk:9.4f} {dx * dk / FLOOR:15.2f}x")
     gab = out["gaussian (Gabor)"]
-    print(f"  the floor is {FLOOR}, and the Gaussian sits on it to within"
-          f" {max(abs(gab - FLOOR), 1e-16):.1e}, which is the grid's own arithmetic")
+    print(f"  the floor is {FLOOR}, and the Gaussian sits on it"
+          f"{', to rounding' if abs(gab - FLOOR) < 1e-9 else f' to within {abs(gab - FLOOR):.1e}'}")
     print("  no other shape reaches it, so a cortex that wanted the best joint code at all")
     print("  would have to use this one, which is what was measured thirty years later")
     assert abs(gab - FLOOR) < 1e-4, "the Gaussian window should sit on the floor"

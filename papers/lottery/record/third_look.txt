@@ -1,0 +1,10 @@
+French Loto: 1537 draws, 2017-03-06 to 2026-12-30: +0.211 give or take 0.311, from -0.30 to +0.73
+EuroMillions: 948 draws, 2016-09-27 to 2025-10-28: -0.247 give or take 0.378, from -0.87 to +0.38
+EuroMillions, up to January 2020: 349 draws, 2016-09-27 to 2020-01-28: +0.296 give or take 0.588, from -0.70 to +1.29
+EuroMillions, since February 2020: 599 draws, 2020-02-04 to 2025-10-28: -0.573 give or take 0.460, from -1.34 to +0.20
+Quiet minus other, both games weighed by precision (from quiet_days.txt and quiet_hours.txt)
+  Ap under 5, day of the draw: -0.21 give or take 0.51
+  Ap under 10, day of the draw: +0.50 give or take 0.49
+  Ap under 5, day before: -0.17 give or take 0.51
+  Ap under 5, day after: -0.32 give or take 0.50
+  ap under 5, 18 to 21 h: +0.22 give or take 0.50

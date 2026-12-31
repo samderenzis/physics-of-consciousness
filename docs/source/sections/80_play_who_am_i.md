@@ -18,12 +18,12 @@ Five toys about being somebody.
 
 $$P(\text{home})\sim e^{-r},\qquad\text{until a steady pull home reaches}\quad p=\tfrac12$$
 
-At $p=\tfrac12$ everybody comes home. $r$ is in units of the curving and $p$ in steps a step. **[E]** Both are theorems about such a space. The toy gives 35 % home from two units out, 13 % from three and under 1 % from six.
+At $p=\tfrac12$ everybody comes home. $r$ is in units of the curving. $p$ is the speed of the pull, and one half is just the speed at which the extra room carries a wanderer outward. **[E]** Both are theorems about such a space. The toy gives 35 % home from two units out, 13 % from three and under 1 % from six.
 
 ### What they suggest
 
 - **[P]** **A mind needs very little world, but it needs some (toy 80.1).** Ten glances in a hundred keep the dream well.
-- **[P]** **Halfway is overload and not a blend (toy 80.2).** With 10 or 20 memories each, the middle person has all of both. With 40 each they have about one in eight of either.
+- **[P]** **Halfway is overload and not a blend (toy 80.2).** Faded, with 10 or 20 memories each, the middle person has all of both. With 40 each they have about one in eight of either. Swapping cells one by one is harsher: with 20 each, about half come back.
 - **[S]** **A point of no return needs no barrier (toy 80.3).** People near death describe a border, being sent back, and sometimes a cord. One shape gives all three. Nothing shows that such a space is involved.
 - **[P]** **The ghost can be tried on people (toy 80.4).** Creep the delay in slowly and the ghost stays faint and never leaves. Bring it on at once and it comes, fades, and comes back when the delay is taken away.
 - **[P]** **What past-life claims would need (toy 80.5).** If nobody waits more than 16 months between lives, as in the middle case of one collection, at most 16 % of people alive today could have lived before 1850.

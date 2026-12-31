@@ -1,4 +1,4 @@
-"""Level 2 - A world that is only made where somebody looks.
+"""Level 1 - A world that is only made where somebody looks.
 Status: [Speculative] a world drawn on demand; the drawing rule is the standard one for smooth random land.
 
 Nothing exists until it is seen. Each time an explorer looks at a new spot, the world makes up its

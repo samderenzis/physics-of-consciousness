@@ -45,7 +45,8 @@ def one_equation(w, scale):
     """The five-part equation on the human wiring."""
     pull, steer = pull_and_steer(w, scale)
     one = np.ones(len(w))
-    print(f"  Largest push on the average: from the pull {np.abs(one @ pull).max():.1e}, from the steer {np.abs(one @ steer).max():.1e} (rounding).")
+    push = max(np.abs(one @ pull).max(), np.abs(one @ steer).max())
+    print(f"  Largest push on the average, from the pull or the steer: {'none, to rounding' if push < 1e-10 else f'{push:.1e}'}.")
     print("  steer / pull   cost, kT a moment   watts at body heat   fastest turning   whole settles in")
     for a in (0.0, 0.1, 0.3, 1.0):
         s, turn, settle = cost(pull, steer, a)

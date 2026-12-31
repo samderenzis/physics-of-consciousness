@@ -24,7 +24,7 @@
 The toys use one formula per idea where a quantitative test exists:
 
 - Michelson–Morley expected fringe shift: $\Delta N=\dfrac{2Lv^2}{\lambda c^2}$, with $L$ the arm length, $v$ Earth's speed through the aether, $\lambda$ the wavelength. For the 1887 set-up ($L=11$ m, $\lambda=500$ nm, $v=30$ km/s) it is 0.44 fringe; the observed shift was under about 0.02, so $v<6.4$ km/s (toy 11.1; Michelson and Morley put the shift "certainly less than the twentieth part" and "probably less than the fortieth part" of the expected one).
-- Fechner versus Stevens: $S=k\ln(I/I_0)$ versus $S=kI^{\beta}$. On simulated magnitude estimates the power law fits with $R^2$ of 0.98 to 0.996 against 0.72 to 0.90 (toy 11.2).
+- Fechner versus Stevens: $S=k\ln(I/I_0)$ versus $S=kI^{\beta}$. Real magnitude estimates follow the power law better (Stevens 1957). Toy 11.2 shows only how far apart the two are: on data made from power laws, the power law fits with $R^2$ of 0.98 to 0.996 against 0.72 to 0.90 for the logarithm.
 - Dirac: $\dfrac{e^2}{4\pi\varepsilon_0 G m_p m_e}\approx2.3\times10^{39}$ and $\dfrac{c\,t_0}{r_e}\approx4.6\times10^{40}$ agree within a factor of about 20; the implied $\dot G/G=-1/t_0\approx-7\times10^{-11}$/yr is excluded by lunar laser ranging, which gives $(4\pm9)\times10^{-13}$/yr, at about 81 standard deviations (Williams, Turyshev & Boggs 2004; toy 11.3).
 - Bohmian velocity: $\mathbf v=\dfrac{\hbar}{m}\,\mathrm{Im}\dfrac{\nabla\psi}{\psi}$. Toy 11.4 runs trajectories through a double slit: their final distribution matches $|\psi|^2$ (total-variation distance 0.038) and no trajectories cross the symmetry axis.
 - Wheeler–Feynman: $\tfrac12(R+A)+\tfrac12(R-A)=R$, with $R$ and $A$ the retarded and advanced fields; with a perfect absorber the advanced parts cancel (toy 11.5, which also shows Cramer-style transactions reproducing the Born rule).
@@ -84,7 +84,7 @@ halves the instrument is not where the work is.
 ### Evidence for
 
 - **Textbook.** **[E]** Bohmian mechanics and the transactional interpretation remain consistent with all quantum experiments.
-- **Replicated.** **[E]** Fechner's law still describes discrimination thresholds (Weber's law) reasonably well, and Russell's and Eddington's structural argument is the basis of today's Russellian monism.
+- **Replicated.** **[E]** Weber's law, on which Fechner built his own, still describes discrimination thresholds reasonably well, and Russell's and Eddington's structural argument is the basis of today's Russellian monism.
 
 ### Criticism
 
@@ -106,7 +106,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **What it shares.** Eddington and Russell are the roots of Russellian monism (sections 7 and 9). Wheeler-Feynman and Cramer are the ancestors of the retrocausal mechanism M5, and Bohm's implicate order of M2 (section 18). Pauli-Jung synchronicity is a "correlation without communication" framework (section 13). Fechner's logarithm is one of the recurring logarithms in the synthesis. Section 23 takes the Kaluza-Klein idea forward to braneworlds and holography, with today's experimental limits.
 
-**Where it conflicts.** Stevens' power law fits magnitude estimates better than Fechner's logarithm (toy 11.2). Valentini's quantum non-equilibrium, a descendant of Bohm, would allow signalling, which the no-signalling theorem of sections 13 and 20 forbids in standard quantum theory.
+**Where it conflicts.** Stevens' power law fits magnitude estimates better than Fechner's logarithm (Stevens 1957). Valentini's quantum non-equilibrium, a descendant of Bohm, would allow signalling, which the no-signalling theorem of sections 13 and 20 forbids in standard quantum theory.
 
 ### Toys
 

@@ -73,7 +73,7 @@ The pass marks were fixed and fingerprinted before any score was read (`data/sec
 
 | Version | Test | Result |
 |---|---|---|
-| Felt form | 778 awakenings of 7 sleepers ([Siclari et al. 2013](https://doi.org/10.3389/fpsyg.2013.00542)). Of those with nothing to tell, does the share saying "I was aware, but can't say of what" hold up as sleep deepens? | **Tie, leaning against.** Dreaming sleep 64 %, light sleep 65 %, deep sleep 53 %. The figures were read by eye off a chart |
+| Felt form | 778 awakenings of 7 sleepers ([Siclari et al. 2013](https://doi.org/10.3389/fpsyg.2013.00542)). Of those with nothing to tell, does the share saying "I was aware, but can't say of what" hold up as sleep deepens? | **Tie, leaning against.** Dreaming sleep 64 %, light sleep 65 %, deep sleep 53 %. The shares come from a chart of 741 of the awakenings, read twice with the same result |
 | Tide | 231,938 first scores by 164,403 people on public daily puzzles, January and February 2022. Do strangers in the same minute do better or worse together? | **Lost.** The likeness is +0.00003, with a ceiling of 0.00033 against a mark of 0.001. A common wave is under 0.027 of a guess. Planted waves of 0.05 would have shown |
 | Thread that pushes | Published limits: one electron 1 part in $10^{12}$ (section 51), two unlike superconducting junctions 2 in $10^{16}$ (Tsai et al. 1983), scanner magnets 1 in $10^{8}$ an hour | **Sunk,** if a superconductor counts as joined. No $\alpha$ passes all three. Without the magnet, $\alpha$ would have to be 10.6 or more for cortical cells |
 | Rail, Spots | nobody has the numbers | not tested |
@@ -90,7 +90,7 @@ The pass marks were fixed and fingerprinted before any score was read (`data/sec
 | The light is told more often by people who say they were closer to death, 36 to 74 % (68) | a failing visual system would do it too, and a larger study disagrees |
 | A push about 26 times the smallest useful one would still be hidden (51) | room to hide in is no evidence that something is there |
 
-**Against a form of the theory: seven.** None touches the core.
+**Against a form of the theory: eight.** None touches the core.
 
 | Found | Which form it hurts |
 |---|---|
@@ -100,6 +100,7 @@ The pass marks were fixed and fingerprinted before any score was read (`data/sec
 | Two unlike superconducting junctions agree to 2 in $10^{16}$ (here) | a push that grows with joined parts |
 | The loop remainder missed its mark twice, and a related measure missed in mice (52). Weaker than it looks, since the test set waking against a sedation in which most still told of an experience | one proposal for how it would show |
 | Of three signs of emergence, one missed, one passed and one is undecided (65) | that it announces itself as brains come near an edge |
+| Lottery players as a crowd show no lean of 1 % a ball toward the numbers to come, in about 31 billion tickets ([section 91](91-the-bets-pushed.md#91-the-bets-pushed-until-they-give)) | a finished book that anybody can read a little |
 | Some meditators report complete gaps (43). A gap can be a lost memory | a consciousness that is always felt |
 
 **So the theory hasn't been beaten, and it hasn't scored.** What lost are ways it might have shown itself. As worded it can't lose, and that is a weakness. The next step is one choice and not more data.
@@ -137,7 +138,7 @@ The pass marks were fixed and fingerprinted before any score was read (`data/sec
 
 **What only this section says.** The author's theory has one hinge. Choose that, and it becomes something a test could sink.
 
-**What it shares.** [Section 67](67-our-own-test.md#67-our-own-test-of-the-authors-view) found that the idea can't be told from the ordinary view as worded. [Section 78](78-does-the-coin-reach.md#78-does-the-coin-reach-consciousness-or-only-awareness) found that reports can't settle anything unless something comes back up. [Section 74](74-how-stable.md#74-how-stable-would-it-be-and-what-would-that-mean) found that a base which never varies brings no news. These are one finding, reached three ways, and this is where it is stated. Thread and spots are section 71's. Section 51 supplies the size of the smallest useful push. [Section 85](85-one-mind-many-judges.md#85-one-mind-many-judges) finds that none of eleven theories has a place for a small sliver.
+**What it shares.** [Section 67](67-our-own-test.md#67-our-own-test-of-the-authors-view) found that the idea can't be told from the ordinary view as worded. [Section 78](78-does-the-coin-reach.md#78-does-the-coin-reach-consciousness-or-only-awareness) found that reports can't settle anything unless something comes back up. [Section 74](74-how-stable.md#74-how-stable-would-it-be-and-what-would-that-mean) found that a base which never varies brings no news. These are one finding, reached three ways, and this is where it is stated. Thread and spots are section 71's. Section 51 supplies the size of the smallest useful push. [Section 90](90-which-to-bet-on.md#90-which-bold-ideas-to-bet-on) lists the core idea among those with no way to lose, and section 91 measures how wide each door for a returning push still is. [Section 85](85-one-mind-many-judges.md#85-one-mind-many-judges) finds that none of eleven theories has a place for a small sliver.
 
 **Where it conflicts.** With any reading of the author's words that makes the fundamental both perfectly still and the source of psychic news. Those two can't both hold, unless the still thing already holds every moment ([section 87](87-book-mark-and-passage.md#87-bolder-versions-the-book-the-mark-and-the-passage)). So it conflicts with statement 4 of section 59 on one reading and not on the other.
 

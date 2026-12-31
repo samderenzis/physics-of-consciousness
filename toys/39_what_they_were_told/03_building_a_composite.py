@@ -65,6 +65,24 @@ def threshold_block():
     return best
 
 
+def sizes_block():
+    """How many accounts a group a theme needs before it can be told from another."""
+    print()
+    print("How many accounts a theme needs, in each of two groups")
+    print()
+    z_a, z_b = 2.5758, 0.8416       # one-sided 0.005, and 80 per cent power
+    for p1, p2, label in ((0.35, 0.03, "a real theme against a rare one"),
+                          (0.35, 0.20, "a real theme against a common artefact"),
+                          (0.10, 0.03, "a rare theme against noise")):
+        mid = 0.5 * (p1 + p2)
+        top = (z_a * np.sqrt(2.0 * mid * (1.0 - mid))
+               + z_b * np.sqrt(p1 * (1.0 - p1) + p2 * (1.0 - p2))) ** 2
+        n = int(np.ceil(top / (p1 - p2) ** 2))
+        print(f"  {label:40s} {p1:4.0%} against {p2:4.0%}: {n:4d}")
+    print("  A pool of 465 splits into two groups of 232, which clears the first")
+    print("  two and not the third.")
+
+
 def conflict_block():
     """What to do where accounts disagree."""
     print()
@@ -77,7 +95,7 @@ def conflict_block():
          "the being was unidentified",
          "identification tracks the culture, the encounter does not"),
         ("the message came in words", "the message came as direct knowing",
-         "nobody has published the split, so neither side has a number"),
+         "the only count found is section 68's 13 people"),
     )
     for a, b, note in pairs:
         print(f"  \"{a}\"")
@@ -115,6 +133,7 @@ def main(quick=False):
     print()
     rows = union_block(quick)
     best = threshold_block()
+    sizes_block()
     conflicts = conflict_block()
     kinds = honesty_block()
 

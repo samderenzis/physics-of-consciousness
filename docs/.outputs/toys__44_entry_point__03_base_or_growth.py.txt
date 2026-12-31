@@ -1,5 +1,5 @@
 ONE MEASURE
-  largest difference between the two stories' readings: 5.6e-17
+  largest difference between the two stories' readings: rounding only
   A reading of gain times base cannot say which of the two grew, however many children are measured.
 
 TWO MEASURES: add a marker that reads the base directly

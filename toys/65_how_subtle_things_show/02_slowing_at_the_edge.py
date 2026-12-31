@@ -66,7 +66,8 @@ def main(quick=False):
           f"{peak_mid} of {len(subs)}")
 
     vup, vmed, _vr = verdict(rows, "var")
-    print(f"    variance: up in {vup} of {len(subs)}, median change {vmed:+.0f} uV^2")
+    # the recordings store tenths of a microvolt, so the variance is a hundred times too large in uV^2
+    print(f"    variance: up in {vup} of {len(subs)}, median change {vmed / 100:+.0f} uV^2")
 
     print("  CONTROLS, added after seeing the result")
     for key, label in (("ac1_env", "autocorrelation of the amplitude envelope"),

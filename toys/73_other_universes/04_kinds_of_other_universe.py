@@ -1,4 +1,4 @@
-"""Level 1 - Eight kinds of other universe, and the author's view.
+"""Level 4 - Eight kinds of other universe, and the author's view.
 Status: [Proposed here]. The physics of each kind is described as the literature has it; the fit is this study's judgement.
 
 Each kind is asked six questions about the author's view: one vast source, consciousness a small

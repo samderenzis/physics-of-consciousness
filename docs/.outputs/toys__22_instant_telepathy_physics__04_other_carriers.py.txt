@@ -40,7 +40,7 @@ If something travels, what could it be
      at antipodes   1.961e-16 W
 
   Granted all of that, the other end still has to detect it. Taking the whole
-  20 W as radiation is nine orders more generous than the dipole figure above,
+  20 W as radiation is some 28 orders more generous than the dipole figure above,
   so what follows is a ceiling and not a claim that any such field is there.
      a plane-wave reading only holds past 1.19e+06 m at 40 Hz,
      so of the three ranges only the antipodes at 1.27e+07 m qualifies

@@ -162,7 +162,7 @@ def reconciliation_block(total):
     print("Can one coupling do both? What section 33 settled on, against this section")
     print()
     print("  Section 33 concluded the coupling must read matter without moving it,")
-    print("  because anything that moved matter would have been measured. Steering")
+    print("  because anything that moved matter enough to see would have been measured. Steering")
     print("  looks like the way out, since it supplies direction and borrows the")
     print("  energy. It is not, and the reason is the reading rather than the energy.")
     cup_bits = reading_needed(total)

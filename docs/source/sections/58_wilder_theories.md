@@ -6,7 +6,7 @@
 
 These theories leave the wiring map behind. One says that the colours we see form curved ground, and that anyone with a good screen could check it in an afternoon. One makes awareness come in whole numbers, so that it goes in steps. One draws the edge of a self as a distance in time, which puts the Moon out of reach. Others ask what a flowing now has to cost, whether a nation could share a moment, when the sky was last one room, and whether the order of a day matters to how it feels.
 
-The best of them is the walk round the colours (theory 7). It is about the shape of what people report, so it holds or fails whichever view of consciousness is right. The weakest is the sky cut into rooms (theory 12), on which no evidence bears at all.
+The best of them is the walk round the colours (theory 7). It is about the shape of what people report, so it holds or fails whichever view of consciousness is right. Its first real test missed its mark, with a lead left over ([section 92](#92-the-walk-round-the-colours-on-real-eyes)). The weakest is the sky cut into rooms (theory 12), on which no evidence bears at all.
 
 ### Core formula
 
@@ -19,7 +19,7 @@ $$\text{leftover}=\oint\omega=\iint K\,dA$$
 
 ### 7. Walk round the colours [P] (anyone could try it)
 
-**The idea.** Walk on a flat floor carrying an arrow, keep it pointing the same way, go round a circle, and it comes home as it left. Do the same on a globe and it comes home **turned**. The turn tells you the ground is curved, though you never left it. The formula colour scientists use for how different two colours look describes curved ground. So the space of colour experience should be like the globe: carry a *change* of colour ("a bit redder than this") all the way round the colour wheel, and it should not come home the same.
+**The idea.** Walk on a flat floor carrying an arrow, keep it pointing the same way, go round a circle, and it comes home as it left. Do the same on a globe and it comes home **turned**. The turn tells you the ground is curved, though you never left it. The formula colour scientists use for how different two colours look describes curved ground. So the space of colour experience should be curved too, like a globe or like a saddle: carry a *change* of colour ("a bit redder than this") all the way round the colour wheel, and it should not come home the same.
 
 **Formula.** With $g$ the metric of colour difference and $K$ its curvature,
 
@@ -27,7 +27,18 @@ $$\Delta\alpha=\oint\omega=\iint K\,dA$$
 
 $\Delta\alpha$ is the angle the arrow has turned, $\omega$ the rule for carrying it, and the right side the total curvature inside the loop.
 
-**A number.** Toy 58.1, with the industry's standard formula (CIEDE2000): a pale ring turns the arrow by 22°, a middling one by 80°, a strong one by 81 to 90°. Where you start makes no difference. The result was checked against an exact formula with one term left out ($-56.38°$ both ways).
+**A number.** Toy 58.1, with the industry's standard formula (CIEDE2000; Sharma, Wu & Dalal 2005). A plus is a turn the way you walk, as on a globe. A minus is a turn against it, as on a saddle.
+
+| how colourful the ring is (chroma) | the whole formula | without one term |
+|---|---|---|
+| 5 | $-23°$ | $-22°$ |
+| 10 | $-26°$ | $-37°$ |
+| 20 | $+49°$ | $-56°$ |
+| 30 | $-10°$ | $-80°$ |
+| 40 | $-76°$ | $-90°$ |
+| 60 | $-80°$ | $-81°$ |
+
+The one term stretches pale reds and greens. It sets the size of the turn on middling rings and even its direction, so there the formula makes no safe prediction. On strong rings the two agree: a turn of 76 to 90° against the walk. Where you start makes no difference. A second program, written apart from the toy, gives the same angles.
 
 **If it is true.**
 
@@ -36,9 +47,11 @@ $\Delta\alpha$ is the angle the arrow has turned, $\omega$ the rule for carrying
 - *It would do for feeling what Einstein did for gravity.* If what seems a force between colours, contrast, drift, one shade pulling on another, is only the ground being curved, then the laws of experience are geometry.
 - *Sounds, smells, faces and moods have shapes too.* Somewhere there may be an experience space with a hole in it, where going round brings you home changed for good.
 
-**Close to it already.** Carrying a perceived change from one stimulus to the next, and using curvature to test an observer's consistency, was set out in a United States patent (US 6,093,153), which says it would be interesting to see one such expectation tested. So the method is not ours. The predicted size of the turn for the colour wheel, and reading it as the shape of experience, were not found elsewhere in small searches. Newer work on colour geometry measures curvature but does not walk a loop.
+**Close to it already.** Carrying a perceived change from one stimulus to the next, and using curvature to test an observer's consistency, was set out in a United States patent (US 6,093,153), which says it would be interesting to see one such expectation tested. So the method is not ours. The predicted size of the turn for the colour wheel, and reading it as the shape of experience, were not found elsewhere in small searches. The curved colour plane is older still. Judd (1969) said that the ring of strong colours is about twice as long as its radius allows, which is a saddle. Farup (2014) found that a plane curved like a saddle fits judged colour differences better than the standard formulas. Neither walks a loop.
 
-**What stands against it.** Colour formulas are fitted to small differences. The turn may be a fault in the formula. Carrying a change from memory is hard, and errors pile up; walking the ring both ways would cancel the errors and double the turn.
+**What stands against it.** Colour formulas are fitted to small differences. The turn may be a fault in the formula, and one term of it is enough to turn the answer round. Carrying a change from memory is hard, and errors pile up; walking the ring both ways would cancel the errors and double the turn.
+
+**First tests on real eyes.** The turn can be worked out from people's smallest visible steps, with nobody carrying anything. On one person measured in 1942 it is undecided (section 91). On eight people measured since, it averages 3 degrees on the ring chosen beforehand, where the mark was 20. On a stronger ring all eight turn with the walk, by 122 degrees on average, which is the other way from the formula. That was seen afterwards ([section 92](#92-the-walk-round-the-colours-on-real-eyes)).
 
 ### 8. Whole-number moments [P]
 
@@ -90,9 +103,9 @@ $v$ is the speed of the link and $\tau_\text{own}\approx0.3$ s.
 
 **Formula.** The most turns a loop can keep in step, for a drive of $\mathcal A$ in units of kT per lap (Barato and Seifert 2017, a conjecture then and proved since by Ohga, Ito and Kolchinsky 2023), gives
 
-$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{turn}\ge 4\pi^2kT=39.5\,kT$$
+$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal A\,kT\ge 4\pi^2n\,kT,\qquad 39.5\,kT\ \text{at}\ n=1$$
 
-**A number.** Toy 58.5: $1.7\times10^{-19}$ J a turn at body heat, about two molecules of the cell's fuel. At rest the number is exactly zero.
+**A number.** Toy 58.5: a loop that keeps its beat for a single turn costs at least $1.7\times10^{-19}$ J a lap at body heat, about two molecules of the cell's fuel. One that keeps it for ten turns costs ten times as much on every lap. At rest the number is exactly zero.
 
 **If it is true.**
 
@@ -172,9 +185,9 @@ $$P=\sum_{k>n/2}\binom nk p^k(1-p)^{n-k}$$
 
 **Formula.**
 
-$$V=-\frac{dF}{dt}+\oint\!\!\text{term},\qquad \oint V\,dt=\iint(\nabla\times\mathbf f)\,dA$$
+$$V=-\frac{dF}{dt}+\mathbf f\cdot\frac{d\mathbf v}{dt},\qquad \oint V\,dt=\iint(\nabla\times\mathbf f)\,dA$$
 
-$F$ is unmet need, $\mathbf f$ the added turning part, and the leftover is the area the day encloses on the map of needs.
+$F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mathbf f$ the added turning part, in the units of $F$. With the $\mathbf f$ of section 56, $\tfrac r2(-v_2,v_1)$, the leftover is $r$ times the area the day encloses on the map of needs.
 
 **A number.** Toy 56.4: over 2,000 random days that end where they began, the known formula leaves at most $3\times10^{-15}$. With the new term the leftovers spread by 0.23. The same day lived in reverse leaves exactly the opposite.
 
@@ -211,7 +224,7 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 
 **17. No loop, no when.** In a chain of causes with no loop, nothing inside can compare earlier with later. Only where news comes back can there be a "before" for something. *If true:* time as we live it is not in physics at all but in loops, and each loop has its own. The universe would hold as many nows as it holds loops, with none in charge. The puzzle of why now is *now* would vanish, as "why is here *here*?" does. *Against:* a thermostat has a loop.
 
-**18. The slowest forgetters.** Physics has a speed limit on forgetting: at a temperature $T$ no system can scramble what it holds faster than $2\pi kT/\hbar$ **[E]**. At body heat that is $2.5\times10^{14}$ times a second. Black holes forget at exactly the limit. A brain cell forgets trillions of times more slowly than it is allowed to. Put everything on that one scale, and the two ends are a black hole and a mind. *If true:* a mind is matter that has almost stopped forgetting, and that is what sets it apart, not cleverness, size or carbon. Life would be the discovery of slow forgetting. And there is an odd meeting point: larger black holes forget more slowly, and one of about **15,000 suns** forgets in 0.3 s, one human moment. If anything out there keeps our time, it is one of those. *Against:* a rock forgets more slowly than either.
+**18. The slowest forgetters.** Physics has a speed limit on forgetting: at a temperature $T$ no system can scramble what it holds faster than $2\pi kT/\hbar$ **[E]**. At body heat that is $2.6\times10^{14}$ times a second. Black holes forget at exactly the limit. A brain cell forgets trillions of times more slowly than it is allowed to. Put everything on that one scale, and the two ends are a black hole and a mind. *If true:* a mind is matter that has almost stopped forgetting, and that is what sets it apart, not cleverness, size or carbon. Life would be the discovery of slow forgetting. And there is an odd meeting point: larger black holes forget more slowly, and one of about **15,000 suns** forgets in 0.3 s, one human moment. If anything out there keeps our time, it is one of those. *Against:* a rock forgets more slowly than either.
 
 **19. The hum before the note.** Theories 1 and 10 together say presence costs nothing and flow has to be paid for. Then a universe at perfect rest is not empty of presence, only of happening. *If true:* the beginning was not the start of consciousness but the start of its having something to do, and the last cold age is not its end. This is the nearest these theories come to the view of this study's author in section 59, of something fundamental that shows itself in stages. It is one picture among several, and the warning there applies: we would be guessing at the source from the only stage we can see.
 
@@ -239,7 +252,7 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 
 ### Predictions and falsifiers
 
-- **[P]** **Walk round the colours.** A few dozen people at a calibrated screen match small colour steps round the ring both ways. **Falsifier:** a turn under 10°, or the same sign both ways. It costs an afternoon.
+- **[P]** **Walk round the colours.** A few dozen people at a calibrated screen match small colour steps round a strongly coloured ring (chroma 40 or more) both ways. **Falsifier:** a turn under 10°, or the same sign both ways. It costs an afternoon.
 - **[P]** **Whole-number moments.** During slow anaesthesia, count windings of brain waves round closed paths. **Falsifier:** under half of the changes are by exactly 1, or the steps do not line up with changes in response.
 - **[P]** **Where you end.** Give trained users a robot hand with a perfectly steady delay. **Falsifier:** they come to own it at 1 s, which makes the wall habit and not law.
 - **[P]** **The paid-for now.** **Falsifier:** two states with the same energy use through their loops differ in felt time by more than 10 % while nothing else differs.
@@ -260,20 +273,22 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 - **[C]** That brains make consciousness, and nothing else does, explains anaesthesia, injury and sleep with no new parts. Theories 1, 4, 5, 12, 16 and 19 explain none of these better.
 - **[C]** Drift in the sense of place, slow thought, edges of the body and order effects in mood all have ordinary accounts in brain science. Theories 3, 6, 9 and 14 add a formula and a number to them. They do not need anything strange, and that is their strength.
 - **[P]** Theory 7 is about the structure of what people report, and holds or fails whichever view is right.
-- **[P]** The colour turn may be a fault in the industry's formula, which was fitted to small differences.
+- **[P]** The colour turn may be a fault in the industry's formula, which was fitted to small differences and whose middling rings turn one way or the other by a single term. Measured eyes don't follow it on strong rings either (section 92).
 - **[P]** None of the large numbers here, from shared moments to rooms, says that a whole of that size feels anything.
 
 ### Constraint ledger
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
-| F1 to F6 for theories 7 to 11, 13 to 15, 17 and 18 | 16 adds something spread through space that no experiment has seen | 10 pays F3 openly, 39.5 kT a turn; 12 and 19 assume presence before there were minds, for which there is no evidence |
+| F1 to F6 for theories 7 to 11, 13 to 15, 17 and 18 | 16 adds something spread through space that no experiment has seen | 10 pays F3 openly, at least 39.5 kT a lap; 12 and 19 assume presence before there were minds, for which there is no evidence |
 
 ### In light of the others
 
 **What only this section says.** The shape of colour experience can be measured from the inside by carrying a change of colour round the wheel, and the edge of a self may be a distance in time.
 
 **What it shares.** Section 21 has one mind in many, which theory 12 dates. Section 25 has the first two rungs of theory 15's ladder. Section 28 has feeling as the rate of getting better, which theory 14 adds to. Section 35 asks whether awareness steps or ramps, and theory 8 says it steps. Section 42 has sudden flips. Section 46 has links that outlast the news they carry. Section 49 has the edge set by news that returns, and maps of experience built from reports. Section 50 counts how often a record is wiped, which theory 18 gives a top speed. Section 52 has what is left after going round, which theory 7 looks for in colour. Section 54 has a picture of oneself, the first rung.
+
+**Added in version 1.15.0.** [Section 90](#90-which-bold-ideas-to-bet-on) puts the walk round the colours among the seven ideas most worth testing. Sections 91 and 92 test it.
 
 **Where it conflicts.** With section 35's account of a smooth onset, if awareness comes in whole numbers. With section 9, if the split into many minds is done by the expanding sky and not by dissociation.
 

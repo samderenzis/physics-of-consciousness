@@ -20,7 +20,7 @@ $$C=B\log_2\!\Big(1+\frac{S}{N}\Big)\quad\text{bits a second}$$
 
 - $B$: bandwidth (Hz); $S$: received signal power; $N$: noise power in that band.
 
-For a physical field from a localised source, $S$ falls with distance $r$, and $C$ collapses. How fast depends on the zone: a radiated field falls as $1/r$ in amplitude and so $1/r^2$ in power, which is the slowest any carrier manages, while a quasistatic dipole near its source falls as $1/r^3$ in amplitude and $1/r^6$ in power. Until 25 December 2026 this sentence said $1/r^2$ or faster in amplitude for every localised field, which is wrong for the radiated case and disagreed with section 22's own $1/r$ result; the correction loosens the bound in the hypothesis's favour and changes nothing below, since the brain's field at these distances is the near-zone case and falls faster still. For the hypothesised channel, $S/N$ is the same at any $r$.
+For a physical field from a localised source, $S$ falls with distance $r$, and $C$ collapses. How fast depends on the zone: a radiated field falls as $1/r$ in amplitude and so $1/r^2$ in power, which is the slowest any carrier manages, while a quasistatic dipole near its source falls as $1/r^3$ in amplitude and $1/r^6$ in power. The brain's field at these distances is the near-zone case. For the hypothesised channel, $S/N$ is the same at any $r$.
 
 **Information per forced-choice trial** with hit rate $h$ among $k$ options:
 
@@ -28,7 +28,7 @@ $$I(h)=\log_2k+h\log_2h+(1-h)\log_2\frac{1-h}{k-1}\quad\text{bits}$$
 
 For the ganzfeld figure of $h=0.32$ with $k=4$, $I=0.0178$ bits per trial: about one bit per 56 trials (toy 13.5).
 
-**What that figure assumes, which this study did not state until 25 December 2026.** The formula treats the errors as spread evenly over the three decoys, which a hit rate alone does not establish, and the assumption is not a small one: the same 32 % hit rate with every error landing on one particular decoy carries 1.10 bits a trial rather than 0.0178, sixty times more, because a systematic confusion is itself information. So 0.0178 is the information a *symmetric* channel at that hit rate carries, and it is a floor on what the published protocols could have been measuring rather than a measurement of the channel. Nothing in this study turns the other way on it: every argument that uses the figure uses it to show how little the published effect carries, and a floor is the conservative end for that purpose. What would settle it is the confusion matrix, which the published reports do not give.
+**What that figure assumes.** The formula treats the errors as spread evenly over the three decoys, which a hit rate alone does not establish, and the assumption is not a small one: the same 32 % hit rate with every error landing on one particular decoy carries 1.10 bits a trial rather than 0.0178, sixty times more, because a systematic confusion is itself information. So 0.0178 is the information a *symmetric* channel at that hit rate carries, and it is a floor on what the published protocols could have been measuring rather than a measurement of the channel. Nothing in this study turns the other way on it: every argument that uses the figure uses it to show how little the published effect carries, and a floor is the conservative end for that purpose. What would settle it is the confusion matrix, which the published reports do not give.
 
 ### What the hypothesis violates, property by property
 
@@ -53,7 +53,7 @@ The common thread is that the frameworks that stay consistent with relativity al
 ### Extrapolated properties: implications if it were true
 
 - **[P]** Physics would need a new interaction outside the Standard Model, or a preferred frame, or a revision of quantum mechanics' statistical structure.
-- **[P]** Information theory sets a scale: at 0.0178 bits per trial, a one-byte message would take about 450 trials, so even a real effect would be a weak channel unless the hit rate rose sharply with tuning.
+- **[P]** Information theory sets a scale: at 0.0178 bits per trial, a one-byte message would take about 450 trials, so even a real effect would be a weak channel unless the hit rate rose sharply with tuning. Section 41 (idea 6) puts a number on that: if random pairs score 32 % because some of their alpha rhythms happen to match, matched pairs must reach 42.6 % and pairs 6 Hz apart fall to 25.8 %, which 212 sessions an arm would show (toy 41.4).
 - **[P]** Consciousness-first and panpsychist views (sections 7 and 9) would gain a strong argument; purely local brain theories (sections 4, 5 and 6) would need extension.
 - **[P]** Privacy and security would be affected if a receiver could act without a sender's cooperation.
 
@@ -103,9 +103,9 @@ answer corrects how far one of this study's own arguments reaches.
   (toy 13.2).
 - **[P]** The reading that follows for experimenters: the reason the
   published effects survive every physical bound but one is that they carry
-  almost no information. An experiment that raised the rate by the four
-  orders of magnitude a conversation would need would put itself inside
-  reach of the detection argument, where it could be settled. At present
+  almost no information. An experiment that raised the rate a million times, to the ten
+  bits a second of a conversation, would come within four times of
+  the detection floor, where it could be settled. At present
   the only bound that constrains the claim is the one on distance.
 
 The two bounds therefore divide cleanly. Detection constrains the size of
@@ -123,11 +123,11 @@ This study's author states the claim as realtime, distance-independent telepathy
 
 **What that rules out, and why.** Each of these is excluded by the claim itself rather than by a measurement against it, which is what makes the list worth writing.
 
-- **Any light-speed carrier, for the version where the message arrives before the thought has formed.** The 550 ms lead the record reports corresponds to 164,890 km of reach, which the Earth's diameter exhausts 12.9 times over, so two people on opposite sides cannot both agree on the order of sending and receiving. Light speed is ruled out by the wording, not by an experiment.
+- **Any light-speed carrier, for the version where the message arrives before the thought has formed.** Nothing that leaves when the thought forms can arrive before it, at light speed or below. The order is not in doubt either: light covers 164,890 km in the 550 ms lead the record reports, 12.9 times the Earth's diameter, so for any two people on Earth every observer agrees that the receiving came first (section 62). Light speed is ruled out by the wording, not by an experiment. What it doesn't rule out is a signal that leaves earlier, with the brain activity that comes before the thought.
 - **The brain's own electromagnetic field.** It meets the thermal noise floor at 0.74 m for the alpha rhythm, so distance independence excludes it outright: a field carrier that works at any distance is not this field.
 - **A compact extra dimension used as a shortcut.** At the 30 µm bound the first travelling bulk mode sits at $1.590\times10^{12}$ Hz, which is $3.975\times10^{10}$ times a 40 Hz rhythm, so nothing a brain does can excite it.
 - **Entanglement on its own.** The no-signalling theorem forbids a correlation from carrying a message, however perfect the correlation. This is the firmest exclusion on the list and it is a theorem rather than a bound.
-- **Every theory that makes experience identical to local brain activity, as an account of shared experience.** That covers integrated information, global workspace, the electromagnetic field theory, free-energy accounts, and Orch OR. The distinction matters and the study keeps it: such a theory can host a channel that delivers content into a brain, which the brain then integrates, and it cannot host two people sharing one experience. So the claim's weaker reading is compatible with most of the field and its stronger reading is not compatible with any of it.
+- **Every theory that makes experience identical to local brain activity, as an account of shared experience.** That covers integrated information, global workspace, the electromagnetic field theory, free-energy accounts, and Orch OR. The distinction matters and the study keeps it: such a theory can host a channel that delivers content into a brain, which the brain then integrates, and it cannot host two people sharing one experience. So the claim's weaker reading is compatible with most of the field and its stronger reading with none of these five.
 
 **What survives, and what each then owes.** A preferred frame survives, bounded below at $10^4 c$, and owes a sidereal signature whose hour the literature does not agree on. Non-equilibrium hidden variables survive, and owe brain matter sitting 0.14 to 9.3 per cent off quantum equilibrium, which the same elements would show in any laboratory. Retrocausal formulations survive, and owe nothing, which is also why they predict nothing new. That is the whole surviving list.
 
@@ -135,19 +135,19 @@ This study's author states the claim as realtime, distance-independent telepathy
 
 **What would rule the claim out.** One observation, and it is cheaper than anything the field runs: a properly blinded high-accuracy test on a target drawn from a large answer space, under conditions the claimant endorses in advance as favourable, failing repeatedly. Full accuracy is a strong claim and strong claims are cheap to refute, which is the one advantage this version has over the hedged versions in the literature.
 
-### What "basically fully accurate" costs, and why the record cannot price it [S]
+### What "basically fully accurate" costs, and what the record can say about it [S]
 
 Accuracy is a different kind of demand from speed or range. Speed is a statement about rate, range is a statement about fall-off, and accuracy is a statement about the per-symbol error rate, which is the quantity information theory is sharpest about. Toy 13.2 prices it, and the result cuts both ways.
 
-Taken together with "realtime", the claim is far stronger than either half. At the measured 0.0178 bits a trial, the 61-bit sentence section 39 uses as its example takes 3,427 trials, which at one trial per half-hour session is 1,714 hours, or 71 days without a break, for one sentence. Delivering the same sentence within a second asks 61 bits a second, within ten seconds 6.10, within a minute 1.02. Accuracy is the harder half. For a 61-bit message to arrive intact 99 times in 100, the per-symbol error rate has to stay below $1.647\times10^{-4}$, which is one error in 6,070 symbols. That is an ordinary engineering requirement and a severe one: it is the kind of error rate a wired link meets with error correction and a noisy radio link does not meet at all.
+Taken together with "realtime", the claim is far stronger than either half. At the measured 0.0178 bits a trial, the 61-bit sentence section 39 uses as its example takes 3,427 trials, which at one trial per half-hour session is 1,713 hours, or 71 days without a break, for one sentence. Delivering the same sentence within a second asks 61 bits a second, within ten seconds 6.10, within a minute 1.02. Accuracy is the harder half. For a 61-bit message to arrive intact 99 times in 100, the per-symbol error rate has to stay below $1.647\times10^{-4}$, which is one error in 6,070 symbols. That is an ordinary engineering requirement and a severe one: it is the kind of error rate a wired link meets with error correction and a noisy radio link does not meet at all.
 
 Read as a binary channel, the measured rate is 0.89 per cent of a two-bit ceiling, which corresponds to a per-symbol error of 0.4445, or 2,698 times what the claim needs. That comparison is the one to distrust, and saying so is the point of this subsection.
 
-**The protocol ceiling.** Every protocol in the record scores by rank: the judge asks whether the right target beat the decoys, so a four-choice trial yields at most two bits however much the receiver said, and a five-target ranking at most 2.32. A receiver who described the target in forty bits of correct detail and a receiver who guessed luckily score identically, because the score is the rank and not the content. So the record caps at about two bits a trial by construction, and it cannot distinguish a two-bit channel from a 61-bit one, a span of 30.5. The claim of full accuracy is therefore neither supported nor refuted by the existing record: the instrument is not sensitive to the quantity the claim is about. That is a point in the claim's favour against the usual dismissal, and it is also why nothing in the record can be cited for it.
+**The protocol ceiling.** Nearly every protocol in the record scores by rank: the judge asks whether the right target beat the decoys, so a four-choice trial yields at most two bits however much the receiver said, and a five-target ranking at most 2.32. A receiver who described the target in forty bits of correct detail and a receiver who guessed luckily score identically, because the score is the rank and not the content. So the record caps at about two bits a trial by construction, and it cannot distinguish a two-bit channel from a 61-bit one, a span of 30.5. That is a point in the claim's favour against the usual dismissal, and it goes only so far. A receiver who was right about nearly everything would also rank the right target first nearly every time, and the positive reviews report 32 %. So the record does count against full accuracy on demand, in the people and conditions tested. What it leaves open is a channel that is accurate but rarely open, or detail that was given and then thrown away. Where features were scored from a fixed list instead, the effect shrank as the scoring got stricter (section 60).
 
-**What would settle it.** Not more trials, but a larger answer space. Naming a 20-bit target once is one chance in 1,048,576, worth ten four-choice trials in a row; a 40-bit target is one chance in $1.1\times10^{12}$, worth twenty; the 61-bit sentence is one chance in $2.3\times10^{18}$, worth 30.5. So a single clean success on a large target settles more than every forced-choice trial ever run, and the protocol change costs nothing: score the content against a prearranged symbol set, with the target drawn at random from a space of stated size and the scoring fixed before the session. The record's own best protocols already collect free-response descriptions and then throw the content away at the scoring step.
+**What would settle it.** Not more trials, but a larger answer space. Naming a 20-bit target once is one chance in 1,048,576, worth ten four-choice trials in a row; a 40-bit target is one chance in $1.1\times10^{12}$, worth twenty; the 61-bit sentence is one chance in $2.3\times10^{18}$, worth 30.5. So a single clean success on a 20-bit target is worth about 1,100 trials at the reported rate, a 61-bit one more than 3,400, and the protocol change costs nothing: score the content against a prearranged symbol set, with the target drawn at random from a space of stated size and the scoring fixed before the session. The record's own best protocols already collect free-response descriptions and then throw the content away at the scoring step.
 
-This connects to the section's existing finding rather than replacing it. A fully accurate channel owes ten four-choice trials in a row and the record holds none, so what bears on the strong claim is the record and not the physics. The accuracy pricing says where in the record to look and why the looking has never been done: the quantity was discarded by the scoring rule, in every study, for fifty years.
+This connects to the section's existing finding rather than replacing it. A fully accurate channel owes ten four-choice trials in a row and the record holds none, so what bears on the strong claim is the record and not the physics. The accuracy pricing says where in the record to look and why the looking has hardly been done: the quantity was discarded by the scoring rule in nearly every study for fifty years, Princeton's fixed lists being the exception.
 
 ### What rate would it need to be the thing people mean by it
 
@@ -166,7 +166,7 @@ one has been measured.
 - **Derived here.** **[C]** At 10 bits a second the field a receiving
   neuron would need is 0.268 mV/mm, only **3.7 times under** the measured
   detection threshold. At the 39 bits a second of ordinary speech it is
-  0.557 mV/mm, 1.8 times under. So the detection bound bites on the version
+  0.557 mV/mm, 1.8 times under. So the detection bound comes close to biting on the version
   of the claim people care about, and the published experiments sit a
   million times below it (toy 13.2).
 - **Derived here.** **[C]** That is the sharpest thing this calculation
@@ -195,7 +195,7 @@ one has been measured.
   above about 1 GHz and a tissue penetration depth of centimetres.
 - **[P]** The three readings therefore fail in three different places: the
   laboratory effect is not constrained by detection at all, the everyday
-  claim is constrained by both detection and distance, and the shared-
+  claim is ruled by distance and comes within four times of the detection floor, and the shared-
   experience claim is ruled out by the structure of a field rather than by
   its strength. An argument that treats them as one claim will be wrong
   about two of them.
@@ -213,7 +213,7 @@ already priced: 0.268 mV/mm at ten bits a second. It catches a lie,
 because a liar's belief and statement differ, and it misses a self-
 deception entirely, because there the belief is what the person holds.
 
-- **Peer-reviewed.** **[S]** The newest ganzfeld meta-analysis is a Stage 2 Registered Report covering studies from January 1974 to December 2020, and its overall effect size is about 0.08 (0.04 to 0.12) by both frequentist and Bayesian random-effects models, which is roughly half the 0.142 the 2010 analysis reported for 1997 to 2008. It passed four publication-bias tests, a cumulative meta-analysis and a meta-regression on year of publication found no decline, and two moderators bear directly on this study: selected participants gave almost three times the effect size of unselected ones, and tasks simulating telepathic communication gave twice the effect size of tasks asking participants to guess a target (Tressoldi and Storm 2024, read in full). The first moderator is the selection result section 32 reaches independently; the second is the person-against-place distinction that section's anchor subsection sets out.
+- **Peer-reviewed.** **[S]** **What the record says about selection.** The newest ganzfeld meta-analysis is a Stage 2 Registered Report covering studies from January 1974 to December 2020, and its overall effect size is about 0.08 (0.04 to 0.12) by both frequentist and Bayesian random-effects models, which is roughly half the 0.142 the 2010 analysis reported for 1997 to 2008. It passed four publication-bias tests, a cumulative meta-analysis and a meta-regression on year of publication found no decline, and two moderators bear directly on this study: selected participants gave almost three times the effect size of unselected ones, and tasks simulating telepathic communication gave twice the effect size of tasks asking participants to guess a target (Tressoldi and Storm 2024, read in full). The first moderator is the selection result section 32 reaches independently; the second is the person-against-place distinction that section's anchor subsection sets out.
 - **Peer-reviewed.** **[E]** The nearest real instrument reads continuous
   language from functional MRI and recovers the meaning of perceived
   speech, imagined speech and silent video. It also fails in the way that
@@ -224,9 +224,9 @@ deception entirely, because there the belief is what the person holds.
   concealed information from functional MRI was 100% accurate in single
   participants, and fell to 33% when those participants used covert
   countermeasures they had been trained in (Ganis et al. 2011, according
-  to PubMed). A review of the field for a legal readership found it not
-  ready for the uses being marketed (Farah et al. 2014, according to
-  PubMed).
+  to PubMed). A review of the field reports that at least three courts in the
+  United States had been asked to accept such scans as evidence, and closes
+  with advice on policy (Farah et al. 2014, abstract read).
 - **Derived here.** **[C]** So the one working readout of thought is
   defeated by a person deciding not to help, which is the exact opposite
   of what the claim asserts. That is evidence about instruments and not
@@ -392,7 +392,7 @@ transcripts already exist.
 **The gaps, and what each would add.** Six, each holding whatever the mechanism is. Rank scoring
 throws away most of what was recorded, which the paragraph above prices. Trial order was not
 controlled, so the priming effect that raises detection for seconds after a trial sits
-uncontrolled in the record (section 14). Timing and physiology were not logged, so the claim
+uncontrolled in the record (section 14). Timing and physiology were seldom logged, so the claim
 that the viewer's state matters cannot be checked against anything. Pool sizes stayed small,
 capping the alphabet. Feedback was never varied systematically, so the principle the programmes
 leaned on hardest is the one their data cannot address. And no instrument stood at the target
@@ -425,18 +425,18 @@ Two readings, and the section should state both. The model survives in its gener
 
 ### The decisive experiment
 
-A test that would convince both sides needs: preregistration of hypotheses and analysis; a sequential test fixed in advance (toy 13.5 uses Wald's SPRT between $h=0.25$ and $h=0.32$, with a median of about 300 trials, a 0.9 % false-accept rate and 99.2 % power); targets chosen by a hardware random-number generator after the receiver's response is locked; sender in a Faraday cage at varied distances; independent blind judging; multiple labs including sceptics (adversarial collaboration); and open data. One requirement in that list is a timing requirement and is worth stating as a number, because the literature never does: "after the receiver's response is locked" is an ordering between two sites, and establishing it needs a clock good to a fraction of a trial, not to a fraction of a sample. Any ordinary network clock clears that by about three thousand, so what a paper has to publish is the measured offset between its two sites rather than the clock's specification, since the network time protocol's own specification quotes an accuracy for a fast local network and none for the public Internet (section 62's Protocol A, toy 62.4). Each framework above predicts a different pattern: a field predicts fall-off with distance and shielding; non-local signalling predicts no fall-off; correlation-only models predict effects that vanish when the design forces a usable channel.
+A test that would convince both sides needs: preregistration of hypotheses and analysis; a sequential test fixed in advance (toy 13.5 uses Wald's SPRT between $h=0.25$ and $h=0.32$, with a median of about 300 trials, a 0.9 % false-accept rate and 99.2 % power); targets drawn by a hardware random-number generator once sender and receiver are apart, shown to the sender alone, and opened to anyone else only after the receiver's response is locked; sender in a Faraday cage at varied distances; independent blind judging; multiple labs including sceptics (adversarial collaboration); and open data. One requirement in that list is a timing requirement and is worth stating as a number, because the literature never does: that the target was drawn before the response and opened after it is an ordering between two sites, and establishing it needs a clock good to a fraction of a trial, not to a fraction of a sample. Any ordinary network clock clears that by about three thousand, so what a paper has to publish is the measured offset between its two sites rather than the clock's specification, since the network time protocol's own specification quotes an accuracy for a fast local network and none for the public Internet (section 62's Protocol A, toy 62.4). Each framework above predicts a different pattern: a field predicts fall-off with distance and shielding; non-local signalling predicts no fall-off; correlation-only models predict effects that vanish when the design forces a usable channel.
 
 ### Predictions and falsifiers
 
 - **[S]** If real and field-like: effects fall with distance and with shielding. The shielding half has to name a band, because a copper screen takes 0.2 dB off a 10 Hz field and 65.7 dB off 1 MHz (toy 62.3), so a screened-room null tests radio and not the band a brain produces.
 - **[S]** If real and non-local: effects independent of distance, shielding and possibly time order. Both halves of that were asserted in print in 1976, but on separations that were never varied inside one protocol (section 62).
 - **[C]** If an artefact: effects shrink toward chance as preregistration, sample size and blinding improve. This is what the record shows so far.
-- **[S]** **Falsifier for the full-accuracy claim, which the record cannot currently address.** For a 61-bit message to arrive intact 99 times in 100 the per-symbol error rate must stay below $1.647\times10^{-4}$, one error in 6,070 symbols. No protocol in the record measures a per-symbol error rate, because rank scoring caps a four-choice trial at two bits however much the receiver said, so the record cannot tell a two-bit channel from a 61-bit one. The test is a target drawn from a space of stated size with the content scored against a prearranged symbol set, scoring fixed before the session: one clean success on a 20-bit target is worth ten four-choice trials in a row, and on the 61-bit sentence 30.5. A clean failure at high accuracy on a large space, repeated, finishes the strong claim; continued success at two bits a trial says nothing about it either way.
+- **[S]** **Falsifier for the full-accuracy claim, which the record addresses only in part.** For a 61-bit message to arrive intact 99 times in 100 the per-symbol error rate must stay below $1.647\times10^{-4}$, one error in 6,070 symbols. A 32 % hit rate already counts against full accuracy on demand. It says nothing about a channel that is rarely open, because rank scoring caps a four-choice trial at two bits however much the receiver said and measures no per-symbol error rate. The test is a target drawn from a space of stated size with the content scored against a prearranged symbol set, scoring fixed before the session: one clean success on a 20-bit target is worth ten four-choice trials in a row, and on the 61-bit sentence 30.5. A clean failure at high accuracy on a large space, repeated, finishes the strong claim; continued success at two bits a trial says nothing about it either way.
 
 ### Physics the mechanism rests on **[E]**
 
-- **[E]** No physics supports a mechanism: section 13's list of what the hypothesis violates shows that entanglement cannot carry a message (no-signalling), that known fields fall off with distance, and that a receiver needs a physical change caused by a source. The physics reviewed there is established; it is evidence about the constraints, not for the effect.
+- **[E]** No physics supports a mechanism: this section's list of what the hypothesis violates shows that entanglement cannot carry a message (no-signalling), that known fields fall off with distance, and that a receiver needs a physical change caused by a source. The physics reviewed there is established; it is evidence about the constraints, not for the effect.
 
 ### Empirical support for the effect **[C/S]**
 
@@ -453,12 +453,12 @@ A test that would convince both sides needs: preregistration of hypotheses and a
 - **The paper reports two figures that do not quite agree.** Its Stouffer $z$ of 0.70 implies a hit rate of 25.88 %, while its mean effect size of 0.013 across the 30 studies implies $z=0.45$ and a rate of 25.56 %, 0.31 points apart. The gap is what one expects when studies of unequal size are combined two ways, by summing $z$ scores and by averaging per-study effect sizes, and it is small beside the difference the count makes; it is recorded because the two give different bounds, 27.93 % and 27.62 % (toy 13.3, **Derived here**).
 - **Remote viewing.** Marks & Kammann (1978) found cues in the SRI transcripts that judges could use. In the 1995 review Ray Hyman concluded the effect had not been demonstrated and that its "usefulness for intelligence gathering is questionable" (Hyman 1995). The report itself concluded the programme had not produced useful intelligence, and it was closed (Mumford, Rose & Goslin 1995; see section 18).
 - **Precognition.** Three exact replications of Bem's work by Ritchie, Wiseman & French (2012) found nothing. This case helped start psychology's replication reforms.
-- **Transparent Psi Project.** Kekecs et al. (2023): 37,836 preregistered trials, hit rate 49.89 % against 50 % chance, 99.75 % confidence interval 49.1 to 50.7, verified against the follow-up project's own table; its participant count is given as 2,115 by a search result and is not verified at either paper; the authors conclude the data support the null. With a uniform prior on $[0.5,1]$ the toy gets a Bayes factor of about 218 for the null (toy 13.3).
+- **Transparent Psi Project.** Kekecs et al. (2023): 37,836 preregistered trials, hit rate 49.89 % against 50 % chance, 99.75 % confidence interval 49.1 to 50.7, verified against the follow-up project's own table; 2,115 people gave valid data to the main analysis; the authors conclude the data support the null. With a uniform prior on $[0.5,1]$ the toy gets a Bayes factor of about 218 for the null (toy 13.3).
 - **The target pool.** Nearly every protocol here, this section's included, draws its target from a pool of four. That pool supplies almost all of the work of picking out one target from the world, so these results test a far smaller claim than the one usually made from them, and they cannot distinguish a channel of fixed capacity from a selection the size of the pool. [Section 32](#32-if-knowing-reached-past-events-and-the-distant-present-what-record-would-be-read) works that out, with what it would take to settle.
 
 Toys 13.3 and 13.4 show why the record looks as it does. Detecting a true 32 % rate at one-sided $\alpha=0.005$ needs 465 trials for 80 % power by the usual normal approximation, 482 by exact counting (toy 41.5), and 724 for 95 %; many early studies had far fewer. And when the true rate is exactly 25 %, checking the p-value every 10 trials and stopping at the first $p<0.05$ raises the false-positive rate from 4.4 % to 18.5 %, and if only significant studies are published, the pooled published hit rate is about 39 %. Publishing all studies brings it back to 25 %.
 
-Section 18 takes remote viewing of the past and the distant present further: why such viewing would feel like being there, six mechanisms that would make a view located and how each would show in the data, the psychic-detective and mediumship studies, how detail is scored, and a two-arm blind protocol that practitioners can run as collaborators. Section 20 reviews the wider psychology record (precognition, presentiment, intention and random generators, the Global Consciousness Project) with toys that reproduce each effect from null data, and a bilking design that any real influence from the future must pass.
+Section 18 takes remote viewing of the past and the distant present further: why such viewing would feel like being there, six mechanisms that would make a view located and how each would show in the data, the psychic-detective and mediumship studies, how detail is scored, and a two-arm blind protocol that practitioners can run as collaborators. Section 20 reviews the wider psychology record (precognition, presentiment, intention and random generators, the Global Consciousness Project) with toys that reproduce each effect from null data, and says why the plain way to catch an influence from the future, working against it, measures nothing.
 
 ### Constraint ledger
 
@@ -470,7 +470,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 ### In light of the others
 
-**What only this view says.** Treated as if true, telepathy is a channel between minds; this section states exactly what that would violate (no-signalling, relativity, the energy cost of information, field fall-off) and which frameworks could hold it only as correlation without communication (weak quantum theory, Lucadou). It is the only section with a decisive multi-lab design for information passing between people.
+**What only this view says.** Treated as if true, telepathy is a channel between minds; this section states exactly what that would violate (no-signalling, relativity, the energy cost of information, field fall-off) and which frameworks could hold it only as correlation without communication (weak quantum theory, Lucadou). It sets out the first of the study's decisive multi-lab designs for information passing between people; section 62 carries the fuller one.
 
 **What it shares.** Section 9 reads telepathy as re-association inside one mind. Section 18's mechanism M4 turns viewing the past into telepathy with a witness, and its protocol uses the same statistics. Section 20 extends the publication-bias toy to whole literatures. Pauli-Jung synchronicity (section 11) and ER=EPR (section 12) are correlations that send no message. Section 22 asks what physics would have to give up if the effect were instant at any distance, and section 62 designs the test that separates the candidate mechanisms.
 

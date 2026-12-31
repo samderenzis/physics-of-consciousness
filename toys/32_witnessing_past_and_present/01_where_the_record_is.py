@@ -48,7 +48,7 @@ TARGETS = [
     ("a battle 2000 years ago, 1000 km away", 1.0e6, 2000 * YEAR),
     ("the far side of the Earth, 1 second ago", 1.27e7, 1.0),
     ("the Moon, 1 second ago", 3.844e8, 1.0),
-    ("Mars at its mean distance, now", 1.5 * AU, 0.0),
+    ("Mars, about 1.5 AU from Earth, now", 1.5 * AU, 0.0),
     ("Proxima Centauri b, 2 years ago", 4.246 * LY, 2 * YEAR),
     ("Proxima Centauri b, 10 years ago", 4.246 * LY, 10 * YEAR),
 ]

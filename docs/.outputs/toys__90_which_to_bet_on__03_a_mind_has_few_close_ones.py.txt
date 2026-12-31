@@ -1,0 +1,18 @@
+Soft minds: a faint link to everyone locks everyone, or does nothing
+  all links together 0.5 times the wandering: strangers agree +0.000
+  all links together 1.0 times the wandering: strangers agree +0.000
+  all links together 1.5 times the wandering: strangers agree +0.002
+  all links together 1.8 times the wandering: strangers agree +0.005
+  all links together 2.0 times the wandering: strangers agree +0.012
+  all links together 2.2 times the wandering: strangers agree +0.158
+  all links together 2.5 times the wandering: strangers agree +0.333
+  all links together 3.0 times the wandering: strangers agree +0.510
+  all links together 4.0 times the wandering: strangers agree +0.678
+  Linked to all 8.2e+09 people without locking, one link is at most 2.4e-10 of the wandering.
+  Two such people agree by 1.2e-10, and it would take 4e+20 pairs to see it.
+  linked to   1 others: agreement with each at most 0.698, seen with 13 sittings of a pair
+  linked to   2 others: agreement with each at most 0.446, seen with 32 sittings of a pair
+  linked to   5 others: agreement with each at most 0.196, seen with 161 sittings of a pair
+  linked to  15 others: agreement with each at most 0.067, seen with 1,398 sittings of a pair
+  linked to  50 others: agreement with each at most 0.020, seen with 15,462 sittings of a pair
+  linked to 150 others: agreement with each at most 0.007, seen with 139,103 sittings of a pair

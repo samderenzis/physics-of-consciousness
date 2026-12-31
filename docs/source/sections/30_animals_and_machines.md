@@ -36,7 +36,7 @@ method, for the species that matter most to the argument, and they do not behave
 schemes assume.
 
 - **Peer-reviewed.** **[E]** **The African elephant leads on one count and trails on the other, by a factor of nine.** Its brain holds 257 billion neurons, three times the human figure, but 97.5 % of them are in the cerebellum, and its cerebral cortex, of twice the mass of the human cortex, holds 5.6 billion, about a third of the human's (Herculano-Houzel et al. 2014, according to PubMed, [10.3389/fnana.2014.00046](https://doi.org/10.3389/fnana.2014.00046)). The paper's own conclusion is that the cortical count, and not the whole-brain count, is what correlates with human cognitive abilities.
-- **Peer-reviewed.** **[E]** **Five months later, in the same journal and by the same method, that conclusion was contradicted by a measurement.** The long-finned pilot whale's neocortex holds about 37.2 billion neurons, "almost twice as many as humans", alongside 127 billion glia, and the authors state plainly that the absolute number of neurons in the human neocortex is therefore not correlated with the superior cognitive abilities of humans as had been hypothesised (Mortensen et al. 2014, according to PubMed, [10.3389/fnana.2014.00132](https://doi.org/10.3389/fnana.2014.00132)). Neither paper has been withdrawn, and both are cited.
+- **Peer-reviewed.** **[E]** **Five months later, in the same journal, though by a different counting method, that conclusion was contradicted by a measurement.** The long-finned pilot whale's neocortex holds about 37.2 billion neurons, "almost twice as many as humans", alongside 127 billion glia, and the authors state plainly that the absolute number of neurons in the human neocortex is therefore not correlated with the superior cognitive abilities of humans as had been hypothesised (Mortensen et al. 2014, according to PubMed, [10.3389/fnana.2014.00132](https://doi.org/10.3389/fnana.2014.00132)). Neither paper has been withdrawn, and both are cited.
 - **Peer-reviewed.** **[E]** **Birds remove the remaining axis.** Parrot and songbird brains hold on average twice as many neurons as primate brains of the same mass, corvids and parrots put a much higher proportion of them in the pallial telencephalon, and large-brained parrots and corvids reach forebrain neuron counts equal to or greater than primates with much larger brains (Olkowicz et al. 2016, according to PubMed, [10.1073/pnas.1517131113](https://doi.org/10.1073/pnas.1517131113)).
 - **[E]** **So of the three variables on offer, not one puts a human first.** Brain mass does not, total neurons do not, and cortical or pallial neurons do not (toy 30.1, **Derived here**). This is the unit problem of section 5 in another costume: there the question was whether a null counted electrodes or patients, here it is which cell population counts, and in both cases the data cannot pick the variable and the theory has to. **[C]** A reader should take the force of this carefully. It does not show that any of these animals is more conscious than a person, and none of the three papers claims that. It shows that the quantity the indicator schemes lean on has no agreed definition that orders the species the schemes expect, so a scheme that scores it is scoring a choice.
 
@@ -72,15 +72,15 @@ This is the measurement-unit problem of [section 20](#20-surprising-results-in-p
 
 What makes this the clearest case on the page is the sizing. If unusual behaviour occurs on 5 % of ordinary days, then detecting the claimed rates needs:
 
-| Claimed on this share of pre-quake days | Monitored earthquakes needed |
-|---|---|
-| 50 % | 5 |
-| 30 % | **15** |
-| 20 % | 36 |
-| 15 % | 75 |
-| 10 % | 265 |
+| Claimed on this share of pre-quake days | Monitored earthquakes needed, exact test | By the usual approximation, which runs low |
+|---|---|---|
+| 50 % | 10 | 5 |
+| 30 % | **21** | 15 |
+| 20 % | 50 | 36 |
+| 15 % | 97 | 75 |
+| 10 % | 300 | 265 |
 
-Fifteen earthquakes with continuously monitored animals would settle the 30 % version at this study's own $\alpha = 0.005$ and 80 % power. The review holds 160 earthquakes. The record never lacked earthquakes; it lacked the 5 %.
+Twenty-one earthquakes with continuously monitored animals would settle the 30 % version at this study's own $\alpha = 0.005$ and 80 % power. The review holds 160 earthquakes. The record never lacked earthquakes; it lacked the 5 %.
 
 **5. Homing and navigation beyond the known senses.** Decades of controlled work, and the answer has largely arrived: magnetoreception and olfaction, with the mechanism of magnetic sensing still argued over in biology, including the radical-pair route that [section 12](#12-speculative-frontiers-information-geometry-and-quantum-biology) prices. Open in biochemistry, closed as an anomaly.
 
@@ -90,7 +90,7 @@ Fifteen earthquakes with continuously monitored animals would settle the 30 % ve
 
 Every case on this page with a quantitative record has either an ordinary account with a measurable signature or a live mechanism question inside ordinary science. Every case without a quantitative record is unresolved and stays unresolved however many reports accumulate, because reports without a baseline do not accumulate into evidence. They accumulate into a larger number of reports.
 
-That gives the fundamental-consciousness hypothesis a sharper statement than it had, and the sharpening is unwelcome. If the clue is a behaviour, the clue needs a baseline rate, and not one claimed animal clue in this set has one that was measured for the behaviour in question. So the honest position is not that animals show subtler clues. It is that nobody has yet measured an animal behaviour in a way that could show one, and two of the six cases could be put right for the cost of a pre-registration and fifteen earthquakes.
+That gives the fundamental-consciousness hypothesis a sharper statement than it had, and the sharpening is unwelcome. If the clue is a behaviour, the clue needs a baseline rate, and the three clues in this set that have one each come with an ordinary account of the behaviour, while the three without one cannot show anything however many reports accumulate. So the honest position is not that animals show subtler clues. It is that nobody has yet measured an animal behaviour in a way that could show one, and two of the six cases could be put right for the cost of a pre-registration and twenty-one earthquakes.
 
 ### Predictions and falsifiers
 

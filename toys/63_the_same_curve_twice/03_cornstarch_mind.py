@@ -1,4 +1,4 @@
-"""Level 2 - choking under pressure as cornstarch going solid.
+"""Level 3 - choking under pressure as cornstarch going solid.
 Status: [Proposed here] (labels as in the README's label table).
 
 Push a thick mix of cornstarch and water gently and it flows; push hard and it locks. The accepted

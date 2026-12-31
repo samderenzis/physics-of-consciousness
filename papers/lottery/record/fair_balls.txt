@@ -1,0 +1,2 @@
+French Loto: 1537 draws, chi-square 39.5 on 48, p = 0.80
+EuroMillions: 948 draws, chi-square 47.5 on 49, p = 0.53

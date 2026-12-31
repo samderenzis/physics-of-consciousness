@@ -1,0 +1,9 @@
+Do writers reach for what can't be said when they want a mystery?
+  smell   wanted at place 1, found  2 times
+  colour  wanted at place 2, found 26 times
+  sound   wanted at place 3, found 18 times
+  pain    wanted at place 4, found 13 times
+  number  wanted at place 5, found  1 times
+  rank link 0.40; win at 0.90, loss at 0.30: undecided
+  without smell 1.00: smell alone breaks the order (seen after the fact)
+  only 60 mentions in all, and people write about what they know, so this can't settle it

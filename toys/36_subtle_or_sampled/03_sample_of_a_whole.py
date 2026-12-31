@@ -35,15 +35,25 @@ QUBITS = 10
 BASES = ("Z", "X", "Y")
 
 
-def reduced_entropy(n_total, n_traced):
-    """Entropy in bits of what remains of a maximally entangled pure state.
+def nested_pairs(n_total):
+    """A pure state of n_total qubits: the first paired with the last, and so inward.
 
-    For a maximally entangled state of n_total qubits, tracing out n_traced leaves
-    a maximally mixed state on the rest whenever at least one is traced, so the
-    entropy is the smaller of what is kept and what is removed.
+    Each pair is maximally entangled, so a cut anywhere along the row severs as many
+    pairs as the shorter side has qubits.
     """
-    kept = n_total - n_traced
-    return float(min(kept, n_traced))
+    psi = np.zeros((2,) * n_total)
+    half = n_total // 2
+    for bits in np.ndindex(*(2,) * half):
+        psi[bits + bits[::-1]] = 2.0 ** (-half / 2.0)
+    return psi
+
+
+def reduced_entropy(n_total, n_traced):
+    """Entropy in bits of what remains once the last n_traced qubits are traced out."""
+    psi = nested_pairs(n_total).reshape(2 ** (n_total - n_traced), 2 ** n_traced)
+    p = np.linalg.svd(psi, compute_uv=False) ** 2
+    p = p[p > 1e-15]
+    return float(abs(np.sum(p * np.log2(p))))
 
 
 def whole_and_part_block():
@@ -65,9 +75,14 @@ def whole_and_part_block():
 def cannot_reach_block():
     """The same structure forbids reaching the rest of the whole through the part."""
     print("The bill, which the analogy usually leaves out.\n")
+    pair = nested_pairs(2)
+    rho = pair @ pair.T.conj()
+    paulis = {"Z": np.diag([1.0, -1.0]), "X": np.array([[0.0, 1.0], [1.0, 0.0]]),
+              "Y": np.array([[0.0, -1.0j], [1.0j, 0.0]])}
     halves = []
     for basis in BASES:
-        halves.append((basis, 0.5, 0.5))
+        up = float(np.real(np.trace(rho @ (np.eye(2) + paulis[basis]) / 2.0)))
+        halves.append((basis, up, 1.0 - up))
     print("  A local measurement on one half of a maximally entangled pair,")
     print("  in each of three bases:\n")
     print("    basis   outcome +1   outcome -1")

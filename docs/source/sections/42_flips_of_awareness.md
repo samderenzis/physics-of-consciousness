@@ -110,6 +110,7 @@ An old writer had the idea first. In Plutarch's dialogue on the sign of Socrates
 - **[C]** Most cases were read in later accounts and not in the original papers. The table in `data/section42_cases.csv` names the page used for each.
 - **[P]** One reader chose and coded the rows, knowing the question. The patterns are patterns in this table.
 - **[C]** English-language sources dominate.
+- **[C]** The London figures depend on who tells it. One account has 723 warnings and 18 hits, and a later review has over 3,000 warnings with about 3 % linked to an event. Toy 42.4 uses the first, because only that one says who held the hits.
 - **[C]** David Booth's crash dream of 1979 stays unconfirmed. No record from 1979 was found, and one account has the dreamed jet rolling the opposite way to the real one.
 - **[E]** A mind on an edge is a picture of a tipping system and has not been fitted to any brain. Whether brains slow down before they tip, as the picture predicts, is disputed.
 
@@ -123,7 +124,7 @@ An old writer had the idea first. In Plutarch's dialogue on the sign of Socrates
 
 **What only this section says.** The suddenness of a flip is not evidence, its content could be, and a warning may be detailed or usable but not both.
 
-**What it shares.** Section 5: ignition, and the gap between going under and coming back. Section 20: presentiment and the bilking test. Section 22: consistency rules, which gain a use here. Section 36: the filter and the slice; if a filter drops, every side of the experience should rise together. Section 37: a system 1 % from a critical point gains a large factor in response, which is the edge picture in another form. Section 41: the crowd problem applies to reason 3. Section 51: a push that acts only in rare moments is found by marking the moments beforehand.
+**What it shares.** Section 5: ignition, and the gap between going under and coming back. Section 20: presentiment. Section 62: the test in which someone acts against the forecast. Section 22: consistency rules, which gain a use here. Section 36: the filter and the slice; if a filter drops, every side of the experience should rise together. Section 37: a system 1 % from a critical point gains a large factor in response, which is the edge picture in another form. Section 41: the crowd problem applies to reason 3. Section 51: a push that acts only in rare moments is found by marking the moments beforehand.
 
 **Where it conflicts.** With section 49, whose horizon picture has no gap between going and coming back, and so has no place for a sudden flip.
 

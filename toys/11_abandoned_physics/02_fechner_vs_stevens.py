@@ -6,7 +6,9 @@ derived sensation S = k ln(I / I0) from Weber's law. Stevens (1957) found
 by magnitude estimation that S = k I^a, with exponents that differ by
 modality (about 0.33 for brightness, 0.67 for loudness, 3.5 for electric
 shock). The toy generates noisy magnitude estimates from power laws, fits
-both models and compares the variance each explains. Fechner's program
+both models and compares the variance each explains. Stevens' law must win
+here, because the data were made from it: what the toy shows is how badly a
+logarithm misses such data, not that people follow a power law. Fechner's program
 survives in psychophysics; his panpsychist "inner side" of physics did not
 gain experimental support.
 """

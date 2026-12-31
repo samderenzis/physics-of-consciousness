@@ -101,8 +101,9 @@ def observed_avalanches(stream, g, p=1.0, binw=1):
 
 # Section 19's own falsifier says the exponents are falsified if they "differ by more
 # than their errors". That phrasing is priced here, and it does not survive the pricing.
-Z_STRICT = 2.5758293035489004      # two-sided 0.005
-Z_POWER80 = 0.8416212335729143     # 80 % power
+Z_STRICT = 2.5758293035489004      # one-sided 0.005
+Z_POWER80_TOST = 1.2815515655446004  # 80 % power for an equivalence test, where both
+#                                      one-sided tests have to pass
 
 
 def exponent_error(tau, n):
@@ -110,11 +111,16 @@ def exponent_error(tau, n):
     return (tau - 1.0) / np.sqrt(n)
 
 
-def avalanches_for_margin(margin, tau=1.5, za=Z_STRICT, zb=Z_POWER80):
-    """Avalanches an arm to call two exponents the same to within a margin."""
+def avalanches_for_margin(margin, tau=1.5, za=Z_STRICT, zb=Z_POWER80_TOST):
+    """Avalanches an arm to call two exponents the same to within a margin.
+
+    Each exponent has standard error (tau - 1) / sqrt(n), so the difference of two
+    has (tau - 1) * sqrt(2 / n), and an equivalence test needs the margin to clear
+    (za + zb) of those, which gives n = 2 ((tau - 1)(za + zb) / margin)^2.
+    """
     if margin <= 0:
         return 0
-    return max(2, int(np.ceil(2.0 * (((tau - 1.0) * (za + zb)) / (2.0 * margin)) ** 2)))
+    return max(2, int(np.ceil(2.0 * (((tau - 1.0) * (za + zb)) / margin) ** 2)))
 
 
 def falsifier_block(rows, states):
@@ -143,7 +149,8 @@ def falsifier_block(rows, states):
           f" the")
     print(f"    1 % reading of {sub[2]:.2f} sits nearer the sub-critical value than the")
     print("    critical one. An equivalence test would need a margin wider than the")
-    print("    array's effect, and that margin is wider than the gap between states:")
+    print("    array's effect, and the narrowest such margin is wider than the closest")
+    print("    gap between states, though not than the widest:")
     for margin in (0.40, 0.35, 0.10, 0.05):
         print(f"      margin {margin:.2f}: {avalanches_for_margin(margin):>6d} avalanches"
               f" an arm")
@@ -209,8 +216,8 @@ def main(quick=False):
     print()
     print(f"[figure] the array moves tau by {shift:.2f}, which is {shift / spread:.0f}"
           f" times the error this section's falsifier compares against,")
-    print(f"         and a margin wide enough to absorb it costs only {needs[1]}"
-          f" avalanches an arm while meaning nothing")
+    print(f"         and the narrowest margin that still absorbs it, {0.40:.2f}, costs"
+          f" {needs[0]} avalanches an arm and admits the closest state")
 
     fig, ax = plt.subplots(1, 3, figsize=(15, 4))
     for name, (S, T) in out.items():

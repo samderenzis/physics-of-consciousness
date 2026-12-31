@@ -24,7 +24,7 @@ $$P: W\to X,\qquad D: X\to G,\qquad A: G\to W,\qquad E = D\,A\,P\ \ (\text{exper
 
 In toy 9.1 the stationary distribution is (0.563, 0.437) and the entropy rate 0.956 bits per step, matched by simulating 20,000 loops. Two agents "join" by making each one's world the other's experience; the mutual information between them falls from 1.585 bits to 0 as noise is added (toy 9.2).
 
-The fitness-beats-truth argument (Hoffman, Singh & Prakash 2015) compares a perceptual strategy that reports the true resource quantity with one tuned to payoff. When payoff is a non-monotonic function of the quantity, the payoff strategy wins: toy 9.3 gets average payoffs 0.530 versus 0.375 and drives the truth strategy below 1 % of the population in 26 generations.
+The fitness-beats-truth argument (Hoffman, Singh & Prakash 2015) compares a perceptual strategy that reports the true resource quantity with one tuned to payoff. When payoff is a non-monotonic function of the quantity, the payoff strategy wins: toy 9.3 gets average payoffs 0.530 versus 0.375 and drives the truth strategy below 1 % of the population in 27 generations. The toy is the worst case for truth: its two colours split exactly at the best quantity, so seeing "more" says nothing about payoff and the truth strategy does no better than a blind pick (0.375 is the average payoff).
 
 ### Extrapolated properties
 
@@ -57,7 +57,7 @@ The fitness-beats-truth argument (Hoffman, Singh & Prakash 2015) compares a perc
 **What this section left out.** The sharpest recent mathematics of the family, and a mistake in it.
 
 - **Preprint.** **[C]** Hoffman, Prakash and Chattopadhyay (2024 [preprint], read through a reading tool) define a smaller mind as one that watches a larger one: it takes a step only when the larger passes through its own few states. Minds then form an order under a rule much like logic. They conjecture that the smaller mind's rate of news is never above the larger's.
-- **[P]** **The conjecture is false as stated.** Three states settle it. Let 1 and 2 always lead to 3, and let 3 toss a coin between 1 and 2. The whole gets half a bit a step, because every second step is certain. The part living in 1 and 2 only gets a full bit a step. Among 20,000 random chains the part beats the whole in 19 %. What holds instead is that the part's *share of the time* times its rate is never above the whole's rate (toy 84.5). Whether the authors have since corrected it is not known here.
+- **[E]** **The conjecture is false as stated.** Three states settle it. Let 1 and 2 always lead to 3, and let 3 toss a coin between 1 and 2. The whole gets half a bit a step, because every second step is certain. The part living in 1 and 2 only gets a full bit a step. Among 20,000 random chains the part beats the whole in 19 %. What holds instead is that the part's *share of the time* times its rate is never above the whole's rate (toy 84.5). The authors' own institute has since published the same correction, with another example (*Trace Logic and Theory of Computation*, section 6.6, a working paper).
 
 **Strongest case.** It starts from the only thing nobody can doubt and doesn't have to conjure it from something else.
 
@@ -71,7 +71,7 @@ The fitness-beats-truth argument (Hoffman, Singh & Prakash 2015) compares a perc
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -79,7 +79,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 ### In light of the others
 
-**What only this view says.** Consciousness is fundamental and physics describes how it appears (Kastrup's idealism) or the interface it uses (Hoffman's conscious agents). It is the only family in which the hard problem does not arise; the problem it gets instead is decombination: why one mind appears as many separate brains, and why each view comes from one place and one moment.
+**What only this view says.** Consciousness is fundamental and physics describes how it appears (Kastrup's idealism) or the interface it uses (Hoffman's conscious agents). The hard problem does not arise in it, as it does not in illusionism (section 27) for the opposite reason; the problem it gets instead is decombination: why one mind appears as many separate brains, and why each view comes from one place and one moment.
 
 **What it shares.** IIT (section 2) treats experience as intrinsic, gives the boundary rule (exclusion) both this view and panpsychism need, and Barrett, Seth and colleagues, though critics of parts of IIT, argue that the panpsychism it implies is defensible. Panpsychism (section 7) shares Russellian monism; toy 9.5 is the panpsychist fusion toys (7.3 and 7.5) run in reverse. Section 6 agrees that perception is a model. Kastrup's dissociation strength plays the role of the coupling $\kappa$ of section 15. Telepathy becomes re-association inside one mind (section 13), and Hoffman's interface is mechanism M6 plus a selection step (section 18). Section 21 takes the same starting point to many universes. Section 23 gives decombination a geometric picture (one higher object meeting our space as separate slices), and section 24 treats the self as one observable face of a larger mind and asks what traces the rest would leave.
 
@@ -295,6 +295,9 @@ prefers (ties broken at random). Expected payoffs are estimated, then
 replicator dynamics run. The fitness-tuned interface drives the truthful one
 extinct. Hoffman reads this as evidence that perception is an interface, not
 a window on reality; critics reply that it depends on the payoff chosen.
+Here the truth strategy scores exactly what blind choice scores, because its
+one colour boundary sits at the payoff's peak, so "more" tells it nothing
+about payoff. That is built into the set-up and is the worst case for truth.
 """
 import os
 import sys
@@ -328,7 +331,7 @@ def main(quick=False):
         mean = x * pt + (1 - x) * pf
         x = x * pt / mean
         xs.append(x)
-    gen_extinct = int(np.argmax(np.array(xs) < 0.01))
+    gen_extinct = int(np.argmax(np.array(xs) < 0.01)) + 1      # xs[0] is generation 1
     print(f"replicator dynamics from 99 % truth: truth share falls below 1 % after {gen_extinct} generations")
     fig, ax = plt.subplots(figsize=(6.5, 4))
     ax.plot(xs, label="truth")
@@ -346,12 +349,12 @@ Output of `python run_toys.py 09/03 -v`:
 
 ```text
 mean payoff: truth interface 0.375, fitness interface 0.530
-replicator dynamics from 99 % truth: truth share falls below 1 % after 26 generations
+replicator dynamics from 99 % truth: truth share falls below 1 % after 27 generations
 ```
 
 !["fitness beats truth" (Mark, Marion & Hoffman 2010; Hoffman et al. 2015)](../figures/09_consciousness_first/03_fitness_beats_truth.png)
 
-*Limits:* One payoff function and two colours; does not test perception in real organisms.
+*Limits:* One payoff function and two colours, with the truth strategy's boundary at the payoff's peak, so it scores exactly what blind choice does: the worst case for truth, by construction. Does not test perception in real organisms.
 
 </details>
 

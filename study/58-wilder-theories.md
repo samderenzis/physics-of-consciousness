@@ -6,7 +6,7 @@
 
 These theories leave the wiring map behind. One says that the colours we see form curved ground, and that anyone with a good screen could check it in an afternoon. One makes awareness come in whole numbers, so that it goes in steps. One draws the edge of a self as a distance in time, which puts the Moon out of reach. Others ask what a flowing now has to cost, whether a nation could share a moment, when the sky was last one room, and whether the order of a day matters to how it feels.
 
-The best of them is the walk round the colours (theory 7). It is about the shape of what people report, so it holds or fails whichever view of consciousness is right. The weakest is the sky cut into rooms (theory 12), on which no evidence bears at all.
+The best of them is the walk round the colours (theory 7). It is about the shape of what people report, so it holds or fails whichever view of consciousness is right. Its first real test missed its mark, with a lead left over ([section 92](92-walk-on-real-eyes.md#92-the-walk-round-the-colours-on-real-eyes)). The weakest is the sky cut into rooms (theory 12), on which no evidence bears at all.
 
 ### Core formula
 
@@ -19,7 +19,7 @@ $$\text{leftover}=\oint\omega=\iint K\,dA$$
 
 ### 7. Walk round the colours [P] (anyone could try it)
 
-**The idea.** Walk on a flat floor carrying an arrow, keep it pointing the same way, go round a circle, and it comes home as it left. Do the same on a globe and it comes home **turned**. The turn tells you the ground is curved, though you never left it. The formula colour scientists use for how different two colours look describes curved ground. So the space of colour experience should be like the globe: carry a *change* of colour ("a bit redder than this") all the way round the colour wheel, and it should not come home the same.
+**The idea.** Walk on a flat floor carrying an arrow, keep it pointing the same way, go round a circle, and it comes home as it left. Do the same on a globe and it comes home **turned**. The turn tells you the ground is curved, though you never left it. The formula colour scientists use for how different two colours look describes curved ground. So the space of colour experience should be curved too, like a globe or like a saddle: carry a *change* of colour ("a bit redder than this") all the way round the colour wheel, and it should not come home the same.
 
 **Formula.** With $g$ the metric of colour difference and $K$ its curvature,
 
@@ -27,7 +27,18 @@ $$\Delta\alpha=\oint\omega=\iint K\,dA$$
 
 $\Delta\alpha$ is the angle the arrow has turned, $\omega$ the rule for carrying it, and the right side the total curvature inside the loop.
 
-**A number.** Toy 58.1, with the industry's standard formula (CIEDE2000): a pale ring turns the arrow by 22°, a middling one by 80°, a strong one by 81 to 90°. Where you start makes no difference. The result was checked against an exact formula with one term left out ($-56.38°$ both ways).
+**A number.** Toy 58.1, with the industry's standard formula (CIEDE2000; Sharma, Wu & Dalal 2005). A plus is a turn the way you walk, as on a globe. A minus is a turn against it, as on a saddle.
+
+| how colourful the ring is (chroma) | the whole formula | without one term |
+|---|---|---|
+| 5 | $-23°$ | $-22°$ |
+| 10 | $-26°$ | $-37°$ |
+| 20 | $+49°$ | $-56°$ |
+| 30 | $-10°$ | $-80°$ |
+| 40 | $-76°$ | $-90°$ |
+| 60 | $-80°$ | $-81°$ |
+
+The one term stretches pale reds and greens. It sets the size of the turn on middling rings and even its direction, so there the formula makes no safe prediction. On strong rings the two agree: a turn of 76 to 90° against the walk. Where you start makes no difference. A second program, written apart from the toy, gives the same angles.
 
 **If it is true.**
 
@@ -36,9 +47,11 @@ $\Delta\alpha$ is the angle the arrow has turned, $\omega$ the rule for carrying
 - *It would do for feeling what Einstein did for gravity.* If what seems a force between colours, contrast, drift, one shade pulling on another, is only the ground being curved, then the laws of experience are geometry.
 - *Sounds, smells, faces and moods have shapes too.* Somewhere there may be an experience space with a hole in it, where going round brings you home changed for good.
 
-**Close to it already.** Carrying a perceived change from one stimulus to the next, and using curvature to test an observer's consistency, was set out in a United States patent (US 6,093,153), which says it would be interesting to see one such expectation tested. So the method is not ours. The predicted size of the turn for the colour wheel, and reading it as the shape of experience, were not found elsewhere in small searches. Newer work on colour geometry measures curvature but does not walk a loop.
+**Close to it already.** Carrying a perceived change from one stimulus to the next, and using curvature to test an observer's consistency, was set out in a United States patent (US 6,093,153), which says it would be interesting to see one such expectation tested. So the method is not ours. The predicted size of the turn for the colour wheel, and reading it as the shape of experience, were not found elsewhere in small searches. The curved colour plane is older still. Judd (1969) said that the ring of strong colours is about twice as long as its radius allows, which is a saddle. Farup (2014) found that a plane curved like a saddle fits judged colour differences better than the standard formulas. Neither walks a loop.
 
-**What stands against it.** Colour formulas are fitted to small differences. The turn may be a fault in the formula. Carrying a change from memory is hard, and errors pile up; walking the ring both ways would cancel the errors and double the turn.
+**What stands against it.** Colour formulas are fitted to small differences. The turn may be a fault in the formula, and one term of it is enough to turn the answer round. Carrying a change from memory is hard, and errors pile up; walking the ring both ways would cancel the errors and double the turn.
+
+**First tests on real eyes.** The turn can be worked out from people's smallest visible steps, with nobody carrying anything. On one person measured in 1942 it is undecided (section 91). On eight people measured since, it averages 3 degrees on the ring chosen beforehand, where the mark was 20. On a stronger ring all eight turn with the walk, by 122 degrees on average, which is the other way from the formula. That was seen afterwards ([section 92](92-walk-on-real-eyes.md#92-the-walk-round-the-colours-on-real-eyes)).
 
 ### 8. Whole-number moments [P]
 
@@ -90,9 +103,9 @@ $v$ is the speed of the link and $\tau_\text{own}\approx0.3$ s.
 
 **Formula.** The most turns a loop can keep in step, for a drive of $\mathcal A$ in units of kT per lap (Barato and Seifert 2017, a conjecture then and proved since by Ohga, Ito and Kolchinsky 2023), gives
 
-$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{turn}\ge 4\pi^2kT=39.5\,kT$$
+$$n\lesssim\frac{\mathcal A}{4\pi^2}\quad\Rightarrow\quad E_\text{lap}=\mathcal A\,kT\ge 4\pi^2n\,kT,\qquad 39.5\,kT\ \text{at}\ n=1$$
 
-**A number.** Toy 58.5: $1.7\times10^{-19}$ J a turn at body heat, about two molecules of the cell's fuel. At rest the number is exactly zero.
+**A number.** Toy 58.5: a loop that keeps its beat for a single turn costs at least $1.7\times10^{-19}$ J a lap at body heat, about two molecules of the cell's fuel. One that keeps it for ten turns costs ten times as much on every lap. At rest the number is exactly zero.
 
 **If it is true.**
 
@@ -172,9 +185,9 @@ $$P=\sum_{k>n/2}\binom nk p^k(1-p)^{n-k}$$
 
 **Formula.**
 
-$$V=-\frac{dF}{dt}+\oint\!\!\text{term},\qquad \oint V\,dt=\iint(\nabla\times\mathbf f)\,dA$$
+$$V=-\frac{dF}{dt}+\mathbf f\cdot\frac{d\mathbf v}{dt},\qquad \oint V\,dt=\iint(\nabla\times\mathbf f)\,dA$$
 
-$F$ is unmet need, $\mathbf f$ the added turning part, and the leftover is the area the day encloses on the map of needs.
+$F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mathbf f$ the added turning part, in the units of $F$. With the $\mathbf f$ of section 56, $\tfrac r2(-v_2,v_1)$, the leftover is $r$ times the area the day encloses on the map of needs.
 
 **A number.** Toy 56.4: over 2,000 random days that end where they began, the known formula leaves at most $3\times10^{-15}$. With the new term the leftovers spread by 0.23. The same day lived in reverse leaves exactly the opposite.
 
@@ -211,7 +224,7 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 
 **17. No loop, no when.** In a chain of causes with no loop, nothing inside can compare earlier with later. Only where news comes back can there be a "before" for something. *If true:* time as we live it is not in physics at all but in loops, and each loop has its own. The universe would hold as many nows as it holds loops, with none in charge. The puzzle of why now is *now* would vanish, as "why is here *here*?" does. *Against:* a thermostat has a loop.
 
-**18. The slowest forgetters.** Physics has a speed limit on forgetting: at a temperature $T$ no system can scramble what it holds faster than $2\pi kT/\hbar$ **[E]**. At body heat that is $2.5\times10^{14}$ times a second. Black holes forget at exactly the limit. A brain cell forgets trillions of times more slowly than it is allowed to. Put everything on that one scale, and the two ends are a black hole and a mind. *If true:* a mind is matter that has almost stopped forgetting, and that is what sets it apart, not cleverness, size or carbon. Life would be the discovery of slow forgetting. And there is an odd meeting point: larger black holes forget more slowly, and one of about **15,000 suns** forgets in 0.3 s, one human moment. If anything out there keeps our time, it is one of those. *Against:* a rock forgets more slowly than either.
+**18. The slowest forgetters.** Physics has a speed limit on forgetting: at a temperature $T$ no system can scramble what it holds faster than $2\pi kT/\hbar$ **[E]**. At body heat that is $2.6\times10^{14}$ times a second. Black holes forget at exactly the limit. A brain cell forgets trillions of times more slowly than it is allowed to. Put everything on that one scale, and the two ends are a black hole and a mind. *If true:* a mind is matter that has almost stopped forgetting, and that is what sets it apart, not cleverness, size or carbon. Life would be the discovery of slow forgetting. And there is an odd meeting point: larger black holes forget more slowly, and one of about **15,000 suns** forgets in 0.3 s, one human moment. If anything out there keeps our time, it is one of those. *Against:* a rock forgets more slowly than either.
 
 **19. The hum before the note.** Theories 1 and 10 together say presence costs nothing and flow has to be paid for. Then a universe at perfect rest is not empty of presence, only of happening. *If true:* the beginning was not the start of consciousness but the start of its having something to do, and the last cold age is not its end. This is the nearest these theories come to the view of this study's author in section 59, of something fundamental that shows itself in stages. It is one picture among several, and the warning there applies: we would be guessing at the source from the only stage we can see.
 
@@ -239,7 +252,7 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 
 ### Predictions and falsifiers
 
-- **[P]** **Walk round the colours.** A few dozen people at a calibrated screen match small colour steps round the ring both ways. **Falsifier:** a turn under 10°, or the same sign both ways. It costs an afternoon.
+- **[P]** **Walk round the colours.** A few dozen people at a calibrated screen match small colour steps round a strongly coloured ring (chroma 40 or more) both ways. **Falsifier:** a turn under 10°, or the same sign both ways. It costs an afternoon.
 - **[P]** **Whole-number moments.** During slow anaesthesia, count windings of brain waves round closed paths. **Falsifier:** under half of the changes are by exactly 1, or the steps do not line up with changes in response.
 - **[P]** **Where you end.** Give trained users a robot hand with a perfectly steady delay. **Falsifier:** they come to own it at 1 s, which makes the wall habit and not law.
 - **[P]** **The paid-for now.** **Falsifier:** two states with the same energy use through their loops differ in felt time by more than 10 % while nothing else differs.
@@ -260,20 +273,22 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 - **[C]** That brains make consciousness, and nothing else does, explains anaesthesia, injury and sleep with no new parts. Theories 1, 4, 5, 12, 16 and 19 explain none of these better.
 - **[C]** Drift in the sense of place, slow thought, edges of the body and order effects in mood all have ordinary accounts in brain science. Theories 3, 6, 9 and 14 add a formula and a number to them. They do not need anything strange, and that is their strength.
 - **[P]** Theory 7 is about the structure of what people report, and holds or fails whichever view is right.
-- **[P]** The colour turn may be a fault in the industry's formula, which was fitted to small differences.
+- **[P]** The colour turn may be a fault in the industry's formula, which was fitted to small differences and whose middling rings turn one way or the other by a single term. Measured eyes don't follow it on strong rings either (section 92).
 - **[P]** None of the large numbers here, from shared moments to rooms, says that a whole of that size feels anything.
 
 ### Constraint ledger
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
-| F1 to F6 for theories 7 to 11, 13 to 15, 17 and 18 | 16 adds something spread through space that no experiment has seen | 10 pays F3 openly, 39.5 kT a turn; 12 and 19 assume presence before there were minds, for which there is no evidence |
+| F1 to F6 for theories 7 to 11, 13 to 15, 17 and 18 | 16 adds something spread through space that no experiment has seen | 10 pays F3 openly, at least 39.5 kT a lap; 12 and 19 assume presence before there were minds, for which there is no evidence |
 
 ### In light of the others
 
 **What only this section says.** The shape of colour experience can be measured from the inside by carrying a change of colour round the wheel, and the edge of a self may be a distance in time.
 
 **What it shares.** Section 21 has one mind in many, which theory 12 dates. Section 25 has the first two rungs of theory 15's ladder. Section 28 has feeling as the rate of getting better, which theory 14 adds to. Section 35 asks whether awareness steps or ramps, and theory 8 says it steps. Section 42 has sudden flips. Section 46 has links that outlast the news they carry. Section 49 has the edge set by news that returns, and maps of experience built from reports. Section 50 counts how often a record is wiped, which theory 18 gives a top speed. Section 52 has what is left after going round, which theory 7 looks for in colour. Section 54 has a picture of oneself, the first rung.
+
+**Added in version 1.15.0.** [Section 90](90-which-to-bet-on.md#90-which-bold-ideas-to-bet-on) puts the walk round the colours among the seven ideas most worth testing. Sections 91 and 92 test it.
 
 **Where it conflicts.** With section 35's account of a smooth onset, if awareness comes in whole numbers. With section 9, if the split into many minds is done by the expanding sky and not by dissociation.
 
@@ -295,9 +310,12 @@ These have no toy, or only a line of arithmetic. **[S]** and **[P]**.
 Status: [Proposed here].
 
 On a globe, an arrow carried round a loop comes back turned. The standard formula for how
-different two colours look (CIEDE2000, in its smooth form) gives colour space a shape too.
-This toy carries a small "change of colour" round a ring of hues, keeping it looking like
-the same change at every step, and prints how far it has turned when it gets home.
+different two colours look (CIEDE2000) gives colour space a shape too. This toy carries a
+small "change of colour" round a ring of hues, keeping it looking like the same change at
+every step, and prints how far it has turned when it gets home. It does so twice, with the
+whole formula and without the one term that stretches pale reds and greens, because the
+answer hangs on that term. A plus is a turn the way the walk goes, as on a globe. A minus is
+a turn against it, as on a saddle.
 """
 import os
 import sys
@@ -307,64 +325,79 @@ from _common import np, plt, quick_flag, savefig, toy_title  # noqa: E402
 from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
 
-def metric(c, h):
-    """CIEDE2000 as a local ruler at chroma c, hue h (degrees): lengths squared of a step in c, in hue, and their overlap."""
+def apart(a1, b1, a2, b2, whole=True):
+    """CIEDE2000 between two colours of the same lightness. whole=False leaves out the stretch of pale reds and greens."""
     r = np.radians
+    mean = (np.hypot(a1, b1) + np.hypot(a2, b2)) / 2
+    stretch = 0.5 * (1 - np.sqrt(mean ** 7 / (mean ** 7 + 25.0 ** 7))) if whole else 0.0
+    x1, x2 = a1 * (1 + stretch), a2 * (1 + stretch)
+    c1, c2 = np.hypot(x1, b1), np.hypot(x2, b2)
+    h1, h2 = np.degrees(np.arctan2(b1, x1)) % 360, np.degrees(np.arctan2(b2, x2)) % 360
+    turn = (h2 - h1 + 180) % 360 - 180
+    h, c = (h1 + turn / 2) % 360, (c1 + c2) / 2
     t = (1 - 0.17 * np.cos(r(h - 30)) + 0.24 * np.cos(r(2 * h)) + 0.32 * np.cos(r(3 * h + 6)) - 0.20 * np.cos(r(4 * h - 63)))
-    sc, sh = 1 + 0.045 * c, 1 + 0.015 * c * t
-    dh = min(abs(h % 360 - 275), 360 - abs(h % 360 - 275))
-    theta = 30 * np.exp(-(dh / 25) ** 2)
-    rt = -2 * np.sqrt(c ** 7 / (c ** 7 + 25.0 ** 7)) * np.sin(r(2 * theta))
-    return np.array([[1 / sc ** 2, 0.5 * rt * c / (sc * sh)], [0.5 * rt * c / (sc * sh), (c / sh) ** 2]])
+    more = (c2 - c1) / (1 + 0.045 * c)
+    hue = 2 * np.sqrt(c1 * c2) * np.sin(r(turn / 2)) / (1 + 0.015 * c * t)
+    lean = -2 * np.sqrt(c ** 7 / (c ** 7 + 25.0 ** 7)) * np.sin(r(60 * np.exp(-((h - 275) / 25) ** 2)))
+    return np.sqrt(more ** 2 + hue ** 2 + lean * more * hue)
 
 
-def christoffel(c, h):
-    """How the ruler changes from place to place, from central differences."""
-    e = 1e-3
-    g = metric(c, h)
-    d = np.array([(metric(c + e, h) - metric(c - e, h)) / (2 * e),
-                  (metric(c, h + np.degrees(e)) - metric(c, h - np.degrees(e))) / (2 * e)])
-    low = 0.5 * (np.einsum("jil->ijl", d) + np.einsum("ijl->ijl", d) - np.einsum("lij->ijl", d))
-    return np.einsum("kl,ijl->kij", np.linalg.inv(g), low)
+def ruler(a, b, whole=True, e=1e-3):
+    """The formula read as a local ruler: the size of a tiny step from each point (a, b), as a 2 by 2 table."""
+    def step(u, v):
+        return (apart(a - e * u / 2, b - e * v / 2, a + e * u / 2, b + e * v / 2, whole) / e) ** 2
+    x, y, both = step(1, 0), step(0, 1), step(1, 1)
+    cross = (both - x - y) / 2
+    return np.moveaxis(np.array([[x, cross], [cross, y]]), (0, 1), (-2, -1))
 
 
-def carry(c, start=0.0, steps=3600, end=360.0):
-    """Carry a change of chroma round the ring of hues at chroma c; return its angle to the local 'more colourful' way."""
+def carry(c, start=0.0, steps=1200, whole=True):
+    """Carry a small change of colour once round the ring at chroma c. Return how far it has turned, step by step, in degrees."""
+    e, dt = 0.02, 2 * np.pi / steps
+    t = np.radians(start) + (np.arange(steps) + 0.5) * dt
+    a, b = c * np.cos(t), c * np.sin(t)
+    d = np.stack([ruler(a + e, b, whole) - ruler(a - e, b, whole), ruler(a, b + e, whole) - ruler(a, b - e, whole)], 1) / (2 * e)
+    low = 0.5 * (np.einsum("njil->nijl", d) + np.einsum("nijl->nijl", d) - np.einsum("nlij->nijl", d))
+    rule = np.einsum("nkl,nijl->nkij", np.linalg.inv(ruler(a, b, whole)), low)
+    way = np.stack([-c * np.sin(t), c * np.cos(t)], 1) * dt
+    push = -np.einsum("nkij,nj->nki", rule, way)
+    ends = np.radians(start) + np.arange(steps + 1) * dt
+    level = np.linalg.cholesky(ruler(c * np.cos(ends), c * np.sin(ends), whole))
     v = np.array([1.0, 0.0])
-    step = np.radians(end) / steps
-    out = []
-    for i in range(steps):
-        h = start + end * (i + 0.5) / steps
-        gam = christoffel(c, h)[:, 1, :]
-        k1 = -gam @ v
-        k2 = -gam @ (v + 0.5 * step * k1)
-        v = v + step * k2
-        g = metric(c, start + end * (i + 1) / steps)
-        x, y = np.sqrt(g[0, 0]) * v[0] + g[0, 1] / np.sqrt(g[0, 0]) * v[1], np.sqrt(np.linalg.det(g) / g[0, 0]) * v[1]
-        out.append(np.arctan2(y, x))
-    return np.degrees(np.unwrap(out))
+    seen = [level[0].T @ v]
+    for m, g in zip(push, level[1:]):
+        k = m @ v
+        v = v + m @ (v + 0.5 * k)
+        seen.append(g.T @ v)
+    seen = np.array(seen)
+    angle = np.degrees(np.unwrap(np.arctan2(seen[:, 1], seen[:, 0])))
+    return angle - angle[0]
 
 
 def main(quick=False):
     print(toy_title(__file__), "\n")
-    n = 360 if quick else 1800
-    print("  On a flat page the arrow turns -360 degrees against the local direction and so comes home unturned.\n")
-    print("  how colourful the ring is (chroma)   comes home turned by")
+    print("  Three pairs from the formula's published test table come out at"
+          f" {apart(2.6772, -79.7751, 0, -82.7485):.4f}, {apart(-1.3802, -84.2814, 0, -82.7485):.4f} and"
+          f" {apart(2.5, 0, 0, -2.5):.4f} (table: 2.0425, 1.0000, 4.3065).\n")
+    n = 360 if quick else 1200
+    print("  how colourful the ring is     comes home turned by, in degrees")
+    print("  (chroma)                      whole formula     without the stretch of pale reds and greens")
     ring = np.array([5, 10, 20, 30, 40, 60])
-    turn = []
+    turn, plain = [], []
     for c in ring:
-        a = carry(float(c), steps=n)
-        turn.append(a[-1] + 360)
-        print(f"  {c:32d} {turn[-1]:20.0f} degrees")
-    spots = [carry(30.0, start=s, steps=n)[-1] + 360 for s in (0, 90, 180, 270)]
+        turn.append(carry(float(c), steps=n)[-1])
+        plain.append(carry(float(c), steps=n, whole=False)[-1])
+        print(f"  {c:8d} {turn[-1]:+34.0f} {plain[-1]:+17.0f}")
+    spots = [carry(30.0, start=s, steps=n)[-1] for s in (0, 90, 180, 270)]
     print(f"\n  Starting the walk at another hue changes the answer at chroma 30 by {max(spots) - min(spots):.1f} degrees at most.")
+    print("  One term sets the size and even the direction, so the formula alone cannot say what people would find.")
     print("  This is what the formula implies. Nobody seems to have asked people to walk it.\n")
     if quick:
         return
     fig = plt.figure(figsize=(12, 5.2))
     ax = fig.add_subplot(1, 2, 1)
-    a = np.radians(carry(30.0, steps=n))
-    hue = np.radians(np.linspace(0, 360, n))
+    a = np.radians(carry(40.0, steps=n))
+    hue = np.radians(np.linspace(0, 360, n + 1))
     from matplotlib.colors import to_hex
     def rgb(L, A, B):
         fy = (L + 16) / 116
@@ -376,7 +409,7 @@ def main(quick=False):
     for i in range(0, n, max(n // 90, 1)):
         ax.plot(30 * np.cos(hue[i]), 30 * np.sin(hue[i]), "o", ms=13, color=rgb(68, 30 * np.cos(hue[i]), 30 * np.sin(hue[i])), zorder=1)
     for i in list(range(0, n, n // 12)) + [n - 1]:
-        x, y, d = 30 * np.cos(hue[i]), 30 * np.sin(hue[i]), hue[i] + a[i]
+        x, y, d = 30 * np.cos(hue[i]), 30 * np.sin(hue[i]), a[i]
         last = i == n - 1
         ax.annotate("", (x + 13 * np.cos(d), y + 13 * np.sin(d)), (x, y),
                     arrowprops=dict(arrowstyle="-|>", lw=2.6 if last or i == 0 else 1.5, color=ORANGE if last else INK), zorder=3)
@@ -386,16 +419,16 @@ def main(quick=False):
     ax.set_ylim(-50, 50)
     ax.set_aspect("equal")
     ax.axis("off")
-    ax.set_title(f"It comes home (orange) turned by {abs(turn[3]):.0f} degrees", fontsize=10.5, loc="left", color=INK)
+    ax.set_title(f"It comes home (orange) turned by {abs(turn[4]):.0f} degrees, against the walk", fontsize=10.5, loc="left", color=INK)
     bx = fig.add_subplot(1, 2, 2)
-    size = np.abs(turn)
-    bx.plot(ring, size, "o-", color=BLUE, lw=2.2, ms=8, mec="white")
-    for c, v in zip(ring, size):
-        bx.text(c + 1, v - 8, f"{v:.0f}", fontsize=9.5, color=INK)
+    for y, colour, label in ((plain, MUTED, "without the stretch of pale reds and greens"), (turn, BLUE, "the whole formula")):
+        bx.plot(ring, y, "o-", color=colour, lw=2.2, ms=8, mec="white", label=label)
+    for c, v in zip(ring, turn):
+        bx.text(c + 1.2, v + 6, f"{v:+.0f}", fontsize=9.5, color=INK)
     bx.axhline(0, color=INK, lw=1)
-    bx.text(60, 4, "a flat colour space gives 0", ha="right", fontsize=9.5, color=MUTED)
-    bx.set_ylim(-8, size.max() * 1.15)
-    clean(bx, "how colourful the ring is (chroma)", "turned on coming home, degrees", "Pale rings turn it a little, colourful rings a lot")
+    bx.set_ylim(-110, 90)
+    bx.legend(frameon=False, fontsize=9.5, loc="upper right")
+    clean(bx, "how colourful the ring is (chroma)", "turned on coming home, degrees", "One term of the formula sets the size and the direction")
     fig.suptitle("Colour experience may have a shape you can measure by walking round it", fontsize=12)
     savefig(fig, __file__)
 
@@ -409,24 +442,26 @@ Output of `python run_toys.py 58/01 -v`:
 ```text
 Walk round the colours and see whether you come back the same 
 
-  On a flat page the arrow turns -360 degrees against the local direction and so comes home unturned.
+  Three pairs from the formula's published test table come out at 2.0425, 1.0000 and 4.3065 (table: 2.0425, 1.0000, 4.3065).
 
-  how colourful the ring is (chroma)   comes home turned by
-                                 5                  -22 degrees
-                                10                  -37 degrees
-                                20                  -56 degrees
-                                30                  -80 degrees
-                                40                  -90 degrees
-                                60                  -81 degrees
+  how colourful the ring is     comes home turned by, in degrees
+  (chroma)                      whole formula     without the stretch of pale reds and greens
+         5                                -23               -22
+        10                                -26               -37
+        20                                +49               -56
+        30                                -10               -80
+        40                                -76               -90
+        60                                -80               -81
 
   Starting the walk at another hue changes the answer at chroma 30 by 0.0 degrees at most.
+  One term sets the size and even the direction, so the formula alone cannot say what people would find.
   This is what the formula implies. Nobody seems to have asked people to walk it.
 
 ```
 
 ![walk round the colours and see whether you come back the same](../figures/58_wilder_theories/01_walk_round_colour.png)
 
-*Limits:* A prediction from a colour formula fitted to small differences. No one was tested.
+*Limits:* A prediction from a colour formula fitted to small differences. On middling rings one term of it decides the direction. No one was tested.
 
 </details>
 
@@ -446,7 +481,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, savefig, toy_title  # noqa: E402
 from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
 N, START = 80, 6
@@ -478,7 +513,7 @@ def main(quick=False):
     for q in levels:
         w = run(q, steps, copies, gen)
         runs[q] = w
-        print(f"  {q:5.2f} {w[-steps // 5:].mean():18.2f} {np.abs(w - np.round(w)).max():36.1e}")
+        print(f"  {q:5.2f} {w[-steps // 5:].mean():18.2f} {left_over(np.abs(w - np.round(w)).max()):>36s}")
     slow = runs[0.15]
     jumps = np.abs(np.diff(np.round(slow), axis=0))
     print(f"\n  At noise 0.15, {np.mean(jumps[jumps > 0] == 1):.0%} of changes are by exactly one turn, each within one step.\n")
@@ -509,11 +544,11 @@ Output of `python run_toys.py 58/02 -v`:
 Awareness that comes in whole numbers 
 
   noise   turns left (started with 6)   largest distance from a whole number
-   0.05               6.00                              2.7e-15
-   0.15               3.19                              2.7e-15
-   0.25               0.12                              2.7e-15
-   0.35              -0.04                              2.7e-15
-   0.50               0.09                              3.1e-15
+   0.05               6.00                        rounding only
+   0.15               3.19                        rounding only
+   0.25               0.12                        rounding only
+   0.35              -0.04                        rounding only
+   0.50               0.09                        rounding only
 
   At noise 0.15, 100% of changes are by exactly one turn, each within one step.
 
@@ -783,7 +818,8 @@ One presence, cut into rooms by the growing universe
 Status: [Proposed here].
 
 Anything that goes round and round without being pushed is impossible at rest temperature:
-the going round has to be paid for. Barato and Seifert (2017) conjecture the price: a wheel
+the going round has to be paid for. Barato and Seifert (2017) proposed the price, and Ohga, Ito
+and Kolchinsky (2023) proved it: a wheel
 of N steps driven by an energy A (in units of kT) keeps its beat for at most
 cot(pi/N) tanh(A/2N) / (2 pi) turns. The toy checks real little wheels against that, prices
 a felt second, and works out how often a remembered self must be rewritten to stay itself.
@@ -816,7 +852,7 @@ def beat(n, drive, gen=None):
 
 
 def bound(n, drive):
-    """The conjectured ceiling on turns kept."""
+    """The ceiling on turns kept."""
     return np.tanh(drive / (2 * n)) / np.tan(np.pi / n) / (2 * np.pi)
 
 
@@ -835,8 +871,8 @@ def main(quick=False):
         print(f"  {a:10d} {beat(100, a):31.2f} {some:23.2f} {bound(100, a):9.2f}")
     kt = KB * 310
     price = 4 * np.pi ** 2 * kt
-    print(f"\n  So one kept turn costs at least {4*np.pi**2:.1f} kT = {price:.2e} J at body heat: about {price/(20.5*kt):.1f} ATP molecules.")
-    print(f"  A brain's 20 W could pay for {20/price:.1e} kept turns a second. At rest (drive 0) the number is exactly 0.\n")
+    print(f"\n  So a loop that keeps one turn costs at least {4*np.pi**2:.1f} kT a lap = {price:.2e} J at body heat: about {price/(20.5*kt):.1f} ATP molecules.")
+    print(f"  A brain's 20 W could pay for {20/price:.1e} such laps a second. At rest (drive 0) the number is exactly 0.\n")
     bits = 80 * 365.25 * 86400
     grain = 1e-6 * 9.81 * 1e-3
     print(f"  One free bit a second for 80 years: {bits:.2e} bits, at least {bits * kt * np.log(2):.1e} J to write down,")
@@ -898,8 +934,8 @@ What a flowing now has to cost, and where its true zero is
          100                            2.34                    1.77      2.34
          400                            4.88                    2.83      4.88
 
-  So one kept turn costs at least 39.5 kT = 1.69e-19 J at body heat: about 1.9 ATP molecules.
-  A brain's 20 W could pay for 1.2e+20 kept turns a second. At rest (drive 0) the number is exactly 0.
+  So a loop that keeps one turn costs at least 39.5 kT a lap = 1.69e-19 J at body heat: about 1.9 ATP molecules.
+  A brain's 20 W could pay for 1.2e+20 such laps a second. At rest (drive 0) the number is exactly 0.
 
   One free bit a second for 80 years: 2.52e+09 bits, at least 7.5e-12 J to write down,
   1,310 times less than lifting a milligram grain by a millimetre.
@@ -916,6 +952,6 @@ What a flowing now has to cost, and where its true zero is
 
 ![what a flowing now has to cost, and where its true zero is](../figures/58_wilder_theories/05_price_of_now.png)
 
-*Limits:* The price per turn is a conjecture with numerical support. The copies model does not know what a self is stored in.
+*Limits:* The price is the least any loop can pay, and real loops pay far more. The copies model does not know what a self is stored in.
 
 </details>

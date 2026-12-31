@@ -1,4 +1,4 @@
-"""Level 1 - What goes missing.
+"""Level 3 - What goes missing.
 Status: [Proposed here]. The measured limits are published; turning them into a size for the source is ours.
 
 If other slivers lie across ours here and now, then once in a while something of ours should end up in

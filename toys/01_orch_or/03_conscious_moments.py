@@ -8,6 +8,8 @@ For linear growth this gives t* = sqrt(2 hbar / (e r)), so the moment rate
 rises as sqrt(r): faster recruitment gives faster "frames" of experience.
 Runs that do not reach the threshold within t_max are counted as misses
 (NaN), not as t_max, so they cannot bias the mean; the miss fraction is printed.
+Some 10^11 tubulins join in each run, so the randomness averages out and every
+run at one rate takes the same time: the moments here have no spread.
 """
 import os
 import sys
@@ -39,7 +41,7 @@ def main(quick=False):
         mean = np.nanmean(t)
         print(f"rate x{f:<4}: mean moment {mean*1e3:6.2f} ms (theory {theory*1e3:6.2f} ms)"
               f" -> {1/mean:5.1f} Hz; missed threshold in {miss:.1%} of runs")
-        ax.hist(t[~np.isnan(t)] * 1e3, bins=40, alpha=0.55, color=col, label=f"recruitment x{f}")
+        ax.hist(t[~np.isnan(t)] * 1e3, bins=np.arange(0, 61, 1.0), alpha=0.7, color=col, label=f"recruitment x{f}")
     ax.set(xlabel="time to self-collapse (ms)", ylabel="count", title="Orch OR moment durations")
     ax.legend()
     savefig(fig, __file__)

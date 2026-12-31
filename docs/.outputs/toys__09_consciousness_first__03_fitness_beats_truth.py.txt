@@ -1,2 +1,2 @@
 mean payoff: truth interface 0.375, fitness interface 0.530
-replicator dynamics from 99 % truth: truth share falls below 1 % after 26 generations
+replicator dynamics from 99 % truth: truth share falls below 1 % after 27 generations

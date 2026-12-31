@@ -94,8 +94,8 @@ def main(quick=False):
     for name, k in folds:
         print(f"  {name:26s} {k:.2f}")
     mid, dens, slope = noise_colour(4000 if quick else 40000, g)
-    print(f"even random activity on the pitch map sounds like noise falling {slope:.2f} dB per octave "
-          f"(1/f noise falls {-10 * np.log10(2):.2f}, the hiss of an untuned set 0)")
+    print(f"even random activity on the pitch map sounds like noise falling {-slope:.2f} dB per octave "
+          f"(1/f noise falls {10 * np.log10(2):.2f}, the hiss of an untuned set 0)")
     y1, child = review_share(0, 1), review_share(LIFE_YEARS - 20, LIFE_YEARS)
     even = 20 / LIFE_YEARS
     print(f"a front sweeping a {LIFE_YEARS:.0f}-year life spends {100 * y1:.0f} % of the review on the last year "

@@ -40,7 +40,7 @@ Section 10 records this study's author describing a component that knows you exi
 
 - **Peer-reviewed.** **[E]** Metacognitive efficiency varies between people and tasks and can be measured with meta-d′ (Maniscalco & Lau 2012).
 - **Peer-reviewed.** **[C]** Lau and Passingham (2006) found a masking condition with matched performance but different visibility, with the difference in mid-dorsolateral prefrontal cortex (area 46). Rounis et al. (2010) found that theta-burst TMS to dorsolateral prefrontal cortex lowered metacognitive efficiency with performance held steady.
-- **Replicated.** **[C]** Blindsight patients can discriminate above chance while wagering as if guessing (Persaud, McLeod & Cowey 2007).
+- **Replicated.** **[C]** Blindsight patients can discriminate above chance, and one did so while wagering as if guessing (Persaud, McLeod & Cowey 2007, a single patient).
 
 ### Criticism
 

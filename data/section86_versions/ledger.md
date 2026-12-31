@@ -6,13 +6,13 @@ One reader made these calls. They should be checked by a second.
 
 ## In one line
 
-**Nothing yet counts for the theory over the ordinary view. Seven results count against forms of it, and none against the core. The core as worded can't lose, which is a weakness and not a strength.**
+**Nothing yet counts for the theory over the ordinary view. Eight results count against forms of it, and none against the core. The core as worded can't lose, which is a weakness and not a strength.**
 
 | Count | Pieces |
 |---|---|
 | for, where the ordinary view doesn't expect it | 0 |
 | a lead, not counted | 3 |
-| against a form of it | 7 |
+| against a form of it | 8 |
 | nothing either way | the rest |
 
 ## Leads (not counted)
@@ -33,6 +33,7 @@ One reader made these calls. They should be checked by a second.
 | Test T6 (86) | two very different superconducting joints agree to 2 parts in 10 million billion | a push on everything that grows with the number of joined parts |
 | Neither matter nor energy (52) | the loop remainder missed its mark twice (p 0.07 and 0.15), and 1 of 17 mice in a later look | one proposal for how it would show. **Weaker than first thought:** the test set waking against a sedation in which 24 of 29 clear answers told of an experience |
 | How subtle things show (65) | of three tests, one missed, one passed, one undecided | "it announces itself as brains get near the edge" |
+| The lottery crowd (91), added on 31 December 2026 for version 1.15.0 | 1,537 French draws and 948 EuroMillions draws: no sign that players lean toward the numbers to come, and 1 % a ball shared by all tickets is ruled out | a finished book that anybody can read a little |
 | Meditators (43) | some people report complete gaps | consciousness that is always felt. Untested: a gap can be a lost memory |
 
 ## Says nothing either way

@@ -1,6 +1,6 @@
-rho0 = 6.0: window radius   9.3 deg (formula asin(1/R) =   9.5); rays just outside wind 3.3 times at this grid (unbounded at the edge)
-rho0 = 2.0: window radius  26.4 deg (formula asin(1/R) =  26.6); rays just outside wind 3.4 times at this grid (unbounded at the edge)
-rho0 = 0.5: window radius  63.4 deg (formula asin(1/R) =  63.4); rays just outside wind 3.4 times at this grid (unbounded at the edge)
+rho0 = 6.0: window radius   9.3 deg (formula asin(1/R) =   9.5); rays just outside wind 1.0 times at this grid (unbounded at the edge)
+rho0 = 2.0: window radius  26.4 deg (formula asin(1/R) =  26.6); rays just outside wind 1.1 times at this grid (unbounded at the edge)
+rho0 = 0.5: window radius  63.4 deg (formula asin(1/R) =  63.4); rays just outside wind 1.1 times at this grid (unbounded at the edge)
 rho0 = 0.0: window radius  89.8 deg (formula asin(1/R) =  90.0)
 the window to the other side GROWS as the throat is approached, to a full hemisphere at the throat;
 its looming rate is capped at v/b (section 15), and there is no horizon: the trip can be reversed.

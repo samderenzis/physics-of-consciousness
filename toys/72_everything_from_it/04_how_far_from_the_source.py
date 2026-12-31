@@ -1,4 +1,4 @@
-"""Level 1 - How far from the source.
+"""Level 4 - How far from the source.
 Status: [Proposed here]. The amounts are published or rounded; the measure is ours.
 
 Call something far from the source if many choices had to be made, and kept, before it could be

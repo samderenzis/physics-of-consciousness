@@ -1,5 +1,5 @@
 """Level 5 - two large unreplicated effects, and what it would take to confirm them.
-Status: [Established] for the published results, [Conjecture] for everything inferred about replication.
+Status: [Established] for the published results, [Proposed here] for everything inferred about replication.
 
 Two results bear directly on the quantum theories in sections 1 to 6, and both
 are large, small and unreplicated.

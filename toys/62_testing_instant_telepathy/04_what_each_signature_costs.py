@@ -39,7 +39,11 @@ CHANNELS = [("human button press", 30.0e-3), ("human EEG marker", 5.0e-3),
 
 
 def trials_for_offset(amplitude, jitter, z=3.0, zb=0.8416):
-    """Trials needed to resolve a timing offset of this amplitude against this per-trial jitter."""
+    """Trials needed to resolve a timing offset of this amplitude against this per-trial jitter.
+
+    The offset has to stand 3 standard errors clear, a round bar a little stricter than the
+    2.807 used elsewhere, with 80 per cent power.
+    """
     return ((z + zb) * jitter / amplitude) ** 2
 
 
@@ -69,7 +73,7 @@ def clock_requirements():
     shortest_lead = 0.200     # s, the shortest lead in the record (toy 62.2's LEADS)
     return [
         ("A, separation and shielding", 1.0,
-         "the target draw must follow the response lock, so the unit is the trial"),
+         "no target is drawn until the last answer is locked, so the unit is the trial"),
         ("C, ordering across the Earth", shortest_lead - earth_light,
          "the lead less the Earth's own crossing time"),
         ("32's moment arm", GANZFELD_SESSION_S / MOMENT_ARM_ANSWERS,
@@ -115,7 +119,7 @@ def distance_scaling_block():
     print("trials go as 1 / excess^2, so an excess falling as 1/r^n costs r^(2n) times as many trials.")
     print("The hypothesis predicts the same count at every separation, and every fall-off reading predicts")
     print("a count that explodes, so the distance arm is cheap to run and decisive either way: a flat")
-    print("series supports it, and a series that dies at 10 m has already killed the carrier readings")
+    print("series rules the carrier readings out, and one that dies by 10 m rules the hypothesis out")
 
 
 def sidereal_block():

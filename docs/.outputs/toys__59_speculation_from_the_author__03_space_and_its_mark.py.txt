@@ -23,11 +23,11 @@ In one line: space comes back from relations alone, and likeness would win from 
 Zone of silence, against 5,000 ordinary random skies:
 
   zone (degrees)   real sky   typical random sky   random skies as silent   with a hidden slope allowed
-   45 to 135             51               149                 1.6 %                      4.4 %  <- predicted
-   30 to 150             65               144                 3.9 %                      5.8 %
-   60 to 120             33               151                 0.8 %                      4.0 %
-   60 to 180             29               153                 0.1 %                      0.1 %
-   10 to 45             164               329                 5.1 %                      5.0 %
+   45 to 135             51               150                 1.8 %                      4.1 %  <- predicted
+   30 to 150             65               146                 4.2 %                      5.7 %
+   60 to 120             33               153                 1.0 %                      4.4 %
+   60 to 180             29               156                 0.1 %                      0.2 %
+   10 to 45             164               335                 5.2 %                      5.0 %
 
   Size is in millionths of a degree, squared. A small share means an unusually silent sky.
 
@@ -44,4 +44,4 @@ Tilt of the ripples in space itself: strings +0.030, ordinary inflation -0.0047 
   one perfect sky tells them apart by 1.2 errors, which is not enough
   a detector in space at one wave a second would see 4.1 times the strength under strings
 
-In one line: 1.6 % of ordinary skies are as silent at 45 to 135 degrees; tilt 1.2 errors from the sky, 4.1 times from space.
+In one line: 1.8 % of ordinary skies are as silent at 45 to 135 degrees; tilt 1.2 errors from the sky, 4.1 times from space.

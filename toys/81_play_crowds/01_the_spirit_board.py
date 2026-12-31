@@ -1,4 +1,4 @@
-"""Level 2 - Several hands on a spirit board, and the words nobody meant.
+"""Level 1 - Several hands on a spirit board, and the words nobody meant.
 Status: [Proposed here] a toy of shared small pushes; that the pushes are unconscious is standard.
 
 Every hand has a private word in mind and pushes the pointer towards the letter it expects next. The pointer comes to rest where the pushes balance and the nearest letter is
@@ -14,7 +14,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from functools import lru_cache  # noqa: E402
 
-from _common import np, plt, quick_flag, rng  # noqa: E402
+from _common import first_least, np, plt, quick_flag, rng  # noqa: E402
 from _weird import AQUA, BLUE, INK, ORANGE, blank, finish  # noqa: E402
 
 WORDS = """alone angel apple april arrow autumn baker beach bear bell bird bless blood blue boat bone book
@@ -90,7 +90,7 @@ def sitting(private, belief, reads_letters, uneven, generator):
                 sign = signs[generator.choice(len(signs), p=weight / weight.sum())]
             targets.append(PLACES[sign])
         spot = balance(np.array(targets), strength)
-        landed = SIGNS[int(np.argmin(np.hypot(*(SPOTS - spot).T)))]
+        landed = SIGNS[first_least(np.hypot(*(SPOTS - spot).T))]     # halfway between two letters, the first one
         trail.append(PLACES[landed])
         if landed == ".":
             break
@@ -101,9 +101,10 @@ def sitting(private, belief, reads_letters, uneven, generator):
 def tally(hands, belief, reads_letters, uneven, sittings, generator):
     """Shares of (somebody's word, a real word nobody had in mind, nonsense), and examples."""
     count, examples = np.zeros(3), []
-    for _ in range(sittings):
-        private = [WORDS[i] for i in generator.choice(len(WORDS), hands, replace=False)]
-        message, _ = sitting(private, belief, reads_letters, uneven, generator)
+    for seed in generator.integers(2 ** 63, size=sittings):
+        own = np.random.default_rng(seed)       # a stream for each sitting, so one letter can't change the next sitting
+        private = [WORDS[i] for i in own.choice(len(WORDS), hands, replace=False)]
+        message, _ = sitting(private, belief, reads_letters, uneven, own)
         kind = 0 if message in private else 1 if message in WORDS else 2
         count[kind] += 1
         if kind == 1:
@@ -163,7 +164,7 @@ def main(quick=False):
     b.spines["left"].set_visible(False)
     b.set_xlabel("Hands on the pointer (unequal strength)")
     b.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=1)
-    finish(fig, __file__, "With three or more hands, the board mostly spells real words that nobody had in mind")
+    finish(fig, __file__, "With four or more hands, the board mostly spells real words that nobody had in mind")
 
 
 if __name__ == "__main__":

@@ -14,7 +14,7 @@ reader who stops at Level 1 meets exactly the label and the falsifier that a rea
 through the formula meets, and because the panel is generated at build time there is no second
 copy of it to drift out of date.
 
-This is a pilot of eight concepts, not a layer over all 89 sections.
+This is a pilot of eight concepts, not a layer over all 92 sections.
 
 ### 1. Objective reduction: gravity collapsing a quantum state
 

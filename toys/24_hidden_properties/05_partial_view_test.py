@@ -86,15 +86,16 @@ INVENTORY = (
     ("the measurement step", True,
      "an added coupling to Phi is bounded by the collapse measurements, so it predicts"),
     ("Born-rule randomness", True,
-     "a bias is bounded at a hundredth of the two-path term, so a claim here is testable"),
+     "any extra interference term is bounded at a hundredth of the two-path one, so a claim here is testable"),
     ("the arrow of time", False,
      "entropy production is already what it is; naming it experience changes no expectation"),
     ("the moving now", False,
      "causal-set growth gives a becoming, but nothing differs from a block description"),
     ("entanglement and contextuality", False,
      "no-signalling means a reinterpretation adds nothing an experiment could see"),
-    ("vacuum fluctuations", False,
-     "no proposal here survived a search of the literature, so there is nothing to score"),
+    ("vacuum fluctuations", True,
+     "Keppler's zero-point-field proposal states a condition that could fail, though no"
+     " laboratory bound pins it"),
     ("symmetry breaking", False,
      "it explains structure appearing in stages and says nothing about experience"),
     ("the dark sector", False,
@@ -118,9 +119,9 @@ def already_in_the_inventory_block():
     print(f"    {len(idle)} of {len(INVENTORY)} add a name only:")
     for name, _, why in idle:
         print(f"        {name}: {why}")
-    print("    the four that predict all do so for the same reason: each already carries a")
+    print("    four of the five that predict do so for the same reason: each already carries a")
     print("    measured bound, so an identification inherits the bound and can be wrong")
-    print("    the six that do not are not refuted, they are idle, which is a different fault")
+    print("    the five that do not are not refuted, they are idle, which is a different fault")
     return len(predicts)
 
 

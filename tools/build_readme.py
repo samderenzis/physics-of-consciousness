@@ -4,19 +4,24 @@ shown is always the code that runs.
 
   python tools/build_readme.py            # rebuild everything (runs every toy to capture its output)
   python tools/build_readme.py --no-run   # rebuild without re-running toys (reuses docs/.outputs/)
+  python tools/build_readme.py --jobs 4   # the same full rebuild with four toys running at a time
+  python tools/build_readme.py --jobs 4 --json results.json   # and a record of each toy's time
 
-One output is written, generated and never edited by hand: README.md, the
-whole study in one file. Its order is: title and abstract, labels, scope and
+Everything it writes is generated and never edited by hand: README.md, the front
+page; one page a section and a few more under study/; and docs/full-study.md, the
+whole study in one file. The order is: title and abstract, labels, scope and
 stance, physics held fixed, a linked contents list by Part, the glossary and
 at-a-glance table, Parts I to IV with their sections, then the synthesis,
 open checks, how to run the toys, and the sources.
 
-The hand-written sources are docs/source/00_header.md, 01_notation.md,
+The hand-written sources are docs/source/00_front_page.md (the front page only), 00_about.md (the page about the
+study, only in study/), 00_header.md, 01_notation.md,
 02_find_your_idea.md, 03_methods.md, parts/part_N.md, sections/NN_*.md,
 04_keep_in_mind.md, 05_when_physics_had_to_catch_up.md, 06_start_here.md,
-07_reading_paths.md, 08_three_levels.md,
-90_synthesis.md, 91_claims.md, 95_open_checks.md, 96_limitations.md,
-98_running.md and 99_sources.md. Sections are grouped into three Parts (PARTS below) but keep
+07_reading_paths.md, 08_three_levels.md, 09_every_tunnel.md with tunnels.tsv,
+89_cross_links.md, 90_synthesis.md, 91_claims.md, 92_interface.md, 93_profile.md,
+94_frontier.md, 95_open_checks.md, 96_limitations.md, 97_samplers.md,
+98_running.md and 99_sources.md. Sections are grouped into four Parts (PARTS below) but keep
 their numbers, so cross-references and toy paths stay valid.
 
 Each section file may contain the marker <!-- TOYS NN -->, which is replaced
@@ -38,9 +43,13 @@ import datetime
 import glob
 import importlib.util
 import io
+import json
 import os
 import re
+import subprocess
 import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.join(ROOT, "docs")
@@ -54,7 +63,7 @@ PARTS = [
             66, 68, 69, 75, 76, 88]),
     ("III", [15, 16, 18, 19, 21, 23, 24, 36, 37, 45, 46, 47, 48, 49, 50, 51, 52,
              53, 54, 56, 57, 58, 59, 63, 64, 65, 67, 70, 71, 72, 73, 74, 77, 78,
-             86, 87, 89]),
+             86, 87, 89, 90, 91, 92]),
     ("IV", [79, 80, 81, 82]),
 ]
 
@@ -96,8 +105,52 @@ def run_toy(path):
     return "\n".join(l for l in buf.getvalue().splitlines() if not l.strip().startswith("figure ->"))
 
 
+RUN_ONE = ("import sys; sys.path.insert(0, 'tools'); import build_readme as b; "
+           "sys.stdout.write(b.run_toy(sys.argv[1]))")
+
+
+def run_apart(path):
+    """Run one toy in a process of its own, keep what it prints, and say how it went."""
+    rel, start = os.path.relpath(path, ROOT), time.time()
+    done = subprocess.run([sys.executable, "-c", RUN_ONE, path], cwd=ROOT, capture_output=True,
+                          text=True, encoding="utf-8",
+                          env=dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1"))
+    if done.returncode == 0:
+        cache = os.path.join(OUT_CACHE, rel.replace(os.sep, "__") + ".txt")
+        with open(cache, "w", encoding="utf-8") as fh:
+            fh.write(done.stdout)
+    return {"id": rel, "passed": done.returncode == 0, "seconds": round(time.time() - start, 1),
+            "error": done.stderr.strip().split("\n")[-1] if done.returncode else None}
+
+
+def run_all_toys(jobs, record=None):
+    """Run every toy once, `jobs` at a time, and keep what each prints.
+
+    One full run serves both ends: a toy that raises stops the build here, and the pages are
+    then built from what was just printed, so nothing has to run a second time.
+    """
+    paths = sorted(glob.glob(os.path.join(ROOT, "toys", "[0-9][0-9]_*", "[0-9][0-9]_*.py")))
+    os.makedirs(OUT_CACHE, exist_ok=True)
+    with ThreadPoolExecutor(jobs) as pool:
+        results = list(pool.map(run_apart, paths))
+    if record:
+        with open(record, "w", encoding="utf-8") as fh:
+            json.dump(results, fh, indent=1)
+    failed = [r for r in results if not r["passed"]]
+    print(f"{len(results) - len(failed)} of {len(results)} toys ran, {jobs} at a time")
+    for r in failed:
+        print(f"    FAILED {r['id']}: {r['error']}")
+    if failed:
+        sys.exit(1)
+
+
+def option(name):
+    """The value after a command-line option, or None."""
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else None
+
+
 def load_limits():
-    """One-line limits per toy from docs/limits.tsv, keyed 'SS/LL'."""
+    """One-line limits per toy from docs/source/limits.tsv, keyed 'SS/LL'."""
     limits = {}
     for line in open(os.path.join(SRC, "limits.tsv")):
         if line.strip() and not line.startswith("#"):
@@ -132,7 +185,7 @@ def toy_block(section_num, run, prefix=""):
         img = f"![{alt}]({prefix}{fig})\n\n" if has_fig else ""
         limit = LIMITS.get(f"{section_num}/{name[:2]}")
         if limit is None:
-            sys.exit(f"no limits line for toy {section_num}/{name[:2]} in docs/limits.tsv")
+            sys.exit(f"no limits line for toy {section_num}/{name[:2]} in docs/source/limits.tsv")
         img += f"*Limits:* {limit}\n\n"
         what = "code, output, figure" if has_fig else "code, output"
         blocks.append(
@@ -253,7 +306,7 @@ def canon_block(section_num):
     path = section_files()[int(section_num)]
     text = open(path, encoding="utf-8").read()
     title = text.split("\n", 1)[0].lstrip("# ").strip()
-    # 36 sections bold the status line and sections 37 to 39 do not, so accept both
+    # a status line may be bold or not, so accept both
     status = re.search(r"\n(\*{0,2}Status:.*?)\n\n", text, re.S)
     falsifiers = re.search(r"\n### Predictions and falsifiers\n(.*?)(?=\n### )", text, re.S)
     assert status, f"section {section_num} states no status line"
@@ -294,6 +347,9 @@ def shared_block():
 
 def main():
     run = "--no-run" not in sys.argv
+    if run and option("--jobs"):
+        run_all_toys(int(option("--jobs")), option("--json"))
+        run = False
     version, date = stamp()
     header = read("00_header.md").replace("{{VERSION}}", version).replace("{{DATE}}", date)
     title, _, rest = header.partition("\n")
@@ -306,8 +362,9 @@ def main():
         sec_text[n] = re.sub(r"<!-- TOYS (\d\d) -->", lambda m: toy_block(m.group(1), run), text).strip()
     front = [re.sub(r"<!-- CANON (\d\d) -->",
                     lambda m: canon_block(m.group(1)),
-                    read(n).replace("<!-- SHARED -->", shared_block()))
-             for n in ("06_start_here.md", "01_notation.md", "02_find_your_idea.md",
+                    re.sub(r"<!-- TUNNEL PAIRS (\w+) -->", lambda m: tunnel_pairs(m.group(1)),
+                           read(n).replace("<!-- SHARED -->", shared_block())))
+             for n in ("06_start_here.md", "09_every_tunnel.md", "01_notation.md", "02_find_your_idea.md",
                        "07_reading_paths.md", "08_three_levels.md", "04_keep_in_mind.md",
                        "05_when_physics_had_to_catch_up.md", "03_methods.md")]
     tail = [read(n) for n in ("89_cross_links.md", "90_synthesis.md", "91_claims.md", "92_interface.md",
@@ -361,174 +418,68 @@ def main():
         sys.exit(1)
 
 
-PLAYGROUND = """## What this study asks
+def tunnel_rows():
+    """docs/source/tunnels.tsv, one dictionary to a tunnel. tools/every_tunnel.py draws the pictures it names."""
+    lines = read("tunnels.tsv").rstrip("\n").split("\n")
+    keys = lines[0].split("\t")
+    return [dict(zip(keys, line.split("\t"))) for line in lines[1:]]
 
-What can established physics say about where consciousness comes from, and what can
-it not say? Eighty-nine sections take one idea each, from Orch OR and integrated
-information through the electromagnetic field theories and on to near-death reports,
-telepathy, remote viewing, hauntings, black holes, trance, stars, death and a coin flip. Each gives its idea the strongest form it has, works out what
-would have to be physically true for it to hold, and names the observation that would
-prove it wrong.
 
-It is written with AI assistance. It is a working draft, it is not peer reviewed, and
-no human specialist has read it. It does not claim to have settled anything. What it
-offers is narrower. Its numbers are meant to be traceable: each should cite a source, be
-printed by a program you can run, or show its arithmetic in the text, and [Open
-checks](study/open-checks.md) lists the ones known to fall short. Every claim says how
-well it is supported, and every figure the study has had to withdraw is still listed next
-to what replaced it.
+# The kinds a tunnel can be, in reading order, with the line that heads each on the front page.
+TUNNEL_KINDS = [
+    ("head", "Made in the head", "no outside to look at, so the other view is the brain's map, or the eye"),
+    ("way", "A way through", "a real shape, so it has a side"),
+    ("light", "Only light, bent or squeezed", "no tube at all"),
+    ("edge", "An edge or a window", "nothing to travel down"),
+]
+TUNNEL_STATE = {"open": ("✓", "Still standing"), "partly": ("◐", "Works, with a catch"), "no": ("✕", "Didn't hold up")}
 
-![Six renderings of candidate tunnel structures, five of them scored, with a chart of how the bright region changes as the observer moves inward](figures/17_tunnel_physics_comparison/05_side_by_side_and_looming.png)
 
-*Six renderings of candidate tunnel structures, each from its own optics, and the trait
-that divides them: does the bright region grow as the observer moves in, or shrink? Five
-are scored; the photon ring is a second view of the black hole rather than a candidate of
-its own. Three shrink, which rules them out if the light does grow. The cortical front and
-the wormhole both grow, and have to be separated on other traits. That conditional carries
-the weight here. One corpus has ever coded the trait: Drab (1981), where 22 of the 30
-tunnel cases that mentioned a light said it grew larger, in a sample that was not
-NDE-specific and that this study has read second-hand. The optics of each structure is
-established physics; the scoring, the comparison and the reading of the reports are this
-study's own work and open to rescoring ([section 17](study/17-tunnel-physics-comparison.md)).*
+# The play pages are served from docs/ by GitHub Pages, which is switched on by hand in the repository's settings. While it
+# is off, their address gives "not found", and the front page's first link has to go somewhere that works.
+PLAY_SITE_IS_ON = True
+PLAY_SITE = "https://samderenzis.github.io/physics-of-consciousness/"
 
-## One argument, from the equation to the falsifier
 
-The cemi field theory holds that the brain's electromagnetic field is where conscious
-information lives. That requires the field to be strong enough to affect the firing of
-the neurons producing it. This study puts that field at about 1 mV/mm.
+def front_page(draft):
+    """The front page's words, with the tunnels, the line about the draft, and the first link the site can honour."""
+    text = read("00_front_page.md")
+    start, _, rest = text.partition("<!-- PLAY SITE ON -->")
+    on, _, rest = rest.partition("<!-- PLAY SITE OFF -->")
+    off, _, rest = rest.partition("<!-- PLAY SITE END -->")
+    text = start + (on if PLAY_SITE_IS_ON else off).strip() + rest
+    if not PLAY_SITE_IS_ON:
+        text = text.replace(PLAY_SITE + "rings-to-play-with.html", "study/92-walk-on-real-eyes.md")
+    return text.replace("<!-- TUNNEL CARDS -->", tunnel_cards()).replace("<!-- DRAFT LINE -->", draft).strip()
 
-A field acts on a neuron by moving the voltage across its membrane. How far has been
-measured: 0.12 mV for each mV/mm in rat hippocampus (Bikson and colleagues 2004), and
-about twice that in ferret cortex (Fröhlich and McCormick 2010). That has to compete with
-the neuron's own noise. Heat is no obstacle, since the field clears thermal noise about
-nine times over. The whole noise is larger: 0.19 to 0.54 mV, measured in cells of rat
-cortex (Jacobson and colleagues 2005).
 
-So in one cell at one moment the field is somewhere between 4.5 times under the noise and
-3 times over it, depending on whose measurements are used. Networks do better than single
-cells. Slices of ferret cortex began to respond at between 0.25 and 0.5 mV/mm, which is
-less than the brain makes for itself. The physical step the theory needs is therefore
-open. Its larger claim, that the field is where experience happens, gains nothing from
-this, because any theory that cares about when neurons fire can use the same effect.
+def tunnel_cards():
+    """The front page's gallery. Small pictures in a line wrap by themselves, seven across on a desk and three on a phone."""
+    rows, out = tunnel_rows(), []
+    for kind, title, aside in TUNNEL_KINDS:
+        mine = [r for r in rows if r["kind"] == kind]
+        cards = "\n".join(
+            f'<a href="study/every-tunnel.md#{slug(r["name"])}"><img src="figures/tunnels/card_{r["key"]}.png" width="107" '
+            f'alt="{r["name"]}: {TUNNEL_STATE[r["state"]][1].lower()}, {r["note"]}"></a>' for r in mine)
+        out.append(f"**{title}:** {aside}.\n\n<p>\n{cards}\n</p>")
+    return "\n\n".join(out)
 
-Until version 1.8.5 this page said the field was about forty times too weak. That rested
-on a guess about how a cell collects a field, and the measurement has replaced it.
 
-The falsifier is stated so it can fail. Record the field in a living, awake cortex, play
-back an equal and opposite one, and leave the synapses alone. In slices, halving the
-field that way made the phases of the rhythm vary 11 % more in length. If the same thing
-in an awake cortex changes neither the timing of spikes nor the rhythm, in a sample large
-enough to have seen that 11 %, the step fails ([section 4](study/04-cemi-field.md)).
-
-## What it has got wrong
-
-The record holds 95 corrections so far. Each is listed with what it said, what it says
-now, and whether the conclusion it was supporting survived, so a reader who quoted an
-earlier version can find out. Three of them:
-
-| Where | It said | It says now | Conclusion |
-|---|---|---|---|
-| 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.48 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.01 | Survives, and strengthens |
-| 4, the noise floor | The brain's own field is about forty times too weak to be felt over a neuron's own noise | Within a factor of a few of it. The old figure guessed how far a field moves a cell's voltage, and the measured value is twelve times larger | Does not survive |
-| 94, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
-
-Every gate in this repository passed every one of these. That is the useful fact about
-them, and the [Limitations](study/limitations.md) now say what it means: a gate holds a
-number in the prose to the program that computes it, and cannot tell whether the physics
-in the program is right.
-
-## How it is held together
-
-[Corrections](study/running.md#corrections) is the full record. The rest of the
-machinery is there to make the work checkable, not to make it true.
-
-| | |
-|---|---|
-| 89 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
-| 445 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
-| 2,482 labelled claims | Established, Contested, Speculative, or Proposed here |
-| 26 automated checks | run on every push, with a rebuild that fails if anything but the date differs in the built pages |
-| 95 published corrections | with the figure each one replaced |
-
-None of that establishes that anything here is correct. It establishes that the figures
-the checks can reach match the programs, that the pages match their sources, and that the record of what
-changed is complete. Whether the physics is right is a separate question, and an open
-one: no specialist has reviewed this.
-
-## Where to start
-
-Pick the line that sounds like what you came for.
-
-| If you want to | Go to |
-| --- | --- |
-| Look up an idea you have been wondering about | [Find your idea](study/find-your-idea.md), 324 plain questions mapped to the page that takes each apart |
-| See the whole picture at a glance | [Synthesis](study/synthesis.md), which marks every pair of sections as sharing, clashing or untouched |
-| Check what the study is actually claiming | [The claims this study rests on](study/claims.md), every figure with its source, label and grade |
-| Try some exploratory maths | [Sampler equations](study/samplers.md), five written here, each with a limit check and a number |
-| See what two areas predict together | [New concepts from cross-links](study/cross-links.md), five pairs and what each pair predicts alone |
-| Read about consciousness itself | Part I below, from Orch OR and IIT through to where consciousness came from |
-| Read about telepathy, near-death reports or hauntings | Part II below, each one treated as if true and then tested |
-| Read the speculative constructions | Part III below, including people beside stars, what a fundamental consciousness would be like, how the author's own view did when it was tested, and the choices it still has to make |
-| Play | Part IV below, twenty strange ideas built to see what they do |
-| Run something | `python run_toys.py 1`, or any section number |
-| Know what is still wrong with it | [Open checks](study/open-checks.md) and [Limitations](study/limitations.md) |
-| Add to it, as a person or as an AI | [AGENTS.md](AGENTS.md), which says where everything lives and what the checks enforce |
-
-## How to use it
-
-**Find an idea.** [Find your idea](study/find-your-idea.md) maps plain questions,
-such as whether the brain is a quantum computer or whether two minds could reach
-each other, to the page that takes each one apart.
-
-**Read one page.** Every section states the idea it is isolating, its core formula,
-what would make it work, what stops it, the evidence either way with a grade on each
-piece, and the measurement that would settle it, with the sample size that
-measurement needs.
-
-**Run a toy.** Each page has five programs, from a one-screen demonstration to a
-small model. They need Python and the packages in `requirements.txt`.
-
-```bash
-pip install -r requirements.txt
-python run_toys.py 1          # the five toys of section 1
-python run_toys.py 1/03 -v    # one toy, with its output
-```
-
-**Try your own.** Every toy is a single file that prints numbers and draws one
-figure. Copy the nearest one, change the physics, and watch what the numbers do.
-[How this was built](study/running.md) says how the pages are generated and what
-each check enforces, so an addition can be held to the same standard.
-
-## If you have seen something yourself
-
-First-person reports count here. Somebody who notices carefully is often the first
-to notice at all, and several of the claims in this study exist because people
-reported something before anyone measured it. What a report cannot do by itself is
-tell you which of several explanations is right, because memory rewrites itself
-around what happened next and a near miss is easy to forget.
-
-Four habits make an observation worth far more, and they cost almost nothing:
-
-- **Write it down before you check.** A note made before the outcome is known is
-  evidence. The same note made afterwards is a memory of a memory.
-- **Date it, and say how sure you were.** "Fairly sure, Tuesday morning" can be
-  weighed later. "I knew it" cannot.
-- **Record the misses too.** A run of hits means nothing without the denominator.
-  The misses are what turn a story into a measurement.
-- **Say what else it could have been.** Naming the ordinary explanation yourself
-  is what separates an observation from a conviction.
-
-A report kept that way is graded **First-person report** where it appears, which
-says plainly what it is: something a careful person saw, not yet a measurement.
-
-## What the labels mean
-
-Each claim and each toy carries one: **Established** for textbook physics,
-**Contested** where specialists disagree, **Speculative** for an idea with no
-evidence either way, and **Proposed here** for something worked out in this study
-that nobody has tested. An idea labelled Speculative is not being advanced as true.
-It is being taken seriously enough to find out what would make it false.
-"""
+def tunnel_pairs(kind):
+    """The page of every tunnel: a heading, the two views and what became of it, for each of one kind."""
+    out = []
+    titles = {n: headings(open(f, encoding="utf-8").read(), 2)[0] for n, f in section_files().items()}
+    for r in tunnel_rows():
+        if r["kind"] != kind:
+            continue
+        sign, state = TUNNEL_STATE[r["state"]]
+        secs = [int(n) for n in r["sections"].split()]
+        where = " and ".join(f"[section {n}](#{slug(titles[n])})" for n in secs)
+        out.append(f"#### {r['name']}\n\n"
+                   f"![{r['name']}, from inside and from the side](figures/tunnels/pair_{r['key']}.png)\n\n"
+                   f"**From inside:** {r['inside']} **The other view:** {r['side']}\n\n"
+                   f"**{sign} {state}: {r['note']}.** {r['verdict']} ({where[0].upper() + where[1:]})")
+    return "\n\n".join(out)
 
 
 def page_name(path):
@@ -541,7 +492,7 @@ def split_build(header, sec_text, front, tail, parts):
     """One page per section under study/, plus a front page GitHub will render.
 
     GitHub refuses to display a markdown file over about 512 KB, and the single
-    file is 2.4 MB, so the published form is a page each. The pieces were always
+    file is over ten times that, so the published form is a page each. The pieces were always
     written separately and only joined at the end, so this is a reshuffle.
     """
     files = {}
@@ -551,7 +502,7 @@ def split_build(header, sec_text, front, tail, parts):
         files[path] = text.strip() + "\n"
         order.append((path, headings(text, 2)[0] if headings(text, 2) else ""))
 
-    front_names = ("start-here", "notation", "find-your-idea", "reading-paths",
+    front_names = ("start-here", "every-tunnel", "notation", "find-your-idea", "reading-paths",
                    "three-levels", "keep-in-mind", "when-physics-had-to-catch-up",
                    "methods")
     # zip stops at the shorter of the two and says nothing, so adding a page to the
@@ -571,31 +522,34 @@ def split_build(header, sec_text, front, tail, parts):
                            "limitations", "samplers", "running", "sources"), tail):
         add(f"study/{name}.md", text)
 
-    # The front page: what this is, how to use it, and where everything lives.
+    # The front page is docs/source/00_front_page.md. What used to fill it, the study's scope, its labels and how it
+    # checks itself, is a page of its own: 00_about.md and then the rest of 00_header.md.
     title, _, abstract = header.partition("\n")
     draft, _, abstract = abstract.strip().partition("\n")
-    contents = ["## Contents", ""]
-    for path, heading in order:
-        if not heading:
-            continue
-        indent = "  " if path.startswith("study/") and re.match(r"study/\d\d-", path) else ""
-        contents.append(f"{indent}- [{heading}]({path})")
-    # The DOI badge lives in 00_header.md so the study pages carry it, but in the README
-    # it has to sit at the top to read as a badge rather than as a line of markup a
-    # hundred lines down, which is where it landed when it was first added.
+    # The DOI badge lives in 00_header.md so the study pages carry it, but on the front page
+    # it has to sit at the top to read as a badge.
     badge, body = "", []
     for line in abstract.strip().split("\n"):
         if line.startswith("[![DOI]") and not badge:
             badge = line
         else:
             body.append(line)
+    add("study/about.md", read("00_about.md").strip() + "\n\n" + "\n".join(body).strip())
+    order.insert(0, order.pop())
+    contents = []
+    for path, heading in order:
+        if not heading:
+            continue
+        indent = "  " if path.startswith("study/") and re.match(r"study/\d\d-", path) else ""
+        contents.append(f"{indent}- [{heading}]({path})")
+    count = sum(1 for path, _ in order if re.match(r"study/\d\d-", path))
     readme = "\n\n".join(part for part in [
-        title.strip(),
-        draft.strip(),
-        badge,
-        PLAYGROUND.strip(),
-        "\n".join(body).strip(),
+        title.partition(":")[0].strip(),
+        front_page(draft.strip() + " " + badge),
+        "## Contents",
+        f"<details>\n<summary><b>All {count} sections, and the pages round them</b></summary>\n",
         "\n".join(contents),
+        "</details>",
     ] if part) + "\n"
     files["README.md"] = readme
 

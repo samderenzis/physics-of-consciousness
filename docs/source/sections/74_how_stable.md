@@ -6,7 +6,7 @@
 
 > Wouldn't consciousness have to be highly stable, fundamentally? It could also be that it is not highly stable, or that there is something beyond those two.
 
-This section takes all three. It sets twelve kinds of thing side by side, gives them the same two nudges, and then follows what a steady base would mean for consciousness itself.
+This section takes all three. It sets fifteen kinds of stability side by side, gives twelve small models the same two nudges, and then follows what a steady base would mean for consciousness itself.
 
 - **If it lies beneath time, it is more than stable.** A stable thing resists change. This couldn't have any. That trait is forced, not guessed ([section 70](#70-what-a-fundamental-consciousness-would-be-like)).
 - **The best fit has two layers.** A base that never changes, and awareness on top that keeps itself going, like a flame. A coin flip, a drug or a blow reaches the flame ([section 78](#78-does-the-coin-reach-consciousness-or-only-awareness) follows the coin). The author's split between consciousness and awareness is just this.

@@ -6,7 +6,7 @@
 
 > My personal thought is that the fundamental is expansive and vast, and that consciousness is just a small sliver of it.
 
-This section takes the author's view as the main one, and then gives seven other sizes the same treatment: the whole of it, one side of it, a minor ingredient, only a possibility, an edge, a share that changes, and the sliver in its two forms.
+This section takes the author's view as the main one, in two forms, a thread and spots. It then gives six other sizes the same treatment: the whole of it, one side of it, a minor ingredient, only a possibility, an edge, and a share that changes. That makes eight.
 
 What came out:
 

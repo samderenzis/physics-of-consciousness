@@ -9,7 +9,7 @@ Five worlds with one odd rule each.
 - **A world made when you look.** Nothing exists until somebody looks, and the world checks only what is close by. One explorer never finds anything wrong. Where two meet, the ground is up to 3 times too rough.
 - **How many moods?** Each mood takes over the next in a ring. Above about a dozen the mind locks and stays locked.
 - **What if looking pulled?** Everybody drifts towards what they look at. Looking at the nearest gives 99 cliques. Looking at a random stranger brings 8 in 10 to one place.
-- **Two ants that undo everything.** One ant with one simple rule always builds a road. Two ants meet, and 37 % of the time each then walks the other's path backwards until the ground is just as it was.
+- **Two ants that undo everything.** One ant with one simple rule built a road from every start tried, though nobody has proved that it always must. Two ants meet, and 37 % of the time each then walks the other's path backwards until the ground is just as it was.
 - **The curious mind and the mirror.** A mind that goes wherever it is most surprised is held for ever by a mirror, until it learns that what it sees is itself.
 
 ### Core formula
@@ -76,7 +76,7 @@ At step $2m$ it is as it was at the start. In the toy, 149 of 400 starts did thi
 <summary><b>Level 1: <code>01_a_world_made_when_you_look.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - A world that is only made where somebody looks.
+"""Level 1 - A world that is only made where somebody looks.
 Status: [Speculative] a world drawn on demand; the drawing rule is the standard one for smooth random land.
 
 Nothing exists until it is seen. Each time an explorer looks at a new spot, the world makes up its
@@ -339,7 +339,7 @@ A locked sheet of 20 moods, given random mood changes
 <summary><b>Level 3: <code>03_what_if_looking_pulled.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - What if looking at something pulled you towards it?
+"""Level 3 - What if looking at something pulled you towards it?
 Status: [Proposed here] a world whose only force is attention.
 
 Three hundred dots, no gravity, one rule: you drift towards whatever you are looking at. What the world
@@ -504,7 +504,7 @@ The rest look at the nearest, some at a stranger
 <summary><b>Level 4: <code>04_two_ants_that_undo_everything.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Two ants that meet, and live each other's lives backwards.
+"""Level 4 - Two ants that meet, and live each other's lives backwards.
 Status: [Established] Langton's ant and its reversibility; the counts and the reading are ours.
 
 On white ground an ant turns right, on black it turns left; it flips the colour of the ground and
@@ -722,7 +722,7 @@ Ants on a random mess: how often it is put back exactly, within 6,000 steps
 <summary><b>Level 5: <code>05_the_curious_mind_and_the_mirror.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - A mind that goes where it is most surprised, in a house with a television and a mirror.
+"""Level 5 - A mind that goes where it is most surprised, in a house with a television and a mirror.
 Status: [Proposed here] for the mirror; that static traps curiosity is known from machine learning (Burda and others 2018).
 
 A house of 100 spots. Each spot always shows the same picture, except one. The mind guesses what it will

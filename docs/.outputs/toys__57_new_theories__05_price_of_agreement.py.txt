@@ -6,7 +6,7 @@ Why thought is slow: everything has to agree first
   The same sum with the wiring map treated in other ways:
     each region hearing its neighbours in equal total    settles in 0.21 s, 12.2 bits a second
     the map's own logarithmic strengths                  settles in 0.14 s, 19.1 bits a second
-    the bridge at section 5's 141 ms an exchange         settles in 0.80 s,  3.3 bits a second
+    the bridge at section 5's 142 ms an exchange         settles in 0.80 s,  3.3 bits a second
 
   If the exchange time grows with the length of the brain (cube root of its volume):
   mouse-sized     settles in  0.03 s,   88.1 bits a second

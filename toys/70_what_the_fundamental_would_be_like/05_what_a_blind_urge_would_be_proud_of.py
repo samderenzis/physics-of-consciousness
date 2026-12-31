@@ -1,9 +1,10 @@
-"""Level 1 - What a blind urge would be proud of.
+"""Level 5 - What a blind urge would be proud of.
 Status: [Proposed here]. The amounts of disorder are published (Egan and Lineweaver 2010).
 
 One portrait of the source is not wise and not kind. It only wants differences to run down and
 spread, as fast as they can. Then its works should be ranked by how much disorder they made.
-The published table counts disorder in units of k. The last two lines are worked out here:
+The published table counts disorder in units of k. It leaves out the edge of the visible universe,
+which the same paper counts apart at 2.6e122. The last two lines are worked out here:
 
     disorder made each second = power / temperature,
 
@@ -24,6 +25,9 @@ LEDGER = (
     ("giant black holes", 3.1e104),
     ("black holes from stars", 5.9e97),
     ("the oldest light", 5.4e89),
+    ("the oldest neutrinos", 5.16e89),
+    ("dark matter, a guess", 2e88),
+    ("ripples in space, a guess", 6.2e87),
     ("gas between stars", 7.1e81),
     ("all the stars", 9.5e80),
 )
@@ -43,11 +47,11 @@ def main(quick=False):
     gen = rng(740)
     draws = 10 ** (np.log10(3.1e104) + gen.normal(0, 0.3, 100 if quick else 100000))
     print(f"   the published figure is good to a factor of about 2; that moves the leftover share between "
-          f"{5.4e89 / np.percentile(draws, 97.5):.0e} and {5.4e89 / np.percentile(draws, 2.5):.0e}.")
+          f"{rest * total / np.percentile(draws, 97.5):.0e} and {rest * total / np.percentile(draws, 2.5):.0e}.")
     print(f"\nIn one line: a source that only wanted disorder would point to black holes; people are 1 part in 10^{np.log10(total / people):.0f} of its work.")
     fig, ax = plt.subplots(figsize=(10.5, 5.4))
     y = np.arange(len(rows))[::-1]
-    ax.barh(y, [np.log10(v) for _, v in rows], color=[BLUE] * 6 + [ORANGE], height=0.6)
+    ax.barh(y, [np.log10(v) for _, v in rows], color=[BLUE] * (len(rows) - 1) + [ORANGE], height=0.6)
     for yi, (name, v) in zip(y, rows):
         ax.text(np.log10(v) + 1, yi, f"$10^{{{np.log10(v):.0f}}}$", va="center", color=INK)
     ax.set_yticks(y, [r[0] for r in rows])

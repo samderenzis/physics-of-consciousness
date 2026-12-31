@@ -6,7 +6,7 @@
 
 > My personal thought is that the fundamental is expansive and vast, and that consciousness is just a small sliver of it.
 
-This section takes the author's view as the main one, and then gives seven other sizes the same treatment: the whole of it, one side of it, a minor ingredient, only a possibility, an edge, a share that changes, and the sliver in its two forms.
+This section takes the author's view as the main one, in two forms, a thread and spots. It then gives six other sizes the same treatment: the whole of it, one side of it, a minor ingredient, only a possibility, an edge, and a share that changes. That makes eight.
 
 What came out:
 
@@ -370,7 +370,7 @@ def main(quick=False):
     print(toy_title(__file__) + "\n")
     gen = rng(820)
     share, count = 0.01, 400 if quick else 4000
-    print(f"   The sliver is 1 % of the source each time. {count:,} random pieces.\n")
+    print(f"   The sliver is 1 % of the source each time. {count:,} random pieces, a quarter as many for the last row.\n")
     print("   sides in the sliver   sides in all   spread (theory)      pieces with almost none (under 1/20 of average)")
     kept = {}
     for k in (1, 10, 100, 1000):
@@ -410,7 +410,7 @@ Output of `python run_toys.py 71/02 -v`:
 ```text
 Thread or spots
 
-   The sliver is 1 % of the source each time. 4,000 random pieces.
+   The sliver is 1 % of the source each time. 4,000 random pieces, a quarter as many for the last row.
 
    sides in the sliver   sides in all   spread (theory)      pieces with almost none (under 1/20 of average)
               1                 100      138.7 % (139.3 %)      17.7 %
@@ -435,7 +435,7 @@ In one line: a one-sided sliver is missing from 18 % of tiny pieces; a thousand-
 <summary><b>Level 3: <code>03_past_the_red.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Past the red.
+"""Level 3 - Past the red.
 Status: [Proposed here]. The statistics are textbook; the test is ours.
 
 In 1800 Herschel spread sunlight into colours and moved a thermometer past the red end. It rose
@@ -554,7 +554,7 @@ In one line: a hidden thing behind 1 % of both leftovers would take about 61,851
 <summary><b>Level 4: <code>04_eight_sizes_seven_questions.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Eight sizes, seven questions.
+"""Level 4 - Eight sizes, seven questions.
 Status: [Proposed here]. What each size predicts is this study's own reading, written out so anyone can change it.
 
 Eight answers to "how big a part is consciousness of the fundamental?" are asked seven yes-or-no
@@ -673,7 +673,7 @@ In one line: one question splits at most 16 of 28 pairs; 3 questions do all that
 <summary><b>Level 5: <code>05_shares_that_change.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Shares that change.
+"""Level 5 - Shares that change.
 Status: [Proposed here]. The shares of the universe are standard cosmology (Planck 2018); the comparison is ours.
 
 Is a share of the fundamental fixed for ever? Known ingredients are not. As the universe grows by

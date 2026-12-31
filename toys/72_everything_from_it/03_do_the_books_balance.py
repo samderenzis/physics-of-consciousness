@@ -1,4 +1,4 @@
-"""Level 1 - Do the books balance?
+"""Level 3 - Do the books balance?
 Status: [Proposed here]. Every measured value is published; the test is ours.
 
 If the source favoured nothing, then whatever can be counted for or against should add up to nothing

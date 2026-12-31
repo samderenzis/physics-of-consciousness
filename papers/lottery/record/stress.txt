@@ -1,0 +1,29 @@
+Planned number, 4 balls, by slices of the record (lean, % a ball)
+  all draws                                                  +0.21 give or take 0.32   z +0.7
+  March 2017 to February 2019 rules                          -0.30 give or take 0.74   z -0.4
+  February to November 2019                                  -0.41 give or take 1.19   z -0.3
+  since November 2019                                        +0.42 give or take 0.38   z +1.1
+  Mondays                                                    +1.23 give or take 0.60   z +2.1
+  Wednesdays                                                 -0.34 give or take 0.53   z -0.6
+  Saturdays                                                  -0.00 give or take 0.54   z -0.0
+  busiest third of draws (big jackpots)                      -0.07 give or take 0.54   z -0.1
+  quietest third                                             +0.32 give or take 0.52   z +0.6
+  without 2022-07-04 to 2023-01-11 (counts later revised)    +0.25 give or take 0.34   z +0.7
+  with the counts as first published (snapshot of January 2023) +0.211  (now +0.211)
+
+The Chance number itself, 1 in 10
+  right Chance number among tickets with 2 balls             +0.14 give or take 0.54   z +0.3
+  right Chance number among tickets with 3 balls             +0.09 give or take 0.58   z +0.2
+
+Tickets with the wrong Chance number: 4 balls against 2 (a separate nine tenths of the tickets)
+  lean                                                       +0.19 give or take 0.40   z +0.5
+
+The same with the pull of the numbers drawn taken out (every ticket with the right Chance number as the base)
+  4 balls                                                    +0.08 give or take 0.21   z +0.4
+  3 balls                                                    -0.01 give or take 0.11   z -0.1
+  2 balls                                                    -0.06 give or take 0.07   z -1.0
+
+Most and least played numbers, as a pull on the 3-ball prize: [12, 7, 13, 11, 10, 9] [36, 46, 40, 39, 35, 41]
+Made-up crowd: half by machine, half by these favourites. Its 3-ball share swings 18 % a draw, the real one 24 %, and the two agree draw by draw with correlation 0.92
+  no foresight planted: average -0.000, spread 0.214; as far from zero as the real +0.21 in 30 % of runs
+  a lean of 1 % planted: average +0.967; it falls at or below the real figure in 0.0 % of runs

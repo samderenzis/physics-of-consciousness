@@ -77,7 +77,7 @@ def named_by(section, path):
     for match in re.finditer(r"\bsections ([\d,\s]*\d)\s*(?:and|,)\s*(\d{1,2})", blob):
         found |= {int(x) for x in re.findall(r"\d{1,2}", match.group(0))}
     found |= {int(x) for x in re.findall(r"#(\d{1,2})-", blob)}
-    return {x for x in found if 1 <= x <= 89 and x != section}
+    return {x for x in found if 1 <= x <= 92 and x != section}
 
 
 def main():

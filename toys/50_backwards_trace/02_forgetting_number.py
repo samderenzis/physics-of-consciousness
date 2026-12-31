@@ -76,7 +76,7 @@ def main(quick=False):
         mid = 0.5 * (lo + hi)
         lo, hi = (mid, hi) if wipes_since(mid) < 1 else (lo, mid)
     t1 = seconds(lo)
-    print(f"  one wipe since T = {lo:.2f} MeV, age {t1:.2f} s: before that the page is blank")
+    print(f"  one wipe since T = {lo:.2f} MeV, age {t1:.2f} s: before that this page is blank")
     xf = neutron_story(1 / (1 + math.exp(Q / 5.0)), 5.0, 0.2)
     left = xf * math.exp(-(seconds(0.075) * 1.78 - seconds(0.2)) / TAU_N)
     print(f"  neutron share left by helium time {left:.3f}, so helium is {2 * left:.3f} of the mass (measured about 0.245)")

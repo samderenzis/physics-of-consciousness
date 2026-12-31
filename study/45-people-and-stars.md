@@ -12,7 +12,7 @@ On the tests built here a star lines up with a waking person no better than a ro
 
 ### Core formula
 
-**The alignment score.** Each of $k$ measures gives a body a value $a_k$ between 0 and 1, and
+**The alignment score.** Each of $K$ measures gives a body a value $a_k$ between 0 and 1, and
 
 $$A=1-\frac1K\sum_{k=1}^{K}\left|a_k-p_k\right|$$
 
@@ -216,7 +216,7 @@ Output of `python run_toys.py 45/01 -v`:
 
 ![poke one spot: who responds as a whole?](../figures/45_people_and_stars/01_poke_them_all.png)
 
-*Limits:* Forty-eight linked parts stand in for a brain, a star, a bell and a storm. A part counts as answering when its average over 40 pokes stands out from its own noise by 3 standard errors, and that line is chosen.
+*Limits:* Forty-eight linked parts stand in for a brain, a star, a bell and a storm. A part counts as answering when its average over 60 pokes stands out from its own noise by 3 standard errors, and that line is chosen.
 
 </details>
 

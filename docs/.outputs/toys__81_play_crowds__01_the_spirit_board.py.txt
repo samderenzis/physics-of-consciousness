@@ -2,33 +2,33 @@
 
   All hands exactly as strong
   hands   somebody's word   a word nobody meant   nonsense
-     1             93%                  7%           0%
-     2              2%                 28%          71%
-     3             31%                 67%           2%
-     4             11%                 39%          50%
-     5             22%                 71%           7%
-     6             12%                 47%          41%
-     7             17%                 67%          16%
+     1             95%                  5%           0%
+     2              3%                 29%          68%
+     3             32%                 66%           2%
+     4             10%                 41%          50%
+     5             21%                 72%           7%
+     6             10%                 47%          44%
+     7             16%                 68%          16%
 
   Hands of unequal strength, as in life
   hands   somebody's word   a word nobody meant   nonsense
-     1             95%                  5%           0%
-     2             91%                  6%           3%
-     3             49%                 42%           9%
-     4             34%                 51%          15%
-     5             29%                 55%          17%
-     6             25%                 56%          19%
-     7             19%                 61%          20%
+     1             94%                  6%           0%
+     2             91%                  4%           4%
+     3             50%                 42%           8%
+     4             37%                 52%          12%
+     5             26%                 57%          17%
+     6             22%                 58%          20%
+     7             20%                 60%          19%
 
-  4, ignoring the letters so far: 12%, 1%, 87%
-  4, with nothing at all in mind: a real word 89% of the time
+  4, ignoring the letters so far: 12%, 0%, 88%
+  4, with nothing at all in mind: a real word 88% of the time
 
   Words nobody meant, with what the four had in mind:
-    HOSPITAL   from dust, nine, here, honey
-    STORM      from rain, face, laugh, owl
-    TRAIN      from arrow, money, together, fire
-    BIRD       from orchard, forest, war, blood
-    HORSE      from song, tomorrow, wing, honey
-    STAY       from ship, soul, poison, gone
-    THREE      from coat, time, moon, forget
-    QUEEN      from music, angel, velvet, quick
+    DRESS      from wall, danger, crow, yellow
+    RETURN     from hunger, valley, ribbon, april
+    FLOOR      from pond, money, velvet, light
+    PENNY      from quick, name, poison, nine
+    HORSE      from peace, lamp, honey, key
+    SEA        from autumn, yellow, love, forest
+    PRAYER     from october, listen, meadow, quick
+    SOUTH      from baker, journey, together, sorrow

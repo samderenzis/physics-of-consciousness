@@ -51,8 +51,8 @@ What would it take to share a thought rather than a forced choice?
   object recognition, high           50.0        0.6436         1.6x     2.37e+05x
   so at the typing and StarCraft rate of 10 bits per second the field is
   0.268 mV/mm, only 3.7 times under the detection threshold
-  the detection bound therefore bites on what people mean by telepathy,
-  and not on what the experiments measure, which is a million times slower
+  the detection bound therefore comes close to biting on what people mean by
+  telepathy, and nowhere near what the experiments measure, a million times slower
 
 And to share experience as it feels, rather than its reportable content?
   the senses take in about 1e+09 bits per second
@@ -102,7 +102,9 @@ what 'basically fully accurate' and 'realtime' demand together
     never how many symbols were right, so it caps at 2 bits a trial however much
     the receiver said and measures no per-symbol error rate at all. The record
     therefore cannot tell a 2-bit channel from a 61-bit one, a span of 30.5,
-    and the claim of full accuracy is neither supported nor refuted by it.
+    a hit rate of 100 per cent is what full accuracy would score, and 32 is what is
+    reported, so the record counts against accuracy on demand and leaves open only
+    a channel that is rarely open or detail the scoring threw away.
     What would settle it is a large answer space rather than more trials. Naming
       a   20-bit target once is one chance in 1,048,576, worth 10.0 four-choice trials in a row
       a   40-bit target once is one chance in 1,099,511,627,776, worth 20.0 four-choice trials in a row
@@ -116,9 +118,9 @@ taking the claim as given: the channel it specifies
 
   what that rules out, and why
     Any light-speed carrier, for the pre-formation version. A 550 ms lead
-    corresponds to 164,886 km of reach, which the Earth's diameter exhausts
-    12.9 times over, so two people on opposite sides cannot both
-    agree on the order of send and receive. Light speed is excluded by the
+    corresponds to 164,886 km of reach, 12.9 times the Earth's diameter,
+    so every observer agrees that the receiving came first, and nothing sent when
+    the thought forms can do that at light speed. Light speed is excluded by the
     claim's own wording, not by any measurement.
     The brain's own electromagnetic field, which meets the thermal noise floor at
     0.74 m for the alpha rhythm, so distance independence excludes it outright.

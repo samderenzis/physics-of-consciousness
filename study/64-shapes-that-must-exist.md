@@ -25,15 +25,15 @@ $g$ is the number of holes. A ball has none, so the sum is 2, and it can never b
 
 ### 1. The last two points [P]
 
-**Borrowed [E].** You cannot comb a hairy ball flat. Cover any closed surface with arrows that change smoothly, and somewhere an arrow must shrink to nothing. Counted with a sign, these still points always add up to the number above.
+**Borrowed [E].** You cannot comb a hairy ball flat. Cover a ball with arrows that lie along its surface and change smoothly, and somewhere an arrow must shrink to nothing. On any closed surface these still points, counted with a sign, add up to the number above.
 
-**The leap [P].** A person's sense of which way things are going is an arrow for every direction round them, and the directions round a person form a closed ball. In ordinary life the field is busy, with many still points coming and going. When a mind closes down and nothing new comes in, still points meet and cancel in pairs. The last two cannot cancel. What is left is the simplest experience of direction that can exist: **one point everything comes from, and one it goes to.** Look towards either and everything streams away from, or into, a single spot. That is a tunnel.
+**The leap [P].** A person's sense of which way things are going is an arrow for every direction round them, and the directions round a person form a closed ball. In ordinary life the field is busy, with many still points coming and going. When a mind closes down and nothing new comes in, still points meet and cancel in pairs. The last two cannot cancel. What is left is the simplest experience of direction that can exist: **one point everything comes from, and one it goes to.** (The theorem alone would also allow a single still point of double strength. Calming rules that out, because it costs more and splits in two.) Look towards either and everything streams away from, or into, a single spot. That is a tunnel.
 
 **Its own formula.** With $A$ the area of the sheet and $D$ how fast it calms (m² per second),
 
 $$N(t)\approx2+\frac{A}{D\,t}$$
 
-Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confusion began with 698 to 786 still points and every one ended with **exactly 2**. The signed sum was 2 at every moment of every run.
+Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confusion began with 698 to 786 still points and every one ended with **exactly 2**. The signed sum was 2 at every moment of every run. The last two stopped 93 to 156 degrees apart, held by the toy's grid. On a truly smooth ball they push each other to opposite ends, and that is where "ahead and behind" comes from.
 
 **A second result, not expected.** Turn every arrow by the same amount and the calm field costs nothing more. Turned one way the last point is a tunnel, turned another it is a whirl. So tunnels and spirals should be **the same state**. Klüver's list of the shapes people hallucinate, near death included, has them as its first two entries.
 
@@ -81,7 +81,7 @@ All plain numbers. Toy 64.2 checks it: 3,000 images give a match of 0.77 (theory
 
 **What would prove it wrong.** Wake sleepers, take the dream image and the heartbeat with it. If the images weighted by the heartbeat average to nothing that matters to that person, it fails.
 
-**Nearest older idea.** The same sum is used from outside: show people pure noise, ask "is there a face?", and the average of the yes answers is the face in their head (Gosselin and Schyns 2003). That the brain does it to itself, with dreams, was not found. Hoel's idea that dreams are noise that stops over-learning is the closest in spirit; Zhang (2009) has random signals helping memory settle.
+**Nearest older idea.** The same sum is used from outside: show people pure noise, tell them a letter S is hidden in it, and the average of the patterns they say yes to is the S in their head (Gosselin and Schyns 2003). That the brain does it to itself, with dreams, was not found. Hoel's idea that dreams are noise that stops over-learning is the closest in spirit; Zhang (2009) has random signals helping memory settle.
 
 ### 3. Order only while it moves [P]
 
@@ -133,7 +133,7 @@ A plain number. For a sheet 20 cm across and stumbles every centimetre it is 1.9
 
 ### 5. The upside-down pendulum [P] (failed)
 
-**Borrowed [E].** Shake the pivot of a pendulum hard enough and it stands on its head, held by nothing but the shaking (Kapitza 1951): $a^2\omega^2>2g\ell$. **Leap [P].** Being awake is a state that ought to fall over and is held up by fast trembling. **Formula:** awake while $J=\langle(dV/dt)^2\rangle>J_c$, in volts squared per second squared.
+**Borrowed [E].** Shake the pivot of a pendulum hard enough and it stands on its head, held by nothing but the shaking (Kapitza 1951): $a^2\omega^2>2g\ell$, with $a$ how far the pivot moves, $\omega$ how fast it shakes and $\ell$ the pendulum's length. **Leap [P].** Being awake is a state that ought to fall over and is held up by fast trembling. **Formula:** awake while $J=\langle(dV/dt)^2\rangle>J_c$, in volts squared per second squared.
 
 **The test.** In 20 people given propofol, $J$ had to be lower under the drug in at least 15. It was lower in **none**. It rose 3.2 times. Sedated brains shake harder, and more slowly. The idea is dead in this form. One caution holds for every test on these recordings: of the 29 clear answers people gave when woken from this sedation, 24 told of an experience (Bajwa et al. 2025). So sedated did not mean unaware. The shaking still ran the wrong way.
 
@@ -244,7 +244,7 @@ All are **[P]** unless marked. Numbers in brackets are this study's sums.
 <summary><b>Level 1: <code>01_last_two_points.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - the last two points: why a mind closing down might become a tunnel.
+"""Level 1 - the last two points: why a mind closing down might become a tunnel.
 Status: [Proposed here] (labels as in the README's label table).
 
 You cannot comb a hairy ball flat: a smooth field of arrows on a closed surface must stand still
@@ -320,22 +320,24 @@ def calm(n, steps, seed):
 def main(quick=False):
     print(toy_title(__file__), "\n")
     n, steps, runs = (600, 1500, 2) if quick else (2000, 12000, 6)
-    ends, sums, logs = [], [], []
+    ends, sums, logs, apart = [], [], [], []
     for s in range(runs):
         out = calm(n, steps, 911 + s)
         logs.append(out[5])
         ends.append(int(out[5][-1, 1]))
         sums.append((int(out[5][:, 2].min()), int(out[5][:, 2].max())))
+        p, a, b, tri, th, log = out
+        q = still_points(th, p, a, b, tri)
+        c = p[tri[q != 0]].mean(1)
+        c /= np.linalg.norm(c, axis=1, keepdims=True)
+        if len(c) == 2:
+            apart.append(np.degrees(np.arccos(np.clip(c[0] @ c[1], -1, 1))))
     print(f"  {runs} runs from pure confusion on {n} places")
     print(f"  still points at the start: {[int(x[0, 1]) for x in logs]}")
     print(f"  still points at the end:   {ends}")
     print(f"  their signed sum, at every moment of every run: from {min(x[0] for x in sums)} to {max(x[1] for x in sums)}")
-    p, a, b, tri, th, log = out
-    q = still_points(th, p, a, b, tri)
-    c = p[tri[q != 0]].mean(1)
-    c /= np.linalg.norm(c, axis=1, keepdims=True)
-    if len(c) == 2:
-        print(f"  the last two sit {np.degrees(np.arccos(np.clip(c[0] @ c[1], -1, 1))):.0f} degrees apart: as far as they can get is 180")
+    if apart:
+        print(f"  the last two stop {min(apart):.0f} to {max(apart):.0f} degrees apart, held by the grid; on a smooth ball they would reach 180")
     print()
     if quick:
         return
@@ -382,7 +384,7 @@ The last two points: why a mind closing down might become a tunnel
   still points at the start: [734, 728, 786, 752, 698, 738]
   still points at the end:   [2, 2, 2, 2, 2, 2]
   their signed sum, at every moment of every run: from 2 to 2
-  the last two sit 113 degrees apart: as far as they can get is 180
+  the last two stop 93 to 156 degrees apart, held by the grid; on a smooth ball they would reach 180
 
 ```
 
@@ -618,7 +620,7 @@ Order that exists only while it moves
 <summary><b>Level 4: <code>04_trapped_by_mess.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - here and not everywhere: a mind held in place by untidiness.
+"""Level 4 - here and not everywhere: a mind held in place by untidiness.
 Status: [Proposed here] (labels as in the README's label table).
 
 A wave in a perfect crystal is everywhere at once. Make the crystal untidy and the wave stops
@@ -719,13 +721,14 @@ Here and not everywhere: a mind held in place by untidiness
 <summary><b>Level 5: <code>05_upside_down.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - awake as an upside-down pendulum, and the recordings that sank it.
+"""Level 5 - awake as an upside-down pendulum, and the recordings that sank it.
 Status: [Proposed here] (labels as in the README's label table).
 
 Shake the pivot of a pendulum fast enough and it stands on its head, stable, with nothing holding it
 (Kapitza 1951). The idea: being awake is such a state, and stops when the brain's shaking falls below
 a limit. The limit is on the mean square speed of the shake. In 20 people given propofol that number
-went up and not down, so the idea fails. Data: OpenNeuro ds005620, data/shaking_result.tsv.
+went up and not down, so the idea fails. Data: OpenNeuro ds005620,
+data/section64_tests/shaking_result.tsv.
 """
 import os
 import sys
@@ -760,6 +763,7 @@ def main(quick=False):
     for s in grid:
         print(f"  shake at {s:.2f} of the limit: {'stands' if stands(s, t_end=15.0 if quick else 30.0) else 'falls'}")
     d = np.loadtxt(TABLE, delimiter="\t", skiprows=1)
+    d[:, 1:] /= 100  # the recordings store tenths of a microvolt; this puts the table in microvolts
     j = d[:, 4] / d[:, 3]
     f = j / (d[:, 2] / d[:, 1])
     print(f"\n  Real people, sedated against awake: shaking lower in {(j < 1).sum()} of {len(j)} (needed 15)")

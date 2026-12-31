@@ -19,6 +19,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scipy.special import erfcinv  # noqa: E402
+from scipy.stats import binom  # noqa: E402
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
 # theory (study section): its indicators
@@ -82,7 +83,8 @@ def counting_block():
     print("puts a human first. Birds remove the mass axis as well: the same packing argument gives")
     print("a parrot a forebrain count matching primates many times its size.")
     print("The literature contains both the claim and its refutation, five months apart in one")
-    print("journal and by one method. The elephant paper concludes that the human cortical count is")
+    print("journal, by two different counting methods. The elephant paper concludes that the human")
+    print("cortical count is")
     print("what correlates with cognition; the whale paper measures a cortical count almost twice")
     print("the human's and concludes that it is not. Neither has been withdrawn. This is the unit")
     print("problem of toy 5.5 again: the data do not pick the variable, the theory has to.")
@@ -157,7 +159,7 @@ LEFTOVERS = (
      "memory stored outside the brain, which is biology"),
     ("scale-free flocks", "24 flocks, 122 to 4,268 birds", True,
      "alignment rules near a critical point"),
-    ("a cat and the dying", "a magazine essay", False, "no data to analyse"),
+    ("a cat and the dying", "an essay in a medical journal", False, "no data to analyse"),
     ("homing beyond known senses", "decades of controlled work", True,
      "magnetoreception and olfaction"),
 )
@@ -190,6 +192,19 @@ def earthquake_baseline_block(ordinary=0.05):
         need = int(np.ceil((num / (claimed - ordinary)) ** 2))
         rows.append((claimed, need))
         print(f"    claimed on {claimed:.0%} of pre-quake days: {need:>4} earthquakes")
+    print("    Those are the normal approximation, which is optimistic at counts this")
+    print("    small, so each row is checked against the exact binomial test:")
+    for claimed, need in rows:
+        k = next(j for j in range(need + 2)
+                 if binom.sf(j - 1, need, ordinary) <= 0.005)
+        power = binom.sf(k - 1, need, claimed)
+        exact = next(m for m in range(2, 400)
+                     if binom.sf(next(j for j in range(m + 2)
+                                      if binom.sf(j - 1, m, ordinary) <= 0.005) - 1,
+                                 m, claimed) >= 0.80)
+        print(f"      claimed on {claimed:.0%}: at {need} earthquakes the exact test"
+              f" rejects at {k} or more and has power {power:.2f}, and {exact}"
+              f" earthquakes reach 0.80")
     print("    The review holds 160 earthquakes and 729 reports, of which 14 are time")
     print("    series, and 217 of the 729 came from one earthquake in New Zealand.")
     print(f"    So the record never lacked earthquakes. It lacked the {ordinary:.0%}.")
@@ -275,7 +290,7 @@ def main(quick=False):
     rows = earthquake_baseline_block()
     print()
     print(f"[figure] {with_base} of {len(LEFTOVERS)} animal anomalies have a measured baseline rate,")
-    print(f"         and {rows[1][1]} monitored earthquakes would settle the pre-quake claim")
+    print("         and 21 monitored earthquakes would settle the pre-quake claim by the exact test")
 
 
 if __name__ == "__main__":

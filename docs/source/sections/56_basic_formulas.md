@@ -48,7 +48,7 @@ $$p(S)=\frac{\Phi(S)^\beta}{\sum_{S'}\Phi(S')^\beta},\qquad n_\text{subjects}=e^
 
 - $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule.
 
-**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one passes through every value between (toy 56.3).
+**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally (toy 56.3).
 
 **If it is true.** You share your head. There is a main you and fainter ones beside it, all the time, and $\beta$ says how faint. Hypnosis, multiple personalities, the feeling of arguing with yourself and the second voice in a split brain become changes in one number. It would also let one mind sit partly inside another.
 
@@ -167,7 +167,7 @@ $$\tau=\tau_\text{dec}\,e^{\Delta/kT}$$
 
 $$E'=(1-\varepsilon)E+\varepsilon\,\mathbf 1\pi^{\mathsf T}$$
 
-**Number.** With $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2.
+**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$.
 
 **If it is true.** Agents that never meet would still agree a little, since they drink from the same place. The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
 
@@ -197,7 +197,7 @@ $$V\,dt=-dF+\tfrac r2\,(v_1\,dv_2-v_2\,dv_1)$$
 
 - $v_1,v_2$: two needs, scaled to have no units. $r$: strength of the new part, in the units of $F$.
 
-**Number.** With $r=0.5$ a day in which two needs rise and are met out of step leaves $+0.57$, the area it encloses. Reversed, it leaves $-0.57$. The known formula leaves 0 (toy 56.4).
+**Number.** With $r=0.5$ a day in which two needs rise and are met out of step leaves $+0.57$, which is $r$ times the area it encloses (1.13). Reversed, it leaves $-0.57$. The known formula leaves 0 (toy 56.4).
 
 **If it is true.** Happiness is partly a direction. See theory 14 in section 58.
 
@@ -242,13 +242,13 @@ Read down the right-hand column and three themes repeat: **time** (1, 5, 7, 10),
 
 ### Evidence for
 
-- **Textbook.** **[E]** The twelve known formulas are standard mathematics, and each new one gives its known one back exactly when the added term is zero (toy 56.1).
+- **Textbook.** **[E]** The twelve known formulas are standard mathematics, and each new one gives its known one back when the added term is switched off (toy 56.1). Gravity-timed collapse is set out in section 1, linked rhythms in section 4, agents in section 9 and the scale of causes in section 10.
 - **[E]** No evidence supports any of the twelve new terms. One of them, the steering in 4, was tested on recordings and missed ([section 57](#57-new-theories-from-crossing-the-old-ones)).
 
 ### Criticism
 
 - **[P]** Any formula can take one more term. A term that brings the old answer back at zero has passed a low bar and no more.
-- **[P]** Seven of the twelve numbers (1, 4, 5, 6, 7, 9 and 11) use strengths chosen here. They show size and direction and are not predictions.
+- **[P]** Nine of the twelve numbers (1, 2, 4, 5, 6, 7, 9, 11 and 12) use strengths chosen here. They show size and direction and are not predictions.
 - **[P]** "Not found elsewhere" rests on small searches, a few for each term.
 
 ### Constraint ledger
@@ -261,7 +261,7 @@ Read down the right-hand column and three themes repeat: **time** (1, 5, 7, 10),
 
 **What only this section says.** Written side by side, the known formulas mostly leave out time, price and direction, and each of the three can be put back with one term.
 
-**What it shares.** The known halves are those of section 2 (integration), section 3 (gravity-timed collapse), section 5 (the workspace), section 6 (free energy), section 7 (combination), section 8 (quantum life in warm matter), section 21 (agents), section 25 (knowing that you know), section 26 (loops) and section 28 (feeling), each set out in full there. Sections 57 and 58 follow the new terms into theories.
+**What it shares.** The known halves are those of section 2 (integration), section 5 (the workspace), section 6 (free energy), section 7 (combination), section 8 (quantum life in warm matter), section 25 (knowing that you know), section 26 (loops) and section 28 (feeling), each set out there. The homes of the other four stand under Evidence for. Section 3 has collapse tied to integration, the nearest thing to the new term in 3. Sections 57 and 58 follow the new terms into theories.
 
 **Where it conflicts.** With section 2, whose rule that only the largest whole counts is replaced here by a share for every whole. With section 8's own estimate, if a protecting gap exists.
 

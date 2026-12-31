@@ -1,4 +1,4 @@
-"""Level 2 - What a thousand fair flips do to belief, mood and the feeling of luck.
+"""Level 5 - What a thousand fair flips do to belief, mood and the feeling of luck.
 Status: [Proposed here] The watchers are invented. The mood rule has the form of Rutledge et al. (2014): recent
 surprises, fading.
 

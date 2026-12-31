@@ -14,7 +14,7 @@ The toy computes:
   * where the light of an event dt ago is now (it has left Earth after
     about 0.04 s, so no light from a past scene is anywhere on Earth);
   * how many bits a photon budget can carry at most (one per photon,
-    an upper bound).
+    a round figure chosen here, not a physical limit).
 Conclusion: past scenes and scenes behind walls are not available to a
 viewer through light at all; any accurate viewing would need a channel
 beyond known physics, or records (memories, documents, traces).

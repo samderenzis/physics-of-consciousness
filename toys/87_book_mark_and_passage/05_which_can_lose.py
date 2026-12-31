@@ -18,7 +18,7 @@ VERSIONS = [
     ("Tide", "lost", 0, 0, "lost one test; data for a far better one exist"),
     ("Felt form", "tie", 60, 240, "57 tones in the deepest anaesthesia"),
     ("Kept mark", "open", 208, 10, "two locked puzzles, one solved by a million"),
-    ("Rail", "open", 60, 180, "six felt qualities, each measured to 5 %"),
+    ("Rail", "open", 80, 180, "six felt qualities, each measured to 5 %"),
     ("Closing passage", "open", 220, 60, "the question sheet"),
     ("Window", "open", 220, 60, "the question sheet"),
     ("Finished book", "tie", 280, 300, "6,900 tries for each of two coins, at a 5 % edge"),

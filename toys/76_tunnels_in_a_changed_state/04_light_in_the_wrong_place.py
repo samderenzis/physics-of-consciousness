@@ -1,4 +1,4 @@
-"""Level 2 - Two worlds that put the light in the wrong place: easier one way, and a slice that gets thinner.
+"""Level 4 - Two worlds that put the light in the wrong place: easier one way, and a slice that gets thinner.
 Status: [Proposed here] One-way media and quasicrystals are established; the tunnel readings are this study's play.
 
 First, a chain where a wave hops more easily one way, so that every wave ends up squeezed against the end it

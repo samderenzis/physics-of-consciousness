@@ -1,4 +1,4 @@
-"""Level 2 - Do the accounts look like strangers, or like people passing on one story?
+"""Level 4 - Do the accounts look like strangers, or like people passing on one story?
 
 Status: [Proposed here] Borrowed from how copied manuscripts and copied exams are caught: copies share odd details in clumps.
 Count pairs of people who share two or more RARE details, and divide by what shuffling gives (every person keeps their

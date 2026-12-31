@@ -1,0 +1,14 @@
+A world that leans toward being noticed, tested with a promise
+  1e+04 coins, heads shown and tails wiped: a pull of 5.0e-02 would show
+  1e+05 coins, heads shown and tails wiped: a pull of 1.6e-02 would show
+  1e+06 coins, heads shown and tails wiped: a pull of 5.0e-03 would show
+  1e+07 coins, heads shown and tails wiped: a pull of 1.6e-03 would show
+  1e+08 coins, heads shown and tails wiped: a pull of 5.0e-04 would show
+  1e+09 coins, heads shown and tails wiped: a pull of 1.6e-04 would show
+  1e+10 coins, heads shown and tails wiped: a pull of 5.0e-05 would show
+  One large test, 1,257,100 quantum bits with both outcomes on show, says nothing here: both sides were noticed.
+  pull 0.02, box of 400, never opened                   heads 50.00 %, chances add to 1.000000
+  pull 0.02, box of 400, opened whatever                heads 50.50 %, chances add to 1.000000
+  pull 0.02, box of 400, opened only if heads are few   heads 48.33 %, chances add to 1.000000
+  pull 0.02, box of 400, opened only if heads are many  heads 52.19 %, chances add to 1.000000
+  Checked by throwing 2,000,000 coins with a pull of 0.02: 50.51 % heads against 50.50 % by the formula

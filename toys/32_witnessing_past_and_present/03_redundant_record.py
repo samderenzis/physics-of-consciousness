@@ -132,7 +132,7 @@ def main(quick=False):
 
     ts = np.linspace(0, 200e-9, 300)
     bx.semilogy(ts * 1e9, np.exp(-ts / tau), 'k-', lw=1.5, label="light left in the room")
-    bx.axvline(6.5, color="tab:red", ls="--", lw=1, label="gas scrambling")
+    bx.axvline(8.6, color="tab:red", ls="--", lw=1, label="gas scrambling")
     bx.set_xlabel("time after the event (ns)")
     bx.set_ylabel("fraction of the light still there")
     bx.set_ylim(1e-9, 2)

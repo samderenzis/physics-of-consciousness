@@ -48,7 +48,7 @@ That makes the cold floor worth much less than it looks. No era of this
 universe is compute-rich against its own memory: a matter fraction cannot
 exceed 1, so the erasing an era can pay for never exceeds what it can store,
 and the late cold era is the worst off of all. Section 33 found that a complete
-record of the past is over the horizon's capacity by sixty-one orders. This
+history, written out, is over the horizon's capacity by sixty-one orders. This
 is the same wall from the other side, and it is the reason the "mind reads
 the whole record" models in that section cannot be rescued by waiting for a
 colder universe to compute in.
@@ -180,7 +180,7 @@ def window_block():
           f"{AGE_UNIVERSE_GYR / first:.0f} times that")
     print(f"  stars stop forming near 10^{STELLIFEROUS_END_LOG10_YR:.0f} yr, "
           f"{end_yr / (AGE_UNIVERSE_GYR * 1e9):.0f} times the present age")
-    print("  so the window is open now and has been for most of its length,")
+    print("  so the window is open now, has been for nearly all of the past, and is barely begun,")
     print("  which is the one cosmological fact every origin story must fit")
     return first, end_yr
 

@@ -1,4 +1,4 @@
-"""Level 3 - A mind whose every step is decided by weighted coin flips: does it stay someone?
+"""Level 5 - A mind whose every step is decided by weighted coin flips: does it stay someone?
 Status: [Proposed here] The mind is a small network with memories stored in its links (Hopfield 1982), made restless.
 
 Each of 200 cells switches on or off by a flip, weighted by what the other cells say. Cells that have been on

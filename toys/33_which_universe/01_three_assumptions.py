@@ -75,10 +75,10 @@ R_UNIVERSE = 4.40e26    # m, comoving radius of the observable universe (toy 32.
 # what turned up when the number was pushed).
 LADDER = [
     ("Galilean kinematics inside special relativity", "v^2/c^2 at the Earth's orbit",
-     (29.78e3 / 2.99792458e8) ** 2, "Mercury's perihelion, 43 arcsec a century"),
+     (29.78e3 / 2.99792458e8) ** 2, "Michelson and Morley's null, 1887"),
     ("Newtonian gravity inside general relativity", "GM/rc^2 at the Earth's surface",
      6.67430e-11 * 5.9722e24 / (6.371e6 * 2.99792458e8 ** 2),
-     "light bent 1.75 arcsec at the Sun's limb"),
+     "Mercury's perihelion, 43 arcsec a century"),
     ("Fermi's weak theory inside the electroweak theory", "E^2/M_W^2 at muon decay",
      (0.1057 / 80.377) ** 2, "the W and Z themselves, at 80 and 91 GeV"),
     ("continuum elasticity on top of atoms", "a/L for a centimetre of metal",
@@ -88,6 +88,9 @@ LADDER = [
     ("chemistry on top of quantum mechanics", "(m_e/M_p)^(1/4), Born and Oppenheimer",
      (1.0 / 1836.15267) ** 0.25, "isotope effects on reaction rates"),
 ]
+
+# The Sun's GM/c^2 over Mercury's orbital radius, where the 43 arcseconds were found.
+MERCURY = 1476.6 / 5.791e10
 
 # Where a brain sits on each axis along which physics has been tested. The brain
 # column is the brain's own value; the tested column is the measured range.
@@ -111,8 +114,9 @@ def effective_theory_block():
     smallest = min(LADDER, key=lambda r: r[2])
     assert biggest[2] / smallest[2] > 1e10, "the parameters span more than ten orders"
     print(f"\nThe numbers span {biggest[2] / smallest[2]:.3g}, from {smallest[2]:.3g} to"
-          f" {biggest[2]:.2g}, and in every case the parent was")
-    print("found by making the number big rather than by looking harder at the same regime. So a")
+          f" {biggest[2]:.2g}. A parent shows up where the number")
+    print("is big, or where a measurement is fine enough to catch it while the number is small:")
+    print(f"Mercury gave Newton's gravity away at GM/rc^2 = {MERCURY:.2g}. So a")
     print("deeper layer under physics is not an odd idea; it is what has happened every time. The")
     print("question it forces is the useful one: which dimensionless number is small everywhere")
     print("physics has been measured, and large in a brain?")
@@ -138,6 +142,7 @@ def where_it_could_hide_block():
     print("be made large there. That is the real force of the question: if something deeper reaches")
     print("through at a brain and nowhere else, the quantity it responds to cannot be any of these.")
     print("It would have to be the arrangement itself, and no tested law has a term for arrangement.")
+    print("Mirror-image crystals do fall alike (Zhu et al. 2018), so the simplest arrangement is out.")
     return total
 
 

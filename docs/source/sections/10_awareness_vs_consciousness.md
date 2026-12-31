@@ -31,8 +31,8 @@ third is the claim worth isolating.
 The terms cross this section's. What the report calls awareness, content present in the
 background and acknowledged only when something turns to it, is close to what this study
 calls consciousness, Block's phenomenal consciousness, and it is what Sperling's partial
-report measures: 9.6 of 12 letters available against 4.5 reported, gone within a second
-(toy 10.1). On that reading the report's first prediction is already met, and met by data
+report measures: about 9 of 12 letters available against 4.5 reported, gone within a second
+(Sperling 1960; toy 10.1 is set up to act like this). On that reading the report's first prediction is already met, and met by data
 collected before anyone put it that way, which is the strongest thing that can be said for
 an observation of this kind.
 
@@ -98,9 +98,10 @@ The split between knowing that I exist and knowing where I am matches a publishe
 decomposition of bodily self-consciousness into self-location, first-person perspective and
 self-identification, which out-of-body reports pull apart. And the fourth claim predicts
 something this study has already measured: if people differ in awareness and not in the
-underlying, then selecting participants should work while training them should not, which is
-what the newest ganzfeld meta-analysis reports, an effect of 0.13 for selected against 0.04
-for unselected (the pooled figures in section 13).
+underlying, then selecting participants should work while training them should not. The
+newest ganzfeld meta-analysis bears out the first half, an effect of 0.13 for selected
+against 0.04 for unselected (section 13). It did not test training. The closing review of the
+government programme did say that training made no steady difference (section 60).
 
 **What stands against it.** According to PubMed, the Cambridge Depersonalization Scale was
 built to measure the attenuation of exactly this sense of one's own existence, and it
@@ -122,11 +123,11 @@ evidence comes through, which is the same structure section 33 identifies in a c
 only reads. Saying so is not an objection to the account; it is a statement of what kind of
 evidence could bear on it, and reports are not that kind.
 
-**The same table already moves the measure in the wrong direction for the claim.** Dreaming in REM sleep and non-REM sleep are both states of behavioural unresponsiveness, and the people in them report a vivid experience on waking from the first and none from the second. The index separates them by 0.23, from 0.48 to 0.25, which puts dreaming on the conscious side of the 0.31 cutoff and non-REM sleep below it. Ketamine does the same against the other three anaesthetics. So the measure follows whether an experience was had rather than whether the person could respond, which makes it the closest measured proxy for the component the two-component account calls invariant rather than for the one it allows to vary. On that account the proxy should be flat and it moves by 0.23 between two unresponsive states. Two replies are open to the account, and both cost it something. It can say the index is still a measure of awareness, in which case the account names no measurable quantity at all and the test below has nothing to run on. Or it can accept the index and give up invariance. This study cannot choose between them, and says so rather than leaving the result out.
+**The measured index already moves in the wrong direction for the claim.** Its table is given in the next paragraph. Dreaming in REM sleep and non-REM sleep are both states of behavioural unresponsiveness, and the people in them report a vivid experience on waking from the first and, in the awakenings used for that table, none from the second. The index separates them by 0.23, from 0.48 to 0.25, which puts dreaming on the conscious side of the 0.31 cutoff and non-REM sleep below it. Ketamine does the same against the other three anaesthetics. So the measure follows whether an experience was had rather than whether the person could respond, which makes it the closest measured proxy for the component the two-component account calls invariant rather than for the one it allows to vary. On that account the proxy should be flat and it moves by 0.23 between two unresponsive states. Two replies are open to the account, and both cost it something. It can say the index is still a measure of awareness, in which case the account names no measurable quantity at all and the test below has nothing to run on. Or it can accept the index and give up invariance. This study cannot choose between them, and says so rather than leaving the result out.
 
 **What would test it.** Invariance cannot be shown by failing to find a difference, so it
 needs an equivalence margin, and the margin has to be smaller than the movement it is being
-set against. Toy 10.4 prices it. The measure that does separate these states has a verified cutoff, the complexity index at 0.31, which separated a 150-person benchmark with an area under the ROC curve of 100 per cent (section 31), and that fixes how far apart the states are without fixing the within-group spread, which is what a margin has to be measured against. The paper's own Table 1 gives both, as the median and range of the individual maximum index in each state: waking 0.53, range 0.39 to 0.70, in 102 subjects; dreaming in REM sleep 0.48, 0.36 to 0.56; ketamine 0.43, 0.36 to 0.52; midazolam 0.30; propofol 0.26; non-REM sleep 0.25, 0.15 to 0.31, in 18; xenon 0.23. Waking to non-REM sleep moves the index by 0.28 with a pooled spread of about 0.055, so agreeing within half that movement costs 3 subjects an arm, within a quarter 11, and within a tenth 67. Priced per standard deviation instead, in case another measure is used, agreeing within 0.85 of one costs 24 subjects an arm, within 0.43 costs 93 and within 0.28 costs 219. The margin must be smaller than the separation the measure already achieves, or it tests nothing. The spread is estimated from the published ranges, since the table gives no standard deviations. The measure of the second component has to be instrumental
+set against. Toy 10.4 prices it. The measure that does separate these states has a verified cutoff, the complexity index at 0.31, which separated a 150-person benchmark with an area under the ROC curve of 100 per cent (section 31), and that fixes how far apart the states are without fixing the within-group spread, which is what a margin has to be measured against. The paper's own Table 1 gives both, as the median and range of the individual maximum index in each state: waking 0.53, range 0.39 to 0.70, in 102 subjects; dreaming in REM sleep 0.48, 0.36 to 0.56; ketamine 0.43, 0.36 to 0.52; midazolam 0.30; propofol 0.26; non-REM sleep 0.25, 0.15 to 0.31, in 18; xenon 0.23. Waking to non-REM sleep moves the index by 0.28 with a pooled spread of about 0.055, so agreeing within half that movement costs 3 subjects an arm, within a quarter 11, and within a tenth 66. Priced per standard deviation instead, in case another measure is used, agreeing within 0.85 of one costs 24 subjects an arm, within 0.43 costs 93 and within 0.28 costs 219. The margin must be smaller than the separation the measure already achieves, or it tests nothing. The spread is estimated from the published ranges, since the table gives no standard deviations. The measure of the second component has to be instrumental
 rather than reported, for the reason just given, and naming one is the open part. The
 between-person claim is the easier half: it predicts that a measure of the invariant
 component shows no reliable differences between people beyond measurement error, which is a
@@ -139,7 +140,7 @@ The toys use two quantities. Sperling's partial-report estimate of how much is b
 
 $$\hat N_{\text{avail}}=\frac{\text{letters reported from the cued row}}{\text{letters per row}}\times\text{total letters}$$
 
-which gives about 9.6 of 12 letters at no delay against 4.5 for whole report, falling to 4.7 after a 1 s delay (toy 10.1).
+which gave Sperling about 9 of 12 letters at no delay, against 4.5 for whole report. Toy 10.1 is a model of this with its strengths set by hand: it starts at 9.6 and falls to 4.7 after a 1 s delay.
 
 Erik Hoel's causal emergence uses effective information, the mutual information between a uniformly randomised cause and its effect:
 
@@ -151,13 +152,13 @@ A macro scale has *causal emergence* when its EI exceeds the micro scale's (Hoel
 
 ### Extrapolated properties
 
-- **[E]** Level (how awake) and content (what is experienced) come apart: dreaming has content without wakefulness; minimal phenomenal experience has wakefulness with little content; blindsight has content guiding behaviour without reported experience (toy 10.4 tracks a level index and a content index across seven states).
+- **[E]** Level (how awake) and content (what is experienced) come apart: dreaming has content without wakefulness; minimal phenomenal experience has wakefulness with little content; blindsight has content guiding behaviour without reported experience (toy 10.4 tracks a level index and a content index across six states, and the two can move apart). The toy's level index measures how alike its units behave and not how awake it is: its waking state scores 0.44, below its dream at 0.63 and its blindsight at 0.85.
 - **[C]** If awareness is an attention model, a system with attention but no schema should act like blindsight, and damage to the schema should disturb control of attention (toy 10.2: a distractor captures attention on 35 % of trials and the schema restores it 90 % of the time; accuracy is 0.835 with a visible cue, 0.806 masked, 0.805 with the schema lesioned and 0.750 with no attention).
 - **[S]** Strong emergence would show up as macroscopic dynamics that violate the micro-level rules; in Conway's Game of Life the glider is weakly emergent and a "strong" rule shows up as 33 rule violations in 600 steps against 0 (toy 10.5).
 
 ### Predictions and falsifiers
 
-- **[C]** Overflow: if experience exceeds access, careful no-report paradigms should find neural signatures of rich content that cannot be reported. If every such signature tracks report, overflow loses support. **Sized here:** the behavioural gap sets the target, 9.6 of 12 letters available against 4.5 reported, a ratio of 2.1, and the decay sets the window, because after 1 s the partial-report advantage is gone, 4.7 against 4.5. So the signature has to scale with 9.6 rather than 4.5 and has to be read inside a second of offset (**Derived here**).
+- **[C]** Overflow: if experience exceeds access, careful no-report paradigms should find neural signatures of rich content that cannot be reported. If every such signature tracks report, overflow loses support. **Sized here:** the behavioural gap sets the target, about 9 of 12 letters available against 4.5 reported, a ratio of 2, and the decay sets the window, because after about 1 s the partial-report advantage is gone. So the signature has to scale with 9 rather than 4.5 and has to be read inside a second of offset (**Derived here**).
 - **[C]** Attention schema: lesions or stimulation that disrupt the model of attention should change reported awareness without removing attention itself.
 - **[S]** Strong emergence: any reliable departure of neural dynamics from the physics of its parts would confirm it; none has been found.
 - **[S]** The invariant component: on the two-component account a measure of the self-present component shows no reliable between-person differences beyond measurement error, and agrees between unresponsive and awake states within 0.85 of that measure's own standard deviation, which costs 24 subjects an arm; reliable between-person variance in such a measure, or a state difference wider than the agreed margin, would refute it, while a null without a stated margin would show nothing either way (toy 10.4).

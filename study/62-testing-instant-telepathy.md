@@ -26,11 +26,11 @@ It takes the readings that section 22 leaves standing and asks of each what an e
 
 Four short rules set every price in this section.
 
-$$N\propto r^{2n},\qquad N=\left(\frac{(z+z_\beta)\,\sigma}{A}\right)^2,\qquad r_{\rm loop}=\frac{cL}{2},\qquad f_A=\frac{1}{\pi\mu_0\sigma_c\delta_A^2}$$
+$$N\propto r^{2n},\qquad N=\left(\frac{(z+z_\beta)\,\sigma}{A}\right)^2,\qquad r_{\rm loop}=cL,\qquad f_A=\frac{1}{\pi\mu_0\sigma_c\delta_A^2}$$
 
 - The first is distance. $N$ is the number of trials needed and $r$ the separation: an excess that falls as $1/r^n$ costs $r^{2n}$ times as many trials.
-- The second is timing. $A$ is the offset to be seen, $\sigma$ the spread of one timed answer, and $z$ and $z_\beta$ set how sure the test has to be.
-- The third is a message that comes early by a lead $L$. Inside $r_{\rm loop}$ an ordinary reply at light speed $c$ can reach the sender before the thought does.
+- The second is timing. $A$ is the offset to be seen, $\sigma$ the spread of one timed answer, and $z$ and $z_\beta$ set how sure the test has to be (3 and 0.84 in toy 62.4).
+- The third is a message that reaches the receiver early by a lead $L$. Inside $r_{\rm loop}$ an ordinary reply at light speed $c$ can get back to the sender before the thought does.
 - The fourth is a shield. $f_A$ is the frequency at which a layer first takes $A$ decibels off a field, $\sigma_c$ how well it conducts, $\mu_0$ the magnetic constant and $\delta_A$ the depth the layer needs for that loss.
 
 ### The speed of light at real distances: real-time telepathy and remote viewing
@@ -50,13 +50,13 @@ This part asks what light speed means for "real-time" telepathy and remote viewi
 | Galactic centre | 26,700 yr | 2.67 yr | 32.9 yr |
 | Andromeda | 2.5 million yr | 250 yr | 3,080 yr |
 
-30 km/s is the Earth's orbital speed and 369.82 km/s the solar system's speed through the microwave background, as the Planck dipole measures it (Planck Collaboration 2020; section 33's toy 4 uses the same value). Two things follow. On Earth the light delay is under 43 ms, far below the timing of any human report, so between people on Earth "instant" and "at light speed" look the same unless timing is measured to milliseconds (the timing arm of the decisive test below). And beyond the solar system "now" stops having one meaning: what is happening on a planet of Proxima "right now" differs by hours between ordinary observers and by millennia at Andromeda's distance. A claim of real-time contact with a distant place has to name the frame whose "now" it means. Out to Mars all frames agree to within about 2 s (1.6 s at Mars's farthest), so the only question there is "now" versus "as the light left"; at Voyager 1's distance they already differ by up to 1.7 minutes.
+30 km/s is the Earth's orbital speed and 369.82 km/s the solar system's speed through the microwave background, as the Planck dipole measures it (Planck Collaboration 2020; section 33's toy 4 uses the same value). Two things follow. On Earth the light delay is under 43 ms, far below the timing of any human report, so between people on Earth "instant" and "at light speed" look the same unless timing is measured to milliseconds (the timing arm of the decisive test below). And beyond the solar system "now" stops having one meaning: what is happening on a planet of Proxima "right now" differs by hours between ordinary observers, and at Andromeda's distance by centuries to millennia. A claim of real-time contact with a distant place has to name the frame whose "now" it means. Out to Mars all frames agree to within about 2 s (1.6 s at Mars's farthest), so the only question there is "now" versus "as the light left"; at Voyager 1's distance they already differ by up to 1.7 minutes.
 
 **Remote viewing a distant scene: four readings, four predictions.**
 
 1. **[P]** **As the light left (light-bound).** The viewer gets what a telescope at the viewer's position would show. Nothing about causality changes; remote viewing would be an unknown channel that respects light cones. A viewer describing Mars would describe it as it was 3 to 22 minutes earlier, and a star as it was years or millennia ago.
 2. **[P]** **Now, in some frame.** Information outruns light. On solar-system scales no frame choice matters, so a test can separate this from reading 1. Over interstellar distances it needs either a preferred frame, which leaves the sidereal timing signature of toy 22.2, or each viewer's own frame, which allows replies before questions (toy 22.1; Tolman 1917; the trade-offs of Sen, Salzger & Vilasini 2026).
-3. **[P]** **As the feedback shows (feedback-bound).** The viewer matches whatever image or report they are later shown, at whatever age that image has, so the "when" is set by the feedback, not by the target. This is section 18's option that a later event is what the session correlates with, and section 20's bilking design tests it.
+3. **[P]** **As the feedback shows (feedback-bound).** The viewer matches whatever image or report they are later shown, at whatever age that image has, so the "when" is set by the feedback, not by the target. This is section 18's option that a later event is what the session correlates with, and Protocol C below tests it.
 4. **[P]** **No single moment (not through spacetime).** If the information comes from outside spacetime (sections 21 and 23), nothing ties it to one moment of the target; descriptions should match a blend of states across time, or a typical state, not any lag. It stays consistent with no-signalling only if it cannot be used to send a message (section 24's Bell-type design).
 
 **A sharp test: remote viewing the Sun.** The Sun is a distant target with a known clock: light takes 8.32 minutes, and whether a flare is in progress changes within minutes and is recorded continuously by spacecraft. A viewer asked at a preregistered time $t$ whether a flare is under way can match the state at $t$ (reading 2), at $t-8.32$ min (reading 1), at the moment shown in feedback (reading 3), or none (reading 4). Toy 62.5 models the flare state as a two-state process (mean flare 10 min, mean quiet 90 min, placeholders), whose states 8.32 minutes apart are correlated 0.40. To tell "now" from "as the light left" at $z=3$ with 80 % power takes about 4,900 sessions if responses correlate 0.1 with the true state, 1,200 at 0.2 and 540 at 0.3; a simulation at 0.2 confirms the power. Giving some viewers feedback images of a different age separates reading 3. Mars would give delays of up to 22 minutes, but no target there can yet be set at random and checked on schedule, so the Sun is the practical choice.
@@ -81,7 +81,7 @@ A thought takes time to form. If a distance-independent link delivers it before 
 
 **What would actually be travelling.** Not an experience. On the theories that make the conscious content the integrated or ignited state, there is nothing conscious at 550 ms before the act to send: global workspace theory (section 5) places the content at ignition, and integrated information theory (section 2) places it in the integrated state. On those theories a pre-formation link is not telepathy of an experience at all; it is a brain-to-brain channel carrying unconscious information, and the receiver would be the first conscious holder of the content. **[S]** That makes the hypothesis a selector among theories of consciousness rather than an addition to them: it requires a theory in which content exists before access, which is the recurrent-processing and consciousness-first end of the study (sections 26 and 9), and it sits badly with sections 2 and 5. Anyone who holds both pre-formation telepathy and an ignition-based theory holds two things that do not fit.
 
-**[E]** **The loop stops needing exotic physics.** This is the sharpest consequence, and it is arithmetic. If the receiver learns the thought a time $L$ before the sender forms it, the sender can be told their own thought in advance by an ordinary reply, provided the round trip is shorter than $L$. The closing radius is $cL/2$: 29,979 km for a 200 ms lead, 52,464 km for 350 ms, 82,443 km for 550 ms and 1,049,274 km for Soon's 7 s (toy 62.2, **Derived here**). Every one of those is larger than the Earth, whose diameter needs 42.5 ms one way and 85 ms there and back. So a pre-formation link closes a causal loop between any two points on Earth using nothing but a telephone. The paradox that [section 22](22-instant-telepathy-physics.md#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) needed a preferred frame or a consistency rule to handle is, on this version, a laboratory matter: toy 62.1's two rules, Deutsch's and post-selection's, make opposite predictions about what happens when the sender tries to act against the forecast, and the experiment is a bilking test with an ordinary return channel. **[P]** The one place the loop opens again is above geostationary orbit, at 42,164 km, which is beyond the 200 ms closing radius but inside the 350 ms one, so an orbital arm would separate the leads.
+**[E]** **The loop stops needing exotic physics.** This is the sharpest consequence, and it is arithmetic. If the receiver learns the thought a time $L$ before the sender forms it, the sender can be told their own thought in advance by an ordinary reply, provided the reply takes less than $L$ to get back. The closing radius is $cL$: 59,958 km for a 200 ms lead, 104,927 km for 350 ms, 164,886 km for 550 ms and 2,098,547 km for Soon's 7 s (toy 62.2, **Derived here**). Every one of those is larger than the Earth, whose diameter light crosses in 42.5 ms. So a pre-formation link closes a causal loop between any two points on Earth using nothing but a telephone. The paradox that [section 22](22-instant-telepathy-physics.md#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) needed a preferred frame or a consistency rule to handle is, on this version, a laboratory matter: toy 62.1's two rules, Deutsch's and post-selection's, make opposite predictions about what happens when the sender tries to act against the forecast, and the experiment is a bilking test with an ordinary return channel. **[P]** The loop opens again only far from the Earth. The Moon is 1.28 s away by light, out of reach of the three short leads and inside the 7 s one, so an arm with one person on the Moon would separate them.
 
 **[C]** **What an EEG experiment on both people would show, and the catch.** The design is two-person EEG with the sender acting at their own pace and the receiver making a forced choice, and the measurement is which of three marks in the sender's record the receiver's response is locked to: the ramp's onset, the reported urge, or the act itself. The three are about 350 ms and 200 ms apart, so the arms are distinguishable in principle. The catch is severe and comes from this study's own section 20: Schurger, Sitt & Dehaene (2012) showed that the ramp is what back-averaging from a threshold crossing produces out of noise, and toy 20.5 reproduces it. If that is right, the ramp has no onset on a single trial, so "the moment the thought began" is not a time the experiment can mark. A pre-formation test therefore has to be built on the crossing itself, or on a decoded choice in Soon's manner, and not on the ramp. **Falsifier:** if the receiver's lead over the sender never exceeds the sender's own 200 ms interval between reported urge and act, the pre-formation claim fails, and what remains is ordinary simultaneity.
 
@@ -91,14 +91,14 @@ A thought takes time to form. If a distance-independent link delivers it before 
 
 Section 22 leaves three signatures: no fall-off with separation, no effect of shielding, and a timing offset that swings with the sidereal day. They are not equally affordable, and the difference decides what an experiment should actually do.
 
-- **[E]** **The separation arm is cheap, and that is the hypothesis's own doing.** Trials go as one over the squared effect, so an excess falling as $1/r^n$ costs $r^{2n}$ times as many trials. Taking the count at a metre as 1, a $1/r^2$ excess costs $10^4$ times as many at 10 m and $2.6\times10^{28}$ at the antipodes, while the hypothesis predicts the same count at every separation (toy 62.4, **Derived here**). So the arm is decisive in both directions and costs nothing extra to extend: a flat series supports the hypothesis, and a series that dies by 10 m has already ruled out every carrier reading.
+- **[E]** **The separation arm is cheap, and that is the hypothesis's own doing.** Trials go as one over the squared effect, so an excess falling as $1/r^n$ costs $r^{2n}$ times as many trials. Taking the count at a metre as 1, a $1/r^2$ excess costs $10^4$ times as many at 10 m and $2.6\times10^{28}$ at the antipodes, while the hypothesis predicts the same count at every separation (toy 62.4, **Derived here**). So the arm is decisive in both directions and costs nothing extra to extend: a flat series rules out every carrier reading, and a series that dies by 10 m has already ruled out the hypothesis.
 - **[E]** **The timing arm cannot be run with a person in it.** Resolving a 52.4 $\mu$s swing against per-trial jitter needs $((z+z_\beta)\sigma/A)^2$ trials, which is $4.83\times10^6$ for a 30 ms button press and $1.34\times10^5$ for a 5 ms EEG marker, against one trial for a nanosecond detector (toy 62.4, **Derived here**). The jitter that counts is the whole chain's, and wherever a person reports, the person is the slowest element, so 30 ms governs the design however good the apparatus. That is why the bounds in toy 22.2 come from quantum optics rather than from psychology. **[P]** A millisecond-grade channel with no person in it would need only about 5,400 trials, so the timing arm is worth building only without a human in the loop.
-- **[E]** **Even run perfectly, the timing arm would be the weakest measurement of that quantity in physics.** Across the Earth's 12,742 km the light delay is 42.5 ms, which is 43 samples of a 1 kHz EEG, so a two-site recording settles light speed against instant with room to spare. What it cannot do is say how instant: one sample of timing across that baseline bounds the influence speed at 42.5 $c$, and 40.4 $c$ once the frame's velocity lies along the baseline, against the $10^4\,c$ the optical experiments already report, which is 235 times stronger. The frame disagreement itself, 52.4 $\mu$s, is 19.1 times finer than one EEG sample, and ten samples across it would need 5.24 $\mu$s, or 191 kHz, so the signature calls for event timestamps and not EEG sampling at all. The speed of any such influence is an optics question that was answered in 2008, not a neuroscience question waiting on a better study (toy 22.2, **Derived here**).
-- **[E]** **The clock is never the limiting element in any of the three arms.** Each arm's requirement comes from its own quantity: Protocol A needs only that the target draw follow the response lock, so its unit is the trial; Protocol C needs the lead less the Earth's own crossing time, which is 157.5 ms at the shortest lead in the record; Protocol B needs 5.24 $\mu$s for ten samples across the swing. The GPS Standard Positioning Service holds its broadcast to a 95 % global average UTC offset of 40 ns, and the 2019 performance analysis measured monthly 95th percentiles of 1.149 to 2.198 ns, so a GPS-held clock clears even the timing arm 131 times over (toy 62.4, **Derived here**). The $1.34\times10^{5}$ trials are the person's own 5 ms jitter and nothing else. Two cautions ride on those figures and are stated here because the sources state them: both are the broadcast's offset from UTC rather than a receiver's end-to-end error, which a laboratory has to measure for itself; and RFC 5905 quotes a few hundred microseconds for a fast local network and no accuracy at all for the public Internet, which is the network the far condition would run on, so the far condition cannot cite it and needs a receiver at each end.
-- **[E]** **"The message came first" means the same in every frame only inside $r = cL$.** Two events are time-ordered in every inertial frame only if light can get from the earlier to the later, so a message arriving a lead $L$ before the sender's thought has an observer-independent order only out to $c L$: $5.996\times10^{4}$ km at the 200 ms lead, $1.649\times10^{5}$ km at the canonical 550 ms, $2.099\times10^{6}$ km at the 7 s of the imaging study (toy 62.2, **Derived here**). Every lead in the record clears the Earth's 42.5 ms crossing time, so for two people anywhere on Earth the pre-formation claim is a statement about the world. The condition is also exactly half as strict as the closing radius $cL/2$ that Protocol C needs, the factor of two being the return leg, so wherever the bilking test can be run its ordering is unambiguous with room to spare.
+- **[E]** **Even run perfectly, the timing arm would be the weakest measurement of that quantity in physics.** Across the Earth's 12,742 km the light delay is 42.5 ms, which is 43 samples of a 1 kHz EEG, so a two-site recording settles light speed against instant with room to spare. What it cannot do is say how instant: one sample of timing across that baseline bounds the influence speed at 42.5 $c$, and 40.4 $c$ once the frame's velocity lies along the baseline, against the $10^4\,c$ the optical experiments already report, which is 235 times stronger. The frame disagreement itself, 52.4 $\mu$s, is 19.1 times finer than one EEG sample, and ten samples across it would need 5.24 $\mu$s, or 191 kHz, so the signature calls for event timestamps and not EEG sampling at all. The speed of any such influence is an optics question, bounded since 2008, not a neuroscience question waiting on a better study (toy 22.2, **Derived here**).
+- **[E]** **The clock is never the limiting element in any of the three arms.** Each arm's requirement comes from its own quantity: Protocol A needs only that no target is drawn until the answer to the trial before it is locked, so its unit is the trial; Protocol C needs the lead less the Earth's own crossing time, which is 157.5 ms at the shortest lead in the record; Protocol B needs 5.24 $\mu$s for ten samples across the swing. The GPS Standard Positioning Service holds its broadcast to a 95 % global average UTC offset of 40 ns, and the 2019 performance analysis measured monthly 95th percentiles of 1.149 to 2.198 ns, so a GPS-held clock clears even the timing arm 131 times over (toy 62.4, **Derived here**). The $1.34\times10^{5}$ trials are the person's own 5 ms jitter and nothing else. Two cautions ride on those figures and are stated here because the sources state them: both are the broadcast's offset from UTC rather than a receiver's end-to-end error, which a laboratory has to measure for itself; and RFC 5905 quotes a few hundred microseconds for a fast local network and no accuracy at all for the public Internet, which is the network the far condition would run on, so the far condition cannot cite it and needs a receiver at each end.
+- **[E]** **"The message came first" means the same in every frame only inside $r = cL$.** Two events are time-ordered in every inertial frame only if light can get from the earlier to the later, so a message arriving a lead $L$ before the sender's thought has an observer-independent order only out to $c L$: $5.996\times10^{4}$ km at the 200 ms lead, $1.649\times10^{5}$ km at the canonical 550 ms, $2.099\times10^{6}$ km at the 7 s of the imaging study (toy 62.2, **Derived here**). Every lead in the record clears the Earth's 42.5 ms crossing time, so for two people anywhere on Earth the pre-formation claim is a statement about the world. It is the same condition the loop needs: an ordinary reply can beat the thought exactly when light can cross the gap within the lead. So wherever the bilking test can be run, its ordering is unambiguous.
 - **[C]** **The literature has already looked for the sidereal signature, and the peak will not stay put.** The claim that performance peaks near 13.5 hours of local sidereal time is the closest thing this field has to the timing signature above, and it is the reason the timing arm looks attractive. The Society for Psychical Research's own encyclopedia, a secondary source written about the authors, reports that in fresh data the relationship was replicated but "the peaks of maximal effect size occurred at different sidereal times (from 13:30 hours to 08:30 hours)". A peak that moves five hours between datasets is not a replicated peak, because for an effect tied to sidereal time the peak hour is the prediction: finding an effect at a different sidereal time is finding a different effect. So the one existing attempt at this signature does not support it, and it does not refute it either; it leaves the arm with no hour to aim at, which is worse than either, since the arm's whole advantage was knowing where to look. The same source reports that the overall correlation between geomagnetic activity and 6,000 free-response trials "was not significant" and calls that relationship "complex and unreliable", which bears on the magnetic triggers in section 38. The primary source is a book chapter not reachable here, so both figures are recorded as secondary.
 - **[S]** **Pre-formation arrival and distance independence pull against each other at range.** The two halves of the claim are usually asserted together, and beyond $cL$ they cannot both be plain statements: at the canonical 550 ms the ordering stops being frame-independent at $1.649\times10^{5}$ km, which is less than half the way to the Moon, and of the leads in the record only the imaging study's 7 s reaches the Moon's 1.282 s of light time, while nothing in it comes within a factor of 26 of Mars at closest approach (toy 62.2, **Derived here**). So a distance-independent link that arrives before the thought forms has a range inside which its own description makes sense, which is a strange property for a claim whose content is that range does not matter. **[S]** The escape is to say the order is the one a preferred frame measures. That is available, and it has a price: the pre-formation version is then not neutral between the frameworks of section 22 but requires one that picks a frame out, and those are the readings the 2008 optics bound already holds to $10^{4}\,c$.
-- **[E]** **The ordering check is the one a pre-formation link makes affordable.** If the link beats the sender's own awareness, the return channel can be ordinary, because the closing radius $cL/2$ exceeds the Earth for every lead in the record (toy 62.2, **Derived here**). An ordering test then needs no superluminal return and no exotic apparatus, only two sites, a telephone and a bilking protocol, and toy 62.1's two consistency rules predict opposite outcomes for it.
+- **[E]** **The ordering check is the one a pre-formation link makes affordable.** If the link beats the sender's own awareness, the return channel can be ordinary, because the closing radius $cL$ exceeds the Earth for every lead in the record (toy 62.2, **Derived here**). An ordering test then needs no superluminal return and no exotic apparatus, only two sites, a telephone and a bilking protocol, and toy 62.1's two consistency rules predict opposite outcomes for it.
 
 **What an experimenter should take from this.** Run the separation and shielding arms behaviourally, because they are cheap and they separate the candidate mechanisms of section 22. Do not run the timing arm behaviourally at all. If the pre-formation version is the one being claimed, the ordering test becomes the most informative experiment in the whole section, and it is the only one of the three that needs nothing a university laboratory does not already have.
 
@@ -106,11 +106,11 @@ Section 22 leaves three signatures: no fall-off with separation, no effect of sh
 
 Distance independence is not a new claim in this literature. The paper that put remote viewing in an engineering journal states in its own abstract that the phenomenon "is not a sensitive function of distance" and that "Faraday cage shielding does not in any apparent way degrade the quality and accuracy of perception" (Puthoff & Targ 1976, abstract read through the NASA Technical Reports Server record for the paper). Both halves of the signature section 22 derives were therefore asserted fifty years ago. The question is what the data behind them could have shown.
 
-- **[C]** **The separations were never varied inside one protocol.** The ganzfeld series that supplies the only pooled effect size in section 13 was run between rooms in one building. The kilometre-scale claims come from a different programme, with different targets, different judging and different people. Comparing a hit rate from one against a hit rate from the other is not a distance test, whatever the two numbers are, because every other term in the comparison moved as well.
+- **[C]** **The separations have been varied inside one programme, but never set by chance.** The ganzfeld series that supplies the only pooled effect size in section 13 was run between rooms in one building. The best-known kilometre-scale claims come from a different programme, with different targets, different judging and different people. Comparing a hit rate from one against a hit rate from the other is not a distance test, whatever the two numbers are, because every other term in the comparison moved as well. Princeton is the exception: 336 formal trials, from under a mile to several thousand miles, showed no link between score and distance and did not fit a $1/r^2$ fall (listed in section 92's table of shielding and distance studies). But nothing in that paper says that the distances were set at random, the sender picked the target in 211 of the 336, and the effect shrank to nothing as the scoring tightened.
 - **[E]** **What a real distance test needs is only one thing: the same protocol at two separations.** That is the whole of Protocol A. It is cheap precisely because distance is free to vary: the sender's site is the only term that changes, and 1,106 trials a cell settles it (toy 62.5, **Derived here**).
 - **[E]** **The bound the record would carry if the claim held.** Between rooms a few metres apart and sites a kilometre apart, an intensity falling as $1/r^2$ drops by about $10^4$; between a few metres and the antipodes, by about $10^{12}$. An unchanged hit rate across either range is not a weak constraint on a carrier, it is a refutation of one, and that is why the claim is worth testing properly rather than repeating.
 - **[P]** **The falsifier for the published record.** Report the separation for every trial, as a number, in the paper. A series that reports only "remote" has not measured the one variable its headline claim is about.
-- **[S]** **Why the claim survived so long without that.** Distance independence is cheap to assert and expensive to test, because the far condition needs a second site, a second experimenter and a shared clock, while the near condition needs one room. The literature took the cheap half and reported the conclusion of the expensive one.
+- **[S]** **Why the claim survived so long without that.** Distance independence is cheap to assert and expensive to test, because the far condition needs a second site, a second experimenter and a shared clock, while the near condition needs one room. Most of the literature took the cheap half and reported the conclusion of the expensive one.
 
 ### What a shield actually removes
 
@@ -126,11 +126,11 @@ so the comparison between any two conducting shields depends on $\sigma t^2$ and
 | --- | --- | --- |
 | alpha, 10 Hz | 0.2 dB | 11.3 dB |
 | gamma, 40 Hz | 0.4 dB | 22.6 dB |
-| radio, 1 MHz | 65.7 dB | 3575 dB |
+| radio, 1 MHz | 65.7 dB | 3,575 dB |
 | 20 dB first reached at | 93 kHz | 31 Hz |
 
 - **[E]** **A screened room is not a test of a brain-rhythm carrier.** A half-millimetre copper sheet takes 0.2 dB off a 10 Hz field, which is a factor of 0.98 in amplitude. A null result in a screened room therefore says nothing whatever about a carrier in the band the brain actually produces, and the study's own section 4 is about fields in that band. What such a room does rule out is radio and above, where it gives 66 dB and more.
-- **[E]** **The water is the better experiment by a factor of 2960.** The ratio of the two cutoff frequencies is $2960$ at every target, because it is fixed by $\sigma t^2$ alone (toy 62.3, **Derived here**). A hundred metres of seawater reaches 20 dB at 31 Hz and 22.6 dB at the gamma band, so it is the only shield in this literature that bites where a brain-rhythm carrier would live.
+- **[E]** **The water is the better experiment by a factor of 2,960.** The ratio of the two cutoff frequencies is 2,960 at every target, because it is fixed by $\sigma t^2$ alone (toy 62.3, **Derived here**). A hundred metres of seawater reaches 20 dB at 31 Hz and 22.6 dB at the gamma band, so it is the only shield in this literature that bites where a brain-rhythm carrier would live.
 - **[C]** **Which makes one old claim the load-bearing one.** Puthoff (1996) lists among the programme's findings "the apparent lack of attenuation of remote viewing due to seawater shielding (submersible experiments)". That is his summary and not a result this study has checked; the underlying trials are not reported there, and no depth, salinity or attenuation figure is given. **[P]** But if a submersible series were ever run and reported properly, it would be the strongest electromagnetic bound in the whole record, and far stronger than any Faraday-cage null, for the reason just derived.
 - **[S]** **What this costs the carrier reading.** Nothing, from the Faraday-cage results. The carrier reading was already ruled out by the fall-off argument of section 22, which needs no shield at all, and by the radiated power, which is nine orders of magnitude under thermal noise at the source. Shielding is a weaker tool than either, and the literature has leaned on the weakest of the three.
 - **[P]** **The falsifier for any future shielding arm.** Publish the shield's measured attenuation at 10 Hz and 40 Hz, not its type. A paper that reports "a screened room" and no spectrum has not run a shielding test, whichever way its hit rate came out.
@@ -146,24 +146,24 @@ The three arms above are priced; these are the protocols themselves, in the form
 - *Sites.* Two rooms in one building for the near condition and two sites on opposite sides of the Earth for the far condition, so that the separation differs by a factor of about $1.3\times10^7$ while everything else is held fixed. The shielding condition uses a screened room at the receiver's end for half the sessions, and the room's attenuation at 10 Hz and 40 Hz is measured and published with the protocol, because a copper screen takes only 0.2 dB off a 10 Hz field and a null under it would say nothing about the brain's own band.
 - *Trials.* Four-choice forced-choice, chance 25 %, with the target drawn by a hardware random generator at the sender's site at the start of each trial. Sender and receiver are paired as matched or unmatched according to the study's own tuning factor, which gives the $2\times2\times2$ design of toy 62.5.
 - *Blinding.* The receiver never learns the target until the session closes, the sender never learns the response, the person scoring the responses knows neither the condition nor the pairing, and the condition labels are restored only after scoring is locked.
-- *Timing.* The only ordering this arm has to establish is that each target was drawn after the receiver's response was locked, so the requirement is one trial, not one sample: any ordinary network clock clears it by three thousand and a GPS-held one by $2.5\times10^{7}$ (toy 62.4, **Derived here**). What the protocol must publish is not the clock's specification but the measured offset between the two sites' clocks, because the specification of the network time protocol covers a fast local network and says nothing about the public Internet the far condition would use.
+- *Timing.* The only ordering this arm has to establish is that each target was drawn after the answer to the trial before was locked, so the requirement is one trial, not one sample: any ordinary network clock clears it by three thousand and a GPS-held one by $2.5\times10^{7}$ (toy 62.4, **Derived here**). What the protocol must publish is not the clock's specification but the measured offset between the two sites' clocks, because the specification of the network time protocol covers a fast local network and says nothing about the public Internet the far condition would use.
 - *Primary outcome.* The hit rate in each of the eight cells, and the single contrast each pair of candidate mechanisms differs most on.
 - *Sample size.* 1,106 trials per cell separates the null, the carrier reading and the shared mode from each other, and 1,754 per cell separates the shared mode from the preferred-frame reading, at $\alpha=0.005$ two-sided with power 0.8 on the ganzfeld effect size of section 13 (toy 62.5, **Derived here**). That is 8,848 trials for the main design and 14,032 if the last pair matters. The two-sided reading is the conservative one and is stated here because sections 13 and 32 take the same $\alpha$ one-sided, which prices the same contrast at 966 a cell; section 32 sets out the two conventions and the 14 % between them.
 - *Stopping rule.* Fixed $n$, declared in advance, with no interim looks. The one interim analysis permitted is a check that the random generator is unbiased, which is blind to condition.
 - *Positive result.* Hit rates above chance that do not fall between the near and far conditions and do not fall under shielding. **[P]** That pattern is what no ordinary carrier can produce, and it is the whole content of the distance-independence claim.
-- *Negative result.* Any fall with separation at all. Since trials scale as $r^{2n}$ for an excess falling as $1/r^n$, a result that holds at a metre and dies by 10 m has already ruled out every carrier reading and the hypothesis with them.
+- *Negative result.* Any fall with separation at all. Since trials scale as $r^{2n}$ for an excess falling as $1/r^n$, a result that holds at a metre and dies by 10 m has already ruled out the hypothesis, and says to look for something ordinary that carries the effect.
 - *Known failure modes.* A shield that covers the wrong band, which is the failure this literature has repeated and which the measured spectrum catches; sensory leakage between adjacent rooms in the near condition, which is why the near condition also uses screening for half its sessions; optional stopping, which the fixed $n$ forbids; and the judging step, which is where section 13's record shows most of the slippage.
 
 **Protocol B: the timing arm. The recommendation is not to run it.** Resolving the 52.4 $\mu$s sidereal swing needs $1.34\times10^5$ trials against a 5 ms EEG marker and $4.83\times10^6$ against a 30 ms button press (toy 62.4, **Derived here**). The clock is not what stops it: ten samples across the 52.4 $\mu$s swing asks for 5.24 $\mu$s, or 191 kHz, which is event timestamping rather than EEG sampling and which a GPS-held clock clears 131 times over, while a fast local network falls 57 times short (toy 62.4, **Derived here**). The cost is the person. Pooling across pairs brings the EEG version to 2,684 trials each for fifty pairs, which is about seven hours of recording each, but pooling assumes every pair shows the same effect, and the tuning reading denies exactly that. **[P]** A pooled null would then be ambiguous between no effect and an effect that varies by pair, so the arm cannot be rescued by pooling without first settling whether tuning matters, which is what Protocol A's match factor tests. The honest order is therefore Protocol A first, and Protocol B only if A gives a positive result with no match dependence. The bounds that already exist on the timing signature come from quantum optics, where the jitter is nanoseconds and one trial suffices, and they are the reason the preferred-frame reading is in trouble before any human experiment runs.
 
 **Protocol C: the ordering test, for the pre-formation version only.** This is the arm that costs almost nothing and decides the most.
 
-- *Premise.* It applies only if the link is claimed to arrive before the sender's thought has formed, because that is what makes an ordinary return channel fast enough: the closing radius $cL/2$ exceeds the Earth for every lead in the record (toy 62.2, **Derived here**).
+- *Premise.* It applies only if the link is claimed to arrive before the sender's thought has formed, because that is what makes an ordinary return channel fast enough: the closing radius $cL$ exceeds the Earth for every lead in the record (toy 62.2, **Derived here**).
 - *Sites.* Two sites on Earth, any separation, joined by an ordinary network link. No exotic apparatus is needed, and that is the point of running it at all.
 - *Trials.* The receiver reports a one-bit forecast of the sender's next self-paced choice. The forecast is sent to the sender's site by the ordinary link and shown to the sender before the sender acts. On a randomly chosen fraction $q$ of trials, declared in advance, the sender is instructed to act against the forecast. That instruction is the bilking attempt.
-- *Timing.* The forecast's departure and the sender's act are timestamped on one clock at each site, and the requirement is the lead less the Earth's crossing time, 157.5 ms at the shortest lead in the record, which any ordinary network clock clears by 525 (toy 62.4, **Derived here**). The deeper condition is on the separation rather than the clock: the ordering is frame-independent only inside $cL$, and closing the loop already asks for $cL/2$, so any separation at which this arm can be run has an unambiguous ordering with a factor of two to spare (toy 62.2, **Derived here**).
+- *Timing.* The forecast's departure and the sender's act are timestamped on one clock at each site, and the requirement is the lead less the Earth's crossing time, 157.5 ms at the shortest lead in the record, which any ordinary network clock clears by 525 (toy 62.4, **Derived here**). The deeper condition is on the separation rather than the clock: the ordering is frame-independent only inside $cL$, and closing the loop asks for the same $cL$, so any separation at which this arm can be run has an unambiguous ordering (toy 62.2, **Derived here**). The person is the tighter limit. The sender has to read the forecast and act against it in what is left, and a simple reaction alone takes about 250 ms, so with people the arm needs one of the longer leads.
 - *Primary outcomes.* Two counts: the hit rate of the forecast, and the observed rate at which the bilking instruction is actually carried out.
-- *Sample size.* Twenty trials at $q=0.5$, at one chance in a million (toy 62.1, **Derived here**). Each rule predicts an unbroken run of one outcome, and a run is the cheapest thing in statistics to rule out. At $q=0.2$ it is 62 trials and at $q=0.8$ it is 20.
+- *Sample size.* Twenty trials at $q=0.5$, at one chance in a million (toy 62.1, **Derived here**). Post-selection predicts an unbroken run, with every forecast right and no act against one, and a run is the cheapest thing in statistics to rule out. At $q=0.2$ it is 62 trials and at $q=0.8$ it is 20.
 - *What each outcome means.* Deutsch's rule (1991) predicts chance hits for any $q>0$, so the forecast carries no information and the bilking instruction is carried out at the planned rate. Post-selection (Lloyd et al. 2011) predicts every forecast right and the bilking rate suppressed towards zero, whatever device makes the choice. **[S]** Those are opposite results for the same twenty trials, so the arm does not only test whether the loop exists; if it exists, it says which rule governs it.
 - *Negative result.* Chance hits with the bilking instruction carried out at the planned rate is also what no loop at all looks like, so a null here is Deutsch's prediction and the no-effect prediction at once, and cannot separate them. That is a real limit of the design, and it is why Protocol C is a follow-up to a positive Protocol A rather than a first experiment.
 - *Known failure modes.* Any ordinary channel by which the sender could learn the forecast other than the displayed message, including the experimenter; the sender's compliance with the bilking instruction, which has to be recorded independently of the sender's own report; and the definition of the sender's choice moment, which section 20's reading of the readiness potential leaves genuinely unsettled.
@@ -174,9 +174,9 @@ The three arms above are priced; these are the protocols themselves, in the form
 
 - **[P]** **The separation falsifier.** With 1,106 trials a cell, a hit rate that is above chance in the near rooms and at chance across the Earth rules out every reading in which nothing falls off, and the hypothesis as stated with them (toy 62.5).
 - **[P]** **The shielding falsifier.** The same series under a shield measured to take 20 dB or more off 10 Hz and 40 Hz: a hit rate that falls under it means that something ordinary was carrying the effect (toy 62.3).
-- **[S]** **The ordering falsifier.** If a forecast sent back to the sender is acted against as often as planned while hits stay at chance over 20 trials at $q=0.5$, no message is arriving early (toy 62.1).
+- **[S]** **The ordering falsifier.** If a forecast sent back to the sender is acted against as often as planned while hits stay at chance over 20 trials at $q=0.5$, then post-selection is ruled out, and either no message is arriving early or Deutsch's rule holds, which this test cannot tell apart (toy 62.1).
 
-Toy 62.5 compares the candidates on one factorial design: **near versus far** (same room versus another continent), **open versus shielded** (a Faraday cage around the sender), and **matched versus unmatched** pairs (people with a prior connection versus strangers), with targets chosen by a hardware random-number generator after the receiver's response is locked.
+Toy 62.5 compares the candidates on one factorial design: **near versus far** (same room versus another continent), **open versus shielded** (a Faraday cage around the sender), and **matched versus unmatched** pairs (people with a prior connection versus strangers), with each target chosen by a hardware random-number generator at the start of its trial and shown only to the sender.
 
 | Model | Near vs far | Open vs shielded | Matched vs unmatched | Status |
 |---|---|---|---|---|
@@ -189,7 +189,7 @@ With chance at 25 % and an effect of 32 %, about 1,100 trials per cell separate 
 
 ### Evidence for
 
-- **[E]** **No evidence** for instant telepathy comes from any test of this kind, because none has varied distance, shielding or timing inside one protocol. Section 13 reviews what there is.
+- **[E]** **No evidence** for instant telepathy comes from any test of this kind, because none this study has found set distance, shielding or timing at random inside one protocol. Section 13 reviews what there is.
 - **Textbook.** **[E]** The parts of the designs that are ordinary physics are not in doubt: light delays, skin depths, the broadcast error of a satellite clock, and the arithmetic of sample sizes.
 
 ### Criticism
@@ -201,7 +201,7 @@ With chance at 25 % and an effect of 32 %, about 1,100 trials per cell separate 
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -211,7 +211,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 **What only this view says.** Distance is the cheap test, a copper room is the wrong shield, timing cannot be done with a person in it, and a message that comes before the thought can be tested with a telephone.
 
-**What it shares.** Section 22 supplies every option tested here, and the ranking of the objections. Section 13 supplies the effect size, the information in a trial and the record the designs repair. Section 20 supplies the bilking test and the warning about the readiness ramp. Section 18 has the reading in which a session matches what is shown later. Section 32 prices the same contrast one-sided, at 966 trials against 1,106 here. Section 24's Bell-type design tests a match that carries no message. Section 16 takes the light-speed question to a black hole. Section 61 is the other blind design in the study, and closes the leaks this one only guards against. Section 38 leans on the same magnetic record.
+**What it shares.** Section 22 supplies every option tested here, and the ranking of the objections. Section 13 supplies the effect size, the information in a trial and the record the designs repair. Section 20 supplies the reason the plain bilking test fails and the warning about the readiness ramp. Section 18 has the reading in which a session matches what is shown later. Section 32 prices the same contrast one-sided, at 966 trials against 1,106 here. Section 24's Bell-type design tests a match that carries no message. Section 16 takes the light-speed question to a black hole. Section 61 is the other blind design in the study, and closes the leaks this one only guards against. Section 38 leans on the same magnetic record.
 
 **Where it conflicts.** Sections 2 and 5 put a thought's content at the moment it becomes conscious, so nothing conscious exists for an early message to carry. Sections 9 and 26 allow content before that moment.
 
@@ -300,8 +300,8 @@ def sample_size_block():
         n_hits, n_bilk = trials_to_separate_rules(q)
         print(f"{q:22.2f} {n_hits:10d} {n_bilk:13d} {max(n_hits, n_bilk):15d}")
     assert max(trials_to_separate_rules(0.5)) <= 20, "at q = 0.5 twenty trials should do it"
-    print("at one chance in a million, twenty trials settle it at q = 0.5, because each rule predicts an")
-    print("unbroken run of one outcome and a run is the cheapest thing in statistics to rule out. The")
+    print("at one chance in a million, twenty trials settle it at q = 0.5, because post-selection predicts an")
+    print("unbroken run, and a run is the cheapest thing in statistics to rule out. The")
     print("arm costs nothing next to the timing arm's millions (toy 62.4), and what it buys is not")
     print("whether telepathy is real but which consistency rule nature uses, if the loop exists at all")
 
@@ -342,8 +342,8 @@ planned bilk rate q      hits run   no-bilk run   trials needed
                   0.20         20            62              62
                   0.50         20            20              20
                   0.80         20             9              20
-at one chance in a million, twenty trials settle it at q = 0.5, because each rule predicts an
-unbroken run of one outcome and a run is the cheapest thing in statistics to rule out. The
+at one chance in a million, twenty trials settle it at q = 0.5, because post-selection predicts an
+unbroken run, and a run is the cheapest thing in statistics to rule out. The
 arm costs nothing next to the timing arm's millions (toy 62.4), and what it buys is not
 whether telepathy is real but which consistency rule nature uses, if the loop exists at all
  bilk q  Deutsch hits  Deutsch bits  post-sel. hits  post-sel. bilk rate  weight kept
@@ -368,10 +368,12 @@ whether telepathy is real but which consistency rule nature uses, if the loop ex
 Status: [Speculative] (labels as in the README's label table).
 
 A thought takes time to form. If a link delivers it a lead L before its sender is
-aware of it, two distances follow from L and the speed of light alone. Inside c L / 2
-the receiver can tell the sender about it by an ordinary reply before the thought
-arrives, so the loop closes with a telephone. Inside c L every observer agrees that
-the message came first. The leads are the ones on record: the reported urge and the
+aware of it, one distance follows from L and the speed of light alone. Inside c L the
+receiver can tell the sender about it by an ordinary reply before the thought arrives,
+so the loop closes with a telephone. Inside the same c L every observer agrees that
+the message came first: both ask only whether light can cross the gap within the lead.
+A sender who has to read the reply and react to it needs a longer lead, and the toy
+prices that too. The leads are the ones on record: the reported urge and the
 readiness ramp of Libet et al. (1983), and the imaging of Soon et al. (2008).
 """
 import os
@@ -381,7 +383,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, C  # noqa: E402
 
 EARTH_D = 1.2742e7            # m, Earth's diameter
-GEO = 4.2164e7                # m, geostationary orbital radius
+REACT = 0.25                  # s, a simple human reaction (round figure, for illustration)
 LEADS = [("reported urge before the act (Libet et al. 1983)", 0.200),
          ("ramp onset to reported urge (Libet et al. 1983)", 0.350),
          ("ramp onset before the act (Libet et al. 1983)", 0.550),
@@ -391,8 +393,12 @@ MARS_CLOSEST = 5.46e10        # m, Mars at its closest approach
 
 
 def closing_radius(lead):
-    """Largest separation (m) at which an ordinary light-speed reply still beats the lead."""
-    return C * lead / 2.0
+    """Largest separation (m) at which an ordinary light-speed reply still beats the lead.
+
+    The receiver has the message at T - L, where T is when the sender's thought forms.
+    The reply sets out then and lands at T - L + r / c, which is before T when r < c L.
+    """
+    return C * lead
 
 
 def frame_safe_radius(lead):
@@ -405,11 +411,9 @@ def frame_safe_radius(lead):
     that the two events are spacelike separated, their order is a matter of frame,
     and "before the thought formed" stops being a fact about the world.
 
-    Note what this is not: it is not the closing radius. Closing the loop needs a
-    reply as well as a message, so it asks for c L / 2, which is half of this. Any
-    separation at which the bilking test of toy 62.1 can be run therefore has an
-    unambiguous ordering with a factor of two to spare, and that factor is exactly
-    the return leg.
+    This is the closing radius again, and that is no accident: a reply can beat the
+    thought exactly when light can cross the gap within the lead. Any separation at
+    which the bilking test of toy 62.1 can be run therefore has an unambiguous ordering.
     """
     return C * lead
 
@@ -422,28 +426,28 @@ def lead_block():
         r = closing_radius(lead)
         print(f"{name:48s} {lead * 1e3:6.0f} ms {r / 1e3:13.0f} km {r / EARTH_D:17.1f}")
     assert closing_radius(0.200) > EARTH_D, "even the shortest lead reaches past the Earth"
-    assert closing_radius(0.200) < GEO, "but not as far as geostationary orbit"
-    there_and_back = 2.0 * EARTH_D / C
-    assert there_and_back < min(L for _, L in LEADS)
-    print("every lead in the record closes the loop anywhere on Earth, because"
-          f" {there_and_back * 1e3:.0f} ms there and back is")
-    print("well inside 200 ms; the shortest lead stops short of geostationary orbit, so an orbital arm is")
-    print("the one place the loop would open again (toy 22.1 for the ordering, section 20 for the ramp,")
-    print("whose onset Schurger et al. 2012 reads as an artefact of averaging backwards from a threshold)")
+    assert closing_radius(0.550) < MOON < closing_radius(7.0), "the Moon separates the leads"
+    one_way = EARTH_D / C
+    left = min(L for _, L in LEADS) - one_way
+    print("every lead in the record closes the loop anywhere on Earth, because the reply takes at most"
+          f" {one_way * 1e3:.1f} ms;")
+    print("the Moon is out of reach of the three short leads and inside the longest, so it separates them")
+    print(f"at the shortest lead {left * 1e3:.1f} ms is left for the sender, less than a simple reaction"
+          f" of about {REACT * 1e3:.0f} ms,")
+    print("so with a person in the loop the test needs one of the longer leads")
+    assert left < REACT < 0.350 - one_way, "the shortest lead is too short for a person, the next is not"
+    print("(toy 22.1 for the ordering, section 20 for the ramp, whose onset Schurger et al. 2012 reads")
+    print("as an artefact of averaging backwards from a threshold)")
 
 
 def frame_ordering_block():
     print("\nif the arrival beats the thought by a lead L, how far apart can the two people be")
     print("and still have every observer agree which came first? Only inside r = c L.")
-    print(f"{'lead time':48s} {'lead':>8s} {'frame-safe radius':>19s} {'Earth diameters':>17s}"
-          f" {'loop radius':>14s}")
+    print(f"{'lead time':48s} {'lead':>8s} {'frame-safe radius':>19s} {'Earth diameters':>17s}")
     for name, lead in LEADS:
         r = frame_safe_radius(lead)
-        print(f"{name:48s} {lead * 1e3:6.0f} ms {r / 1e3:16.4g} km {r / EARTH_D:17.1f}"
-              f" {closing_radius(lead) / 1e3:11.4g} km")
-    for _, lead in LEADS:
-        assert abs(frame_safe_radius(lead) / closing_radius(lead) - 2.0) < 1e-12, (
-            "the loop-closing condition is exactly twice as strict as frame-safe ordering")
+        print(f"{name:48s} {lead * 1e3:6.0f} ms {r / 1e3:16.4g} km {r / EARTH_D:17.1f}")
+    print("(the same distances as above: a reply can beat the thought exactly when the order is agreed)")
     earth_light = EARTH_D / C
     moon_light = MOON / C
     mars_light = MARS_CLOSEST / C
@@ -476,11 +480,12 @@ def frame_ordering_block():
 def main(quick=False):
     lead_block()
     frame_ordering_block()
-    print(f"\n[figure] a lead of 200 ms closes the loop out to {closing_radius(0.200) / 1e3:,.0f} km and keeps its order out to twice that")
+    print(f"\n[figure] a lead of 200 ms closes the loop, and keeps its order, out to {closing_radius(0.200) / 1e3:,.0f} km")
     leads = np.logspace(-2, 1.3, 40 if quick else 120)
     fig, ax = plt.subplots(figsize=(6.5, 4))
-    ax.loglog(leads, frame_safe_radius(leads) / 1e3, label="everyone agrees it came first")
-    ax.loglog(leads, closing_radius(leads) / 1e3, label="an ordinary reply closes the loop")
+    ax.loglog(leads, closing_radius(leads) / 1e3, label="a reply closes the loop, and all agree on the order")
+    slow = leads[leads > REACT * 1.01]
+    ax.loglog(slow, closing_radius(slow - REACT) / 1e3, label="the same, with 250 ms left for the sender to react")
     for name, d in (("Earth's width", EARTH_D), ("the Moon", MOON), ("Mars, closest", MARS_CLOSEST)):
         ax.axhline(d / 1e3, color="k", lw=0.5, ls="--")
         ax.text(0.011, d / 1e3 * 1.15, name, fontsize=8)
@@ -503,22 +508,25 @@ Output of `python run_toys.py 62/02 -v`:
 if the message arrives before the sender's thought has formed, how far apart can they be
 and still close the loop with an ordinary reply, at light speed, no exotic return channel?
 lead time                                            lead   closing radius   Earth diameters
-reported urge before the act (Libet et al. 1983)    200 ms         29979 km               2.4
-ramp onset to reported urge (Libet et al. 1983)     350 ms         52464 km               4.1
-ramp onset before the act (Libet et al. 1983)       550 ms         82443 km               6.5
-imaging decodes the choice (Soon et al. 2008)      7000 ms       1049274 km              82.3
-every lead in the record closes the loop anywhere on Earth, because 85 ms there and back is
-well inside 200 ms; the shortest lead stops short of geostationary orbit, so an orbital arm is
-the one place the loop would open again (toy 22.1 for the ordering, section 20 for the ramp,
-whose onset Schurger et al. 2012 reads as an artefact of averaging backwards from a threshold)
+reported urge before the act (Libet et al. 1983)    200 ms         59958 km               4.7
+ramp onset to reported urge (Libet et al. 1983)     350 ms        104927 km               8.2
+ramp onset before the act (Libet et al. 1983)       550 ms        164886 km              12.9
+imaging decodes the choice (Soon et al. 2008)      7000 ms       2098547 km             164.7
+every lead in the record closes the loop anywhere on Earth, because the reply takes at most 42.5 ms;
+the Moon is out of reach of the three short leads and inside the longest, so it separates them
+at the shortest lead 157.5 ms is left for the sender, less than a simple reaction of about 250 ms,
+so with a person in the loop the test needs one of the longer leads
+(toy 22.1 for the ordering, section 20 for the ramp, whose onset Schurger et al. 2012 reads
+as an artefact of averaging backwards from a threshold)
 
 if the arrival beats the thought by a lead L, how far apart can the two people be
 and still have every observer agree which came first? Only inside r = c L.
-lead time                                            lead   frame-safe radius   Earth diameters    loop radius
-reported urge before the act (Libet et al. 1983)    200 ms        5.996e+04 km               4.7   2.998e+04 km
-ramp onset to reported urge (Libet et al. 1983)     350 ms        1.049e+05 km               8.2   5.246e+04 km
-ramp onset before the act (Libet et al. 1983)       550 ms        1.649e+05 km              12.9   8.244e+04 km
-imaging decodes the choice (Soon et al. 2008)      7000 ms        2.099e+06 km             164.7   1.049e+06 km
+lead time                                            lead   frame-safe radius   Earth diameters
+reported urge before the act (Libet et al. 1983)    200 ms        5.996e+04 km               4.7
+ramp onset to reported urge (Libet et al. 1983)     350 ms        1.049e+05 km               8.2
+ramp onset before the act (Libet et al. 1983)       550 ms        1.649e+05 km              12.9
+imaging decodes the choice (Soon et al. 2008)      7000 ms        2.099e+06 km             164.7
+(the same distances as above: a reply can beat the thought exactly when the order is agreed)
 the Earth's own crossing time is 42.5 ms, so every lead in the record
 clears it; the Moon needs a lead of 1.282 s and Mars at its closest 182 s.
 The best lead in the record is 7 s, so Mars needs 26.0 times more lead than anyone has reported.
@@ -530,12 +538,12 @@ is the one a preferred frame measures, and then the pre-formation version is no 
 neutral between section 22's frameworks: it needs one that picks a frame out, and those are
 the ones the 2008 optics bound already holds to 10^4 c (toy 22.2)
 
-[figure] a lead of 200 ms closes the loop out to 29,979 km and keeps its order out to twice that
+[figure] a lead of 200 ms closes the loop, and keeps its order, out to 59,958 km
 ```
 
 ![if the message beats the thought, how far apart can the two people be?](../figures/62_testing_instant_telepathy/02_how_early_and_how_far.png)
 
-*Limits:* The closing radius assumes the lead is a fixed interval and the reply travels in a straight line at c, so it is the largest separation a loop could close at, not a practical one; the lead times are group averages from the cited studies and the ramp's onset may not exist on a single trial at all (section 20). The frame-safe radius is flat special relativity: it asks only whether light can cross the separation in the lead, so it ignores the Earth's own motion and curvature, both of which change the answer in the twelfth decimal place and neither of which is the point. The lead times are the record's own and inherit its dispute: Schurger et al. 2012 reads the ramp onset as an artefact of averaging backwards from a threshold, which would move the 550 ms figure and with it the radius. The Moon and Mars distances are mean and closest-approach values and vary by a few per cent and a factor of seven respectively.
+*Limits:* The closing radius assumes the lead is a fixed interval, counted from when the receiver has the message, and that the reply travels in a straight line at c, so it is the largest separation a loop could close at, not a practical one; the 250 ms reaction time is a round figure; the lead times are group averages from the cited studies and the ramp's onset may not exist on a single trial at all (section 20). The frame-safe radius is flat special relativity: it asks only whether light can cross the separation in the lead, so it ignores the Earth's own motion and curvature, both of which change the answer in the twelfth decimal place and neither of which is the point. The lead times are the record's own and inherit its dispute: Schurger et al. 2012 reads the ramp onset as an artefact of averaging backwards from a threshold, which would move the 550 ms figure and with it the radius. The Moon and Mars distances are mean and closest-approach values and vary by a few per cent and a factor of seven respectively.
 
 </details>
 
@@ -722,7 +730,11 @@ CHANNELS = [("human button press", 30.0e-3), ("human EEG marker", 5.0e-3),
 
 
 def trials_for_offset(amplitude, jitter, z=3.0, zb=0.8416):
-    """Trials needed to resolve a timing offset of this amplitude against this per-trial jitter."""
+    """Trials needed to resolve a timing offset of this amplitude against this per-trial jitter.
+
+    The offset has to stand 3 standard errors clear, a round bar a little stricter than the
+    2.807 used elsewhere, with 80 per cent power.
+    """
     return ((z + zb) * jitter / amplitude) ** 2
 
 
@@ -752,7 +764,7 @@ def clock_requirements():
     shortest_lead = 0.200     # s, the shortest lead in the record (toy 62.2's LEADS)
     return [
         ("A, separation and shielding", 1.0,
-         "the target draw must follow the response lock, so the unit is the trial"),
+         "no target is drawn until the last answer is locked, so the unit is the trial"),
         ("C, ordering across the Earth", shortest_lead - earth_light,
          "the lead less the Earth's own crossing time"),
         ("32's moment arm", GANZFELD_SESSION_S / MOMENT_ARM_ANSWERS,
@@ -798,7 +810,7 @@ def distance_scaling_block():
     print("trials go as 1 / excess^2, so an excess falling as 1/r^n costs r^(2n) times as many trials.")
     print("The hypothesis predicts the same count at every separation, and every fall-off reading predicts")
     print("a count that explodes, so the distance arm is cheap to run and decisive either way: a flat")
-    print("series supports it, and a series that dies at 10 m has already killed the carrier readings")
+    print("series rules the carrier readings out, and one that dies by 10 m rules the hypothesis out")
 
 
 def sidereal_block():
@@ -869,7 +881,7 @@ Earth antipodes                1       1.62e+14         2.64e+28
 trials go as 1 / excess^2, so an excess falling as 1/r^n costs r^(2n) times as many trials.
 The hypothesis predicts the same count at every separation, and every fall-off reading predicts
 a count that explodes, so the distance arm is cheap to run and decisive either way: a flat
-series supports it, and a series that dies at 10 m has already killed the carrier readings
+series rules the carrier readings out, and one that dies by 10 m rules the hypothesis out
 
 resolving the preferred-frame swing: trials needed against each channel's own jitter
 the offset's amplitude is 52.4 microseconds across the Earth and 74.1 ns on an 18 km baseline, at 369.82 km/s (toy 22.2)
@@ -898,7 +910,7 @@ loop, and a behavioural experiment should test the distance and shielding arms i
 what each arm asks of its clock, and what a clock gives
 a GPS receiver's broadcast is held to 40 ns and measured at 2.198 ns; a fast LAN runs at 300 us
 arm                                   needs   GPS clears by   fast LAN by  what sets it
-A, separation and shielding               1         2.5e+07      3.33e+03  the target draw must follow the response lock, so the unit is the trial
+A, separation and shielding               1         2.5e+07      3.33e+03  no target is drawn until the last answer is locked, so the unit is the trial
 C, ordering across the Earth         0.1575       3.937e+06           525  the lead less the Earth's own crossing time
 32's moment arm                         600         1.5e+10         2e+06  one bin of the viewing window
 B, the sidereal swing             5.243e-06           131.1 short by 57.2  ten samples across the swing

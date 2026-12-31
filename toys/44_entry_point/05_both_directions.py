@@ -62,6 +62,7 @@ def main(quick=False):
         print(f"  Alzheimer's, {lab.replace(chr(10), ' ')}: {v}{extra}")
     print("  In the severe stage every person noticed the mark on their hand while up to half did not know their own face,")
     print("  so responding outlasts recognising yourself. That is the order the two-track idea expects.")
+    print("  The milder group does not fit it: all knew their face and only half reacted to the hand mark.")
     print("  Coming round from anaesthesia does not run in that order: planning skills came back first (Mashour 2021).")
 
     fig, ax = plt.subplots(1, 2, figsize=(16.2, 6.2), width_ratios=[1.75, 1])

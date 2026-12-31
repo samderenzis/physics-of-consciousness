@@ -1,4 +1,4 @@
-"""Level 1 - The same coin seen by seven kinds of watcher.
+"""Level 3 - The same coin seen by seven kinds of watcher.
 Status: [Proposed here] The watchers are invented, so what each one can do was put in by hand.
 
 Each watcher has a feeling (how stirred it is) and a knowing (what it holds about the coin). The coin lands

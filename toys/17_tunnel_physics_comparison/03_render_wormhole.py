@@ -38,7 +38,7 @@ def sweep(L, lo, hi=None, n=2500):
     R2 = rho**2 + 1
     g = L / np.sqrt(R2 * np.clip(R2 - L**2, 1e-300, None)) * 2 * s * ds
     g[0] = 0 if lo**2 + 1 - L**2 > 1e-9 else g[1]
-    return np.trapezoid(g, s)
+    return np.trapezoid(g, q if hi is None else s)          # ds is already in g when the range has no end
 
 
 def table(rho0, n=600):

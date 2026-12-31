@@ -1,4 +1,4 @@
-"""Level 2 - Laws that began as habits.
+"""Level 4 - Laws that began as habits.
 Status: [Proposed here]. The urn is textbook (Polya). Laws as habits is Peirce's idea (1891).
 
 A source with no preference has nothing to choose a law with. Suppose its first acts were pure

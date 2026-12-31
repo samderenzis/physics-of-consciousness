@@ -1,4 +1,4 @@
-"""Shared pieces of the toys of sections 56 to 58: colours, clean axes, the human wiring map and its spectrum."""
+"""Shared pieces of the toys of sections 56 to 58, 63, 64 and 66: colours, clean axes, the human wiring map and its spectrum."""
 import os
 
 from _common import np

@@ -87,7 +87,7 @@ Which of the three survive
 Can one coupling do both? What section 33 settled on, against this section
 
   Section 33 concluded the coupling must read matter without moving it,
-  because anything that moved matter would have been measured. Steering
+  because anything that moved matter enough to see would have been measured. Steering
   looks like the way out, since it supplies direction and borrows the
   energy. It is not, and the reason is the reading rather than the energy.
     to steer a 1.031 J throw it must read 3.59e+20 bits of the

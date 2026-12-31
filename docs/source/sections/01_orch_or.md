@@ -1,6 +1,6 @@
 ## 1. Orchestrated objective reduction (Orch OR)
 
-**Status: Contested (biology) and Speculative (physics).** The gravity-related collapse it relies on is unconfirmed; the simplest version of that collapse has been ruled out; the microtubule biology has gained some support.
+**Status: Contested (biology) and Speculative (physics).** The gravity-related collapse it relies on is unconfirmed; the simplest version of that collapse has been ruled out; the microtubule biology has some support, and results since 2025 point both ways.
 
 ### Plain summary
 
@@ -46,7 +46,7 @@ For one conscious moment of 25 ms the formula needs $E_G = \hbar/0.025\ \text{s}
 ### Criticism
 
 - **Decoherence.** Tegmark (2000) estimated $10^{-13}$ s for superpositions of microtubule states, against the $10^{-3}$ to $10^{-1}$ s of neural dynamics. Hagan, Hameroff & Tuszynski (2002) argued for $10^{-5}$ to $10^{-4}$ s with screening (figures as reported by Gassab et al., arXiv:2501.03241). A 2026 preprint argues that a bath with memory lengthens decoherence times, but it still finds neuronal superpositions irrelevant (Dewan 2026, arXiv:2601.07689 [preprint]; see section 8). Either way the window is short (toy 1.4; section 8).
-- **The collapse itself is under pressure.** The 2021 Gran Sasso result, strengthened by the Majorana Demonstrator (2022) and XENONnT, excludes the parameter-free Markovian Diósi-Penrose model ($R_0\sim5\times10^{-12}$ m). It does not rule out Penrose's lifetime criterion $\tau\approx\hbar/E_G$ independently of a dynamics, nor coloured-noise, dissipative or other modified gravity-related collapse theories (Donadi et al. 2021, arXiv:2111.13490; Majorana Collaboration 2022; XENON Collaboration 2026; and, if its analysis holds, the 2026 preprint of Curceanu et al., arXiv:2610.35608 [preprint]). The bounds on the smearing length now stand at $R_0>0.54\times10^{-10}$ m (Gran Sasso, 95 %) and $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), or $R_0>4.5\times10^{-10}$ m at 95 %. Until v1.8.3 the XENONnT figure stood here with no entry in the sources list at all, which no gate caught because a bare experiment name is not an Author-Year citation; `check_bound_attribution.py` now looks for exactly that shape. For Orch OR this means the formula of this section survives, but the specific dynamics that would make it testable are under heavy pressure.
+- **The collapse itself is under pressure.** The 2021 Gran Sasso result, strengthened by the Majorana Demonstrator (2022) and XENONnT, excludes the parameter-free Markovian Diósi-Penrose model ($R_0\sim5\times10^{-12}$ m). It does not rule out Penrose's lifetime criterion $\tau\approx\hbar/E_G$ independently of a dynamics, nor coloured-noise, dissipative or other modified gravity-related collapse theories (Donadi et al. 2021, arXiv:2111.13490; Majorana Collaboration 2022; XENON Collaboration 2026; and, if its analysis holds, the 2026 preprint of Curceanu et al., arXiv:2610.35608 [preprint]). The bounds on the smearing length now stand at $R_0>0.54\times10^{-10}$ m (Gran Sasso, 95 %) and $R_0>4.9\times10^{-10}$ m (XENONnT, 90 %), or $R_0>4.5\times10^{-10}$ m at 95 %. For Orch OR this means the formula of this section survives, but the specific dynamics that would make it testable are under heavy pressure.
 - **The explanatory gap remains.** Even if collapses happen in microtubules, the theory does not say why a given collapse has the content it has.
 - **The Gödel argument** that minds are non-computable has been heavily criticised by logicians who examined it; Feferman (1995) found technical errors in it and called the debate "dead-end dialectics".
 
@@ -59,13 +59,13 @@ For one conscious moment of 25 ms the formula needs $E_G = \hbar/0.025\ \text{s}
 - **Peer-reviewed.** **[C]** Another group found the opposite over a longer time. After two weeks of a sister drug, epothilone D, mice went under *more* easily (0.75 against 0.97 % isoflurane for half of them). Vinblastine, which breaks microtubules down, moved it the same way (0.74 against 0.98), while paclitaxel, another stabiliser, gave slight resistance (Li et al. 2025, abstract read). A drug that protects tubules and one that wrecks them should not agree, if tubules are simply where consciousness sits.
 - **Peer-reviewed.** **[C]** Epothilone B also protects the swimming of *Tetrahymena*, a creature of one cell, from anaesthetics (Yu et al. 2026, abstract read). So the drug may act on something every cell has. Whether that counts for or against the theory depends on whether one grants a single cell a flicker of experience.
 
-**Strongest case.** It is the only theory here that puts experience and physics into one equation with no free number for the brain, and one of its predictions, that tubule drugs shift anaesthesia, came out right twice in short tests.
+**Strongest case.** It is the only theory here that puts experience and physics into one equation with no new constant in it (the 25 ms moment is put in by hand), and one of its predictions, that tubule drugs shift anaesthesia, came out right twice in short tests.
 
-**Worst problem.** The simplest version of the collapse it needs has been ruled out underground, and the drug results don't point one way. Neither drug result needs anything quantum.
+**Worst problem.** The simplest version of the collapse it needs has been ruled out underground, and the drug results don't point one way. None of the drug results needs anything quantum.
 
 **One term further.** Toy 84.1 adds a price on choosing, so that a choice among more alternatives takes longer. **[P]**
 
-**Beside the author's picture.** It fits on three of nine points and clashes on none, which is rare. It says consciousness is written into the base of the world and the brain only orchestrates it. It has nothing to say about how large a part consciousness is.
+**Beside the author's picture.** It fits on three of the nine points set out in section 85 and clashes on none, which is rare. It says consciousness is written into the base of the world and the brain only orchestrates it. It has nothing to say about how large a part consciousness is.
 
 ### Constraint ledger
 

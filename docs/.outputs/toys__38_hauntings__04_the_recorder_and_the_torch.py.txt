@@ -74,8 +74,8 @@ What would separate them
     so at 1.0 pF it costs 8.14 kT
     so at 0.1 pF it costs 0.81 kT
     which is why a built detector can beat a brain: pick a small capacitance.
-    steering every neuron that way at 40 Hz takes 13.48 uW, 6.74e-05 % of 20 W,
+    steering every neuron that way at 40 Hz takes 11.60 uW, 5.80e-05 % of 20 W,
     which section 37 reached independently at 8.56 uW from channel currents.
 
 [figure] the gentlest useful nudge on one neuron is 814 kT, a tenth of it 81 kT, and 0.12 pF would put it at 1 kT;
-         doing it to every neuron at once takes 13.48 uW
+         doing it to every neuron at once takes 11.60 uW

@@ -10,7 +10,7 @@ Three patterns run through the fifteen ideas below.
 
 Some were refined and absorbed, so completely that their origin is forgotten. Helmholtz's unconscious inference is the free energy principle. Hebb's rule is spike-timing-dependent plasticity. Fechner's law is the measured psychophysics of section 31. In each case a vague mechanism became a quantity, and the quantity was measured.
 
-Some were refuted in their strong form and kept in their weak one. Lashley's equipotentiality is wrong, and his distributed storage is right. Pribram's whole-brain hologram is wrong, and his Gabor atom is measured. Koehler's cortical field was dismissed by an experiment that this section shows did not test it.
+Some were refuted in their strong form and kept in their weak one. Lashley's equipotentiality is wrong, and his distributed storage is right. Pribram's whole-brain hologram is wrong, and his Gabor atom is measured. Koehler's cortical field was dismissed by an experiment that this section shows tested its surface well and its depth hardly at all.
 
 Some have never been made quantitative at all, and that is the real objection to them. Whitehead's occasions of experience, Bohm's implicate order and Spinoza's two attributes each describe a world without predicting anything that would differ if the description were false.
 
@@ -22,12 +22,12 @@ Some have never been made quantitative at all, and that is the real objection to
 | Psychophysics | Fechner, 1860 | a law from stimulus to sensation, as the bridge between mind and matter | the logarithm is the wrong function | Stevens' power law, and the measured correlations | [31. Measured correlations](31-measured-correlations.md#31-measured-correlations-which-physical-quantities-track-conscious-states), [11. Abandoned physics](11-abandoned-physics.md#11-abandoned-and-fringe-physics-that-touched-on-mind) |
 | The specious present | James, *Principles*, 1890 | the felt present has a width, and the stream is continuous | no number, and no way to separate the width of the present from the width of a report | the measured conscious moment, and the ignition time that fills it | [5. Global workspace](05-global-workspace.md#5-global-neuronal-workspace-gnw), [26. Recurrent processing](26-recurrent-processing.md#26-recurrent-processing-theory) |
 | Unconscious inference | Helmholtz, 1867 | perception is inference from sensations to their likeliest cause | no formalism, so no prediction | the free energy principle, with a quantity to minimise | [6. Free energy](06-free-energy.md#6-the-free-energy-principle-and-predictive-processing) |
-| Duration | Bergson, 1889 | lived time is not clock time and cannot be cut into instants | the lived moment is divisible, and the division has been measured | the gap between the conscious moment and the clock, which is five orders wide | [33. Which universe](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be) |
+| Duration | Bergson, 1889 | lived time is not clock time and cannot be cut into instants | the lived moment is divisible, and the division has been measured | the gap between the conscious moment, about 0.3 s, and what a clock can split, about 10 ns, which is seven orders wide | [33. Which universe](33-which-universe.md#33-if-the-whole-package-were-true-which-universe-would-it-have-to-be) |
 | Process philosophy | Whitehead, *Process and Reality*, 1929 | reality is occasions of experience, not enduring substances | no quantity anywhere in it | nothing yet, and that is the finding | [7. Panpsychism](07-panpsychism.md#7-panpsychism-and-the-combination-problem) |
 | Structural knowledge | Russell 1927, Eddington 1928 | physics gives structure only; the intrinsic nature may be mental | silent about what would differ if it were false | Russellian monism, and the combination problem as its cost | [9. Consciousness-first](09-consciousness-first.md#9-consciousness-first-theories) |
-| Cell assemblies | Hebb, *The Organization of Behavior*, 1949 | cells that take part in firing a cell strengthen their connection to it | no direction in time and no way down, so it saturates | the measured timing window, which supplied both | toy 5 |
+| Cell assemblies | Hebb, *The Organization of Behavior*, 1949 | cells that take part in firing a cell strengthen their connection to it | the order of firing only implied, and no way down, so it saturates | the measured timing window, which made the order exact and supplied the way down | toy 5 |
 | Mass action | Lashley 1929, 1951 | memory is distributed and cortex is equipotential | equipotentiality is wrong: damage gives localised loss | distributed storage with specialised areas | toy 2, toy 3 |
-| Field isomorphism | Koehler, 1920s to 1940s | the brain represents a figure as a field whose shape matches the percept | no depth, no component and no threshold, so the test that killed it tested nothing | the cemi field, which states all three | toy 2, [4. Electromagnetic field theories](04-cemi-field.md#4-electromagnetic-field-theories-cemi) |
+| Field isomorphism | Koehler, 1920s to 1940s | the brain represents a figure as a field whose shape matches the percept | no depth, no component and no threshold, so nobody could say what the test that killed it had to reach | the cemi field, which states all three | toy 2, [4. Electromagnetic field theories](04-cemi-field.md#4-electromagnetic-field-theories-cemi) |
 | Dualist interactionism | Eccles, with Beck, 1992 | intention biases quantal transmitter release, which costs no energy | the energy objection is not the problem, and the prediction does not separate it from physiology | a release-probability shift that is measurable but not diagnostic | toy 4 |
 | Implicate order | Bohm, 1980 | an enfolded whole, with mind and matter as aspects of one unfolding | its one quantitative part reproduces standard quantum theory exactly, so adds no test | nothing testable about mind; the mechanics survives as an interpretation | [3. Observer-based quantum mechanics](03-observer-quantum.md#3-observer-based-quantum-mechanics) |
 | Holonomic brain | Pribram, 1991 | the cortex stores by something like holography | the strong form predicts no scotoma, and lesions give scotomata | the local Gabor code, measured, with redundancy | toy 3 |
@@ -54,7 +54,7 @@ where $\Delta t$ is the postsynaptic spike time minus the presynaptic one and $\
 
 ### Empirical support
 
-- **Peer-reviewed.** **[E]** **The Gabor form was measured, twice.** Marcelja 1980 reported that "both measured receptive fields and measured spatial frequency tuning curves conform closely to the functional form of Gabor elementary signals" in cortical simple cells. Daugman 1985 showed that the theoretical lower limit of joint uncertainty in space, spatial frequency and orientation "is achieved by members of a particular two-dimensional filter family", and that "the 2D receptive-field profiles of simple cells in mammalian visual cortex are well described by members of this optimal 2D filter family". Toy 3 reproduces the bound and finds the Gaussian window sitting on it to within the arithmetic of the grid.
+- **Peer-reviewed.** **[E]** **The Gabor form was measured, twice.** Marcelja 1980 reported that "both measured receptive fields and measured spatial frequency tuning curves conform closely to the functional form of Gabor elementary signals" in cortical simple cells. Daugman 1985 showed that the theoretical lower limit of joint uncertainty in space, spatial frequency and orientation "is achieved by an optimal 2D filter family" built from Gabor's signals, and that "the 2D receptive-field profiles of simple cells in mammalian visual cortex are well described by members of this optimal 2D filter family". Toy 3 reproduces the bound and finds the Gaussian window sitting on it to within the arithmetic of the grid.
 - **Peer-reviewed.** **[E]** **The timing window was measured.** Bi and Poo 1998 found in cultured hippocampal neurons that potentiation required postsynaptic spiking within about 20 ms after presynaptic activation and depression within about 20 ms before, that potentiation appeared only at synapses of relatively low initial strength, and concluded that "Hebb's rule may need to incorporate a quantitative consideration of spike timing that reflects the narrow and asymmetric window".
 - **Peer-reviewed.** **[E]** **The quantal step Eccles built on is real.** Beck and Eccles 1992 state that exocytosis is quantal and occurs "with a probability much less than 1", and model it as a tunnelling process; their proposal is that "voluntary actions become effective by momentary increases of the probability of vesicular emission in the thousands of synapses on each pyramidal cell".
 - **Peer-reviewed.** **[E]** **The 1951 experiment happened as described.** Lashley, Chow and Semmes 1951 examined the electrical field theory of cerebral integration directly, and Sperry, Miner and Myers 1955 followed with sub-pial slicing and tantalum wire implants in visual cortex. Hunt and MacIver's 2026 historical review states that Lashley and colleagues placed "metallic conductors (gold foil strips and pins) directly in the visual cortex of monkeys", intending "to disrupt any electrical field effects by creating a Faraday cage effect", found no loss of visual function, and concluded that "the action of electric currents, as postulated by field theory, is not an important factor in cerebral integration".
@@ -65,13 +65,13 @@ where $\Delta t$ is the postsynaptic spike time minus the presynaptic one and $\
 
 - **Derived here.** **[P]** **Leibniz's mill is 182 m on a side, and the walker is 24 trillion observations behind.** Toy 1 builds the mill from the brain's own numbers: $1.5\times10^{14}$ synapses at 4 Hz is $6\times10^{14}$ events a second, and a brass linkage of 1 cm per part gives a cube 181.7 m on a side, crossed on foot in 130 s. The state is $6\times10^{12}$ bits; one snapshot of it, read out at the 10 bits a second a person can report, takes 19,000 years, while the mill turns over every 25 ms. So the walker is behind by a factor of $2.4\times10^{13}$, and seeing the state whole once a gamma cycle would need 240,000 Gbit/s.
 - **Derived here.** **[P]** **The failure is bandwidth, not mechanism.** Leibniz's conclusion is right about what a visitor sees and wrong about why. Nothing in the argument turns on the parts being mechanical: any object whose state changes faster than an observer can read it is opaque in the same way, and the gap is thirteen orders. His own answer, that no amount of looking would help, is what makes the argument unfalsifiable rather than false, because it declines to name a bandwidth at which the mill would become legible.
-- **Derived here.** **[P]** **The 1951 gold foil shorted 7 per cent of the cortical sheet.** Toy 2 computes the image-method field. The tangential component, the one a conductor removes and the one a figure's pattern would run in, is down to 7.9 per cent at 20 µm below the foil and back to half at 167 µm, which is 6.7 per cent of a 2.5 mm cortical thickness. At 1.00 mm, the depth of layer 5 somata, it is at 99 per cent of its no-foil value.
+- **Derived here.** **[P]** **The 1951 gold foil shorted only the top 7 per cent of the cortex's depth.** Toy 2 computes the image-method field. The tangential component, the one a conductor removes and the one a figure's pattern would run in, is down to 7.9 per cent at 20 µm below the foil and back to half at 167 µm, which is 6.7 per cent of a 2.5 mm cortical thickness. At 1.00 mm, the depth of layer 5 somata, it is at 99 per cent of its no-foil value.
 - **Derived here.** **[P]** **The foil strengthened the component that matters most.** The normal component, aligned with pyramidal apical dendrites, is not removed at all. It is at 195 per cent of its no-foil value at 20 µm and 113 per cent at 1.00 mm, because field lines have to meet a conductor at a right angle. The gold-to-grey-matter conductivity ratio is $1.5\times10^{8}$ to $4.5\times10^{8}$, so the foil was a fine conductor; being a fine conductor is not the same as being a cage.
-- **Proposed here.** **[P]** **So the experiment refuted the surface version only.** A field account that puts the work at any depth below 0.17 mm predicts exactly what Lashley saw. The refined claim, which section 4 makes, states a depth, a component and a threshold, and is therefore open to a test the theory has never had: a conductor spanning the full cortical thickness rather than a foil on the pia. That is the same shielding logic section 62 applies to a telepathic carrier, and the threshold it has to cross is section 4's measured 1 mV/mm, which is a property of tissue.
+- **Proposed here.** **[P]** **So the foil refuted the surface version only.** A field account that puts the work at any depth below 0.17 mm predicts exactly what the foil showed. But foil was not all there was. A later review says that one monkey had gold strips over the surface and a second had about a dozen gold pins pushed into a small patch of visual cortex on each side, and that both saw about as well as before; Sperry's tantalum pins in cats came out the same way (Pockett 2013). So a conductor through the depth of the cortex has been tried, thinly. What nobody has done is show that the metal really disturbed the currents, which the review says Lashley did not check, or fill enough of the depth to short a field out. The refined claim, which section 4 makes, states a depth, a component and a threshold, and is open to that stronger test: conductors through the full cortical thickness, close enough together to matter, with the field measured before and after. That is the same shielding logic section 62 applies to a telepathic carrier, and the threshold it has to cross is section 4's measured 1 mV/mm, which is a property of tissue.
 - **Derived here.** **[P]** **No window but the Gaussian reaches the uncertainty floor.** Toy 3 measures the joint product for six window shapes. The Gaussian sits on the floor of 0.5 to within $10^{-16}$; a raised cosine is 1.03 times above it, a triangle 1.10, a Lorentzian 1.40, an exponential 1.42, and a boxcar has no finite bandwidth at all, its width growing as the square root of the grid resolution. A cell with a sharp receptive-field border is not a slightly worse Gabor atom; it is off the scale.
-- **Derived here.** **[P]** **A localised code cannot tile at the critical rate.** Toy 3's frame test finds the Gabor system singular at one atom per sample, well conditioned at four, and perfect at sixteen. Until 25 December 2026 this line gave the singular case's conditioning as $2.4\times10^{34}$, which is not a figure anyone should quote: a singular matrix has no finite conditioning, the printed value is whatever smallest singular value the machine's arithmetic produced, and a rebuild on another machine moved it to $4.7\times10^{33}$ from identical input. What the test establishes is a singularity, against 6.47 at two atoms per sample and 1.09 at four, and those two are stable. So a cortex using localised atoms has to carry several times more channels than the bare count, and the measured expansion from nerve to cortex clears that requirement with orders to spare. A hologram needs no expansion, because a delocalised atom tiles at the critical rate without trouble.
+- **Derived here.** **[P]** **A localised code cannot tile at the critical rate.** Toy 3's frame test finds the Gabor system singular at one atom per sample, well conditioned at four, and perfect at sixteen. The singular case gets no conditioning figure, because a singular matrix has none that is finite: a computer prints whatever its rounding leaves, and that differs from one machine to the next. What the test establishes is a singularity, against 6.47 at two atoms per sample and 1.09 at four, and those two are stable. So a cortex using localised atoms has to carry several times more channels than the bare count, and the measured expansion from nerve to cortex clears that requirement with orders to spare. A hologram needs no expansion, because a delocalised atom tiles at the critical rate without trouble.
 - **Derived here.** **[P]** **Eccles's interaction is free, by ten orders.** Toy 4 charges the bias at Landauer's bound as if it were information written into the brain. Moving a release probability from 0.25 to 0.26 is $3.8\times10^{-4}$ bits; across $1.5\times10^{14}$ synapses at 4 Hz that is $2.3\times10^{11}$ bits a second, or $6.8\times10^{-10}$ W at 310 K, which is $3.4\times10^{-11}$ of the brain's 20 W. The textbook objection to interactionism has no force.
-- **Derived here.** **[P]** **Hebb's rule as written has no fixed point.** Toy 5 runs both rules on the same spike trains. With nothing locked to the postsynaptic cell, the rule as Hebb stated it still grows, and its gain scales with the running time by a factor of 2.00 when the time is doubled, which is what having no fixed point means. The measured rule settles instead: over the same doubling it moves by a factor of 0.99, falling from a starting weight of 0.35 to 0.084 with nothing locked and climbing to 0.665 at four fifths locked, never past 1. Its two halves nearly cancel on uncorrelated spikes, and that cancellation is the stability the original lacked.
+- **Derived here.** **[P]** **Hebb's rule as written has no fixed point.** Toy 5 runs both rules on the same spike trains. With nothing locked to the postsynaptic cell, the rule as Hebb stated it still grows, and its gain scales with the running time by a factor of 2.00 when the time is doubled, which is what having no fixed point means. The measured rule settles instead: over the same doubling it moves by a factor of 1.05, drifting from a starting weight of 0.35 to 0.458 with nothing locked, toward the halfway mark where its two halves cancel, and climbing to 0.863 at four fifths locked, never past 1. That balance point is the stability the original lacked.
 - **Derived here.** **[P]** **The 20 ms window is a distance.** At the slowest measured conduction velocity in section 5, 1.31 m/s, the window reaches 2.6 cm, which is 15 per cent of a brain's length. At the fastest, 12.92 m/s, it reaches 25.8 cm, or 1.5 brain lengths. So which pairs of regions can learn by timing at all is set by how fast the axon between them conducts, and the two measured extremes differ by a factor of ten.
 
 ### The reducing valve, and what a developing brain does to it
@@ -109,13 +109,14 @@ because the filter tightening is something anatomists have measured.
   arm, and here the margin has to be chosen with care, because the whole claimed effect is
   only 7 points over chance. A 10-point margin is 1.43 times that effect and a 7-point
   margin is exactly it, so neither would show anything; only the 5-point margin is
-  informative, and it costs 1,367 trials a band, which the existing record does not reach.
+  informative, and it costs 2,591 trials a band, which the existing record does not reach.
 
 ### The same idea across evolution, where its own literature disagrees
 
-- **Peer-reviewed.** **[C]** DeSilva and colleagues reported in 2021 that human brain size
-  fell "surprisingly recently", within the past 5,000 to 3,000 years, from a compilation of
-  987 fossil and museum specimens, and tied it to population growth and cooperative
+- **Peer-reviewed.** **[C]** DeSilva and colleagues reported in 2021 that a fall in human brain
+  size was "surprisingly recent, occurring in the last 3,000 years", from 985 dated skull
+  volumes (the reassessment below counts 987 specimens). Replying in 2023, they say within the past
+  5,000 to 3,000 years. They tied it to population growth and cooperative
   intelligence by analogy with eusocial insects.
 - **Peer-reviewed.** **[E]** Villmoare and Grabowski reassessed the same material in 2022 and
   report that it "fails to find a decrease in human brain size over the last few thousands of
@@ -157,23 +158,23 @@ Then the second half, which goes the other way. Of 3,000 random graphs with the 
 
 ### Predictions and falsifiers
 
-- **Proposed here.** **[P]** **The depth-spanning conductor.** A conductor through the full cortical thickness, not a foil on the surface, should abolish whatever a field account attributes to the tangential component, while a surface foil should not. Falsified if a surface foil and a depth-spanning conductor produce the same behavioural result, which would mean the shunt depth computed in toy 2 is not where the work is.
+- **Proposed here.** **[P]** **The depth-spanning conductor.** Conductors through the full cortical thickness, spaced closely enough to short the field and with the field measured to prove it, should abolish whatever a field account attributes to the tangential component, while a surface foil should not. The dozen pins of 1951 lean against the field account here, weakly, because nobody measured what they did to the field. Falsified if a surface foil and a depth-spanning conductor produce the same behavioural result, which would mean the shunt depth computed in toy 2 is not where the work is.
 - **Proposed here.** **[P]** **The oversampling requirement.** Any cortical area using localised minimum-uncertainty atoms must carry more independent channels than its input, by a factor of at least 2 and comfortably 4. Falsified by an area with measured Gabor-like fields whose channel count does not exceed its input count.
 - **Proposed here.** **[P]** **The reach of Hebbian learning.** Two regions connected only by fibres whose conduction time exceeds the 20 ms window should not form associations by spike timing. Falsified by a measured timing-dependent association between regions whose connecting fibres are too slow to bring the spikes inside the window.
-- **Proposed here.** **[P]** **The release-probability shift.** Two blocks at one synapse, 22,039 trials each at an alpha of 0.005 and 80 per cent power, differing in nothing but whether the animal is about to make the movement that cell serves. That is 0.61 hours of recording at 10 Hz, 6.1 hours at 1 Hz and 2.6 days at 0.1 Hz. It has never been run.
+- **Proposed here.** **[P]** **The release-probability shift.** Two blocks at one synapse, 44,373 trials each at an alpha of 0.005 and 80 per cent power, differing in nothing but whether the animal is about to make the movement that cell serves. For each block that is 1.23 hours of recording at 10 Hz, 12.3 hours at 1 Hz and 5.1 days at 0.1 Hz. It has never been run.
 - **Argument.** **[P]** **But that last test settles nothing about dualism.** A shift would be predicted equally by neuromodulation, presynaptic inhibition and attention, all of them physical. So the trouble with Eccles's theory is not that its prediction is too small to measure. Its prediction is measurable, and a positive result belongs to the physiology as readily as to the mind. The refined version has to say what intention would do that modulation cannot: a different dependence on timing, on the cell's state, or on which synapses move together. Until it says that, the refined theory makes no prediction that separates it from ordinary physiology, the trial count buys nothing, and this is reported as the section's main negative finding.
 - **Speculative.** **[S]** **The legibility threshold.** If Leibniz's intuition is really about bandwidth, then an observer with enough of it should find a brain legible, and there is no threshold at which the mill becomes transparent in any account that makes the gap about mechanism instead. Decided in principle by any technique that reads a large fraction of a brain's state at its own turnover rate, which is $10^{5}$ beyond present methods.
 
 ### Criticism
 
-- The three toys that price an old argument all compare a demand against a capacity, and a comparison of that kind is only as good as the capacity. Toy 1 uses 10 bits a second for human report, which section 32 sources and which is a report limit rather than an awareness limit; if awareness is wider than report, the mill gap narrows, though not by thirteen orders.
+- The toys that price an old argument all compare a demand against a capacity, and a comparison of that kind is only as good as the capacity. Toy 1 uses 10 bits a second for human report, which section 32 sources and which is a report limit rather than an awareness limit; if awareness is wider than report, the mill gap narrows, though not by thirteen orders.
 - Toy 2's image method assumes a perfect conductor, a flat surface and a point source in a uniform medium. Real cortex is folded, anisotropic and layered, and the foil had edges. The depth at which the shunt dies would move with those, and the direction of the two components would not.
 - The oversampling argument in toy 3 uses a one-dimensional frame on a 64-point grid as a stand-in for a two-dimensional cortical code. The qualitative result, that a localised atom cannot tile at the critical rate, is a theorem; the factor of four is this grid's number and not the cortex's.
 - Toy 3's expansion factor mixes macaque V1 with the human optic nerve. It is reported as an order of magnitude for that reason, and a same-species count would be better.
 - Toy 4's Landauer charge is generous to the theory rather than fair to it: Beck and Eccles argue that no energy is needed at all, so charging them anything is already conceding more than they ask. The point of the calculation is that the objection fails even at its strongest.
 - Nothing here establishes that any of these thinkers would accept the refinement. Hebb did not propose a timing window, and Koehler did not propose a depth. The claim is only that the refinement is what the idea would have to become to be checked.
-- Two of the five primary sources, Lashley 1951 and Sperry 1955, were read by title and citation alone, with no abstract available in the index used. Their content is taken from Hunt and MacIver's 2026 review, which quotes them, and that dependence is listed in the open checks.
-- **The 1951 null cannot be priced here, and the reason is worth stating.** This study prices its other nulls by their denominators: 1,198 trials for the 1999 ganzfeld, 25 readings for the 2005 mediumship test, 655 electrodes and 31 patients for the 2025 adversarial test (sections 13, 18 and 5). The foil experiment's denominator is its animals, and the paper is read by title only here, so the number is unknown and open check 25 records it. What this section can say is geometric rather than statistical: the foil shorted about 7 per cent of the cortical sheet and strengthened the component aligned with the apical dendrites, so the question of how large a behavioural deficit the experiment could have detected is still open, and a reader should not take "no effect was found" to mean no effect of any size would have shown.
+- Two of the five primary sources, Lashley 1951 and Sperry 1955, were read by title and citation alone, with no abstract available in the index used. Their content is taken from Hunt and MacIver's 2026 review and Pockett's 2013 one, and that dependence is listed in the open checks.
+- **The 1951 null cannot be priced here, and the reason is worth stating.** This study prices its other nulls by their denominators: 1,198 trials for the 1999 ganzfeld, 25 readings for the 2005 mediumship test, 655 electrodes and 31 patients for the 2025 adversarial test (sections 13, 18 and 5). The foil experiment's denominator is its animals, and the paper is read by title only here, so open check 25 records it. A review puts it at two monkeys, one with foil and one with pins (Pockett 2013), which is far too few to rule out a small loss. The rest of what this section can say is geometric: the foil shorted about the top 7 per cent of the cortex's depth and strengthened the component aligned with the apical dendrites, so the question of how large a behavioural deficit the experiment could have detected is still open, and a reader should not take "no effect was found" to mean no effect of any size would have shown.
 
 ### Constraint ledger
 
@@ -194,7 +195,7 @@ Then the second half, which goes the other way. Of 3,000 random graphs with the 
 
 Section 11 is the neighbour and the division between them is simple: section 11 holds ideas whose physics was tested and failed, and this section holds ideas whose physics was never stated sharply enough to test. Fechner, Russell and Eddington appear in both, and section 11 is where their fates are recorded.
 
-[4. Electromagnetic field theories](04-cemi-field.md#4-electromagnetic-field-theories-cemi) is the refined form of Koehler, and toy 2 is the reason the refinement is not already refuted. Section 4's own open question, whether a field no larger than one cell's own noise does enough work in an awake cortex, is untouched by anything here: the 1951 experiment never reached that question.
+[4. Electromagnetic field theories](04-cemi-field.md#4-electromagnetic-field-theories-cemi) is the refined form of Koehler, and toy 2 is the reason the refinement is not already refuted. Section 4's own open question, whether a field no larger than one cell's own noise does enough work in an awake cortex, is untouched by anything here: the 1951 experiment barely reached that question.
 
 [6. The free energy principle](06-free-energy.md#6-the-free-energy-principle-and-predictive-processing) is Helmholtz finished, and it is the one case in the table where the refinement is complete and uncontested as history, whatever one thinks of the theory.
 
@@ -422,9 +423,9 @@ conductivities are [Established] and sourced.
 Gestalt psychology said the brain represents a figure as a field: not a code in
 cells but a continuous electrical pattern whose shape matches the percept's.
 Koehler called this isomorphism. It was taken to have been refuted in 1951,
-when Lashley, Chow and Semmes laid gold foil strips and pins directly on the
-visual cortex of monkeys, expecting to short out any such field, and found no
-loss of visual function. Sperry, Miner and Myers followed in 1955 with sub-pial
+when Lashley, Chow and Semmes laid gold foil on the visual cortex of one monkey
+and pushed gold pins into that of another, expecting to short out any such
+field, and found no loss of visual function. Sperry, Miner and Myers followed in 1955 with sub-pial
 slicing and tantalum wires, with the same outcome. Field accounts of the cortex
 were dropped for forty years, and have come back as section 4's cemi field.
 
@@ -534,16 +535,16 @@ def recovery_depth():
 def what_it_means(z_half):
     frac = z_half / CORTEX
     print(f"\nwhat the 1951 result can and cannot support")
-    print(f"  it removed the tangential field in the top {frac * 100:.0f} % of the cortical sheet")
-    print(f"  and left it standing, within a few per cent, in the other"
-          f" {(1 - frac) * 100:.0f} %")
+    print(f"  it more than halved the tangential field in the top {frac * 100:.0f} % of the cortex's depth")
+    print(f"  and left at least half of it standing in the other {(1 - frac) * 100:.0f} %, nearly all of it"
+          " below half a millimetre")
     print(f"  a field account that puts the work at any depth below"
           f" {z_half * 1e3:.2f} mm predicts exactly what was seen")
-    print("  so the experiment refuted the surface version and was read as refuting all of them")
-    print("  the refined claim states a depth and a component, which makes it testable: a")
-    print(f"  conductor spanning the full {CORTEX * 1e3:.1f} mm, not a foil on the pia, is the")
-    print("  experiment the theory has still not had, and it is the same shielding logic")
-    print("  section 62 applies to a telepathic carrier")
+    print("  so the foil refuted the surface version and was read as refuting all of them")
+    print("  the refined claim states a depth and a component, which makes it testable by")
+    print(f"  conductors through the full {CORTEX * 1e3:.1f} mm. About a dozen pins were tried in 1951, with")
+    print("  no loss of sight and no check that they disturbed the field; closely spaced ones,")
+    print("  with the field measured, are the experiment still owed")
     print(f"  the threshold the shunt has to cross is section 4's {THRESHOLD:.0f} mV/mm, which is")
     print("  a property of tissue, so a weaker field is not rescued by a better conductor")
 
@@ -605,14 +606,14 @@ the tangential field is back to half at 167 micrometres, which is 6.7 % of corti
   is the component running along pyramidal apical dendrites
 
 what the 1951 result can and cannot support
-  it removed the tangential field in the top 7 % of the cortical sheet
-  and left it standing, within a few per cent, in the other 93 %
+  it more than halved the tangential field in the top 7 % of the cortex's depth
+  and left at least half of it standing in the other 93 %, nearly all of it below half a millimetre
   a field account that puts the work at any depth below 0.17 mm predicts exactly what was seen
-  so the experiment refuted the surface version and was read as refuting all of them
-  the refined claim states a depth and a component, which makes it testable: a
-  conductor spanning the full 2.5 mm, not a foil on the pia, is the
-  experiment the theory has still not had, and it is the same shielding logic
-  section 62 applies to a telepathic carrier
+  so the foil refuted the surface version and was read as refuting all of them
+  the refined claim states a depth and a component, which makes it testable by
+  conductors through the full 2.5 mm. About a dozen pins were tried in 1951, with
+  no loss of sight and no check that they disturbed the field; closely spaced ones,
+  with the field measured, are the experiment still owed
   the threshold the shunt has to cross is section 4's 1 mV/mm, which is
   a property of tissue, so a weaker field is not rescued by a better conductor
 ```
@@ -708,8 +709,8 @@ def uncertainty_block(n=8192, span=80.0):
         out[name] = dx * dk
         print(f"{name:>18s} {dx:8.4f} {dk:10.4f} {dx * dk:9.4f} {dx * dk / FLOOR:15.2f}x")
     gab = out["gaussian (Gabor)"]
-    print(f"  the floor is {FLOOR}, and the Gaussian sits on it to within"
-          f" {max(abs(gab - FLOOR), 1e-16):.1e}, which is the grid's own arithmetic")
+    print(f"  the floor is {FLOOR}, and the Gaussian sits on it"
+          f"{', to rounding' if abs(gab - FLOOR) < 1e-9 else f' to within {abs(gab - FLOOR):.1e}'}")
     print("  no other shape reaches it, so a cortex that wanted the best joint code at all")
     print("  would have to use this one, which is what was measured thirty years later")
     assert abs(gab - FLOOR) < 1e-4, "the Gaussian window should sit on the floor"
@@ -844,7 +845,7 @@ the joint uncertainty product, measured from each window's own moments
         lorentzian   0.7898     0.8839    0.6981            1.40x
        exponential   0.5657     1.2544    0.7096            1.42x
             boxcar   0.6907    10.8947    7.5247           15.05x
-  the floor is 0.5, and the Gaussian sits on it to within 1.1e-16, which is the grid's own arithmetic
+  the floor is 0.5, and the Gaussian sits on it, to rounding
   no other shape reaches it, so a cortex that wanted the best joint code at all
   would have to use this one, which is what was measured thirty years later
 
@@ -970,7 +971,8 @@ CHANCE_RATE = 0.25     # four alternatives
 GANZFELD_N = 1198      # trials in the 1999 meta-analysis this study already uses
 CHILD_RATES = (0.50, 0.45, 0.40, 0.37, 0.35)
 EQUIV_MARGINS = (0.10, 0.07, 0.05)
-Z_ALPHA_2 = 1.959964   # two-sided alpha of 0.05, for the equivalence arm
+Z_ALPHA_2 = 1.959964   # two-sided alpha of 0.05, for the brain-size interval
+Z_HALF_BETA = 1.281552  # 80 per cent power at true equality, as in toy 30.1
 # Villmoare & Grabowski (2022), Frontiers in Ecology and Evolution 10, article 963568:
 # a reassessment of DeSilva et al. (2021) on the same 987 fossil and museum specimens.
 HOLOCENE_SLOPE = 2.78e-5       # their cranial size units a year, over the last 300 ka
@@ -986,7 +988,7 @@ def n_two_proportions(p1, p2, z_a=Z_ALPHA, z_b=Z_BETA):
     return int(np.ceil(num / (p1 - p2) ** 2))
 
 
-def n_for_agreement(p, margin, z_a=Z_ALPHA_2, z_b=Z_BETA):
+def n_for_agreement(p, margin, z_a=Z_ALPHA, z_b=Z_HALF_BETA):
     """Per-arm trials to show two age bands agree within a margin."""
     return int(np.ceil(2 * p * (1 - p) * (z_a + z_b) ** 2 / margin ** 2))
 
@@ -1015,7 +1017,7 @@ def filter_block():
     strong = rows[0][1]
     assert strong < GANZFELD_N, "the strong reading must cost less than the record already holds"
     print(f"\n  So the strong reading, a filter wide open in childhood, needs {strong} trials an")
-    print(f"  age band, which is a {GANZFELD_N / strong:.1f}th of what has already been spent in this")
+    print(f"  age band, and the record already holds {GANZFELD_N / strong:.1f} times that, spent in this")
     print("  literature without recording anyone's age. The weak readings are the expensive ones.")
 
     whole = ADULT_RATE - CHANCE_RATE
@@ -1083,20 +1085,18 @@ def cost_block():
 
 def trials_block():
     """Trials to see the shift at one synapse, by the study's own power formula."""
-    num = (Z_ALPHA * np.sqrt(P_BASE * (1 - P_BASE))
-           + Z_BETA * np.sqrt(P_SHIFT * (1 - P_SHIFT)))
-    n = int(np.ceil(num ** 2 / (P_SHIFT - P_BASE) ** 2))
+    n = n_two_proportions(P_SHIFT, P_BASE)
     print(f"\nseeing the shift at one synapse, at the study's alpha of 0.005 and 80 per cent"
           f" power")
-    print(f"  {n:,} trials an arm, by the same formula sections 13 and 32 use")
+    print(f"  {n:,} trials an arm, both rates being measured, as in section 32's two-arm counts")
     print(f"{'stimulation':>14s} {'recording time':>16s}")
     for r in RATES:
         hours = n / r / 3600.0
         unit = f"{hours:.2f} hours" if hours < 48 else f"{hours / 24:.1f} days"
         print(f"{f'{r:g} Hz':>14s} {unit:>16s}")
-    print("  paired recordings run in this range, so the whole measurement is somewhere")
-    print("  between an afternoon and a few days at a single synapse")
-    assert 2e4 < n < 2.3e4, "the trial count should land near twenty-two thousand"
+    print("  an arm. Paired recordings run in this range, so the two arms together take")
+    print("  between an afternoon and ten days at a single synapse")
+    assert 4.4e4 < n < 4.5e4, "the trial count should land near forty-four thousand"
     return n
 
 
@@ -1223,9 +1223,7 @@ def main(quick=False):
 
     shifts = np.linspace(0.251, 0.33, 60 if quick else 400)
     bits_each = np.array([relative_entropy(p, P_BASE) for p in shifts])
-    num = (Z_ALPHA * np.sqrt(P_BASE * (1 - P_BASE))
-           + Z_BETA * np.sqrt(shifts * (1 - shifts)))
-    trials = num ** 2 / (shifts - P_BASE) ** 2
+    trials = np.array([n_two_proportions(p, P_BASE) for p in shifts])
 
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.0, 4.2))
     ax.plot(shifts, bits_each * SYNAPSES * MEAN_RATE * landauer_j(), color="steelblue")
@@ -1274,13 +1272,13 @@ The reducing valve, and the one measurement that would settle it
         0.35              0.03            5,781         0.21 times it
 
   So the strong reading, a filter wide open in childhood, needs 173 trials an
-  age band, which is a 6.9th of what has already been spent in this
+  age band, and the record already holds 6.9 times that, spent in this
   literature without recording anyone's age. The weak readings are the expensive ones.
 
   And the other arm, since no difference is not agreement:
-    agreement within 0.10: 342 trials an age band   (1.43 of the whole claimed effect)
-    agreement within 0.07: 698 trials an age band   (1.00 of the whole claimed effect)
-    agreement within 0.05: 1,367 trials an age band   (0.71 of the whole claimed effect)
+    agreement within 0.10: 648 trials an age band   (1.43 of the whole claimed effect)
+    agreement within 0.07: 1,322 trials an age band   (1.00 of the whole claimed effect)
+    agreement within 0.05: 2,591 trials an age band   (0.71 of the whole claimed effect)
   The whole claimed effect is 0.07 over chance, so even the tightest margin
   priced here is most of it. Showing the rate does not change with age costs more
   than finding that it does, as it did for the species comparison in section 30.
@@ -1312,13 +1310,13 @@ biasing one release from p = 0.25 to p = 0.26
   own scale. Whatever is wrong with this theory, it is not the energy
 
 seeing the shift at one synapse, at the study's alpha of 0.005 and 80 per cent power
-  22,039 trials an arm, by the same formula sections 13 and 32 use
+  44,373 trials an arm, both rates being measured, as in section 32's two-arm counts
    stimulation   recording time
-         10 Hz       0.61 hours
-          1 Hz       6.12 hours
-        0.1 Hz         2.6 days
-  paired recordings run in this range, so the whole measurement is somewhere
-  between an afternoon and a few days at a single synapse
+         10 Hz       1.23 hours
+          1 Hz      12.33 hours
+        0.1 Hz         5.1 days
+  an arm. Paired recordings run in this range, so the two arms together take
+  between an afternoon and ten days at a single synapse
 
 the Tree of Life measured as a graph, which is the one part that can be
     10 nodes, 22 edges, the busiest node carrying 8 of them
@@ -1337,7 +1335,7 @@ the Tree of Life measured as a graph, which is the one part that can be
     claim that the figure encodes physics.
 
 what a result would and would not show
-  the experiment is two blocks at one synapse, 22,039 trials each, differing in
+  the experiment is two blocks at one synapse, 44,373 trials each, differing in
   nothing but whether the animal is about to make the movement that cell serves
   it has never been run, and nothing but patience stands in the way
   but a shift would not show a non-physical mind, because every ordinary
@@ -1355,7 +1353,7 @@ what a result would and would not show
 
 ![Eccles's dualist interactionism, priced in bits, watts and trials](../figures/34_older_ideas_refined/04_eccles_interaction_priced.png)
 
-*Limits:* Charging the interaction at Landauer's bound concedes more than Beck and Eccles ask, since they argue no energy is needed; the relative entropy prices distinguishing the biased coin from the unbiased one, which is an information cost and not a mechanism; the trial count assumes independent Bernoulli trials at one synapse, which paired-pulse depression and run-down would spoil The filter block's adult hit rate of 0.32 is the figure the positive reviews report, not a measurement of this study's, and the child rates are assumptions, since the idea names none: the table shows the cost against each rather than predicting one. The three milestones are ages at which published studies say a process ends, and an age is not a filter setting; nothing here shows that pruning or myelination filters anything. The brain-size interval is read off the reassessment's own slope and error, in its own size units, which cannot be converted to millilitres from what was read (check 39).
+*Limits:* Charging the interaction at Landauer's bound concedes more than Beck and Eccles ask, since they argue no energy is needed; the relative entropy prices distinguishing the biased coin from the unbiased one, which is an information cost and not a mechanism; the trial count is for two measured blocks and assumes independent trials at one synapse, which paired-pulse depression and run-down would spoil. The filter block's adult hit rate of 0.32 is the figure the positive reviews report, not a measurement of this study's, and the child rates are assumptions, since the idea names none: the table shows the cost against each rather than predicting one. The three milestones are ages at which published studies say a process ends, and an age is not a filter setting; nothing here shows that pruning or myelination filters anything. The brain-size interval is read off the reassessment's own slope and error, in its own size units, which cannot be converted to millilitres from what was read (check 39).
 
 </details>
 
@@ -1369,10 +1367,10 @@ the reach it implies.
 
 Donald Hebb proposed in 1949 that when one cell repeatedly takes part in firing
 another, the connection between them strengthens. It is the most successful
-guess in the history of the subject, and as written it cannot work. It has no
-direction in time, so a cell that fires just after its partner counts the same
-as one that fires just before, and it has no way down, so connections can only
-grow. A network built from it saturates.
+guess in the history of the subject, and as written it cannot work. The order of
+firing is only implied, by the words about taking part, and the usual reading
+counts any near-coincidence the same; and it has no way down, so connections
+can only grow. A network built from it saturates.
 
 What fixed it was a measurement. Bi and Poo reported in 1998 that in cultured
 hippocampal neurons the sign depends on order: potentiation when the
@@ -1412,8 +1410,9 @@ def trains(correlation, duration, post_times):
     n_total = int(PRE_RATE * duration)
     n_locked = int(round(correlation * n_total))
     n_locked = min(n_locked, len(post_times))
-    locked = post_times[rng().choice(len(post_times), n_locked, replace=False)] - LAG
-    free = rng().uniform(0.0, duration, n_total - n_locked)
+    # Offsets keep these draws independent of the postsynaptic train, which uses rng().
+    locked = post_times[rng(1).choice(len(post_times), n_locked, replace=False)] - LAG
+    free = rng(2).uniform(0.0, duration, n_total - n_locked)
     return np.sort(np.concatenate([locked, free]))
 
 
@@ -1460,11 +1459,11 @@ def run_block(duration):
     print(f"  Hebb's rule as written grows even at nothing locked, because an unordered")
     print(f"  coincidence counts as much as an ordered one and nothing pulls back:"
           f" it reaches {written[0]:.2f}")
-    print(f"  the measured rule falls from its starting weight of {W_START:.2f} to"
+    print(f"  the measured rule drifts from its starting weight of {W_START:.2f} to"
           f" {measured[0]:.3f} when nothing")
     print(f"  is locked, and climbs with the locked fraction to {measured[-1]:.3f},"
           f" and it cannot pass 1")
-    assert written[0] > 3 * measured[0], "the unrefined rule should grow without correlation"
+    assert written[0] - W_START > 5 * abs(measured[0] - W_START), "the unrefined rule should grow without correlation"
     assert measured[-1] < 1.0, "the measured rule should stay bounded"
     assert measured[-1] > measured[0], "the measured rule should still learn correlation"
     return cors, np.array(written), np.array(measured)
@@ -1482,14 +1481,16 @@ def no_fixed_point(duration):
         print(f"  {d:5.0f} s   as written {vals[d][0]:8.2f}   as measured {vals[d][1]:.3f}")
     r_w = (vals[duration * 2][0] - W_START) / max(vals[duration][0] - W_START, 1e-12)
     print(f"  the written rule's gain doubles with the time, a factor of {r_w:.2f}, so it has")
-    print("  no fixed point: run it for an hour and it is in the hundreds, for a day in the")
-    print("  thousands, and every synapse in the network ends up at the ceiling together")
+    per_s = (vals[duration * 2][0] - W_START) / (duration * 2)
+    print(f"  no fixed point: run it for an hour and it is near {per_s * 3600:.0f}, for a day near"
+          f" {round(per_s * 86400, -2):,.0f},")
+    print("  and every synapse in the network ends up at the ceiling together")
     r_m = vals[duration * 2][1] / vals[duration][1]
     print(f"  the measured rule does not grow with the time at all: a factor of {r_m:.2f}"
           f" against")
     print(f"  the written rule's {r_w:.2f}, so it has a fixed point and the written rule has none.")
-    print("  Its two halves nearly cancel on uncorrelated spikes, and that cancellation")
-    print("  is the stability Hebb's version lacked")
+    print("  On uncorrelated spikes its two halves cancel at half strength, so weights drift")
+    print("  there and stay, which is the stability Hebb's version lacked")
     assert r_m < 1.2, r_m
     assert 1.6 < r_w < 2.4, "the written rule's gain should scale with the running time"
     assert abs(vals[duration * 2][1] - vals[duration][1]) < 0.15
@@ -1555,27 +1556,27 @@ Output of `python run_toys.py 34/05 -v`:
 Hebb's rule, refined by the window that was measured fifty years later
 the same spike trains under both rules, 200 s at 10 Hz
  input locked to post   as Hebb wrote it   as measured
-           0 per cent              12.81         0.084
-           5 per cent              12.80         0.111
-          10 per cent              12.85         0.160
-          20 per cent              12.82         0.205
-          40 per cent              12.89         0.378
-          80 per cent              12.82         0.665
+           0 per cent               3.80         0.458
+           5 per cent               4.28         0.521
+          10 per cent               4.73         0.589
+          20 per cent               5.61         0.662
+          40 per cent               7.39         0.775
+          80 per cent              10.98         0.863
   Hebb's rule as written grows even at nothing locked, because an unordered
-  coincidence counts as much as an ordered one and nothing pulls back: it reaches 12.81
-  the measured rule falls from its starting weight of 0.35 to 0.084 when nothing
-  is locked, and climbs with the locked fraction to 0.665, and it cannot pass 1
+  coincidence counts as much as an ordered one and nothing pulls back: it reaches 3.80
+  the measured rule drifts from its starting weight of 0.35 to 0.458 when nothing
+  is locked, and climbs with the locked fraction to 0.863, and it cannot pass 1
 
 the same test run for twice as long, 200 s against 400 s, at nothing locked
-    200 s   as written    12.81   as measured 0.084
-    400 s   as written    25.24   as measured 0.083
+    200 s   as written     3.80   as measured 0.458
+    400 s   as written     7.25   as measured 0.482
   the written rule's gain doubles with the time, a factor of 2.00, so it has
-  no fixed point: run it for an hour and it is in the hundreds, for a day in the
-  thousands, and every synapse in the network ends up at the ceiling together
-  the measured rule does not grow with the time at all: a factor of 0.99 against
+  no fixed point: run it for an hour and it is near 62, for a day near 1,500,
+  and every synapse in the network ends up at the ceiling together
+  the measured rule does not grow with the time at all: a factor of 1.05 against
   the written rule's 2.00, so it has a fixed point and the written rule has none.
-  Its two halves nearly cancel on uncorrelated spikes, and that cancellation
-  is the stability Hebb's version lacked
+  On uncorrelated spikes its two halves cancel at half strength, so weights drift
+  there and stay, which is the stability Hebb's version lacked
 
 what the 20 ms window is worth as a distance
                  fibre     speed      reach   of a brain

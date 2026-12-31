@@ -26,7 +26,7 @@ def main(quick=False):
     share = np.exp(logodds - logodds.max(1, keepdims=True))
     share /= share.sum(1, keepdims=True)
     top = np.bincount(share.argmax(1), minlength=len(THEORIES)) / n
-    order = np.argsort(-np.median(share, 0))
+    order = np.argsort(-np.median(share, 0), kind="stable")
     for i in order:
         lo, mid, hi = np.percentile(100 * share[:, i], (5, 50, 95))
         print(f"  {THEORIES[i]:20s} net {e[:, i].sum():+.0f} from {int((e[:, i] != 0).sum())} results; share {mid:.0f} % ({lo:.0f} to {hi:.0f}); on top in {100 * top[i]:.0f} %")

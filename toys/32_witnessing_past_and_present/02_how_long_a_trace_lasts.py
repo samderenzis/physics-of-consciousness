@@ -27,9 +27,8 @@ gravitational pull of one electron at the edge of the observable universe,
 gives eps0, and n comes out near 60. At air's collision rate that is a few
 nanoseconds.
 
-What that perturbation is took a correction on 25 December 2026. The toy used
-the electron's acceleration itself, which is wrong in a way that flatters the
-argument: a source that far away pulls every molecule in the room almost
+What that perturbation is needs care. The electron's acceleration itself is the
+wrong thing to use, and wrong in a way that flatters the argument: a source that far away pulls every molecule in the room almost
 equally, and a common acceleration moves the gas as one body without
 disturbing any collision. What scrambles a collision is the *difference* in
 pull across the gap the molecules travel, the tidal term
@@ -148,7 +147,7 @@ def main(quick=False):
     print(f"  collisions until that fraction reaches one    {n:.0f}")
     print(f"  which takes                                   {n * tau * 1e9:.1f} ns")
     print(f"  (the common pull, which scrambles nothing, would give {n_common:.0f}")
-    print(f"   collisions and {n_common * tau * 1e9:.1f} ns: this toy used it until 25 December 2026)")
+    print(f"   collisions and {n_common * tau * 1e9:.1f} ns)")
     assert 45 < n < 80, "the collision count should land near sixty"
     back = eps0 * A ** n
     assert abs(np.log10(back)) < 0.1, "the amplified error must come out of order one"
@@ -173,7 +172,7 @@ def main(quick=False):
     print(f"  the same in bits                               {bits:.2e}")
     print("  a visual scene a person could report is about   10^6 to 10^7 bits")
     print(f"  so the room's entropy is about {bits / 1e7:.0e} times the report's size.")
-    print("  What that is NOT, and this toy said otherwise until 25 December 2026, is")
+    print("  What that is NOT is")
     print("  the number of facts the room holds about the candle. Thermodynamic")
     print("  entropy counts the microstates consistent with the room's macrostate; the")
     print("  information about the candle is the mutual information between candle and")

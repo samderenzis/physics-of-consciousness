@@ -1,0 +1,7 @@
+French Loto: 1537 draws, 154 blocks, t = 1.655, lean +0.211, jackknife error 0.311, ceiling 0.726; error if tickets were independent 0.101, variance 9.5 times that
+  if only half the tickets can lean, their ceiling is 1.43
+  all five balls: 3,371, by luck 3,383, apart by -12; error if independent 58 (-0.2 errors), from the spread between draws 102 (-0.1 errors), variance 3.0 times; most that fits -12 + 1.645 x 102 = 155
+EuroMillions: 948 draws, 95 blocks, t = 1.661, lean -0.247, jackknife error 0.378, ceiling 0.381; error if tickets were independent 0.168, variance 5.1 times that
+  if only half the tickets can lean, their ceiling is 0.76
+  all five balls: 11,349, by luck 11,661, apart by -312; error if independent 108 (-2.9 errors), from the spread between draws 203 (-1.5 errors), variance 3.5 times; most that fits -312 + 1.645 x 203 = 22
+Mondays, +1.23 give or take 0.60: p = 0.04 two-sided, 0.36 after nine tries (Holm)

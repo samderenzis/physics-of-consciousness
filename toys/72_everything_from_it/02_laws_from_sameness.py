@@ -1,4 +1,4 @@
-"""Level 1 - Laws from sameness.
+"""Level 2 - Laws from sameness.
 Status: [Established]. Noether's theorem (1918) in a toy; the reading of it as the mark of a featureless source is ours.
 
 If nothing marks one place from another, motion cannot be lost: momentum is kept. If nothing marks

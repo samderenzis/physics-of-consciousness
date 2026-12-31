@@ -34,7 +34,7 @@ SD = 0.05
 
 def auc(pos, neg):
     allv = np.concatenate([pos, neg])
-    ranks = allv.argsort().argsort() + 1.0
+    ranks = allv.argsort(kind="stable").argsort(kind="stable") + 1.0
     rp = ranks[:pos.size].sum()
     return (rp - pos.size * (pos.size + 1) / 2) / (pos.size * neg.size)
 

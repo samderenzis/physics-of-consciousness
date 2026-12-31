@@ -39,7 +39,7 @@ The biggest problem is awareness itself. Something that is the same everywhere, 
 2. **It is aware, yet has nothing to be aware of.** This is the hardest one. An experience that could only ever be one way says nothing, exactly 0 bits. Either bare awareness needs no contrast, which a few meditators report and nobody can check, or awareness begins only where there are differences. In the second case it is not at the bottom.
 3. **It has no features, yet we have these laws and not others.** Either every set of laws happens somewhere ([section 73](73-other-universes.md#73-one-vast-source-and-other-universes)), or chance chose, or the deepest laws are nothing more than sameness itself ([section 72](72-everything-from-it.md#72-if-everything-comes-from-it-and-by-degrees)).
 4. **It has no parts, yet it holds everything.** The parts have to be ways of looking, and not pieces.
-5. **There are not many of it, yet there are billions of private minds.** One long thread met many times would look exactly like a crowd (toy 70.2). That shows it can be so. It doesn't show how it feels like a crowd.
+5. **There are not many of it, yet there are billions of private minds.** One long thread met many times would look almost exactly like a crowd (toy 70.2). That shows it can be so. It doesn't show how it feels like a crowd.
 
 ### What can something outside time do?
 
@@ -108,7 +108,7 @@ After four steps from nothing it can hold 0.024 % of itself.
 - *Minds:* an old rut that has learned to talk. *Near death:* what people meet should be what they have practised.
 
 **4. The Blind Urge.** Not kind, not wise, not even interested in us. It wants differences to run down and spread, as Schopenhauer's Will wants without an aim.
-- *Leaves behind:* disorder, made as fast as possible. Then its masterpiece is the black hole. They hold all but about 2 parts in $10^{15}$ of the disorder counted so far, and everyone now alive makes 1 part in $10^{63}$ of it (toy 70.5).
+- *Leaves behind:* disorder, made as fast as possible. Then its masterpiece is the black hole. They hold all but about 3.5 parts in $10^{15}$ of the disorder counted inside the visible universe, and everyone now alive makes 1 part in $10^{63}$ of it (toy 70.5). The edge of the visible universe is left out: the same paper counts it apart, at far more than all the black holes.
 - *Counts against it:* a place where disorder could spread faster and steadily does not.
 - *Minds:* a side effect of a slope that energy runs down. *Near death:* no comfort and no message, only the slope levelling out. The peace that 91 % report would be a fact about people and not about it.
 
@@ -136,7 +136,7 @@ After four steps from nothing it can hold 0.024 % of itself.
 
 - **Derived here.** **[E]** A whole can be exactly even while its parts are not alike, and unchanging while its parts see change (toy 70.1).
 - **Textbook.** **[E]** No collection holds as many things as there are ways of sorting it (Cantor 1891), so no picture of oneself can be complete.
-- **Preprint.** **[E]** The laws hold steady: the strength of electricity drifts by $1.8\pm2.5$ parts in $10^{19}$ a year (Filzinger and others 2023).
+- **Peer-reviewed.** **[E]** The laws hold steady: the strength of electricity drifts by $1.8\pm2.5$ parts in $10^{19}$ a year (Filzinger and others 2023).
 
 ### Criticism
 
@@ -180,7 +180,7 @@ After four steps from nothing it can hold 0.024 % of itself.
 <summary><b>Level 1: <code>01_the_whole_that_never_changed.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - The whole that never changed.
+"""Level 1 - The whole that never changed.
 Status: [Proposed here]. The quantum sums are textbook; reading them as a picture of the source is ours.
 
 Part 1. A ring of quantum needles, each pulled to point the same way as its neighbours, with a
@@ -206,7 +206,7 @@ from _weird import BLUE, INK, ORANGE, SOFT, faint_grid, finish  # noqa: E402
 
 
 def lowest_even_state(n, h):
-    """Lowest state of the ring by repeated squaring-free Lanczos on the full space."""
+    """Lowest state of the ring, by Lanczos on the full space."""
     from scipy.sparse.linalg import LinearOperator, eigsh
     size = 2 ** n
     idx = np.arange(size)
@@ -238,7 +238,8 @@ def ring_block(n, pushes):
         lean.append(float((p * z.mean(axis=1)).sum()))
         c = float((p * z[:, 0] * z[:, n // 2]).sum())
         agree.append((1 + c) / 2)
-        print(f"   {h:5.2f}      {lean[-1]:+.1e}            {100 * agree[-1]:5.1f} %")
+        side = "not at all" if abs(lean[-1]) < 1e-12 else f"{lean[-1]:+.1e}"       # anything smaller is rounding
+        print(f"   {h:5.2f}      {side:>10s}           {100 * agree[-1]:5.1f} %")
     return np.array(lean), np.array(agree)
 
 
@@ -263,7 +264,7 @@ def main(quick=False):
     pushes = (3.0, 2.0, 1.5, 1.2, 1.0, 0.8, 0.6, 0.4, 0.2)
     lean, agree = ring_block(n, pushes)
     same, seen = clock_block(12)
-    print(f"\nIn one line: the whole never leans (at most {np.abs(lean).max():.0e}), its parts agree up to "
+    print(f"\nIn one line: the whole never leans (beyond rounding), its parts agree up to "
           f"{100 * agree.max():.0f} %, and a whole that never changes ({100 * same:.0f} % the same) holds a moving pointer.")
     fig, ax = plt.subplots(1, 2, figsize=(11, 5))
     x = np.arange(len(pushes))
@@ -300,21 +301,21 @@ The whole that never changed
 Part 1. 12 needles in a ring. The weaker the sideways push, the stronger the pull.
 
    push h   the whole leans   two opposite needles agree
-    3.00      -6.9e-18             50.0 %
-    2.00      +0.0e+00             50.4 %
-    1.50      +0.0e+00             52.2 %
-    1.20      +0.0e+00             58.9 %
-    1.00      +0.0e+00             73.1 %
-    0.80      +1.7e-16             88.1 %
-    0.60      +0.0e+00             94.7 %
-    0.40      +5.6e-17             97.9 %
-    0.20      +0.0e+00             99.5 %
+    3.00      not at all            50.0 %
+    2.00      not at all            50.4 %
+    1.50      not at all            52.2 %
+    1.20      not at all            58.9 %
+    1.00      not at all            73.1 %
+    0.80      not at all            88.1 %
+    0.60      not at all            94.7 %
+    0.40      not at all            97.9 %
+    0.20      not at all            99.5 %
 
 Part 2. A whole with a clock of 12 readings and a pointer inside it.
    step everything once: the whole matches what it was to 100.000000 %
    what the clock part finds the pointer doing: 0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330 degrees
 
-In one line: the whole never leans (at most 2e-16), its parts agree up to 99 %, and a whole that never changes (100 % the same) holds a moving pointer.
+In one line: the whole never leans (beyond rounding), its parts agree up to 99 %, and a whole that never changes (100 % the same) holds a moving pointer.
 ```
 
 ![The whole that never changed](../figures/70_what_the_fundamental_would_be_like/01_the_whole_that_never_changed.png)
@@ -327,7 +328,7 @@ In one line: the whole never leans (at most 2e-16), its parts agree up to 99 %, 
 <summary><b>Level 2: <code>02_one_thread_many_dots.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - One thread, many dots.
+"""Level 2 - One thread, many dots.
 Status: [Proposed here]. The counting of loops is textbook; the use for minds is ours.
 
 Threads run up through a tall room and join up again, top to bottom, out of sight. People who
@@ -443,7 +444,7 @@ def main(quick=False):
     ax.set_ylim(40, 100)
     ax.set_xlabel("how much of the way round you watch, %")
     ax.set_ylabel("right about one or many, %")
-    ax.set_title("From inside, nobody can tell")
+    ax.set_title("From inside, it can hardly be told")
     faint_grid(ax)
     finish(fig, __file__, "One thread can look like a crowd, and no dot can find out by looking.")
 
@@ -483,7 +484,7 @@ In one line: short of a full trip the judge is right 49 to 55 % of the time.
 <summary><b>Level 3: <code>03_a_picture_of_itself.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - A thing that tries to picture itself.
+"""Level 3 - A thing that tries to picture itself.
 Status: [Proposed here]. The mathematics is Cantor's (1891); using it as an engine is ours.
 
 Take a thing with n different states. Every yes-or-no fact about itself is a way of sorting its
@@ -598,7 +599,7 @@ In one line: after four steps from nothing it can hold 0.024 % of itself, and ea
 <summary><b>Level 4: <code>04_laws_as_habits.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Laws that began as habits.
+"""Level 4 - Laws that began as habits.
 Status: [Proposed here]. The urn is textbook (Polya). Laws as habits is Peirce's idea (1891).
 
 A source with no preference has nothing to choose a law with. Suppose its first acts were pure
@@ -706,12 +707,13 @@ In one line: laws learned slowly with age are out by a factor of 1e+08; laws set
 <summary><b>Level 5: <code>05_what_a_blind_urge_would_be_proud_of.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - What a blind urge would be proud of.
+"""Level 5 - What a blind urge would be proud of.
 Status: [Proposed here]. The amounts of disorder are published (Egan and Lineweaver 2010).
 
 One portrait of the source is not wise and not kind. It only wants differences to run down and
 spread, as fast as they can. Then its works should be ranked by how much disorder they made.
-The published table counts disorder in units of k. The last two lines are worked out here:
+The published table counts disorder in units of k. It leaves out the edge of the visible universe,
+which the same paper counts apart at 2.6e122. The last two lines are worked out here:
 
     disorder made each second = power / temperature,
 
@@ -732,6 +734,9 @@ LEDGER = (
     ("giant black holes", 3.1e104),
     ("black holes from stars", 5.9e97),
     ("the oldest light", 5.4e89),
+    ("the oldest neutrinos", 5.16e89),
+    ("dark matter, a guess", 2e88),
+    ("ripples in space, a guess", 6.2e87),
     ("gas between stars", 7.1e81),
     ("all the stars", 9.5e80),
 )
@@ -751,11 +756,11 @@ def main(quick=False):
     gen = rng(740)
     draws = 10 ** (np.log10(3.1e104) + gen.normal(0, 0.3, 100 if quick else 100000))
     print(f"   the published figure is good to a factor of about 2; that moves the leftover share between "
-          f"{5.4e89 / np.percentile(draws, 97.5):.0e} and {5.4e89 / np.percentile(draws, 2.5):.0e}.")
+          f"{rest * total / np.percentile(draws, 97.5):.0e} and {rest * total / np.percentile(draws, 2.5):.0e}.")
     print(f"\nIn one line: a source that only wanted disorder would point to black holes; people are 1 part in 10^{np.log10(total / people):.0f} of its work.")
     fig, ax = plt.subplots(figsize=(10.5, 5.4))
     y = np.arange(len(rows))[::-1]
-    ax.barh(y, [np.log10(v) for _, v in rows], color=[BLUE] * 6 + [ORANGE], height=0.6)
+    ax.barh(y, [np.log10(v) for _, v in rows], color=[BLUE] * (len(rows) - 1) + [ORANGE], height=0.6)
     for yi, (name, v) in zip(y, rows):
         ax.text(np.log10(v) + 1, yi, f"$10^{{{np.log10(v):.0f}}}$", va="center", color=INK)
     ax.set_yticks(y, [r[0] for r in rows])
@@ -779,13 +784,16 @@ What a blind urge would be proud of
    giant black holes              10^104.5   share 1.0e+00
    black holes from stars         10^ 97.8   share 1.9e-07
    the oldest light               10^ 89.7   share 1.7e-15
+   the oldest neutrinos           10^ 89.7   share 1.7e-15
+   dark matter, a guess           10^ 88.3   share 6.5e-17
+   ripples in space, a guess      10^ 87.8   share 2.0e-17
    gas between stars              10^ 81.9   share 2.3e-23
    all the stars                  10^ 81.0   share 3.1e-24
    the Earth, all its life        10^ 54.7   share 1.6e-50
    everyone alive, for 80 years   10^ 41.7   share 1.6e-63
 
-   black holes hold all but 1.7e-15 of it.
-   the published figure is good to a factor of about 2; that moves the leftover share between 5e-16 and 7e-15.
+   black holes hold all but 3.5e-15 of it.
+   the published figure is good to a factor of about 2; that moves the leftover share between 9e-16 and 1e-14.
 
 In one line: a source that only wanted disorder would point to black holes; people are 1 part in 10^63 of its work.
 ```

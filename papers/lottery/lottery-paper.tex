@@ -1,0 +1,297 @@
+% No sign that crowds foresee the lottery
+% Self-contained: compile twice with pdflatex. Needs only the figures/ folder beside it.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[hyphens]{url}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={No sign that crowds foresee the lottery},pdfauthor={Sam DeRenzis}}
+
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}\setlength{\floatsep}{10pt}\setlength{\intextsep}{9pt}\setlength{\abovecaptionskip}{6pt}
+
+\title{\vspace{-3em}No sign that crowds foresee the lottery\\[0.3em]\large A test for a lean toward the next draw: 2,485 draws, about 31 billion tickets}
+\author{Sam DeRenzis\\\small Independent researcher\\\small \href{https://github.com/samderenzis/physics-of-consciousness}{github.com/samderenzis/physics-of-consciousness}}
+\date{Draft of 31 December 2026. Not peer reviewed.}
+
+\let\olditemize\itemize\renewcommand{\itemize}{\olditemize\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent A lottery is a very large guessing test. If people picked the coming numbers even slightly more often than others, tickets that match the draw would be a little too common. Lotteries publish how many matched, so anyone can look. We counted the four-ball winners in 1,537 draws of the French Loto and 948 draws of EuroMillions, about 31 billion tickets. They came to 1.008 and 0.993 times what luck gives, which can be worked out exactly, whatever numbers people like. As a lean toward the coming numbers, the same for every ball and every ticket, that is $+$0.21\,\% a ball, give or take 0.31 (one standard error), and $-$0.25\,\%, give or take 0.38. Both games together give $+$0.03\,\%, give or take 0.24. The mark set beforehand was 1\,\%, and under that model a lean of that size is ruled out in both games at 95\,\% confidence. If only hand-picked tickets can lean, reported to be about half, the limit for them is about 1.4\,\% in the Loto and 0.8\,\% in EuroMillions. A third planned game is undecided, and a smaller lean or a few gifted people are not ruled out.
+\end{abstract}
+
+\section{The question}
+
+Some people report knowing a thing before it happens. Laboratory tests of this use hundreds or thousands of guesses. A national lottery collects millions of guesses in one evening, on numbers that nobody can know, and seals them before the draw. It then publishes how many tickets matched two, three, four or five balls.
+
+We ask one plain question of those counts. \textbf{Do tickets match the draw more often than luck allows?}
+
+\section{What luck gives, exactly}
+
+In the French Loto a ticket names 5 numbers out of 49, and one ``Chance'' number out of 10. The chance that a ticket matches exactly $k$ of the 5 balls drawn is
+
+\[ P_k = \frac{\binom{5}{k}\binom{44}{5-k}}{\binom{49}{5}}, \quad\text{so}\quad P_4 = \frac{5 \times 44}{1\,906\,884} = \text{1 in 8,668}. \]
+
+People don't pick at random. They like birthdays, 7 and 13, and they avoid high numbers. It may seem that this spoils the sum. It doesn't.
+
+\textbf{Why favourites can't fool the total.} Take any one ticket. Go through all 1,906,884 possible draws and count those that match it in exactly $k$ places. The answer is $\binom{5}{k} \binom{44}{5-k}$, the same for every ticket, popular or not. So if every draw is equally likely, each ticket has the chance $P_k$. A crowd is only a pile of tickets. Whatever the pile looks like, its expected share of $k$-ball matches is exactly $P_k$. $\square$
+
+Favourites do matter for a single evening, and Figure~\ref{fig:birthdays} shows how much. When all five balls are 31 or lower, there are almost twice as many four-ball winners as luck would give. When high numbers come up there are too few. These swings are noise. They cancel over many fair draws, as long as the \textbf{totals} are compared. Sales close before the draw, so how many tickets are sold can't depend on what comes up either.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.52\linewidth]{figures/fig1_birthdays.png}
+\caption{Birthdays at work. Four-ball winners in the French Loto, as a multiple of what luck gives, by how many of the balls drawn could be a day of the month. No foresight is needed for any of this.}
+\label{fig:birthdays}
+\end{figure}
+
+\section{What foresight would look like}
+
+\textbf{What we mean by foresight.} We test one thing: that people choose the coming balls slightly more often than the others. Foresight that works in any other way isn't tested here (Section~\ref{sec:not}).
+
+Suppose each number that is about to be drawn gets picked $(1+e)$ times as often as it otherwise would. We call $e$ the \emph{lean} a ball. A ticket that matches $k$ balls then turns up about $(1+e)^k$ times as often. A lean of 1\,\% gives about 4\,\% more four-ball winners, which is easy to see in a big enough crowd. The lean is taken to be the same for every ball and shared by all tickets.
+
+The number of tickets sold isn't in the files, so we compare two prizes. Let $a$ be the tickets with 4 balls and the right Chance number, and $b$ those with 0 or 1 ball and the right Chance number. Add each of them up over all draws. Then
+
+\[ r = \frac{a/b}{P_4/(P_0+P_1)} \quad\text{should be 1 by luck, and with a lean it is}\quad r = \frac{(1+e)^4\,(P_0+P_1)}{P_0+P_1(1+e)}. \]
+
+\textbf{The French Loto by hand.} The files give $a = 74\,994$ and $b = 596\,998\,927$. Luck alone gives
+
+\[ b \times \frac{P_4}{P_0+P_1} = 596\,998\,927 \times \frac{0.000115371}{0.925470} = 74\,423 \text{ four-ball tickets.} \]
+
+So $r = 74\,994 \div 74\,423 = 1.0077$. For a small lean, $r$ is close to $1 + 3.615 e$, where $3.615 = 4 - P_1 / (P_0 + P_1)$. That gives $e = 0.0077 \div 3.615 = 0.0021$, or \textbf{0.21\,\% a ball}. A real lean of 1\,\% would have shown 77,149 four-ball tickets, 2,155 more than there were.
+
+\textbf{EuroMillions by hand.} Here a ticket names 5 numbers out of 50 and 2 ``stars'' out of 12. Now $a$ is 4 balls and both stars, $b$ is \emph{one} ball and both stars, and $r = (1+e)^{4-1} = (1+e)^3$. The files give $a = 39\,459$ and $b = 131\,620\,032$. Luck alone gives
+
+\[ b \times \frac{P_4}{P_1} = 131\,620\,032 \times \frac{0.000106194}{0.351609} = 39\,752 \text{ four-ball tickets.} \]
+
+So $r = 39\,459 \div 39\,752 = 0.9926$. Its cube root is $0.9975$, which gives $e = -0.0025$, or \textbf{$-$0.25\,\% a ball}.
+
+\textbf{Give or take.} This means one standard error. It has to come from the draws and not from the tickets, because one evening's birthdays move thousands of tickets together. So 31 billion tickets aren't 31 billion separate guesses, and what counts is much nearer to the number of draws. We cut the draws into blocks of ten in a row (154 blocks for the Loto, 95 for EuroMillions), left out one block at a time and saw how much $e$ moved. This is the jackknife. It gives errors about two to three times larger than independent tickets would (Appendix~\ref{app:errors}). \textbf{The ceiling} is the largest lean that still fits, at 95\,\% one-sided. For the Loto it is $0.211 + 1.655 \times 0.311 = 0.73\,\%$, where 1.655 is Student's $t$ for 154 blocks. The test looks for a lean \emph{toward} the coming numbers. For a lean away from them, the same sum downwards gives limits of $-$0.30\,\% in the Loto and $-$0.87\,\% in EuroMillions.
+
+\section{What was fixed first}
+
+A written plan named the three games, the prizes, the sums and the marks before these draws were opened. The mark for ``ruled out'' was a ceiling under 1\,\% a ball. The plan's time and fingerprint are in our own log. \textbf{It wasn't registered in public. Its first public date is that of this paper's release, so a reader has our word for the order of things and no more.} Four things should be known.
+
+\begin{itemize}
+  \item \textbf{It wasn't our first look.} An earlier try on 16 draws of the American Powerball had already been made, and it settled nothing.
+  \item \textbf{The plan had two ways of averaging.} One works out a lean for each draw and averages those. The other uses totals, as above. While planning we saw that the first leans low when crowds have favourites. Made-up draws with no foresight, run before the real ones were opened, gave $-$1.47\,\% that way and $+$0.03\,\% by totals. The plan kept both and asked both to pass. Both did, with ceilings of $-$0.75\,\% and 0.73\,\% for the Loto and $-$0.78\,\% and 0.38\,\% for EuroMillions. We rest only on the totals.
+  \item \textbf{EuroMillions came second.} We reached its files only after the French result was known. The sums and the mark were the plan's, unchanged. The plan ran to December 2026, but the newest file we found ends on 28 October 2025. One draw, of 31 January 2020, has no Europe-wide counts in the files and is left out. (The Loto data run to 30 December 2026.) We first counted one draw twice, caught it with the second program below, and fixed it. It moved the lean by 0.005\,\%.
+  \item \textbf{The third game is undecided.} Only 39 of the 209 planned Powerball draws could be read. They give $+$0.30\,\%, give or take 0.91, with a ceiling of 1.87\,\% (20 blocks of two draws, since ten would leave too few). That was the game the first try had named, so its question is still open.
+\end{itemize}
+
+\section{What the counts say}
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}l*{7}{r}@{}}
+\toprule
+\textbf{Game} & \textbf{Balls} & \textbf{Tickets found} & \textbf{By luck} & \textbf{Ratio} & \textbf{Lean, \%} & \textbf{Give or take} & \textbf{Ceiling, \%} \\
+\midrule
+French Loto & \textbf{4} & \textbf{74,994} & \textbf{74,423} & \textbf{1.008} & \textbf{$+$0.21} & \textbf{0.31} & \textbf{0.73} \\
+1,537 draws & 3 & 3,204,838 & 3,200,209 & 1.001 & $+$0.06 & 0.26 & 0.49 \\
+6.45 billion tickets & 2 & 44,818,749 & 44,802,921 & 1.000 & $+$0.02 & 0.24 & 0.42 \\
+\midrule
+EuroMillions & \textbf{4} & \textbf{39,459} & \textbf{39,752} & \textbf{0.993} & \textbf{$-$0.25} & \textbf{0.38} & \textbf{0.38} \\
+948 draws & 3 & 1,738,610 & 1,749,103 & 0.994 & $-$0.30 & 0.31 & 0.22 \\
+24.71 billion tickets & 2 & 25,036,811 & 25,070,482 & 0.999 & $-$0.13 & 0.29 & 0.35 \\
+\bottomrule
+\end{tabular}
+\caption{Tickets that also had the right Chance number, or both stars. The four-ball rows are the test. The other rows check its shape and share the same draws, so they aren't separate tests. ``By luck'' is worked out in every row from the same bottom prize: 0 or 1 ball and the right Chance number for the Loto (596,998,927 tickets), 1 ball and both stars for EuroMillions (131,620,032 tickets). Ticket totals are worked back from that prize too.}
+\label{tab:result}
+\end{table}
+
+The four-ball counts sit on luck in both games (Table~\ref{tab:result} and Figure~\ref{fig:leans}). Both ceilings are under the mark. The two games lean opposite ways, each by less than its own error. For scale, a lean of 0.7\,\% a ball in the Loto would mean about 2.5\,\% more four-ball winners, or some 1,900 in ten years.
+
+\textbf{Both games together.} If both share one lean, it is $+$0.03\,\%, give or take 0.24, with a ceiling of 0.42\,\%. We added this sum after seeing the results. A lean as small as 0.5\,\% can't be ruled out in the Loto alone, and EuroMillions alone is the weaker test of the two (Appendix~\ref{app:errors}).
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.68\linewidth]{figures/fig2_result.png}
+\caption{The leans with their 90\,\% ranges. The right-hand end of each line is the 95\,\% ceiling. Thick lines are the test itself.}
+\label{fig:leans}
+\end{figure}
+
+\section{Trying to break it}
+
+Apart from one planned correction, all of this was thought of after the French result was known. None of it can count as a win or a loss. Appendix~\ref{app:checks} has the details and the smaller checks.
+
+\begin{itemize}
+  \item \textbf{Machine-picked tickets.} The operator, quoted by the news site MoneyVox on 12 June 2025, says that 50\,\% of Loto and EuroMillions tickets are filled in by machine~\cite{flash}. We found no page of the operator's own that says so, and a results site writes that it knows of no published figure~\cite{tlr}. We take it that machine tickets can't lean. If only the other half could, the ceiling for them is about 1.4\,\% in the Loto and 0.8\,\% in EuroMillions. So for hand-picked tickets alone, a lean of 1\,\% is ruled out in EuroMillions but not in the Loto. (Someone who thinks that a crowd could sway the machines is asking a different question.)
+  \item \textbf{A second implementation.} A separate program for the same sums, sharing no code with the first, takes its errors from resampled draws. It gives $+$0.21 give or take 0.33 for the Loto and $-$0.25 give or take 0.36 for EuroMillions. It isn't independent, because the same author wrote it.
+  \item \textbf{Would a lean have shown?} We made up crowds whose favourites swing as much as the real ones, and drew new balls for them 4,000 times. A real lean of 1\,\% would have been seen in 93\,\% of the runs for the Loto and 77\,\% for EuroMillions. One of 0.5\,\% would have been seen in 44\,\% and 32\,\%.
+  \item \textbf{Slices.} We cut the Loto nine ways, by period, weekday and size of crowd. Mondays stand out most, at $+$1.23\,\%, give or take 0.60. With nine tries that is no surprise ($p = 0.36$).
+  \item \textbf{A few who simply know.} If a handful of people knew the draw, they'd show up with all five balls. The Loto had 3,371 such tickets and luck gives 3,383. EuroMillions had 11,349 and luck gives 11,661, which is 1.5 errors too few. Up to about 155 French tickets in ten years could still hide in the noise.
+  \item \textbf{Were the counts right?} We couldn't download the operator's files from its own site. We used copies that others had saved. All 1,537 French draws agree with a saved copy of the operator's archive, and two of them were also compared with its website. Three EuroMillions draws match a British results site in all 39 counts. Some French counts were later corrected, and one draw is missing from the newest files. Neither moves the lean by more than 0.003\,\%.
+\end{itemize}
+
+\section{Quiet magnetic days}
+\label{sec:quiet}
+
+Zilberman (1995) reported that hits in French and Soviet lotteries rose on days when the Earth's magnetic field was quiet. Our reviewer asked us to try that on our own draws. \textbf{This is exploratory.} We wrote down the rules before joining the magnetic record to any draw, but after the main results were known.
+
+The daily index Ap measures how disturbed the field is~\cite{matzka}. We couldn't open the 1995 paper, so we don't know where it drew the line. A later paper of his, on a Canadian lottery, calls a day quiet when Ap is under 5~\cite{zil2}, and we do the same.
+
+\textbf{We see no sign that quiet days bring more hits.} Quiet days minus the others give $-$0.45\,\% a ball in the Loto (give or take 0.64) and $+$0.20\,\% in EuroMillions (0.85), or $-$0.21\,\% (0.51) for both together. EuroMillions does lean toward the claim, but by far less than its error. Looking at the hours of the draw instead of the whole day, or at the day before and after, changes nothing (Appendix~\ref{app:quiet}). It is a weak test: a gap of up to about 0.6\,\% in the Loto or 1.6\,\% in EuroMillions would still fit.
+
+\section{What this doesn't rule out}
+\label{sec:not}
+
+\begin{itemize}
+  \item \textbf{A smaller lean.} Anything under about 0.7\,\% a ball in the Loto, or 0.4\,\% in EuroMillions, still fits. For hand-picked tickets alone, it's nearly twice that.
+  \item \textbf{Rare gifts.} One person in ten thousand with a strong gift would be lost in the crowd.
+  \item \textbf{Another kind of foresight.} The test covers numbers that people choose on purpose, for money. Dreams, warnings and feelings that come unasked are a different thing.
+  \item \textbf{Foresight that cancels.} If some people are drawn to the coming numbers and as many are pushed away, the total stays on luck. Something like that is known for \emph{past} draws: frequent Dutch players avoid recent winning numbers, and infrequent players chase them~\cite{wang}. We know of no evidence that it happens with coming ones.
+\end{itemize}
+
+So the finding is ``no sign above this size''. It isn't ``disproved''.
+
+\section{Who asked before}
+
+We aren't the first to ask. \textbf{We couldn't open either of the two earlier works, so what follows is second-hand.}
+
+Damien Broderick's book \emph{The Lotto Effect} (1992) \cite{book} looked for ESP in entries to Tattslotto, an Australian lottery. Its publisher's blurb, as a newsletter of the time quotes it, speaks of three-quarters of a billion guesses and tables for 23 draws, and says that ESP does seem to affect players~\cite{ansible}. The same newsletter mentions a critic with a simpler explanation. A later message by Broderick shows the kind of data, the votes for each number in one draw~\cite{brod}. We don't know the book's method, so we can't say why its answer differs from ours. But 23 draws are few. On the French record, a stretch that long would leave an error of about 2.5\,\% a ball.
+
+Zilberman (1995) gave three findings, which we know from a summary~\cite{psi}: hits differ between quiet and disturbed days, they beat chance on quiet days, and they go with magnetic activity on the day of the draw but not on the days beside it. We tested our own versions of all three on our draws and saw none of them (Appendix~\ref{app:quiet}). We haven't repeated his own sums.
+
+As far as we can tell, both works looked at real lottery entries, as we do, and not at laboratory guesses. What this paper adds is a recent record of about 31 billion tickets and a test that anyone can repeat from public files. We found no earlier one like that, but our search can't show that there is none.
+
+That people's choices are far from even is well studied, for example in 5.1 million Dutch lotto entries~\cite{wang}. Choices also follow past draws~\cite{wang,suetens}. Neither habit can fool the totals, as long as the next draw is fair.
+
+\section{Doing it yourself}
+
+Everything needed is small. Download the history files from the operator's Loto and EuroMillions pages~\cite{fdj}, then run two short programs that need nothing but Python. They print the counts in Table~\ref{tab:result} and errors of their own, close to those shown. We don't pass on the files themselves, because the operator's site claims rights over its databases. The fingerprints (SHA-256) of the copies we used are listed with the programs, so you can tell whether yours are the same. The programs, the plan and the log are at \href{https://github.com/samderenzis/physics-of-consciousness}{github.com/samderenzis/physics-of-consciousness}, in the folder \texttt{papers/lottery}. The test is one small part of that study, which asks what consciousness is and keeps score of its own ideas, the lost ones too.
+
+\bigskip
+\noindent \textbf{How AI was used.} This test was done largely by an AI. Claude, made by Anthropic, proposed the test, wrote the plan, gathered the counts, wrote and ran the programs, made the figures, searched for earlier work and drafted the text. Claude also wrote the second program that checks the first, so that check is not independent of it. Two other AIs reviewed drafts: Perplexity three of them, and ChatGPT one. Claude checked their points and revised the paper each time. Sam DeRenzis directs the study this test belongs to, chose this test for a paper and is responsible for what is published. No human specialist has reviewed it.
+
+\textbf{Funding.} This work had no funding. \textbf{Licence.} The text and figures are under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}: reuse them freely, with credit. The programs are under the MIT licence. Neither covers the lottery's own files.
+
+\appendix
+
+\section{Where the errors come from}
+\label{app:errors}
+
+If tickets were independent, the four-ball counts alone would give errors of 0.10\,\% a ball for the Loto and 0.17\,\% for EuroMillions. The jackknife gives 0.31 and 0.38. In variance that is 9.5 and 5.1 times as much, because favourites make thousands of tickets win or lose together. The ceiling is the lean plus $t$ errors, where $t$ is Student's value for one less than the number of blocks: 1.655 (154 blocks) for the Loto, 1.661 (95) for EuroMillions and 1.729 (20) for Powerball.
+
+The five-ball tickets work the same way. EuroMillions had 312 too few. Independent tickets would give an error of $\sqrt{11{,}661} = 108$, and 312 would be 2.9 of those. The real spread from draw to draw gives 203, or 3.5 times the variance, so 312 is 1.5 errors. For the Loto the spread gives 101.5, and the most that fits is $-11.9 + 1.645 \times 101.5 = 155$ tickets.
+
+\textbf{Both games together.} The shared lean weighs each game by its precision (0.60 and 0.40) and assumes that both have the same lean. Leaving out one calendar quarter at a time from both games at once gives a slightly smaller error, 0.21, and next to no link between the games' errors ($-$0.04).
+
+\textbf{Is it as good as zero?} An equivalence test asks whether the lean is shown to lie between $-$1\,\% and $+$1\,\%. The mark of 1\,\% was the plan's, but this test was added after the results. It passes in both games ($p = 0.006$ for the Loto, $0.02$ for EuroMillions). With a margin of 0.5\,\% it fails in both ($p = 0.18$ and $0.25$). EuroMillions alone would pass only about half the time even with no lean at all, so its pass is partly luck. With a real lean of 1\,\% it would pass 6\,\% of the time (Table~\ref{tab:power}).
+
+\textbf{Bayes factors.} These say how many times better a lean of exactly zero predicts the figures than a lean drawn from a bell curve around zero. For a curve with a standard deviation of 1\,\% a ball they are 2.7 (Loto), 2.3 (EuroMillions) and 4.3 (both). For 2\,\% they are 5.2, 4.4 and 8.3. That is weak to moderate support for zero, and it depends on the curve chosen.
+
+\section{More on the checks}
+\label{app:checks}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}l*{4}{r}@{}}
+\toprule
+\textbf{Share picked by machine} & \textbf{0\,\%} & \textbf{30\,\%} & \textbf{50\,\%} & \textbf{70\,\%} \\
+\midrule
+French Loto & 0.73 & 1.03 & 1.43 & 2.35 \\
+EuroMillions & 0.38 & 0.54 & 0.76 & 1.25 \\
+\bottomrule
+\end{tabular}
+\caption{Ceiling for hand-picked tickets, \% a ball, if machine tickets can't lean. These are exact sums, a little under the ceiling divided by the hand-picked share.}
+\label{tab:hand}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{@{}l*{4}{r}@{\hspace{2.2em}}*{4}{r}@{}}
+\toprule
+ & \multicolumn{4}{c}{\textbf{French Loto}} & \multicolumn{4}{c}{\textbf{EuroMillions}} \\
+\textbf{Lean planted, \% a ball} & \textbf{0} & \textbf{0.5} & \textbf{1} & \textbf{2} & \textbf{0} & \textbf{0.5} & \textbf{1} & \textbf{2} \\
+\midrule
+Lean seen at one-sided 5\,\% & 4 & 44 & 93 & 100 & 4 & 32 & 77 & 100 \\
+Lean seen at 2.5 errors, as the plan asks & 0.4 & 16 & 72 & 100 & 0.4 & 8 & 45 & 99 \\
+Ceiling under 1\,\% & 92 & 47 & 5 & 0 & 75 & 33 & 6 & 0 \\
+Equivalence test passes at 1\,\% & 85 & 47 & 5 & 0 & 54 & 31 & 6 & 0 \\
+Figure at or below the real one & 76 & 19 & 1 & 0 & 28 & 4 & 0.2 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{What the test would do, in \% of 4,000 made-up records for each planted lean. With no lean, the first row should be about 5. The made-up records give 4, so the test is slightly on the strict side.}
+\label{tab:power}
+\end{table}
+
+\textbf{The made-up crowds.} Half the tickets are picked by machine. The rest follow the favourites that the real counts show. We widened those favourites until the made-up lean moved from run to run as much as the real error says. (Our first made-up crowd swung a third too little, as the first review pointed out.) With nothing planted, 51\,\% of runs in the Loto and 56\,\% in EuroMillions strayed as far from zero as the real figure, so both real figures are ordinary ones.
+
+\textbf{The nine slices of the Loto,} in \% a ball with the error in brackets: the file of March 2017 to February 2019 $-$0.30 (0.74), February to November 2019 $-$0.41 (1.19), since November 2019 $+$0.42 (0.38); Mondays $+$1.23 (0.60), Wednesdays $-$0.34 (0.53), Saturdays 0.00 (0.54); the busiest third of draws $-$0.07 (0.54), the quietest $+$0.32 (0.52); without the 83 corrected draws $+$0.25 (0.34). Mondays alone give $p = 0.04$, and 0.36 after Holm's correction for nine tries. The game's files change in February and November 2019, but the nine prizes we read are the same in all three.
+
+\textbf{EuroMillions in two parts.} Its files change in February 2020. Up to then the lean is $+$0.30 (0.59), and since then $-$0.57 (0.46). The two differ by 1.2 errors, so the change makes no clear difference. (Added after the third review. All 948 draws use 50 balls and 12 stars.)
+
+\textbf{Favourites taken out.} Allowing for which numbers came up shrinks the French error. It leaves the 3-ball lean within 0.1\,\% of zero, give or take 0.1.
+
+\textbf{Two false starts.} The planned correction, done on logarithms, still leans low and isn't used. An extra that used the wrong stand-in for tickets sold gave a lean of $+$1.0\,\% at 4.7 errors. It came from how popular each Chance number is, and it vanished once totals were used.
+
+\textbf{Fair machines.} If some balls came up too often and people followed them, that could look like foresight. The balls came up evenly in both games ($p = 0.80$ and $0.53$). The Chance number's own lean is $+$0.1\,\%, give or take 0.5.
+
+\textbf{Corrected counts.} For all 83 Loto draws from 4 July 2022 to 11 January 2023, copies saved at the time have 0.3 to 0.4\,\% more winners at every prize from four balls and the Chance number down. The balls and the top two prizes are the same. Later copies have the lower counts, so we take them as corrected. We give no list of the counts, because the operator doesn't allow its data to be passed on. One draw, of 4 November 2019, is in older copies but missing from the newest files.
+
+\section{More on quiet days}
+\label{app:quiet}
+
+\begin{table}[htbp]
+\centering\footnotesize
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{French Loto}} & \multicolumn{2}{c}{\textbf{EuroMillions}} & \textbf{Both} \\
+\textbf{Quiet means} & \textbf{Gap} & \textbf{No cut, $p$} & \textbf{Gap} & \textbf{No cut, $p$} & \textbf{Gap} \\
+\midrule
+\textbf{Ap under 5, day of the draw} & \textbf{$-$0.45 (0.64)} & \textbf{0.71} & \textbf{$+$0.20 (0.85)} & \textbf{0.13} & \textbf{$-$0.21 (0.51)} \\
+Ap under 10, day of the draw & $-$0.17 (0.70) & & $+$1.15 (0.69) & & $+$0.50 (0.49) \\
+Ap under 5, day before & $-$0.93 (0.70) & 0.38 & $+$0.72 (0.76) & 0.20 & $-$0.17 (0.51) \\
+Ap under 5, day after & $-$0.56 (0.65) & 0.28 & $+$0.04 (0.79) & 0.03 & $-$0.32 (0.50) \\
+ap under 5, 18 to 21 h universal time & $-$0.42 (0.67) & 0.65 & $+$1.03 (0.75) & 0.30 & $+$0.22 (0.50) \\
+\bottomrule
+\end{tabular}
+\caption{The gap is quiet minus other, \% a ball, with the error in brackets. ``No cut'' is the test closest to Zilberman's third finding: it ranks the draws by the index and asks one-sidedly whether quieter ones have more hits. Ap is the index for a whole day, and ap, with a small a, is the one for three hours.}
+\label{tab:quiet}
+\end{table}
+
+At Ap under 5 on the day of the draw, 500 of 1,535 Loto draws and 315 of 948 EuroMillions draws are quiet. (Two Loto draws, of 28 and 30 December 2026, have no Ap value yet.) The first two rows were run after the first review and the other three after the second, each time with the rules written down first. The cut at 10 was the reviewer's.
+
+No row gives the sign we had asked for, 2.5 errors in one game and the same direction in the other. The Loto leans against the claim in every row and EuroMillions toward it in every row, but no gap reaches even 1.7 errors. The last column weighs the two games by precision and was added after the third review. The smallest $p$, 0.03 for EuroMillions, is for the day \emph{after} the draw, where the claim expects nothing, and it isn't small for eight tries.
+
+\textbf{Timing.} Tickets are bought hours or days before the draw, so an index for the draw's own day or hours may miss the moment of choosing. In other ESP trials, Spottiswoode (1997) used the index of the three hours in which the trial fell, and found the link only in trials held between about 11 and 15 hours of sidereal time~\cite{spot}. The last row uses such a three-hour value for the hours of the draw. When the tickets were bought isn't public, so nobody can do that for the choosing itself.
+
+\begin{thebibliography}{99}\footnotesize\setlength{\itemsep}{0pt}\setlength{\parskip}{1pt}
+
+\bibitem{flash} MoneyVox, ``Faut-il jouer un Flash ou choisir ses num\'eros~?'', 12 June 2025. \url{https://www.moneyvox.fr/votre-argent/actualites/103795/jackpot-euromillions-de-250-millions-euros-vendredi-soir-faut-il-jouer-un-flash-ou-choisir-ses-numeros}
+
+\bibitem{tlr} Tous les r\'esultats, ``Grille flash ou grille manuelle~: y a-t-il vraiment une diff\'erence~?'', read in December 2026. \url{https://www.touslesresultats.com/divers/grille-flash-ou-grille-manuelle-y-a-t-il-vraiment-une-difference-5880.html}
+
+\bibitem{matzka} J.~Matzka, C.~Stolle, Y.~Yamazaki, O.~Bronkalla and A.~Morschhauser, ``The geomagnetic Kp index and derived indices of geomagnetic activity'', \emph{Space Weather}, 2021. \url{https://doi.org/10.1029/2020SW002641}. Data: GFZ Helmholtz Centre for Geosciences, CC~BY~4.0, \url{https://doi.org/10.5880/Kp.0001}, read through DataHub's copy of 28 December 2026, \url{https://github.com/datasets/kp-index}.
+
+\bibitem{zil2} M.~Zilberman, ``The Public Testing of Artificial Intuition Device Using Pick 3 Lottery'', on the author's website, 2009. \url{http://www.intuitiontester.com/M.\%20Zilberman.\%20The\%20Public\%20Testing\%20of\%20Artificial\%20Intuition\%20Device\%20Using\%20Pick\%203\%20Lottery.pdf}
+
+\bibitem{spot} S.~J.~P.~Spottiswoode, ``Geomagnetic fluctuations and free-response anomalous cognition: A new understanding'', \emph{Journal of Parapsychology} 61(1), 1997. Read online.
+
+\bibitem{book} D.~Broderick, \emph{The Lotto Effect: Towards a Technology of the Paranormal}, 1992. ISBN 0-949873-41-1. Not opened.
+
+\bibitem{ansible} D.~Langford (ed.), \emph{Ansible} 65, December 1992. \url{https://news.ansible.uk/a65.html}
+
+\bibitem{brod} D.~Broderick, ``[ExI] Lotto'', message to the extropy-chat list, 2 July 2010. \url{https://lists.extropy.org/pipermail/extropy-chat/2010-July/058830.html}
+
+\bibitem{psi} Society for Psychical Research, ``Psi for Financial Gain'', \emph{Psi Encyclopedia}. Summarises M.~Zilberman, ``Public numerical lotteries: An international parapsychological experiment covering a decade'', \emph{J.~Soc.\ Psychical Research} 60, 149--160, 1995, which we haven't opened. \url{https://psi-encyclopedia.spr.ac.uk/articles/psi-financial-gain/}
+
+\bibitem{wang} T.~V.~Wang, R.~J.~D.~Potter van Loon, M.~J.~van den Assem and D.~van Dolder, ``Number preferences in lotteries'', \emph{Judgment and Decision Making} 11(3), 243--259, 2016. Abstract and data section read.
+
+\bibitem{suetens} S.~Suetens, C.~B.~Galbo-J{\o}rgensen and J.-R.~Tyran, ``Predicting lotto numbers: A natural experiment on the gambler's fallacy and the hot-hand fallacy'', \emph{Journal of the European Economic Association} 14(3), 584--607, 2016. Abstract read.
+
+\bibitem{fdj} La Fran\c{c}aise des Jeux, ``Loto and EuroMillions, history of draws (Historique)''. Files used: \texttt{loto2017}, \texttt{loto\_201902}, \texttt{loto\_201911}, \texttt{euromillions\_4}, \texttt{euromillions\_201902}, \texttt{euromillions\_202002}. \url{https://www.fdj.fr/jeux-de-tirage/loto/historique}
+
+\end{thebibliography}
+
+\end{document}

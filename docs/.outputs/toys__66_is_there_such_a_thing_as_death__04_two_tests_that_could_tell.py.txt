@@ -21,7 +21,7 @@ Two tests that could tell: a hidden picture, and a key nobody else has
     if 5% really perceived it: 2,711 patients, pass at 749 right (luck gives 678)
     if 2% really perceived it: 16,542 patients, pass at 4,309 right (luck gives 4,136)
 
-  Sealed tests whose owner has died: 7. Opened by a message: 0.
+  People who left a sealed test and have died: 7. Opened by a message: 0.
   That still allows up to 35% of the dead to be able to do it, so it proves little.
 
   Best published blind score: 65.5% where luck gives 50 %. That carries 0.071 bits a reading.

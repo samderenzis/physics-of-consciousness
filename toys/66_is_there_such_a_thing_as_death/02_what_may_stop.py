@@ -24,7 +24,7 @@ def back(kind, share, n, seed):
     """Match with the stored memory after a full stop and a restart from a quarter-wrong hint."""
     r = rng(seed)
     pats = r.choice([-1.0, 1.0], (8, n))
-    w = pats.T @ pats / n
+    w = pats.T @ pats                     # whole numbers, so a cell pulled equally both ways is exactly level
     np.fill_diagonal(w, 0)
     hit = r.random(w.shape) < share
     if kind == "thinned":
@@ -53,7 +53,7 @@ def paused_or_ended(quick, ax):
     print(f"  Every cell stopped, links untouched, then restarted: match {res['thinned'][0]:.2f}")
     for x in (0.2, 0.4, 0.6, 0.8):
         i = np.argmin(abs(share - x))
-        print(f"  {share[i]:.0%} of links: thinned {res['thinned'][i]:.2f}, scrambled {res['scrambled'][i]:.2f}")
+        print(f"  {share[i]:.0%} of links: thinned {res['thinned'][i]:.2f}, scrambled {round(res['scrambled'][i], 2) + 0.0:.2f}")
     print("\n  Minutes without any blood flow before harm, by the usual rule for cold:")
     for name, t in POINTS:
         print(f"    {name.replace(chr(10), ' '):32s} {t:5.1f} C: {wait(t, Q10[0]):.0f} to {wait(t, Q10[1]):.0f} minutes")

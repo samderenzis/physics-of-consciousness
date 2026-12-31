@@ -51,7 +51,7 @@ $$U(D)=\begin{cases}c\,|D| & |D|\le c\\ \tfrac12D^2+\tfrac12c^2 & |D|>c\end{case
 
 ### Predictions and falsifiers
 
-- **[P]** **The window.** The light grows and nothing passes at the sides. **Falsifier:** more than half of 50 people say that walls or things went by as the light grew.
+- **[P]** **The window.** The light grows and nothing passes at the sides. **Falsifier:** 27 or more of 42 people whose light grew say that walls or things went by ([section 88](#88-a-question-sheet-for-the-way-there-and-back)).
 - **[P]** **The squeezed link.** Rings have their widest gaps next to the light. **Falsifier:** in 20 careful drawings with rings, most have them bunched round the light.
 - **[P]** **Cracks.** Sudden collapses give more tunnels than slow ones. **Falsifier:** equal rates in a series large enough to see a doubling, about 300 people.
 

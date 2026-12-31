@@ -39,7 +39,7 @@ The biggest problem is awareness itself. Something that is the same everywhere, 
 2. **It is aware, yet has nothing to be aware of.** This is the hardest one. An experience that could only ever be one way says nothing, exactly 0 bits. Either bare awareness needs no contrast, which a few meditators report and nobody can check, or awareness begins only where there are differences. In the second case it is not at the bottom.
 3. **It has no features, yet we have these laws and not others.** Either every set of laws happens somewhere ([section 73](#73-one-vast-source-and-other-universes)), or chance chose, or the deepest laws are nothing more than sameness itself ([section 72](#72-if-everything-comes-from-it-and-by-degrees)).
 4. **It has no parts, yet it holds everything.** The parts have to be ways of looking, and not pieces.
-5. **There are not many of it, yet there are billions of private minds.** One long thread met many times would look exactly like a crowd (toy 70.2). That shows it can be so. It doesn't show how it feels like a crowd.
+5. **There are not many of it, yet there are billions of private minds.** One long thread met many times would look almost exactly like a crowd (toy 70.2). That shows it can be so. It doesn't show how it feels like a crowd.
 
 ### What can something outside time do?
 
@@ -108,7 +108,7 @@ After four steps from nothing it can hold 0.024 % of itself.
 - *Minds:* an old rut that has learned to talk. *Near death:* what people meet should be what they have practised.
 
 **4. The Blind Urge.** Not kind, not wise, not even interested in us. It wants differences to run down and spread, as Schopenhauer's Will wants without an aim.
-- *Leaves behind:* disorder, made as fast as possible. Then its masterpiece is the black hole. They hold all but about 2 parts in $10^{15}$ of the disorder counted so far, and everyone now alive makes 1 part in $10^{63}$ of it (toy 70.5).
+- *Leaves behind:* disorder, made as fast as possible. Then its masterpiece is the black hole. They hold all but about 3.5 parts in $10^{15}$ of the disorder counted inside the visible universe, and everyone now alive makes 1 part in $10^{63}$ of it (toy 70.5). The edge of the visible universe is left out: the same paper counts it apart, at far more than all the black holes.
 - *Counts against it:* a place where disorder could spread faster and steadily does not.
 - *Minds:* a side effect of a slope that energy runs down. *Near death:* no comfort and no message, only the slope levelling out. The peace that 91 % report would be a fact about people and not about it.
 
@@ -136,7 +136,7 @@ After four steps from nothing it can hold 0.024 % of itself.
 
 - **Derived here.** **[E]** A whole can be exactly even while its parts are not alike, and unchanging while its parts see change (toy 70.1).
 - **Textbook.** **[E]** No collection holds as many things as there are ways of sorting it (Cantor 1891), so no picture of oneself can be complete.
-- **Preprint.** **[E]** The laws hold steady: the strength of electricity drifts by $1.8\pm2.5$ parts in $10^{19}$ a year (Filzinger and others 2023).
+- **Peer-reviewed.** **[E]** The laws hold steady: the strength of electricity drifts by $1.8\pm2.5$ parts in $10^{19}$ a year (Filzinger and others 2023).
 
 ### Criticism
 

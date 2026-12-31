@@ -6,7 +6,7 @@
 
 The author holds that something vast lies under space, that a mind is a small sliver of it, and that the tunnel is an actual tunnel, or perhaps a barrier before the fundamental is reached (section 59). What could that picture do by itself? This section and [section 76](76-tunnels-in-a-changed-state.md#76-tunnels-in-a-changed-state) start from unusual physics that suits a layer under space, and work out what a traveller inside would see. One rule for what counts as a tunnel was fixed before any toy ran. What was put in is only that the far side shines and the near side is dark.
 
-Each toy runs beside a dull version with the odd part taken out. Of the eleven, seven show a tunnel that their dull version does not, and in a thousand worlds picked blind luck gives four.
+Each toy runs beside a dull version with the odd part taken out. Of the eleven, seven show a tunnel ahead that their dull version does not, and an eighth shows one only to someone walking back. In a thousand worlds picked blind, luck gives four.
 
 This section has the worlds made of links. The best is **space coming apart**. Fade the links between here and there, and space narrows to a neck and then closes: a passage that turns into a barrier behind you. That fits something people do tell. Of 57 who describe coming back, only 5 pass anything on the way home ([section 69](69-odd-ways-to-look.md#69-odd-ways-to-look-at-the-accounts)).
 
@@ -95,7 +95,7 @@ $$R=\sqrt{S/s_0},\qquad \ell=1+\ln\frac{I_{\text{before}}}{I_{\text{now}}}$$
 <summary><b>Level 1: <code>01_coming_apart.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Coming apart: when the links under space fade round a small ball, the space there becomes a neck.
+"""Level 1 - Coming apart: when the links under space fade round a small ball, the space there becomes a neck.
 Status: [Proposed here] The borrowed physics is established or proposed by others; using it for a tunnel is this study's play.
 
 Space is read off a real quantum ground state and nothing is drawn. The state is a
@@ -548,7 +548,7 @@ from a random corner, on the way out to the bulk
 <summary><b>Level 3: <code>03_one_doorway.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - The one doorway: events added by coin tosses grow single gates that all of the past must pass.
+"""Level 3 - The one doorway: events added by coin tosses grow single gates that all of the past must pass.
 Status: [Proposed here] The random orders and their gates are established mathematics; the tunnel reading is this study's play.
 
 There is no space and no clock here, only "this came before that". Events arrive one
@@ -706,7 +706,7 @@ how rare is a gate? events between gates, by the theorem
 <summary><b>Level 4: <code>04_last_road.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - The last road: links live only while they are used, and when upkeep runs short one road is left.
+"""Level 4 - The last road: links live only while they are used, and when upkeep runs short one road is left.
 Status: [Proposed here] The rule is a published model of slime-mould networks; space as such a network is this study's play.
 
 Space is a web of 2,500 points scattered in a block, each tied to its neighbours. Something
@@ -859,7 +859,7 @@ def main(quick=False):
     gs = fig.add_gridspec(2, 4, height_ratios=[1, 1])
     for c, (d, name) in enumerate(zip(D, ("full of links", "a few minutes in", "later", "the last roads"))):
         ax = fig.add_subplot(gs[0, c])
-        k = np.argsort(d)
+        k = np.argsort(d, kind="stable")
         k = k[d[k] > 0.05 * d.max()]
         if len(k) > 2500:
             k = g.choice(k, 2500, replace=False)
@@ -872,7 +872,7 @@ def main(quick=False):
         blank(ax)
     v = verdict(film, fine)
     early = travel(block_out(x, e, D[1], near), way, fine)
-    lit = np.argsort(-early[:30].sum((1, 2)))[:3]
+    lit = np.argsort(-early[:30].sum((1, 2)), kind="stable")[:3]
     axs = [fig.add_subplot(gs[1, c]) for c in range(4)]
     strip(axs[:3], early, fine, np.sort(lit), ["early: a glint", "early", "early"])
     strip(axs[3:], film, fine, [20], ["the last roads: dark"])
@@ -909,7 +909,7 @@ other webs and stopping times by dice: 1 of 16 make a tunnel, 0 grow
 <summary><b>Level 5: <code>05_scale_and_stretching.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Falling through the levels, and the stretching room: two odd geometries and what a traveller sees.
+"""Level 5 - Falling through the levels, and the stretching room: two odd geometries and what a traveller sees.
 Status: [Proposed here] Both geometries are published physics; reading them as tunnels is this study's play.
 
 First, a trip through scale instead of distance. In some tensor networks depth is scale: detail at the rim,

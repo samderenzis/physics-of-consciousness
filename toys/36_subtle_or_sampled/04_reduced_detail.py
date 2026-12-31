@@ -74,7 +74,7 @@ def richness_block():
     needed = SENSORY / REPORTABLE
     print(f"  An experience described as taking in everything at once would need the")
     print(f"  rate to rise by a factor of about {needed:,.0f} to match what arrives, which")
-    print("  is four and a half orders beyond anything measured in any state. No study")
+    print(f"  is {np.log10(needed):.1f} orders beyond anything measured in any state. No study")
     print("  of psychedelics, hypoxia or recovered cardiac arrest reports a faster rate")
     print("  of report. They report richer content, which is a different quantity.\n")
     print("  So the hypothesis has two versions. The one about rate is cheap to test and")
@@ -149,19 +149,19 @@ def beyond_block():
           f" of them are reachable with methods that exist.")
     print("(d) the cheapest of those tests, because it needs no new instrument:")
     print("    the filter says every dimension of an altered state rises together,")
-    print("    the slice says some fall as others rise, so the sign of the")
-    print("    correlation between two dimensions across a dose range decides it.")
+    print("    the slice says some fall as others rise, so once overall intensity is")
+    print("    taken out, the sign of the correlation between two dimensions decides it.")
     rows = []
     for r in (0.3, 0.2, 0.1):
         n_zero, n_split = fisher_n(-r, 0.0), fisher_n(-r, r)
         rows.append((r, n_zero, n_split, fisher_n(-r, r, controls=1)))
         print(f"    at |r| = {r}: {n_zero:,} subjects against a null of no relation,"
               f" and only {n_split:,} to tell a trade-off from a rise")
-    print("    Published phenomenology datasets are already larger than that, so this")
-    print("    is a question for existing data rather than a new study.")
+    print("    Published phenomenology datasets are already larger than that, but only one")
+    print("    that also rated overall intensity can be used, for the reason that follows.")
     print()
-    print("(e) but the RAW correlation does not test the slice, and this toy said it")
-    print("    did until 25 December 2026. Write vividness as I + S and clarity as")
+    print("(e) but the RAW correlation does not test the slice, whatever")
+    print("    its sign. Write vividness as I + S and clarity as")
     print("    I - S, with I the state's overall intensity and S the trade-off:")
     for vi, vs in ((4.0, 1.0), (1.0, 1.0), (1.0, 4.0)):
         cov = confounded_cov(vi, vs)

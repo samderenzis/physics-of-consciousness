@@ -31,7 +31,7 @@ from _carriers import (CORTEX_FIELD, HBAR_EVS, L_EARTH, PLANCK_EVS, P_BRAIN,  # 
 R_EXTRA_MAX = 30.0e-6     # m, largest toroidal extra dimension, Lee et al. 2020
 LAMBDA_MAX = 38.6e-6      # m, longest gravitational-strength Yukawa range, same paper
 F_GAMMA_BULK = 40.0       # Hz, the fastest brain rhythm worth asking the bulk for
-DE_NONLINEAR = 2.4e-26            # eV, bound on any non-linear contribution to the
+DE_NONLINEAR = 2.4e-20            # eV, bound on any non-linear contribution to the
                                   # 9Be+ nuclear spin energy (Bollinger et al. 1991)
 GANZFELD_K = 4                    # options in the standard forced choice (section 13)
 GANZFELD_H = 0.32                 # hit rate the meta-analyses report (section 13)
@@ -191,8 +191,8 @@ def rate_block():
     cap = carrier_rate(ceiling)
     print("\nwhat the strongest published bound leaves each framework, as a rate")
     print(f"  signalling quantum mechanics: a non-linear term below {DE_NONLINEAR:.1e} eV is")
-    print(f"    {nu * 1e12:.2f} pHz, so at most {nu:.3e} bits/s, one state every"
-          f" {1.0 / nu / YEAR_S:,.0f} years")
+    print(f"    {nu * 1e6:.2f} uHz, so at most {nu:.3e} bits/s, one state every"
+          f" {1.0 / nu / 86400.0:.1f} days")
     print(f"  any arriving carrier: the antipodal ceiling field {ceiling:.3e} mV/mm carries")
     print(f"    {cap:.3e} bits/s in a {BAND_CORTEX:.0f} Hz band, one bit every"
           f" {1.0 / cap / YEAR_S:.1f} years")
@@ -201,8 +201,8 @@ def rate_block():
     print(f"  {'rate wanted':22s} {'signalling QM':>14s} {'any carrier':>14s}")
     for name, r in ladder:
         print(f"  {name:22s} {r / nu:14.2e} {r / cap:14.2e}")
-    print("  so the smallest effect anyone has published is already over the non-linear")
-    print(f"  bound by {lab / nu:.2e}, and over the carrier ceiling by {lab / cap:.2e}")
+    print(f"  so the published effect is {lab / nu:.2f} times the non-linear bound, too close to call,")
+    print(f"  and over the carrier ceiling by {lab / cap:.2e}. A shared thought is far over both.")
 
     field_needed = CORTEX_FIELD * np.sqrt(2.0 ** (lab / BAND_CORTEX) - 1.0)
     field_short = field_needed / ceiling
@@ -211,7 +211,8 @@ def rate_block():
     print(f"  and {field_short:.2f} squared is {field_short ** 2:.4e} against the {lab / cap:.4e} above,")
     print("  because at low signal capacity follows power and power follows the square")
     assert abs(field_short ** 2 / (lab / cap) - 1.0) < 0.01, "rate and field readings disagree"
-    assert lab / nu > 1e6, "the non-linear bound should fail even the published effect"
+    assert 1.0 < lab / nu < 3.0, "the non-linear bound and the published effect are the same size"
+    assert THOUGHT_RATE / nu > 1e6, "a shared thought is far over the non-linear bound"
     print("\n  three of the eight frameworks carry no bound at all (hidden variables,")
     print("  retrocausality, emergent spacetime), and three carry a bound on something")
     print("  that is not a capacity: the torsion balance bounds a length for the bulk and")

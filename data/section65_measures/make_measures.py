@@ -30,7 +30,7 @@ def rng(offset=0):
 
 
 def load(sub, level, lo=1.0, hi=45.0):
-    """Band-passed scalp channels for one person and level, as channels x time in uV."""
+    """Band-passed scalp channels for one person and level, as channels x time, in tenths of a microvolt."""
     rows = open(os.path.join(HERE, "channels.tsv"), encoding="utf-8-sig").read().splitlines()[1:]
     n = sum(r.split("\t")[0] not in ("VEOG", "HEOG", "EMG") for r in rows)
     x = np.load(os.path.join(FOLDER, f"{sub}_{level}.npy"))[:n]

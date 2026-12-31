@@ -25,15 +25,15 @@ $g$ is the number of holes. A ball has none, so the sum is 2, and it can never b
 
 ### 1. The last two points [P]
 
-**Borrowed [E].** You cannot comb a hairy ball flat. Cover any closed surface with arrows that change smoothly, and somewhere an arrow must shrink to nothing. Counted with a sign, these still points always add up to the number above.
+**Borrowed [E].** You cannot comb a hairy ball flat. Cover a ball with arrows that lie along its surface and change smoothly, and somewhere an arrow must shrink to nothing. On any closed surface these still points, counted with a sign, add up to the number above.
 
-**The leap [P].** A person's sense of which way things are going is an arrow for every direction round them, and the directions round a person form a closed ball. In ordinary life the field is busy, with many still points coming and going. When a mind closes down and nothing new comes in, still points meet and cancel in pairs. The last two cannot cancel. What is left is the simplest experience of direction that can exist: **one point everything comes from, and one it goes to.** Look towards either and everything streams away from, or into, a single spot. That is a tunnel.
+**The leap [P].** A person's sense of which way things are going is an arrow for every direction round them, and the directions round a person form a closed ball. In ordinary life the field is busy, with many still points coming and going. When a mind closes down and nothing new comes in, still points meet and cancel in pairs. The last two cannot cancel. What is left is the simplest experience of direction that can exist: **one point everything comes from, and one it goes to.** (The theorem alone would also allow a single still point of double strength. Calming rules that out, because it costs more and splits in two.) Look towards either and everything streams away from, or into, a single spot. That is a tunnel.
 
 **Its own formula.** With $A$ the area of the sheet and $D$ how fast it calms (m² per second),
 
 $$N(t)\approx2+\frac{A}{D\,t}$$
 
-Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confusion began with 698 to 786 still points and every one ended with **exactly 2**. The signed sum was 2 at every moment of every run.
+Units: m² over (m²/s × s), a plain number. Toy 64.1: six runs from pure confusion began with 698 to 786 still points and every one ended with **exactly 2**. The signed sum was 2 at every moment of every run. The last two stopped 93 to 156 degrees apart, held by the toy's grid. On a truly smooth ball they push each other to opposite ends, and that is where "ahead and behind" comes from.
 
 **A second result, not expected.** Turn every arrow by the same amount and the calm field costs nothing more. Turned one way the last point is a tunnel, turned another it is a whirl. So tunnels and spirals should be **the same state**. Klüver's list of the shapes people hallucinate, near death included, has them as its first two entries.
 
@@ -81,7 +81,7 @@ All plain numbers. Toy 64.2 checks it: 3,000 images give a match of 0.77 (theory
 
 **What would prove it wrong.** Wake sleepers, take the dream image and the heartbeat with it. If the images weighted by the heartbeat average to nothing that matters to that person, it fails.
 
-**Nearest older idea.** The same sum is used from outside: show people pure noise, ask "is there a face?", and the average of the yes answers is the face in their head (Gosselin and Schyns 2003). That the brain does it to itself, with dreams, was not found. Hoel's idea that dreams are noise that stops over-learning is the closest in spirit; Zhang (2009) has random signals helping memory settle.
+**Nearest older idea.** The same sum is used from outside: show people pure noise, tell them a letter S is hidden in it, and the average of the patterns they say yes to is the S in their head (Gosselin and Schyns 2003). That the brain does it to itself, with dreams, was not found. Hoel's idea that dreams are noise that stops over-learning is the closest in spirit; Zhang (2009) has random signals helping memory settle.
 
 ### 3. Order only while it moves [P]
 
@@ -133,7 +133,7 @@ A plain number. For a sheet 20 cm across and stumbles every centimetre it is 1.9
 
 ### 5. The upside-down pendulum [P] (failed)
 
-**Borrowed [E].** Shake the pivot of a pendulum hard enough and it stands on its head, held by nothing but the shaking (Kapitza 1951): $a^2\omega^2>2g\ell$. **Leap [P].** Being awake is a state that ought to fall over and is held up by fast trembling. **Formula:** awake while $J=\langle(dV/dt)^2\rangle>J_c$, in volts squared per second squared.
+**Borrowed [E].** Shake the pivot of a pendulum hard enough and it stands on its head, held by nothing but the shaking (Kapitza 1951): $a^2\omega^2>2g\ell$, with $a$ how far the pivot moves, $\omega$ how fast it shakes and $\ell$ the pendulum's length. **Leap [P].** Being awake is a state that ought to fall over and is held up by fast trembling. **Formula:** awake while $J=\langle(dV/dt)^2\rangle>J_c$, in volts squared per second squared.
 
 **The test.** In 20 people given propofol, $J$ had to be lower under the drug in at least 15. It was lower in **none**. It rose 3.2 times. Sedated brains shake harder, and more slowly. The idea is dead in this form. One caution holds for every test on these recordings: of the 29 clear answers people gave when woken from this sedation, 24 told of an experience (Bajwa et al. 2025). So sedated did not mean unaware. The shaking still ran the wrong way.
 

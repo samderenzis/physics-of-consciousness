@@ -35,6 +35,11 @@ What each kind of ledger would cost
   coarse, a snapshot per one gamma cycle 1.740e+19 snapshots -> 10^141.75 bits, over by 10^19.24
   coarse, a snapshot per one second      4.351e+17 snapshots -> 10^140.15 bits, over by 10^17.64
   coarse, a snapshot per one day         5.036e+12 snapshots -> 10^135.22 bits, over by 10^12.70
+  priced at what the universe holds, 4.47e+104 bits, instead of what it could hold:
+  complete, every Planck tick            over by 10^43.04
+  coarse, a snapshot per one gamma cycle over by 10^1.38
+  coarse, a snapshot per one second      fits, under by 10^0.23
+  coarse, a snapshot per one day         fits, under by 10^5.16
   human, every m2 of Earth every second  7.307e+31 cells  -> 10^37.86 bits (7.307e+37), spare 10^84.65
 
 What writing the human ledger would cost
@@ -67,14 +72,14 @@ five universes that keep the background, scored
         uniformity free, peaks borrowed, tilt bought, Gaussianity free
         owes: nothing it cannot buy with a parameter
         observers: assumed: the model needs them to exist first
-        what separates it: the large-angle alignments in polarization, already looked for at full sensitivity and not found
+        what separates it: the large-angle alignments in polarization, already looked for at Planck's sensitivity and not found
     Across 5 universes and four features each, 20 scores: 13 come free,
     4 are borrowed from the standard picture, 1 is bought with a parameter
     and 2 are refused outright. Nothing here is a success for the new principles:
     what comes free comes free to inflation too, what is borrowed is borrowed
     from the photon-baryon fluid, and what is refused is the tilt, which is the
     one feature that tells a model from scale invariance.
-    Every one of the five is separated by a measurement that already exists.
+    For every one of the five the measurement that bears on it already exists.
     And on the author's four requirements (stable structure, an energy gradient, an arrow of time with memory, local causation with connectivity),
     the two that change the most, a readout with no history and a link without
     contact, are the two that put an observer in doubt, which is the pattern
@@ -82,7 +87,7 @@ five universes that keep the background, scored
     loose to hold anyone who could have them.
 
 What this settles
-  A complete record is impossible inside the universe it records,
+  A complete ledger of full snapshots is impossible inside the universe it records,
   short by 61 orders, because one stored instant costs what the present costs.
   A record of everything a person could ask to witness is not ruled out
   by capacity at all, with 85 orders to spare, nor by the

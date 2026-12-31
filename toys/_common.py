@@ -52,6 +52,19 @@ def rng(offset=0):
     return np.random.default_rng(SEED + offset)
 
 
+def left_over(value, floor=1e-12):
+    """How to print what an exact cancellation leaves. Under the floor it is the machine's own
+    rounding, which differs from one processor to the next, so it is named and given no figure."""
+    return "rounding only" if abs(value) < floor else f"{value:.1e}"
+
+
+def first_least(values, slack=1e-9):
+    """Index of the smallest value. Among values that differ only by rounding the first listed wins,
+    so a tie falls the same way on every machine."""
+    values = np.asarray(values)
+    return int(np.flatnonzero(values <= values.min() + slack)[0])
+
+
 def toy_status(toy_file):
     """The status label from the toy's docstring line "Status: [Label] ...", or ''."""
     import ast
@@ -88,6 +101,8 @@ def savefig(fig, toy_file, suffix=""):
         if not current.startswith("["):
             short = toy_title(toy_file)
             fig.suptitle(f"[{label}] {current or short}", fontsize=10, x=0.01, ha="left")
+            while fig._suptitle.get_window_extent().x1 > fig.bbox.x1 and fig._suptitle.get_fontsize() > 6:
+                fig._suptitle.set_fontsize(fig._suptitle.get_fontsize() - 0.5)     # a long title is made to fit
     fig.tight_layout()
     fig.savefig(path, dpi=110)
     # the same picture without its unused see-through layer, packed tighter: about an eighth smaller

@@ -4,7 +4,7 @@
 
 ### Plain summary
 
-Seven tools were borrowed from people who count animals, catch copied exams, study earthquakes or trace old tales (Tehrani 2013), and pointed at near-death accounts and one haunting diary. Each was tried on made-up data with a known answer first.
+Seven tools were borrowed from people who count animals, catch copied exams, study earthquakes or trace old tales (Tehrani 2013), and pointed at near-death accounts and one haunting diary. Where it could be done, a tool was tried first on made-up data with a known answer. One of the seven found no data to work on.
 
 - **Counting the unseen: feelings repeat and scenery repeats less, and ordinary dreams do the same.** At equal numbers of mentions, near-death places are no more alike than dream places.
 - **Running it backwards: a long way out, a quick way home.** Of 57 people who tell the return, 5 pass a tunnel, dark, light or place again on the way back. Birth, fainting, falling asleep and a dying eye explain the order no better than a plain trip there and back.
@@ -75,7 +75,7 @@ Two more looks at the same material are told elsewhere: which features people te
 
 - **Derived here.** **[P]** Feelings repeat more than scenery, 86 % against 59 % at equal mentions, and ordinary dreams give 83 % and 58 %.
 - **Derived here.** **[P]** Rare details are shared 1.00 times as often as chance across 69 accounts.
-- **Peer-reviewed.** **[C]** The usual order of the steps matches 154 French accounts (Martial et al. 2017).
+- **Peer-reviewed.** **[C]** The usual order of the steps matches 154 French accounts on average (Martial et al. 2017). The same paper warns that no order is fixed: the commonest run of four steps came in 6 of the 27 accounts that had all four.
 
 ### Criticism
 
@@ -114,7 +114,7 @@ Two more looks at the same material are told elsewhere: which features people te
 <summary><b>Level 1: <code>01_the_unseen.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Counting what nobody has reported yet, the way ecologists count unseen species.
+"""Level 1 - Counting what nobody has reported yet, the way ecologists count unseen species.
 
 Status: [Proposed here] The reading and sorting are ours. Good-Turing coverage and Chao2 are standard.
 Question: of the next 100 things someone tells, how many has somebody told before?
@@ -159,7 +159,7 @@ def main(quick=False):
         new = [m for k in kinds for m in mentions(fresh, k)]
         print(f"24 fresh accounts, {label}: {sum(m in known for m in new)} of {len(new)} already on the list")
     rows = [("body", "Out of the body"), ("ret", "Coming back"), ("feel", "Feelings"), ("being", "Beings"), ("place", "Places"), ("obj", "Objects")]
-    tries = 300 if quick else 3000
+    tries = 300 if quick else 20000
     a = [100 * next_known(first + fresh, k, tries) for k, _ in rows]
     d = [100 * next_known(dreams, k, tries) if len(mentions(dreams, k)) >= 20 else np.nan for k, _ in rows]
     for (k, n), x, y in zip(rows, a, d):
@@ -203,7 +203,7 @@ Out of the body  accounts  94 %   dreams nan %
 Coming back      accounts  90 %   dreams nan %
 Feelings         accounts  86 %   dreams  83 %
 Beings           accounts  79 %   dreams  79 %
-Places           accounts  60 %   dreams  58 %
+Places           accounts  59 %   dreams  58 %
 Objects          accounts  40 %   dreams  42 %
 ```
 
@@ -217,7 +217,7 @@ Objects          accounts  40 %   dreams  42 %
 <summary><b>Level 2: <code>02_ten_steps_out.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - Running the stories backwards: how many steps out, how many steps home?
+"""Level 2 - Running the stories backwards: how many steps out, how many steps home?
 
 Status: [Proposed here] The order is the order told. Whether it is the order lived can't be known.
 """
@@ -293,7 +293,7 @@ def main(quick=False):
     print(f"turn placed as early as possible: {np.median(eo):.0f} steps out and {np.median(eh):.0f} from the first sign of turning to the end")
     print(f"{len(out)} accounts that tell the return: middle one has {np.median(out):.0f} steps out and {np.median(home):.0f} home; "
           f"{passes} pass a tunnel, dark, light or place again on the way home")
-    o = np.argsort(-out)
+    o = np.argsort(-out, kind="stable")
     fig, ax = plt.subplots(figsize=(7.2, 6.6))
     y = np.arange(len(o))
     ax.hlines(y, -np.minimum(out[o], 32), 0, color=BLUE, lw=5)
@@ -358,7 +358,7 @@ day = lambda m, d, h=0: (dt.date(1897, m, d) - D0).days + h / 24
 rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(DATA, "haunting_log_1897.tsv"), encoding="utf-8") if l.startswith("1897")]
 t = np.array([(dt.date.fromisoformat(q[0]) - D0).days + float(q[1]) / 24 for q in rows])
 loud = np.array([q[3] == "1" for q in rows])
-loud, t = loud[np.argsort(t)], np.sort(t)
+loud, t = loud[np.argsort(t, kind="stable")], np.sort(t)
 STAYS = [(day(2, 3, 18), day(3, 16, 9)), (day(3, 20, 18), day(4, 9, 9)), (day(4, 28, 19), day(5, 14, 9))]
 nights = np.array([k for a, b in STAYS for k in range(int(a), int(b))])
 count = lambda x: np.array([((x >= k + .5) & (x < k + 1.5)).sum() for k in nights])
@@ -509,7 +509,7 @@ longest quiet spell: 8 nights, after the blessing; as long by shuffling nights i
 <summary><b>Level 4: <code>04_the_stranger_test.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Do the accounts look like strangers, or like people passing on one story?
+"""Level 4 - Do the accounts look like strangers, or like people passing on one story?
 
 Status: [Proposed here] Borrowed from how copied manuscripts and copied exams are caught: copies share odd details in clumps.
 Count pairs of people who share two or more RARE details, and divide by what shuffling gives (every person keeps their
@@ -631,7 +631,7 @@ all retold         middle 6.15, from 3.82 to 10.26
 <summary><b>Level 5: <code>05_the_map_and_the_road.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Do the features hang together: a map, and one road or a bag of loose pieces?
+"""Level 5 - Do the features hang together: a map, and one road or a bag of loose pieces?
 
 Status: [Proposed here] Depth is taken out first: someone who says yes a lot links everything with everything.
 What is left over is tested against worlds where depth is all there is. Then a question from island ecology:
@@ -719,7 +719,7 @@ def the_map(quick, ax):
 
 
 def road(X):
-    X = X[:, np.argsort(-X.mean(0))]
+    X = X[:, np.argsort(-X.mean(0), kind="stable")]
     return 1 - (X != (np.arange(X.shape[1])[None] < X.sum(1)[:, None])).mean()
 
 
@@ -769,8 +769,8 @@ the same map in both halves: 0.45; worlds with depth only reach 0.16 at most in 
 the map in 66 archive people: 0.25 alike, by shuffled names 0.039
 dull cause: questions printed next to each other link +0.04, the rest -0.06
 how well a map with 1 to 5 directions, drawn from one half, fits the other half: [0.19 0.3  0.34 0.34 0.36]
-285 people, online survey: 0.850; loose pieces 0.765 to 0.791; depth only 0.828 to 0.854; pass mark 0.90
-34 people, near-death archive: 0.791; loose pieces 0.695 to 0.786; depth only 0.743 to 0.829; pass mark 0.90
+285 people, online survey: 0.850; loose pieces 0.765 to 0.789; depth only 0.828 to 0.855; pass mark 0.90
+34 people, near-death archive: 0.791; loose pieces 0.695 to 0.781; depth only 0.743 to 0.829; pass mark 0.90
 ```
 
 ![Do the features hang together: a map, and one road or a bag of loose pieces?](../figures/69_odd_ways_to_look/05_the_map_and_the_road.png)

@@ -1,5 +1,5 @@
 """Level 1 - Tegmark's (2000) estimate, and how it answers to temperature.
-Status: [Established] for the published figures, [Conjecture] for the comparisons drawn from them.
+Status: [Established] for the published figures, [Proposed here] for the comparisons drawn from them.
 
 A neuron that is "firing" and "not firing" at once differs in where about
 N ~ 1e6 Na+ ions are. Collisions with other ions in the warm, wet brain
@@ -149,8 +149,8 @@ def main(quick=False):
                                                              slope_hi / n_coulomb]
     print(f"  across every interval and that spread: ratio {min(ratios_all):.0f} to"
           f" {max(ratios_all):.0f}, Ea {min(eas_all):.2f} to {max(eas_all):.2f} eV")
-    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, below the 20 this"
-          f" section's falsifier asked a decoherence channel to reach")
+    print(f"  at the low end of that spread the slope is {slope_lo:.1f}, which is why this"
+          f" section's falsifier asks a decoherence channel for 13 or more")
     drop = metabolic_drop()
     print(f"  37 C -> 17.8 C: cerebral oxygen consumption falls {drop:.1f}-fold"
           f" (to {100 / drop:.0f} % of normal)")

@@ -1,0 +1,13 @@
+Which bold ideas are worth betting on
+  119 ideas: 100 ranked, 12 too big to lose, 7 already failed
+  7 ideas tie at 9 of 10:
+    Soft minds align                           size 5, testable 4, odds 1; in the top five in 31 % of shaken runs
+    A world that leans toward being noticed    size 5, testable 4, odds 1; in the top five in 30 % of shaken runs
+    The finished book                          size 5, testable 4, odds 0; in the top five in 31 % of shaken runs
+    A price on choosing                        size 5, testable 4, odds 0; in the top five in 30 % of shaken runs
+    Walk round the colours                     size 4, testable 5, odds 4; in the top five in 26 % of shaken runs
+    The price of agreement                     size 4, testable 5, odds 3; in the top five in 26 % of shaken runs
+    The mystery is the size of the unsaid      size 4, testable 5, odds 3; in the top five in 26 % of shaken runs
+  The best of the rest gets there in 16 %.
+  Link between size and testability: -0.37
+  The author's view: size 5, testable 0, odds 3, on the list of ideas too big to lose

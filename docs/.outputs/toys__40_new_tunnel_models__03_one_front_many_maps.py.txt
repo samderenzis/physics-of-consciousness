@@ -2,7 +2,7 @@ N1: how many e-folds one front has to cross on each map
   light, 0.5 to 90 deg       4.28
   pitch, 50 Hz to 12 kHz     5.48
   past, 1 day to 50 years    9.81
-even random activity on the pitch map sounds like noise falling -3.02 dB per octave (1/f noise falls -3.01, the hiss of an untuned set 0)
+even random activity on the pitch map sounds like noise falling 3.02 dB per octave (1/f noise falls 3.01, the hiss of an untuned set 0)
 a front sweeping a 50-year life spends 60 % of the review on the last year and 5.2 % on the first 20 years; an even review gives childhood 40 %
   telling the two apart takes about 20 dated memories (alpha 0.005, power 0.8)
 N2: a sense goes over to its own noise after ln(1/noise) fade times:

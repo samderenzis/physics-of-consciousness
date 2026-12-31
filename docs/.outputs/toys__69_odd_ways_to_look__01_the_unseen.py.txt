@@ -14,5 +14,5 @@ Out of the body  accounts  94 %   dreams nan %
 Coming back      accounts  90 %   dreams nan %
 Feelings         accounts  86 %   dreams  83 %
 Beings           accounts  79 %   dreams  79 %
-Places           accounts  60 %   dreams  58 %
+Places           accounts  59 %   dreams  58 %
 Objects          accounts  40 %   dreams  42 %

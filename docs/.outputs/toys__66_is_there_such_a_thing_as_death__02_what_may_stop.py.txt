@@ -4,7 +4,7 @@ What may stop, and what may not: a pause, a scrambling, and a candle run backwar
   20% of links: thinned 1.00, scrambled 1.00
   40% of links: thinned 1.00, scrambled 0.99
   60% of links: thinned 1.00, scrambled 0.62
-  80% of links: thinned 1.00, scrambled 0.01
+  80% of links: thinned 1.00, scrambled 0.00
 
   Minutes without any blood flow before harm, by the usual rule for cold:
     surgery with the blood stopped    18.0 C: 19 to 40 minutes

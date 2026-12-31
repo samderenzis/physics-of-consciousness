@@ -1,5 +1,5 @@
 """Level 2 - of five measured cutoffs, the two that can be paired: causal structure and energy.
-Status: [Established] for the published figures, [Conjecture] for the comparisons drawn from them.
+Status: [Established] for the published figures, [Proposed here] for the comparisons drawn from them.
 
 Five groups measured five different physical quantities and each found a
 threshold or a law. None of the five is the same measurement as another.
@@ -51,7 +51,7 @@ cohort, and then derives four things from the third, fourth and fifth:
 DERIVED HERE: every number in the last three bullets. The inputs are the four
 groups' own published figures; the arithmetic on them is this study's.
 
-The disagreement counts for the first two are a [Conjecture]: those two papers
+The disagreement counts for the first two are [Proposed here]: those two papers
 studied overlapping but not identical patient groups, so the cross-tabulation
 is a comparison of published rates, not a measurement on one cohort. The
 temperature comparison crosses a species line as well, which the output says.
@@ -182,7 +182,7 @@ def main(quick=False):
     _, _, _, _excess = functional_share()
     assert abs(_excess - (Q10_SHUTTING / Q10_SILENT) ** 1.3) < 1e-12
 
-    print("Four physical quantities, four papers, two physical quantities, two papers")
+    print("Five physical quantities, five papers")
     print(f"  energy:    {METABOLIC_FRACTION:.0%} of normal cortical glucose metabolism")
     print(f"             accounted for awareness in {METABOLIC_ACCURACY:.0%} of {METABOLIC_N} patients"
           " (Stender 2016)")

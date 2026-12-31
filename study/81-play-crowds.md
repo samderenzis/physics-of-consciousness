@@ -6,7 +6,7 @@
 
 Five toys about things that a crowd does and nobody in it does.
 
-- **The spirit board.** Several hands push one pointer, each with a word of its own in mind. With four hands, half of the messages were real words that nobody had in mind: STORM, from people thinking of rain, face, laugh and owl.
+- **The spirit board.** Several hands push one pointer, each with a word of its own in mind. With four hands, half of the messages were real words that nobody had in mind: PRAYER, from people thinking of october, listen, meadow and quick.
 - **A hundred who look telepathic.** A hundred people look for their own number in half the boxes and never speak. All hundred succeed together 31 % of the time, where luck gives less than one in a million million million million million. Each alone is right half the time.
 - **What everyone already knew.** Say out loud something that each person knows already, and it can wake everyone at once. Whispered to each alone, it does nothing.
 - **A law made of belief.** If a coin lands heads as often as people expect, a crowd with a long memory settles on a law of its own.
@@ -24,7 +24,7 @@ $$P(\text{all succeed})=1-\sum_{k=51}^{100}\frac1k=0.312,\qquad P(\text{one succ
 
 ### What they suggest
 
-- **[P]** **A message can be clear, real and written by nobody (toy 81.1).** With seven hands it was 61 % of messages. An honest circle could swear that none of them did it, and be right.
+- **[P]** **A message can be clear, real and written by nobody (toy 81.1).** With seven hands it was 60 % of messages. An honest circle could swear that none of them did it, and be right.
 - **[P]** **Scoring people one by one can miss what a group does (toy 81.2).** There is no telepathy in this toy. A shared plan does it all. A test of telepathy that looks for people hitting *together* would need this ruled out first.
 - **[P]** **Some knowing belongs only to the whole (toy 81.3).** All five act on night 5 after the words are spoken aloud. If one might have dozed off, nothing happens, though all of them heard.
 - **[P]** **Forgetting hands a law to whoever won't budge (toy 81.4).** With long memories a stubborn 2 % change nothing. With short ones the same 2 % win every universe, after about 250 flips.
@@ -76,7 +76,7 @@ $$P(\text{all succeed})=1-\sum_{k=51}^{100}\frac1k=0.312,\qquad P(\text{one succ
 <summary><b>Level 1: <code>01_the_spirit_board.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Several hands on a spirit board, and the words nobody meant.
+"""Level 1 - Several hands on a spirit board, and the words nobody meant.
 Status: [Proposed here] a toy of shared small pushes; that the pushes are unconscious is standard.
 
 Every hand has a private word in mind and pushes the pointer towards the letter it expects next. The pointer comes to rest where the pushes balance and the nearest letter is
@@ -92,7 +92,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from functools import lru_cache  # noqa: E402
 
-from _common import np, plt, quick_flag, rng  # noqa: E402
+from _common import first_least, np, plt, quick_flag, rng  # noqa: E402
 from _weird import AQUA, BLUE, INK, ORANGE, blank, finish  # noqa: E402
 
 WORDS = """alone angel apple april arrow autumn baker beach bear bell bird bless blood blue boat bone book
@@ -168,7 +168,7 @@ def sitting(private, belief, reads_letters, uneven, generator):
                 sign = signs[generator.choice(len(signs), p=weight / weight.sum())]
             targets.append(PLACES[sign])
         spot = balance(np.array(targets), strength)
-        landed = SIGNS[int(np.argmin(np.hypot(*(SPOTS - spot).T)))]
+        landed = SIGNS[first_least(np.hypot(*(SPOTS - spot).T))]     # halfway between two letters, the first one
         trail.append(PLACES[landed])
         if landed == ".":
             break
@@ -179,9 +179,10 @@ def sitting(private, belief, reads_letters, uneven, generator):
 def tally(hands, belief, reads_letters, uneven, sittings, generator):
     """Shares of (somebody's word, a real word nobody had in mind, nonsense), and examples."""
     count, examples = np.zeros(3), []
-    for _ in range(sittings):
-        private = [WORDS[i] for i in generator.choice(len(WORDS), hands, replace=False)]
-        message, _ = sitting(private, belief, reads_letters, uneven, generator)
+    for seed in generator.integers(2 ** 63, size=sittings):
+        own = np.random.default_rng(seed)       # a stream for each sitting, so one letter can't change the next sitting
+        private = [WORDS[i] for i in own.choice(len(WORDS), hands, replace=False)]
+        message, _ = sitting(private, belief, reads_letters, uneven, own)
         kind = 0 if message in private else 1 if message in WORDS else 2
         count[kind] += 1
         if kind == 1:
@@ -241,7 +242,7 @@ def main(quick=False):
     b.spines["left"].set_visible(False)
     b.set_xlabel("Hands on the pointer (unequal strength)")
     b.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=1)
-    finish(fig, __file__, "With three or more hands, the board mostly spells real words that nobody had in mind")
+    finish(fig, __file__, "With four or more hands, the board mostly spells real words that nobody had in mind")
 
 
 if __name__ == "__main__":
@@ -255,36 +256,36 @@ Output of `python run_toys.py 81/01 -v`:
 
   All hands exactly as strong
   hands   somebody's word   a word nobody meant   nonsense
-     1             93%                  7%           0%
-     2              2%                 28%          71%
-     3             31%                 67%           2%
-     4             11%                 39%          50%
-     5             22%                 71%           7%
-     6             12%                 47%          41%
-     7             17%                 67%          16%
+     1             95%                  5%           0%
+     2              3%                 29%          68%
+     3             32%                 66%           2%
+     4             10%                 41%          50%
+     5             21%                 72%           7%
+     6             10%                 47%          44%
+     7             16%                 68%          16%
 
   Hands of unequal strength, as in life
   hands   somebody's word   a word nobody meant   nonsense
-     1             95%                  5%           0%
-     2             91%                  6%           3%
-     3             49%                 42%           9%
-     4             34%                 51%          15%
-     5             29%                 55%          17%
-     6             25%                 56%          19%
-     7             19%                 61%          20%
+     1             94%                  6%           0%
+     2             91%                  4%           4%
+     3             50%                 42%           8%
+     4             37%                 52%          12%
+     5             26%                 57%          17%
+     6             22%                 58%          20%
+     7             20%                 60%          19%
 
-  4, ignoring the letters so far: 12%, 1%, 87%
-  4, with nothing at all in mind: a real word 89% of the time
+  4, ignoring the letters so far: 12%, 0%, 88%
+  4, with nothing at all in mind: a real word 88% of the time
 
   Words nobody meant, with what the four had in mind:
-    HOSPITAL   from dust, nine, here, honey
-    STORM      from rain, face, laugh, owl
-    TRAIN      from arrow, money, together, fire
-    BIRD       from orchard, forest, war, blood
-    HORSE      from song, tomorrow, wing, honey
-    STAY       from ship, soul, poison, gone
-    THREE      from coat, time, moon, forget
-    QUEEN      from music, angel, velvet, quick
+    DRESS      from wall, danger, crow, yellow
+    RETURN     from hunger, valley, ribbon, april
+    FLOOR      from pond, money, velvet, light
+    PENNY      from quick, name, poison, nine
+    HORSE      from peace, lamp, honey, key
+    SEA        from autumn, yellow, love, forest
+    PRAYER     from october, listen, meadow, quick
+    SOUTH      from baker, journey, together, sorrow
 ```
 
 ![Several hands on a spirit board, and the words nobody meant](../figures/81_play_crowds/01_the_spirit_board.png)
@@ -297,7 +298,7 @@ Output of `python run_toys.py 81/01 -v`:
 <summary><b>Level 2: <code>02_a_hundred_who_look_telepathic.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - A hundred people who look telepathic and are not.
+"""Level 2 - A hundred people who look telepathic and are not.
 Status: [Established] the hundred prisoners puzzle (Gal and Miltersen 2003); the reading for tests is ours.
 
 A hundred numbered people. A hundred boxes, each hiding one number. One at a time, each may open
@@ -394,7 +395,7 @@ Chance that all hundred find their own number
 <summary><b>Level 3: <code>03_what_everyone_already_knew.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Say out loud what everyone already knows, and the whole island wakes.
+"""Level 3 - Say out loud what everyone already knows, and the whole island wakes.
 Status: [Established] the public case is a known puzzle; the doze and the whisper are worked out here.
 
 Five people each carry a mark on the forehead that they cannot see, and never speak of it. Whoever
@@ -585,12 +586,12 @@ Output of `python run_toys.py 81/03 -v`:
 <summary><b>Level 4: <code>04_a_law_made_of_belief.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - A law of nature that is only what everyone expects.
+"""Level 4 - A law of nature that is only what everyone expects.
 Status: [Speculative] after the idea that laws are habits (Peirce, Sheldrake); the sums are textbook.
 
 A coin lands heads as often as people expect it to. People expect what they have seen. So the coin
 obeys the crowd and the crowd obeys the coin. The toy starts forty such universes from nothing,
-then adds one stubborn person who never learns, and then gives everyone a short memory.
+then makes a small share of people stubborn, so that they never learn, and then gives everyone a short memory.
 """
 import os
 import sys
@@ -709,7 +710,7 @@ Everyone remembers only the last 20 flips
 <summary><b>Level 5: <code>05_the_secret_nobody_knows.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - A crowd that remembers what nobody in it knows.
+"""Level 5 - A crowd that remembers what nobody in it knows.
 Status: [Proposed here] for reading it as a mind of many; the splitting trick is standard secret sharing.
 
 Everyone holds a digit. The crowd's secret is the last digit of the sum of them all. Pairs keep meeting

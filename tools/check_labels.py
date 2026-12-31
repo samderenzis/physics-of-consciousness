@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Label gate: every claim in the claim subsections of sections 1 to 34 carries a status label.
+"""Label gate: every claim in the claim subsections of every section carries a status label.
 
   python tools/check_labels.py           # list unlabelled claims; exit 1 if any
   python tools/check_labels.py --count   # print only the total
 
-Every section, 1 to 34, is labelled claim by claim (sections 1 to 12 since
-the final v0.5 pass, 25 to 34 since they were added, 13 to 24 from the start).
+Every section is labelled claim by claim.
 In their claim subsections (headings starting "Extrapolated properties",
 "Extrapolation", "Predictions", "Evidence for", "Physics the mechanism rests on"
 or "Empirical support"), every list item and every table row must carry a
@@ -29,7 +28,7 @@ CLAIM_HEADINGS = ("Extrapolated properties", "Extrapolation", "Predictions", "Ev
                   "Physics the mechanism rests on", "Empirical support")
 LABEL = re.compile(r"\*\*\[(?:E|C|S|P|C/S)\]\*\*|\*\*(?:Established|Contested|Speculative|Proposed here)\b")
 ITEM = re.compile(r"\s*(?:[-*]|\d+\.) ")
-FIRST, LAST = 1, 89
+FIRST, LAST = 1, 92
 
 
 def scan():

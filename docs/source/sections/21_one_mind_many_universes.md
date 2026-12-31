@@ -73,7 +73,7 @@ And the condition for one **subject** (not just one source) to span two universe
 ### Evidence for
 
 - **Textbook.** **[S]** The ingredients are respectable: Level I follows from standard cosmology if space is infinite, the Everett interpretation is held by many physicists, and the landscape is a serious, if contested, part of string theory.
-- **Peer-reviewed.** **[C]** Observer selection across a multiverse made one successful prediction, the small positive cosmological constant (Weinberg 1987; section 19), and any reception rule that weights by receivers keeps that success.
+- **Peer-reviewed.** **[C]** Observer selection across a multiverse made one successful prediction, an anthropic upper bound on the cosmological constant, before a small positive value was measured (Weinberg 1987; section 19), and any reception rule that weights by receivers keeps that success.
 - **Argument.** **[S]** Section 9's arguments for consciousness being fundamental carry over unchanged.
 
 ### Criticism

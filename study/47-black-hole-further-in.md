@@ -102,7 +102,7 @@ Everything below holds for all the models. For each model only what it adds is l
 - **[E]** **C. Firewalls: no real hole is old enough.** The firewall argument needs a hole past its half-way point. For 3 suns that is $1.7\times10^{68}$ years, and every known hole is colder than the sky and still growing. For any hole that exists, that argument predicts nothing at the horizon.
 - **[P]** **D. Consciousness-first views: the standing-still test.** A horizon belongs to the watcher's motion. Anyone held at 1 g in empty space has one 0.97 light-years behind. If a horizon divided minds, acceleration would too. So these views can say only that a horizon limits what minds can learn of each other.
 - **[E]** **E. The frozen image ends.** It is a finite number of photons, and the last one leaves (stage table above).
-- **[P]** **F. The tunnel framework contradicts itself here.** Section 16 predicted a brief throat experience in the last 290 ms. Toy 15.4's own clock needs 3.6 s to open the throat and 20 s to pass it, 13 and 70 times too long (toy 47.2). The row in section 16 now reads: no throat in a fall.
+- **[P]** **F. No throat in a fall.** A throat might be expected in the last 290 ms, between the first felt tide and the end. The tunnel framework's own clock (toy 15.4) needs 3.6 s to open one and 20 s to pass it, 13 and 70 times too long (toy 47.2).
 
 ### Predictions and falsifiers
 
@@ -432,7 +432,7 @@ def main(quick=False):
         print(f"  with the failure time at {fail * 1e3:.0f} ms the window is {(TAU_FELT - fail) * 1e3:.0f} ms, still under 270 to 300 ms")
     print("  On loop theories (135 ms) one moment of it fits. That is a real disagreement between them.")
 
-    print("\nSection 16 says the tunnel framework predicts a throat in the last 290 ms. Its own clock says no:")
+    print("\nCould the tunnel framework's throat open in the last 290 ms? Its own clock says no:")
     print(f"  the throat needs 3.6 s to open and 20.0 s to pass, {3.6 / TAU_FELT:.0f} and {20 / TAU_FELT:.0f} times the time there is.")
     print(f"  Even if tissue failure opened it at once, the viewpoint moves {0.5 * TAU_FAIL:.3f} of a throat radius in {TAU_FAIL * 1e3:.0f} ms.")
 
@@ -514,7 +514,7 @@ Last start of each faculty, before the singularity:
   with the failure time at 92 ms the window is 194 ms, still under 270 to 300 ms
   On loop theories (135 ms) one moment of it fits. That is a real disagreement between them.
 
-Section 16 says the tunnel framework predicts a throat in the last 290 ms. Its own clock says no:
+Could the tunnel framework's throat open in the last 290 ms? Its own clock says no:
   the throat needs 3.6 s to open and 20.0 s to pass, 13 and 70 times the time there is.
   Even if tissue failure opened it at once, the viewpoint moves 0.030 of a throat radius in 61 ms.
 

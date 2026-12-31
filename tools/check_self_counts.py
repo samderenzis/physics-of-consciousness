@@ -136,12 +136,9 @@ def main():
     pages = sorted(glob.glob(str(SRC / "*.md")) + glob.glob(str(SRC / "parts" / "*.md")))
     problems = []
     checked = 0
-    # The front page's own text is written in the build script and not in docs/source, so
-    # this gate never read it until 1.8.5. It is read from there rather than from README.md
-    # so that a stale count fails before the rebuild as well as after it.
-    import build_readme
+    # The front page and the page about the study are docs/source/00_front_page.md and 00_about.md, so they are read here
+    # with the rest, and a stale count on them fails before the rebuild as well as after it.
     texts = [(os.path.basename(p), pathlib.Path(p).read_text(encoding="utf-8")) for p in pages]
-    texts.append(("the front page", build_readme.PLAYGROUND))
     for name, text in texts:
         # the corrections record quotes the old counts on purpose
         if name == "98_running.md":

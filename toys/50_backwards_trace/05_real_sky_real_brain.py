@@ -66,7 +66,8 @@ def twins(vec, cl, n, r):
         before, now = now, ((2 * l - 1) * cosg * now - (l - 1) * before) / l     # Legendre recurrence
         cov += (2 * l + 1) / (4 * math.pi) * cl[l] * math.exp(-l * (l + 1) * smooth ** 2) * now
     w, u = np.linalg.eigh(cov)
-    return (r.normal(size=(n, len(vec))) * np.sqrt(np.clip(w, 0, None))) @ u.T
+    root = (u * np.sqrt(np.clip(w, 0, None))) @ u.T       # the one symmetric root, the same whichever way u's columns point
+    return r.normal(size=(n, len(vec))) @ root
 
 
 def ties(a, b, bins, k):

@@ -24,6 +24,7 @@ from collections import deque
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, rng  # noqa: E402
+from scipy.sparse import csr_matrix  # noqa: E402
 
 
 def build(kind, side, g):
@@ -70,21 +71,28 @@ def growth_dimension(adj, g, rmin, rmax, samples=5):
     return slope, r, N
 
 
-def spectral_dimension(adj, t1, t2):
-    """Return probability of a lazy random walk started at node 0, by exact propagation."""
+def spectral_dimension(adj, t1, t2, starts=1):
+    """Return probability of a lazy random walk, averaged over `starts` starting nodes.
+
+    With starts = 1 the walk begins at node 0, which is what this toy's headline
+    table uses. One node is a sample of one: the return probability depends on how
+    that node happens to be wired, and with shortcuts in the graph that varies a
+    great deal from node to node. The state comparison below therefore averages
+    over starting nodes spread evenly through the graph, which is what makes its
+    spread a property of the graphs rather than of one node.
+    """
     n = len(adj)
-    p = np.zeros(n)
-    p[0] = 1.0
-    ret = []
     deg = np.array([len(a) for a in adj], float)
-    nbrs = [np.fromiter(a, int) for a in adj]
+    rows = np.repeat(np.arange(n), [len(a) for a in adj])
+    cols = np.concatenate([np.fromiter(a, int) for a in adj])
+    walk = 0.5 * csr_matrix((1.0 / deg[rows], (cols, rows)), shape=(n, n))
+    src = np.unique(np.linspace(0, n - 1, starts).astype(int))
+    p = np.zeros((n, len(src)))
+    p[src, np.arange(len(src))] = 1.0
+    ret = []
     for t in range(1, t2 + 1):
-        new = 0.5 * p
-        share = 0.5 * p / deg
-        for u in np.nonzero(p)[0]:
-            new[nbrs[u]] += share[u]
-        p = new
-        ret.append(p[0])
+        p = 0.5 * p + walk @ p
+        ret.append(float(p[src, np.arange(len(src))].mean()))
     ts = np.arange(1, t2 + 1)
     sel = ts >= t1
     return -2 * np.polyfit(np.log(ts[sel]), np.log(np.array(ret)[sel]), 1)[0]
@@ -100,13 +108,13 @@ STATE_SIDES = (10, 14, 20)
 
 def state_dimension(kind, side, reps=STATE_REPS):
     """Spectral dimension of one state's graph, across independent builds."""
-    values = np.array([spectral_dimension(build(kind, side, rng(seed)), 2, 12)
+    values = np.array([spectral_dimension(build(kind, side, rng(seed)), 2, 12, starts=20)
                        for seed in range(reps)], dtype=float)
     return float(values.mean()), float(values.std(ddof=1))
 
 
 def state_block(sides=STATE_SIDES):
-    """What the falsifier would cost, and why no number can be given for it."""
+    """The size of the fall the falsifier looks for, against its own spread."""
     print("(c) the state comparison the falsifier asks for, modelled at three sizes:")
     rows = []
     for side in sides:
@@ -123,12 +131,11 @@ def state_block(sides=STATE_SIDES):
     gaps = [r[3] for r in rows]
     ratios = [r[4] for r in rows]
     print(f"    The fall ranges over {min(gaps):.3f} to {max(gaps):.3f} and the ratio"
-          f" over {min(ratios):.2f} to {max(ratios):.2f},")
-    print("    so neither is stable under the model's own scale. The falsifier cannot")
-    print("    be given a sample size from this model, and saying so is the result.")
-    print("    What does hold at every size is the bound: the fall is no larger than")
-    print("    the spread the shortcuts themselves create, so this measurement's noise")
-    print("    is at least as big as its signal. That counts against the route.")
+          f" over {min(ratios):.2f} to {max(ratios):.2f}.")
+    print("    The fall is several times its own spread at every size, so the")
+    print("    comparison can be sized. That needs the average over twenty starting")
+    print("    nodes: from one node, most of the spread is that node's own wiring,")
+    print("    and it buries the fall.")
     return rows, min(ratios), max(ratios)
 
 
@@ -160,7 +167,7 @@ def main(quick=False):
     print(f"[figure] the modelled fall in dimension is {rows[0][3]:.3f} to"
           f" {rows[-1][3]:.3f} across the three sizes,")
     print(f"         and the fall over the spread stays between {lo:.2f} and {hi:.2f},"
-          f" so the noise is as big as the signal")
+          f" so the fall is several times the noise")
 
 
 if __name__ == "__main__":

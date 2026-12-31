@@ -1,6 +1,6 @@
 Whether a day of feelings has to cancel out 
 
   2,000 random days that end where they began
-  known formula: the largest leftover is 3e-15
+  known formula: the largest leftover is rounding only
   with the turning term: leftovers spread by 0.23, and average +0.00
   the same day lived in reverse order leaves the opposite: correlation -1.00

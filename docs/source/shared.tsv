@@ -43,8 +43,8 @@ swing_trials_press	4.83	trials to resolve the swing against a 30 ms button press
 swing_trials_eeg	1.34	trials to resolve the swing against a 5 ms EEG marker	62	1.4e+05|1.4\times10^5
 slow_velocity	1.31 m/s	slowest measured cortical conduction velocity (Swadlow 1990)	34	
 fast_velocity	12.92 m/s	fastest of the same four fibre classes (Swadlow 1990)	34	
-nonlinear_rate	5.803	bits a second a non-linear term below 2.4e-26 eV can carry	22	
-nonlinear_years	5,460	years between distinguishable states at that bound	22	
+nonlinear_rate	5.803	millionths of a bit a second a non-linear term below 2.4e-20 eV can carry	22	
+nonlinear_days	2.0 days	days between distinguishable states at that bound	22	5,460 years
 carrier_rate	1.066	bits a second the antipodal ceiling field carries in 100 Hz	22	
 ceiling_ratio	96.45	times the published effect's required field exceeds the antipodal ceiling	13 22	96.5
 budget_fraction	0.315	the matter fraction today, which is also the share of today's horizon memory its matter can erase	35	
@@ -71,7 +71,7 @@ offset_null_bound	0.456 %	upper bound on the share of prefrontal sites that igni
 offset_null_patient_bound	9.21 %	the same bound with the patient as the unit, from 0 of 31 patients	05	
 null_unit_ratio	20.2	times looser the offset null is by the patient than by the electrode	05	
 sync_null_posterior	53.5 %	where the weakest posterior-synchrony Bayes factor leaves the null, from even odds	02 05	
-offset_vs_sync_weight	2.61	times more evidential weight the offset null carries than the weakest synchrony null	02	
+offset_vs_sync_weight	2.61	ratio of the offset null's Bayes factor to the weakest synchrony null's	02	
 ganzfeld_null_bound	27.93 %	one-sided 95 % upper bound on the ganzfeld hit rate from the 1999 null's 1,198 trials	13	
 ganzfeld_null_power	99.99 % power	the 1999 null's power against the 32 % the positive meta-analyses report	13 18	
 ganzfeld_blind_spot	28.15 %	smallest ganzfeld hit rate the 1999 database could catch at 80 % power	13 18	
@@ -95,8 +95,8 @@ hover_radius_blueshift_ten	1.01	the radius in units of r_s where outside clocks 
 human_neuron_count	8.6\times10^{10}$ neurons	neurons in a human brain (Azevedo et al. 2009)	02 19	
 landauer_body_bit	2.97\times10^{-21}$ J	the Landauer cost of erasing one bit at body temperature, 310 K	19 35	
 hubble_constant	67.4$ km/s/Mpc	Planck 2018's Hubble constant, the TT,TE,EE+lowE+lensing value	33 35	
-nonlinearity_bound	2.4\times10^{-26}	the fractional bound on a non-linear term in quantum mechanics (Bollinger et al. 1989)	22 33	
-margolus_levitin_tries	5.42\times10^{53}$ tries	the operations a brain could run in a lifetime at the Margolus-Levitin limit	32 33	
+nonlinearity_bound	2.4\times10^{-20}	the bound in eV on a non-linear term in quantum mechanics (Bollinger et al. 1991)	22 33	2.4\times10^{-26}|5.8 pHz
+margolus_levitin_tries	5.42\times10^{53}$ tries	the tries a square-root search over the 357-bit address space needs	32 33	
 phi_partition_repertoire	151	nodes a repertoire-per-partition accounting of phi allows in a lifetime of computing	02 19	
 phi_partition_single	252 nodes	nodes a single-cost-per-partition accounting of phi allows in a lifetime of computing	02 19	
 universe_age	13.8	the age of the universe in Gyr, written as billion years in section 19	19 32	

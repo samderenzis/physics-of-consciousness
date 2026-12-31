@@ -100,7 +100,7 @@ def barnum(g, n_targets=4000, n_feat=40):
         alone = (frac >= 0.5).mean()                                 # judged alone: "at least half the statements fit"
         scores = targets[:, idx].sum(axis=1)
         sets = scores[: (n_targets // 4) * 4].reshape(-1, 4)         # target = column 0, three decoys
-        first = (sets[:, 0] > sets[:, 1:].max(axis=1)) + 0.25 * 0     # strict win
+        first = (sets[:, 0] > sets[:, 1:].max(axis=1))     # strict win
         ties = (sets[:, 0] == sets.max(axis=1)) & ~first.astype(bool)
         n_tied = (sets == sets.max(axis=1, keepdims=True)).sum(axis=1)
         rank1 = first + ties / n_tied                                # ties split fairly

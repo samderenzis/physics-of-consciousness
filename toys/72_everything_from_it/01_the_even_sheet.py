@@ -1,4 +1,4 @@
-"""Level 2 - The even sheet.
+"""Level 1 - The even sheet.
 Status: [Established] physics in a simple model; the reading as a first difference is ours.
 
 A sheet starts perfectly even, at zero everywhere. Each spot would rather be +1 or -1, and each
@@ -54,7 +54,7 @@ def main(quick=False):
         print(f"   {eps:<8.0e}     " + (f"{t:6.1f}" if t else "for ever (never moved)"))
     x = np.log(1 / np.array(nudges[1:]))
     slope = np.polyfit(x, times[1:], 1)[0]
-    print(f"\n   each nudge a thousand times smaller buys only {slope * np.log(1000):.1f} more units of time")
+    print(f"\n   each nudge a thousand times smaller buys only about {slope * np.log(1000):.0f} more units of time")
     print("   a perfectly even start obeying an even rule can never become uneven. That is Curie's rule (1894).")
     print("   So this start needs a nudge from somewhere, and the source has no somewhere.")
     print(f"\nIn one line: evenness with no nudge lasts for ever; with a nudge of one part in 10^15 it lasts {times[1]:.0f}.")

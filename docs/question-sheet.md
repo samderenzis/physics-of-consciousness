@@ -121,7 +121,7 @@ Then read aloud:
 ## Part F. Care
 
 **What the research says**
-- In 167 people who had such experiences, 64 % looked for support afterwards. How the first listener reacted mattered. (University of Virginia, 2025)
+- In 167 people who had such experiences, 64 % looked for support afterwards. Those whose first listener reacted well more often found the support helpful. (Pehlivanova and others, 2025)
 - Perhaps as many as 1 in 5 of these experiences are mainly distressing: terrifying, empty, or hellish. Listen the same way to those. Don't explain them away, don't call them illness, and never hint that good people have good ones. (Bush and Greyson 2014)
 - Across 70 samples and nearly 74,000 people, questions about painful events upset some people for a while, more often those with past trauma and in interviews. Most did not regret taking part. (Jaffe and others 2015, found through PubMed)
 

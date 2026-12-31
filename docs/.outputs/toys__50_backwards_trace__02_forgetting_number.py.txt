@@ -5,7 +5,7 @@ The oldest legible page: the neutron share in the first seconds
               1.0      0.74          1.29   0.1120 / 0.1987   gap kept 0.289
               0.8      1.15          0.75   0.0932 / 0.2421   gap kept 0.496
               0.6      2.05          0.39   0.0855 / 0.2984   gap kept 0.710
-  one wipe since T = 0.90 MeV, age 0.91 s: before that the page is blank
+  one wipe since T = 0.90 MeV, age 0.91 s: before that this page is blank
   neutron share left by helium time 0.123, so helium is 0.246 of the mass (measured about 0.245)
 
 A 62.7 solar-mass hole's own ringing dies in 3.76 ms per e-fold

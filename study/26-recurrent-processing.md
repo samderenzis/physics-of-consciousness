@@ -67,7 +67,7 @@ Recurrent processing says that feedback sweeps, not feedforward ones, are what m
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|

@@ -12,22 +12,41 @@ on:
   pull_request:
   workflow_dispatch:
 
+# The two jobs below run side by side, and not on a tag: a release tag sits on a commit that main
+# has already checked, so running them again would repeat the same work.
 jobs:
-  toys-and-readme:
+  tests:
+    if: ${{ !startsWith(github.ref, 'refs/tags/') }}
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: Install
-        run: pip install -r requirements.txt pytest
+        run: pip install -r .github/requirements-ci.txt
       - name: Analytic checks and smoke tests
         run: pytest -q tests/
-      - name: Run every toy
-        run: python run_toys.py all --json results.json
       - name: Section 15 sweeps, kappa self-test and recurring-structure toy
         run: python tools/sweep_section15.py && python tools/kappa.py --selftest && python tools/recurring_structure.py
+      - name: The three small programs that sections 84 and 89 quote
+        run: |
+          python tools/sliver_to_play_with.py
+          python tools/the_stone.py
+          python tools/sorting_picture.py
+      - name: The pictures of every tunnel
+        run: python tools/every_tunnel.py
+
+  toys-and-readme:
+    if: ${{ !startsWith(github.ref, 'refs/tags/') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Install
+        run: pip install -r .github/requirements-ci.txt
       - name: Every gate runs here
         run: python tools/check_ci_covers_gates.py
       - name: Gates
@@ -57,23 +76,18 @@ jobs:
           python tools/check_source_provenance.py
           python tools/check_dead_sources.py
           python tools/check_bound_attribution.py
-      - name: The three small programs that sections 84 and 89 quote
-        run: |
-          python tools/sliver_to_play_with.py
-          python tools/the_stone.py
-          python tools/sorting_picture.py
       - name: Reports, which never fail the build
         run: |
           python tools/check_evidence_overlap.py || true
           python tools/find_unregistered_figures.py || true
-      - name: Rebuild the pages and fail if they drifted from docs/ and toys/
-        # The build-date lines change every day, so they are ignored in the comparison.
-        run: |
-          python tools/build_readme.py
-          git diff --exit-code -I 'Working draft v[0-9.]*, built' README.md study/ docs/full-study.md
+      - name: Run every toy once, in full, and rebuild the pages from what they print
+        run: python tools/build_readme.py --jobs 4 --json results.json
+      - name: Fail if the pages drifted from docs/ and toys/
+        # Rounding in the last printed digit is allowed, because processors differ; see the tool.
+        run: python tools/check_drift.py
       - name: Upload results and regenerated figures
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: toy-results
           path: |
@@ -86,8 +100,8 @@ jobs:
     if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
       - name: No verify markers left

@@ -67,7 +67,7 @@ couples to it and granite does not. Five answers are in circulation. Toy 37.2 as
 each for its selectivity, meaning how much more strongly living matter would
 couple than dead matter of the same mass.
 
-- **Far from equilibrium.** A brain dissipates 14.3 W/kg. Granite in a warm room dissipates of order $10^{-12}$ W/kg. That is 13.2 orders of magnitude, and it is the only candidate that separates living from dead by anything like the margin the question needs. It also ranks a bacterial culture above the Sun, which is the answer the idea wants.
+- **Far from equilibrium.** A brain dissipates 14.3 W/kg. Granite, warmed only by its own faint radioactivity, dissipates about $10^{-9}$ W/kg (2.79 µW per cubic metre, the median of 17,827 samples; Hasterok & Webb 2017). That is 10.1 orders of magnitude, and it is the only candidate that separates living from dead by anything like the margin the question needs. It also ranks a bacterial culture above the Sun, which is the answer the idea wants.
 - **Near criticality.** A system sitting 1 % from a critical point gains a factor of 298 in susceptibility at the three-dimensional Ising exponent, and 3,162 at the two-dimensional one, which is the generous bound. Between 2.5 and 3.5 orders of magnitude. Criticality is given as the answer to this question more often than any other, and it is not large enough to be one. It sharpens a coupling that already exists rather than creating a difference in kind.
 - **Integration and recurrence.** Unbounded in words, since a rock's recurrence is nil, but the measure is disputed and uncomputable at brain scale (section 2), so no honest number goes here.
 - **Quantum-sensitive chemistry.** A radical pair in Earth's 50 µT field has a Zeeman energy 4.6 million times under the thermal quantum. It works by spin coherence outlasting the reaction, which is a timing argument and not a coupling-strength one, so it transfers to this question only where the specific chemistry is present.
@@ -232,12 +232,12 @@ $\chi \sim |t|^{-\gamma}$, with $\gamma$ between 1 and 1.75.
 
 ### Predictions and falsifiers
 
-- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-12}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 37.2).
-- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 13.2 (**Derived here**, toy 37.2).
+- **[S]** **The dissipation test.** If the coupling tracks distance from equilibrium, a cell culture at 14 W/kg should show whatever a brain shows, in proportion, and a rock at $10^{-9}$ W/kg should show nothing. Falsified if a graded series of preparations from culture to brain shows no gradient in whatever effect is being claimed (**Derived here**, toy 37.2).
+- **[S]** **The criticality claim is already too small.** Anyone answering the selectivity question with criticality is claiming at most 3.5 orders of magnitude. Falsified as a sufficient answer by that arithmetic alone, since the gap it has to cover is 10.1 (**Derived here**, toy 37.2).
 - **[S]** **The property-giver predicts a threshold.** If it gives a property rather than a push, systems that couple should have it and systems that do not should not, with no gradient between. Falsified by a smooth gradient across any series of systems where the claim can be put (**Derived here**, toy 37.3).
 - **[S]** **The medium predicts a boundary effect.** If it is a ground state, cutting it should show, as the Casimir effect shows. Falsified by a null at a stated boundary, which nobody has yet stated (**Derived here**, toy 37.3).
 - **[S]** **The second system above one watt is excluded.** Any version delivering more than 1 W into a brain is already ruled out by metabolic measurement. Falsified, as a version, by the measurements already in hand (**Derived here**, toy 37.4).
-- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a thousandfold improvement in metabolic measurement (**Derived here**, toy 37.1).
+- **[P]** **The energy objection is retired.** Anyone arguing that causal closure excludes a fundamental consciousness owes a different measurement. Falsified if a power-budget argument can be constructed that reaches below 1.97 mW in living tissue, which would need a five-hundredfold improvement in metabolic measurement (**Derived here**, toy 37.1).
 - **[S]** **The honest failure mode.** Two of the four surviving forms predict nothing new by construction. If the other two are also shown to predict nothing, the whole family becomes untestable and this section says so rather than counting its survivors as support.
 
 ### Evidence for
@@ -245,14 +245,14 @@ $\chi \sim |t|^{-\gamma}$, with $\gamma$ between 1 and 1.75.
 - **Derived here.** **[E]** Nudging every channel in a brain by one per cent costs 8.56 µW against a 20 W budget whose measurement error is 1 W, so the causal closure objection does not constrain this idea at the energy level (toy 37.1).
 - **Textbook.** **[E]** The Higgs field gives mass without exerting a force, which is an existence proof that a fundamental field can confer a property rather than a push (Particle Data Group 2024).
 - **Peer-reviewed.** **[E]** Bohmian mechanics guides particles without carrying energy in the usual sense and is defined only for the whole system, which is the closest precedent physics offers for guidance without force (Bohm 1952; Bohm & Hiley 1993).
-- **Derived here.** **[E]** A brain's power density exceeds granite's by 13.2 orders of magnitude, which is the only candidate selectivity large enough for the question it is asked to answer (toy 37.2).
+- **Derived here.** **[E]** A brain's power density exceeds granite's by 10.1 orders of magnitude, which is the only candidate selectivity large enough for the question it is asked to answer (toy 37.2).
 - **Textbook.** **[E]** Averaged events converge as $1/\sqrt{N}$ when the underlying spread is finite, so a lawless layer within bounds produces stable law at our scale (Feller 1968).
 - **Peer-reviewed.** **[E]** Eternal inflation's parent region expands faster than any bubble within it, so a parent universe survives producing a daughter (Guth 2007; Vilenkin 1983).
 
 ### Criticism
 
 - **Nothing here is evidence that the premise is true.** Retiring one objection is not support. The section's strongest result is negative, and a reader who takes it as positive has misread it.
-- **The dissipation answer may be an artefact of the comparison.** Power density separates living from dead by 13 orders, but so does almost any metabolic quantity, because that is what being alive means. It may be a restatement of the question rather than an answer to it, and the section cannot tell which.
+- **The dissipation answer may be an artefact of the comparison.** Power density separates living from dead by 10 orders, but so does almost any metabolic quantity, because that is what being alive means. It may be a restatement of the question rather than an answer to it, and the section cannot tell which.
 - **Four surviving forms is not a theory.** It is a list of shapes, two of which predict nothing. Section 33's catalogue has the same defect and the same excuse.
 - **The channel-nudge arithmetic assumes the thing acts on channel gating.** If it acts somewhere else, the price is different and probably unknown. The calculation prices one mechanism, not the idea.
 - **"Lawless within bounds" may be incoherent.** A bound is a rule. The section states the arithmetic that forces the bound and does not claim the resulting position is coherent.
@@ -294,5 +294,7 @@ a claim arrives through; this section by asking what the claim could be.
 **Added in version 1.10.0.** What a trance leaves is a witness and not a driver, so an always-on awareness, if there is one, is a poor candidate for what steers a body (section 55).
 
 **Added in version 1.12.0.** [Section 70](#70-what-a-fundamental-consciousness-would-be-like) asks what such a consciousness would be like, once the reasons for one are granted.
+
+### Toys
 
 <!-- TOYS 37 -->

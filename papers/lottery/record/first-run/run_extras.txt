@@ -1,0 +1,30 @@
+France, share of ALL tickets with the right Chance number (their total doesn't depend on the balls drawn)
+  4 balls, plain                 : lean +0.274 % a ball, give or take 0.311, z +0.88, ceiling 0.790 %
+  4 balls, numbers drawn taken out: lean +0.202 % a ball, give or take 0.192, z +1.05, ceiling 0.520 %
+  3 balls, plain                 : lean +0.150 % a ball, give or take 0.251, z +0.60, ceiling 0.566 %
+  3 balls, numbers drawn taken out: lean +0.074 % a ball, give or take 0.093, z +0.79, ceiling 0.228 %
+  2 balls, plain                 : lean +0.071 % a ball, give or take 0.225, z +0.32, ceiling 0.444 %
+  2 balls, numbers drawn taken out: lean -0.040 % a ball, give or take 0.068, z -0.58, ceiling 0.073 %
+  Chance number right or not. T times 10 stands in for all tickets, but favourite Chance numbers swing T
+  4 balls, draw by draw (fooled) : lean +1.018 % a ball, give or take 0.218, z +4.67, ceiling 1.379 %
+  4 balls, totals                : lean +0.091 % a ball, give or take 0.350, z +0.26, ceiling 0.670 %
+  3 balls, draw by draw (fooled) : lean +1.283 % a ball, give or take 0.209, z +6.15, ceiling 1.628 %
+  3 balls, totals                : lean +0.025 % a ball, give or take 0.331, z +0.08, ceiling 0.572 %
+  2 balls, draw by draw (fooled) : lean +1.990 % a ball, give or take 0.325, z +6.13, ceiling 2.528 %
+  2 balls, totals                : lean -0.064 % a ball, give or take 0.403, z -0.16, ceiling 0.604 %
+   how popular each Chance number is, 1 to 10: 0.76 0.87 1.06 0.96 1.16 0.94 1.42 1.03 1.00 0.80  averaging one over it lifts every prize by 3.0 %
+  4 balls, first half  by date    : lean +0.074 % a ball, give or take 0.274, z +0.27, ceiling 0.530 %
+  4 balls, second half by date    : lean +0.270 % a ball, give or take 0.272, z +0.99, ceiling 0.723 %
+Was the machine fair? chi-square of the 49 balls: 39.5 on 48, p = 0.80
+
+Powerball, the 39 draws that could be read
+  39 draws, about 1,503 million tickets, 1,666 with 4 balls and the Powerball
+  Way 1, as written: lean -1.358 % a ball, give or take 1.039, z -1.31, ceiling 0.393 %
+  Way 2, totals    : lean +0.304 % a ball, give or take 0.908, z +0.33, ceiling 1.874 %
+    3 balls, way 2: lean -0.200 % a ball, give or take 0.702, z -0.28, ceiling 1.015 %
+    2 balls, way 2: lean -0.271 % a ball, give or take 0.590, z -0.46, ceiling 0.749 %
+    1 balls, way 2: lean -0.167 % a ball, give or take 0.636, z -0.26, ceiling 0.933 %
+
+France, October 2008 to March 2017 (six prizes, so 4 balls are set against 2, Chance or not)
+  4 against 2, totals, 1317 draws: lean -0.177 % a ball, give or take 0.549, z -0.32, ceiling 0.734 %
+  3 against 2, totals, 1317 draws: lean -0.198 % a ball, give or take 0.375, z -0.53, ceiling 0.423 %

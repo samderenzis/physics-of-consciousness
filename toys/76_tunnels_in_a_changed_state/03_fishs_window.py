@@ -1,4 +1,4 @@
-"""Level 1 - The fish's window: from inside slow stuff, everything outside is squeezed into one round light.
+"""Level 3 - The fish's window: from inside slow stuff, everything outside is squeezed into one round light.
 Status: [Proposed here] The window is textbook optics and any diver can see it; the tunnel reading is this study's play.
 
 Light bends where its speed changes. Looking up out of water, the whole sky fits in a disc

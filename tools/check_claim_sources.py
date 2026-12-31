@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hold the claims table's citations and the study's toy references to things that exist.
 
-The 219-row claims table in docs/source/91_claims.md names, for each claim, the source
+The claims table in docs/source/91_claims.md names, for each claim, the source
 it rests on: a published paper, a toy of this study, a tool, or a derivation. Nothing
 checked that those names resolve. A claim whose source was renamed in the sources list,
 or whose toy was renumbered, would read as supported and point at nothing.
@@ -12,8 +12,8 @@ This gate checks three things and fails on the first two.
    A cell can hold several citations separated by semicolons, so each group is read on
    its own and each year is paired with the names in front of it inside that group.
 2. Every "toy N.M" reference, in the claims table and in every other page, points at a
-   toy that is on disk. The study makes 628 of these references, and a renumbered toy
-   would break them silently.
+   toy that is on disk. The study makes over a thousand of these references, and a
+   renumbered toy would break them silently.
 3. It then reports, without failing, the sources list's own entries that nothing else in
    the study names, the toys' and tools' own docstrings included. Some of those are background the study uses without citing, which
    it says so of in the sources list itself for Gabor and the method of images. Others
@@ -126,7 +126,7 @@ def uncited_sources():
             continue
         surname = name.group(1)
         if (surname in NOT_AN_AUTHOR or surname in CITED_ANOTHER_WAY
-                or surname in corpus or surname.rstrip("'s") in corpus):
+                or surname in corpus or surname.removesuffix("'s") in corpus):
             continue
         out.append((number, surname, year.group(0), stripped[:76]))
     return out

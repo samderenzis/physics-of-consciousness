@@ -1,4 +1,4 @@
-"""Level 3 - do stars have individuality? The pulse shapes of 43,623 real pulsing stars.
+"""Level 5 - do stars have individuality? The pulse shapes of 43,623 real pulsing stars.
 Status: [Contested]; the measure is Proposed here.
 
 A pulsing star's light curve has a shape, given by five numbers: its height, and the strength

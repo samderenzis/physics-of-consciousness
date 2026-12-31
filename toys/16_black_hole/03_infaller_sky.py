@@ -85,10 +85,11 @@ def price_block():
     print("  because near-horizon physics is Rindler and the mass has dropped out.")
     for label, T in (("body heat, 310 K", T_BODY), ("one electronvolt", T_BOND)):
         rho, ag, dt = unruh_height(T)
-        print(f"  {label:20s} rho {rho:10.4g} m   pull {ag:10.3g} g   crossed in free fall in {dt:9.3g} s")
+        print(f"  {label:20s} rho {rho:10.4g} m   pull {ag:10.3g} g   crossed, if dropped from rest there, in {dt:9.3g} s")
     print("  A neuron's cell body is 10 to 25 um, so the layer where the vacuum is as warm as")
     print("  the body is a tenth of one cell thick, and the layer that breaks a bond is 31 nm,")
-    print("  about a synaptic cleft. A free-faller crosses the first in 3.9 fs. Whether the")
+    print("  about a synaptic cleft. Dropped from rest at its top, a body crosses the first in")
+    print("  3.9 fs; one falling from far away crosses it far faster still. Whether the")
     print("  horizon is smooth or a firewall therefore cannot change an experience: a synaptic")
     print(f"  delay of 1 ms is {1.0e-3 / unruh_height(T_BODY)[2]:.2g} crossings of the body-heat layer and")
     print(f"  {1.0e-3 / unruh_height(T_BOND)[2]:.2g} of the bond-breaking one. The difference is real, and it is")

@@ -133,7 +133,7 @@ The planet-wide hum version of model 2 also fails. Two heads 1,000 km apart do s
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|

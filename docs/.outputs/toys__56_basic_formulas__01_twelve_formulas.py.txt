@@ -5,7 +5,7 @@ Twelve known formulas, each with one new term
   integrated information           1             1 same   with beta 2 there are 1.82 subjects, with beta 1 2.59
   gravity collapse               250           250 same   one neuron's 1e9 tubulins need the rate raised 1e+04 times
   linked rhythms                   0             0 same   at twice the pull they turn at 1.73 pulls
-  free energy               1.93e-21      1.93e-21 same   at 5 nats a second the best moment lasts 0.30 s
+  free energy                   1.35          1.35 same   at 5 nats a second the best moment lasts 0.30 s
   higher-order                     2             2 same   keeping 80 % a level, it falls below 0.5 after 7 levels
   recurrent loop                  10            10 same   a signal that comes back turned by 30 degrees echoes 2.0 times, not 10
   quantum lifetime             5e-20         5e-20 same   25 ms at body heat needs a gap of 1.09 eV

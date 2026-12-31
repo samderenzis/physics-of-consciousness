@@ -14,7 +14,7 @@ Non-rotating (Schwarzschild) hole of mass $M$:
 
 $$r_s=\frac{2GM}{c^2},\qquad \tau_{\rm in}=\frac{2}{3}\frac{r_s}{c},\qquad \tau_{\max}=\frac{\pi GM}{c^3}$$
 
-- $r_s$: horizon radius; $\tau_{\rm in}$: proper time from horizon to singularity for a fall from rest far away; $\tau_{\max}$: the longest anyone can last inside, reached by falling from rest just above the horizon. Firing rockets shortens it (Lewis & Kwan 2007, arXiv:0705.1029).
+- $r_s$: horizon radius; $\tau_{\rm in}$: proper time from horizon to singularity for a fall from rest far away; $\tau_{\max}$: the longest anyone can last inside, reached by falling from rest just above the horizon. Rockets can't beat it, but they can help: someone who fell from far away has only $\tau_{\rm in}$, and by firing just enough and then coasting can stretch it towards $\tau_{\max}$, up to 2.4 times longer. Firing on past that point shortens it again (Lewis & Kwan 2007, arXiv:0705.1029).
 
 Tides (geodesic deviation, radial free fall):
 
@@ -34,19 +34,19 @@ Bekenstein bound on the information any brain can hold (radius $R$, energy $E$):
 
 ### Extrapolated properties: what the numbers say about a falling mind
 
-- **[P]** **Size decides everything.** For a 10 $M_\odot$ hole, the tidal gradient reaches the strain at which nerve function is measurably impaired at about 85 $r_s$, far outside the horizon: the brain stops working before it crosses. Crossing with the brain still working needs an intermediate-mass hole of a few thousand $M_\odot$, and crossing without feeling the tides at all needs some $4\times10^4\,M_\odot$ (toy 16.2). **Derived here** from the thresholds below. For Sagittarius A* there are 28 s of ordinary experience inside; for M87*, about 12 hours; for TON 618, about 3 days if it has $4\times10^{10}\,M_\odot$, as toys 16.1 and 16.5 assume, and about 5 at the more often quoted $6.6\times10^{10}$.
-- **[P]** **A universal last tenth of a second.** Whatever the mass, once the stretch is first felt (1 g across the body, a pull of 161 N at the waist, 23 % of a 70 kg body's weight, **derived here** rather than cited) about 286 ms remain. The brain's own thresholds come much later: taking Bain and Meaney's (2000) strain thresholds for white-matter injury and Budday et al.'s (2017) shear modulus for human brain tissue, the first measured loss of nerve function (Lagrangian strain 0.13) leaves 61 ms, the optimal impairment threshold (0.18) leaves 52 ms, and liberal morphological damage (0.34) leaves 38 ms, so the whole tidal finale lasts about 23 ms (toy 16.2). Conscious access takes about 0.3 s (section 5), a factor of 13 longer, so on brain-based views the damage is **never registered**. Nor is the stretching, on the broadcast view: from the first felt tide to the first loss of nerve function is 286 less 61 ms, or 225 ms, short of the 270 to 300 ms a broadcast needs. A feedback loop of about 135 ms would allow one such moment, so the two views differ here (section 47). Versions before 1.9.0 allowed one moment on every view. **Proposed here.**
+- **[P]** **Size decides everything.** For a 10 $M_\odot$ hole, the tidal gradient reaches the strain at which nerve function is first measurably impaired at about 95 $r_s$ (85 at the best-fit threshold), far outside the horizon: the brain stops working before it crosses. Crossing with the brain still working needs a hole of about 9,300 $M_\odot$ or more (7,400 to 14,000 with the spread in tissue stiffness, section 47), and crossing without feeling the tides at all needs some $4\times10^4\,M_\odot$ (toy 16.2). **Derived here** from the thresholds below. For Sagittarius A* there are 28 s of ordinary experience inside; for M87*, about 12 hours; for TON 618, about 3 days if it has $4\times10^{10}\,M_\odot$, as toys 16.1 and 16.5 assume, and about 5 at the more often quoted $6.6\times10^{10}$.
+- **[P]** **A universal last tenth of a second.** Whatever the mass, once the stretch is first felt (1 g across the body, a pull of 161 N at the waist, 23 % of a 70 kg body's weight, **derived here** rather than cited) about 286 ms remain. The brain's own thresholds come much later: taking Bain and Meaney's (2000) strain thresholds for white-matter injury and Budday et al.'s (2017) shear modulus for human brain tissue, the first measured loss of nerve function (Lagrangian strain 0.13) leaves 61 ms, the optimal impairment threshold (0.18) leaves 52 ms, and liberal morphological damage (0.34) leaves 38 ms, so the whole tidal finale lasts about 23 ms (toy 16.2). Conscious access takes about 0.3 s (section 5), a factor of 13 longer, so on brain-based views the damage is **never registered**. Nor is the stretching, on the broadcast view: from the first felt tide to the first loss of nerve function is 286 less 61 ms, or 225 ms, short of the 270 to 300 ms a broadcast needs. A feedback loop of about 135 ms would allow one such moment, so the two views differ here (section 47). **Proposed here.**
 - **[E]** **A tunnel only for those who hover.** An observer holding position just above the horizon sees the entire outside sky shrink into a small, blueshifted disc overhead (half-angle 14.8° and blueshift 10 at $1.01\,r_s$; 1.5° and 100 at $1.0001\,r_s$): a bright light at the end of a dark tunnel. A free-faller sees the opposite: at the horizon the sky still reaches 138° from the zenith, and near the singularity almost every image is squeezed into a band round the horizontal, a ring rather than a tunnel (toy 16.3; Hamilton & Polhemus 2010, arXiv:1012.4043).
 
-- **[P]** **Nobody can be where the tunnel is.** Holding station is not free: the proper acceleration needed at $r=x\,r_s$ is $a=c^4/(4GMx^2\sqrt{1-1/x})$, so for a given tolerance the hole must be at least $M=c^4/(4Gax^2\sqrt{1-1/x})$. At the 14.8° disc, the view that actually looks like the reported tunnel, a 10 $M_\odot$ hole demands $1.5\times10^{12}$ g, and staying within the 46 g that a person is recorded as taking (NASA's *History of Research in Space Biology and Biodynamics*, part IV, for runs lasting 0.15 to 0.42 s; Stapp 1955) needs $3.3\times10^{11}\,M_\odot$. M87*, whose mass is weighed rather than inferred from line widths, is 51 times too small, and the largest masses claimed for any hole, of order $10^{11}\,M_\odot$, are still short by about 3. Even hovering at $1.5\,r_s$, where the sky still fills the whole upper hemisphere and there is no tunnel yet, needs $2.6\times10^{10}\,M_\odot$. **Derived here** (toy 16.3). So the one place in physics where a dark tunnel with a bright light at its end is a real optical fact is a place no body can occupy, in any hole that exists. The resemblance to the near-death reports of section 17 stays a resemblance.
+- **[P]** **Nobody can be where the tunnel is.** Holding station is not free: the proper acceleration needed at $r=x\,r_s$ is $a=c^4/(4GMx^2\sqrt{1-1/x})$, so for a given tolerance the hole must be at least $M=c^4/(4Gax^2\sqrt{1-1/x})$. At the 14.8° disc, the view that actually looks like the reported tunnel, a 10 $M_\odot$ hole demands $1.5\times10^{12}$ g, and staying within the 46 g that a person is recorded as taking (NASA's *History of Research in Space Biology and Biodynamics*, part IV, for runs lasting 0.15 to 0.42 s; Stapp 1955) needs $3.3\times10^{11}\,M_\odot$. M87*, whose mass is weighed rather than inferred from line widths, is 51 times too small, and the largest masses claimed for any hole, of order $10^{11}\,M_\odot$, are still short by about 3. Even hovering at $1.5\,r_s$, where the sky still fills the whole upper hemisphere and there is no tunnel yet, needs $2.6\times10^{10}\,M_\odot$. **Derived here** (toy 16.3). So the one place in physics where a dark tunnel with a bright light at its end is a real optical fact is a place no body can occupy, in any hole known. The resemblance to the near-death reports of section 17 stays a resemblance.
 - **[E]** **The frozen image is a record, not a slowed mind.** The outside observer's view slows and fades: each photon from the infaller arrives with 100 times less energy, and the infaller's clock appears 100 times slower, every $9.2\,r_s/c$ of far-observer time ($2\ln100$, toy 16.1). The total light of a collapsing body, dominated by light that lingers near the circular photon orbit at $3\,GM/c^2$, fades more slowly: $L\propto e^{-\lambda t}$ with $\lambda=c^3/(3\sqrt3\,GM)$ the rate at which that orbit is unstable, so the light falls about 100 times every $12\,r_s/c$ ($e^{24/3\sqrt3}=101$; 1.2 ms for a 10-solar-mass hole, 8.9 days for M87*). Toy 16.1 obtains $\lambda$ by finite differences from the null circular-orbit condition $(\mathrm{d}r/\mathrm{d}t)^2=f^2(1-b^2f/r^2)$, agreeing with the closed form to one part in $10^8$, so the study derives this instead of citing a textbook for it. **Derived here.** Nothing about the infaller's own experience slows; the two clocks describe different things.
 - **[E]** **The crossing itself is too fast to be an event for a mind, and the only number here with no mass in it.** The horizon is an outgoing null surface, and a null surface sweeps past at $c$ in every frame, so the proper time between one end of a rigid span crossing and the other is its length over $c$: 0.67 ns for a head 0.2 m front to back, 6.0 ns for a body, the same for a 10 $M_\odot$ hole and for TON 618 (**derived here**, toy 16.1). A synaptic delay is 1.5 million head crossings long, a gamma cycle 37 million, workspace ignition 450 million.
 
 - **[E]** **How close a body can get before the vacuum itself is hot, and the mass cancels.** Near any horizon the physics is Rindler, so an observer at proper height $\rho$ reads the vacuum at $T=\hbar c/(2\pi k_B\rho)$ with pull $a=c^2/\rho$, and $M$ has dropped out. The layer where the vacuum is as warm as a body, 310 K, sits 1.18 µm above the horizon of a 10 $M_\odot$ hole and 1.18 µm above TON 618's: a tenth of one neuron's cell body, which is 10 to 25 µm. The layer where it carries an electronvolt, enough to break a bond, is 31 nm, about a synaptic cleft. **Derived here** (toy 16.3).
 
-- **[P]** **So a firewall would not be felt, though it would still cost the interior.** A free-faller crosses the body-heat layer in 3.9 fs and the bond-breaking layer in 0.1 fs. A synaptic delay is $2.6\times10^{11}$ crossings of the first and $9.5\times10^{12}$ of the second, so a brain has no more warning of a maximal firewall than of a smooth horizon: whatever is there, the ending arrives twelve orders faster than anything the brain can register, and nobody burns in any sense they could report. What the firewall question does decide is how much experience there is at all, because a firewall forfeits the whole interior stretch $\tau_{\rm in}$. That is worth nothing for a stellar-mass hole, where the tides have already stopped the brain outside, 28 s at Sagittarius A* and about 12 hours at M87*. **Proposed here.** So the stake in the smoothness question is hours of experience for the largest holes and none for the small ones, and in no case the experience of the surface itself.
+- **[P]** **So a firewall would not be felt, though it would still cost the interior.** Someone let go from rest at the top of the body-heat layer crosses it in 3.9 fs, and the bond-breaking layer in 0.1 fs. Those are the longest cases: a fall from far away takes only about $\rho^2/4r_sc$, some $4\times10^{-26}$ s at 10 $M_\odot$. A synaptic delay is at least $2.6\times10^{11}$ crossings of the first and $9.5\times10^{12}$ of the second, so a brain has no more warning of a maximal firewall than of a smooth horizon: whatever is there, the ending arrives at least eleven orders faster than anything the brain can register, and nobody burns in any sense they could report. What the firewall question does decide is how much experience there is at all, because a firewall forfeits the whole interior stretch $\tau_{\rm in}$. That is worth nothing for a stellar-mass hole, where the tides have already stopped the brain outside, 28 s at Sagittarius A* and about 12 hours at M87*. **Proposed here.** So the stake in the smoothness question is hours of experience for the largest holes and none for the small ones, and in no case the experience of the surface itself. It is a stake for the far future: the argument for firewalls is about old holes, and no hole today is old enough to have one (see below).
 
-- **[P]** **So whatever a horizon does to a mind, it does not do it at the horizon.** Every theory in this study runs on something slower than a microsecond, so none of them can mark the crossing, and nothing in any of them changes at it. The damage in this section is done by tides, which are gradual and depend on the mass, and by the cut in what can be reached, which is a change in the exterior and not a change in the brain. A theory that claimed the crossing itself did something to experience would be claiming an effect six orders faster than its own fastest process.
+- **[P]** **So whatever a horizon does to a mind, it does not do it at the horizon.** Every theory in this study gives a moment of experience milliseconds or more, so none of them can mark the crossing, and nothing in any of them changes at it. The damage in this section is done by tides, which are gradual and depend on the mass, and by the cut in what can be reached, which is a change in the exterior and not a change in the brain. A theory that claimed the crossing itself did something to experience would be claiming an effect six orders faster than its own fastest process.
 
 - **[C]** **How much information there is to lose, which turns out to be the small part.** A brain-sized region can hold at most $2.9\times10^{42}$ bits (Bekenstein 1981, computed here for 1.4 kg in a sphere of radius 8 cm). A scene as sight delivers one is $10^6$ of those and what a half-hour session can report is $1.8\times10^4$ (section 32), so the physical ceiling sits 38 orders above anything a person could ever say. Swallowing that 1.4 kg raises a 10 $M_\odot$ horizon's entropy by $2.1\times10^{48}$ bits, 740,000 times the brain's own ceiling, so the bits fit with room to spare and the paradox was never about capacity.
 
@@ -82,7 +82,7 @@ Each view's predictions for experience, information and persistence are set out 
 - **[P]** *Free-energy reading (section 6):* after the crossing the infaller still receives light from outside but can never act on it. Its Markov blanket keeps sensory states and loses all active influence on the exterior, a limit case of an agent that can still predict but no longer act on the world. **Proposed here.**
 
 **2. Orch OR and gravity-linked collapse (sections 1, 12).**
-- **[P]** *Experience:* the same as for brain-based views, because Orch OR needs working microtubules. The collapse time $\tau=\hbar/E_G$ depends on the gravitational self-energy of the superposed mass, a local quantity. By the equivalence principle the background field does not change it until the curvature length $c/\sqrt{k}$ approaches the superposition scale. **Proposed here:** that happens only within about $10^{-20}$ s of the singularity, long after the brain has failed.
+- **[P]** *Experience:* the same as for brain-based views, because Orch OR needs working microtubules. The collapse time $\tau=\hbar/E_G$ depends on the gravitational self-energy of the superposed mass, a local quantity. By the equivalence principle the background field does not change it until the curvature length $c/\sqrt{k}$ approaches the superposition scale. **Proposed here:** that happens only within about $2\times10^{-17}$ s of the singularity for a superposition as wide as a tubulin (8 nm), and later still for a narrower one, long after the brain has failed.
 - **[S]** *Information:* here the view differs sharply. Penrose holds that information really is lost in black holes and that this loss is the counterpart of state reduction (Penrose 2010, ch. 3.4). On this view the infaller's quantum information is **destroyed**, Hawking radiation is truly thermal, and there is no Page curve.
 - **[P]** *Persistence:* none.
 - **[S]** *Test:* a demonstration that black hole evaporation is unitary would not refute OR, but it would remove Penrose's link between OR and information loss. Section 1's collapse tests and this section's information question are therefore connected.
@@ -108,9 +108,9 @@ Each view's predictions for experience, information and persistence are set out 
 - **[S]** A recent observer-theoretic argument bears on this split. Combining Wigner's-friend scenarios with Hayden–Preskill cloning, Walleghem (2025, arXiv:2507.05369) sharpens the cloning paradox, closes a loophole in it and derives a no-signalling violation from the firewall argument. **Proposed here:** read alongside the rest of this section, that points the same way as the split above, operations outside leaving the records of observers inside alone. That reading is this study's and not the paper's stated result; only the abstract has been read here, so whether its body supports the reading is open (open check 54).
 
 **7. The tunnel framework (sections 14, 15).**
-- **[P]** *A physical tunnel exists here, for hoverers.* An observer held just above the horizon (by rockets, not free fall) sees a shrinking, blueshifted bright disc overhead, which matches the dark field and bright disc of NDE reports (toy 16.3), though the disc shrinks as the hoverer descends, the opposite of the growing light reported (section 17, trait R3), and no hole large enough to hold a body there exists, as the bullet above prices it. A free-faller sees no tunnel and, near the end, a ring.
+- **[P]** *A physical tunnel exists here, for hoverers.* An observer held just above the horizon (by rockets, not free fall) sees a shrinking, blueshifted bright disc overhead, which matches the dark field and bright disc of NDE reports (toy 16.3), though the disc shrinks as the hoverer descends, the opposite of the growing light reported (section 17, trait R3), and no hole large enough to hold a body there is known, as the bullet above prices it. A free-faller sees no tunnel and, near the end, a ring.
 - **[E]** *Throats:* the spatial slice of an eternal black hole is the Einstein–Rosen bridge, with a throat of radius $r_s$. Unlike section 15's Ellis–Bronnikov throat it cannot be crossed, and ER=EPR keeps it closed to signals (section 14 covers Gao, Jafferis & Wall 2017, arXiv:1608.05687).
-- **[P]** **Proposed here, and corrected in 1.9.0:** the framework predicts no throat experience in a fall. Earlier versions predicted a brief one in the last 290 ms. Toy 15.4's own clock needs 3.6 s to open the throat and about 20 s to pass it, 13 and 70 times too long (toy 47.2).
+- **[P]** **Proposed here:** the framework predicts no throat experience in a fall. Toy 15.4's own clock needs 3.6 s to open the throat and about 20 s to pass it, 13 and 70 times too long (toy 47.2).
 
 </details>
 
@@ -138,9 +138,9 @@ Section 62 asks what light speed means for "real-time" contact at ordinary dista
 
 **What it would mean for the information problem.** Complementarity survives only because no observer can hold both copies of the infaller's information: the copy inside and the copy that will return in Hawking radiation. Hayden and Preskill showed that even the fastest return takes at least the scrambling time, which is just enough to stop one observer collecting both. A mind outside that could read the interior in real time would hold a second copy at once, which would break the no-cloning theorem of quantum mechanics. **Proposed here:** real-time telepathy out of a black hole is consistent with unitary quantum mechanics only if it carries no information, that is, a correlation that cannot be used to learn what is inside (section 24's Bell-type case). A channel that does carry information out would mean that either quantum mechanics or the horizon is not what physics now says.
 
-**What a horizon settles that distance cannot.** Sections 22 and 13 priced every carrier against fall-off, and fall-off is the bound that bites hardest: the field a brain puts on a head across the Earth is already 98,600 times under what cortex could resolve for a channel of ten bits a second. But the case this Part assumes is a channel with no fall-off at all, and against that the whole of section 22's arithmetic is silent, because every line of it divides by a distance. A horizon is the one place where the question can still be put. Nothing crosses it outward, whatever the coupling, so a channel that reaches out of a hole is signalling in the strict sense and contradicts general relativity's definition of the surface, not merely its numbers. A channel that respects the horizon is a no-signalling one, of the kind entanglement already is, and cannot carry a message in flat space either. **Established** for the causal structure, **[C]** for the split.
+**What a horizon settles that distance cannot.** Sections 22 and 13 priced every carrier against fall-off, and fall-off is the bound that bites hardest: the field a brain puts on a head across the Earth is already 98,600 times under what cortex could resolve for a channel of ten bits a second. But the case assumed here is a channel with no fall-off at all, and against that the whole of section 22's arithmetic is silent, because every line of it divides by a distance. A horizon is the one place where the question can still be put. Nothing crosses it outward, whatever the coupling, so a channel that reaches out of a hole is signalling in the strict sense and contradicts general relativity's definition of the surface, not merely its numbers. A channel that claims to be instant and still respects the horizon is a no-signalling one, of the kind entanglement already is, and cannot carry a message in flat space either. A channel that keeps to light speed is a different matter, however little it fades: a radio beam respects the horizon and carries messages perfectly well. **Established** for the causal structure, **[C]** for the split.
 
-- **[C]** **The horizon reaches section 22's conclusion by a route with no numbers in it.** Section 22 ruled out a usable channel by pricing carriers, receivers and rates, all of which depend on parameter values a defender can dispute. The horizon argument depends on none of them: either the channel crosses, in which case the exterior can learn the interior and the horizon is not a horizon, or it does not, in which case it obeys no-signalling and carries no message. Two independent routes to the same place is the strongest form this study's argument takes.
+- **[C]** **So the horizon closes one door and leaves another.** Against an instant link it needs none of section 22's numbers, which a defender can dispute: if the link crosses, the horizon is not a horizon, and if it doesn't, it carries no message. Against a light-speed link that never fades it says nothing, and that case still rests on section 22's prices and section 62's tests.
 
 - **[P]** **A rate that did not redshift would be the signature.** Anything carried through spacetime slows with the sender's depth in a gravitational well, so a sender hovering at $1.001\,r_s$ who thinks at 10 bits a second delivers 0.32 bits a second to a distant receiver (toy 16.1). A channel with no fall-off has no reason to redshift, so the two readings differ in a quantity that is in principle measurable. In practice the Earth-scale version of that difference is $5\times10^{-9}$ bits a second between the surface and a GPS orbit, which is why this is an argument here and not an experiment.
 
@@ -155,7 +155,7 @@ Section 62 asks what light speed means for "real-time" contact at ordinary dista
 Suppose a mind, or a link between minds, were not bent, redshifted or slowed by a black hole the way light is. What would that mean?
 
 - **[E]** **The equivalence principle says everything with energy is bent.** In general relativity, gravity acts on all energy and momentum the same way, which is why light bends at all. The MICROSCOPE satellite found that titanium and platinum fall at the same rate to within about $10^{-15}$ ($\eta=[-1.5\pm2.3_{\rm stat}\pm1.5_{\rm syst}]\times10^{-15}$; Touboul et al. 2022), and Weinberg (1964) showed that any particle that couples to gravity at all must, at low energies, couple with the same strength. So anything unaffected by curvature carries no energy and no momentum.
-- **[P]** **Then it cannot push the brain.** Something with no energy or momentum cannot change which state a brain is in without breaking energy conservation, so a consciousness immune to gravity runs straight into the interaction problem: how does it affect the brain, or the brain affect it? Two readings escape. It could affect nothing (epiphenomenalism) or carry only correlations with no exchange, as entanglement does.
+- **[P]** **Then it cannot push the brain.** Something with no energy or momentum cannot change which state a brain is in without breaking energy conservation, so a consciousness immune to gravity runs straight into the interaction problem: how does it affect the brain, or the brain affect it? Two readings escape. It could affect nothing (epiphenomenalism) or carry only correlations with no exchange, as entanglement does. Section 52 works out a third, a steer that turns motion without ever pushing it, at the price of a new law.
 - **[P]** **A black hole as a natural test.** If any genuine link between minds ignored lensing, redshift and time dilation, that would be evidence of a channel outside spacetime (sections 18, 21, 23 and 24). In principle a remote viewer describing a source seen through a gravitational lens would report the source's own changes with no lens delay, while a light-bound viewer would report each lensed image with its own delay. In practice the solar timing test of section 62 is the one that can be run.
 - **[E]** **How tight the limits are.** No experiment has compared a conscious with an unconscious body, but the brain is ordinary matter (water, ions, lipids), and ordinary matter obeys the equivalence principle to about one part in $10^{15}$. Any non-gravitating part of a mind would have to be something other than the brain's matter.
 
@@ -197,8 +197,8 @@ The consciousness claims cannot be tested directly; the physics they rest on can
 - **[C]** **Is evaporation unitary?** If unitarity is established beyond the simplified models, Penrose's coupling of OR to information loss fails (view 2). If information loss were shown, the "returned bits" of views 1, 3 and 4 fail.
 - **[E]** **Shadow and horizon scale.** Event Horizon Telescope images of M87* and Sagittarius A* match the Kerr shadow size (EHT 2019, arXiv:1906.11238), supporting the clocks used here for large holes.
 - **[P]** **Internal consistency.** Any origin view that requires one global description of who is conscious where must survive complementarity: two descriptions of one infaller that no observer can compare. Views that cannot accommodate this (IIT's intrinsic-existence axiom is the main candidate) face a theoretical, not experimental, falsifier. **Proposed here.**
-- **[P]** **The universal finale.** For brain-based views the time from first feeling the tides to the end is about 290 ms for any mass, and the time from the brain's first measured impairment to the end is about 61 ms. Both hold only for a fall from rest far away, both inherit the factor of 1.6 either way in the brain's measured shear modulus, and neither can ever be checked by report.
-- **[P]** **What would overturn the tunnel verdict.** The threshold mass scales as $1/a$, so the verdict flips only if a body could hold station under $10^2$ to $10^3$ times the 46 g on record, or if a hole of $3\times10^{11}\,M_\odot$ turned up. Both fail by a wide margin rather than narrowly, which is what makes this a verdict and not an estimate (toy 16.3).
+- **[P]** **The universal finale.** For brain-based views the time from first feeling the tides to the end is about 290 ms for any mass, and the time from the brain's first measured impairment to the end is about 61 ms. Both hold only for a fall from rest far away, and neither can ever be checked by report. The second runs from 49 to 92 ms over the brain's measured shear modulus; the first does not depend on it.
+- **[P]** **What would overturn the tunnel verdict.** The threshold mass scales as $1/a$, so the verdict flips only if a body could hold station under about 230 g at TON 618 or 2,350 g at M87*, against the 46 g on record, or if a hole of $3\times10^{11}\,M_\odot$ turned up. The first is 5 to 51 times beyond the record, and the record is the peak of a run that lasted under two seconds and not a pull anyone held, so the real gap is wider. The second is 3 to 5 times beyond the heaviest holes claimed. That is a clear shortfall and not an enormous one (toy 16.3).
 - **[E]** **A test of the parameter-free height.** $\rho=\hbar c/(2\pi k_B T)$ is the Unruh relation $T=\hbar a/(2\pi c k_B)$ rearranged, so an analogue-gravity measurement of Unruh-like radiation at a different coefficient would break it, and a confirmation at the standard coefficient leaves it as it stands. Nothing about brains is at stake in that test, only the height at which the vacuum bites.
 - **[C]** **What is at risk in the scrambling identity.** $(4/\pi)\ln S$ is algebra once $t_{\rm scr}=(\beta/2\pi)\ln S$ and $\tau_{\max}=\pi GM/c^3$ are granted, so only the fast-scrambling conjecture is exposed. A scrambling time below that bound would cut the factor; it would have to fall by more than 200 before a mind could be mixed in while still alive.
 
@@ -207,7 +207,7 @@ The consciousness claims cannot be tested directly; the physics they rest on can
 - **Textbook.** **[E]** The clocks, tides and optics are textbook general relativity, checked in toys 16.1 to 16.3 against standard results (Lewis & Kwan 2007; Hamilton & Polhemus 2010).
 - **Peer-reviewed.** **[C]** Gravitational entropy calculations now reproduce a Page curve, which supports unitary evaporation and the "information returns" answer (Penington 2020, arXiv:1905.08255; Almheiri, Engelhardt, Marolf & Maxfield 2019, arXiv:1905.08762; review Almheiri et al. 2021, arXiv:2006.06872).
 - **Peer-reviewed.** **[E]** Hayden–Preskill and fast-scrambling results give the returned-information picture a quantitative form (toy 16.4; arXiv:0708.4025, 0808.2096).
-- **Preprint.** **[S]** Walleghem (2025, arXiv:2507.05369) sharpens the cloning paradox with an observer-based argument. Read beside this section it suggests that what happens to infallers cannot be altered from outside, which is this study's reading and not the paper's stated result (abstract read, open check 54).
+- **Preprint.** **[S]** Walleghem (2025, arXiv:2507.05369) sharpens the cloning paradox with an observer-based argument; view 6 above says what this study reads into it (abstract read, open check 54).
 - **Expert statement.** **[C]** The 46 g figure and the 0.15 to 0.42 s run durations come from NASA's *History of Research in Space Biology and Biodynamics*, part IV, reporting the Holloman and Edwards deceleration programme. Secondary accounts give 46.2 g as the *peak* of Stapp's December 1954 run, over a slowdown of about 1.4 s, which is not the quoted duration range; how the peak and those durations fit together has not been established here, and the figure is a peak survived once by one man, not a general human tolerance (open check 54); Stapp's own papers (1955, 1957) are listed there and were not read for this study (open check 29).
 - **Textbook.** **[E]** The hovering acceleration, the Tolman factor and the Unruh relation behind the 1.18 µm layer are standard relativity, recomputed in toy 16.3; the identity $\rho=\hbar c/(2\pi k_BT)$ is the Unruh formula rearranged and carries no new physics.
 
@@ -215,15 +215,15 @@ The consciousness claims cannot be tested directly; the physics they rest on can
 
 - **Untestable at the core.** No outside observer can ever receive evidence of the infaller's experience, so the comparison between origin views is conceptual. This section ranks views by consistency, not by data.
 - **The physics is unsettled.** Complementarity, firewalls, islands and fuzzballs disagree on the one point that matters most here: whether anything happens at the horizon. The island results are computed mostly in two-dimensional and anti-de Sitter models, not in our universe.
-- **The thresholds now come from the injury literature, with their spread.** Earlier drafts used three illustrative values (1 g, 30 g, 10 kPa) marked **Placeholder**. The two injury values are replaced by Lagrangian strain thresholds measured in vivo on the guinea pig optic nerve (Bain and Meaney 2000: 0.13 conservative, 0.18 optimal and 0.28 liberal for electrophysiological impairment; 0.14, 0.21 and 0.34 for morphological damage), converted to a tidal gradient with the shear modulus of human brain tissue (Budday et al. 2017: 0.4 to 1.4 kPa, so $E=3G$ is 1.2 to 4.2 kPa; at a Poisson's ratio of 0.45 rather than the incompressible limit it is 2.9$G$, 3.3 per cent lower, which the quoted spread already covers). Two things that transfer assumes should be said plainly. The strains were not measured in the injured animals but inferred from a separate calibration of displacement against stretch, and they come from one tissue in one species under dynamic stretch, where a tidal load is slow; the Budday figure is a fitted hyperelastic parameter rather than a relaxed modulus for slow loading, and brain tissue is viscoelastic, so neither number is the one a slow load really wants. That modulus range is the dominant uncertainty: it puts the first-impairment gradient between 53 and 187 s$^{-2}$ against 120 s$^{-2}$ at the midpoint, and every time quoted scales as $1/\sqrt{k}$, so the 61 ms could be 44 to 92 ms. Two gaps remain: neither paper measures a brain in free fall, and the brain is modelled as a free column of tissue 15 cm long rather than an organ in a skull (settled in the fourth review; was open check 6).
+- **The thresholds come from the injury literature, with their spread.** They are Lagrangian strain thresholds measured in vivo on the guinea pig optic nerve (Bain and Meaney 2000: 0.13 conservative, 0.18 optimal and 0.28 liberal for electrophysiological impairment; 0.14, 0.21 and 0.34 for morphological damage), converted to a tidal gradient with the shear modulus of human brain tissue (Budday et al. 2017: 0.4 to 1.4 kPa, so $E=3G$ is 1.2 to 4.2 kPa; at a Poisson's ratio of 0.45 rather than the incompressible limit it is 2.9$G$, 3.3 per cent lower, which the quoted spread already covers). Two things that transfer assumes should be said plainly. The strains were not measured in the injured animals but inferred from a separate calibration of displacement against stretch, and they come from one tissue in one species under dynamic stretch, where a tidal load is slow; the Budday figure is a fitted hyperelastic parameter rather than a relaxed modulus for slow loading, and brain tissue is viscoelastic, so neither number is the one a slow load really wants. That modulus range is the dominant uncertainty: it puts the first-impairment gradient between 53 and 187 s$^{-2}$ against 120 s$^{-2}$ at the midpoint, and every time quoted scales as $1/\sqrt{k}$, so the 61 ms could be 49 to 92 ms. Two gaps remain: neither paper measures a brain in free fall, and the brain is modelled as a free column of tissue 15 cm long rather than an organ in a skull.
 - **Real holes rotate.** Kerr black holes have an inner (Cauchy) horizon where the classical interior is expected to break down. For a fall along the spin axis, toy 16.1 now gives the proper time between the two horizons: for M87* it is 11.9 h at no spin, 12.7 h at $a=0.5$, 7.5 h at $a=0.9$ and 1.1 h at $a=0.998$. Modest spin barely changes the Schwarzschild numbers; near-maximal spin cuts the trusted interior time about tenfold. Falls off the axis are not computed.
 - **Several mappings are new here.** The IIT, free-energy, awareness and tunnel readings are this study's extrapolations and have not been put forward by those theories' authors.
 - **Hawking radiation cannot start yet.** Every astrophysical hole is colder than the cosmic microwave background, so it is currently growing, not evaporating; the Page times here assume an empty future universe.
-- **One mass in this section has no primary source.** The TON 618 figure of $6.6\times10^{10}\,M_\odot$, used for the sky and scrambling results of toys 16.3 and 16.4, is the widely repeated value, while toys 16.1 and 16.5 take $4\times10^{10}$ for the interior and Page times (a mismatch of 1.65 that this page did not state before 1.9.0); the study has not traced it to a paper that names the object, and masses of that kind usually rest on line-width estimates that Shemmer et al. (2004) themselves warn can be spurious for individual sources. Every conclusion here is anchored on M87* instead, whose mass is measured (open check 30).
+- **TON 618's mass has two published values.** Shemmer et al. (2004) give $6.6\times10^{10}\,M_\odot$ in their Table 2, from the width of the H$\beta$ line, and toys 16.3 and 16.4 use it. Ge et al. (2019) list $4.1\times10^{10}$ in theirs, and toys 16.1 and 16.5 use $4\times10^{10}$. So numbers for that hole can differ by a factor of 1.6 between toys. Both are estimates from line widths. Every conclusion here is anchored on M87* instead, whose mass is measured.
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -231,11 +231,11 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 ### In light of the others
 
-**What only this view says.** A stress test where the physics is exact: tides, clocks, scrambling and the Page time fix what any view must predict for a mind falling into a black hole. Three of its results need no mass at all, and so hold for every hole there is: the crossing takes a body's length over $c$, the vacuum reads body heat 1.18 µm up, and scrambling outlasts the interior by $(4/\pi)\ln S$. It is the only section where two valid descriptions (inside and outside, complementarity) disagree about where a mind's information is.
+**What only this view says.** A stress test where the physics is exact: tides, clocks, scrambling and the Page time fix what any view must predict for a mind falling into a black hole. Two of its results need no mass at all, and so hold for every hole there is: the crossing takes a body's length over $c$, and the vacuum reads body heat 1.18 µm up. A third barely depends on it: scrambling outlasts the interior by $(4/\pi)\ln S$, 232 times at ten suns and 289 at the largest. It is the only section where two valid descriptions (inside and outside, complementarity) disagree about where a mind's information is.
 
 **What it shares.** Penrose's information loss (section 1); a scrambler's high $\Phi$ (section 2); the roughly 0.3 s access time of section 5 behind "the last 0.3 s"; the Markov blanket at a boundary (section 6); the ultimate no-report case (section 10); the Page curve and holographic codes (section 12). Recovering an infaller's information from Hawking radiation is the same problem as reading the past from Earth's thermal traces (section 18, M4). Smolin's universes are born in black holes (section 19). Section 62's light-speed analysis of real-time telepathy and remote viewing is carried here to the horizon, where outward contact is impossible; the no-signal options of sections 18, 21, 23 and 24 are the only ones that survive inside, and extra dimensions give no way out (section 23).
 
-**Where it conflicts.** Section 2: IIT needs one fact about which substrate is conscious, while complementarity gives two. Section 1: unitarity against information loss. Section 17: the hovering observer's disc shrinks as it descends, so the hovering view (section 17) matches the reports only in part, and there is a second gap, that no hole is massive enough for a body to be held where the disc appears.
+**Where it conflicts.** Section 2: IIT needs one fact about which substrate is conscious, while complementarity gives two. Section 1: unitarity against information loss. Section 17: the hovering observer's disc shrinks as it descends, so the hovering view (section 17) matches the reports only in part, and there is a second gap, that no known hole is massive enough for a body to be held where the disc appears.
 
 ### Toys
 
@@ -259,7 +259,8 @@ ESTABLISHED GENERAL RELATIVITY (Schwarzschild black hole, no rotation):
   * proper time from horizon to singularity, falling from rest far away
                               tau_in = (2/3) r_s / c
   * the longest anyone can survive inside, by falling from rest at the
-    horizon (rockets only shorten it; Lewis & Kwan 2007)
+    horizon (rockets only shorten that path; someone who fell from far away
+    can use them to come closer to it; Lewis & Kwan 2007)
                               tau_max = pi G M / c^3 = (pi/2) r_s / c
   * seen from far away, the infaller's light is redshifted by a factor that
     grows like exp(t / (2 r_s / c)): the image freezes and fades at the
@@ -687,8 +688,6 @@ def main(quick=False):
           f"{finale:.0f} ms,")
     print(f"  against the ~300 ms that conscious access takes (section 5): a factor of "
           f"{300 / finale:.0f} too short.")
-    print("  Earlier drafts put the finale at 290 ms, from an unsourced 1 g threshold;")
-    print("  the sourced thresholds make it shorter, which only strengthens the point.")
     print()
 
     # Minimum mass for a crossing at each threshold: k(r_s) = c^6 / (4 G^2 M^2).
@@ -711,8 +710,8 @@ def main(quick=False):
         print(f"{hname:8s} k(horizon) = {2 * G * M / rs**3:9.3g} s^-2")
         print("         " + "; ".join(parts))
     print()
-    print("A 10 Msun hole tears the brain apart about 85 r_s outside its horizon. Crossing")
-    print("with the brain working needs an intermediate-mass hole of a few thousand Msun,")
+    print("A 10 Msun hole stops the brain working about 85 to 95 r_s outside its horizon. Crossing")
+    print("with the brain working needs a hole of about 9,300 Msun or more,")
     print("and crossing without feeling the tides at all needs some 4 x 10^4 Msun.")
 
     ms = np.logspace(0, 11, 200)
@@ -721,8 +720,8 @@ def main(quick=False):
     lines = [("felt (derived here)", k_felt)] + [(n, k_for_strain(e)) for n, e in STRAINS.items()]
     fig, ax = plt.subplots(1, 2, figsize=(11, 4))
     ax[0].loglog(ms, 2 * G * M / rs**3, label="gradient at the horizon")
-    for name, k in lines:
-        ax[0].axhline(k, ls=":", lw=0.9, label=name)
+    for i, (name, k) in enumerate(lines, 1):
+        ax[0].axhline(k, ls=":", lw=1.2, color=f"C{i}", label=name)
     ax[0].fill_between(ms, k_for_strain(0.13, E_LOW), k_for_strain(0.34, E_HIGH),
                        color="0.8", alpha=0.4, label="injury band (modulus range)")
     ax[0].set(xlabel="black hole mass (Msun)", ylabel="k (s^-2)",
@@ -760,8 +759,6 @@ FROM THE INJURY LITERATURE - brain tissue thresholds
   morphological damage (eps 0.34)      314 (139 to  488)          918     37.6 ms
   The whole tidal finale, first impairment to morphological damage, lasts 23 ms,
   against the ~300 ms that conscious access takes (section 5): a factor of 13 too short.
-  Earlier drafts put the finale at 290 ms, from an unsourced 1 g threshold;
-  the sourced thresholds make it shorter, which only strengthens the point.
 
 Smallest hole whose horizon is still below each threshold
   felt (derived here)              M >  4.35e+04 Msun
@@ -776,8 +773,8 @@ Sgr A*   k(horizon) =  0.000557 s^-2
 M87*     k(horizon) =  2.44e-10 s^-2
          felt at 0.000355 r_s (inside); first impairment at 0.000127 r_s (inside); optimal impairment at 0.000114 r_s (inside); morphological damage at 9.19e-05 r_s (inside)
 
-A 10 Msun hole tears the brain apart about 85 r_s outside its horizon. Crossing
-with the brain working needs an intermediate-mass hole of a few thousand Msun,
+A 10 Msun hole stops the brain working about 85 to 95 r_s outside its horizon. Crossing
+with the brain working needs a hole of about 9,300 Msun or more,
 and crossing without feeling the tides at all needs some 4 x 10^4 Msun.
 ```
 
@@ -878,10 +875,11 @@ def price_block():
     print("  because near-horizon physics is Rindler and the mass has dropped out.")
     for label, T in (("body heat, 310 K", T_BODY), ("one electronvolt", T_BOND)):
         rho, ag, dt = unruh_height(T)
-        print(f"  {label:20s} rho {rho:10.4g} m   pull {ag:10.3g} g   crossed in free fall in {dt:9.3g} s")
+        print(f"  {label:20s} rho {rho:10.4g} m   pull {ag:10.3g} g   crossed, if dropped from rest there, in {dt:9.3g} s")
     print("  A neuron's cell body is 10 to 25 um, so the layer where the vacuum is as warm as")
     print("  the body is a tenth of one cell thick, and the layer that breaks a bond is 31 nm,")
-    print("  about a synaptic cleft. A free-faller crosses the first in 3.9 fs. Whether the")
+    print("  about a synaptic cleft. Dropped from rest at its top, a body crosses the first in")
+    print("  3.9 fs; one falling from far away crosses it far faster still. Whether the")
     print("  horizon is smooth or a firewall therefore cannot change an experience: a synaptic")
     print(f"  delay of 1 ms is {1.0e-3 / unruh_height(T_BODY)[2]:.2g} crossings of the body-heat layer and")
     print(f"  {1.0e-3 / unruh_height(T_BOND)[2]:.2g} of the bond-breaking one. The difference is real, and it is")
@@ -972,11 +970,12 @@ The price of hovering (proper acceleration to hold station)
 How close a body can get before the vacuum itself is hot (mass cancels)
   rho = hbar c / (2 pi kB T) and a = c^2 / rho, the same above every horizon,
   because near-horizon physics is Rindler and the mass has dropped out.
-  body heat, 310 K     rho  1.176e-06 m   pull    7.8e+21 g   crossed in free fall in  3.92e-15 s
-  one electronvolt     rho  3.141e-08 m   pull   2.92e+23 g   crossed in free fall in  1.05e-16 s
+  body heat, 310 K     rho  1.176e-06 m   pull    7.8e+21 g   crossed, if dropped from rest there, in  3.92e-15 s
+  one electronvolt     rho  3.141e-08 m   pull   2.92e+23 g   crossed, if dropped from rest there, in  1.05e-16 s
   A neuron's cell body is 10 to 25 um, so the layer where the vacuum is as warm as
   the body is a tenth of one cell thick, and the layer that breaks a bond is 31 nm,
-  about a synaptic cleft. A free-faller crosses the first in 3.9 fs. Whether the
+  about a synaptic cleft. Dropped from rest at its top, a body crosses the first in
+  3.9 fs; one falling from far away crosses it far faster still. Whether the
   horizon is smooth or a firewall therefore cannot change an experience: a synaptic
   delay of 1 ms is 2.6e+11 crossings of the body-heat layer and
   9.5e+12 of the bond-breaking one. The difference is real, and it is
@@ -1016,7 +1015,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, rng, savefig, C, G, HBAR, KB  # noqa: E402
+from _common import left_over, np, plt, rng, savefig, C, G, HBAR, KB  # noqa: E402
 
 M_SUN = 1.98847e30
 M_BRAIN = 1.4              # kg
@@ -1137,7 +1136,7 @@ def scrambling_block():
         worst = max(worst, abs(ratio - closed) / closed)
         print(f"  {label:9s} ln S {lnS:7.2f}   t_scr {scramble:10.4g} s   tau_max {tau_max:10.4g} s"
               f"   ratio {ratio:7.1f}")
-    print(f"  the ratio is (4 / pi) ln S at every mass, to {worst:.1e} relative")
+    print(f"  the ratio is (4 / pi) ln S at every mass; difference: {left_over(worst)}")
     print("  In units of the light-crossing time r_s / c the interior lasts pi / 2 = 1.571 and")
     print("  scrambling takes 2 ln S, so the hole never finishes mixing an infaller in before")
     print("  the singularity ends them, by a factor of 232 at 10 Msun rising to 289 at TON 618.")
@@ -1225,7 +1224,7 @@ Scrambling against the interior clock
   Sgr A*    ln S  207.90   t_scr  1.761e+04 s   tau_max      66.54 s   ratio   264.7
   M87*      ln S  222.54   t_scr   2.85e+07 s   tau_max  1.006e+05 s   ratio   283.3
   TON 618   ln S  227.17   t_scr  2.954e+08 s   tau_max  1.021e+06 s   ratio   289.2
-  the ratio is (4 / pi) ln S at every mass, to 2.1e-16 relative
+  the ratio is (4 / pi) ln S at every mass; difference: rounding only
   In units of the light-crossing time r_s / c the interior lasts pi / 2 = 1.571 and
   scrambling takes 2 ln S, so the hole never finishes mixing an infaller in before
   the singularity ends them, by a factor of 232 at 10 Msun rising to 289 at TON 618.
@@ -1235,7 +1234,7 @@ Scrambling against the interior clock
 
 ![where the brain's information goes: Page curve and scrambling](../figures/16_black_hole/04_page_curve_scrambling.png)
 
-*Limits:* Haar-random states of a few qubits as a model of scrambling; no microscopic black hole. The Bekenstein bound is loose by many orders for any real object, so the gap it gives is a floor and not an estimate; the scrambling time uses the fast-scrambling conjecture, which is a conjecture; the bits the horizon gains are counted from the area increase alone, with no claim about which bits they are. The scrambling identity grants the fast-scrambling conjecture and compares a distant clock with the infaller's own, so the ratio is not an invariant; TON 618's mass in that table has no primary source (open check 30).
+*Limits:* Haar-random states of a few qubits as a model of scrambling; no microscopic black hole. The Bekenstein bound is loose by many orders for any real object, so the gap it gives is a floor and not an estimate; the scrambling time uses the fast-scrambling conjecture, which is a conjecture; the bits the horizon gains are counted from the area increase alone, with no claim about which bits they are. The scrambling identity grants the fast-scrambling conjecture and compares a distant clock with the infaller's own, so the ratio is not an invariant; TON 618's mass in that table is Shemmer et al.'s (2004), 1.6 times the later figure that toys 16.1 and 16.5 use.
 
 </details>
 
@@ -1283,7 +1282,7 @@ from _phi import copy_of, majority_of, phi, xor_of  # noqa: E402
 M_SUN = 1.98847e30
 YEAR = 3.156e7
 HOLES = {"10 Msun": 10, "Sgr A*": 4.3e6, "M87*": 6.5e9, "TON 618": 4e10}
-TAU_INJURY = 2 / 3 / np.sqrt(30 * 9.80665 / 1.8)           # from toy 02
+TAU_INJURY = 2 / 3 / np.sqrt(30 * 9.80665 / 1.8)           # 52 ms, as toy 02's optimal strain gives
 
 
 def ledger(m):
@@ -1307,7 +1306,8 @@ def main(quick=False):
         print(f"{name:8s} {L['exp_smooth']:13.3g} s {0:7d} s {L['S_bits']:10.2g} {L['t_page'] / YEAR:8.2g} yr "
               f"{L['t_scr']:8.3g} s {L['t_price']:9.3g} s")
     print("smooth horizon: a stellar-mass hole kills before the horizon (0 s inside); supermassive ones")
-    print("allow seconds to hours of ordinary experience inside, ending in a ~0.3 s tidal finale.")
+    print("allow seconds to days of ordinary experience inside. The tides are first felt about")
+    print("0.29 s from the end and stop the brain about 0.05 to 0.06 s from it (toy 16.2).")
 
     nets = {
         "brain-like (recurrent majority)": [majority_of(1, 2, 3), majority_of(0, 2, 3),
@@ -1365,7 +1365,8 @@ Sgr A*            28.2 s       0 s    2.8e+90    5e+86 yr 1.76e+04 s  1.06e+04 s
 M87*          4.27e+04 s       0 s    6.4e+96  1.7e+96 yr 2.85e+07 s  1.61e+07 s
 TON 618       2.63e+05 s       0 s    2.4e+98    4e+98 yr 1.78e+08 s   9.9e+07 s
 smooth horizon: a stellar-mass hole kills before the horizon (0 s inside); supermassive ones
-allow seconds to hours of ordinary experience inside, ending in a ~0.3 s tidal finale.
+allow seconds to days of ordinary experience inside. The tides are first felt about
+0.29 s from the end and stop the brain about 0.05 to 0.06 s from it (toy 16.2).
 IIT toy Phi, brain-like (recurrent majority)    1.477 bits
 IIT toy Phi, scrambler (parity of others)       1.838 bits
 IIT toy Phi, frozen (each node copies itself)   0.000 bits

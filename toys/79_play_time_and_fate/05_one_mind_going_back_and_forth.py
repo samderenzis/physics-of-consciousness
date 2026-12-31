@@ -1,4 +1,4 @@
-"""Level 1 - Everyone is one mind, going back and forth in time.
+"""Level 5 - Everyone is one mind, going back and forth in time.
 Status: [Speculative] after a remark of Wheeler's about electrons, told by Feynman (1965).
 
 One line runs from the far past to the far future, but doubles back on the way. Cut across it at

@@ -112,9 +112,9 @@ def main():
                             " and a reader cannot use the other pages without it")
 
     # 3. and no measured figure of its own. Section numbers, list ordinals and the three
-    # level numbers are all integers at or below 39, so anything above that, and anything
+    # level numbers are all small whole numbers no larger than the number of sections, so anything above that, and anything
     # carrying a decimal point or a thousands comma, is a quantity and belongs in a section
-    # where a program prints it. A measured figure that happens to be 39 or less would pass
+    # where a program prints it. A measured figure below that would pass
     # this, which is the limit of what counting can do here.
     for name in PAGES:
         body = re.sub(r"\]\([^)]*\)", "]", read(name))

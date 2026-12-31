@@ -1,4 +1,4 @@
-"""Level 2 - The last road: links live only while they are used, and when upkeep runs short one road is left.
+"""Level 4 - The last road: links live only while they are used, and when upkeep runs short one road is left.
 Status: [Proposed here] The rule is a published model of slime-mould networks; space as such a network is this study's play.
 
 Space is a web of 2,500 points scattered in a block, each tied to its neighbours. Something
@@ -151,7 +151,7 @@ def main(quick=False):
     gs = fig.add_gridspec(2, 4, height_ratios=[1, 1])
     for c, (d, name) in enumerate(zip(D, ("full of links", "a few minutes in", "later", "the last roads"))):
         ax = fig.add_subplot(gs[0, c])
-        k = np.argsort(d)
+        k = np.argsort(d, kind="stable")
         k = k[d[k] > 0.05 * d.max()]
         if len(k) > 2500:
             k = g.choice(k, 2500, replace=False)
@@ -164,7 +164,7 @@ def main(quick=False):
         blank(ax)
     v = verdict(film, fine)
     early = travel(block_out(x, e, D[1], near), way, fine)
-    lit = np.argsort(-early[:30].sum((1, 2)))[:3]
+    lit = np.argsort(-early[:30].sum((1, 2)), kind="stable")[:3]
     axs = [fig.add_subplot(gs[1, c]) for c in range(4)]
     strip(axs[:3], early, fine, np.sort(lit), ["early: a glint", "early", "early"])
     strip(axs[3:], film, fine, [20], ["the last roads: dark"])

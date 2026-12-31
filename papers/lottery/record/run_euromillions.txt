@@ -1,0 +1,6 @@
+EuroMillions: 948 draws, 2016-09-27 to 2025-10-28, about 24.71 billion tickets, 39,459 with 4 balls and both stars, 0 draws with none
+  Way 1, as written: lean -1.283 % a ball, give or take 0.307, z -4.18, ceiling -0.778 %
+  Way 2, totals    : lean -0.247 % a ball, give or take 0.378, z -0.65, ceiling 0.381 %
+     3 balls        : lean -0.300 % a ball, give or take 0.314, z -0.96, ceiling 0.222 %
+     2 balls        : lean -0.134 % a ball, give or take 0.290, z -0.46, ceiling 0.348 %
+   2 balls against 4: apart by +0.112, give or take 0.221, z +0.51

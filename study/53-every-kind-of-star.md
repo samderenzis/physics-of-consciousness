@@ -242,7 +242,7 @@ Galaxy                      1.50e-04 W/kg   crossing  7.57e+15 s   pattern lasts
 <summary><b>Level 2: <code>02_four_lives.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - a human life beside three star lives, each stretched to the same length.
+"""Level 2 - a human life beside three star lives, each stretched to the same length.
 Status: [Established] inputs, in round textbook figures.
 
 A star of 25 Suns burns hydrogen for 7 million years and silicon for a day. Stretched to an
@@ -320,14 +320,15 @@ the Sun at 4.57 of about 11 billion years is 33 in an 80-year life
 <summary><b>Level 3: <code>03_crowds_remember.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - does a crowd of stars remember longer than a small one? A small gravity simulation.
+"""Level 3 - does a crowd of stars remember longer than a small one? A small gravity simulation.
 Status: [Contested]; the textbook law is that memory, in crossings, grows as N / ln N.
 
 N equal stars start in the standard smooth cluster (Plummer) with random orbits. Each star's
 orbital energy is a record of how it began, and pulls from passing neighbours scramble it. The
-toy times how fast, in crossings of the cluster. Crowds of up to 128 are run here. The larger
-ones take minutes, were run once with this same code, and are read from
-data/section53_crowds.json; the smaller ones are checked against that file.
+toy times how fast, in crossings of the cluster. Every crowd was run once with this same code and
+is read from data/section53_crowds.json, because such a cluster is chaotic: a difference in the
+last digit between two machines grows until single stars part ways. Crowds of up to 128 are run
+again here and must fade alike, which is as much as chaos allows.
 """
 import json
 import os
@@ -392,19 +393,19 @@ def fade(t, c):
 def main(quick=False):
     stored = {int(k): v for k, v in json.load(open(STORE))["runs"].items()}
     fresh = [32, 64] if quick else [32, 64, 128]
-    print("stars   likeness to the start after 20 crossings   crossings until 1/e is left   run")
-    worst, life = 0.0, {}
+    print("stars   likeness to the start after 20 crossings   crossings until 1/e is left")
+    alike, life = [], {}
     for n in RUNS:
         t, c = np.array(stored[n]["t"]), np.array(stored[n]["c"])
         if n in fresh:
             again = np.array([one(n, s) for s in range(RUNS[n])])[:, :, 1].mean(0)
-            worst, c = max(worst, float(np.abs(again - c).max())), again
+            alike.append(float(np.abs(again - c).max()) < 0.12)
         life[n] = fade(t, c)
-        print(f"{n:5d}   {c[-1]:.3f}   {life[n]:.0f}   {'here' if n in fresh else 'stored'}")
+        print(f"{n:5d}   {c[-1]:.3f}   {life[n]:.0f}")
     x = np.log(list(RUNS))
     got = np.polyfit(x, np.log([life[n] for n in RUNS]), 1)[0]
     law = np.polyfit(x, np.log([n / np.log(n) for n in RUNS]), 1)[0]
-    print(f"largest difference between the runs made here and the stored ones: {worst:.1e}")
+    print(f"crowds run again here: {len(alike)}; fading as the stored ones do, to within 0.12: {sum(alike)}")
     print(f"memory grows as (number of stars) to the power {got:.2f}; the textbook N / ln N gives {law:.2f} over this range")
     if quick:
         return
@@ -429,14 +430,14 @@ if __name__ == "__main__":
 Output of `python run_toys.py 53/03 -v`:
 
 ```text
-stars   likeness to the start after 20 crossings   crossings until 1/e is left   run
-   32   0.248   20   here
-   64   0.287   21   here
-  128   0.402   25   here
-  256   0.515   37   stored
-  512   0.652   54   stored
- 1024   0.772   79   stored
-largest difference between the runs made here and the stored ones: 0.0e+00
+stars   likeness to the start after 20 crossings   crossings until 1/e is left
+   32   0.248   20
+   64   0.287   21
+  128   0.402   25
+  256   0.515   37
+  512   0.652   54
+ 1024   0.772   79
+crowds run again here: 3; fading as the stored ones do, to within 0.12: 3
 memory grows as (number of stars) to the power 0.41; the textbook N / ln N gives 0.80 over this range
 ```
 
@@ -450,7 +451,7 @@ memory grows as (number of stars) to the power 0.41; the textbook N / ln N gives
 <summary><b>Level 4: <code>04_twenty_tests.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - every kind of star, three kinds of group and twelve other things on 20 written tests.
+"""Level 4 - every kind of star, three kinds of group and twelve other things on 20 written tests.
 Status: [Proposed here].
 
 The tests were written before the scoring (data/section53_fixed_rules.md). Scores are one
@@ -520,7 +521,7 @@ def main(quick=False):
     S = shifted(lo, 500 if quick else 10000)
     tot = lo.sum(0)
     print("score out of 20 (range if the unknowns came true), and the middle 95 % when judged scores are shifted")
-    for i in np.argsort(-tot):
+    for i in np.argsort(-tot, kind="stable"):
         a, b = np.percentile(S[:, i], [2.5, 97.5])
         g = "star" if i in STARS else "group" if i in GROUPS else "living" if i in LIVING else "neither"
         print(f"{KINDS[i]:28s} {g:8s} {tot[i]:5.1f}" + (f" to {hi.sum(0)[i]:.1f}" if hi.sum(0)[i] > tot[i] else " " * 8) + f"   {a:.1f} to {b:.1f}")
@@ -631,21 +632,21 @@ Earth without life           neither   11.0           9.5 to 12.5
 Old pulsar                   star      10.0           8.5 to 11.5
 Galaxy                       group     10.0 to 11.0   8.5 to 11.5
 Newborn star                 star       9.5           8.0 to 11.0
-Young pulsar                 star       9.5           8.0 to 11.0
 Sun                          star       9.5           8.0 to 11.0
+Young pulsar                 star       9.5           8.0 to 11.0
+Pulsing star                 star       9.0           7.5 to 10.5
 Red supergiant               star       9.0           7.5 to 10.5
 Feeding pair (dwarf nova)    star       9.0           7.5 to 10.5
-Pulsing star                 star       9.0           7.5 to 10.5
 Red giant                    star       8.5           7.0 to 10.0
 Hot magnetic star            star       8.0           6.5 to 9.5
-Flame                        neither    7.5           6.5 to 9.5
 Red dwarf                    star       7.5 to 8.5   6.0 to 9.5
-Close pair                   group      7.0           5.5 to 9.0
+Flame                        neither    7.5           6.5 to 9.5
 White dwarf                  star       7.0           6.0 to 9.0
 Magnetar                     star       7.0           6.0 to 9.0
+Close pair                   group      7.0           5.5 to 9.0
 Magnetic rock                neither    6.5           5.5 to 8.5
-Star cluster                 group      6.0           4.5 to 8.0
 Black hole                   star       6.0 to 7.0   5.0 to 8.0
+Star cluster                 group      6.0           4.5 to 8.0
 Brown dwarf                  star       4.5 to 5.5   3.5 to 6.5
 Great Red Spot               neither    4.5           3.5 to 6.5
 Exploding star               star       4.0           3.5 to 6.5
@@ -670,7 +671,7 @@ if one star could have every part that some star has: 15.5 of 20
 <summary><b>Level 5: <code>05_do_stars_differ.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 3 - do stars have individuality? The pulse shapes of 43,623 real pulsing stars.
+"""Level 5 - do stars have individuality? The pulse shapes of 43,623 real pulsing stars.
 Status: [Contested]; the measure is Proposed here.
 
 A pulsing star's light curve has a shape, given by five numbers: its height, and the strength

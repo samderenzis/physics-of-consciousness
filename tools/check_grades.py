@@ -1,6 +1,6 @@
 """Gate: every piece of evidence carries a grade, and the grades agree.
 
-Three checks.
+Four checks.
 1. Each grade word used in a section is one of those defined in the methods table.
 2. Each bullet under a section's evidence heading carries a grade, unless the bullet
    reports an absence of evidence, which has no record to grade.

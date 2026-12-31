@@ -3,26 +3,25 @@
 <title>The sliver and the whole</title>
 <meta name="claude:search" content="An interactive toy about a small sliver inside something vast. A light wanders through 120 places on a spiral; a few coral places are the sliver. Change the sliver's size and arrangement and the habits of the whole, and see when the sliver's moments hold more news than the whole's. A switch shows the view from inside, where the gaps vanish. Deep green ground with coral and sea-glass colors.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap">
 <style>
 :root{--bg:#08302f;--deep:#052221;--line:#2a5a56;--glass:#9ad4c8;--ink:#eaf6f1;--soft:#b4d3cb;--hot:#ff7457;--cream:#ffe8d8;--dark:#2b0d06}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.5 Figtree,system-ui,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.5 system-ui,sans-serif}
 main{max-width:1080px;margin:auto;padding:14px 16px 48px}
-h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:0}
 h1{font-size:clamp(25px,5vw,44px)}h2{font-size:24px;margin:36px 0 10px}
 p{margin:6px 0;max-width:62ch}.soft{color:var(--soft)}
 canvas{display:block;width:100%;touch-action:manipulation}
 #field{aspect-ratio:1;max-width:460px;margin:auto;cursor:pointer}
 #tape{height:128px;background:var(--deep);border-radius:12px;margin-top:8px}
 .seg{display:flex;gap:4px;background:var(--deep);border-radius:14px;padding:4px}
-button{font:600 16px/1.2 Figtree,system-ui,sans-serif;color:var(--ink);background:none;border:0;border-radius:11px;min-height:44px;padding:8px 10px;cursor:pointer}
+button{font:600 16px/1.2 system-ui,sans-serif;color:var(--ink);background:none;border:0;border-radius:11px;min-height:44px;padding:8px 10px;cursor:pointer}
 .seg button{flex:1;padding:8px 4px;font-size:15px}.seg [aria-pressed=true]{background:var(--glass);color:var(--deep)}
 .row{display:flex;gap:8px;margin-top:8px}.row .seg:first-child{flex:1}
 :focus-visible{outline:3px solid var(--cream);outline-offset:2px}
 #verdict{position:sticky;top:0;z-index:2;margin:10px -16px 0;padding:10px 16px 12px;background:var(--deep);color:var(--ink);transition:background .35s,color .35s}
 #verdict.win{background:var(--hot);color:var(--dark)}
-#big{font:700 clamp(21px,5.8vw,30px)/1.15 Figtree,system-ui,sans-serif;margin:0}
+#big{font:700 clamp(21px,5.8vw,30px)/1.15 system-ui,sans-serif;margin:0}
 .bar{display:grid;grid-template-columns:52px minmax(0,1fr) 72px;gap:8px;align-items:center;font-size:15px;margin-top:5px}
 .bar b{text-align:right;font-variant-numeric:tabular-nums}.bar i{display:block;height:12px;border-radius:6px;min-width:2px;transition:width .3s}
 #bw{background:var(--glass)}#bs{background:var(--hot)}.win #bw{background:#8a3a28}.win #bs{background:var(--cream)}
@@ -79,6 +78,7 @@ a{color:var(--glass)}
 <p>The idea of a small mind as a big one seen only now and then comes from Hoffman, Prakash and Chattopadhyay (2024). In their math the whole is itself a mind. The author of this study hasn't said that.</p>
 <p>Nothing here is about self-awareness, which is knowing that you are there. That is a separate question.</p>
 </div></div>
+<p class="soft" style="margin-top:32px">This page keeps nothing and sends nothing. It is from <a href="https://github.com/samderenzis/physics-of-consciousness/blob/main/study/84-what-consciousness-is.md">section 84</a> of <a href="https://github.com/samderenzis/physics-of-consciousness">Physics and the origin of consciousness</a>, a working draft written with AI assistance and not peer reviewed. <a href="index.html">More to play with</a></p>
 </main>
 <script id="core">
 // The math. The study's Python toy does the same sums its own way, and the two are tested against each other.
@@ -210,7 +210,7 @@ function drawField() {
 }
 function drawTape() {
   const [x, w, H] = fit($("tape")), tall = b => Math.max(3, 34 * Math.sqrt(Math.min(b, 9) / 9)), y1 = 60, y2 = H - 7, dx = 4, dy = 7, e = mix * mix * (3 - 2 * mix);
-  x.font = "600 13px Figtree,system-ui,sans-serif"; x.textBaseline = "top"; x.fillStyle = C.glass; x.globalAlpha = 1 - .55 * e;
+  x.font = "600 13px system-ui,sans-serif"; x.textBaseline = "top"; x.fillStyle = C.glass; x.globalAlpha = 1 - .55 * e;
   x.fillText(mix > .5 ? "The whole: out of sight from in here" : "The whole, every step", 12, 7);
   x.globalAlpha = 1 - .88 * e;
   for (const [t, b] of W) { const a = w - 12 - (T - t) * dx; if (a > 8) x.fillRect(a, y1 - tall(b), 2.5, tall(b)); }
@@ -228,7 +228,7 @@ function drawChart() {
     x.setLineDash([2, 5]); x.lineCap = "round"; line(c => c.top); x.strokeStyle = C.cream; x.lineWidth = 2; x.stroke(); x.setLineDash([]);
   }
   x.strokeStyle = C.soft; x.lineWidth = 1; x.beginPath(); x.moveTo(0, y1); x.lineTo(w, y1); x.stroke();
-  x.font = "600 13px Figtree,system-ui,sans-serif"; x.textBaseline = "middle"; x.textAlign = "right";
+  x.font = "600 13px system-ui,sans-serif"; x.textBaseline = "middle"; x.textAlign = "right";
   if (h) { x.fillStyle = C.cream; x.fillText("dots: the limit for each size", w - 12, 18); }
   x.fillStyle = C.soft; x.fillText(h ? "same as the whole" : "no news anywhere, so nothing to compare", w - 12, y1 + 12);
   let n = 0; while (n < 18 && SIZES[n + 1] <= S.k) n++;

@@ -2,9 +2,9 @@ How much give?
 
    bits of news passed on, by how strong the base is and how much it changes
    strength     never changes     changes by 1 %     changes by 100 %
-         1         0.000              0.000              0.497
-       100         0.000              0.498              6.644
-    10,000         0.000              6.643             13.286
+         1         0.000              0.000              0.501
+       100         0.000              0.502              6.638
+    10,000         0.000              6.648             13.284
 
    room for a push that does something and hasn't been noticed: from 1 to 26 times the smallest that counts
 

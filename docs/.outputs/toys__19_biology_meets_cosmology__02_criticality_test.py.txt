@@ -33,15 +33,16 @@ what this section's own falsifier would do with these numbers
     The array's own shift of 0.38 is as large as those distances, and the
     1 % reading of 1.86 sits nearer the sub-critical value than the
     critical one. An equivalence test would need a margin wider than the
-    array's effect, and that margin is wider than the gap between states:
-      margin 0.40:     10 avalanches an arm
-      margin 0.35:     12 avalanches an arm
-      margin 0.10:    146 avalanches an arm
-      margin 0.05:    584 avalanches an arm
+    array's effect, and the narrowest such margin is wider than the closest
+    gap between states, though not than the widest:
+      margin 0.40:     47 avalanches an arm
+      margin 0.35:     61 avalanches an arm
+      margin 0.10:    744 avalanches an arm
+      margin 0.05:   2976 avalanches an arm
     Cheap in trials, useless in meaning. The falsifier cannot be rescued by
     more data, because the nuisance it has to beat is the coverage of the
     electrode and not the sampling error. Only the sweep this toy ends on,
     how the exponents move as p and the bin vary, tests the system itself.
 
 [figure] the array moves tau by 0.38, which is 118 times the error this section's falsifier compares against,
-         and a margin wide enough to absorb it costs only 12 avalanches an arm while meaning nothing
+         and the narrowest margin that still absorbs it, 0.40, costs 47 avalanches an arm and admits the closest state

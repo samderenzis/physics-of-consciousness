@@ -1,4 +1,4 @@
-"""Level 1 - Two ants that meet, and live each other's lives backwards.
+"""Level 4 - Two ants that meet, and live each other's lives backwards.
 Status: [Established] Langton's ant and its reversibility; the counts and the reading are ours.
 
 On white ground an ant turns right, on black it turns left; it flips the colour of the ground and

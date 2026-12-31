@@ -1,4 +1,4 @@
-"""Level 2 - How far luck goes: a child's words about a past life, and a face seen at the hour of death.
+"""Level 3 - How far luck goes: a child's words about a past life, and a face seen at the hour of death.
 Status: [Proposed here] (labels as in the README's label table).
 
 In studied cases about 77 % of a child's statements about a past life turn out right for the person who is

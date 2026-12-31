@@ -1,4 +1,4 @@
-"""Level 1 - a human life beside three star lives, each stretched to the same length.
+"""Level 2 - a human life beside three star lives, each stretched to the same length.
 Status: [Established] inputs, in round textbook figures.
 
 A star of 25 Suns burns hydrogen for 7 million years and silicon for a day. Stretched to an

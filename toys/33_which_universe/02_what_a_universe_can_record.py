@@ -11,8 +11,8 @@ boundary, one bit per four Planck areas:
 
     S = A / (4 l_p^2)  nats,   l_p = sqrt(hbar G / c^3).
 
-Applied to the de Sitter horizon of our own universe, radius c/H_0, that is
-the largest capacity anything inside it can have. The toy computes it, then
+Applied to a sphere of our own Hubble radius, c/H_0, that is the largest
+capacity anything inside it can have. The toy computes it, then
 compares three kinds of ledger against it.
 
     complete    every state of the whole universe, at every Planck tick
@@ -27,7 +27,11 @@ The third is everything a person could ever ask to witness.
 The answers are not close to each other, and that is the result. A complete
 record needs more capacity than the universe has by sixty-one orders, because
 each stored instant costs as much as the present state does, so a universe at
-its own bound has room for its present and nothing besides. A human-history
+its own bound has room for its present and nothing besides. Ours is far below
+its bound, so the toy also prices each instant at the entropy it really holds:
+over by forty-three orders at every Planck tick, and one snapshot a second just
+fits. Neither price touches a universe whose present state already fixes its
+past, which needs no ledger. A human-history
 ledger costs eighty-five orders less than the bound, so capacity rules nothing
 out there at all.
 
@@ -52,6 +56,7 @@ AGE_EARTH = 4.54e9 * 3.15576e7        # s
 EARTH_SURFACE = 5.100e14              # m^2
 SCENE_BITS = 1.0e6                    # bits, a scene as sight delivers one
 T_CMB = 2.72548                       # K, Fixsen 2009
+ENTROPY_NOW = 3.1e104                 # in units of k_B, Egan and Lineweaver 2010, mostly black holes
 WORLD_ENERGY_YEAR = 6.0e20            # J, order of a year of world primary energy
 
 
@@ -60,7 +65,7 @@ def planck_length():
 
 
 def horizon_bits():
-    """The holographic capacity of our own de Sitter horizon, in bits."""
+    """The holographic capacity of a sphere of our own Hubble radius, in bits."""
     h0 = H0_KM_S_MPC * 1.0e3 / MPC
     radius = C / h0
     area = 4.0 * math.pi * radius ** 2
@@ -157,6 +162,11 @@ def ledger_block(cap, tp):
         print(f"  {label:38} {n:.3e} snapshots -> 10^{math.log10(need):.2f} bits,"
               f" over by 10^{over:.2f}")
         out[label] = over
+    held = ENTROPY_NOW / math.log(2.0)
+    print(f"  priced at what the universe holds, {held:.2e} bits, instead of what it could hold:")
+    for label, n in rows:
+        gap = math.log10(held * n / cap)
+        print(f"  {label:38} {'over' if gap > 0 else 'fits, under'} by 10^{abs(gap):.2f}")
     cells = EARTH_SURFACE * AGE_EARTH
     human = cells * SCENE_BITS
     spare = math.log10(cap) - math.log10(human)
@@ -217,7 +227,7 @@ INVENTED = {
         "owes": "nothing it cannot buy with a parameter",
         "observers": "assumed: the model needs them to exist first",
         "separator": "the large-angle alignments in polarization, already looked for at"
-                     " full sensitivity and not found",
+                     " Planck's sensitivity and not found",
     },
 }
 # What the author's own framework says any universe needs before anyone is there.
@@ -255,7 +265,7 @@ def scoring_block(table=INVENTED):
     print("    what comes free comes free to inflation too, what is borrowed is borrowed")
     print("    from the photon-baryon fluid, and what is refused is the tilt, which is the")
     print("    one feature that tells a model from scale invariance.")
-    print(f"    Every one of the five is separated by a measurement that already exists.")
+    print("    For every one of the five the measurement that bears on it already exists.")
     print(f"    And on the author's four requirements ({', '.join(NEEDS)}),")
     print("    the two that change the most, a readout with no history and a link without")
     print("    contact, are the two that put an observer in doubt, which is the pattern")
@@ -273,7 +283,7 @@ def main(quick=False):
     free, borrowed, bought, refused = scoring_block()
 
     print("\nWhat this settles")
-    print(f"  A complete record is impossible inside the universe it records,")
+    print("  A complete ledger of full snapshots is impossible inside the universe it records,")
     print(f"  short by {out['complete, every Planck tick']:.0f} orders, because one stored"
           f" instant costs what the present costs.")
     print("  A record of everything a person could ask to witness is not ruled out")

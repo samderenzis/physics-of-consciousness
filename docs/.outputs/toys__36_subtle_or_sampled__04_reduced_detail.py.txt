@@ -20,7 +20,7 @@ Now the part that goes against it.
 
   An experience described as taking in everything at once would need the
   rate to rise by a factor of about 200,000 to match what arrives, which
-  is four and a half orders beyond anything measured in any state. No study
+  is 5.3 orders beyond anything measured in any state. No study
   of psychedelics, hypoxia or recovered cardiac arrest reports a faster rate
   of report. They report richer content, which is a different quantity.
 
@@ -49,16 +49,16 @@ a factor of 200,000 more, which is where the two versions part.
     all 6 predict something the filter does not, and 4 of them are reachable with methods that exist.
 (d) the cheapest of those tests, because it needs no new instrument:
     the filter says every dimension of an altered state rises together,
-    the slice says some fall as others rise, so the sign of the
-    correlation between two dimensions across a dose range decides it.
+    the slice says some fall as others rise, so once overall intensity is
+    taken out, the sign of the correlation between two dimensions decides it.
     at |r| = 0.3: 125 subjects against a null of no relation, and only 34 to tell a trade-off from a rise
     at |r| = 0.2: 288 subjects against a null of no relation, and only 75 to tell a trade-off from a rise
     at |r| = 0.1: 1,164 subjects against a null of no relation, and only 294 to tell a trade-off from a rise
-    Published phenomenology datasets are already larger than that, so this
-    is a question for existing data rather than a new study.
+    Published phenomenology datasets are already larger than that, but only one
+    that also rated overall intensity can be used, for the reason that follows.
 
-(e) but the RAW correlation does not test the slice, and this toy said it
-    did until 25 December 2026. Write vividness as I + S and clarity as
+(e) but the RAW correlation does not test the slice, whatever
+    its sign. Write vividness as I + S and clarity as
     I - S, with I the state's overall intensity and S the trade-off:
       Var(I) = 4, Var(S) = 1: Cov = +3, positive, so a real trade-off reads as a rise
       Var(I) = 1, Var(S) = 1: Cov = +0, zero, so the trade-off is invisible

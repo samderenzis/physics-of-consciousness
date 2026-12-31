@@ -21,13 +21,13 @@ The reducing valve, and the one measurement that would settle it
         0.35              0.03            5,781         0.21 times it
 
   So the strong reading, a filter wide open in childhood, needs 173 trials an
-  age band, which is a 6.9th of what has already been spent in this
+  age band, and the record already holds 6.9 times that, spent in this
   literature without recording anyone's age. The weak readings are the expensive ones.
 
   And the other arm, since no difference is not agreement:
-    agreement within 0.10: 342 trials an age band   (1.43 of the whole claimed effect)
-    agreement within 0.07: 698 trials an age band   (1.00 of the whole claimed effect)
-    agreement within 0.05: 1,367 trials an age band   (0.71 of the whole claimed effect)
+    agreement within 0.10: 648 trials an age band   (1.43 of the whole claimed effect)
+    agreement within 0.07: 1,322 trials an age band   (1.00 of the whole claimed effect)
+    agreement within 0.05: 2,591 trials an age band   (0.71 of the whole claimed effect)
   The whole claimed effect is 0.07 over chance, so even the tightest margin
   priced here is most of it. Showing the rate does not change with age costs more
   than finding that it does, as it did for the species comparison in section 30.
@@ -59,13 +59,13 @@ biasing one release from p = 0.25 to p = 0.26
   own scale. Whatever is wrong with this theory, it is not the energy
 
 seeing the shift at one synapse, at the study's alpha of 0.005 and 80 per cent power
-  22,039 trials an arm, by the same formula sections 13 and 32 use
+  44,373 trials an arm, both rates being measured, as in section 32's two-arm counts
    stimulation   recording time
-         10 Hz       0.61 hours
-          1 Hz       6.12 hours
-        0.1 Hz         2.6 days
-  paired recordings run in this range, so the whole measurement is somewhere
-  between an afternoon and a few days at a single synapse
+         10 Hz       1.23 hours
+          1 Hz      12.33 hours
+        0.1 Hz         5.1 days
+  an arm. Paired recordings run in this range, so the two arms together take
+  between an afternoon and ten days at a single synapse
 
 the Tree of Life measured as a graph, which is the one part that can be
     10 nodes, 22 edges, the busiest node carrying 8 of them
@@ -84,7 +84,7 @@ the Tree of Life measured as a graph, which is the one part that can be
     claim that the figure encodes physics.
 
 what a result would and would not show
-  the experiment is two blocks at one synapse, 22,039 trials each, differing in
+  the experiment is two blocks at one synapse, 44,373 trials each, differing in
   nothing but whether the animal is about to make the movement that cell serves
   it has never been run, and nothing but patience stands in the way
   but a shift would not show a non-physical mind, because every ordinary

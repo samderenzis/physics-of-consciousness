@@ -67,8 +67,6 @@ def main(quick=False):
     print("S(system) goes from 0 to 0.88 bits when the apparatus entangles, and stays there.")
     print("I(system;apparatus) falls from 1.76 to 0.88 bits when the observer entangles: the")
     print("coherence has moved outward and only the classical correlation is left behind.")
-    print("Until v1.8.2 this toy printed the whole chain's purity here. That is |<psi|psi>|^2,")
-    print("which is 1 for any normalised state, so it read as a result and was an identity.")
 
 
 if __name__ == "__main__":

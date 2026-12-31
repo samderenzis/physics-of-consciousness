@@ -39,8 +39,8 @@ What a conductor could and could not block
 
   [blocks ] an electromagnetic field above a megahertz
             blocked by any decent conductor, including foil, and by a thick enough film
-  [nothing] a magnetic field below a kilohertz
-            needs mu-metal; a conductor of any thickness is nearly transparent to it
+  [nothing] a slow magnetic field, far below a kilohertz
+            needs mu-metal; an ordinary sheet of conductor is nearly transparent to it
   [blocks ] a hidden sector mixing with photons
             partly blocked, in proportion to the mixing, so weakly
   [nothing] gravity or a scalar coupled to mass
@@ -64,7 +64,7 @@ Where that leaves it
   not make:
     1. kitchen foil should work better, being 2,646 times thinner
        than a film of the same absorption, and continuous besides
-    2. fresh water should work measurably, not not at all: a droplet film
+    2. fresh water should work a little, not zero: a droplet film
        gives 96 times less than brine and an unbroken 1 cm sheet 26 times less
     3. the protection should lapse when the corner dries
 

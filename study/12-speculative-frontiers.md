@@ -31,7 +31,7 @@ Several active areas of physics bear on the questions in this study without bein
 ### Predictions and falsifiers
 
 - **[C]** BMV: a 2026 white paper by more than 100 authors now targets masses of $10^{-15}$ to $10^{-14}$ kg brought within 30 to 50 µm, superpositions of 1 to 20 µm held for 0.1 to 1 s, and requires relative acceleration noise well below $10^{-15}$ m s⁻²/√Hz, the same low-frequency noise problem that next-generation gravitational-wave detectors face (arXiv:2610.07422 [preprint]). Entanglement between two masses would show gravity is quantum; its absence at sufficient sensitivity would support classical or collapse-type gravity (relevant to section 1).
-- **[S]** Posner molecules: paired release correlations should appear; with a coherence time of 10 s the toy needs about 120 trials, and none has been reported. Player & Hore (2018, arXiv:1807.06339) put an upper bound of 37 minutes on the entanglement lifetime even under idealised conditions, against the hours Fisher's proposal needs, and expect real relaxation to be much faster. A 2025 toy-model study finds tetrahedral arrangements preserve entanglement longest but says this does not establish Fisher's proposal (Gassab et al., arXiv:2501.03241).
+- **[S]** Posner molecules: paired release correlations should appear; with a coherence time of 10 s, and if the release starts with an assumed correlation of 0.3 and is read a second later, the toy needs about 120 trials. None has been reported. Player & Hore (2018, arXiv:1807.06339) put an upper bound of 37 minutes on the entanglement lifetime even under idealised conditions, against the hours Fisher's proposal needs, and expect real relaxation to be much faster. A 2025 toy-model study finds tetrahedral arrangements preserve entanglement longest but says this does not establish Fisher's proposal (Gassab et al., arXiv:2501.03241).
 - **[C]** Radical-pair chemistry and conscious states are now bracketed from both sides, and the gap between the brackets is one cheap experiment. Biochemistry answers to fields of about 0.5 to 3 mT: that is where the planarian superoxide curve turns and where the tubulin effect was enhanced. Conscious states answer to fields far higher: section 31 records the lowest reported perceptual effect at 8.14 mT oscillating at 20 Hz, which works by induction, and the vestibular effect only at 1.5 T and above. So apply a **static** field of a few mT, which induces nothing in a still head and is some 500 times weaker than the weakest field at which the vestibular effect appears, and look for any change in an anaesthetic's potency or in a complexity measure. A positive result could not be induction or a Lorentz force, so it would have to be spin. A null result at the strength where the chemistry is known to respond is the strongest available bound on the whole radical-pair route to consciousness. Nobody has reported either.
 - **[C]** Radical-pair: magnetoreception should be disrupted by weak radio-frequency fields at specific frequencies, as reported in robins, which lost their orientation in weak broadband (0.1 to 10 MHz) and 7 MHz fields (Ritz et al. 2004).
 
@@ -57,7 +57,7 @@ Several active areas of physics bear on the questions in this study without bein
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -486,7 +486,7 @@ Concurrence of the paper's state, |sin((dphi_LR + dphi_RL)/2)|:
 
 ![can gravity entangle two masses? The BMV proposal, checked against the paper](../figures/12_speculative_frontiers/04_gravity_entanglement.png)
 
-*Limits:* Newtonian phases with geometry roughly after Bose et al.; no decoherence from other sources.
+*Limits:* Newtonian phases with the geometry of Bose et al.; four assumed decoherence rates, and no other forces between the masses, such as the Casimir force.
 
 </details>
 
@@ -560,6 +560,6 @@ simulated with T2 = 10 s and n = 122: mean z = 2.96 (target 3)
 
 ![Fisher's Posner-molecule proposal: how many trials to see it?](../figures/12_speculative_frontiers/05_posner_correlations.png)
 
-*Limits:* Power calculation with assumed correlation sizes; no chemistry of Posner molecules.
+*Limits:* Power calculation with an assumed starting correlation of 0.3 and a 1 s delay; the trial counts scale as one over the correlation squared. No chemistry of Posner molecules.
 
 </details>

@@ -19,7 +19,7 @@ from _weird import BLUE, ORANGE, faint_grid, finish  # noqa: E402
 def person(memories, cells, generator):
     """A life: random memories, and the links that hold them."""
     life = generator.choice([-1.0, 1.0], (memories, cells))
-    links = life.T @ life / cells
+    links = life.T @ life          # whole numbers, so a cell pulled equally both ways is exactly level
     np.fill_diagonal(links, 0)
     return life, links
 
@@ -49,7 +49,8 @@ def journey(memories, how, cells, trials, mixes, generator):
         for i, m in enumerate(mixes):
             mine = theirs = np.ones(cells, bool)
             if how == "fade":
-                links = (1 - m) * wa + m * wb
+                steps = len(mixes) - 1         # whole steps of the fade, to keep the links whole numbers
+                links = (steps - i) * wa + i * wb
             else:
                 swapped = np.zeros(cells, bool)
                 swapped[order[:int(round(m * cells))]] = True

@@ -1,4 +1,4 @@
-"""Level 3 - here and not everywhere: a mind held in place by untidiness.
+"""Level 4 - here and not everywhere: a mind held in place by untidiness.
 Status: [Proposed here] (labels as in the README's label table).
 
 A wave in a perfect crystal is everywhere at once. Make the crystal untidy and the wave stops

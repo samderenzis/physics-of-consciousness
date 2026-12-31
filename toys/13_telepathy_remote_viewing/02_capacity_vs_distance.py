@@ -193,8 +193,8 @@ def experience_rate_block():
     mid = required_field(10.0)
     print("  so at the typing and StarCraft rate of 10 bits per second the field is")
     print(f"  {mid:.3f} mV/mm, only {FLOOR_FIELD / mid:.1f} times under the detection threshold")
-    print("  the detection bound therefore bites on what people mean by telepathy,")
-    print("  and not on what the experiments measure, which is a million times slower")
+    print("  the detection bound therefore comes close to biting on what people mean by")
+    print("  telepathy, and nowhere near what the experiments measure, a million times slower")
     assert required_field(hi) < FLOOR_FIELD
     assert FLOOR_FIELD / mid < 10.0
     return mid
@@ -327,7 +327,9 @@ def accuracy_and_speed_block(rate=0.0178):
     print(f"    therefore cannot tell a {ceiling:.0f}-bit channel from a"
           f" {SENTENCE_BITS:.0f}-bit one, a span of"
           f" {SENTENCE_BITS / ceiling:.1f},")
-    print("    and the claim of full accuracy is neither supported nor refuted by it.")
+    print("    a hit rate of 100 per cent is what full accuracy would score, and 32 is what is")
+    print("    reported, so the record counts against accuracy on demand and leaves open only")
+    print("    a channel that is rarely open or detail the scoring threw away.")
     print("    What would settle it is a large answer space rather than more trials. Naming")
     for bits in (20.0, 40.0, SENTENCE_BITS):
         print(f"      a {bits:4.0f}-bit target once is one chance in {2.0 ** bits:,.0f},"
@@ -362,11 +364,10 @@ def what_it_rules_out_block():
     print("\n  what that rules out, and why")
     print(f"    Any light-speed carrier, for the pre-formation version. A {CLAIMED_LEAD * 1e3:.0f}"
           f" ms lead")
-    print(f"    corresponds to {reach / 1e3:,.0f} km of reach, which the Earth's diameter"
-          f" exhausts")
-    print(f"    {reach / EARTH_DIAMETER:.1f} times over, so two people on opposite sides cannot"
-          f" both")
-    print("    agree on the order of send and receive. Light speed is excluded by the")
+    print(f"    corresponds to {reach / 1e3:,.0f} km of reach, {reach / EARTH_DIAMETER:.1f} times"
+          f" the Earth's diameter,")
+    print("    so every observer agrees that the receiving came first, and nothing sent when")
+    print("    the thought forms can do that at light speed. Light speed is excluded by the")
     print("    claim's own wording, not by any measurement.")
     print(f"    The brain's own electromagnetic field, which meets the thermal noise floor at")
     print(f"    0.74 m for the alpha rhythm, so distance independence excludes it outright.")

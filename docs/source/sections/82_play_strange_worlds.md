@@ -9,7 +9,7 @@ Five worlds with one odd rule each.
 - **A world made when you look.** Nothing exists until somebody looks, and the world checks only what is close by. One explorer never finds anything wrong. Where two meet, the ground is up to 3 times too rough.
 - **How many moods?** Each mood takes over the next in a ring. Above about a dozen the mind locks and stays locked.
 - **What if looking pulled?** Everybody drifts towards what they look at. Looking at the nearest gives 99 cliques. Looking at a random stranger brings 8 in 10 to one place.
-- **Two ants that undo everything.** One ant with one simple rule always builds a road. Two ants meet, and 37 % of the time each then walks the other's path backwards until the ground is just as it was.
+- **Two ants that undo everything.** One ant with one simple rule built a road from every start tried, though nobody has proved that it always must. Two ants meet, and 37 % of the time each then walks the other's path backwards until the ground is just as it was.
 - **The curious mind and the mirror.** A mind that goes wherever it is most surprised is held for ever by a mirror, until it learns that what it sees is itself.
 
 ### Core formula

@@ -6,9 +6,9 @@
 
 The request behind this section is specific. Not what people made of the experience afterwards, but the words they report being told, and whether the pieces can be assembled into a whole. Four results came out of it, and the order of them matters.
 
-**The feature that could carry a message is the only one that crosses cultures.** Kellehear's census of non-Western accounts covers 274 to 354 cases in 11 cultures. Meeting a being is present in 11 of 11. The life review is present in 4 of 11. The tunnel, the feature most famous in the West, is present in 0 of 11 and questionable in 6. A sign test over eleven paired cultures puts a clean sweep at $p = 9.8\times10^{-4}$, which is the most the census's presence-or-absence table supports (toy 39.1).
+**The feature that could carry a message is one of only two that cross cultures.** Kellehear's census of non-Western accounts covers 274 to 354 cases in 11 cultures. Meeting a being is present in 11 of 11. The other is finding oneself in another realm, which he counts beside it as crossing cultures. The life review is present in 4 of 11. The tunnel, the feature most famous in the West, is present in 0 of 11 and questionable in 6. Out-of-body reports are scattered, and he calls them inconclusive. A sign test over eleven paired cultures puts a clean sweep at $p = 9.8\times10^{-4}$, which is the most the census's presence-or-absence table supports (toy 39.1).
 
-That ordering is backwards for the cultural-expectation account's clearest prediction. If these experiences are assembled from what a culture expects, the Western feature everyone has heard of should travel best, and it travels worst.
+That ordering is backwards for the cultural-expectation account's clearest prediction. If these experiences are assembled from what a culture expects, the Western feature everyone has heard of should travel best, and in this census it travels worst. A newer Chinese sample softens that: 6 of 23 people there told of a tunnel, close to the 19 of 62 in Holland ([section 59](59-speculation-from-the-author.md#59-speculation-from-the-author)).
 
 **The record is interpretation-heavy exactly where the words are wanted.** Greyson had 100 researchers and 100 experiencers describe a near-death experience. Meaning and interpretation appeared in 22 of the researchers' descriptions and 41 of the experiencers', a ratio of 1.86 ($p = .004$). Physical circumstances went the other way, 77 against 26. So one literature reaches for the circumstances and the other for the significance, and what was actually said sits between them with nobody reaching for it (toy 39.2).
 
@@ -39,7 +39,7 @@ Three of the four are reporting faults and could be fixed by four fields on an i
 
 **Ineffability is the obstacle that better interviewing cannot remove.** The earliest researchers recorded that most experiencers call these experiences ineffable, and in Greyson's survey 7 experiencers and 4 researchers raised it, a difference that is not significant. Two experiencers' own phrasings were that "there are no words to describe the experience adequately" and that "the experience lacks verbal description". Where a report says the message arrived as direct knowing, there is no verbatim text to collect however carefully anyone asks.
 
-So the request for the actual words is answerable for the subset that came in words and unanswerable for the rest, and **nobody has published the split.** Measuring it is one question added to an existing schedule: did it come in words, and if so, what were they? This study does not have the answer and says so rather than filling the gap with quotations whose provenance it cannot check.
+So the request for the actual words is answerable for the subset that came in words and unanswerable for the rest, and **this study found no published count of the split.** Section 68 has since made a very small one: of the 13 people who gave "not your time" as the reason they were sent back, nine heard it as words, three understood it without speech and one only felt it. That is one website's stories and one message, so it shows the split can be counted and not what it is. Measuring it is one question added to an existing schedule: did it come in words, and if so, what were they? Beyond that small count this study does not have the answer, and says so rather than filling the gap with quotations whose provenance it cannot check.
 
 ### What crosses cultures and what does not
 
@@ -51,15 +51,15 @@ So the request for the actual words is answerable for the subset that came in wo
 
 **The tunnel row was checked again at source, and it holds with one caveat worth stating.** Kellehear's Table 2 does show the tunnel present in none of the eleven, questionable in six and absent in five, and his text calls the tunnel and the life review culture-specific while saying the tunnel "was not described in most non-Western accounts". The caveat is inside his own discussion: one Chinese study reported a tunnel-like dark region, and he notes it came in answer to a prompt, so it is unclear whether it was volunteered. Later writers dispute the wider claim, and at least one calls the absence of the tunnel from non-Western accounts insupportable. None of that moves the row, which reports what his table reports, but anyone leaning on it should know that the zero is a judgement about prompted answers rather than a count of silence.
 
-**The review this section leans on contradicts its own table, and that is worth stating.** According to PubMed, the same 2023 systematic review whose conclusion this section quotes, that the content of the patterns is similar across cultures while the differences lie in the explanation, also names "passing through a tunnel" among the common core it reports, beside out-of-body experiences and heightened senses ([DOI](https://doi.org/10.3389/fpsyg.2023.1048929)). The table above has the tunnel present in none of eleven non-Western cultures. Both cannot be read as claims about the same population.
+**The review this section leans on contradicts this section's table, and that is worth stating.** According to PubMed, the same 2023 systematic review whose conclusion this section quotes, that the content of the patterns is similar across cultures while the differences lie in the explanation, also names "passing through a tunnel" among the common core it reports, beside out-of-body experiences and heightened senses ([DOI](https://doi.org/10.3389/fpsyg.2023.1048929)). The table above has the tunnel present in none of eleven non-Western cultures. Both cannot be read as claims about the same population.
 
-The likeliest reconciliation is the samples. The review took case reports and qualitative studies from 1980 to 2022 with no language restriction, which in practice means a literature written mostly in and about the West, while the census was assembled specifically from non-Western accounts. On that reading the tunnel is common in the reported literature and rare in the non-Western subset, which is what both sources say once the populations are kept apart. But this study cannot check the review's sample composition from its abstract, so the reconciliation is a reading and not a finding, and the honest position is that the sharpest cross-cultural claim in this section rests on one census whose result a later review does not reproduce. Anyone weighing the tunnel row should weigh that too.
+The likeliest reconciliation is the samples. The review took case reports and qualitative studies from 1980 to 2022 with no language restriction, which in practice means a literature written mostly in and about the West, while the census was assembled specifically from non-Western accounts. On that reading the tunnel is common in the reported literature and rare in the non-Western subset, which is what both sources say once the populations are kept apart. But this study cannot check the review's sample composition from its abstract, so the reconciliation is a reading and not a finding, and the honest position is that the sharpest cross-cultural claim in this section rests on one census whose result a later review does not reproduce. Anyone weighing the tunnel row should weigh that too, and two later results with it. The Chinese sample above has 6 of 23, and [section 68](68-what-the-witnesses-say.md#68-what-the-witnesses-say) works out that a tunnel told by up to 15 % of people could sit unseen behind a zero like these.
 
 What each account has to do with the ordering in the table:
 
-- **The cultural-expectation account** keeps the result but loses its sharpest prediction. The being is also the figure every culture has a template for, so universality is expected on this account too; what is not expected is the tunnel's absence, since the tunnel is the piece of Western folklore most widely transmitted.
+- **The cultural-expectation account** keeps the result but loses its sharpest prediction. The being is also the figure every culture has a template for, so universality is expected on this account too; what is not expected is the tunnel's rarity, since the tunnel is the piece of Western folklore most widely transmitted.
 - **The conveyed-information account** gets a necessary condition and no more. A universal encounter is required for a universal message. It is not evidence of one, and the census does not test whether what is conveyed is the same.
-- **This study's own sections** are affected either way. Section 14's tunnel geometry is a Western feature and that section already says so. Any claim resting on the encounter rests on the one feature with cross-cultural support, which is a reason to build this section around the encounter rather than around the tunnel.
+- **This study's own sections** are affected either way. Section 14's tunnel geometry explains a feature told mostly in the West, and that section already says so. Any claim resting on the encounter rests on one of the two features with cross-cultural support, which is a reason to build this section around the encounter rather than around the tunnel.
 
 Identification, by contrast, tracks culture closely: the being is named by the experiencer's own religion where it is named at all. The encounter and its identification come apart, and separating them is a finding rather than a nuisance.
 
@@ -75,11 +75,11 @@ A frequency threshold above the noise rate removes all forty at once. So the met
 
 - The return was chosen, against the return was imposed. Both are reported, and both the census and the review record both, so the return is not one thing.
 - The being was identified by the experiencer's religion, against the being was unidentified. Identification tracks culture; the encounter does not.
-- The message came in words, against the message came as direct knowing. Nobody has published the split, so neither side has a number.
+- The message came in words, against the message came as direct knowing. The only count found is section 68's 13 people, so neither side has a number worth using.
 
 A composite that smooths these picks a side silently. Shown side by side they are data, and the third is the gap one interview question would close.
 
-How many accounts a theme needs before it counts, at one-sided $\alpha = 0.005$ and 80 % power: 34 per group to separate a real theme at 35 % from a rare one at 3 %, 206 to separate it from a common artefact at 20 %, and 289 to separate a rare theme at 10 % from noise. The 2023 review's 465 clears the first two and not the third, so a feature reported by around one account in ten cannot yet be told from noise in the pooled literature.
+How many accounts a theme needs before it counts, at one-sided $\alpha = 0.005$ and 80 % power: 34 per group to separate a real theme at 35 % from a rare one at 3 %, 206 to separate it from a common artefact at 20 %, and 289 to separate a rare theme at 10 % from noise (toy 39.3). The 2023 review's 465, split into two groups, clears the first two and not the third, so a feature reported by around one account in ten cannot yet be told from noise in the pooled literature.
 
 ### A message that arrives without words
 
@@ -113,9 +113,9 @@ What it costs. A large hospital sees of order 100 cardiac arrests a year, of whi
 | one in fifty | 213 | 3.3 |
 | one in a hundred | 551 | 8.6 |
 
-The headline is the first row. **29 experiencers, which is half a year across a 25-hospital network**, and that is well under the scale of studies that have already run in this field. The floor is a known rate rather than a second sampled arm, so the test is a one-sample binomial one, and at a floor of 0.1 % the normal approximation is useless: two hits in 29 experiencers would already be decisive. The expensive thing has never been the sample size. It is that nobody has placed a target fact to be told.
+The headline is the first row. **29 experiencers, which is half a year across a 25-hospital network on those textbook rates.** The two studies that have really tried got far fewer. AWARE's 2,060 arrests gave 9 experiencers among the 101 people interviewed in full, and AWARE II's 567 arrests, in 25 hospitals, gave 6 (both studies are cited in section 14). At their yields 29 experiencers takes about 6,640 or 2,740 arrests, which is 2.7 or 1.1 years of every arrest in the network and close to five studies the size of AWARE II. The floor is a known rate rather than a second sampled arm, so the test is a one-sample binomial one, and at a floor of 0.1 % the normal approximation is useless: two hits in 29 experiencers would already be decisive. So the study is possible and not cheap, and the sample size is a large part of the price. The other part is that nobody has placed a target fact to be told.
 
-Within five years such a network could catch a rate as low as 1.3 per cent, and nothing published bounds it at all.
+On the textbook rates such a network could catch a rate as low as 1.3 per cent within five years, and nothing published bounds it at all.
 
 ### Core formula
 
@@ -131,7 +131,7 @@ where $X$ is a binomial count. The usual normal formula is not used, because wit
 
 ### Extrapolated properties
 
-- **[S]** Whatever is conveyed, it is conveyed in an encounter, since that is the only cross-culturally universal feature available to carry it.
+- **[S]** Whatever is conveyed, it is conveyed in an encounter, since that is the only feature found in all eleven cultures, and a being is something that can speak.
 - **[S]** It is low in information, tens of bits an episode, unless the life review is a replay rather than a gist.
 - **[S]** Its content is similar across cultures while its interpretation is not, which is the 2023 review's own finding and not an inference from it.
 - **[P]** It may not arrive in words at all, and the fraction that does is unmeasured, so every claim about "what they were told" is a claim about an unmeasured subset.
@@ -142,7 +142,7 @@ where $X$ is a binomial count. The usual normal formula is not used, because wit
 - **[S]** **The words-or-knowing split is measurable.** One interview question would give the fraction. Falsified as a gap if any published study already reports it, which this study could not find (**Derived here**, toy 39.2).
 - **[S]** **A union composite collects noise in proportion to pool size.** At a 3 % rare-feature rate, a pool of 465 collects essentially all of them. Falsified if a union over a large published pool contains no more rare features than a union over a small one (**Derived here**, toy 39.3).
 - **[S]** **Capacity does not discriminate here.** At 61 bits a message, no capacity argument separates a conveyed message from a composed one. Falsified if a reported message is ever shown to carry detail beyond a few hundred bits, which the life-review question could do (**Derived here**, toy 39.4).
-- **[S]** **29 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, which its own arrest statistics would show (**Derived here**, toy 39.5).
+- **[S]** **29 experiencers settle it at one in ten.** Falsified as a feasible study if a 25-hospital network cannot reach that in under five years, and AWARE II, with 6 from 25 hospitals, is the warning (**Derived here**, toy 39.5).
 - **[P]** **A measured null is worth having.** No published work bounds the rate at which conveyed facts are reported. Falsified as a gap by any study that places a target fact and reports a rate, and this study found none (**Derived here**, toy 39.5).
 - **[S]** **The honest failure mode.** If the fraction arriving in words turns out to be near zero, this section's whole question is unanswerable as posed, and it would say so rather than substitute interpretations for words.
 
@@ -153,7 +153,7 @@ where $X$ is a binomial count. The usual normal formula is not used, because wit
 - **Peer-reviewed.** **[E]** In a survey of 100 researchers and 100 experiencers, meaning and interpretation appeared in 22 researcher descriptions and 41 experiencer descriptions, $p = .004$, while physical circumstances appeared in 77 and 26 (Greyson 2023).
 - **Peer-reviewed.** **[E]** Greyson records that the earliest researchers found most experiencers call these experiences ineffable, and his own survey has 7 experiencers raising it unprompted, which is the obstacle no better interviewing can remove (Greyson 2023).
 - **Derived here.** **[E]** A reported message of five words is 61 bits, so no capacity argument in this study bears on it (toy 39.4).
-- **Derived here.** **[E]** 29 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals at the published arrest and experience rates (toy 39.5).
+- **Derived here.** **[E]** 29 experiencers give 80 % power against a 0.1 % floor at a one-in-ten reporting rate, which is 0.5 years across 25 hospitals at textbook arrest and experience rates, and 1.1 to 2.7 years of every arrest there at the yields the two AWARE studies really had (toy 39.5).
 
 ### Criticism
 
@@ -161,7 +161,7 @@ where $X$ is a binomial count. The usual normal formula is not used, because wit
 - **The census is a presence-or-absence table.** It publishes no case counts per feature per culture, so the sign test is crude and a finer analysis is impossible with its data. Its non-Western case counts are also a range, since China's is given as 100 to 180.
 - **The composite model is invented.** Four real themes at stated rates and forty rare ones at 3 % are illustrative numbers chosen to show the shape of the union problem. The shape is general; the numbers are not measurements.
 - **The message word counts are this study's paraphrases.** Nobody's verbatim words are quoted here, because the provenance of the quotations in the popular literature could not be checked. The bit counts therefore price a paraphrase, which is honest about the gap and does not close it.
-- **The protocol's cost rests on three rates** that vary widely between studies: arrests a year, survival to interview and the proportion reporting an experience. Doubling any of them halves or doubles the years.
+- **The protocol's cost rests on three rates** that vary widely between studies: arrests a year, survival to interview and the proportion reporting an experience. Doubling any of them halves the years, and the real studies suggest that the product of the three is two to six times too high.
 - **The whole section may be asking for something that does not exist.** If most messages arrive without words, the verbatim record is small by nature rather than by neglect, and this section's first recommendation is to find out which.
 
 ### Constraint ledger
@@ -174,17 +174,19 @@ where $X$ is a binomial count. The usual normal formula is not used, because wit
 
 ### In light of the others
 
-**With section 14.** That section explains the tunnel as a neural artefact of a log-polar map, and the census says the tunnel is present in none of eleven non-Western cultures. Those fit together: a Western feature with a Western explanation. It also means section 14's strongest result does not touch the encounter, which is where this section's question lives.
+**With section 14.** That section explains the tunnel as a neural artefact of a log-polar map, and the census says the tunnel is not clearly present in any of eleven non-Western cultures. Those fit together less well than they look. A map in the visual cortex is the same in everyone, so section 14's account predicts tunnels everywhere, and the newer Chinese sample, with 6 of 23, suits it better than the census does. It also means section 14's strongest result does not touch the encounter, which is where this section's question lives.
 
 **With sections 13 and 22.** The capacity arguments that carry most of this study's weight do not bear on a 61-bit message. That is a genuine limit on those arguments and it is stated here rather than in them, because this is the first claim small enough to escape them.
 
 **With section 36.** The reports of a fuller, more detailed awareness are what section 36's sampling picture would predict, and the life-review question is the test: a replay of a life is the expensive version and a gist is the cheap one, and section 36's own arithmetic cannot tell them apart either.
 
-**With section 27.** Illusionism's account covers the second outcome of the protocol exactly, and this section states that the second outcome is the likely one. What would separate them is not available in the existing record and is available in a two-year study.
+**With section 27.** The likely outcome of the protocol is people who report being told things, with a hit rate no better than the floor (toy 39.5). Illusionism's account covers that outcome exactly. What would separate it from a conveyed message is not in the existing record, and a study of the size priced above could supply it.
 
 **Added in version 1.12.0.** A zero in the census is about reports. [Section 68](68-what-the-witnesses-say.md#68-what-the-witnesses-say) works out how many tunnels could be hiding behind it, and counts what people were told on being sent back.
 
 **Added in version 1.13.0.** A sign that an ordinary route makes just as often carries no news, however many people tell it. [Section 89](89-birthmarks.md#89-birthmarks-and-later-marks) asks that of being sent back, of words without speech and of the border, and [section 88](88-question-sheet.md#88-a-question-sheet-for-the-way-there-and-back) has a sheet that hears the story before it asks anything.
+
+### Toys
 
 | Level | File | What it shows |
 |---|---|---|
@@ -262,9 +264,10 @@ def reading_block():
     print("  to be shown to be the same, and the census does not test that.")
     print()
     print("  For this study, the useful consequence is narrower. Any claim built")
-    print("  on the tunnel is built on a Western feature, which sections 14 and")
-    print("  34 should both say and section 14 does. Any claim built on the")
-    print("  encounter is built on the one feature with cross-cultural support.")
+    print("  on the tunnel is built on a feature told mostly in the West, though a")
+    print("  newer Chinese sample has 6 of 23 (section 59). Any claim built on the")
+    print("  encounter is built on one of the two features the census's author")
+    print("  calls cross-cultural; the other is reaching another realm.")
     return 11.0 / CULTURES
 
 
@@ -310,8 +313,8 @@ def main(quick=False):
     ax.set_yticks(idx)
     ax.set_yticklabels(names, fontsize=9)
     ax.set_xlabel(f"cultures, of {CULTURES}")
-    ax.set_title("The feature that could carry a message is the universal one")
-    ax.legend(fontsize=8, loc="lower right")
+    ax.set_title("The feature that could carry a message is in every culture")
+    ax.legend(fontsize=8, loc="center left", bbox_to_anchor=(1.01, 0.5))
     ax.grid(alpha=0.3, axis="x")
     savefig(fig, __file__)
 
@@ -360,9 +363,10 @@ What the ordering costs each account
   to be shown to be the same, and the census does not test that.
 
   For this study, the useful consequence is narrower. Any claim built
-  on the tunnel is built on a Western feature, which sections 14 and
-  34 should both say and section 14 does. Any claim built on the
-  encounter is built on the one feature with cross-cultural support.
+  on the tunnel is built on a feature told mostly in the West, though a
+  newer Chinese sample has 6 of 23 (section 59). Any claim built on the
+  encounter is built on one of the two features the census's author
+  calls cross-cultural; the other is reaching another realm.
 
 How large the gap is
 
@@ -461,8 +465,9 @@ def ineffable_block():
     print("  message arrived without words, as 'direct knowing' or 'thought")
     print("  transfer', there is no verbatim text to collect, however carefully")
     print("  anyone asks. The request for the actual words is answerable for the")
-    print("  subset that came in words and unanswerable for the rest, and nobody")
-    print("  has published the split.")
+    print("  subset that came in words and unanswerable for the rest, and no")
+    print("  published count of the split was found. Toy 68.4's 13 people are the")
+    print("  first: nine heard words, three understood without, one only felt it.")
     print()
     print("  Which makes the split itself the first thing to measure, and it is")
     print("  one question added to any existing interview schedule: did it come")
@@ -555,8 +560,9 @@ The obstacle that is not a reporting fault
   message arrived without words, as 'direct knowing' or 'thought
   transfer', there is no verbatim text to collect, however carefully
   anyone asks. The request for the actual words is answerable for the
-  subset that came in words and unanswerable for the rest, and nobody
-  has published the split.
+  subset that came in words and unanswerable for the rest, and no
+  published count of the split was found. Toy 68.4's 13 people are the
+  first: nine heard words, three understood without, one only felt it.
 
   Which makes the split itself the first thing to measure, and it is
   one question added to any existing interview schedule: did it come
@@ -658,6 +664,24 @@ def threshold_block():
     return best
 
 
+def sizes_block():
+    """How many accounts a group a theme needs before it can be told from another."""
+    print()
+    print("How many accounts a theme needs, in each of two groups")
+    print()
+    z_a, z_b = 2.5758, 0.8416       # one-sided 0.005, and 80 per cent power
+    for p1, p2, label in ((0.35, 0.03, "a real theme against a rare one"),
+                          (0.35, 0.20, "a real theme against a common artefact"),
+                          (0.10, 0.03, "a rare theme against noise")):
+        mid = 0.5 * (p1 + p2)
+        top = (z_a * np.sqrt(2.0 * mid * (1.0 - mid))
+               + z_b * np.sqrt(p1 * (1.0 - p1) + p2 * (1.0 - p2))) ** 2
+        n = int(np.ceil(top / (p1 - p2) ** 2))
+        print(f"  {label:40s} {p1:4.0%} against {p2:4.0%}: {n:4d}")
+    print("  A pool of 465 splits into two groups of 232, which clears the first")
+    print("  two and not the third.")
+
+
 def conflict_block():
     """What to do where accounts disagree."""
     print()
@@ -670,7 +694,7 @@ def conflict_block():
          "the being was unidentified",
          "identification tracks the culture, the encounter does not"),
         ("the message came in words", "the message came as direct knowing",
-         "nobody has published the split, so neither side has a number"),
+         "the only count found is section 68's 13 people"),
     )
     for a, b, note in pairs:
         print(f"  \"{a}\"")
@@ -708,6 +732,7 @@ def main(quick=False):
     print()
     rows = union_block(quick)
     best = threshold_block()
+    sizes_block()
     conflicts = conflict_block()
     kinds = honesty_block()
 
@@ -775,6 +800,14 @@ What a frequency threshold does instead
   say what the threshold was. The threshold is the whole of the method,
   and a composite published without one cannot be read.
 
+How many accounts a theme needs, in each of two groups
+
+  a real theme against a rare one           35% against   3%:   34
+  a real theme against a common artefact    35% against  20%:  206
+  a rare theme against noise                10% against   3%:  289
+  A pool of 465 splits into two groups of 232, which clears the first
+  two and not the third.
+
 Where the accounts conflict
 
   "the return was chosen"
@@ -785,7 +818,7 @@ Where the accounts conflict
     identification tracks the culture, the encounter does not
   "the message came in words"
     against "the message came as direct knowing"
-    nobody has published the split, so neither side has a number
+    the only count found is section 68's 13 people
 
   A composite that smooths these picks one side silently. Shown side
   by side they are data: the first pair says the return is not one
@@ -905,7 +938,7 @@ def review_block():
     print("  Those are different claims and the reports do not say which they")
     print("  mean. A review of the gist of a life is tens of thousands of bits")
     print("  and sits inside the cheap channel. A replay of a life is 1e11 to")
-    print("  1e17 bits and sits with everything this study has had to rule out.")
+    print("  2e16 bits and sits with everything this study has had to rule out.")
     print("  Asking an experiencer whether it was every moment or the sense of a")
     print("  life is one question, and it separates the cheapest claim here from")
     print("  the most expensive.")
@@ -1010,7 +1043,7 @@ The life review, which is the expensive exception
   Those are different claims and the reports do not say which they
   mean. A review of the gist of a life is tens of thousands of bits
   and sits inside the cheap channel. A replay of a life is 1e11 to
-  1e17 bits and sits with everything this study has had to rule out.
+  2e16 bits and sits with everything this study has had to rule out.
   Asking an experiencer whether it was every moment or the sense of a
   life is one question, and it separates the cheapest claim here from
   the most expensive.
@@ -1066,6 +1099,13 @@ ARRESTS_PER_HOSPITAL = 100      # cardiac arrests a year at a large hospital
 SURVIVE_TO_INTERVIEW = 0.15
 NDE_RATE = 0.17                 # of survivors, the middle of the reported range
 NETWORK = 25                    # hospitals in a study like AWARE-II
+
+# What the two studies that really tried got: arrests, people interviewed in full, and
+# experiencers among them (Parnia et al. 2014, 9 % of 101; Parnia et al. 2023, 6 of 28).
+REAL_STUDIES = (
+    ("AWARE", 2060, 101, 9),
+    ("AWARE II", 567, 28, 6),
+)
 
 
 def z_for(tail):
@@ -1168,9 +1208,19 @@ def sizing_block():
     best = rows[0]
     print(f"  The headline is the first row: {best[1]} experiencers, which is"
           f" {best[2]:.1f} years")
-    print(f"  across a {NETWORK}-hospital network. That is the scale of studies")
-    print("  that have already run. The expensive part of this field has never")
-    print("  been the sample size; it has been that nobody placed a target fact.")
+    print(f"  across a {NETWORK}-hospital network, on those textbook rates.")
+    print()
+    print("  What the studies that really tried got:")
+    for name, arrests, talked, found in REAL_STUDIES:
+        need = best[1] * arrests / found
+        print(f"    {name:9s} {arrests:5d} arrests, {talked:3d} interviewed,"
+              f" {found} experiencers: {100.0 * found / arrests:.2f} per 100 arrests"
+              f" against {per_hospital:.2f} assumed")
+        print(f"              at that yield {best[1]} experiencers takes"
+              f" {need:,.0f} arrests, {need / ARRESTS_PER_HOSPITAL / NETWORK:.1f}"
+              " years of every arrest in the network")
+    print("  So the sample size is a large part of the cost after all. The other")
+    print("  part is that nobody has placed a target fact.")
     return per_hospital, rows
 
 
@@ -1275,9 +1325,15 @@ What it would cost
   one in a hundred                          551 experiencers     8.6 years across 25 hospitals
 
   The headline is the first row: 29 experiencers, which is 0.5 years
-  across a 25-hospital network. That is the scale of studies
-  that have already run. The expensive part of this field has never
-  been the sample size; it has been that nobody placed a target fact.
+  across a 25-hospital network, on those textbook rates.
+
+  What the studies that really tried got:
+    AWARE      2060 arrests, 101 interviewed, 9 experiencers: 0.44 per 100 arrests against 2.55 assumed
+              at that yield 29 experiencers takes 6,638 arrests, 2.7 years of every arrest in the network
+    AWARE II    567 arrests,  28 interviewed, 6 experiencers: 1.06 per 100 arrests against 2.55 assumed
+              at that yield 29 experiencers takes 2,740 arrests, 1.1 years of every arrest in the network
+  So the sample size is a large part of the cost after all. The other
+  part is that nobody has placed a target fact.
 
 What each outcome would mean
 
@@ -1298,6 +1354,6 @@ What each outcome would mean
 
 ![What it would take to check one piece of conveyed information](../figures/39_what_they_were_told/05_checkable_content.png)
 
-*Limits:* The cost rests on three rates that vary widely between published studies: arrests a year, survival to interview and the proportion reporting an experience. Doubling any one halves the years. The floor of 0.1 per cent for a blind scorer is an assumption, not a measured false-positive rate, and a looser floor would raise every sample size.
+*Limits:* The cost rests on three rates that vary widely between published studies: arrests a year, survival to interview and the proportion reporting an experience. Doubling any one halves the years, and the two real studies found two to six times fewer experiencers per arrest than the assumed rates give. The arrest counts at those real yields assume that every arrest in the network is caught. The floor of 0.1 per cent for a blind scorer is an assumption, not a measured false-positive rate, and a looser floor would raise every sample size.
 
 </details>

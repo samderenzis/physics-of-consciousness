@@ -36,18 +36,18 @@ the rate ladder, as sections 13 and 32 state it
   the published effect is 0.0178 bits in a trial once a half hour
 
 what the strongest published bound leaves each framework, as a rate
-  signalling quantum mechanics: a non-linear term below 2.4e-26 eV is
-    5.80 pHz, so at most 5.803e-12 bits/s, one state every 5,460 years
+  signalling quantum mechanics: a non-linear term below 2.4e-20 eV is
+    5.80 uHz, so at most 5.803e-06 bits/s, one state every 2.0 days
   any arriving carrier: the antipodal ceiling field 2.718e-06 mV/mm carries
     1.066e-09 bits/s in a 100 Hz band, one bit every 29.7 years
 
 against the ladder, as a shortfall
   rate wanted             signalling QM    any carrier
-  the published effect         1.71e+06       9.30e+03
-  a shared thought             1.72e+12       9.38e+09
-  one distant channel          2.29e+14       1.25e+12
-  so the smallest effect anyone has published is already over the non-linear
-  bound by 1.71e+06, and over the carrier ceiling by 9.30e+03
+  the published effect         1.71e+00       9.30e+03
+  a shared thought             1.72e+06       9.38e+09
+  one distant channel          2.29e+08       1.25e+12
+  so the published effect is 1.71 times the non-linear bound, too close to call,
+  and over the carrier ceiling by 9.30e+03. A shared thought is far over both.
 
   the carrier column is the fall-off result squared: the published effect needs
   2.621e-04 mV/mm, which is 96.45 times the antipodal ceiling,

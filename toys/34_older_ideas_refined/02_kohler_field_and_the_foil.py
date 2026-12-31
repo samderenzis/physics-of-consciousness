@@ -5,9 +5,9 @@ conductivities are [Established] and sourced.
 Gestalt psychology said the brain represents a figure as a field: not a code in
 cells but a continuous electrical pattern whose shape matches the percept's.
 Koehler called this isomorphism. It was taken to have been refuted in 1951,
-when Lashley, Chow and Semmes laid gold foil strips and pins directly on the
-visual cortex of monkeys, expecting to short out any such field, and found no
-loss of visual function. Sperry, Miner and Myers followed in 1955 with sub-pial
+when Lashley, Chow and Semmes laid gold foil on the visual cortex of one monkey
+and pushed gold pins into that of another, expecting to short out any such
+field, and found no loss of visual function. Sperry, Miner and Myers followed in 1955 with sub-pial
 slicing and tantalum wires, with the same outcome. Field accounts of the cortex
 were dropped for forty years, and have come back as section 4's cemi field.
 
@@ -117,16 +117,16 @@ def recovery_depth():
 def what_it_means(z_half):
     frac = z_half / CORTEX
     print(f"\nwhat the 1951 result can and cannot support")
-    print(f"  it removed the tangential field in the top {frac * 100:.0f} % of the cortical sheet")
-    print(f"  and left it standing, within a few per cent, in the other"
-          f" {(1 - frac) * 100:.0f} %")
+    print(f"  it more than halved the tangential field in the top {frac * 100:.0f} % of the cortex's depth")
+    print(f"  and left at least half of it standing in the other {(1 - frac) * 100:.0f} %, nearly all of it"
+          " below half a millimetre")
     print(f"  a field account that puts the work at any depth below"
           f" {z_half * 1e3:.2f} mm predicts exactly what was seen")
-    print("  so the experiment refuted the surface version and was read as refuting all of them")
-    print("  the refined claim states a depth and a component, which makes it testable: a")
-    print(f"  conductor spanning the full {CORTEX * 1e3:.1f} mm, not a foil on the pia, is the")
-    print("  experiment the theory has still not had, and it is the same shielding logic")
-    print("  section 62 applies to a telepathic carrier")
+    print("  so the foil refuted the surface version and was read as refuting all of them")
+    print("  the refined claim states a depth and a component, which makes it testable by")
+    print(f"  conductors through the full {CORTEX * 1e3:.1f} mm. About a dozen pins were tried in 1951, with")
+    print("  no loss of sight and no check that they disturbed the field; closely spaced ones,")
+    print("  with the field measured, are the experiment still owed")
     print(f"  the threshold the shunt has to cross is section 4's {THRESHOLD:.0f} mV/mm, which is")
     print("  a property of tissue, so a weaker field is not rescued by a better conductor")
 

@@ -1,4 +1,4 @@
-"""Level 1 - A thing that tries to picture itself.
+"""Level 3 - A thing that tries to picture itself.
 Status: [Proposed here]. The mathematics is Cantor's (1891); using it as an engine is ours.
 
 Take a thing with n different states. Every yes-or-no fact about itself is a way of sorting its

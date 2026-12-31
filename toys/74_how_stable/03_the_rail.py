@@ -1,4 +1,4 @@
-"""Level 1 - The rail: acting without being acted on.
+"""Level 3 - The rail: acting without being acted on.
 Status: [Established] mechanics; the use for consciousness is ours.
 
 "What can't be affected can't affect anything." Is that so? A ball of weight 1 meets a smooth rail

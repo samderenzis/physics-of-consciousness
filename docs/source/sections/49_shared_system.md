@@ -136,7 +136,7 @@ A gentle counterpart would be hard to find. That can explain why it was missed. 
 | Neptune | Uranus's path, by a known law | found in 1846 where predicted |
 | Vulcan | Mercury's path, by the same method and the same astronomer | does not exist; the law was wrong, by 43 arcseconds a century, until 1915 |
 | Neutrino | energy missing from a decay, 1930 | detected in 1956. Pauli wrote that one should have seen it already if it existed |
-| Microwave background | 3.5 K of antenna noise left after every known source, 1965 | real, and a few degrees had been predicted in 1949 |
+| Microwave background | 3.5 K of antenna noise left after every known source, 1965 | real, and a few degrees had been predicted in 1948 |
 | 17 keV neutrino | a kink in a decay spectrum, 1985 | errors found and better searches saw nothing |
 | Dark matter | galaxies' motion | something is missing, still unidentified. One unexplained detector event was reported in the news in September 2026; its team does not claim a discovery |
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Hold each toy's per-toy limits note to the toy it describes.
 
-Every toy carries a limits note in docs/source/limits.tsv, printed under the toy in the
-README, saying what its choices cost. A note is prose about code, so it drifts the way
+Every toy carries a limits note in docs/source/limits.tsv, printed under the toy on its
+section's page, saying what its choices cost. A note is prose about code, so it drifts the way
 any such prose drifts: the toy's constant changes and the note keeps the old figure.
 Nothing checked that.
 

@@ -26,8 +26,9 @@ engineering problem and becomes a physical impossibility. Counting one
 operation per partition is generous, since each partition needs a
 repertoire over 2^n states, so the block reports both the generous bound
 and the one that counts those states. The block also times this toy's own
-Phi for the sizes it can run and extrapolates to the largest n reachable
-in an hour and in a year on the machine that built this README.
+Phi for the sizes it can run and gives the largest n reachable in
+an hour and in a year at a fixed reference rate, so the figures are the
+same on every machine.
 A human brain has about 8.6e10 neurons.
 """
 import os

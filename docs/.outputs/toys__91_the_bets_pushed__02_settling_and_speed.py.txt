@@ -1,0 +1,6 @@
+Is thought slow because the brain has to agree? 105 people
+  105 people aged 18 to 71; settling time 0.064 s in the middle, 0.036 to 0.164 for nine in ten
+  slow settling with slow answers, age and sex taken out: +0.11 (from -0.09 to +0.29), p = 0.14
+  mark fixed first: win at 0.20 with p under 0.05, loss at zero or less. Result: undecided
+  slowness goes with age far more plainly: +0.31
+  If the true link is this small, 549 people would be needed to be sure of it.

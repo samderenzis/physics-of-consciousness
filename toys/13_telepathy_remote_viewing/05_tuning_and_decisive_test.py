@@ -13,8 +13,9 @@ as a function of tuning, then designs a sequential probability ratio test
 (Wald SPRT) between h = 0.25 and h = 0.32 with 1 % error rates, and
 simulates the number of trials it needs under each hypothesis. A
 preregistered SPRT with distance and timing manipulated (sender shielded
-in a Faraday cage, receiver far away, target chosen after the session by a
-quantum random number) is the experiment that would settle the claim.
+in a Faraday cage, receiver far away, target drawn by a quantum random number
+once the two are apart and opened after the answer is locked) is the experiment
+that would settle the claim.
 """
 import os
 import sys

@@ -1,4 +1,4 @@
-"""Level 2 - Falling through the levels, and the stretching room: two odd geometries and what a traveller sees.
+"""Level 5 - Falling through the levels, and the stretching room: two odd geometries and what a traveller sees.
 Status: [Proposed here] Both geometries are published physics; reading them as tunnels is this study's play.
 
 First, a trip through scale instead of distance. In some tensor networks depth is scale: detail at the rim,

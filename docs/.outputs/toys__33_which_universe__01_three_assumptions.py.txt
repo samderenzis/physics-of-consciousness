@@ -12,15 +12,16 @@ What each assumption demands of a universe
 
 Physics as a surface layer: what every case of that has looked like
 the effective theory, and its parent               the number that hid it                      value  what turned up
-Galilean kinematics inside special relativity      v^2/c^2 at the Earth's orbit             9.87e-09  Mercury's perihelion, 43 arcsec a century
-Newtonian gravity inside general relativity        GM/rc^2 at the Earth's surface           6.96e-10  light bent 1.75 arcsec at the Sun's limb
+Galilean kinematics inside special relativity      v^2/c^2 at the Earth's orbit             9.87e-09  Michelson and Morley's null, 1887
+Newtonian gravity inside general relativity        GM/rc^2 at the Earth's surface           6.96e-10  Mercury's perihelion, 43 arcsec a century
 Fermi's weak theory inside the electroweak theory  E^2/M_W^2 at muon decay                  1.73e-06  the W and Z themselves, at 80 and 91 GeV
 continuum elasticity on top of atoms               a/L for a centimetre of metal               3e-08  X-ray diffraction, and the low-temperature specific heat
 thermodynamics on top of statistical mechanics     1/sqrt(N) for a mole                     1.29e-12  Brownian motion, measured by Perrin
 chemistry on top of quantum mechanics              (m_e/M_p)^(1/4), Born and Oppenheimer       0.153  isotope effects on reaction rates
 
-The numbers span 1.19e+11, from 1.29e-12 to 0.15, and in every case the parent was
-found by making the number big rather than by looking harder at the same regime. So a
+The numbers span 1.19e+11, from 1.29e-12 to 0.15. A parent shows up where the number
+is big, or where a measurement is fine enough to catch it while the number is small:
+Mercury gave Newton's gravity away at GM/rc^2 = 2.5e-08. So a
 deeper layer under physics is not an odd idea; it is what has happened every time. The
 question it forces is the useful one: which dimensionless number is small everywhere
 physics has been measured, and large in a brain?
@@ -41,6 +42,7 @@ quantity a known law refers to, and no small parameter of the usual kind is wait
 be made large there. That is the real force of the question: if something deeper reaches
 through at a brain and nowhere else, the quantity it responds to cannot be any of these.
 It would have to be the arrangement itself, and no tested law has a term for arrangement.
+Mirror-image crystals do fall alike (Zhu et al. 2018), so the simplest arrangement is out.
 
 Why B and C are one assumption
   B needs the truth of a belief. Truth is a relation between the belief

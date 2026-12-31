@@ -43,7 +43,7 @@ def main(quick=False):
     y = np.arange(len(names))[::-1]
     size = 50 if quick else 75
     for ax, (i, j), (la, lb), title in ((axes[0], (0, 1), ("life not in danger, 50", "after a coma, 140"), "Another route: much the same"),
-                                        (axes[1], (3, 2), ("asked within days, 42", "told 20 years later, 45"), "More handling: some grow")):
+                                        (axes[1], (3, 2), ("asked within days, 42", "told 20 years later, 45"), "Told later: some are commoner")):
         ax.hlines(y, share[:, [i, j]].min(1), share[:, [i, j]].max(1), color="#bbbbbb", lw=3, zorder=1)
         ax.scatter(share[:, i], y, s=size, color=BLUE, edgecolor="white", label=la, zorder=3)
         ax.scatter(share[:, j], y, s=size, color=ORANGE, marker="s", edgecolor="white", label=lb, zorder=3)
@@ -53,7 +53,7 @@ def main(quick=False):
         ax.legend(loc="lower left", bbox_to_anchor=(-.02, 1), ncol=2, columnspacing=.9, handletextpad=.2)
         faint_grid(ax, "x")
     axes[0].set_yticks(y, names, color=INK)
-    finish(fig, __file__, "Danger hardly changes what people tell. Years of handling do, for some signs.", 80)
+    finish(fig, __file__, "Danger hardly changes what people tell. Some signs are told more often by those who speak years later.", 80)
     return moved
 
 

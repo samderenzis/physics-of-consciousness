@@ -22,7 +22,7 @@ that is not a matter of opinion.
 | Channel | How it reaches matter | What blocks it | What it cannot do |
 |---|---|---|---|
 | **Electromagnetic** | forces on charges, so on ions, membranes and circuits | any conductor, by skin depth; the thickness needed falls as frequency rises | reach through metal, or fall off more slowly than its geometry allows |
-| **Hidden sector mixing with photons** | a dark photon mixes with the ordinary one with strength $\epsilon$, so it acts electromagnetically but weakly | the same conductors, with the field suppressed by $\epsilon$ as well | escape the shield, since what mixes in mixes out |
+| **Hidden sector mixing with photons** | a dark photon mixes with the ordinary one with strength $\epsilon$, so it acts electromagnetically but weakly | almost nothing: the hidden part passes through metal and rock, which is how laboratories search for it, by shining light at a wall and looking behind it (Ehret et al. 2010) | be strong: it pays $\epsilon$ to cross into the hidden sector and again to come back, so what arrives behind a wall is down by $\epsilon^2$ in field and $\epsilon^4$ in power |
 | **Gravity or a scalar** | couples to energy, so to everything | nothing available: no material screens gravity | be strong, since any new scalar is bounded hard by torsion balances (section 22's 38.6 µm) |
 | **The quantum-outcome gap** | biases which outcome occurs, within Born-rule statistics | nothing, because nothing is transmitted | show up in any single measurement, or in the statistics, if the Born rule holds (F5) |
 
@@ -57,7 +57,7 @@ Sorting the claims this way produces consequences none of them states on its own
   evidence for anything, or the voice claim is not what it says.
 - **A sprinkle of salt water is a weak shield, and that is checkable.** At 1 MHz the skin
   depth of seawater is 22.5 cm and of fresh tap water 2.25 m, a factor of ten, while kitchen
-  foil is 85 µm. The thing that screens a continuous film is not its absorption but the
+  foil is 85 µm. (This takes 5 S/m for warm seawater. Section 62 takes the standard 4.29 for water at 15 °C.) The thing that screens a continuous film is not its absorption but the
   reflection at its surface: an unbroken 1 cm sheet of brine takes 20.36 dB off a megahertz
   field, where its absorption alone would take 0.39 dB. A flicked droplet film of 0.1 mm
   takes 0.78 dB, and droplets leave gaps a field goes round, so if a sprinkle changes

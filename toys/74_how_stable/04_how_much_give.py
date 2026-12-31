@@ -1,4 +1,4 @@
-"""Level 1 - How much give?
+"""Level 4 - How much give?
 Status: [Proposed here]. The two ends come from section 51, which rests on animal recordings.
 
 A base that never changes is the same whether you are awake or asleep, so nothing that happens can
@@ -26,7 +26,7 @@ SMALLEST, ROOM = 0.000987, 0.69
 
 def news(strength, change, samples, gen):
     """Bits that pass from the base to what the brain does: correlation turned into bits."""
-    base = strength * (1 + change * gen.choice([-1.0, 1.0], samples))
+    base = strength * (1 + change * gen.normal(size=samples))
     out = base + gen.normal(size=samples)
     if base.std() < 1e-12:
         return 0.0

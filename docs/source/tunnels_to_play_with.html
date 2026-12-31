@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Slide down a tunnel</title>
+<meta property="og:title" content="Slide down a tunnel">
+<meta property="og:description" content="There are 36 ways to make a tunnel with a light in it. Go in, and see each one from inside and from its side.">
+<meta property="og:image" content="https://samderenzis.github.io/physics-of-consciousness/link-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="An interactive page with 36 ways to make a tunnel with a light in it, from a study of consciousness. Pick one and move a slider to go in: a round view shows what you would see, and a second picture shows it from the side, or the brain's map of sight where there is no side. A curve shows whether the light grows. Deep plum ground, glowing orange and violet pictures.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ground:#38104a;--deep:#0d0a17;--line:#6d3f80;--ink:#fbf3ff;--soft:#d9c2e4;--light:#ffb648;--go:#58d68d;--half:#ffcf5c;--no:#ff8a7c}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);color-scheme:dark;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(27px,5vw,42px)}h2{font-size:clamp(23px,4vw,30px)}h3{font-size:19px}
+p{margin:8px 0;max-width:66ch}a{color:var(--light)}.soft{color:var(--soft)}
+.in{max-width:1120px;margin:auto;padding:0 16px}
+header{padding:16px 0 12px}
+#stage{background:var(--deep);padding:14px 0 18px}
+.name{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:8px;text-align:center;margin-bottom:10px}
+.name p{margin:3px auto 0;font-size:15px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.turn{width:48px;height:48px;border-radius:50%;background:#2a2140;font-size:22px;line-height:1}
+.views{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px;align-items:center;max-width:1000px;margin:auto}
+figure{margin:0}figcaption{text-align:center;font-size:15px;color:var(--soft);margin-bottom:6px}
+canvas{display:block;width:100%}
+#eye{aspect-ratio:1;touch-action:pan-y;cursor:ew-resize}#side{aspect-ratio:1.6;border-radius:12px;touch-action:pan-y;cursor:ew-resize}
+.go{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:center;max-width:1000px;margin:12px auto 0}
+#play{background:var(--light);color:#2b1500;font-weight:700;border-radius:24px;min-height:48px;width:92px}
+#graph{height:74px;margin:8px auto 0;max-width:1000px}
+#say{max-width:1000px;margin:2px auto 0;min-height:3em}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;margin:0;background:none;display:block}
+input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:var(--line)}
+input::-moz-range-track{height:6px;border-radius:3px;background:var(--line)}
+input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;margin-top:-13px;border-radius:50%;background:var(--light);border:3px solid #fff4df}
+input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--light);border:3px solid #fff4df}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.words{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 40px;padding-top:20px;padding-bottom:12px}
+.words p{margin-top:4px}
+.open{color:var(--go)}.partly{color:var(--half)}.no{color:var(--no)}
+#all{padding-top:18px;padding-bottom:20px}
+#all h3{margin:22px 0 2px}#all h3+p{margin:0 0 8px;font-size:15px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+.pick button{position:relative;background:var(--deep);border-radius:14px;padding:9px 6px 8px;font-size:14px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:6px;border:2px solid transparent}
+.pick canvas{width:64px;height:64px;border-radius:50%}
+.pick b{position:absolute;top:58px;left:calc(50% + 16px);width:20px;height:20px;border-radius:50%;background:var(--deep);font-size:15px;line-height:20px}
+.pick [aria-pressed=true]{border-color:var(--light)}
+footer{background:#260a34;padding:22px 0 36px}
+@media(max-width:699px){.views{grid-template-columns:minmax(0,1fr);gap:10px}#eye{max-width:min(74vw,300px);margin:auto}.name p{font-size:14px}#say{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="in"><h1>Slide down a tunnel</h1>
+<p class="soft">Some people who come close to death tell of a tunnel with a light. Here are 36 ways to make one. Move the slider and go in.</p></div></header>
+<section id="stage" aria-label="The tunnel"><div class="in">
+<div class="name"><button class="turn" id="back" aria-label="The one before">‹</button><div><h2 id="title" aria-live="polite">&nbsp;</h2><p id="mark"></p></div><button class="turn" id="next" aria-label="The next one">›</button></div>
+<div class="views">
+<figure><figcaption>from inside</figcaption><canvas id="eye" role="img"></canvas></figure>
+<figure><figcaption id="other"></figcaption><canvas id="side" role="img"></canvas></figure></div>
+<div class="go"><button id="play">Go in</button><input type="range" id="far" min="0" max="1000" step="1" aria-label="How far in you are"></div>
+<canvas id="graph" role="img" aria-label="How wide the light is, from the start to the end"></canvas>
+<p id="say" class="soft"></p>
+</div></section>
+<div class="in words"><div><h3>What you see</h3><p id="seen"></p></div><div><h3>The other picture</h3><p id="beside"></p></div><div><h3>What became of it</h3><p id="fate"></p><p id="where"></p></div></div>
+<section id="all" class="in"><h2>All of them</h2>
+<p class="soft"><span class="open">✓</span> still standing. <span class="partly">◐</span> works, with a catch. <span class="no">✕</span> didn't hold up. Still standing doesn't mean likely. The brain's wave has by far the most support.</p>
+<p class="soft">In the one collection of accounts that looked, 22 of 30 people said that the light grew. That counts against every tunnel here whose light shrinks.</p>
+<div id="list"></div></section>
+<footer><div class="in"><h2>What these pictures are</h2>
+<p>Each one is worked out from its own formula by the study's programs, at 25 places along the way, and the page fades between them. The round view shows everything in front of you: the middle is straight ahead, and the rim is 90 degrees to your side.</p>
+<p>How bright a wall looks, the faint rings that mark depth, and the made-up stars were chosen. They are pictures of ideas, not of what any witness saw.</p>
+<p>If you have been in such a place yourself, it's better to write down what you remember before you look around here.</p>
+<p>This page keeps nothing and sends nothing. It's part of <a href="https://github.com/samderenzis/physics-of-consciousness">Physics and the origin of consciousness</a>, a working draft written with AI assistance and not peer reviewed. <span id="home" hidden><a href="index.html">More to play with</a></span></p></div></footer>
+<script id="data" type="application/json">/*DATA*/</script>
+<script id="core">
+// Which two kept places a spot on the slider lies between, and how far it is from the first to the second.
+function between(u, steps) { const x = Math.min(1, Math.max(0, u)) * (steps - 1), a = Math.min(steps - 2, Math.floor(x)); return [a, a + 1, x - a]; }
+// The colours: 256 of them, blended from the short list the study's pictures use.
+function colours(ramp) {
+  const c = ramp.match(/../g).map(h => parseInt(h, 16)), n = c.length / 3, out = new Uint8Array(768);
+  for (let i = 0; i < 256; i++) { const x = i / 255 * (n - 1), a = Math.min(n - 2, Math.floor(x)), f = x - a; for (let k = 0; k < 3; k++) out[3 * i + k] = Math.round(c[3 * a + k] * (1 - f) + c[3 * a + 3 + k] * f); }
+  return out;
+}
+// How wide the light is at a spot between two kept places.
+function wide(light, u) { const [a, b, f] = between(u, light.length); return light[a] * (1 - f) + light[b] * f; }
+</script>
+<script>
+{
+const $ = i => document.getElementById(i), D = JSON.parse($("data").textContent), T = D.tunnels, LUT = colours(D.ramp), S = D.steps, N = D.dots;
+const KINDS = { head: ["Made in the head", "No outside to look at, so the other picture is the brain's map, or the eye."], way: ["A way through", "A real shape, so it has a side."], light: ["Only light, bent or squeezed", "No tube at all."], edge: ["An edge or a window", "Nothing to travel down."] };
+const STATE = { open: ["✓", "Still standing"], partly: ["◐", "Works, with a catch"], no: ["✕", "Didn't hold up"] };
+const FONT = 'system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
+let now = -1, u = 0, going = 0, ready = null, asked = 0, waiting = false;
+const load = b => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = "data:image/webp;base64," + b; });
+function greys(img) { const c = document.createElement("canvas"); c.width = img.naturalWidth || img.width; c.height = img.naturalHeight || img.height; const g = c.getContext("2d", { willReadFrequently: true }); g.drawImage(img, 0, 0); return { w: c.width, h: c.height, p: g.getImageData(0, 0, c.width, c.height).data }; }
+function coloured(z) { const c = document.createElement("canvas"); c.width = z.w; c.height = z.h; const g = c.getContext("2d"), o = g.createImageData(z.w, z.h); for (let i = 0; i < z.w * z.h; i++) { const v = 3 * z.p[4 * i]; o.data[4 * i] = LUT[v]; o.data[4 * i + 1] = LUT[v + 1]; o.data[4 * i + 2] = LUT[v + 2]; o.data[4 * i + 3] = 255; } g.putImageData(o, 0, 0); return c; }
+const film = document.createElement("canvas"); film.width = film.height = N;
+const fg = film.getContext("2d"), dots = fg.createImageData(N, N);
+function fit(c) { const r = Math.min(3, devicePixelRatio || 1), w = Math.round(c.clientWidth * r), h = Math.round(c.clientHeight * r); if (c.width !== w || c.height !== h) { c.width = w; c.height = h; } return c.getContext("2d"); }
+
+function drawEye() {
+  const g = fit($("eye")), W = $("eye").width, z = ready.view, [a, b, f] = between(u, S), at = k => (Math.floor(k / D.across) * N * z.w + (k % D.across) * N) * 4, A = at(a), B = at(b), o = dots.data;
+  for (let y = 0, q = 0; y < N; y++) for (let x = 0; x < N; x++, q += 4) { const k = (y * z.w + x) * 4, v = 3 * Math.round(z.p[A + k] * (1 - f) + z.p[B + k] * f); o[q] = LUT[v]; o[q + 1] = LUT[v + 1]; o[q + 2] = LUT[v + 2]; o[q + 3] = 255; }
+  fg.putImageData(dots, 0, 0);
+  g.clearRect(0, 0, W, W); g.save(); g.beginPath(); g.arc(W / 2, W / 2, W / 2 - 1.5, 0, 7); g.clip(); g.imageSmoothingQuality = "high"; g.drawImage(film, 0, 0, W, W); g.restore();
+  g.strokeStyle = "#4d4270"; g.lineWidth = W / 280; g.beginPath(); g.arc(W / 2, W / 2, W / 2 - g.lineWidth, 0, 7); g.stroke();
+}
+function shape(g, it, pics) {
+  const [kind, colour] = it; g.globalAlpha = 1; g.fillStyle = g.strokeStyle = colour; g.setLineDash([]); g.lineJoin = "round"; g.lineCap = "butt";
+  if (kind === "l") { g.globalAlpha = it[2]; g.lineWidth = it[3]; if (it[4]) g.setLineDash(it[4]); g.stroke(new Path2D(it[5])); }
+  else if (kind === "f") { g.globalAlpha = it[2]; g.fill(new Path2D(it[3] + "Z"), "evenodd"); }
+  else if (kind === "o") { for (let i = 0; i < it[6].length; i += 2) { g.beginPath(); g.arc(it[6][i], it[6][i + 1], it[3], 0, 7); g.globalAlpha = it[2]; g.fillStyle = colour; g.fill(); if (it[5]) { g.strokeStyle = it[4]; g.lineWidth = it[5]; g.stroke(); } } }
+  else if (kind === "g") { const [, , x0, y0, x1, y1, st] = it, n = parseInt(colour.slice(1), 16), q = g.createLinearGradient(x0, 0, x1, 0); st.forEach((s, i) => q.addColorStop(i / (st.length - 1), `rgba(${n >> 16},${n >> 8 & 255},${n & 255},${s})`)); g.fillStyle = q; g.fillRect(x0, y0, x1 - x0, y1 - y0); }
+  else if (kind === "i") { const [, x0, y0, x1, y1] = it; g.fillStyle = "#000"; const p = pics.get(it); if (p) g.drawImage(p, x0, y0, x1 - x0, y1 - y0); }
+  else if (kind === "a") { const [, , w, x0, y0, x1, y1, style] = it, L = Math.hypot(x1 - x0, y1 - y0) || 1, dx = (x1 - x0) / L, dy = (y1 - y0) / L, h = Math.min(L, 10 + 5 * w), head = style.includes("-|>") || style.includes("->"); g.lineWidth = w; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1 - dx * h * (head ? .7 : 0), y1 - dy * h * (head ? .7 : 0)); g.stroke(); const tip = (x, y, s) => { g.beginPath(); g.moveTo(x, y); g.lineTo(x - s * dx * h - dy * h * .45, y - s * dy * h + dx * h * .45); g.lineTo(x - s * dx * h + dy * h * .45, y - s * dy * h - dx * h * .45); g.fill(); }; if (head) tip(x1, y1, 1); if (style.startsWith("<")) tip(x0, y0, -1); }
+  else if (kind === "t") { const [, , size, x, y, side, words, box] = it, big = size * 1.04, rows = words.split("\n"), step = big * 1.22; g.font = `${big}px ${FONT}`; g.textAlign = side; g.textBaseline = "middle"; const w = Math.max(...rows.map(r => g.measureText(r).width)), left = Math.max(12, Math.min(1588 - w, side === "center" ? x - w / 2 : side === "right" ? x - w : x)), at = side === "center" ? left + w / 2 : side === "right" ? left + w : left, up = y - rows.length * step / 2; if (box) { g.globalAlpha = .62; g.fillStyle = "#171226"; g.fillRect(left - 8, up, w + 16, rows.length * step); g.globalAlpha = 1; g.fillStyle = colour; } rows.forEach((r, i) => g.fillText(r, at, up + step * (i + .54))); }
+}
+function drawSide() {
+  const g = fit($("side")), c = $("side"), t = T[now], k = Math.round(u * (S - 1));
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.fillStyle = "#171226"; g.fillRect(0, 0, c.width, c.height); g.setTransform(c.width / 1600, 0, 0, c.height / 1000, 0, 0);
+  for (const i of t.frames[k]) shape(g, t.kept[i], ready.pics);
+}
+function drawGraph() {
+  const c = $("graph"), L = T[now].light; c.hidden = !L; if (!L) return;
+  const g = fit(c), r = c.width / c.clientWidth, w = c.clientWidth, h = c.clientHeight;
+  g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h);
+  const X = i => 106 + 14 + (w - 106 - 28) * i / (S - 1), Y = v => h - 8 - (h - 16) * Math.min(v, 90) / 90;
+  g.fillStyle = "#d9c2e4"; g.font = "13px " + FONT; g.textBaseline = "middle"; g.textAlign = "left"; g.fillText("fills your view", 0, Y(88)); g.fillText("a dot", 0, Y(2));
+  g.beginPath(); L.forEach((v, i) => g.lineTo(X(i), Y(v))); g.strokeStyle = "#ffb648"; g.lineWidth = 2.5; g.lineJoin = "round"; g.stroke();
+  g.lineTo(X(S - 1), h - 8); g.lineTo(X(0), h - 8); g.globalAlpha = .22; g.fillStyle = "#ffb648"; g.fill(); g.globalAlpha = 1;
+  g.beginPath(); g.arc(X(u * (S - 1)), Y(wide(L, u)), 6, 0, 7); g.fillStyle = "#fff"; g.fill();
+}
+function words() {
+  const L = T[now].light; if (!L) { $("say").textContent = "There is no single round light in this one, so there is no width to follow."; return; }
+  const w = Math.min(90, wide(L, u)), half = w >= 89.5 ? "It fills your whole view." : w < 1 ? "It's a dot." : `It reaches ${w < 10 ? w.toFixed(1) : Math.round(w)} degrees out from the middle.`, up = L[S - 1] > L[0];
+  $("say").textContent = `The light ${up ? "grows" : "shrinks"} as you go in. ${half}`;
+}
+function draw() { waiting = false; if (!ready) return; drawEye(); drawSide(); drawGraph(); words(); }
+function soon() { if (!waiting) { waiting = true; requestAnimationFrame(draw); } }
+function to(v) { u = Math.min(1, Math.max(0, v)); $("far").value = Math.round(u * 1000); soon(); }
+function stop() { cancelAnimationFrame(going); going = 0; $("play").textContent = "Go in"; }
+function play() { if (going) return stop(); if (u > .985) to(0); $("play").textContent = "Stop"; let last = 0; const step = t => { const d = last ? Math.min(100, t - last) : 0; last = t; to(u + d / 9000); going = u >= 1 ? (stop(), 0) : requestAnimationFrame(step); }; going = requestAnimationFrame(step); }
+
+async function show(i, keep) {
+  stop(); const mine = ++asked, t = T[now = (i + T.length) % T.length], st = STATE[t.state];
+  $("title").textContent = t.name; $("mark").textContent = `${st[0]} ${st[1]}: ${t.note}`; $("mark").className = t.state; $("other").textContent = t.title;
+  $("seen").textContent = t.inside; $("beside").textContent = t.side; $("fate").textContent = t.verdict;
+  $("where").replaceChildren("Read more in ", ...t.sections.flatMap((n, k) => { const a = document.createElement("a"); a.href = D.pages[n]; a.textContent = "section " + n; return k ? [" and ", a] : [a]; }), ".");
+  $("eye").setAttribute("aria-label", t.inside); $("side").setAttribute("aria-label", t.side);
+  document.querySelectorAll(".pick button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === t.key));
+  if (!keep) to(t.from); if (location.hash.slice(1) !== t.key) try { history.replaceState(null, "", "#" + t.key); } catch { }
+  const pics = t.kept.filter(x => x[0] === "i"), got = await Promise.all([load(t.view), ...pics.map(p => load(p[5]))]);
+  if (mine !== asked) return;
+  ready = { view: greys(got[0]), pics: new Map(pics.map((p, k) => [p, coloured(greys(got[k + 1]))])) }; soon();
+}
+for (const [kind, [name, line]] of Object.entries(KINDS)) {
+  const h = document.createElement("h3"), p = document.createElement("p"), box = document.createElement("div"); h.textContent = name; p.textContent = line; p.className = "soft"; box.className = "pick";
+  T.forEach((t, i) => { if (t.kind !== kind) return; const b = document.createElement("button"), c = document.createElement("canvas"), m = document.createElement("b"), s = document.createElement("span"); b.dataset.k = t.key; c.width = c.height = 72; m.textContent = STATE[t.state][0]; m.className = t.state; m.title = STATE[t.state][1]; s.textContent = t.name; b.append(c, m, s); b.onclick = () => { show(i); $("stage").scrollIntoView(); }; box.append(b); });
+  $("list").append(h, p, box);
+}
+load(D.small).then(img => { const z = coloured(greys(img)); T.forEach((t, i) => document.querySelector(`[data-k=${t.key}] canvas`).getContext("2d").drawImage(z, 72 * i, 0, 72, 72, 0, 0, 72, 72)); });
+$("far").oninput = e => { stop(); u = e.target.value / 1000; soon(); };
+$("play").onclick = play; $("back").onclick = () => show(now - 1); $("next").onclick = () => show(now + 1);
+for (const c of [$("eye"), $("side")]) { let from = null; c.onpointerdown = e => { from = [e.clientX, u]; c.setPointerCapture(e.pointerId); }; c.onpointermove = e => { if (from) { stop(); to(from[1] + (e.clientX - from[0]) / c.clientWidth); } }; c.onpointerup = c.onpointercancel = () => { from = null; }; }
+const sized = new ResizeObserver(soon); sized.observe($("side")); sized.observe($("eye"));
+const hash = () => Math.max(0, T.findIndex(t => t.key === location.hash.slice(1)));
+addEventListener("hashchange", () => { const i = hash(); if (i !== now) show(i); });
+$("home").hidden = !/github\.io$/.test(location.hostname) && location.protocol !== "file:";
+show(hash());
+}
+</script></body></html>

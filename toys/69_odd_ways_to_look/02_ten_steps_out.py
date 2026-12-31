@@ -1,4 +1,4 @@
-"""Level 1 - Running the stories backwards: how many steps out, how many steps home?
+"""Level 2 - Running the stories backwards: how many steps out, how many steps home?
 
 Status: [Proposed here] The order is the order told. Whether it is the order lived can't be known.
 """
@@ -74,7 +74,7 @@ def main(quick=False):
     print(f"turn placed as early as possible: {np.median(eo):.0f} steps out and {np.median(eh):.0f} from the first sign of turning to the end")
     print(f"{len(out)} accounts that tell the return: middle one has {np.median(out):.0f} steps out and {np.median(home):.0f} home; "
           f"{passes} pass a tunnel, dark, light or place again on the way home")
-    o = np.argsort(-out)
+    o = np.argsort(-out, kind="stable")
     fig, ax = plt.subplots(figsize=(7.2, 6.6))
     y = np.arange(len(o))
     ax.hlines(y, -np.minimum(out[o], 32), 0, color=BLUE, lw=5)

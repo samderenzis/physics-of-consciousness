@@ -22,8 +22,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = os.path.join(ROOT, "study")
 FIGURES = os.path.join(ROOT, "figures")
-BUDGET_MB = 45.0  # 40 until version 1.13.0, whose four sections took the total past it
-IMAGE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
+BUDGET_MB = 50.0  # 40 until version 1.13.0, 45 until version 1.14.0, whose pictures of every tunnel took the total past it
+IMAGE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)|<img src=\"([^\"]+)\"")
 
 
 def pages():
@@ -40,7 +40,7 @@ def referenced():
     seen = {}
     for page in pages():
         text = open(page, encoding="utf-8").read()
-        for link in IMAGE.findall(text):
+        for link in (a or b for a, b in IMAGE.findall(text)):
             if link.startswith("http"):
                 continue
             full = os.path.normpath(os.path.join(os.path.dirname(page), link))
@@ -52,7 +52,7 @@ def on_disk():
     """Every figure file the build has written."""
     out = []
     for here, _dirs, files in os.walk(FIGURES):
-        out += [os.path.join(here, f) for f in files if f.endswith(".png")]
+        out += [os.path.join(here, f) for f in files if f.endswith((".png", ".gif"))]
     return sorted(out)
 
 

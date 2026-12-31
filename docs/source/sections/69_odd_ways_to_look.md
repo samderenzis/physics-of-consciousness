@@ -4,7 +4,7 @@
 
 ### Plain summary
 
-Seven tools were borrowed from people who count animals, catch copied exams, study earthquakes or trace old tales (Tehrani 2013), and pointed at near-death accounts and one haunting diary. Each was tried on made-up data with a known answer first.
+Seven tools were borrowed from people who count animals, catch copied exams, study earthquakes or trace old tales (Tehrani 2013), and pointed at near-death accounts and one haunting diary. Where it could be done, a tool was tried first on made-up data with a known answer. One of the seven found no data to work on.
 
 - **Counting the unseen: feelings repeat and scenery repeats less, and ordinary dreams do the same.** At equal numbers of mentions, near-death places are no more alike than dream places.
 - **Running it backwards: a long way out, a quick way home.** Of 57 people who tell the return, 5 pass a tunnel, dark, light or place again on the way back. Birth, fainting, falling asleep and a dying eye explain the order no better than a plain trip there and back.
@@ -75,7 +75,7 @@ Two more looks at the same material are told elsewhere: which features people te
 
 - **Derived here.** **[P]** Feelings repeat more than scenery, 86 % against 59 % at equal mentions, and ordinary dreams give 83 % and 58 %.
 - **Derived here.** **[P]** Rare details are shared 1.00 times as often as chance across 69 accounts.
-- **Peer-reviewed.** **[C]** The usual order of the steps matches 154 French accounts (Martial et al. 2017).
+- **Peer-reviewed.** **[C]** The usual order of the steps matches 154 French accounts on average (Martial et al. 2017). The same paper warns that no order is fixed: the commonest run of four steps came in 6 of the 27 accounts that had all four.
 
 ### Criticism
 

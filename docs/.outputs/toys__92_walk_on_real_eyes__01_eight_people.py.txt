@@ -1,0 +1,9 @@
+Eight real people, walked round the colours
+  ring    mean turn   people turning with the walk   level ground     spread of people   spread from trials alone
+  0.2       -45      1 of 8                        -13 +- 11           47                 25
+  0.3       -43      3 of 8                        -10 +- 16           61                 31
+  0.4         3      4 of 8                          6 +- 17           61                 30
+  0.5        63      7 of 8                         25 +- 22           52                 35
+  0.6       122      8 of 8                         31 +- 33           42                 51
+  Ring 0.4 was chosen beforehand, with a mark of 20 degrees. The mean there is 3: the mark is missed.
+  On ring 0.6, seen afterwards, all eight turn with the walk, from 65 to 176 degrees, 122 on average.

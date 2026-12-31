@@ -14,7 +14,7 @@ Last start of each faculty, before the singularity:
   with the failure time at 92 ms the window is 194 ms, still under 270 to 300 ms
   On loop theories (135 ms) one moment of it fits. That is a real disagreement between them.
 
-Section 16 says the tunnel framework predicts a throat in the last 290 ms. Its own clock says no:
+Could the tunnel framework's throat open in the last 290 ms? Its own clock says no:
   the throat needs 3.6 s to open and 20.0 s to pass, 13 and 70 times the time there is.
   Even if tissue failure opened it at once, the viewpoint moves 0.030 of a throat radius in 61 ms.
 

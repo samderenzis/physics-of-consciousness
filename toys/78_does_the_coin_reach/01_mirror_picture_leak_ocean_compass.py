@@ -1,4 +1,4 @@
-"""Level 3 - Six answers to "does a coin flip reach consciousness?", and whether any report could tell them apart.
+"""Level 1 - Six answers to "does a coin flip reach consciousness?", and whether any report could tell them apart.
 Status: [Proposed here] Every layer is invented. The toy shows what each answer would look like, not which is true.
 
 Awareness is a layer that takes in the flip (heads +1, tails -1, times how much it matters) and makes the

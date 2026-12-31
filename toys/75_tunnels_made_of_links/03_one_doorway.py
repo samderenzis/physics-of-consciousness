@@ -1,4 +1,4 @@
-"""Level 2 - The one doorway: events added by coin tosses grow single gates that all of the past must pass.
+"""Level 3 - The one doorway: events added by coin tosses grow single gates that all of the past must pass.
 Status: [Proposed here] The random orders and their gates are established mathematics; the tunnel reading is this study's play.
 
 There is no space and no clock here, only "this came before that". Events arrive one

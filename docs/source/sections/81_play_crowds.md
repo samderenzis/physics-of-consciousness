@@ -6,7 +6,7 @@
 
 Five toys about things that a crowd does and nobody in it does.
 
-- **The spirit board.** Several hands push one pointer, each with a word of its own in mind. With four hands, half of the messages were real words that nobody had in mind: STORM, from people thinking of rain, face, laugh and owl.
+- **The spirit board.** Several hands push one pointer, each with a word of its own in mind. With four hands, half of the messages were real words that nobody had in mind: PRAYER, from people thinking of october, listen, meadow and quick.
 - **A hundred who look telepathic.** A hundred people look for their own number in half the boxes and never speak. All hundred succeed together 31 % of the time, where luck gives less than one in a million million million million million. Each alone is right half the time.
 - **What everyone already knew.** Say out loud something that each person knows already, and it can wake everyone at once. Whispered to each alone, it does nothing.
 - **A law made of belief.** If a coin lands heads as often as people expect, a crowd with a long memory settles on a law of its own.
@@ -24,7 +24,7 @@ $$P(\text{all succeed})=1-\sum_{k=51}^{100}\frac1k=0.312,\qquad P(\text{one succ
 
 ### What they suggest
 
-- **[P]** **A message can be clear, real and written by nobody (toy 81.1).** With seven hands it was 61 % of messages. An honest circle could swear that none of them did it, and be right.
+- **[P]** **A message can be clear, real and written by nobody (toy 81.1).** With seven hands it was 60 % of messages. An honest circle could swear that none of them did it, and be right.
 - **[P]** **Scoring people one by one can miss what a group does (toy 81.2).** There is no telepathy in this toy. A shared plan does it all. A test of telepathy that looks for people hitting *together* would need this ruled out first.
 - **[P]** **Some knowing belongs only to the whole (toy 81.3).** All five act on night 5 after the words are spoken aloud. If one might have dozed off, nothing happens, though all of them heard.
 - **[P]** **Forgetting hands a law to whoever won't budge (toy 81.4).** With long memories a stubborn 2 % change nothing. With short ones the same 2 % win every universe, after about 250 flips.

@@ -37,7 +37,7 @@ def main(quick=False):
     b = r.normal(4.1 - .03 * folds, SD, (reps, n)).mean(1)
     print(f"check by dice: {n} people each, found {100*np.mean(a - b > 1.645*SD*(2/n)**.5):.0f} % of the time")
     fig, (x, y) = plt.subplots(1, 2, figsize=(11.8, 5.4))
-    o = np.argsort(change)
+    o = np.argsort(change, kind="stable")
     x.errorbar(change[o], range(len(o)), xerr=1.96 * err[o], fmt="o", color=BLUE, ecolor="#b9d3f3", ms=7)
     x.axvline(0, color=SOFT, lw=1)
     x.axvspan(m - 1.96 * se, m + 1.96 * se, color=ORANGE, alpha=.25)

@@ -1,4 +1,4 @@
-"""Level 3 - Cracks in the freeze: when space freezes out of something older, thin tubes of the old state can be left.
+"""Level 1 - Cracks in the freeze: when space freezes out of something older, thin tubes of the old state can be left.
 Status: [Proposed here] Defects left by a quick change of state are established physics; space as the thing that froze is this study's play.
 
 A field fills a box. Above its freezing point it is nothing in particular: the old, whole

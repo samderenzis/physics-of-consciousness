@@ -1,0 +1,9 @@
+Does the universe charge for each choice?
+  new to it, 2 against 8 choices (Hale 1968)                     500 ms for 2.00 more bits: 250.0 ms a bit
+  fifth session (Hale 1968)                                      300 ms for 2.00 more bits: 150.0 ms a bit
+  4,000 practice tries (Wifall 2016)                             149 ms for 2.00 more bits:  74.5 ms a bit
+  long practice, 31 against 1,023 (Seibel 1963)                   25 ms for 5.04 more bits:   5.0 ms a bit
+  a buzz under the finger that answers (Leonard 1959)              0 ms for 2.00 more bits:   0.0 ms a bit
+  From the first row to Seibel's the price falls 50-fold, and in the last it is nothing.
+  The idea used 150 ms a bit. At Seibel's price a 20-bit moment costs 0.10 s and not 3.
+  A constant of nature can't get cheaper with practice. The idea is dead as worded.

@@ -14,7 +14,7 @@ Five of the ideas fit in one line of maths, and that line is the centre of this 
 - it is from somewhere (*the free setting*),
 - and what order things happen in matters to how they feel (*leftover feelings*).
 
-Being present is the first of these. Knowing that you are present is none of them; it needs an extra piece, a picture of itself (*the ladder*, theory 15). So the split between consciousness and self-awareness comes out of the maths and does not have to be put in.
+Being present is the first of these. Knowing that you are present is none of them; it needs an extra piece, a picture of itself (*the ladder*, theory 15). So in this equation the two are apart from the start: none of its five parts is a picture of itself, and one would have to be added.
 
 This section has the equation and theories 1 to 6, the ones closest to a test. [Section 58](#58-wilder-theories-from-colour-to-the-sky) has theories 7 to 20.
 
@@ -37,9 +37,9 @@ $$\frac{dx_i}{dt}=\underbrace{\sum_j W_{ij}(x_j-x_i)}_{\text{pull}}+\underbrace{
 
 Run on the real wiring map of the human brain (82 regions, toy 57.2):
 
-- The pull and the steer push on the average by exactly nothing (at most $3\times10^{-14}$, which is rounding). Everything inside can change and the average cannot. Only the world or chance can touch it.
+- The pull and the steer push on the average by exactly nothing, to rounding. Everything inside can change and the average cannot. Only the world or chance can touch it.
 - With no steer it costs nothing to run and nothing goes round. With steer as strong as pull, differences go round up to 11 times a second and the least possible bill is about 2,300 kT per moment, or $3\times10^{-17}$ W. The brain spends 20 W, so the bound is not what limits it. (Eleven a second is near the brain's alpha rhythm. Both strengths were chosen here, so treat it as a coincidence.)
-- Steering makes the regions agree sooner, in about 0.2 s, against well over 0.4 s without it. This is known in the maths of mixing **[E]**: stirring beats waiting.
+- Steering makes the regions agree sooner, in 0.07 s with steer as strong as pull, against 0.29 s without it. This is known in the maths of mixing **[E]**: stirring beats waiting.
 
 **If it is true:** consciousness would stop being one mystery and become five smaller ones, each with a number that can be read off a wiring map and a recording. A doctor could ask five questions of a silent patient. An engineer could say which parts a machine has. The argument over whether a baby, a bee or a computer is "conscious" would turn into which of the five it has and how much.
 
@@ -72,7 +72,7 @@ $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the p
 - *It would be exactly the same in everyone.* A flat pattern has no features to differ in. Section 59 says that this is the thing to look for if something lies underneath.
 - *It would be fundamental in the author's sense and emergent in the other.* The flat pattern belongs to joining itself, so anything joined has it. What is done with it, a life, is built on top.
 
-**Evidence that leans its way.** One centimetre of the bridge between the halves, left uncut, keeps patients working as one (Santander et al. 2025). In the count, a bridge cut to a tenth still makes one mind, 1.3 s later and not 0.3 s.
+**Evidence that leans its way.** One centimetre of the bridge between the halves, left uncut, keeps patients working as one (Santander et al. 2025). In the count, a bridge cut to a tenth still makes one mind, after 1.3 s instead of 0.3 s.
 
 **What it strains.** Nothing in physics. It pays for that by being too generous: a warm brick has a flat pattern too. Either presence is everywhere and cheap, which some hold, or the theory needs a second condition. Theory 2 is an attempt at one.
 
@@ -161,7 +161,7 @@ $$\frac{d(\theta_1-\theta_2)}{dt}=-2\varepsilon\sin(\theta_1-\theta_2)+\text{noi
 - The more the senses are quieted, the weaker the link needed. Flotation, darkness and meditation would be the best conditions, for a reason that can be calculated.
 - Crowds, choirs and prayer would align settings even when nobody exchanges a word.
 
-**What stands against it.** Ordinary sight, sound and smell join people far more strongly than this needs, so shared mood in one room proves nothing. At a distance no known field is strong enough. The one section 41 worked out is $1.4\times10^{14}$ times too weak at a nerve cell, and here it still falls short about a hundred billion times.
+**What stands against it.** Ordinary sight, sound and smell join people far more strongly than this needs, so shared mood in one room proves nothing. At a distance no known field is strong enough. The one section 41 worked out is $1.4\times10^{14}$ times too weak at a nerve cell, and here it still falls short about a hundred billion times. There is a limit on numbers too. If all of one mind's links add up to more than twice its wandering, everybody falls into step, and nobody sees that. So a mind can be softly linked to a few others, by as much as 0.20 each for five of them, and never to everybody ([section 91](#91-the-bets-pushed-until-they-give), toy 90.3).
 
 ### 6. The price of agreement [P] (the most testable one)
 
@@ -186,7 +186,7 @@ $C$ is bits per second, $I$ the bits in one judgement, $\lambda_1$ the slowest s
 
 **Evidence that leans its way.** Split-brain patients search two halves of a display at the same time, faster than others for large displays (Luck et al. 1989). They also show greatly reduced cost for doing two tasks at once (Hazeltine, Weinstein and Ivry 2008).
 
-**What stands against it.** Two earlier studies of split-brain patients did find a robust two-task cost; the 2008 authors put that down to instructions. How the wiring map was prepared was not fixed in advance, and it matters: two other ways settle in 0.21 s and 0.14 s, which gives 12 and 19 bits a second. Section 5 also puts the bridge between the halves at 141 ms an exchange and not 25; slowing it to that gives 0.80 s and 3.3 bits a second. So the honest range is 3 to 19, and it holds the measured 10 without pinning it. One settling per judgement is assumed. Choice studies and typing measure output, and the slow part could simply be the hands and the choosing.
+**What stands against it.** Two earlier studies of split-brain patients did find a robust two-task cost; the 2008 authors put that down to instructions. How the wiring map was prepared was not fixed in advance, and it matters: two other ways settle in 0.21 s and 0.14 s, which gives 12 and 19 bits a second. Section 5 also puts the bridge between the halves at 142 ms an exchange and not 25; slowing it to that gives 0.80 s and 3.3 bits a second. So the honest range is 3 to 19, and it holds the measured 10 without pinning it. One settling per judgement is assumed. Choice studies and typing measure output, and the slow part could simply be the hands and the choosing.
 
 ### Instructive failures
 
@@ -218,6 +218,7 @@ $C$ is bits per second, $I$ the bits in one judgement, $\lambda_1$ the slowest s
 - **[P]** The strengths of pull, steer and exchange are chosen here. Only the shape of the wiring is measured.
 - **[C]** Drift in the sense of place, slow thought and order effects have ordinary accounts in brain science. Theories 3 and 6 add a formula and a number to them and need nothing strange, which is their strength.
 - **[P]** The price of agreement gives 3 to 19 bits a second by how the map is treated. It holds the measured 10 without pinning it.
+- **[P]** Its first test, on public recordings of 105 people at rest, came out undecided. Slow settling went with slow answers at 0.11, from -0.09 to 0.29. The settling time was 0.06 s and not the 0.3 s used here (section 91, toy 91.2).
 
 ### Constraint ledger
 
@@ -234,6 +235,8 @@ $C$ is bits per second, $I$ the bits in one judgement, $\lambda_1$ the slowest s
 **Where it conflicts.** With section 2, which allows one whole at a time where theory 1 lets the number depend on how long you look. With section 52's best lead, which the test in theory 2 weakened.
 
 **Added in version 1.12.0.** The still note and the price of agreement both lean on a tipping point, and [section 65](#65-how-subtle-things-announce-themselves) looked for one between waking and sedation and missed.
+
+**Added in version 1.15.0.** [Section 90](#90-which-bold-ideas-to-bet-on) ranks theories 5 and 6 among the seven ideas most worth testing, and section 91 pushes both.
 
 ### Toys
 

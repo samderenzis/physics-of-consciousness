@@ -4,10 +4,10 @@ the reach it implies.
 
 Donald Hebb proposed in 1949 that when one cell repeatedly takes part in firing
 another, the connection between them strengthens. It is the most successful
-guess in the history of the subject, and as written it cannot work. It has no
-direction in time, so a cell that fires just after its partner counts the same
-as one that fires just before, and it has no way down, so connections can only
-grow. A network built from it saturates.
+guess in the history of the subject, and as written it cannot work. The order of
+firing is only implied, by the words about taking part, and the usual reading
+counts any near-coincidence the same; and it has no way down, so connections
+can only grow. A network built from it saturates.
 
 What fixed it was a measurement. Bi and Poo reported in 1998 that in cultured
 hippocampal neurons the sign depends on order: potentiation when the
@@ -47,8 +47,9 @@ def trains(correlation, duration, post_times):
     n_total = int(PRE_RATE * duration)
     n_locked = int(round(correlation * n_total))
     n_locked = min(n_locked, len(post_times))
-    locked = post_times[rng().choice(len(post_times), n_locked, replace=False)] - LAG
-    free = rng().uniform(0.0, duration, n_total - n_locked)
+    # Offsets keep these draws independent of the postsynaptic train, which uses rng().
+    locked = post_times[rng(1).choice(len(post_times), n_locked, replace=False)] - LAG
+    free = rng(2).uniform(0.0, duration, n_total - n_locked)
     return np.sort(np.concatenate([locked, free]))
 
 
@@ -95,11 +96,11 @@ def run_block(duration):
     print(f"  Hebb's rule as written grows even at nothing locked, because an unordered")
     print(f"  coincidence counts as much as an ordered one and nothing pulls back:"
           f" it reaches {written[0]:.2f}")
-    print(f"  the measured rule falls from its starting weight of {W_START:.2f} to"
+    print(f"  the measured rule drifts from its starting weight of {W_START:.2f} to"
           f" {measured[0]:.3f} when nothing")
     print(f"  is locked, and climbs with the locked fraction to {measured[-1]:.3f},"
           f" and it cannot pass 1")
-    assert written[0] > 3 * measured[0], "the unrefined rule should grow without correlation"
+    assert written[0] - W_START > 5 * abs(measured[0] - W_START), "the unrefined rule should grow without correlation"
     assert measured[-1] < 1.0, "the measured rule should stay bounded"
     assert measured[-1] > measured[0], "the measured rule should still learn correlation"
     return cors, np.array(written), np.array(measured)
@@ -117,14 +118,16 @@ def no_fixed_point(duration):
         print(f"  {d:5.0f} s   as written {vals[d][0]:8.2f}   as measured {vals[d][1]:.3f}")
     r_w = (vals[duration * 2][0] - W_START) / max(vals[duration][0] - W_START, 1e-12)
     print(f"  the written rule's gain doubles with the time, a factor of {r_w:.2f}, so it has")
-    print("  no fixed point: run it for an hour and it is in the hundreds, for a day in the")
-    print("  thousands, and every synapse in the network ends up at the ceiling together")
+    per_s = (vals[duration * 2][0] - W_START) / (duration * 2)
+    print(f"  no fixed point: run it for an hour and it is near {per_s * 3600:.0f}, for a day near"
+          f" {round(per_s * 86400, -2):,.0f},")
+    print("  and every synapse in the network ends up at the ceiling together")
     r_m = vals[duration * 2][1] / vals[duration][1]
     print(f"  the measured rule does not grow with the time at all: a factor of {r_m:.2f}"
           f" against")
     print(f"  the written rule's {r_w:.2f}, so it has a fixed point and the written rule has none.")
-    print("  Its two halves nearly cancel on uncorrelated spikes, and that cancellation")
-    print("  is the stability Hebb's version lacked")
+    print("  On uncorrelated spikes its two halves cancel at half strength, so weights drift")
+    print("  there and stay, which is the stability Hebb's version lacked")
     assert r_m < 1.2, r_m
     assert 1.6 < r_w < 2.4, "the written rule's gain should scale with the running time"
     assert abs(vals[duration * 2][1] - vals[duration][1]) < 0.15

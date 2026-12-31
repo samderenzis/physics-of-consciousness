@@ -4,11 +4,11 @@
 
 ### Plain summary
 
-The neural account of section 14 already contains a tunnel: the cortex represents the visual field as a cylinder ($w=\ln z$). This framework adds one thing: a **throat**, a narrowing of that cylinder that opens when the brain's hold on experience weakens. From that single change it derives how the "light" should grow, how motion through the tunnel should feel, how subjective time should stretch, and when the tunnel should appear. The predictions differ from the purely cortical account in ways that existing data could test.
+The neural account of section 14 already contains a tunnel: the cortex represents the visual field as a cylinder ($w=\ln z$). This framework adds one thing: a **throat**, a narrowest circle where the middle of the field opens into a second region, when the brain's hold on experience weakens. From that single change it derives how the "light" should grow, how motion through the tunnel should feel, how subjective time should stretch, and when the tunnel should appear. The predictions differ from the purely cortical account in ways that existing data could test.
 
 ### Postulates
 
-1. **[P]** **P1 (state space).** At each moment, the spatial content of awareness is laid out on a 2D surface $\Sigma$ with coordinates $(\rho,\theta)$: $\rho$ the distance along the tunnel, $\theta$ the angle around it. The viewpoint is a point on $\Sigma$. Far from $\rho=0$, $\Sigma$ is the cortical cylinder of section 14, so ordinary vision is unchanged.
+1. **[P]** **P1 (state space).** At each moment, the spatial content of awareness is laid out on a 2D surface $\Sigma$ with coordinates $(\rho,\theta)$: $\rho$ the distance along the tunnel, $\theta$ the angle around it. The viewpoint is a point on $\Sigma$. Far from $\rho=0$, $\Sigma$ is flat, like the visual field, and its log map is the cortical cylinder of section 14, so ordinary vision is unchanged.
 2. **[P]** **P2 (coupling).** The brain holds experience to its local region with a coupling $\kappa\in[0,1]$, a physiological quantity (in the toys, the oxygen fraction from toy 14.5; in practice it could be a measure of cortical integration).
 3. **[P]** **P3 (throat).** Below a critical coupling $\kappa_c$ the surface develops a throat of radius $b(\kappa)=b_0\sqrt{\max(0,\,1-\kappa/\kappa_c)}$, the generic form near a continuous transition.
 4. **[P]** **P4 (dynamics).** The viewpoint moves along geodesics of $\Sigma$ at constant speed $v$.
@@ -23,9 +23,9 @@ $$ds^2=d\rho^2+R(\rho)^2\,d\theta^2,\qquad R(\rho)=\sqrt{\rho^2+b^2}$$
 
 - $R$: circumference radius of the tube at $\rho$; its minimum, at the throat, is $b$.
 
-**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. This note said experienced time until 25 December 2026, which conflicts with the toys: they advance $\rho$ by $v\,dt$ in clock time while P6 stretches experienced time by $1/N$, and the two readings are not the same motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
+**Units.** The lengths $b$, $\rho$, $R$ and $L$ and the speed $v$ are in **representational units** of experiential space, not metres: one unit is one throat radius as it appears in experience, and $v$ is in throat radii per second of **clock** time. That is a choice. The toys advance $\rho$ by $v\,dt$ in clock time while P6 stretches experienced time by $1/N$, and a speed in experienced time would be a different motion. Advancing in experienced time instead turns toy 15.4's 20.0 s clock passage into 15.9 s, a fifth shorter, and leaves the shapes alone. Which one P4 means is unsettled and has to be chosen before the framework is fitted to anything. Nothing in this section is a claim about physical distances in the brain or in space. Only dimensionless results (angles, ratios, turn counts, shapes) can be compared with reports; for example, a looming cap of $v/b$ reads as 57.3°/s when $v=1$ throat radius per second, and its size in deg/s depends only on that ratio.
 
-This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\,\mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001).
+This is the spatial slice of the Ellis–Morris–Thorne throat, embedded in 3D as $z=b\,\mathrm{asinh}(\rho/b)$ (toy 15.1). Far from the throat it is flat; a tube of constant radius ($R=b$) is conformally the punctured plane through $z=e^{\rho/b+i\theta}$, which is the inverse of the cortical map. Toy 15.1 checks this identity numerically (ratio 1.000001). The throat's own log coordinate is $x=\mathrm{asinh}(\rho/b)$. Far out it is $\ln(2\rho/b)$, the cortical map unchanged; near the throat it runs straight in $\rho$, which is why ring spacing should depart from even there (test T4).
 
 Geodesics (P4) obey the Clairaut law:
 
@@ -48,7 +48,7 @@ A path with $|L|\lt b$ passes through the throat; one with $|L|>b$ turns back. P
 $$\alpha(\rho_0)=\arcsin\frac{b}{\sqrt{\rho_0^2+b^2}}$$
 which grows from 5.7° at ten throat radii to 84.3° a tenth of a throat radius away, and fills a hemisphere at the throat (toy 15.3).
 - **[P]** **Looming rate, with the throat held fixed.** $d\alpha/dt=vb/(\rho^2+b^2)$, which is **capped at $v/b$** (57.3°/s for $v=1$ throat radius per second). The cortical account (toy 14.2) predicts an uncapped, exponential acceleration.
-- **[P]** **But the throat is not fixed, and that removes the cap at onset.** P3 opens it as $b=b_0\sqrt{1-\kappa/\kappa_c}$, so while the viewpoint approaches, $b$ is growing and the rate carries a second term, $d\alpha/dt=(b\dot\rho-\rho\dot b)/(\rho^2+b^2)$. At the moment of opening $\dot b$ diverges like $(t-t_{\rm onset})^{-1/2}$, so the rate diverges with it: **the coupled framework predicts a flash at onset, not a cap**, and no figure for its size is quotable because a finer time step raises it without limit. Once the opening is past the rate is capped again, at $v/b$ evaluated at the radius the throat has reached by the time the viewpoint passes it, which $\kappa(t)$ fixes rather than the modeller: for $b_0$ up to 2 that is the cap exactly, and at $b_0=4$ the throat is still growing during the approach and the settled rate runs 1.57 times above it (toy 15.4 and the sweeps). Until 25 December 2026 this section quoted the frozen cap as a prediction of the coupled model. It is a prediction of toy 15.3's calculation, in which $b$ is a constant.
+- **[P]** **But the throat is not fixed, and that removes the cap at onset.** P3 opens it as $b=b_0\sqrt{1-\kappa/\kappa_c}$, so while the viewpoint approaches, $b$ is growing and the rate carries a second term, $d\alpha/dt=(b\dot\rho-\rho\dot b)/(\rho^2+b^2)$, with $\rho$ rising from negative values to zero. At the moment of opening $\dot b$ diverges like $(t-t_{\rm onset})^{-1/2}$, so the rate diverges with it: **the coupled framework predicts a flash at onset, not a cap**, and no figure for its size is quotable because a finer time step raises it without limit. Once the opening is past the rate is capped again, at $v/b$ evaluated at the radius the throat has reached by the time the viewpoint passes it, which $\kappa(t)$ fixes rather than the modeller: for $b_0$ up to 2 that is the cap to within 1 %, and at $b_0=4$ the throat is still growing during the approach and the settled rate runs 1.57 times above it (toy 15.4 and the sweeps). The frozen cap belongs to toy 15.3's calculation, in which $b$ is a constant.
 - **[P]** **Onset.** The throat opens when $\kappa$ crosses $\kappa_c$: at 3.6 s after arrest in toy 15.4's illustrative oxygen curve with the placeholder $\kappa_c=0.6$, before loss of consciousness (6.4 s in toy 14.5). That order holds only for $\kappa_c>0.40$ (see the sweeps below).
 - **[P]** **Time.** In toy 15.4 a 20.0 s clock-time passage feels like 26.5 s, with a peak stretch of 2.3 times at the throat.
 
@@ -66,7 +66,7 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 | Claim | Holds for every value? | What the sweep shows |
 |---|---|---|
 | Looming of the light is capped at $v/b$, with $b$ frozen | Yes | Peak rate divided by $v/b$ is 1.0000 everywhere; only its size in deg/s scales with $v/b$. |
-| The same cap once the throat opens | **No** | At onset the rate diverges, so there is no cap there at all. After the opening the cap is $v/b$ at passage, exact for $b_0\le2$ and exceeded by 1.57 times at $b_0=4$. |
+| The same cap once the throat opens | **No** | At onset the rate diverges, so there is no cap there at all. After the opening the cap is $v/b$ at passage, good to 1 % for $b_0\le2$ and exceeded by 1.57 times at $b_0=4$. |
 | Passage feels longer than clock time | Yes | Subjective over clock time is above 1 everywhere, from 1.00 ($b_0=4$, $\ell=0.25$) to 23.4 ($b_0=0.25$, $\ell=4$). The 26.5 s against 20.0 s of toy 15.4 is one point (1.32) in that range. |
 | Peak time stretch at the throat | Shape yes, size no | Always at the throat, but from about 1.0 to 338 times. |
 | Onset before loss of consciousness | **No** | Onset is $7\,\mathrm{s}\times\ln(1/\kappa_c)$ on the toy oxygen curve, so it precedes loss of consciousness (6.4 s, toy 14.5) only if $\kappa_c>0.40$. With $\kappa_c=0.35$ it comes at 7.4 s, after. This row of the table below is a prediction only once $\kappa_c$ is measured. |
@@ -77,7 +77,7 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 
 | Test | Cortical model (section 14) | Throat framework | Status |
 |---|---|---|---|
-| T1: tunnel rate in people blind from birth | low | same as sighted | **[P]** |
+| T1: tunnel rate in people blind from birth | low, but only if the map needs sight to form, and its wiring does not (section 14) | same as sighted | **[P]** |
 | T2: tunnels from drugs or flicker without loss of coupling | same as arrest | rare | **[P]** |
 | T3: hidden-target identification | chance | chance (weak) or above chance (P7) | **[P]** |
 | T4: ring spacing | even in $\ln r$ | departs from even near the centre | **[P]** |
@@ -85,12 +85,12 @@ $b_0$ (maximum throat radius), $\kappa_c$ (critical coupling), $\ell$ (time-stre
 | Onset | when inhibition fails | when $\kappa<\kappa_c$; before loss of consciousness only if $\kappa_c>0.40$ (see sweeps) | **[P]** |
 | Subjective duration | no prediction | longer than clock time, peak at throat | **[P]** |
 
-Toy 15.5 simulates both models and asks how many well-documented reports each test needs to reach a Bayes factor of 30. With the placeholder rates, and the cortical model true, the four tests need about 12, 9, 53 and 4 reports; if the models are only a quarter as far apart, about 115, 275, 754 and 37. The ring-spacing test needs the fewest reports in both cases; the drug and flicker test (T2) is the cheapest to run, because lab tunnels need no one near death (section 29); the hidden-target test is the most expensive, which is why AWARE-type studies have not settled it.
+Toy 15.5 simulates both models and asks how many well-documented reports each test needs to reach a Bayes factor of 30. With the placeholder rates, and the cortical model true, the four tests need about 12, 9, 53 and 4 reports; if the models are only a quarter as far apart, about 115, 275, 754 and 37. T1 is weaker than its numbers say, because people blind from birth keep the map's wiring and a cortical account could allow them a tunnel too (section 14). The ring-spacing test needs the fewest reports in both cases; the drug and flicker test (T2) is the cheapest to run, because lab tunnels need no one near death (section 29); the hidden-target test is the most expensive, which is why AWARE-type studies have not settled it.
 
 **What would refute it:**
 
 - **[P]** Tunnel reports from people blind from birth at a rate near zero, together with identical tunnels from drugs and flicker, would refute P2 and P3 and favour the cortical model.
-- **[P]** Retrospective reports of an uncapped, exponentially accelerating light *after the light has appeared* would refute P4 and P5. Reports of a sudden flash at the moment the light appears would not, and are now what the coupled framework predicts, which makes the looming test narrower than this section claimed: it is a test of the rate after onset and not of the onset itself.
+- **[P]** Retrospective reports of an uncapped, exponentially accelerating light *after the light has appeared* would refute P4 and P5. Reports of a sudden flash at the moment the light appears would not, since the coupled framework predicts one. So the looming test is a test of the rate after onset and not of the onset itself.
 - **[P]** If P7 is assumed, chance performance on hidden targets in a large prospective study would refute it.
 
 ### Evidence for
@@ -107,11 +107,11 @@ Toy 15.5 simulates both models and asks how many well-documented reports each te
 
 ### Update from the physics comparison (section 17)
 
-Section 17 scored the reported tunnel traits against nine physical and neural structures. Three results bear on this framework. Of the spacetime structures, only a throat approached from outside makes the light grow, so the throat (not a black hole or high-speed analogy) is the right geometry. P6 is formally a Morris–Thorne redshift function $\Phi_{\rm MT}=-\ln N>0$, a potential hill, which in physics would push travellers away; P6 should therefore stay a postulate about experienced time, not a claim about geometry. And the throat gives no point of no return, so section 17 proposes **P8**: below a second threshold $\kappa_r<\kappa_c$ the coupling cannot recover, and boundary reports should track the depth and length of arrest. Sounds and the life review are matched by no geometry and are left to memory and auditory mechanisms. A fifth test follows: throat geometry gives one or two thin rings at the window edge, each about 0.043 times the last, while the cortical model gives several evenly spaced rings.
+Section 17 scored the reported tunnel traits against nine physical and neural structures. Three results bear on this framework. Of the spacetime structures, only a throat approached from outside makes the light grow, so among those nine the throat (not a black hole or high-speed analogy) is the right geometry. Sections 40, 64, 75 and 76 have since added rivals that also grow. P6 is formally a Morris–Thorne redshift function $\Phi_{\rm MT}=-\ln N>0$, a potential hill, which in physics would push travellers away; P6 should therefore stay a postulate about experienced time, not a claim about geometry. And the throat gives no point of no return, so section 17 proposes **P8**: below a second threshold $\kappa_r<\kappa_c$ the coupling cannot recover, and boundary reports should track the depth and length of arrest. Sounds and the life review are matched by no geometry and are left to memory and auditory mechanisms. A fifth test follows: throat geometry gives one or two thin rings at the window edge, each about 0.043 times the last, while the cortical model gives several evenly spaced rings.
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -121,7 +121,7 @@ Against the [physics held fixed](../README.md#physics-held-fixed):
 
 **What only this view says.** Postulates P1 to P7 (and P8 from section 17) give the tunnel a metric with a throat, a coupling $\kappa$ between brain and experience, conserved quantities and free parameters. It is the only section that writes the tunnel as a geometry with numerical predictions: ring spacing, a cap on looming, and an onset when $\kappa<\kappa_c$.
 
-**What it shares.** Section 14's cylinder far from the throat. The coupling $\kappa$ plays the role of Kastrup's dissociation strength (section 9) and of a $\Phi$-like quantity (section 2). In section 10's terms it models awareness, not why the stream is experienced. The throat law $b\propto\sqrt{1-\kappa/\kappa_c}$ is the same onset law as sections 4, 14 and 29.
+**What it shares.** Section 14's cylinder, as its log map far from the throat. The coupling $\kappa$ plays the role of Kastrup's dissociation strength (section 9) and of a $\Phi$-like quantity (section 2). In section 10's terms it models awareness, not why the stream is experienced. The throat law $b\propto\sqrt{1-\kappa/\kappa_c}$ is the same onset law as sections 4, 14 and 29.
 
 **Where it conflicts.** Section 40: its best new model has something flowing through the throat, which makes the viewpoint speed up toward it, against P4's constant speed. Section 47: a fall into a black hole ends long before this throat could open. Section 17: P6 is formally a Morris-Thorne redshift hill, which pushes an infaller back, against the reported pull. Section 14: the cortical model gives the same far-field geometry with no throat. The sweeps above show the onset comes before loss of consciousness only if $\kappa_c>0.40$.
 
@@ -234,7 +234,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, savefig, quick_flag  # noqa: E402
+from _common import left_over, np, plt, savefig, quick_flag  # noqa: E402
 
 B = 1.0
 
@@ -269,7 +269,7 @@ def main(quick=False):
         rho, th, prho = Y.T
         passed = rho[-1] > 0
         print(f"L = {L:6.4f}: {'passes through' if passed else 'turns back'}; winding {th[-1]/(2*np.pi):.2f} turns; "
-              f"speed drift {abs(prho[-1]**2 + L**2/(rho[-1]**2+B**2) - 1):.1e}")
+              f"speed drift: {left_over(prho[-1]**2 + L**2/(rho[-1]**2+B**2) - 1)}")
         ax.plot(rho, th, label=f"L = {L}")
     ax.axvline(0, color="k", lw=0.8)
     ax.set(xlabel="rho (throat at 0)", ylabel="theta (radians)", title="Geodesics: |L| < b pass, |L| > b turn back")
@@ -284,14 +284,14 @@ if __name__ == "__main__":
 Output of `python run_toys.py 15/02 -v`:
 
 ```text
-L = 0.0000: passes through; winding 0.00 turns; speed drift 0.0e+00
-L = 0.5000: passes through; winding 0.25 turns; speed drift 5.8e-15
-L = 0.9000: passes through; winding 0.63 turns; speed drift 8.0e-15
-L = 0.9900: passes through; winding 1.03 turns; speed drift 2.1e-15
-L = 0.9999: passes through; winding 1.76 turns; speed drift 1.6e-14
-L = 1.0001: turns back; winding 1.76 turns; speed drift 2.2e-16
-L = 1.0100: turns back; winding 1.04 turns; speed drift 8.1e-15
-L = 1.5000: turns back; winding 0.53 turns; speed drift 4.9e-15
+L = 0.0000: passes through; winding 0.00 turns; speed drift: rounding only
+L = 0.5000: passes through; winding 0.25 turns; speed drift: rounding only
+L = 0.9000: passes through; winding 0.63 turns; speed drift: rounding only
+L = 0.9900: passes through; winding 1.03 turns; speed drift: rounding only
+L = 0.9999: passes through; winding 1.76 turns; speed drift: rounding only
+L = 1.0001: turns back; winding 1.76 turns; speed drift: rounding only
+L = 1.0100: turns back; winding 1.04 turns; speed drift: rounding only
+L = 1.5000: turns back; winding 0.53 turns; speed drift: rounding only
 ```
 
 ![motion through the throat: geodesics and the conserved spin L](../figures/15_tunnel_framework/02_geodesics_clairaut.png)

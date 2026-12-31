@@ -1,4 +1,4 @@
-"""Level 1 - The typical observer.
+"""Level 2 - The typical observer.
 Status: [Proposed here]. Observer selection is a standard, disputed argument; applying it to slivers is ours.
 
 Many universes are drawn from one source. Each gets a random amount f of the mind sliver. If minds

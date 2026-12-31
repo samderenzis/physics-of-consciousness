@@ -1,11 +1,12 @@
-"""Level 2 - does a crowd of stars remember longer than a small one? A small gravity simulation.
+"""Level 3 - does a crowd of stars remember longer than a small one? A small gravity simulation.
 Status: [Contested]; the textbook law is that memory, in crossings, grows as N / ln N.
 
 N equal stars start in the standard smooth cluster (Plummer) with random orbits. Each star's
 orbital energy is a record of how it began, and pulls from passing neighbours scramble it. The
-toy times how fast, in crossings of the cluster. Crowds of up to 128 are run here. The larger
-ones take minutes, were run once with this same code, and are read from
-data/section53_crowds.json; the smaller ones are checked against that file.
+toy times how fast, in crossings of the cluster. Every crowd was run once with this same code and
+is read from data/section53_crowds.json, because such a cluster is chaotic: a difference in the
+last digit between two machines grows until single stars part ways. Crowds of up to 128 are run
+again here and must fade alike, which is as much as chaos allows.
 """
 import json
 import os
@@ -70,19 +71,19 @@ def fade(t, c):
 def main(quick=False):
     stored = {int(k): v for k, v in json.load(open(STORE))["runs"].items()}
     fresh = [32, 64] if quick else [32, 64, 128]
-    print("stars   likeness to the start after 20 crossings   crossings until 1/e is left   run")
-    worst, life = 0.0, {}
+    print("stars   likeness to the start after 20 crossings   crossings until 1/e is left")
+    alike, life = [], {}
     for n in RUNS:
         t, c = np.array(stored[n]["t"]), np.array(stored[n]["c"])
         if n in fresh:
             again = np.array([one(n, s) for s in range(RUNS[n])])[:, :, 1].mean(0)
-            worst, c = max(worst, float(np.abs(again - c).max())), again
+            alike.append(float(np.abs(again - c).max()) < 0.12)
         life[n] = fade(t, c)
-        print(f"{n:5d}   {c[-1]:.3f}   {life[n]:.0f}   {'here' if n in fresh else 'stored'}")
+        print(f"{n:5d}   {c[-1]:.3f}   {life[n]:.0f}")
     x = np.log(list(RUNS))
     got = np.polyfit(x, np.log([life[n] for n in RUNS]), 1)[0]
     law = np.polyfit(x, np.log([n / np.log(n) for n in RUNS]), 1)[0]
-    print(f"largest difference between the runs made here and the stored ones: {worst:.1e}")
+    print(f"crowds run again here: {len(alike)}; fading as the stored ones do, to within 0.12: {sum(alike)}")
     print(f"memory grows as (number of stars) to the power {got:.2f}; the textbook N / ln N gives {law:.2f} over this range")
     if quick:
         return

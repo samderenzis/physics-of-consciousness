@@ -83,7 +83,7 @@ def review_block():
     print("  Those are different claims and the reports do not say which they")
     print("  mean. A review of the gist of a life is tens of thousands of bits")
     print("  and sits inside the cheap channel. A replay of a life is 1e11 to")
-    print("  1e17 bits and sits with everything this study has had to rule out.")
+    print("  2e16 bits and sits with everything this study has had to rule out.")
     print("  Asking an experiencer whether it was every moment or the sense of a")
     print("  life is one question, and it separates the cheapest claim here from")
     print("  the most expensive.")

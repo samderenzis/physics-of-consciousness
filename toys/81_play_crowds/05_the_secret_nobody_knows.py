@@ -1,4 +1,4 @@
-"""Level 1 - A crowd that remembers what nobody in it knows.
+"""Level 5 - A crowd that remembers what nobody in it knows.
 Status: [Proposed here] for reading it as a mind of many; the splitting trick is standard secret sharing.
 
 Everyone holds a digit. The crowd's secret is the last digit of the sum of them all. Pairs keep meeting

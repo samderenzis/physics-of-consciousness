@@ -28,15 +28,15 @@ In symbols it is $\mu_Ah_A\le h$, with $\mu_A$: the part's share of the whole's 
 
 **New [S][P]: each bit chosen takes time.**
 
-$$\tau=\frac{\hbar}{E_G}\Big(1+\frac{b}{b_0}\Big),\qquad b=\log_2N$$
+$$\tau=\frac{\hbar}{E_G}+b\,\tau_1,\qquad b=\log_2N$$
 
-- $b$: the bits settled in this moment. $b_0$: a new constant. $b_0\to\infty$ is Penrose's rule.
+- $b$: the bits settled in this moment. $\tau_1$: a new constant, the time each bit costs. $\tau_1=0$ is Penrose's rule.
 
 **Number.** People choosing among more buttons take about 150 ms longer for each bit. Put that in and a one-bit moment lasts 0.175 s and a twenty-bit one 3.01 s. A 25 ms beat then buys 0.17 bits, or 6.7 bits a second, close to what people are thought to get through on purpose. The same sum exposes a cost: if $10^{13}$ tubulins carry 10 bits, each bit is written a million million times over.
 
 **If it is true.** The universe charges for decisions. Rich moments would be *long* moments, which is how a car crash or a first kiss is told afterward. The limit on how fast anyone can think would be a constant of nature and not a fact about nerves.
 
-**What would prove it wrong.** Practice. Hick's law flattens when people are well trained or when the buttons match the lights naturally (Proctor & Schneider 2018, abstract read). A constant of nature doesn't get better with practice. That very nearly sinks it now. It survives only if practice reduces the bits really chosen.
+**What would prove it wrong.** Practice. Hick's law flattens when people are well trained or when the buttons match the lights naturally (Proctor & Schneider 2018, read through a reading tool). A constant of nature doesn't get better with practice. **That has broken it.** After long practice, choosing among 1,023 patterns took only 20 to 30 ms longer than choosing among 31 (Seibel 1963, read through the same review). That is about 5 ms a bit and not 150. The one way out was that practice reduces the bits really chosen. In that task, as it is usually described, every pattern stayed equally likely, so it looks shut ([section 91](#91-the-bets-pushed-until-they-give), toy 91.3).
 
 ### 2. Observers: a world that leans toward being noticed
 
@@ -54,7 +54,7 @@ $$p_i\propto|c_i|^2\,e^{\chi a_i}$$
 
 **What would prove it wrong.** Counting. Somebody has already turned the knob that matters, which is *who has noticed*. In 1977 one person did or didn't look at each click from a radioactive source, and a second person tried to tell which. They guessed exactly at chance (Hall and others 1977, as described by Bierman). In 2003 Bierman ran it again with a one-second delay and recorded the second person's brain waves. In 30 people the paper reports a small early difference, with about 1 chance in 50 of being luck, and calls for a control that was still under way (Bierman 2003, arXiv:physics/0312115 [preprint], read through a reading tool). No later repeat was found in this search. The clean version uses linked pairs, a machine at the far end and over two million tries. A flat result bounds $\chi$.
 
-**Seen before.** That any bend in the rule for chances allows signals is well known. The term keyed to future noticing, with its telephone rate, was not found.
+**Seen before.** That any bend in the rule for chances allows signals is well known. The idea that being observed later acts back on chance isn't ours. Physicists and parapsychologists, Walker and Schmidt among them, proposed it from the 1970s. What was not found is the telephone rate. [Section 91](#91-the-bets-pushed-until-they-give) has a cheaper test, with coins promised to be wiped unread.
 
 ### 3. Integrated information: who is it now?
 
@@ -100,18 +100,28 @@ $$\Delta G(n)=-a\,n+b\,n^{p},\qquad n^*=\Big(\frac{p\,b}{a}\Big)^{1/(1-p)}$$
 
 **Their guess.** The small one never has more news per step than the large one.
 
-**It is false [E as mathematics, P].** Let 1 and 2 always lead to 3, and let 3 toss a coin between 1 and 2.
+**It is false [E as mathematics].** Their own institute has since said so, in a working paper with an example of its own (*Trace Logic and Theory of Computation*, section 6.6: "entropy is not monotone"). This study found the same thing separately, with this example. Let 1 and 2 always lead to 3, and let 3 toss a coin between 1 and 2.
 
 - The whole goes 1, 3, 2, 3, 1, 3: every second step is certain, so it has half a bit a step.
 - The part that lives only in 1 and 2 sees 1, 2, 1, 1, 2: a fresh coin each time, a full bit a step.
 
-It isn't a freak. In 20,000 random chains the part beat the whole in 19 % (toy 84.5).
+It isn't rare. In 20,000 random chains the part beat the whole in 19 % (toy 84.5).
 
 **What holds instead [E].** With $\mu_A$ the part's share of the whole's time, $h$ the news per step:
 
 $$\mu_A\,h_A\;\le\;h$$
 
 It follows from known mathematics (Abramov's formula) and it held in all 20,000 chains, coming as close as 0.9995 of the limit.
+
+**Where the rest goes [E as mathematics].** The law can be made exact:
+
+$$h\;=\;\mu_A\,h_A\;+\;\text{news hidden in the gaps}$$
+
+The hidden part is how uncertain the way through the unseen states still is once both ends of a gap are known, averaged over the whole's steps.
+
+*Why.* Cut the whole's life into trips, each from one visit to the part to the next. The news in a trip is the sum of the news in its steps, and that comes to $h/\mu_A$, because a trip takes $1/\mu_A$ steps on average and passes each unseen state its fair share of times. The same news can be split another way: where the trip ends, which is all the part sees ($h_A$), and which way it went. Multiply by $\mu_A$ and there is the rule.
+
+It is a consequence of known mathematics that a small search didn't find written down, and not a discovery. Worked out from the gaps alone, the hidden part fitted in 2,000 random chains. The law is an equality only when every gap has one possible way through, as in the example above.
 
 **New [S][P]: what it means for a sliver.** Turn it round: $h_A\le h/\mu_A$. The *smaller* the share, the *richer* its moments are allowed to be, compared with the whole. In one random chain a part with a share of 0.1 % had 118 times the news of the whole. And the waits, on average $1/\mu_A$ steps, are never noticed. A sliver with 5.5 % of the time was away for 18 steps on average and once for 156, and from inside there were no gaps at all.
 
@@ -149,15 +159,15 @@ The program is `tools/sliver_to_play_with.py`. [The page to play with](docs/sliv
 - **[P]** Whether a person has seen the result changes nothing on the far side of linked pairs, in two million tries. A shift would confirm the lean and break F1 and F2.
 - **[P]** Awareness comes back from anaesthesia in jumps, with a size below which it always falls apart. Falsified by a smooth return at every scale in 20 people, with no step in any.
 - **[C]** Steadying a circuit's noise without silencing it should dim awareness, on the newest form of integrated information. Falsified if reliability climbs from 80 to 95 % in a circuit and no measure of awareness moves in 34 people.
-- **[P]** Bits chosen, not bits shown, set the length of a moment, whatever the practice. Nearly falsified already: practice shortens the 150 ms a bit, and a constant of nature wouldn't move.
-- **[E]** No chain breaks $\mu_Ah_A\le h$.
+- **[P]** Bits chosen, not bits shown, set the length of a moment, whatever the practice. **Falsified:** long practice shortens the 150 ms a bit to about 5, and a constant of nature wouldn't move (section 91).
+- **[E]** No chain breaks $\mu_Ah_A\le h$, and what is missing on the left is hidden in the gaps to the last bit.
 
 ### Evidence for
 
-- **Derived here.** **[E]** The three-state counterexample, which takes a pencil.
+- **Derived here.** **[E]** The three-state counterexample, which takes a pencil. The institute's own example is *Trace Logic and Theory of Computation*, section 6.6 (working paper, no author or date shown).
 - **Peer-reviewed.** **[E]** The formula for noisy rings, proved exactly (Tanabe 2026, abstract read).
-- **Peer-reviewed.** **[C]** $\varphi$ of small circuits falls in dreamless sleep (Onoda 2026, full text read). In one of the two brain areas tested, that vanished when firing rates were matched.
-- **Peer-reviewed.** **[E]** Time to choose grows with the bits chosen, within limits (Proctor & Schneider 2018, abstract read).
+- **Peer-reviewed.** **[C]** $\varphi$ of small circuits is lower in sleep outside dreaming (REM) sleep than awake, in mice and rats (Onoda 2026, full text read). In one of the two brain areas tested, that vanished when firing rates were matched. There, dreaming sleep was the state that stayed low, which the theory doesn't expect.
+- **Peer-reviewed.** **[E]** Time to choose grows with the bits chosen, within limits (Proctor & Schneider 2018, read through a reading tool).
 
 ### Criticism
 

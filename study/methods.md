@@ -4,7 +4,7 @@ A reader cannot judge a review without knowing how its material was chosen. This
 
 ### How sources were chosen
 
-Sections 1 to 12 and 25 to 30 take the theories that have a current research literature, a named proponent and at least one published empirical test or formal statement. Sections 13, 14, 17, 20, 22, 40 to 42 and 60 to 62 take the anomalous claims that come up most often and have a quantitative literature to argue with, so that the physics can be worked out rather than asserted. Sections 15, 16, 18, 19, 21, 23, 24, 45 to 54 and 56 to 59 are this study's own constructions, and nothing in them is a finding. Sections 40 to 61 were researched side by side in one week of December 2026 and joined up afterwards, so where two of them agree the agreement is partly built in. Many of their sources were read as abstracts or summaries, and the sources list says which.
+Sections 1 to 12 and 25 to 30 take the theories that have a current research literature, a named proponent and at least one published empirical test or formal statement. The rest of Part I (sections 31, 34, 35, 43, 44, 55 and 83 to 85) holds the measurements, older ideas and reports those theories have to answer to, and goes back over the theories themselves. Part II (sections 13, 14, 17, 20, 22, 32, 33, 38 to 42, 60 to 62, 66, 68, 69, 75, 76 and 88) takes the anomalous claims that come up most often and have something to count, so that the physics can be worked out rather than asserted. Part III (sections 15, 16, 18, 19, 21, 23, 24, 36, 37, 45 to 54, 56 to 59, 63 to 65, 67, 70 to 74, 77, 78, 86, 87 and 89) is this study's own constructions, and nothing in it is a finding. Part IV (sections 79 to 82) is play. Sections 40 to 61 and 63 to 89 were researched side by side in the last week of December 2026 and joined up afterwards, so where two of them agree the agreement is partly built in. Many of their sources were read as abstracts or summaries, and the sources list says which.
 
 For each claim the study tries to reach the primary source: the paper that reports the measurement, not a review that mentions it, and not a popular account. Where a figure could only be found quoted at second hand, the study says so in the sentence that uses it.
 
@@ -30,7 +30,7 @@ The **evidence grade** says what kind of record stands behind it, and it is the 
 | **Expert statement** | A signed declaration or consensus statement by named researchers, not a measurement. |
 | **First-person report** | Something a person reports having noticed, their own or another's. It can establish that an experience was had and what it was like, and it is often the first notice anyone takes of a thing worth measuring. It cannot by itself choose between explanations of that experience, because memory reorganises around what happened next and near misses go unrecorded. A report made before the outcome was known, dated, with its confidence and its misses, carries more than one made after. |
 
-Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 494 graded lines, 308 of them in the evidence lists, and 26 lines reporting an absence, with 107 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
+Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 509 graded lines, 323 of them in the evidence lists, and 26 lines reporting an absence, with 110 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
 
 The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 and 12, and labelled Contested because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
 
@@ -44,7 +44,7 @@ Each toy is a small program that makes one quantitative point about a section's 
 
 ### Reproducibility
 
-Everything here is rebuilt from source by the commands in [Running the toys](running.md#running-the-toys). Every toy takes a seed and prints it, the default is 0, and `python run_toys.py all --seed 7` reruns the set on another seed. The figures in this document were generated by the toys that precede them, in the run that built this draft. The document itself, including every number quoted from a toy, is generated by `python tools/build_readme.py`, so a number in the text and the output block above it cannot drift apart. That covers a figure the build embeds. A figure a section states in its own prose is held a second way:
+Everything here is rebuilt from source by the commands in [Running the toys](running.md#running-the-toys). Every toy draws its random numbers from one base seed. It is 0 unless it is changed, `python run_toys.py all -v` prints it, and `python run_toys.py all --seed 7` reruns the set on another seed. The figures in this document were generated by the toys that precede them, in the run that built this draft. The document itself, including every number quoted from a toy, is generated by `python tools/build_readme.py`, so a number in the text and the output block above it cannot drift apart. That covers a figure the build embeds. A figure a section states in its own prose is held a second way:
 each of the 28 toy blocks whose figure a section quotes is compared, in the test suite,
 with what its own module's helpers compute, so the number the prose states and the number
 a test pins are one number. The other 11 blocks return an intermediate no section quotes,
@@ -68,9 +68,10 @@ seeing the scoring. Here is the scoring, which is uncomfortable.
   than how a real effect behaves, and a preregistered replication came back with a Bayes factor
   of 11.07 for the null (section 20).
 - **Precognition.** The 2015 meta-analysis of 90 experiments gives Hedges' g of 0.09; a
-  bias-corrected reanalysis gives 0.008; a preregistered ten-laboratory replication of the same
+  bias-corrected reanalysis gives 0.01, with a range of -0.04 to 0.05, and three others 0.05 to 0.08
+  (Bem et al. 2015, Table 3); a preregistered ten-laboratory replication of the same
   protocol gives 49.89 per cent correct over 37,836 trials against 50 per cent chance, and its
-  follow-up adds 420,472 trials with no effect (section 18).
+  follow-up brings the total to 420,472 trials with no effect (section 18).
 - **Mind-biased quantum randomness.** The double-slit result that most directly tested it was
   not confirmed by an independent replication of 10,000 trials, whose sham comparison went the
   other way (section 22).
@@ -103,7 +104,7 @@ in this study are stated in more than one place, or are a measured constant that
 several sections price their arguments against, so they are kept in one file,
 `docs/source/shared.tsv`, with the sections that state each one. A second gate, `tools/check_claim_sources.py`, holds the other end of the same problem: every author-year citation in the claims table has to appear in the sources list, and every reference to a toy, 966 of them across these pages, has to point at a toy that is on disk. It also reports the sources list's own entries that nothing else in the study names, which is how four citations missing from the prose were found. A third, `tools/check_limits_figures.py`, does the same for the per-toy limits notes: every toy has to have one, and a figure a note quotes that its toy does not hold is reported for reading. That found a percentage stated from the wrong base, where two notes described one gap as 14.5 per cent in both directions.
 
-The same question can be asked of the study's own falsifiers, and the answer is worth printing. The 89 sections list 401 of them. 345 state a number or a formula a measurement could come out against, four of them a magnitude written in words rather than digits, such as picotesla or the Earth's field. 17 say outright that nothing is predicted, which is the honest answer for pure panpsychism, for the free energy principle as a principle, for an idle hidden property for a push aimed at single events, and for two versions of the author's view, and each is labelled. A further 18 would be settled by one clear instance, because no sample is involved: a logical requirement, an existence challenge, or a single decisive observation. Asking those for a sample size is asking the wrong question, so the gate now records each one with its reason. The remaining 21 give a direction without a magnitude: they say an effect should appear or a region should carry the content, and a null result of any size would read as a failure to find rather than as a refutation. Open check 46 keeps them as work to do. Section 30's indicator audit was the first one sized, then section 20's four and then sections 17, 31 and 34's, then the batch in sections 1, 2, 8, 10 and 19, because in each case the arithmetic was already in the study. Where it was not, the reason is recorded rather than a number invented.
+The same question can be asked of the study's own falsifiers, and the answer is worth printing. The 92 sections list 412 of them. 356 state a number or a formula a measurement could come out against, four of them a magnitude written in words rather than digits, such as picotesla or the Earth's field. 17 say outright that nothing is predicted, which is the honest answer for pure panpsychism, for the free energy principle as a principle, for an idle hidden property, for a push aimed at single events, and for two versions of the author's view, and each is labelled. A further 18 would be settled by one clear instance, because no sample is involved: a logical requirement, an existence challenge, or a single decisive observation. Asking those for a sample size is asking the wrong question, so the gate now records each one with its reason. The remaining 21 give a direction without a magnitude: they say an effect should appear or a region should carry the content, and a null result of any size would read as a failure to find rather than as a refutation. Open check 46 keeps them as work to do. Section 30's indicator audit was the first one sized, then section 20's four and then sections 17, 31 and 34's, then the batch in sections 1, 2, 8, 10 and 19, because in each case the arithmetic was already in the study. Where it was not, the reason is recorded rather than a number invented.
 `tools/check_shared.py` fails if any of those sections stops stating its figure,
 and fails if any page of the study states a figure this study has retired, so a
 corrected number cannot come back. The scan reaches the claims table, the
@@ -160,8 +161,8 @@ file was written and then widened, and they are listed in
 | 1.34 | trials to resolve the swing against a 5 ms EEG marker | 62 |
 | 1.31 m/s | slowest measured cortical conduction velocity (Swadlow 1990) | 34 |
 | 12.92 m/s | fastest of the same four fibre classes (Swadlow 1990) | 34 |
-| 5.803 | bits a second a non-linear term below 2.4e-26 eV can carry | 22 |
-| 5,460 | years between distinguishable states at that bound | 22 |
+| 5.803 | millionths of a bit a second a non-linear term below 2.4e-20 eV can carry | 22 |
+| 2.0 days | days between distinguishable states at that bound | 22 |
 | 1.066 | bits a second the antipodal ceiling field carries in 100 Hz | 22 |
 | 96.45 | times the published effect's required field exceeds the antipodal ceiling | 13, 22 |
 | 0.315 | the matter fraction today, which is also the share of today's horizon memory its matter can erase | 35 |
@@ -188,7 +189,7 @@ file was written and then widened, and they are listed in
 | 9.21 % | the same bound with the patient as the unit, from 0 of 31 patients | 05 |
 | 20.2 | times looser the offset null is by the patient than by the electrode | 05 |
 | 53.5 % | where the weakest posterior-synchrony Bayes factor leaves the null, from even odds | 02, 05 |
-| 2.61 | times more evidential weight the offset null carries than the weakest synchrony null | 02 |
+| 2.61 | ratio of the offset null's Bayes factor to the weakest synchrony null's | 02 |
 | 27.93 % | one-sided 95 % upper bound on the ganzfeld hit rate from the 1999 null's 1,198 trials | 13 |
 | 99.99 % power | the 1999 null's power against the 32 % the positive meta-analyses report | 13, 18 |
 | 28.15 % | smallest ganzfeld hit rate the 1999 database could catch at 80 % power | 13, 18 |
@@ -212,8 +213,8 @@ file was written and then widened, and they are listed in
 | 8.6\times10^{10}$ neurons | neurons in a human brain (Azevedo et al. 2009) | 02, 19 |
 | 2.97\times10^{-21}$ J | the Landauer cost of erasing one bit at body temperature, 310 K | 19, 35 |
 | 67.4$ km/s/Mpc | Planck 2018's Hubble constant, the TT,TE,EE+lowE+lensing value | 33, 35 |
-| 2.4\times10^{-26} | the fractional bound on a non-linear term in quantum mechanics (Bollinger et al. 1989) | 22, 33 |
-| 5.42\times10^{53}$ tries | the operations a brain could run in a lifetime at the Margolus-Levitin limit | 32, 33 |
+| 2.4\times10^{-20} | the bound in eV on a non-linear term in quantum mechanics (Bollinger et al. 1991) | 22, 33 |
+| 5.42\times10^{53}$ tries | the tries a square-root search over the 357-bit address space needs | 32, 33 |
 | 151 | nodes a repertoire-per-partition accounting of phi allows in a lifetime of computing | 02, 19 |
 | 252 nodes | nodes a single-cost-per-partition accounting of phi allows in a lifetime of computing | 02, 19 |
 | 13.8 | the age of the universe in Gyr, written as billion years in section 19 | 19, 32 |

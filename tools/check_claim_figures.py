@@ -1,6 +1,6 @@
 """Every figure a claims row states must appear in the toy the row cites.
 
-The claims table is where a reader checks the study's arithmetic, and 152 of its
+The claims table is where a reader checks the study's arithmetic, and more than half of its
 rows cite a toy by number. Nothing compared the two until this gate: a row could
 state 1.46e22 where its toy computes 1.46e25 and every other check would pass,
 which is exactly the fault this gate was written after.

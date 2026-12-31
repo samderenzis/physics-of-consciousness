@@ -142,9 +142,9 @@ def burst_block(quick):
     print("    2. whether sizes have a typical scale or a heavy tail")
     print("    3. quiet stretches between clusters, not a steady rate")
     print()
-    print("  This study has looked and found no published haunting case with the")
-    print("  timestamps needed to test any of the three. That is not evidence")
-    print("  against the idea; it is the reason the idea has never been tested.")
+    print("  One published case has the timestamps for the third, the 1897 house")
+    print("  diary of toy 69.3: it comes in bursts, but nights and stays explain")
+    print("  them. None was found that records sizes, which the first two need.")
     return sizes, waits, corr
 
 
@@ -209,7 +209,7 @@ def reciprocity_block():
     print("  pins none of them: it fixes the coupling and says nothing about visibility.")
     print("  One case is settled, and it is this study's own. Section 33 concluded the")
     print("  coupling must be read-only with respect to matter, because anything that")
-    print("  moved matter would have been measured. Read one way, our touches are not")
+    print("  moved matter enough to see would have been measured. Read one way, our touches are not")
     print("  events there at all: we are continuously legible to them, which is the")
     print("  opposite of haunting rather than its mirror. Read the other way, section")
     print("  38's own torch and thrown cup move matter, so these two sections do not")

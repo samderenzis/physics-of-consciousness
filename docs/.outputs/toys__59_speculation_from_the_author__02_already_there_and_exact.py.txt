@@ -2,7 +2,7 @@ Something that emerges, was there already, and never varies: three pieces of ord
 
 Moving parts, hot universe:   {'four massless force fields': 8, 'Higgs components': 4} total 12
 Moving parts, universe today: {'photon': 2, 'W+ and W-': 6, 'Z': 3, 'Higgs particle': 1} total 12
-  photon: mass 0.0e+00 GeV, 77 % hypercharge field and 23 % third weak field
+  photon: mass zero, 77 % hypercharge field and 23 % third weak field
   Z: mass 91.5 GeV; W: mass 80.3 GeV
   Nothing was added. The photon exists as a separate thing only in the cold universe,
   and it is made wholly of what was there before.
@@ -12,9 +12,9 @@ Parts gained or lost in the regrouping: 0
 One root with a 24-way matter side and a 8-way inner side:
   largest weights, matter side: [0.2565 0.2064 0.1626 0.1243]
   largest weights, inner side:  [0.2565 0.2064 0.1626 0.1243]
-  largest difference between the two lists: 1e-16
+  largest difference between the two lists: rounding only
   the matter side can hold at most 8 non-zero weights, however large it is
-  now stir the matter side: it changes by up to 0.051, the inner side by 3e-17
+  now stir the matter side: it changes by up to 0.051, the inner side: rounding only
   Matching without contact, and no message.
 
 40 sheets of 12 by 12 sites at each amount of dirt:

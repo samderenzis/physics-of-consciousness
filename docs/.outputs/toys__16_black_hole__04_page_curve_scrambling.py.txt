@@ -34,7 +34,7 @@ Scrambling against the interior clock
   Sgr A*    ln S  207.90   t_scr  1.761e+04 s   tau_max      66.54 s   ratio   264.7
   M87*      ln S  222.54   t_scr   2.85e+07 s   tau_max  1.006e+05 s   ratio   283.3
   TON 618   ln S  227.17   t_scr  2.954e+08 s   tau_max  1.021e+06 s   ratio   289.2
-  the ratio is (4 / pi) ln S at every mass, to 2.1e-16 relative
+  the ratio is (4 / pi) ln S at every mass; difference: rounding only
   In units of the light-crossing time r_s / c the interior lasts pi / 2 = 1.571 and
   scrambling takes 2 ln S, so the hole never finishes mixing an infaller in before
   the singularity ends them, by a factor of 232 at 10 Msun rising to 289 at TON 618.

@@ -1,4 +1,4 @@
-"""Level 2 - A mind that goes where it is most surprised, in a house with a television and a mirror.
+"""Level 5 - A mind that goes where it is most surprised, in a house with a television and a mirror.
 Status: [Proposed here] for the mirror; that static traps curiosity is known from machine learning (Burda and others 2018).
 
 A house of 100 spots. Each spot always shows the same picture, except one. The mind guesses what it will

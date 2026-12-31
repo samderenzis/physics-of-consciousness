@@ -8,13 +8,13 @@ How do hidden things show themselves in ordinary physics, and would a consciousn
 
 Three numbers from the record are worth keeping. A sign that turned out to be a real new layer went unread for 12 years in the middle case, and for 30 or more in a third of them. A false alarm was usually settled within a year. And at least 37 % of all of them were first blamed on an instrument, a sample or a cause already known.
 
-Three of the signs were then tried on public brain recordings of 12 people, awake and at two depths of propofol, with the marks written down first. **One missed, one is undecided, and one passed.**
+Three of the signs were then tried on public brain recordings of 12 people, awake and at two depths of propofol, with the marks written down first. **One missed. The other two met their marks, but the marks turned out to prove little.**
 
 - **Slowing down near an edge: missed.** The change expected before a tipping point showed in 4 of 12 people.
 - **Needing the whole: undecided.** The mark was met, but the mark turned out to be a poor one.
-- **Living on the edge: passed, as a first look.** What a patch of scalp shares with the rest grows as the 0.31 power of its size, nearer an edge than an area. The skull blurs neighbouring electrodes together, and that alone could cause it.
+- **Living on the edge: not shown.** What a patch of scalp shares with the rest grows as the 0.31 power of its size, which met the mark. But electrodes picked from anywhere on the head, which have no edge at all, meet it too.
 
-Half of the famous signs also cry wolf. A straight line on a plot of event sizes, the best-known argument that the brain sits at a critical point, turns up every time in a system built from three ordinary timescales.
+Half of the checks run on famous signs also cry wolf. A straight line on a plot of event sizes, the best-known argument that the brain sits at a critical point, turns up every time in a system built from three ordinary timescales.
 
 ### Core formula
 
@@ -22,7 +22,7 @@ For a region of $r$ parts inside a whole, the information it shares with the res
 
 $$I(r)\propto r^{\,a},\qquad a\approx\tfrac12\ \text{(an edge)},\qquad a\approx1\ \text{(a bulk)}$$
 
-On a sheet, a region of area $r$ has an edge that goes as $r^{1/2}$. Awake, the scalp gives $a=0.31$. With each channel's rhythm kept and the links between channels destroyed it gives $0.74$ (toy 65.4).
+On a sheet, a region of area $r$ has an edge that goes as $r^{1/2}$. Awake, the scalp gives $a=0.31$. With each channel's rhythm kept and the links between channels destroyed it gives $0.74$. But a low exponent does not need an edge: a few signals that reach every electrode give one too (toy 65.4).
 
 Near a tipping point, a system knocked off balance comes back at a rate $\lambda$ that falls to zero, so its memory of the last moment and its spread both run away:
 
@@ -53,10 +53,10 @@ $$\mathrm{AC}_1\approx e^{-\lambda\Delta t},\qquad \mathrm{Var}=\frac{\sigma^2}{
 | one part has no value at all | temperature: one molecule has none | low | nobody has asked |
 | it needs the whole | a magnet near its critical point | 92 % | undecided (toy 65.3) |
 | same numbers in different stuff | liquids and magnets at critical points | low | not shown: ketamine behaves unlike propofol and xenon |
-| it slows down near its edge | lakes, lasers, fisheries | 0 % in models, 47 % in the field | missed (toy 65.2) |
+| it slows down near its edge | lakes, lasers, fisheries | 0 % in models; in the field, 47 % of all cases | missed (toy 65.2) |
 | something switches on from zero | superconductors | low | partly: networks change abruptly at the loss of responsiveness |
 | a protected number | Hall resistance, flat to one part in a billion | low | nobody has looked |
-| it lives on the edge | topological materials | low | passed, first look (toy 65.4), with blurring through the skull not ruled out |
+| it lives on the edge | topological materials | high, for the exponent alone (toy 65.4) | not shown: electrodes with no edge between them meet the mark too |
 | pieces that shouldn't exist | a third of an electron's charge (Saminadayar et al. 1997) | low | nobody has looked |
 | waves that only the whole has | sound in a solid | low | nobody has looked in this form |
 | crackle in all sizes | clicks from a magnet | 100 % for the straight-line test | shown, but the test is worthless by itself |
@@ -80,7 +80,7 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 
 **Needing the whole: undecided (toy 65.3).** The gap between awake and sedated in a complexity index was still growing at 62 channels, which is what the mark asked for. But toy 65.5 shows that this sign fires on 92 % of systems whose parts aren't linked at all. The solid part is the control: with the links between channels destroyed, only 4 % of the gap was left, so the gap is about links and not about rhythms. The sedated side also scores *higher*, which the steady rhythm of closed eyes explains by itself.
 
-**An edge or a bulk: an edge, first look (toy 65.4).** The exponent was 0.31 awake, from 0.20 to 0.44 across the 12 people, and sedation raised it by 0.05, in 9 of 12. Read plainly, what the waking brain shares with itself is organised more like a surface than a volume, and sedation makes it a little less so. The same warning holds each time: blurring through the skull could produce this by itself, and nothing here rules that out.
+**An edge or a bulk: the mark was met, and it can't tell (toy 65.4).** The exponent was 0.31 awake, from 0.20 to 0.44 across the 12 people, where the mark for an edge was anything under 0.70. Sedation raised it by 0.05, in 9 of 12. That was the mark set in advance, and it was met. A second reading of the recordings added one more control: electrodes picked at random from the whole head, which make no patch and have no edge. They give 0.43 where neighbours in the same reading give 0.34, so they meet the mark as well. So does a made-up scalp where three signals reach every electrode and place means nothing (0.36). A low exponent says that much is shared by all, and not that it lives on an edge. What is left is small and steady: neighbours come out lower than scattered electrodes in 12 of 12 people, and blurring through the skull would do that.
 
 **How often the signs cry wolf (toy 65.5).** Each mark is set to catch 80 % of the true cases.
 
@@ -107,12 +107,12 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 - **[S]** **No minimum size.** If consciousness is already part of the fundamental and only its form emerges, nothing is being built, and there would be no smallest number of parts. Ordinary emergence has one: wetness needs a few hundred molecules. This is the study's reading and not a statement of the author's. *Wrong if* a smallest conscious system is found and holds up.
 - **[S]** **Protected units.** If a mind is a whole of the right kind, something about it is exactly the same in everyone. *Wrong if* a search finds nothing flat to better than one part in a thousand.
 - **[S]** **An edge state.** People near death often report a border. If experience lives on an edge, the inside of a brain would look quite ordinary, and so far it does. *Wrong if* recordings from inside the brain follow a bulk law.
-- **[P]** **Structure and not a switch.** The sign that missed belongs to things about to tip over. The one that passed belongs to things with a shape. If that split holds, models that make consciousness a phase change are reading the wrong sign.
+- **[P]** **Structure and not a switch.** The sign that missed belongs to things about to tip over. The signs that belong to things with a shape are still open. If one of those is ever shown, models that make consciousness a phase change are reading the wrong sign.
 - **[S]** **A second reading of the miss.** Something that is always there never switches on, so it has no edge to slow down at. On that reading the miss is what the author's picture expects. The ordinary view expects it too, so it is not a point for either.
 
 ### Predictions and falsifiers
 
-- **[P]** **The edge law holds inside the brain.** Recordings from within the brain have no skull in the way. **Falsifier:** an exponent above 0.85 in 3 or more awake people.
+- **[P]** **An edge law inside the brain.** Recordings from within the brain have no skull in the way. **Falsifier:** in 10 awake people, neighbouring contacts share no less, for their number, than contacts picked at random.
 - **[P]** **Sedation moves it towards the bulk.** **Falsifier:** no rise in a fresh group of 12.
 - **[P]** **Structure beats tipping.** On the same recordings, measures of shape should tell conscious from unconscious better than measures of slowing. **Falsifier:** slowing wins in 20 people.
 - **[P]** **No surplus carrier.** Divide the spread of the wobble that deciding cells share by its average. **Falsifier:** more than 2 standard errors left over after known spiking. The expected answer is nothing, and the interesting one is the other.
@@ -122,15 +122,15 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 - **Peer-reviewed.** **[E]** Unconsciousness under propofol and xenon moves the brain's activity away from the critical point. Ketamine, with vivid dreams, doesn't (Maschke et al. 2024). Waking activity sits near an edge of its own (Toker et al. 2022).
 - **Peer-reviewed.** **[E]** With a slow ramp of propofol, slowing does come first and then an abrupt change (Pullon et al. 2022). That is the best published support for the sign missed here, and fixed depths may simply have skipped the edge.
 - **Derived here.** **[P]** The gap in complexity at 62 channels is 26 times the gap that is left with the links destroyed.
-- **Derived here.** **[P]** The exponent is 0.31 against 0.74 without the links. Blurring through the skull is not ruled out.
+- **Derived here.** **[P]** The exponent is 0.31 against 0.74 without the links, so much is shared. That it is shared along an edge is not shown: scattered electrodes give 0.43 where neighbours give 0.34.
 
 ### Criticism
 
 - **[C]** Thirty cases picked by one reader are not a sample. Quiet mistakes that nobody wrote up are missing, and in seven cases the first explanation could not be confirmed, so the 37 % is a floor.
 - **[C]** A scalp is not a sheet of crystal. Neighbours in the file are only roughly neighbours on the head.
 - **[C]** Twelve people, 30 seconds each, and closed eyes while awake.
-- **[E]** **Sedated did not mean unaware.** Of the 29 clear answers people gave when woken from this sedation, 24 told of an experience and 5 of none (Bajwa et al. 2025). So all three tests set waking against a sleep that was mostly dreaming, and the miss and the pass both say less about awareness than about the drug.
-- **[P]** Four of the eight checks failed their own mark, and one of the tests above rests on a sign that did.
+- **[E]** **Sedated did not mean unaware.** Of the 29 clear answers people gave when woken from this sedation, 24 told of an experience and 5 of none (Bajwa et al. 2025). So all three tests set waking against a sleep that was mostly dreaming, and all three results say less about awareness than about the drug.
+- **[P]** Four of the eight checks failed their own mark. Of the three tests above, one rests on a sign that did, and the mark of another turned out to be met by things with no edge.
 - **[P]** Every case in the record was measured from outside with instruments. The one thing in question here is not, so a checklist from physics may not apply.
 
 ### Constraint ledger
@@ -141,7 +141,7 @@ All tests used OpenNeuro ds005620: awake with eyes closed and two depths of prop
 
 ### In light of the others
 
-**What only this section says.** The signs physics uses divide into signs of a switch and signs of a shape, and consciousness missed the first kind and passed one of the second, with a warning attached.
+**What only this section says.** The signs physics uses divide into signs of a switch and signs of a shape, and here the first kind was missed and the second could not be read.
 
 **What it shares.** Section 36 has the four ways a strong thing can look faint. Section 51 has the shared wobble that the unit test needs. Section 52 lacks a test, and an unexplained conserved quantity would be one. Sections 14, 15 and 17 have the border that people report. [Section 71](71-how-big-a-part.md#71-how-big-a-part-of-the-fundamental-is-consciousness) uses the 4 of 12 for its own question.
 
@@ -413,7 +413,8 @@ def main(quick=False):
           f"{peak_mid} of {len(subs)}")
 
     vup, vmed, _vr = verdict(rows, "var")
-    print(f"    variance: up in {vup} of {len(subs)}, median change {vmed:+.0f} uV^2")
+    # the recordings store tenths of a microvolt, so the variance is a hundred times too large in uV^2
+    print(f"    variance: up in {vup} of {len(subs)}, median change {vmed / 100:+.0f} uV^2")
 
     print("  CONTROLS, added after seeing the result")
     for key, label in (("ac1_env", "autocorrelation of the amplitude envelope"),
@@ -474,7 +475,7 @@ Does the mind slow down as it approaches the edge of consciousness?
     pass mark: 9 of 12 and a rise of +0.05  ->  MISSED
     recorded, not part of the pass: the deeper level goes further the same way in 8 of 12, turns back in 4
     a peak at the middle level, which is the shape of an edge being crossed: 2 of 12
-    variance: up in 7 of 12, median change +13109 uV^2
+    variance: up in 7 of 12, median change +131 uV^2
   CONTROLS, added after seeing the result
     autocorrelation of the amplitude envelope: up in 8 of 12, median change +0.0011
     autocorrelation of what an AR(2) fit leaves over: up in 10 of 12, median change +0.0859
@@ -490,7 +491,7 @@ Does the mind slow down as it approaches the edge of consciousness?
 <summary><b>Level 3: <code>03_needs_the_whole.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - does the measure need the whole, or is it an average?
+"""Level 3 - does the measure need the whole, or is it an average?
 Status: [Proposed here]; the two shapes it tests between are [Established] in physics.
 
 Temperature is an average: measure it on a thousand molecules and you have it, and a
@@ -651,7 +652,7 @@ Does the measure need the whole, or is it an average?
 <summary><b>Level 4: <code>04_boundary_or_bulk.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - boundary or bulk: where does the shared information live?
+"""Level 4 - boundary or bulk: where does the shared information live?
 Status: [Proposed here] for the application; the two laws it tests between are [Established].
 
 A topological material looks ordinary inside and does its new trick only at the edge. The
@@ -665,17 +666,27 @@ report and not a measurement. This toy asks the measurable half of the question:
 recording, does a patch of channels share information with the rest in proportion to its
 perimeter or to its area? The pass marks, fixed before the data was seen, are an exponent
 below 0.7 for a boundary law and above 0.85 for a bulk one.
+
+The mark was met, and a later review found that it proves little. Channels picked at random
+from the whole head make no patch and have no edge, and they meet it too. So does a made-up
+scalp where a few signals reach every channel and place means nothing. Both are printed last.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+from _common import quick_flag, np, plt, rng, savefig, toy_title  # noqa: E402
 import _subtle_tools as st  # noqa: E402
 
 BOUNDARY_MAX = 0.70
 BULK_MIN = 0.85
+
+# The awake recordings read a second time from the raw files (OpenNeuro ds005620, same twelve
+# people, same steps as data/section65_measures/make_measures.py): the exponent per person for
+# runs of neighbouring channels, and for channels picked at random (mean of 20 orders).
+NEIGHBOURS = np.array([0.277, 0.318, 0.314, 0.336, 0.394, 0.341, 0.445, 0.290, 0.368, 0.242, 0.367, 0.353])
+SCATTERED = np.array([0.307, 0.373, 0.415, 0.412, 0.464, 0.437, 0.532, 0.360, 0.442, 0.289, 0.454, 0.443])
 
 
 def fit_exponent(radii, mi):
@@ -683,6 +694,22 @@ def fit_exponent(radii, mi):
     good = mi > 0
     coef = np.polyfit(np.log(np.asarray(radii)[good]), np.log(mi[good]), 1)
     return float(coef[0]), float(np.exp(coef[1]))
+
+
+def no_place(signals, radii, generator, channels=62, own=0.3):
+    """Exponent for a made-up scalp where a few signals reach every channel and place means nothing."""
+    reach = generator.normal(size=(channels, signals))
+    cov = reach @ reach.T + own * np.eye(channels)
+    sd = np.sqrt(np.diag(cov))
+    cov = 0.99 * cov / np.outer(sd, sd) + 0.01 * np.eye(channels)
+    logdet = lambda idx: np.linalg.slogdet(cov[np.ix_(idx, idx)])[1]  # noqa: E731
+    every = np.arange(channels)
+    shared = []
+    for r in np.asarray(radii).astype(int):
+        starts = np.linspace(0, channels - r, 12).astype(int)
+        shared.append(np.mean([0.5 * (logdet(every[s:s + r]) + logdet(np.delete(every, np.s_[s:s + r]))
+                                      - logdet(every)) for s in starts]))
+    return fit_exponent(radii, np.array(shared))[0]
 
 
 def main(quick=False):
@@ -726,7 +753,16 @@ def main(quick=False):
 
     surrogate = [fit_exponent(radii, mi)[0] for mi in st.measure("shared_unlinked", "awake")[1]]
     print(f"  with the coupling thrown away, the exponent is {np.median(surrogate):.3f}, "
-          "so the channel spectra alone don't give the low one. Blurring through the skull could")
+          "so the channel spectra alone don't give the low one")
+
+    print("  ADDED IN A LATER REVIEW: does a low exponent need an edge?")
+    print(f"    the raw files read again: neighbours {np.median(NEIGHBOURS):.2f}, channels picked anywhere on "
+          f"the head {np.median(SCATTERED):.2f}; neighbours lower in {int((NEIGHBOURS < SCATTERED).sum())} of {len(SCATTERED)}")
+    generator = rng(65)
+    for signals in (1, 3, 6):
+        made = np.median([no_place(signals, radii, generator) for _ in range(5 if quick else 20)])
+        print(f"    a made-up scalp with {signals} signal(s) reaching every channel and no place in it: {made:.2f}")
+    print(f"    all of these are under the mark of {BOUNDARY_MAX}, so meeting it does not show an edge")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 5.2))
     cols = {"awake": "#1565c0", "sed": "#6a1b9a", "sed2": "#00695c"}
@@ -752,7 +788,8 @@ def main(quick=False):
     ax2.axhline(1.0, color="#424242", ls=":", label="area")
     ax2.axhspan(BOUNDARY_MAX, BULK_MIN, color="#ffe082", alpha=0.5, label="undecided band")
     ax2.set_ylabel("fitted exponent")
-    ax2.set_title(f"Awake median {med:.2f}: {call.lower()}", fontsize=10)
+    ax2.set_title(f"Awake median {med:.2f}: under the mark, but so is no edge at all", fontsize=10)
+    ax2.axhline(np.median(SCATTERED), color="C3", ls="-.", lw=1, label="channels picked anywhere, awake")
     ax2.legend(fontsize=8)
     ax2.grid(axis="y", alpha=0.3)
     savefig(fig, __file__)
@@ -762,7 +799,7 @@ def main(quick=False):
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: {result['call']} at exponent {result['awake_exponent']:.3f} "
+    print(f"  verdict: the mark for a {result['call']} is met and does not show an edge, at exponent {result['awake_exponent']:.3f} "
           f"(surrogate {result['surrogate']:.3f}, "
           f"{len(result['exponents'])} levels compared)")
 ```
@@ -781,12 +818,18 @@ Boundary or bulk: where does the shared information live?
   fitted on the small regions only (2 to 16 channels): median 0.402. The large regions leave little 'rest' to share with, so they bend the fit down.
   sedated minus awake: +0.050 in the exponent; deeper minus awake +0.029
   the exponent moves the same way in 3 of 12 people (down) and 9 (up)
-  with the coupling thrown away, the exponent is 0.744, so the channel spectra alone don't give the low one. Blurring through the skull could
+  with the coupling thrown away, the exponent is 0.744, so the channel spectra alone don't give the low one
+  ADDED IN A LATER REVIEW: does a low exponent need an edge?
+    the raw files read again: neighbours 0.34, channels picked anywhere on the head 0.43; neighbours lower in 12 of 12
+    a made-up scalp with 1 signal(s) reaching every channel and no place in it: 0.28
+    a made-up scalp with 3 signal(s) reaching every channel and no place in it: 0.36
+    a made-up scalp with 6 signal(s) reaching every channel and no place in it: 0.47
+    all of these are under the mark of 0.7, so meeting it does not show an edge
 ```
 
 ![boundary or bulk: where does the shared information live?](../figures/65_how_subtle_things_show/04_boundary_or_bulk.png)
 
-*Limits:* Scalp channels are not a lattice, and a run of file indices is only roughly a patch of scalp. Volume conduction smears neighbours and could make a perimeter law by itself; the surrogate keeps each spectrum but not the smearing. The correlation matrix is pulled 1 % towards the identity so that near-copied channels cannot make it singular.
+*Limits:* A low exponent does not need an edge: channels picked anywhere on the head meet the mark too, and so do a few signals that reach every channel. Scalp channels are not a lattice, and a run of file indices is only roughly a patch of scalp. The skull smears neighbours, and the surrogate keeps each spectrum but not the smearing. The neighbours-against-scattered figures come from a second reading of the raw files, whose patch exponents run about 0.03 higher than the first. The correlation matrix is pulled 1 % towards the identity so that near-copied channels cannot make it singular.
 
 </details>
 
@@ -794,7 +837,7 @@ Boundary or bulk: where does the shared information live?
 <summary><b>Level 5: <code>05_how_often_it_cries_wolf.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - how often each sign cries wolf.
+"""Level 5 - how often each sign cries wolf.
 Status: [Proposed here] for the calibration; every sign tested is [Established] physics.
 
 A sign is only worth reading if it stays quiet when there is nothing to find. Each test in the

@@ -99,28 +99,31 @@ of fault from being wrong, and it deserves a different word: idle rather than fa
 So the test applied to each candidate is whether the identification adds a prediction. Toy 24.5
 scores ten of them.
 
-**The four that predict.** The measurement step, because a collapse rate that depends on how
+**The five that predict.** Four carry a bound already. The measurement step, because a collapse rate that depends on how
 integrated a system is inherits the germanium bound and so can fail. Born-rule randomness,
 because the three-slit measurement bounds any extra interference term at a hundredth of the
 two-path term (a bound on interference, and not on a small bias in the odds). Information and negentropy, because the Landauer cost makes any claim about
 information moving anything pay an energy bill that can be checked. And criticality, because
 avalanche exponents differ measurably between states, so a claim tied to them has somewhere to
-be wrong. What the four share is that each already carries a measured bound, and an
-identification inherits the bound along with the quantity.
+be wrong. An identification with any of these inherits the bound along with the quantity.
 
-**The six that do not.** The arrow of time, because entropy production is what it is whatever it
+The fifth is vacuum fluctuations, where the test comes from the proposal itself. Keppler's
+account of consciousness as a state of the zero-point field says that conscious perception
+should be absent when the coupling between glutamate and the field is disrupted (Keppler 2024,
+2025; Keppler & Shani 2020). That could fail, so it counts, though no measured bound stands
+behind it.
+
+**The five that do not.** The arrow of time, because entropy production is what it is whatever it
 is called. The moving now, because a causal set that grows gives a becoming without differing
 from a block description in anything observable. Entanglement and contextuality, because
-no-signalling means a reinterpretation adds nothing an experiment could see. Vacuum
-fluctuations, where a search of the literature turned up no serious proposal at all, so there is
-nothing to score. Symmetry breaking, which explains structure appearing in stages and says
+no-signalling means a reinterpretation adds nothing an experiment could see. Symmetry breaking, which explains structure appearing in stages and says
 nothing about experience. And the dark sector, whose couplings are gravitational and therefore
 cannot distinguish a brain from the same atoms arranged otherwise, which is the objection
 section 33 arrived at for seven of the eight known ways to join two sets of laws.
 
 **What this says about the proposal.** It is the cheapest hypothesis in the study, since it
 requires nothing to be added to physics, and that cheapness is exactly what makes most versions
-of it idle. The versions worth pursuing are the four that attach to a bound, and in each of
+of it idle. The versions worth pursuing are the five that predict, four of them attached to a bound, and in each of
 those the interesting work is not the identification but the coupling it implies, which is
 where the numbers live. Anyone extending this list is asked to say which of the two kinds their
 candidate is, because a candidate that cannot be wrong is not thereby safe.
@@ -146,7 +149,7 @@ candidate is, because a candidate that cannot be wrong is not thereby safe.
 
 ### Constraint ledger
 
-Against the [physics held fixed](../README.md#physics-held-fixed):
+Against the [physics held fixed](about.md#physics-held-fixed):
 
 | Keeps | Bends | Cost of the bend |
 |---|---|---|
@@ -517,7 +520,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, savefig, quick_flag, rng, HBAR, QE  # noqa: E402
+from _common import left_over, np, plt, savefig, quick_flag, rng, HBAR, QE  # noqa: E402
 
 FLUX_QUANTUM = 2 * np.pi * HBAR / QE   # h / e
 
@@ -558,7 +561,7 @@ def main(quick=False):
     dp = circ(plaquettes(ax_, ay_), plaquettes(bx, by)).max()
     dl = circ(loop_phase(ax_, ay_, 2, 3, n // 2), loop_phase(bx, by, 2, 3, n // 2))
     print(f"Random gauge change on a {n}x{n} lattice: {100 * changed:.0f} % of link values change;")
-    print(f"  largest change of any plaquette phase {dp:.1e} rad; of a {n // 2}x{n // 2} loop {dl:.1e} rad")
+    print(f"  largest change of any plaquette phase: {left_over(dp)}; of a {n // 2}x{n // 2} loop: {left_over(dl)}")
     lam, d = 5e-11, 1e-6
     spacing = lam / d
     for frac in (0.0, 0.25, 0.5, 1.0):
@@ -589,7 +592,7 @@ Output of `python run_toys.py 24/04 -v`:
 
 ```text
 Random gauge change on a 32x32 lattice: 100 % of link values change;
-  largest change of any plaquette phase 4.4e-15 rad; of a 16x16 loop 7.1e-15 rad
+  largest change of any plaquette phase: rounding only; of a 16x16 loop: rounding only
   enclosed flux 0.00 h/e: pattern shifted by 0.00 of a fringe (0.0 microradians), field on the paths = 0
   enclosed flux 0.25 h/e: pattern shifted by 0.25 of a fringe (12.5 microradians), field on the paths = 0
   enclosed flux 0.50 h/e: pattern shifted by 0.50 of a fringe (25.0 microradians), field on the paths = 0
@@ -694,15 +697,16 @@ INVENTORY = (
     ("the measurement step", True,
      "an added coupling to Phi is bounded by the collapse measurements, so it predicts"),
     ("Born-rule randomness", True,
-     "a bias is bounded at a hundredth of the two-path term, so a claim here is testable"),
+     "any extra interference term is bounded at a hundredth of the two-path one, so a claim here is testable"),
     ("the arrow of time", False,
      "entropy production is already what it is; naming it experience changes no expectation"),
     ("the moving now", False,
      "causal-set growth gives a becoming, but nothing differs from a block description"),
     ("entanglement and contextuality", False,
      "no-signalling means a reinterpretation adds nothing an experiment could see"),
-    ("vacuum fluctuations", False,
-     "no proposal here survived a search of the literature, so there is nothing to score"),
+    ("vacuum fluctuations", True,
+     "Keppler's zero-point-field proposal states a condition that could fail, though no"
+     " laboratory bound pins it"),
     ("symmetry breaking", False,
      "it explains structure appearing in stages and says nothing about experience"),
     ("the dark sector", False,
@@ -726,9 +730,9 @@ def already_in_the_inventory_block():
     print(f"    {len(idle)} of {len(INVENTORY)} add a name only:")
     for name, _, why in idle:
         print(f"        {name}: {why}")
-    print("    the four that predict all do so for the same reason: each already carries a")
+    print("    four of the five that predict do so for the same reason: each already carries a")
     print("    measured bound, so an identification inherits the bound and can be wrong")
-    print("    the six that do not are not refuted, they are idle, which is a different fault")
+    print("    the five that do not are not refuted, they are idle, which is a different fault")
     return len(predicts)
 
 
@@ -790,22 +794,22 @@ Control, a 1-variable map seen in full: 0.0 % false neighbours with 1 coordinate
 Same network, two different intrinsic labellings: largest difference in any observable 0.0e+00
 
 consciousness as something already in physics, scored by whether it predicts
-    4 of 10 add a prediction:
+    5 of 10 add a prediction:
         the measurement step: an added coupling to Phi is bounded by the collapse measurements, so it predicts
-        Born-rule randomness: a bias is bounded at a hundredth of the two-path term, so a claim here is testable
+        Born-rule randomness: any extra interference term is bounded at a hundredth of the two-path one, so a claim here is testable
+        vacuum fluctuations: Keppler's zero-point-field proposal states a condition that could fail, though no laboratory bound pins it
         information and negentropy: the Landauer cost makes any information-moving claim pay an energy bill, which binds
         criticality: avalanche exponents differ between states, so a claim tied to them can fail
-    6 of 10 add a name only:
+    5 of 10 add a name only:
         the arrow of time: entropy production is already what it is; naming it experience changes no expectation
         the moving now: causal-set growth gives a becoming, but nothing differs from a block description
         entanglement and contextuality: no-signalling means a reinterpretation adds nothing an experiment could see
-        vacuum fluctuations: no proposal here survived a search of the literature, so there is nothing to score
         symmetry breaking: it explains structure appearing in stages and says nothing about experience
         the dark sector: its couplings are gravitational, so it cannot distinguish a brain from its atoms
-    the four that predict all do so for the same reason: each already carries a
+    four of the five that predict do so for the same reason: each already carries a
     measured bound, so an identification inherits the bound and can be wrong
-    the six that do not are not refuted, they are idle, which is a different fault
-    so 4 of ten identifications can be wrong, which is the test
+    the five that do not are not refuted, they are idle, which is a different fault
+    so 5 of ten identifications can be wrong, which is the test
 ```
 
 ![seeing only one face: when hidden properties can be recovered, and when never](../figures/24_hidden_properties/05_partial_view_test.png)

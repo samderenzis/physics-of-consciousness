@@ -62,8 +62,8 @@ own galaxy.
 
 ### What separated them
 
-Not plausibility. Half of what turned out to be real sounded absurd when proposed, and the
-proposers said so themselves, in those words. What separated them is how the evidence behaved as
+Not plausibility. Some of what turned out to be real sounded absurd when proposed, and two of
+the proposers called their own ideas an act of desperation and a desperate remedy. What separated them is how the evidence behaved as
 the instruments improved and the controls tightened.
 
 The real ones got sharper. The 43 arcseconds stayed put and the error bars shrank around it. The

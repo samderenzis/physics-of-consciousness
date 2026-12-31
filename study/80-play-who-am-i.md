@@ -18,12 +18,12 @@ Five toys about being somebody.
 
 $$P(\text{home})\sim e^{-r},\qquad\text{until a steady pull home reaches}\quad p=\tfrac12$$
 
-At $p=\tfrac12$ everybody comes home. $r$ is in units of the curving and $p$ in steps a step. **[E]** Both are theorems about such a space. The toy gives 35 % home from two units out, 13 % from three and under 1 % from six.
+At $p=\tfrac12$ everybody comes home. $r$ is in units of the curving. $p$ is the speed of the pull, and one half is just the speed at which the extra room carries a wanderer outward. **[E]** Both are theorems about such a space. The toy gives 35 % home from two units out, 13 % from three and under 1 % from six.
 
 ### What they suggest
 
 - **[P]** **A mind needs very little world, but it needs some (toy 80.1).** Ten glances in a hundred keep the dream well.
-- **[P]** **Halfway is overload and not a blend (toy 80.2).** With 10 or 20 memories each, the middle person has all of both. With 40 each they have about one in eight of either.
+- **[P]** **Halfway is overload and not a blend (toy 80.2).** Faded, with 10 or 20 memories each, the middle person has all of both. With 40 each they have about one in eight of either. Swapping cells one by one is harsher: with 20 each, about half come back.
 - **[S]** **A point of no return needs no barrier (toy 80.3).** People near death describe a border, being sent back, and sometimes a cord. One shape gives all three. Nothing shows that such a space is involved.
 - **[P]** **The ghost can be tried on people (toy 80.4).** Creep the delay in slowly and the ghost stays faint and never leaves. Bring it on at once and it comes, fades, and comes back when the delay is taken away.
 - **[P]** **What past-life claims would need (toy 80.5).** If nobody waits more than 16 months between lives, as in the middle case of one collection, at most 16 % of people alive today could have lived before 1850.
@@ -239,7 +239,7 @@ from _weird import BLUE, ORANGE, faint_grid, finish  # noqa: E402
 def person(memories, cells, generator):
     """A life: random memories, and the links that hold them."""
     life = generator.choice([-1.0, 1.0], (memories, cells))
-    links = life.T @ life / cells
+    links = life.T @ life          # whole numbers, so a cell pulled equally both ways is exactly level
     np.fill_diagonal(links, 0)
     return life, links
 
@@ -269,7 +269,8 @@ def journey(memories, how, cells, trials, mixes, generator):
         for i, m in enumerate(mixes):
             mine = theirs = np.ones(cells, bool)
             if how == "fade":
-                links = (1 - m) * wa + m * wb
+                steps = len(mixes) - 1         # whole steps of the fade, to keep the links whole numbers
+                links = (steps - i) * wa + i * wb
             else:
                 swapped = np.zeros(cells, bool)
                 swapped[order[:int(round(m * cells))]] = True
@@ -329,10 +330,10 @@ Output of `python run_toys.py 80/02 -v`:
   life      memories each   way        first person   second person
   thin            10        fade             100%           100%
   medium          20        fade             100%           100%
-  rich            40        fade              10%            13%
+  rich            40        fade              11%            14%
   thin            10        swap cells        99%           100%
-  medium          20        swap cells        42%            49%
-  rich            40        swap cells         0%             0%
+  medium          20        swap cells        43%            48%
+  rich            40        swap cells         0%             1%
 
   rich lives, fading: neither person answers half their hints from 50% to 50% of the way
 ```
@@ -347,7 +348,7 @@ Output of `python run_toys.py 80/02 -v`:
 <summary><b>Level 3: <code>03_a_border_with_no_wall.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - A point of no return with no wall anywhere, and the cord that beats it.
+"""Level 3 - A point of no return with no wall anywhere, and the cord that beats it.
 Status: [Speculative] as a picture of the border some near-death reports describe; the
 mathematics of wandering in curved space is textbook.
 
@@ -423,7 +424,7 @@ def main(quick=False):
     grid = fig.add_gridspec(2, 1, height_ratios=[1.6, 1])
     ax = fig.add_subplot(grid[0])
     ax.add_patch(plt.Circle((0, 0), 1, fc="#fafafa", ec=SOFT, lw=1.5))
-    for k in np.argsort(home):
+    for k in np.argsort(home, kind="stable"):
         ax.plot(paths[:, k].real, paths[:, k].imag, lw=1.0, color=ORANGE if home[k] else BLUE,
                 alpha=0.9 if home[k] else 0.55)
     ax.add_patch(plt.Circle((0, 0), np.tanh(HOME / 2), fc="white", ec=ORANGE, lw=2))
@@ -492,7 +493,7 @@ With a cord pulling home
 <summary><b>Level 4: <code>04_the_half_second_ghost.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - Your own touch, half a second late, feels like someone else.
+"""Level 4 - Your own touch, half a second late, feels like someone else.
 Status: [Contested] that this is how a felt presence arises; the delay effects are measured.
 
 A hand strokes; a moment later the touch arrives. The mind learns to expect the touch from the
@@ -627,7 +628,7 @@ A steady rhythm and a sudden half-second delay: worst share, by the time between
 <summary><b>Level 5: <code>05_souls_in_a_queue.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 1 - If souls are reused, how long is the queue?
+"""Level 5 - If souls are reused, how long is the queue?
 Status: [Speculative] arithmetic on an idea found in many traditions, not support for it.
 
 Births and populations are the Population Reference Bureau's estimates (2022), which put about 117

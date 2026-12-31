@@ -40,9 +40,9 @@ a range of jitters, using the ordinary two-sided test
 
     n = (z sigma / A)^2,  z = 2.807 at alpha = 0.005.
 
-That is the one new cost here, and it is the reason the timing arm is worth
-running first: at any jitter a clock could resolve, it is the cheapest arm in
-the battery.
+That is the one new cost here. It is small only for a receiver with no person
+in it: at one millisecond of jitter the arm already costs thousands of trials,
+and section 62 prices it with a person answering and says not to run it.
 """
 
 import math
@@ -305,7 +305,7 @@ def main(quick=False):
     bx.text(1.2e-8, 2.1e3, "the false-memory arm, 1,724 trials", fontsize=7, color="0.35")
     bx.set_xlabel("arrival-time jitter (s)")
     bx.set_ylabel("trials for the sidereal arm")
-    bx.set_title("Why the timing arm is the one to run first")
+    bx.set_title("The timing arm is cheap only below 1 ms of jitter", fontsize=9)
     savefig(fig, __file__)
 
 

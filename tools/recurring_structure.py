@@ -1,4 +1,4 @@
-"""Recurring structure 1: one threshold, five sections.
+"""Recurring structure 1: one threshold, seven models.
 
 Seven models in this study switch from "off" to "on" at a threshold:
 
@@ -21,8 +21,10 @@ classify a threshold:
 A continuous (supercritical) transition gives a = 1/2, z = 1, H = 0.
 A discontinuous (saddle-node) transition gives a jump, z = 1/2 and H > 0.
 The result shows six sections sharing the first class and the workspace
-in the second, which is the disagreement the README's "Recurring
-unexplained structure" part turns into a test.
+in the second, which is the disagreement the synthesis page turns into a
+test under "Recurring unexplained structure". H is measured for section 5 only;
+the other six switch on and off at the same point, so H = 0 is a property of
+the equation and is entered by hand.
 
 Run from the repository root:
 

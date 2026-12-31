@@ -1,4 +1,4 @@
-"""Level 1 - The same day for ever, forgetting every night.
+"""Level 4 - The same day for ever, forgetting every night.
 Status: [Proposed here]
 
 One day repeats until the right door is opened. There are 100 doors and one try a day. The

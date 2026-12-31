@@ -99,28 +99,31 @@ of fault from being wrong, and it deserves a different word: idle rather than fa
 So the test applied to each candidate is whether the identification adds a prediction. Toy 24.5
 scores ten of them.
 
-**The four that predict.** The measurement step, because a collapse rate that depends on how
+**The five that predict.** Four carry a bound already. The measurement step, because a collapse rate that depends on how
 integrated a system is inherits the germanium bound and so can fail. Born-rule randomness,
 because the three-slit measurement bounds any extra interference term at a hundredth of the
 two-path term (a bound on interference, and not on a small bias in the odds). Information and negentropy, because the Landauer cost makes any claim about
 information moving anything pay an energy bill that can be checked. And criticality, because
 avalanche exponents differ measurably between states, so a claim tied to them has somewhere to
-be wrong. What the four share is that each already carries a measured bound, and an
-identification inherits the bound along with the quantity.
+be wrong. An identification with any of these inherits the bound along with the quantity.
 
-**The six that do not.** The arrow of time, because entropy production is what it is whatever it
+The fifth is vacuum fluctuations, where the test comes from the proposal itself. Keppler's
+account of consciousness as a state of the zero-point field says that conscious perception
+should be absent when the coupling between glutamate and the field is disrupted (Keppler 2024,
+2025; Keppler & Shani 2020). That could fail, so it counts, though no measured bound stands
+behind it.
+
+**The five that do not.** The arrow of time, because entropy production is what it is whatever it
 is called. The moving now, because a causal set that grows gives a becoming without differing
 from a block description in anything observable. Entanglement and contextuality, because
-no-signalling means a reinterpretation adds nothing an experiment could see. Vacuum
-fluctuations, where a search of the literature turned up no serious proposal at all, so there is
-nothing to score. Symmetry breaking, which explains structure appearing in stages and says
+no-signalling means a reinterpretation adds nothing an experiment could see. Symmetry breaking, which explains structure appearing in stages and says
 nothing about experience. And the dark sector, whose couplings are gravitational and therefore
 cannot distinguish a brain from the same atoms arranged otherwise, which is the objection
 section 33 arrived at for seven of the eight known ways to join two sets of laws.
 
 **What this says about the proposal.** It is the cheapest hypothesis in the study, since it
 requires nothing to be added to physics, and that cheapness is exactly what makes most versions
-of it idle. The versions worth pursuing are the four that attach to a bound, and in each of
+of it idle. The versions worth pursuing are the five that predict, four of them attached to a bound, and in each of
 those the interesting work is not the identification but the coupling it implies, which is
 where the numbers live. Anyone extending this list is asked to say which of the two kinds their
 candidate is, because a candidate that cannot be wrong is not thereby safe.

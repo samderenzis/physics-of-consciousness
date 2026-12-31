@@ -4,8 +4,8 @@ planned bilk rate q      hits run   no-bilk run   trials needed
                   0.20         20            62              62
                   0.50         20            20              20
                   0.80         20             9              20
-at one chance in a million, twenty trials settle it at q = 0.5, because each rule predicts an
-unbroken run of one outcome and a run is the cheapest thing in statistics to rule out. The
+at one chance in a million, twenty trials settle it at q = 0.5, because post-selection predicts an
+unbroken run, and a run is the cheapest thing in statistics to rule out. The
 arm costs nothing next to the timing arm's millions (toy 62.4), and what it buys is not
 whether telepathy is real but which consistency rule nature uses, if the loop exists at all
  bilk q  Deutsch hits  Deutsch bits  post-sel. hits  post-sel. bilk rate  weight kept

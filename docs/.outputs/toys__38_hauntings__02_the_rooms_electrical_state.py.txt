@@ -17,10 +17,10 @@ What each practice does to the free charge
 Five ways it could work, and what each predicts
 
   screening
-    needs:      a conductor many skin depths thick
+    needs:      a continuous conductor without gaps
     salt: no (a droplet film is 0.8 dB)
     smoke: no (air stays 1e-14 S/m)
-    predicts:   both fail on arithmetic alone
+    predicts:   both fail, one on gaps and thinness and the other on being an insulator
   loss of coherence
     needs:      many free charges to scatter off
     salt: yes, strongly

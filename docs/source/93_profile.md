@@ -91,10 +91,10 @@ Two things follow, and the second is the one that matters. First, the literature
 The honest position is therefore narrower than the paragraph above. The capacitance argument still shows what detector to build and why it beats a neuron. What it can no longer claim is that nobody has looked: people have, in 380 studies, and the pattern in those studies is the pattern of publication bias. What would change that is a single large preregistered run on a purpose-built threshold device with its raw output logged and no whitening, which is what the detector section asks for and what the 380 studies were not.
 
 One cross-check is worth recording. Steering every neuron in a brain this way at a
-40 Hz rhythm takes 13.5 µW, which is 6.7e-5 % of the brain's 20 W. Section 37 reached
+40 Hz rhythm takes 11.6 µW, which is 5.8e-5 % of the brain's 20 W. Section 37 reached
 8.56 µW for the same 1 % steering by a completely different route, counting ion
 channel currents rather than whole-cell capacitance. Two independent derivations
-landing within a factor of 1.6 is the strongest internal consistency this study has.
+landing within a factor of 1.4 is the strongest internal consistency this study has.
 
 ### The one case where biology does reach the quantum limit
 
@@ -132,9 +132,9 @@ a free move. It predicts three things that nothing else on this page predicts:
 - A heavy-tailed size distribution, many small events and rare large ones, if the store
   is critical rather than plain.
 
-Section 38's toy separates those two: a plain store gives a correlation of +0.96
+Section 38's toy separates those two: a plain store gives a correlation of +0.97
 between waiting time and event size with a typical size, while a critical branching
-store gives a heavy tail reaching more than 50,000 times its own median, with 38 % of
+store gives a heavy tail reaching more than 50,000 times its own median, with 37 % of
 events stopping at the first step. The two look nothing alike. Any case file with
 timestamps and rough sizes can be scored against them, and the famous poltergeist
 cases were logged in exactly that form.
@@ -158,11 +158,9 @@ instruments have not detected it.
 The honest response is not to drop the trait but to notice that it is now a
 quantitative claim rather than an excuse. Section 37's figure says a steering
 coupling at one per cent on every channel would show as 8.56 µW on a brain's 20 W, which is
-116,822 times below the 1 W that a careful metabolic measurement hides. The 508 this page gave
-until 25 December 2026 is the ratio for a different rung of the same ladder, the 1.97 mW of a
-98 per cent shift on every channel, and pairing it with the microwatt figure understated the gap
-by 230 times. Both are real bounds and real gaps, and together they name what a better
-measurement would have to reach: a thousandfold improvement to touch even the louder rung.
+116,822 times below the 1 W that a careful metabolic measurement hides. The louder rung of the same
+ladder, a 98 per cent shift on every channel, costs 1.97 mW and sits 508 times below. Both are real bounds and real gaps, and together they name what a better
+measurement would have to reach: a 508-fold improvement to touch even the louder rung.
 
 ### Why it would be hard to find, with the predictions that makes
 
@@ -202,7 +200,7 @@ looks for. Careful generators whiten their output, combining bits with exclusive
 remove the device's own drift. Against a *steady* nudge, which is what a constant bias
 is, that step is close to fatal:
 
-| What the raw bias would be | After one exclusive-or of two bits | Bits needed for z = 3, before and after |
+| What the raw bias would be | After one exclusive-or of two bits | Bits needed to reach z = 3 four times in five, before and after |
 |---|---|---|
 | 1e-3 | 2e-6, cut by 500 times | 3.7e6, then 9.2e11, a factor of 2.5e5 |
 | 1e-4 | 2e-8, cut by 5,000 times | 3.7e8, then 9.2e15, a factor of 2.5e7 |

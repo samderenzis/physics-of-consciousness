@@ -1,5 +1,5 @@
-"""Level 1 - The same person all along.
-Status: [Proposed here]. A made-up self, set to fade at a rate that suits published personality scores.
+"""Level 5 - The same person all along.
+Status: [Proposed here]. A made-up self that fades at a rate chosen here.
 
 Most people feel that they are the same person at 80 as at 8. Does that need a part that never
 changes? Here a self is 2,000 traits that each drift a little every day, so likeness falls as

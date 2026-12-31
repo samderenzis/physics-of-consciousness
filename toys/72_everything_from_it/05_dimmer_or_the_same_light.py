@@ -1,4 +1,4 @@
-"""Level 2 - Dimmer, or the same light?
+"""Level 5 - Dimmer, or the same light?
 Status: [Proposed here]. The two models are standard in memory research; using them on the source is ours.
 
 If awareness comes in degrees, a faint experience is a DIM one: everything is seen, but blurred. If

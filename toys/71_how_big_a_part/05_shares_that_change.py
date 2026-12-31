@@ -1,4 +1,4 @@
-"""Level 1 - Shares that change.
+"""Level 5 - Shares that change.
 Status: [Proposed here]. The shares of the universe are standard cosmology (Planck 2018); the comparison is ours.
 
 Is a share of the fundamental fixed for ever? Known ingredients are not. As the universe grows by

@@ -1,4 +1,4 @@
-"""Level 2 - felt time as the ageing of a glass: life counted in firsts.
+"""Level 1 - felt time as the ageing of a glass: life counted in firsts.
 Status: [Proposed here] (labels as in the README's label table).
 
 In a glass that has been left alone, real rearrangements behave like records: the n-th try is a new

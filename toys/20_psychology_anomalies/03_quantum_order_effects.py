@@ -27,7 +27,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from _common import np, plt, savefig, rng  # noqa: E402
+from _common import left_over, np, plt, savefig, rng  # noqa: E402
 
 
 def projector(v):
@@ -76,7 +76,7 @@ def main(quick=False):
     print("QQ equality, quantum models (random states and projectors):")
     for dim in (2, 3, 5):
         res = np.array([qq_quantum(g, dim) for _ in range(n // 4)])
-        print(f"  dimension {dim}: max |QQ deviation| {np.abs(res[:, 0]).max():.1e}; "
+        print(f"  dimension {dim}: max |QQ deviation| {left_over(np.abs(res[:, 0]).max())}; "
               f"mean |order effect| {np.abs(res[:, 1]).mean():.3f}")
     cl = np.array([qq_classical(g) for _ in range(n)])
     print(f"classical consistency-shift model: mean |QQ deviation| {np.abs(cl[:, 0]).mean():.3f}, "

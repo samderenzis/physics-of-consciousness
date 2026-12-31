@@ -1,6 +1,6 @@
 ## Shared notation and glossary
 
-The symbols in this table mean the same thing in every section; letters reused locally are listed below it.
+The symbols in this table keep one meaning through the main theories, sections 1 to 55. Letters that a section uses in its own way are listed below the table.
 
 | Symbol | Meaning | Value or unit |
 |---|---|---|
@@ -27,7 +27,7 @@ The symbols in this table mean the same thing in every section; letters reused l
 | $a$, $z$ | onset exponent (order parameter $\propto\mu^{a}$) and slowing exponent (time to switch $\propto\mu^{-z}$) | dimensionless |
 | $N_U$ | number of universes or branches in a multiverse model (section 21) | |
 
-**Symbols reused locally.** A few letters keep the meaning standard in their own field and are defined where they appear: $\gamma$ is a collapse rate in section 3, the Lorentz factor in section 17 and an avalanche scaling exponent in section 19 (with $\tau$ and $\alpha$ the size and duration exponents there, not times); $\beta$ is a speed as a fraction of $c$ in section 17 and an inverse temperature in section 19; $\pi(\cdot)$ is a transition probability in section 19, not a precision. $\Phi$ alone always means integrated information; the Morris-Thorne redshift function of sections 15 and 17 is written $\Phi_{\rm MT}$, Chaisson's energy rate density of section 19 is $\Phi_m$, and the magnetic flux of section 24 is $\Phi_B$. In section 23, $R$ is the size of the extra dimensions and $n$ their number. $\beta$ is also $\hbar/k_BT_H$ in section 16 and $\gamma$ the Lorentz factor in section 22; $H$ is a reference measurement in section 3, a hit rate in section 25, a harm in section 30 and a hysteresis width in the synthesis; $F$ is a false-alarm rate in section 25; $h$ is an entropy rate in section 9 and a hidden property in section 24; $k$ is a tidal stretch in section 16; and the $\kappa$ of toy 4.3 is a field gain in mV, not section 15's coupling.
+**Symbols reused locally.** A few letters keep the meaning standard in their own field and are defined where they appear: $\gamma$ is a collapse rate in section 3, the Lorentz factor in section 17 and an avalanche scaling exponent in section 19 (with $\tau$ and $\alpha$ the size and duration exponents there, not times); $\beta$ is a speed as a fraction of $c$ in section 17 and an inverse temperature in section 19; $\pi(\cdot)$ is a transition probability in section 19, not a precision. $\Phi$ alone means integrated information, except in sections 55 and 61, where $\Phi(x)$ is the running total of the normal curve, and in section 76, where it counts lines; the Morris-Thorne redshift function of sections 15 and 17 is written $\Phi_{\rm MT}$, Chaisson's energy rate density of section 19 is $\Phi_m$, and the magnetic flux of section 24 is $\Phi_B$. In section 23, $R$ is the size of the extra dimensions and $n$ their number. $\beta$ is also $\hbar/k_BT_H$ in section 16 and $\gamma$ the Lorentz factor in section 22; $H$ is a reference measurement in section 3, a hit rate in section 25, a harm in section 30 and a hysteresis width in the synthesis; $F$ is a false-alarm rate in section 25; $h$ is an entropy rate in section 9 and a hidden property in section 24; $k$ is a tidal stretch in section 16; and the $\kappa$ of toy 4.3 is a field gain in mV, not section 15's coupling. From section 56 on, each section names its own letters where its formula stands, and that meaning goes first: $h$ is the news per step in section 84, $L$ a likeness in section 86, and $\kappa$ the size of a mark in section 87.
 
 **Glossary**
 
@@ -53,7 +53,7 @@ The symbols in this table mean the same thing in every section; letters reused l
 - **Dissipative structure.** An ordered pattern that persists far from equilibrium by passing energy through, from galaxies and stars to cells and brains (section 19).
 - **Decline effect.** The shrinking of an effect as it is repeated with larger, more careful studies (section 20).
 - **Quantum question (QQ) equality.** A parameter-free law that any quantum-probability model of two yes/no questions obeys whatever their order; survey data follow it (section 20).
-- **Bilking test.** A design in which a future random choice is made to depend on the present response, so that any genuine influence from the future must vanish (section 20).
+- **Bilking test.** A design in which a future random choice is made to depend on the present response, so that a genuine influence from the future would defeat itself. Its plain form measures only its own construction (section 20). The working form shows a person the forecast and lets them act against it (section 62).
 - **Bayes factor.** The ratio of how well two hypotheses predict the same data; above 30 counts as strong evidence.
 - **Meta-d′ and metacognitive efficiency.** Meta-d′ is the first-order sensitivity $d'$ that would produce the observed match between confidence and accuracy; $M=\text{meta-}d'/d'$ is 1 when confidence uses all the evidence the decision used (section 25).
 - **Higher-order representation.** A mental state that represents another state of the same mind ("I am seeing red"); higher-order theories make it the mark of a conscious state (section 25).
@@ -128,7 +128,7 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 13 | Telepathy and remote viewing | Not supported by current evidence | hit rate $h$, capacity $C$ | large preregistered trials | Meta-analyses of unreplicated studies; large preregistered tests null; 2026 preprint |
 | 14 | The NDE tunnel | Phenomenon established; explanations contested | log-polar map | blind NDErs, prospective arrest studies | Replicated (reports); explanations peer-reviewed models; 2026 preprint |
 | 17 | NDE tunnel against known physics | Analysis of this study | trait scores, looming direction | prospective reports: looming, ring spacing, boundary | This study's judgements; not rescored blind |
-| 20 | Psychology anomalies | Effects needing new physics not established; quantum cognition and the readiness potential robust but not physics | pooled $d$, QQ equality, $\varepsilon$ per bit | bilking test; live versus precomputed random sources | Anomalies not replicated; quantum order effects and readiness potential replicated |
+| 20 | Psychology anomalies | Effects needing new physics not established; quantum cognition and the readiness potential robust but not physics | pooled $d$, QQ equality, $\varepsilon$ per bit | live versus precomputed random sources; a forecast that someone acts against (section 62) | Anomalies not replicated; quantum order effects and readiness potential replicated |
 | 22 | Instant telepathy: what physics would need | Conditional analysis; mechanism unknown | loop time $-vL/c^2$, sidereal delay $\mathbf u\cdot\mathbf L/c^2$ | a daily swing in arrival times; a Bell score above 2.83 | None for instant telepathy; entanglement tests find no hidden signal; 2026 preprint |
 | 32 | Past and distant present | Speculative; conditional analysis | 357 address bits, 0.0178 bits a trial | record kept against record destroyed | Peer-reviewed physics; effect sizes unreplicated |
 | 33 | Which universe it would take | Speculative; conditional analysis | capacity and search limits, five background numbers | none reachable for a layer that only reads | Peer-reviewed bounds; derived here |
@@ -139,9 +139,9 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 42 | Flips of awareness | Contested counts; proposed designs | hits against tries | warnings logged before the event | Peer-reviewed counts, few and small |
 | 60 | Remote viewing: the record | Programme established; effect contested | share right on tries kept back | theories frozen on one half, tried on the other | Declassified files; open data from one viewer |
 | 61 | Sealed viewing | Proposed here | 538 right of 1,000 | 250 sealed sessions | None yet (proposed here) |
-| 62 | Testing instant telepathy | Conditional analysis; proposed here | $N\propto r^{2n}$, $r_{\rm loop}=cL/2$ | near/far, shielded and matched pairs, 1,106 trials a cell; 20 trials for a message that comes early | None yet: no test has varied distance or shielding inside one protocol |
+| 62 | Testing instant telepathy | Conditional analysis; proposed here | $N\propto r^{2n}$, $r_{\rm loop}=cL$ | near/far, shielded and matched pairs, 1,106 trials a cell; 20 trials for a message that comes early | None yet: no test found has set distance or shielding at random inside one protocol |
 | 66 | Is there such a thing as death? | Evidence contested; ranking proposed here | solid times left over, highest 8 of 30 | a hidden picture during planned cooling, 703 patients | Peer-reviewed, many as abstracts; own marks |
-| 68 | What the witnesses say | Proposed here | shares told and shares admitted | new people, open question first, then decoys | Own count of 183 public accounts, one reader |
+| 68 | What the witnesses say | Contested | shares told and shares admitted | new people, open question first, then decoys | Own count of 183 public accounts, one reader |
 | 69 | Odd ways to look at the accounts | Proposed here | steps out against steps home | the same with new accounts | Own analysis, one reader |
 | 75 | Tunnels made of links | Proposed here | a neck where links fade | whether anyone passes the same place twice | Published models; tunnel reading untested |
 | 76 | Tunnels in a changed state | Proposed here | the window's half-angle | whether things pass by at the sides | Textbook optics; tunnel reading untested |
@@ -170,20 +170,23 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 57 | New theories | Speculative | feeling as pull and steer | settling time against speed of thought | One theory tested and failed |
 | 58 | Wilder theories | Speculative | turn of colour after one lap | a colour carried round the ring both ways | Untested |
 | 59 | Speculation from the author | Speculative | nearness of place and of experience | the same level of awareness in everyone | Untested; peer-reviewed background |
-| 63 | The same curve in two places | Proposed here | felt speed against span over age | a break after the worst moment | One idea half held on published averages, one missed |
+| 63 | The same curve in two places | Speculative | felt speed against span over age | a break after the worst moment | One idea half held on published averages, one missed |
 | 64 | Shapes that must exist | Theorems established; readings proposed here | still points that add to two | reports of something behind | Two ideas tried on recordings; one failed |
 | 65 | How subtle things show | Proposed here | signs of a switch, signs of a shape | a slow ramp into and out of sedation | Own tests on 12 people: one missed, one undecided, one passed |
 | 67 | Our own test of the author's view | Proposed here | 0 wins, 3 losses, 1 tie | hand squeezes under stepped anaesthesia | Own analysis of public data, plan fixed first |
 | 70 | A fundamental consciousness | Speculative | a whole that never changes | none that a brain recording could give | Mathematics; no data |
-| 71 | How big a part | Speculative | share $s$ of the source | two leftovers that match | Mathematics; no data |
+| 71 | How big a part | Speculative | $f=k/n$, a share of the source | two leftovers that match | Mathematics; no data |
 | 72 | Everything from it, or by degrees | Speculative | distance from the source | colour dots at the edge of seeing | Peer-reviewed for the dots, partly against |
-| 73 | Other universes | Speculative | overlap $1/n$ | leaks into nothing | Published limits; one guess of our own missed |
+| 73 | Other universes | Speculative | lean squared, $1/n$ | leaks into nothing | Published limits; one guess of our own missed |
 | 74 | How stable | Speculative | the give of the base | the shared wobble explained to 1 in 1,000 | Mathematics; no data |
 | 77 | One coin flip | Coin and brain timing established; the rest proposed here | half-turns from one nerve's jitter | ten flips told one by one or at once | Peer-reviewed; derived here |
 | 78 | Does the coin reach consciousness? | Speculative | how much of a flip gets through | blamed flips compared with ordinary ones | No data that can tell; one monk and 12 meditators |
 | 86 | Where the author's theory has to choose | Proposed here | news of the base in a report, given the brain | tones and squeezes in the deepest anaesthesia | Own tests of public data: one lost, one tied, one sunk |
 | 87 | Bolder versions of it | Speculative | $\theta(w)$, a page needs a reader | did things pass you at the sides? | Public accounts and pooled studies; a passage walked both ways fits badly |
 | 89 | Birthmarks and later marks | Proposed here; the formula speculative | $\ln\Lambda=0$ when both routes give a sign equally | four roads read back to one number | Peer-reviewed counts; own sorting |
+| 90 | Which bold ideas to bet on | Proposed here | size + how well it can be tested | nine tests for 38 ideas | One reader's marks, fixed before any test |
+| 91 | The bets, pushed until they give | Mixed, marked line by line | $(1+e)^k$, a crowd that reads the draw | coins promised to be wiped unread | Own tests of public data: one lost, three undecided, one idea broken by practice |
+| 92 | The walk round the colours, on real eyes | Mixed, marked line by line | $\Omega=360^\circ-dC/d\rho$ | rings and spokes, on any screen | Other groups' measurements; lost on the ring chosen first, a lead on strong colours |
 | | **Part IV: Play** | | | | |
 | 79 | Play: time and fate | Play | $F(f)=f$ | none needed | Known theorems and toys |
 | 80 | Play: who am I? | Play | a pull home of one half | a rhythm that hides the ghost | Known theorems and toys |

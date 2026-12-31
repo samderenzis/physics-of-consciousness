@@ -11,7 +11,7 @@ There is a second reading, and it is the one this section isolates. Something ca
 - **Dilution.** Gravity is feeble here. In the large-extra-dimension picture it is not feeble at all, only spread into a volume we do not occupy, so what we measure is the fraction that reaches our slice (Arkani-Hamed, Dimopoulos & Dvali 1998).
 - **Screening.** A chameleon field is strong in empty space and suppressed where matter is dense, so a laboratory full of apparatus is the worst place to look for it (Khoury & Weltman 2004).
 - **Confinement.** The strong force is the most powerful interaction known and has no reach at all beyond a femtometre, so for most of history it showed up as nothing but the fact that nuclei hold together.
-- **No contrast.** A uniform field cancels in every differential measurement. The Higgs vacuum shows only through its excitations, a gauge potential only through a loop, the vacuum energy only at an edge.
+- **No contrast.** A uniform field cancels in every differential measurement. The Higgs field at rest shows in the masses it gives, and as itself only through its excitations, a gauge potential only through a loop, the vacuum energy only at an edge.
 
 The fourth is the one that bears directly on what this study's author reports, which is that there is never a moment of not knowing one is aware. If that is right, then from the inside there is no off state, no reference arm, nothing to subtract against. A quantity in that position is invisible to a differential instrument *whatever its size*, and toy 36.2 shows the cancellation holding across twenty orders of magnitude in the quantity. What it is not invisible to is a comparison with a reference whose value is known. The oldest light in the sky is almost perfectly even, and it was found against a load in liquid helium and not by comparing two parts of the sky (section 50). The reference has to be known; it need not be zero (section 51). For experience nobody has one yet. Reporting nothing is not the same as there being nothing, and the difference matters because almost every method in this study is differential.
 
@@ -23,7 +23,7 @@ The dilution case gives the cleanest statement, because it is the one with a mea
 
 $$M_{\mathrm{Pl}}^{2} = M_{*}^{\,2+n} R^{n}, \qquad R = \frac{\hbar c}{M_{*}}\left(\frac{M_{\mathrm{Pl}}}{M_{*}}\right)^{2/n}$$
 
-so apparent weakness is a volume effect and says nothing about the coupling. The formula is useful here for what it demands rather than what it allows: fix the apparent strength alone and $n$ is free, so any weakness can be fitted. Fix a true scale and a volume and the picture predicts a deviation at a stated distance, which is how the $n=2$ case was killed. Toy 36.1 works the sizes out: at a true scale of 1 TeV, two hidden dimensions need $R = 0.48$ mm, 12 times the 38.6 µm the torsion balance reaches, so that version is excluded; from three dimensions up the required size drops below anything a laboratory can test, and the picture survives by becoming unmeasurable.
+with $M_{\mathrm{Pl}}$ the reduced Planck mass, so apparent weakness is a volume effect and says nothing about the coupling. The formula is useful here for what it demands rather than what it allows: fix the apparent strength alone and $n$ is free, so any weakness can be fitted. Fix a true scale and a volume and the picture predicts a deviation at a stated distance, which is how the $n=2$ case was killed. Toy 36.1 works the sizes out: at a true scale of 1 TeV, two hidden dimensions need $R = 0.48$ mm, 12 times the 38.6 µm the torsion balance reaches, so that version is excluded. From three dimensions up the required size drops below anything a torsion balance can test. That does not make it safe. Gravity that strong would carry energy away in particle collisions, and the Large Hadron Collider has looked: true scales below 11.2 TeV for two hidden dimensions and 5.9 TeV for six are excluded (ATLAS Collaboration 2021). So every version at 1 TeV is gone, and the picture survives only by moving its true scale up ahead of each new machine.
 
 For the sampling case the formula is the reduced density matrix. A pure state of a whole, $|\psi\rangle_{AB}$, has zero entropy. The part is $\rho_A = \mathrm{Tr}_B |\psi\rangle\langle\psi|$, and for a maximally entangled whole $\rho_A$ is maximally mixed, with entropy equal to the smaller of the two pieces.
 
@@ -95,7 +95,7 @@ So the relation between two phenomenology dimensions, across a dose range, decid
 
 Thirty-four subjects, at this study's own $\alpha = 0.005$ and 80 % power.
 
-**It has to be the right correlation, and until 25 December 2026 this section named the wrong one.** The claim here was that the sign of the raw correlation between two dimensions decides it. It does not. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\operatorname{Var}(I) - \operatorname{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 36.4).
+**It has to be the right correlation.** The sign of the raw correlation between two dimensions doesn't decide it. Write vividness as $I + S$ and clarity as $I - S$, with $I$ the overall intensity of the state and $S$ the slice's trade-off, and the covariance is $\operatorname{Var}(I) - \operatorname{Var}(S)$. A real trade-off then shows as a *positive* raw correlation whenever the shared intensity varies more than the trade-off does, which is the ordinary case for any rating people give of a strong experience. The sign tracks the ratio of two variances rather than the truth of the picture, so a raw correlation of either sign is consistent with both pictures and the test as stated discriminates nothing (toy 36.4).
 
 The repair is an analysis change rather than a bigger study: measure overall intensity as its own item, partial it out, and correlate what is left. One control costs one degree of freedom, so 34 subjects becomes 35, 75 becomes 76 and 294 becomes 295. What it costs instead is the claim made next. This is no longer a test anyone can run on two columns of a dataset already collected, because a third column has to be in it, and a study that recorded vividness and clarity without recording overall intensity cannot answer the question however many people it has. So the cheapest test in this section stays cheap and stops being free.
 
@@ -109,16 +109,16 @@ None of the six is excluded by anything in this section, and that is the honest 
 
 - **[S]** **Strong where it resides, faint here.** The apparent faintness of consciousness is a fact about the measurement rather than about the thing, in the same way the apparent weakness of gravity is in the dilution picture.
 - **[S]** **A sample of a whole.** What appears here is a part of something complete, as the reduced state of a subsystem is a part of a pure global state. Section 49 adds what would set the sample, a limited reach, and shows that such an edge cannot be felt from inside. Toy 36.3 makes the arithmetic exact: for a maximally entangled whole of ten qubits, the part is up to 5 bits short while the whole stays at zero entropy throughout.
-- **[S]** **Less detailed here than at its source.** Emergence into a person is a narrowing, so unusual experiences are what the narrowing loosening looks like. This is the filter idea of Bergson, James and Huxley (section 34) with a quantity attached: toy 36.4 uses the narrowing the study already measures, $10^{7}$ bits a second arriving at the optic nerve against tens of bits a second reportable, 5.30 orders of magnitude.
+- **[S]** **Less detailed here than at its source.** Emergence into a person is a narrowing, so unusual experiences are what the narrowing loosening looks like. This is the filter idea of Bergson, James and Huxley (section 34) with a quantity attached: toy 36.4 uses the narrowing the study already measures, $10^{7}$ bits a second arriving at the optic nerve against about 50 bits a second reportable at best, 5.30 orders of magnitude, or 6 orders at the 10 bits a second other sections use.
 - **[S]** **Aligned with its psychology.** If the thing and the system it works through track each other closely, nothing local varies and nothing differential registers, which is the no-contrast case above.
 - **[P]** **Four escapes, two of them priced.** Toy 36.5 prices the four ways physics has escaped a cancellation. Adding up a per-observer effect costs 116,790 observers at one per cent of a standard deviation. A closed-loop residue costs 47 sittings at half a standard deviation and 4,672 at a twentieth. Exciting it and unscreening it cannot be priced at all, for reasons the toy prints.
 
 ### Predictions and falsifiers
 
-- **[S]** **The collective route.** A per-observer effect of one per cent of a standard deviation, summed over 116,790 observers at one-sided $\alpha=0.005$ with 80 % power, is detectable; the same effect in any single observer is not. Falsified if a sample of that size, drawn and analysed as the two-site protocols of sections 13 and 62 specify, finds nothing at an effect size of 0.01 standard deviations, which is what that sample is powered for; a null there leaves an upper bound of about 0.0075, and ruling out 0.002 needs 2,919,742 observers, which the toy's own table gives. Until 25 December 2026 this falsifier named 0.002 against the 116,790, contradicting that table by a factor of 25 in sample size (**Derived here**, toy 36.5).
+- **[S]** **The collective route.** A per-observer effect of one per cent of a standard deviation, summed over 116,790 observers at one-sided $\alpha=0.005$ with 80 % power, is detectable; the same effect in any single observer is not. Falsified if a sample of that size, drawn and analysed as the two-site protocols of sections 13 and 62 specify, finds nothing at an effect size of 0.01 standard deviations, which is what that sample is powered for; a null there leaves an upper bound of about 0.0075, and ruling out 0.002 needs 2,919,742 observers, which the toy's own table gives. (**Derived here**, toy 36.5).
 - **[S]** **The loop route.** Return a person to their starting psychological state by two different paths and look for a residue that depends on which path was taken, as a Berry phase does. Falsified if 47 sittings show no residue at half a within-person standard deviation, which bounds the residue below that; a residue smaller than a twentieth needs 4,672 sittings and is out of reach (**Derived here**, toy 36.5).
-- **[S]** **The bandwidth version of the filter.** If the narrowing is what a loosening loosens, a state reported as richer should raise the reportable rate. A tenth more takes 74 trials to detect. Falsified by a null at that size in any altered state, and so far nobody has run it (**Derived here**, toy 36.4).
-- **[P]** **The dilution version owes two numbers.** State a true scale and a volume and this picture predicts a deviation from the inverse-square law at a stated distance, which 38.6 µm already bounds. Falsified in its $n=2$, 1 TeV form by the torsion balance. Unfalsifiable from $n=3$ up, and that is reported as a defect rather than a defence (**Derived here**, toy 36.1).
+- **[S]** **The bandwidth version of the filter.** If the narrowing is what a loosening loosens, a state reported as richer should raise the reportable rate. A tenth more takes 73 trials to detect. Falsified by a null at that size in any altered state, and so far nobody has run it (**Derived here**, toy 36.4).
+- **[P]** **The dilution version owes two numbers.** State a true scale and a volume and this picture predicts a deviation from the inverse-square law at a stated distance, which 38.6 µm already bounds. Falsified in its $n=2$, 1 TeV form by the torsion balance, and in every 1 TeV form up to six dimensions by the Large Hadron Collider (ATLAS Collaboration 2021). What cannot be falsified is the version that names no scale, and that is reported as a defect rather than a defence (**Derived here**, toy 36.1).
 - **[S]** **The honest failure mode.** If every version of "strong elsewhere" predicts exactly what "genuinely slight" predicts, the two are the same hypothesis in different words. Two of the four routes are in that position now, and the section says so rather than counting them as support.
 
 ### Evidence for
@@ -132,7 +132,7 @@ None of the six is excluded by anything in this section, and that is the honest 
 ### Criticism
 
 - **[E]** **The argument proves too much.** A field that is everywhere constant and couples to nothing is observationally identical to no field. The no-contrast argument, taken alone, licenses any such entity equally, and the history of physics is littered with them. What distinguishes the four cases is that each has a second handle: an excitation, a regime, a loop, or a sum. An account that has none of those is not in the same position as the Higgs field before 2012; it is in the position of the aether after 1905.
-- **[E]** **Dilution without a volume predicts nothing.** Toy 36.1 is as much against the idea as for it. The analogy works only while the hidden volume is large enough to have been ruled out, which is a peculiar property for a defence.
+- **[E]** **Dilution without a volume predicts nothing.** Toy 36.1 is as much against the idea as for it. The analogy says something only when it names a scale and a volume, and the versions that named an easy one have been ruled out, which is a peculiar property for a defence.
 - **[C]** **The sampling analogy brings a bill.** The same structure that makes a part look like a sample of a greater whole is the structure that forbids signalling to the whole through the part. So section 9's cosmopsychism and section 21's one consciousness get their best formal analogy here, and the telepathy of sections 13 and 22 loses ground by the same step. An account that wants both owes an explanation of why this analogue is apt for one and not the other.
 - **[C]** **Less brain, more mind has to say which measure.** In near-death states and under psychedelics some measures of brain activity fall and others rise: section 29's complexity measures go up under psilocybin while blood flow goes down. "The filter loosened" is only a hypothesis once it names which measure is the filter, and no version of it has.
 - **[C]** **The richness retreat costs the number.** Toy 36.4 finds that no altered state shows a faster rate of report, so the bandwidth version is unsupported. The version that survives says the filter limits richness rather than rate, and then owes a definition of richness that two laboratories would read the same way.
@@ -189,10 +189,12 @@ each against the shortest distance at which the inverse-square law has been
 tested, which section 22 gives as 38.6 micrometres from a torsion balance.
 
 The result is the useful part of the analogy, and it cuts against the idea as
-often as for it. One extra dimension is excluded by the solar system, by thirteen
-orders. Two are excluded by the torsion balance. From three upward the required
-size drops below anything a laboratory reaches, so the picture survives only by
-becoming unmeasurable, which is the same fate a diluted consciousness would face.
+often as for it. One extra dimension is excluded by the solar system. Two are
+excluded by the torsion balance at a true scale of 1 TeV. From three upward the
+size drops below anything a balance reaches, and colliders take over: ATLAS (2021)
+excludes true scales below 11.2 TeV for two dimensions and 5.9 TeV for six. The
+picture survives only by moving its scale up, which is what a diluted
+consciousness that names no scale does from the start.
 
 What the analogy says, read honestly, is that a dilution story owes two numbers:
 a true scale and a volume. Give both and it predicts a deviation at a stated
@@ -209,6 +211,7 @@ HBARC = 1.97327e-7       # eV m
 M_PL = 2.435e27          # eV, the reduced Planck mass, section 23's convention
 TORSION = 38.6e-6        # m, shortest distance the inverse-square law is tested to
 SOLAR = 1.0e9            # m, a generous bound from solar-system dynamics
+LHC_TEV = 5.9            # TeV, ATLAS 2021's weakest published bound (six dimensions; 11.2 for two)
 DIMENSIONS = (1, 2, 3, 4, 6)
 SCALES_TEV = (1.0, 10.0)
 
@@ -233,14 +236,16 @@ def dilution_block():
             elif r > TORSION:
                 verdict = f"excluded: {r / TORSION:.0f} times the torsion-balance reach"
             else:
-                verdict = f"{TORSION / r:.3g} times smaller than any test reaches"
+                verdict = f"{TORSION / r:.3g} times under the balance's reach"
+                if tev < LHC_TEV:
+                    verdict += ", but excluded by colliders"
             print(f"    n = {n}: R = {r:.3g} m   {verdict}")
             if tev == 1.0 and n == 2:
                 two = r
         print()
-    print(f"So the picture is measurable for n = 2 and unmeasurable from n = 3 up,")
-    print(f"which is the shape of every dilution story: it predicts something only")
-    print(f"while the hidden volume is large enough to be ruled out.\n")
+    print("So a balance tests n = 2 and colliders test the rest, and every version at")
+    print("1 TeV is gone. That is the shape of every dilution story: it predicts")
+    print("something only when it names a scale, and then it can be ruled out.\n")
     return two
 
 
@@ -297,20 +302,20 @@ weak here as gravity does. What size would R have to be?
   true scale 1 TeV
     n = 1: R = 1.17e+12 m   excluded by the solar system
     n = 2: R = 0.00048 m   excluded: 12 times the torsion-balance reach
-    n = 3: R = 3.57e-09 m   1.08e+04 times smaller than any test reaches
-    n = 4: R = 9.74e-12 m   3.96e+06 times smaller than any test reaches
-    n = 6: R = 2.65e-14 m   1.45e+09 times smaller than any test reaches
+    n = 3: R = 3.57e-09 m   1.08e+04 times under the balance's reach, but excluded by colliders
+    n = 4: R = 9.74e-12 m   3.96e+06 times under the balance's reach, but excluded by colliders
+    n = 6: R = 2.65e-14 m   1.45e+09 times under the balance's reach, but excluded by colliders
 
   true scale 10 TeV
     n = 1: R = 1.17e+09 m   excluded by the solar system
-    n = 2: R = 4.8e-06 m   8.03 times smaller than any test reaches
-    n = 3: R = 7.69e-11 m   5.02e+05 times smaller than any test reaches
-    n = 4: R = 3.08e-13 m   1.25e+08 times smaller than any test reaches
-    n = 6: R = 1.23e-15 m   3.13e+10 times smaller than any test reaches
+    n = 2: R = 4.8e-06 m   8.03 times under the balance's reach
+    n = 3: R = 7.69e-11 m   5.02e+05 times under the balance's reach
+    n = 4: R = 3.08e-13 m   1.25e+08 times under the balance's reach
+    n = 6: R = 1.23e-15 m   3.13e+10 times under the balance's reach
 
-So the picture is measurable for n = 2 and unmeasurable from n = 3 up,
-which is the shape of every dilution story: it predicts something only
-while the hidden volume is large enough to be ruled out.
+So a balance tests n = 2 and colliders test the rest, and every version at
+1 TeV is gone. That is the shape of every dilution story: it predicts
+something only when it names a scale, and then it can be ruled out.
 
 Read as an analogy, the arithmetic says what such an account owes.
 Two numbers fix everything: a true scale and a volume. Fix the apparent
@@ -546,15 +551,25 @@ QUBITS = 10
 BASES = ("Z", "X", "Y")
 
 
-def reduced_entropy(n_total, n_traced):
-    """Entropy in bits of what remains of a maximally entangled pure state.
+def nested_pairs(n_total):
+    """A pure state of n_total qubits: the first paired with the last, and so inward.
 
-    For a maximally entangled state of n_total qubits, tracing out n_traced leaves
-    a maximally mixed state on the rest whenever at least one is traced, so the
-    entropy is the smaller of what is kept and what is removed.
+    Each pair is maximally entangled, so a cut anywhere along the row severs as many
+    pairs as the shorter side has qubits.
     """
-    kept = n_total - n_traced
-    return float(min(kept, n_traced))
+    psi = np.zeros((2,) * n_total)
+    half = n_total // 2
+    for bits in np.ndindex(*(2,) * half):
+        psi[bits + bits[::-1]] = 2.0 ** (-half / 2.0)
+    return psi
+
+
+def reduced_entropy(n_total, n_traced):
+    """Entropy in bits of what remains once the last n_traced qubits are traced out."""
+    psi = nested_pairs(n_total).reshape(2 ** (n_total - n_traced), 2 ** n_traced)
+    p = np.linalg.svd(psi, compute_uv=False) ** 2
+    p = p[p > 1e-15]
+    return float(abs(np.sum(p * np.log2(p))))
 
 
 def whole_and_part_block():
@@ -576,9 +591,14 @@ def whole_and_part_block():
 def cannot_reach_block():
     """The same structure forbids reaching the rest of the whole through the part."""
     print("The bill, which the analogy usually leaves out.\n")
+    pair = nested_pairs(2)
+    rho = pair @ pair.T.conj()
+    paulis = {"Z": np.diag([1.0, -1.0]), "X": np.array([[0.0, 1.0], [1.0, 0.0]]),
+              "Y": np.array([[0.0, -1.0j], [1.0j, 0.0]])}
     halves = []
     for basis in BASES:
-        halves.append((basis, 0.5, 0.5))
+        up = float(np.real(np.trace(rho @ (np.eye(2) + paulis[basis]) / 2.0)))
+        halves.append((basis, up, 1.0 - up))
     print("  A local measurement on one half of a maximally entangled pair,")
     print("  in each of three bases:\n")
     print("    basis   outcome +1   outcome -1")
@@ -749,7 +769,7 @@ def richness_block():
     needed = SENSORY / REPORTABLE
     print(f"  An experience described as taking in everything at once would need the")
     print(f"  rate to rise by a factor of about {needed:,.0f} to match what arrives, which")
-    print("  is four and a half orders beyond anything measured in any state. No study")
+    print(f"  is {np.log10(needed):.1f} orders beyond anything measured in any state. No study")
     print("  of psychedelics, hypoxia or recovered cardiac arrest reports a faster rate")
     print("  of report. They report richer content, which is a different quantity.\n")
     print("  So the hypothesis has two versions. The one about rate is cheap to test and")
@@ -824,19 +844,19 @@ def beyond_block():
           f" of them are reachable with methods that exist.")
     print("(d) the cheapest of those tests, because it needs no new instrument:")
     print("    the filter says every dimension of an altered state rises together,")
-    print("    the slice says some fall as others rise, so the sign of the")
-    print("    correlation between two dimensions across a dose range decides it.")
+    print("    the slice says some fall as others rise, so once overall intensity is")
+    print("    taken out, the sign of the correlation between two dimensions decides it.")
     rows = []
     for r in (0.3, 0.2, 0.1):
         n_zero, n_split = fisher_n(-r, 0.0), fisher_n(-r, r)
         rows.append((r, n_zero, n_split, fisher_n(-r, r, controls=1)))
         print(f"    at |r| = {r}: {n_zero:,} subjects against a null of no relation,"
               f" and only {n_split:,} to tell a trade-off from a rise")
-    print("    Published phenomenology datasets are already larger than that, so this")
-    print("    is a question for existing data rather than a new study.")
+    print("    Published phenomenology datasets are already larger than that, but only one")
+    print("    that also rated overall intensity can be used, for the reason that follows.")
     print()
-    print("(e) but the RAW correlation does not test the slice, and this toy said it")
-    print("    did until 25 December 2026. Write vividness as I + S and clarity as")
+    print("(e) but the RAW correlation does not test the slice, whatever")
+    print("    its sign. Write vividness as I + S and clarity as")
     print("    I - S, with I the state's overall intensity and S the trade-off:")
     for vi, vs in ((4.0, 1.0), (1.0, 1.0), (1.0, 4.0)):
         cov = confounded_cov(vi, vs)
@@ -911,7 +931,7 @@ Now the part that goes against it.
 
   An experience described as taking in everything at once would need the
   rate to rise by a factor of about 200,000 to match what arrives, which
-  is four and a half orders beyond anything measured in any state. No study
+  is 5.3 orders beyond anything measured in any state. No study
   of psychedelics, hypoxia or recovered cardiac arrest reports a faster rate
   of report. They report richer content, which is a different quantity.
 
@@ -940,16 +960,16 @@ a factor of 200,000 more, which is where the two versions part.
     all 6 predict something the filter does not, and 4 of them are reachable with methods that exist.
 (d) the cheapest of those tests, because it needs no new instrument:
     the filter says every dimension of an altered state rises together,
-    the slice says some fall as others rise, so the sign of the
-    correlation between two dimensions across a dose range decides it.
+    the slice says some fall as others rise, so once overall intensity is
+    taken out, the sign of the correlation between two dimensions decides it.
     at |r| = 0.3: 125 subjects against a null of no relation, and only 34 to tell a trade-off from a rise
     at |r| = 0.2: 288 subjects against a null of no relation, and only 75 to tell a trade-off from a rise
     at |r| = 0.1: 1,164 subjects against a null of no relation, and only 294 to tell a trade-off from a rise
-    Published phenomenology datasets are already larger than that, so this
-    is a question for existing data rather than a new study.
+    Published phenomenology datasets are already larger than that, but only one
+    that also rated overall intensity can be used, for the reason that follows.
 
-(e) but the RAW correlation does not test the slice, and this toy said it
-    did until 25 December 2026. Write vividness as I + S and clarity as
+(e) but the RAW correlation does not test the slice, whatever
+    its sign. Write vividness as I + S and clarity as
     I - S, with I the state's overall intensity and S the trade-off:
       Var(I) = 4, Var(S) = 1: Cov = +3, positive, so a real trade-off reads as a rise
       Var(I) = 1, Var(S) = 1: Cov = +0, zero, so the trade-off is invisible

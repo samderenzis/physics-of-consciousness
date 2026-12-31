@@ -1,9 +1,9 @@
-"""Level 2 - How many worlds fit in one source.
+"""Level 1 - How many worlds fit in one source.
 Status: [Proposed here]. The geometry is textbook; reading directions as worlds is ours.
 
 Think of a world as one direction in a source with n independent sides. Two worlds with nothing in
-common are at right angles, and only n of those fit. But let them be ALMOST at right angles, with an
-overlap no bigger than e, and the number that fits explodes:
+common are at right angles, and only n of those fit. But let them be ALMOST at right angles, leaning
+along each other by no more than e, and the number that fits explodes. (The overlap is the lean squared.)
 
     worlds that fit ~ exp( c n e^2 ) ,    chance of finding one inside another = overlap^2 ~ 1 / n .
 
@@ -40,7 +40,7 @@ def main(quick=False):
     print(toy_title(__file__) + "\n")
     gen, limit = rng(1010), 0.4
     sides = (10, 20, 30, 40, 50) if quick else (10, 20, 30, 40, 50, 60)
-    print(f"   worlds may overlap by at most {limit}\n")
+    print(f"   one world may lean along another by at most {limit}\n")
     print("   sides   worlds quite separate   worlds nearly separate (found by trying, so at least)")
     found = []
     for n in sides:

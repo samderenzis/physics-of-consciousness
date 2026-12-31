@@ -83,7 +83,7 @@ Each try is right with chance $p$. Luck is $p=\tfrac12$. Before the kept-back ha
 | A memory of the future that fades with the wait ($t$ days) | $p=\tfrac12+0.058\,e^{-t/35}$ | +10.8 | -3.5 |
 | A leak that slowly closes ($n$ = tries so far) | $p=\tfrac12+0.058\,e^{-n/4423}$ | +10.6 | +0.3 |
 
-- $p$: the chance that one try is right; $c$: how sure the viewer was, 0 to 3; $t$: days from the try to the answer; $n$: how many tries came before.
+- $p$: the chance that one try is right; $c$: how sure the viewer was, 0 to 3 (33 of the 5,671 are marked a little higher, up to 4); $t$: days from the try to the answer; $n$: how many tries came before.
 - The last two columns say how much better than luck each theory predicts the results. Above zero beats luck.
 
 - **[P]** **They vanished.** The most exciting pattern was that the viewer knew which answers were right: 184 of 287 very sure answers were correct, 64.1 %. In the kept-back half it was 32 of 58, 55.2 %, which luck gives easily. None of five tests fixed beforehand passed.

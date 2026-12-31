@@ -2,22 +2,25 @@
 if the message arrives before the sender's thought has formed, how far apart can they be
 and still close the loop with an ordinary reply, at light speed, no exotic return channel?
 lead time                                            lead   closing radius   Earth diameters
-reported urge before the act (Libet et al. 1983)    200 ms         29979 km               2.4
-ramp onset to reported urge (Libet et al. 1983)     350 ms         52464 km               4.1
-ramp onset before the act (Libet et al. 1983)       550 ms         82443 km               6.5
-imaging decodes the choice (Soon et al. 2008)      7000 ms       1049274 km              82.3
-every lead in the record closes the loop anywhere on Earth, because 85 ms there and back is
-well inside 200 ms; the shortest lead stops short of geostationary orbit, so an orbital arm is
-the one place the loop would open again (toy 22.1 for the ordering, section 20 for the ramp,
-whose onset Schurger et al. 2012 reads as an artefact of averaging backwards from a threshold)
+reported urge before the act (Libet et al. 1983)    200 ms         59958 km               4.7
+ramp onset to reported urge (Libet et al. 1983)     350 ms        104927 km               8.2
+ramp onset before the act (Libet et al. 1983)       550 ms        164886 km              12.9
+imaging decodes the choice (Soon et al. 2008)      7000 ms       2098547 km             164.7
+every lead in the record closes the loop anywhere on Earth, because the reply takes at most 42.5 ms;
+the Moon is out of reach of the three short leads and inside the longest, so it separates them
+at the shortest lead 157.5 ms is left for the sender, less than a simple reaction of about 250 ms,
+so with a person in the loop the test needs one of the longer leads
+(toy 22.1 for the ordering, section 20 for the ramp, whose onset Schurger et al. 2012 reads
+as an artefact of averaging backwards from a threshold)
 
 if the arrival beats the thought by a lead L, how far apart can the two people be
 and still have every observer agree which came first? Only inside r = c L.
-lead time                                            lead   frame-safe radius   Earth diameters    loop radius
-reported urge before the act (Libet et al. 1983)    200 ms        5.996e+04 km               4.7   2.998e+04 km
-ramp onset to reported urge (Libet et al. 1983)     350 ms        1.049e+05 km               8.2   5.246e+04 km
-ramp onset before the act (Libet et al. 1983)       550 ms        1.649e+05 km              12.9   8.244e+04 km
-imaging decodes the choice (Soon et al. 2008)      7000 ms        2.099e+06 km             164.7   1.049e+06 km
+lead time                                            lead   frame-safe radius   Earth diameters
+reported urge before the act (Libet et al. 1983)    200 ms        5.996e+04 km               4.7
+ramp onset to reported urge (Libet et al. 1983)     350 ms        1.049e+05 km               8.2
+ramp onset before the act (Libet et al. 1983)       550 ms        1.649e+05 km              12.9
+imaging decodes the choice (Soon et al. 2008)      7000 ms        2.099e+06 km             164.7
+(the same distances as above: a reply can beat the thought exactly when the order is agreed)
 the Earth's own crossing time is 42.5 ms, so every lead in the record
 clears it; the Moon needs a lead of 1.282 s and Mars at its closest 182 s.
 The best lead in the record is 7 s, so Mars needs 26.0 times more lead than anyone has reported.
@@ -29,4 +32,4 @@ is the one a preferred frame measures, and then the pre-formation version is no 
 neutral between section 22's frameworks: it needs one that picks a frame out, and those are
 the ones the 2008 optics bound already holds to 10^4 c (toy 22.2)
 
-[figure] a lead of 200 ms closes the loop out to 29,979 km and keeps its order out to twice that
+[figure] a lead of 200 ms closes the loop, and keeps its order, out to 59,958 km

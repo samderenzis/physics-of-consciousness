@@ -12,8 +12,6 @@ FROM THE INJURY LITERATURE - brain tissue thresholds
   morphological damage (eps 0.34)      314 (139 to  488)          918     37.6 ms
   The whole tidal finale, first impairment to morphological damage, lasts 23 ms,
   against the ~300 ms that conscious access takes (section 5): a factor of 13 too short.
-  Earlier drafts put the finale at 290 ms, from an unsourced 1 g threshold;
-  the sourced thresholds make it shorter, which only strengthens the point.
 
 Smallest hole whose horizon is still below each threshold
   felt (derived here)              M >  4.35e+04 Msun
@@ -28,6 +26,6 @@ Sgr A*   k(horizon) =  0.000557 s^-2
 M87*     k(horizon) =  2.44e-10 s^-2
          felt at 0.000355 r_s (inside); first impairment at 0.000127 r_s (inside); optimal impairment at 0.000114 r_s (inside); morphological damage at 9.19e-05 r_s (inside)
 
-A 10 Msun hole tears the brain apart about 85 r_s outside its horizon. Crossing
-with the brain working needs an intermediate-mass hole of a few thousand Msun,
+A 10 Msun hole stops the brain working about 85 to 95 r_s outside its horizon. Crossing
+with the brain working needs a hole of about 9,300 Msun or more,
 and crossing without feeling the tides at all needs some 4 x 10^4 Msun.

@@ -34,7 +34,7 @@ With $g=0$ the reports do not depend on $d$ at all, whichever answer is true. Fo
 - **[P]** A thousand small flips push as far as one 32 times bigger. Whether the flip that gets the blame is ordinary depends on how unequal events are: 82 % ordinary when much alike, 39 % when some matter more, 6 % when a few matter hugely (toy 78.2). So the size of a turning point's trigger separates a threshold from a slow leak only if life's events are fairly even.
 - **[P]** Calm is more than one thing. Turned-down volume gives a smaller first jump, each moment met as new gives a jump that fades less, and readiness can give both, under one of two ways of combining it with learning (toy 78.3).
 - **[P]** A mind decided by flips at every step parts from its copy in about 12 steps, yet stays 95 % alike in character, against 24 % for a sibling with the same memories in another order of strength (toy 78.5).
-- **[P]** A life steered by flips loses to choice, and wins when a person needs a change to look about one and a half steps better before moving (toy 78.4).
+- **[P]** A life where every move is a flip loses to choice, unless a person needs a change to look about four steps better before moving. Flipping only when torn already wins at about one and a half steps (toy 78.4).
 
 ### Extrapolated properties
 
@@ -45,7 +45,7 @@ With $g=0$ the reports do not depend on $d$ at all, whichever answer is true. Fo
 ### Evidence for
 
 - **Peer-reviewed.** **[C]** One monk with 40 years of practice jumped less at a 115 dB noise while meditating. The monk still jumped, and described the noise as no more than one of those present moments (Levenson, Ekman & Ricard 2012). That fits the mirror and the compass, and equally a brain that reacts less.
-- **Peer-reviewed.** **[C]** Twelve intensive meditators had the usual first startle, and it faded less (Antonova, Chadwick & Kumari 2015).
+- **Peer-reviewed.** **[C]** Twelve intensive meditators had the usual first startle, and it faded less (Antonova, Chadwick & Kumari 2015). The authors call this tentative and the effect modest.
 - **Peer-reviewed.** **[C]** Meditators show smaller responses to distracting sounds and smaller surprise signals for reward (Cahn & Polich 2009; Kirk & Montague 2015), and larger ones after practice to sounds that matter (Delgado-Pastor and others 2013).
 - **[E]** No evidence: no report was found of a meditator who heard a loud sound and said nothing in them moved.
 - **Argument.** **[C]** Measures that separate consciousness from its absence do change between states (section 10), which counts against a mirror unless those measures track awareness only.

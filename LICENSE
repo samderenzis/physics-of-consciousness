@@ -1,10 +1,11 @@
 This repository is licensed in two parts, because it holds two kinds of work.
 
-CODE, which is everything under toys/, tools/ and tests/, plus run_toys.py:
+CODE, which is everything under toys/, tools/ and tests/, plus run_toys.py and
+the programs under papers/:
 MIT, in full below.
 
 WRITING AND FIGURES, which is everything under docs/ and study/, plus README.md,
-AGENTS.md and the figures under figures/:
+AGENTS.md, the figures under figures/, and the text and figures under papers/:
 Creative Commons Attribution 4.0 International (CC BY 4.0).
 The full text is at https://creativecommons.org/licenses/by/4.0/legalcode and a
 plain-language summary at https://creativecommons.org/licenses/by/4.0/.
