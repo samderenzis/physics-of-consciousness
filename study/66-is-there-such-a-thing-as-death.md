@@ -70,6 +70,7 @@ The rules were written before the papers were opened, though after the headline 
 - *What doesn't fit it:* **[P]** if memories had been reshaped after the match, the cases without notes should look much better than those with notes. They don't.
 - *What was never counted:* **[P]** how many other people the words would fit. About 21,000 people die within reach of a search in three years, on round figures. With 15 statements, luck finds a match as good as the usual one if each statement fits more than about 28 % of ordinary dead people (toy 66.3). "I had a brother" does. A right name doesn't.
 - **[C]** The best-known American case has lost ground. The boy had seen a film with wartime carrier footage and visited a flight museum before the statements that impressed people (Sudduth 2021). The investigator disputes this.
+- **[P]** **Another way to read them, added in version 1.17.0.** A leak between lives would give the same cases with nobody going on. Then living people should turn up as the source too, and they hardly do: 37 of more than 2,000 ([section 96](96-lives-that-leak.md#96-lives-that-leak)).
 
 **3. Mediums in blind tests**
 
@@ -192,7 +193,7 @@ With $g^\ast=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent one
 - *Why it is better:* it doesn't wait for the one patient in a thousand who reports looking down. In ordinary arrests the same question needs at least 3,100 with a picture in every room.
 - *What it decides:* a pass would mean that something perceived without a working brain. That is B, and possibly A. A blank would count against one in ten perceiving it, and says little about one in fifty.
 
-**The cheap one that could start now.** **[P]** Take the lists of statements from the child cases that were written down first. Then ask how many of 100 ordinary dead people from the same district each statement fits. No new cases are needed. If a typical statement fits more than about 28 % of them, the best matches are what luck and a good search would find. If it fits under 10 %, luck is out.
+**The cheap one that could start now.** **[P]** Take the lists of statements from the child cases that were written down first. Then ask how many of 100 ordinary dead people from the same district each statement fits. No new cases are needed. If a typical statement fits more than about 28 % of them, the best matches are what luck and a good search would find. If it fits under 10 %, luck is out. Search with half of the words and test with the other half. Otherwise the searcher's own choice of the best match looks like a hit (toy 96.5).
 
 **Already running.** **[E]** A New York study is recording brain waves in people with end-stage dementia, to catch a clear moment as it happens. First results are expected in 2027.
 

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>The sliver and the whole</title>
-<meta name="claude:search" content="An interactive toy about a small sliver inside something vast. A light wanders through 120 places on a spiral; a few coral places are the sliver. Change the sliver's size and arrangement and the habits of the whole, and see when the sliver's moments hold more news than the whole's. A switch shows the view from inside, where the gaps vanish. Deep green ground with coral and sea-glass colors.">
+<meta name="claude:search" content="An interactive toy about a small sliver inside something vast. A light wanders through 120 places on a spiral; a few coral places are the sliver. Change the sliver's size and arrangement and the habits of the whole, and see when the sliver's moments hold more news than the whole's. A switch shows the view from inside, where the gaps vanish. Guess how long the sliver was gone, see how the whole's news splits between its moments and its gaps, and put a second sliver in the same whole. Deep green ground with coral and sea-glass colors.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
-:root{--bg:#08302f;--deep:#052221;--line:#2a5a56;--glass:#9ad4c8;--ink:#eaf6f1;--soft:#b4d3cb;--hot:#ff7457;--cream:#ffe8d8;--dark:#2b0d06}
+:root{--bg:#08302f;--deep:#052221;--line:#2a5a56;--glass:#9ad4c8;--ink:#eaf6f1;--soft:#b4d3cb;--hot:#ff7457;--cream:#ffe8d8;--dark:#2b0d06;--two:#c9b0ff}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.5 system-ui,sans-serif}
 main{max-width:1080px;margin:auto;padding:14px 16px 48px}
@@ -37,6 +37,19 @@ input::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(
 #tries{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 #tries button{text-align:left;background:var(--deep);padding:12px 14px;border-radius:14px}
 #tries span{display:block;font-weight:400;font-size:15px;line-height:1.4;color:var(--soft);margin-top:3px}
+#split{display:flex;height:22px;border-radius:8px;overflow:hidden;background:var(--deep)}
+#split i{display:block;transition:width .3s}#in{background:var(--hot)}#gaps{flex:1;background:repeating-linear-gradient(115deg,var(--line) 0 7px,var(--deep) 7px 12px)}
+.say{background:var(--deep);border-radius:14px;padding:10px 14px;margin-top:8px}.say p{margin:0}.say p+p{margin-top:8px}
+.say b{color:var(--cream)}#secbox .lab output{color:var(--two)}
+#secbox{scroll-margin-top:130px}h2{scroll-margin-top:8px}.jump{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;margin:8px 0 0;font-weight:600}.jump a{display:inline-block;padding:8px 0}
+#game{max-width:560px}#stage{height:216px;background:var(--deep);border-radius:14px;margin-top:8px}
+#ask{font-weight:700;font-size:17px;line-height:1.35;margin:10px 0 8px;min-height:2.7em}#guess{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#guess button{background:var(--deep);border:2px solid var(--line);border-radius:14px;min-height:52px}
+#guess button:disabled{cursor:default;color:var(--soft)}#guess .right{border-color:var(--cream);color:var(--ink)}#guess .mine{background:var(--line)}
+#next{width:100%;margin-top:8px;background:var(--glass);color:var(--deep);border-radius:14px;min-height:52px}#next:disabled{background:var(--line);color:var(--soft)}
+#score{margin-top:14px}#score .bar{grid-template-columns:minmax(0,11em) minmax(0,1fr) 88px}
+#sy{background:var(--hot)}#sb{background:var(--soft)}#sm{background:var(--glass)}
+summary{cursor:pointer;font-weight:700;padding:10px 0}#notes{display:grid;gap:2px 18px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));font-size:15px;font-variant-numeric:tabular-nums}
 .two{display:grid;gap:0 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
 a{color:var(--glass)}
 @media(min-width:860px){.play{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:0 48px;align-items:start}#verdict{margin:14px 0 20px;padding:14px 20px 16px;border-radius:14px}}
@@ -44,6 +57,7 @@ a{color:var(--glass)}
 </style></head><body><main>
 <h1>The sliver and the whole</h1>
 <p class="soft">A light wanders through a vast whole. The coral places are the sliver, and it has a moment only when the light lands on one.</p>
+<p class="jump"><a href="#guessing">Guess the gap</a><a href="#secbox">Two slivers</a><a href="#trying">Things to try</a></p>
 <div id="toy">
 <div id="verdict"><p id="big" aria-live="polite"></p>
 <div class="bar"><span>Sliver</span><i id="bs"></i><b id="ns"></b></div>
@@ -59,6 +73,9 @@ a{color:var(--glass)}
 <div class="ctl"><label for="size">Sliver’s size <output id="so" for="size"></output></label>
 <canvas id="chart" role="img" aria-label="How rich the sliver's moments are at every size, against the whole's"></canvas>
 <input type="range" id="size" min="0" max="18" step="1"></div>
+<div class="ctl"><div class="lab">Where the news goes <output id="splitout"></output></div>
+<div id="split" role="img"><i id="in"></i><i id="gaps"></i></div>
+<p class="soft" id="splitnote"></p></div>
 <div class="ctl"><div class="lab">How the sliver is arranged</div>
 <div class="seg" id="arr"><button data-v="spread">Spread out</button><button data-v="side">Side by side</button><button data-v="scatter">Scattered</button></div>
 <p class="soft" id="arrnote"></p></div>
@@ -67,11 +84,30 @@ a{color:var(--glass)}
 <p class="soft" id="kindnote"></p></div>
 <div class="ctl"><label for="wild">How often it leaps anywhere <output id="wo" for="wild" style="color:var(--glass)"></output></label>
 <input type="range" id="wild" min="0" max="12" step="1"></div>
+<div class="ctl" id="secbox"><div class="lab">A second sliver <output id="twoout"></output></div>
+<div class="seg" id="two"><button data-v="none">None</button><button data-v="close">Close by</button><button data-v="far">Far off</button></div>
+<div id="act"><div class="seg" id="stir" style="margin-top:8px"><button data-v="0">It only watches</button><button data-v="1">It stirs the light</button></div>
+<div class="say" id="tellbox" aria-live="polite"><p id="tellin"></p><p id="tellout"></p></div></div>
+<p class="soft" id="twonote"></p></div>
 </div></div></div>
-<h2>Things to try</h2><div id="tries"></div>
+<h2 id="guessing">Guess the gap</h2>
+<div id="game"><p>Now you are the sliver. You have four places, A to D. Each time the light lands on one, you have a moment, and the next moment comes at once. But outside, the light has wandered on in between. For how long?</p>
+<div class="seg" id="gworld" style="margin-top:12px"><button data-v="0">Calm path</button><button data-v="1">Comes home</button><button data-v="2">All surprise</button></div>
+<div class="seg" id="gmap" style="margin-top:8px"><button data-v="0">From inside</button><button data-v="1">With a map</button></div>
+<canvas id="stage" role="img"></canvas>
+<p id="ask" aria-live="polite"></p><div id="guess"></div><button id="next">Next moment</button>
+<div id="score"><div class="bar"><span>You</span><i id="sy"></i><b id="ny"></b></div>
+<div class="bar"><span>Always one guess</span><i id="sb"></i><b id="nb"></b></div>
+<div class="bar" id="mapbar"><span>Best with a map</span><i id="sm"></i><b id="nm"></b></div></div>
+<p id="found" class="soft"></p>
+<details open><summary>What you’ve been told so far</summary><div id="notes" class="soft"></div>
+<p class="soft">The sliver gets no answers, no notes and no map. If you get better at this, it’s because someone outside is telling you.</p></details></div>
+<h2 id="trying">Things to try</h2><div id="tries"></div>
 <div class="two"><div><h2>What this shows</h2>
 <p>In made-up worlds of chance, a small part can have richer moments than the whole it belongs to. Being small doesn't make it so. It only raises the limit. Where the sliver sits, and how calm the whole is, decide the rest.</p>
-<p>The gaps are never felt, because the sliver has no moment in which to feel them.</p>
+<p>The gaps are never felt, because the sliver has no moment in which to feel them. That doesn’t mean they leave no trace. On the calm path a move can give away how long the gap was, to someone outside who has a map.</p>
+<p>None of the whole’s news is lost. Take the news in one of the sliver’s moments, times its share of the time, and add the news hidden in the gaps. That is all of it, every time.</p>
+<p>A sliver can’t tell that another is there. Even a perfect diary of its moments could just as well come from a whole with nothing else in it. If the other one acts, the first may find that its own habits have changed. The diary would never say why.</p>
 <p>“Rich” means hard to guess. It doesn't mean deep, happy or better. And counted over the whole's time, not moment by moment, no sliver ever has more news than the whole.</p>
 </div><div><h2>What it doesn't show</h2>
 <p>That people are like this. The math is about chains of chance, and using it for a person is a wild guess. It gives no way to show that any gaps are there.</p>
@@ -123,20 +159,67 @@ function part(P0, keep) { // the chain as the sliver has it: only its own places
 }
 function news(P, pi) { let h = 0; P.forEach((r, i) => { let e = 0; for (const p of r) if (p > 0) e -= p * Math.log2(p); h += pi[i] * e; }); return h; }
 function sliver(P, pi, keep) { const mu = keep.reduce((s, i) => s + pi[i], 0), A = part(P, keep); return { mu, A, h: Math.max(0, news(A, keep.map(i => pi[i] / mu))) }; }
+const GAP = [1, 11, 31, 66]; // the four places of "Guess the gap": 10, 20, 35 and 55 steps apart on the path
+// How long the sliver is gone. waits()[g-1][x][y]: chance that its next moment is y and comes g steps after x.
+function waits(P, keep) {
+  const inn = new Set(keep), out = P.map((_, i) => i).filter(i => !inn.has(i)), all = [keep.map(x => keep.map(y => P[x][y]))];
+  let v = keep.map(x => Float64Array.from(out, b => P[x][b])), left = 1;
+  while (left > 1e-10 && all.length < 6000) {
+    all.push(v.map(r => keep.map(y => { let s = 0; for (let b = 0; b < out.length; b++) s += r[b] * P[out[b]][y]; return s; })));
+    v = v.map(r => { const z = new Float64Array(out.length); for (let b = 0; b < out.length; b++) if (r[b]) { const row = P[out[b]]; for (let c = 0; c < out.length; c++) z[c] += r[b] * row[out[c]]; } return z; });
+    left = 0; for (const r of v) for (const q of r) left += q;
+  }
+  return all;
+}
+const range = (cuts, g) => { let b = 0; while (b < 3 && g > cuts[b]) b++; return b; };
+function guessing(P, pi, keep) { // four ranges of about a quarter each. blind: the same guess every time. map: the best guess for each move
+  const mu = keep.reduce((s, i) => s + pi[i], 0), all = waits(P, keep), k = keep.length, cuts = [];
+  const f = all.map(m => { let s = 0; m.forEach((r, x) => r.forEach(q => s += q * pi[keep[x]] / mu)); return s; });
+  let F = 0; f.forEach((q, g) => { F += q; while (cuts.length < 3 && F >= (cuts.length + 1) / 4 - 1e-9) cuts.push(g + 1); });
+  const box = Array.from({ length: k * k }, () => [0, 0, 0, 0]);
+  all.forEach((m, g) => m.forEach((r, x) => r.forEach((q, y) => box[x * k + y][range(cuts, g + 1)] += q * pi[keep[x]] / mu)));
+  return { cuts, blind: Math.max(...[0, 1, 2, 3].map(b => box.reduce((s, r) => s + r[b], 0))), map: box.reduce((s, r) => s + Math.max(...r), 0) };
+}
+function luck(n, s, p) { let t = 0; for (let j = s; j <= n; j++) { let c = 1; for (let i = 1; i <= j; i++) c *= (n - j + i) / i; t += c * p ** j * (1 - p) ** (n - j); } return Math.min(1, t); } // chance of s or more right
+// A second sliver in the same whole, with as many places as the first where there is room.
+function second(kind, keep, where) {
+  const lo = kind === "home" ? 1 : 0, L = N - lo, mine = keep.filter(j => j >= lo), inn = new Set(keep), free = [];
+  for (let i = lo; i < N; i++) if (!inn.has(i)) {
+    const ahead = Math.min(L, ...mine.map(j => (i - j + L) % L)), back = Math.min(L, ...mine.map(j => (j - i + L) % L));
+    free.push([where === "close" ? Math.min(ahead, back) : -Math.min(ahead, back), where === "close" && ahead > back ? 1 : 0, i]);
+  }
+  return free.sort((a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]).slice(0, keep.length).map(q => q[2]);
+}
+function stirred(P, its) { return P.map((r, i) => its.includes(i) ? new Float64Array(N).fill(1 / N) : r); } // on the second's places the light leaps anywhere
+function clue(P, pi, keep, its) { // one move of the first, seen from outside: did the second have a moment in between?
+  const A = part(P, keep), both = part(P, keep.concat(its)), mu = keep.reduce((s, i) => s + pi[i], 0); let yes = 0, map = 0;
+  A.forEach((r, x) => r.forEach((q, y) => { const no = Math.min(q, both[x][y]), w = pi[keep[x]] / mu; yes += w * (q - no); map += w * Math.max(no, q - no); }));
+  return { yes, blind: Math.max(yes, 1 - yes), map };
+}
+function notice(A, B, pi, keep) { // habits A became B. d: bits of evidence a moment. odd: chance a moment of a move that never happened before
+  const mu = keep.reduce((s, i) => s + pi[i], 0); let d = 0, odd = 0;
+  B.forEach((r, x) => r.forEach((q, y) => { if (q > 1e-12) { const w = pi[keep[x]] / mu; if (A[x][y] < 1e-12) odd += w * q; else d += w * q * Math.log2(q / A[x][y]); } }));
+  const n = Math.min(odd > 1e-9 ? 1 / odd : Infinity, d > 1e-9 ? Math.log2(100) / d : Infinity); // moments until the odds are 100 to 1, on average
+  return { d, odd, n };
+}
 </script>
 <script>
 {
 const $ = id => document.getElementById(id), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
-const C = { bg: "#08302f", deep: "#052221", line: "#2a5a56", glass: "#9ad4c8", hot: "#ff7457", cream: "#ffe8d8", ink: "#eaf6f1", soft: "#b4d3cb" };
-const START = { kind: "path", w: .01, arr: "spread", k: 4, seed: 3, throwNo: 1, own: [], inside: 0, speed: calm ? 0 : 1 };
+const C = { bg: "#08302f", deep: "#052221", line: "#2a5a56", glass: "#9ad4c8", hot: "#ff7457", cream: "#ffe8d8", ink: "#eaf6f1", soft: "#b4d3cb", two: "#c9b0ff" };
+const START = { kind: "path", w: .01, arr: "spread", k: 4, seed: 3, throwNo: 1, own: [], two: "none", stir: 0, inside: 0, speed: calm ? 0 : 1 };
 const TRY = [
   ["Four places, far apart", "The sliver has 3% of the time, and its moments blaze.", { kind: "path", w: .01, arr: "spread", k: 4 }],
   ["The same four, side by side", "Same size, same share of the time. The whole wins.", { kind: "path", w: .01, arr: "side", k: 4 }],
   ["One place only", "As small as it gets. Is it the richest?", { kind: "path", w: .01, arr: "spread", k: 1 }],
   ["Always coming home", "10 places lose. Slide to 12.", { kind: "home", w: 0, arr: "spread", k: 10 }],
   ["Take in the middle", "100 places win easily. Now tap the middle one too.", { kind: "home", w: 0, arr: "spread", k: 100 }],
-  ["A whole that is all surprise", "No sliver can win here, whatever you do.", { kind: "path", w: 1, arr: "spread", k: 4 }]];
-let S, P, pi, h, A, sl, ceil, curve = [], keep = [], inn = new Int32Array(N), wasInside = 0;
+  ["A whole that is all surprise", "No sliver can win here, whatever you do.", { kind: "path", w: 1, arr: "spread", k: 4 }],
+  ["Nothing hidden", "The sliver is there half the time and has all the news.", { kind: "home", w: 0, arr: "spread", k: 119 }],
+  ["A second one, watching", "The first can’t tell. Someone outside with a map can.", { kind: "path", w: .01, arr: "side", k: 4, two: "far" }],
+  ["A shove that shows", "The second stirs the light. The first’s habits change.", { kind: "path", w: .01, arr: "spread", k: 4, two: "far", stir: 1 }],
+  ["A shove nobody feels", "It stirs the light here too. Nothing changes for the first.", { kind: "home", w: 0, arr: "spread", k: 4, two: "far", stir: 1 }]];
+let S, P, pi, h, plain, other = [], tale, sl, ceil, curve = [], keep = [], inn = new Int32Array(N), isTwo = new Uint8Array(N);
 let at = 0, last = -1, trail = [], W = [], M = [], T = 0, felt = 0, passed = 0, flash = new Float64Array(N), mix = 0, acc = 0, curveJob = 0, rand = Math.random;
 const spot = Array.from({ length: N }, (_, i) => { const r = Math.sqrt((i + .25) / N) * .89, t = Math.sqrt(4 * Math.PI * (i + .25)); return i ? [r * Math.cos(t), r * Math.sin(t)] : [0, 0]; });
 
@@ -147,14 +230,18 @@ const times = r => r >= 10 ? r.toFixed(0) : r >= 1.095 ? r.toFixed(1) : r.toFixe
 function pick(row) { let u = rand(), j = 0; while (j < row.length - 1 && (u -= row[j]) > 0) j++; return j; }
 function step() {
   const to = pick(P[at]); T++; if (S.inside) passed++;
-  W.push([T, -Math.log2(P[at][to])]); if (W.length > 200) W.shift();
+  W.push([T, -Math.log2(P[at][to]), isTwo[to]]); if (W.length > 200) W.shift();
   const k = inn[to]; at = to;
   if (k >= 0) { const bits = last >= 0 ? Math.max(0, -Math.log2(sl.A[last][k])) : 0; M.push([T, bits]); if (M.length > 200) M.shift(); last = k; felt++; if (S.inside) passed--; flash[to] = 1; }
   return k >= 0;
 }
 function remake(full) { // full: the whole itself changed
-  if (full) { P = world(S.kind, S.w, S.seed); pi = settled(P); h = news(P, pi); if (h < 1e-9) h = 0; }
+  if (full || !plain) { const Q = world(S.kind, S.w, S.seed); plain = { P: Q, pi: settled(Q) }; }
   keep = members(S.kind, S.arr, S.k, S.throwNo, S.own); inn.fill(-1); keep.forEach((i, n) => inn[i] = n);
+  other = S.two === "none" ? [] : second(S.kind, keep, S.two); isTwo.fill(0); for (const i of other) isTwo[i] = 1;
+  if (S.stir && other.length) { P = stirred(plain.P, other); pi = settled(P); } else ({ P, pi } = plain);
+  h = news(P, pi); if (h < 1e-9) h = 0;
+  tale = other.length ? { ...clue(P, pi, keep, other), n: S.stir ? notice(part(plain.P, keep), part(P, keep), pi, keep).n : 0 } : null;
   sl = sliver(P, pi, keep); if (sl.h < 1e-9) sl.h = 0;
   W = []; M = []; trail = []; last = -1; at = keep[0]; T = 0;
   for (let n = 0; n < 4000; n++) step();
@@ -178,13 +265,37 @@ function show() {
   let n = 0; while (n < SIZES.length - 1 && SIZES[n + 1] <= S.k) n++;
   $("size").value = n; $("size").setAttribute("aria-valuetext", $("so").textContent);
   $("wild").value = LEAPS.indexOf(S.w); $("wo").textContent = S.w ? Math.round(100 * S.w) + "%" : "never"; $("wild").setAttribute("aria-valuetext", $("wo").textContent);
-  for (const [id, v] of [["arr", S.arr], ["kind", S.kind], ["view", S.inside], ["speed", S.speed]]) for (const b of $(id).children) b.setAttribute("aria-pressed", b.dataset.v === String(v));
-  $("arrnote").textContent = S.arr === "own" ? "Your own choice. Tap any place to add it or take it out." : S.arr === "scatter" ? "Press Scattered again for a new throw. Or tap places to choose your own." : "Or tap any place on the spiral to choose your own.";
-  $("kindnote").textContent = { path: "It goes round and round one long path.", home: "It returns to the middle after every step out.", wild: "Every place has its own lopsided habits. Press Wild again for a new one." }[S.kind];
+  for (const [id, v] of [["arr", S.arr], ["kind", S.kind], ["view", S.inside], ["speed", S.speed], ["two", S.two], ["stir", S.stir]]) for (const b of $(id).children) b.setAttribute("aria-pressed", b.dataset.v === String(v));
+  const mid = inn[0] >= 0, path = S.kind === "path", home = S.kind === "home", many = S.k > 1;
+  $("arrnote").textContent = S.arr === "own" ? "Your own choice. Tap any place to add it or take it out." : (
+    !many ? "With one place there is nothing to arrange. " : S.w === 1 ? "Every step is a leap, so all places are alike. Only their number counts. " :
+    path && !h ? "Nothing ever leaps here, so the next place is always sure, however you arrange them. " :
+    path ? { spread: "Equal waits between them. A leap can slip into any wait, and that makes the next moment harder to guess. ", side: "One right after the other, then one long wait. The next place is nearly sure, so most moments are dull. ", scatter: "Some waits short, some long, so some moments are dull and some are not. " }[S.arr] + (S.stir && tale ? "" : { spread: "The richest of the three here. ", side: "The poorest of the three here. ", scatter: "It comes out between the other two. " }[S.arr]) :
+    home ? (S.arr === "scatter" ? (mid ? "This throw caught the middle place, and only that matters here. " : "This throw missed the middle, so it is as good as any other here. ") : "All the outer places are alike here, so spread out or side by side comes to the same. Only the middle place is different. ") :
+    "Near and far mean nothing here. What counts is which places you happen to have. ") + (S.arr === "scatter" ? "Press Scattered again for a new throw." : "Tap any place on the spiral to choose your own.");
+  $("kindnote").textContent = S.w === 1 ? "Every step is a leap, so none of these habits shows. All three are the same now." :
+    { path: "One long round, always on to the next place. The calmest of the three: only the leaps are news.", home: "Out to any place, then straight back to the middle. One step wide open, the next one sure.", wild: "Every place has its own favourites, the first of them picked about two times in three. Habits, but no order. Press Wild again for a new one." }[S.kind];
+  const inside = h ? sl.mu * sl.h / h : 0, all = inside > 1 - 1e-9, none = !sl.h, much = inside > .995 ? "over 99%" : pct(inside);
+  $("in").style.width = 100 * inside + "%"; $("gaps").style.visibility = h ? "" : "hidden";
+  $("splitout").textContent = !h ? "" : all ? "all in its moments" : none ? "all in its gaps" : much + " in its moments";
+  $("split").setAttribute("aria-label", h ? much + " of the whole's news is in the sliver's moments, the rest is hidden in its gaps" : "No news to share out");
+  $("splitnote").textContent = !h ? "The whole never surprises, so there is no news to share out." : all ? "Nothing is hidden. The sliver is there " + pct(sl.mu) + " of the time and gets everything, because each gap could only have gone one way."
+    : none ? "The sliver’s next moment is always sure, so it holds no news. All of it goes by unseen." : "All the whole’s news, split in two. Coral is in the sliver’s moments, " + (inside > sl.mu ? "though it is there only " : "and it is there ") + pct(sl.mu) + " of the time. Striped is hidden in its gaps, in which way the light went.";
+  $("act").style.display = tale ? "" : "none";
+  $("twoout").textContent = tale ? other.length + (other.length > 1 ? " places" : " place") : "";
+  $("twonote").textContent = S.two === "none" ? "Put another sliver in the same whole. Could the first one tell?" : !tale ? "No room. The first sliver has every place there is to have." : path ? "" : S.w < 1 && home ? "All outer places are alike here, so close by or far off makes no difference." : S.w < 1 ? "Near and far mean nothing here. These are just other places." : "";
+  if (tale) {
+    const of = x => x > .995 ? (x > .99999 ? "every time" : "more than 99 times in 100") : Math.round(100 * x) + " times in 100", n = tale.n;
+    $("tellin").innerHTML = "<b>Could the first one tell? " + (!S.stir ? "No.</b> Watching changes nothing, so its moments are the very same with a second sliver there or not. The same goes the other way round."
+      : n > 1e6 ? "No.</b> The second one shoves the light about, and " + (n === Infinity ? "the first’s moves are as likely as ever. It could never notice." : "it hardly touches the first. Noticing would take more than a million moments.")
+      : "Not that it’s there.</b> But its own habits change. With a perfect diary it could be all but sure of that after about " + (n < 1.5 ? "one moment" : (n < 100 ? Math.round(n) : +n.toPrecision(2)).toLocaleString("en-US") + " moments") + ". The diary wouldn’t say why.");
+    $("tellout").innerHTML = "<b>And someone outside with a map?</b> From one move of the first they would say whether the second had a moment in between. " + (tale.map - tale.blind > .005
+      ? "Right " + of(tale.map) + ". Without looking, " + of(tale.blind) + "." : "But the move is no help here: right " + of(tale.blind) + ", looking or not.");
+  }
   tell();
 }
 function tell() {
-  $("count").textContent = S.inside ? "From in here: " + felt.toLocaleString("en-US") + " moments, one after another, no gaps. Outside, " + passed.toLocaleString("en-US") + " more steps went by."
+  $("count").textContent = S.inside ? "From in here: " + felt.toLocaleString("en-US") + " moments, one after another, no gaps. Outside, " + passed.toLocaleString("en-US") + " more steps went by." + (other.length ? " In here there is no sign of a second sliver." : "")
     : "The sliver gets a moment every " + (1 / sl.mu).toFixed(1).replace(".0", "") + " steps, on average. In between, it has none.";
 }
 function fit(c) { const d = Math.min(devicePixelRatio || 1, 3), w = c.clientWidth, H = c.clientHeight; if (c.width !== Math.round(w * d) || c.height !== Math.round(H * d)) { c.width = Math.round(w * d); c.height = Math.round(H * d); } const x = c.getContext("2d"); x.setTransform(d, 0, 0, d, 0, 0); x.clearRect(0, 0, w, H); return [x, w, H]; }
@@ -197,7 +308,8 @@ function drawField() {
   x.lineCap = "round"; x.strokeStyle = C.cream;
   for (let n = 1; n < trail.length; n++) { x.globalAlpha = .6 * n / trail.length; x.lineWidth = 1 + 2 * n / trail.length; x.beginPath(); x.moveTo(X(trail[n - 1]), Y(trail[n - 1])); x.lineTo(X(trail[n]), Y(trail[n])); x.stroke(); }
   x.globalAlpha = out; x.fillStyle = C.glass;
-  for (let i = 0; i < N; i++) if (inn[i] < 0) { dot(x, X(i), Y(i), d * .13); x.fill(); }
+  for (let i = 0; i < N; i++) if (inn[i] < 0 && !isTwo[i]) { dot(x, X(i), Y(i), d * .13); x.fill(); }
+  x.fillStyle = C.two; x.globalAlpha = 1 - mix; for (const i of other) { const q = d * .21; x.fillRect(X(i) - q, Y(i) - q, 2 * q, 2 * q); }
   x.globalAlpha = 1;
   for (const i of keep) {
     const f = flash[i];
@@ -211,9 +323,9 @@ function drawField() {
 function drawTape() {
   const [x, w, H] = fit($("tape")), tall = b => Math.max(3, 34 * Math.sqrt(Math.min(b, 9) / 9)), y1 = 60, y2 = H - 7, dx = 4, dy = 7, e = mix * mix * (3 - 2 * mix);
   x.font = "600 13px system-ui,sans-serif"; x.textBaseline = "top"; x.fillStyle = C.glass; x.globalAlpha = 1 - .55 * e;
-  x.fillText(mix > .5 ? "The whole: out of sight from in here" : "The whole, every step", 12, 7);
+  x.fillText(mix > .5 ? "The whole: out of sight from in here" : other.length ? "The whole, every step (squares: the second)" : "The whole, every step", 12, 7);
   x.globalAlpha = 1 - .88 * e;
-  for (const [t, b] of W) { const a = w - 12 - (T - t) * dx; if (a > 8) x.fillRect(a, y1 - tall(b), 2.5, tall(b)); }
+  for (const [t, b, o] of W) { const a = w - 12 - (T - t) * dx; if (a > 8) { x.fillStyle = C.glass; x.fillRect(a, y1 - tall(b), 2.5, tall(b)); if (o && mix < 1) { x.save(); x.globalAlpha = 1 - mix; x.fillStyle = C.two; x.fillRect(a - 1, y1 + 2, 4.5, 4.5); x.restore(); } } }
   x.globalAlpha = 1; x.fillStyle = C.hot; x.fillText(mix > .5 ? "The sliver, moment after moment" : "The sliver, only when the light lands on it", 12, 68);
   const L = M.length;
   for (let n = L - 1; n >= 0; n--) { const [t, b] = M[n], a = w - 12 - (1 - e) * (T - t) * dx - e * (L - 1 - n) * dy; if (a > 8 && a < w) x.fillRect(a, y2 - tall(b), 2.5 + 1.5 * e, tall(b)); }
@@ -258,13 +370,69 @@ $("size").addEventListener("input", e => { S.k = SIZES[e.target.value]; remake()
 $("wild").addEventListener("input", e => { S.w = LEAPS[e.target.value]; remake(true); });
 on("arr", v => { if (v === "scatter" && S.arr === v) S.throwNo++; S.arr = v; remake(); });
 on("kind", v => { if (v === "wild" && S.kind === v) S.seed++; S.kind = v; remake(true); });
+on("two", v => { S.two = v; remake(); });
+on("stir", v => { S.stir = +v; remake(); });
 on("speed", v => { S.speed = +v; show(); });
 on("view", v => { S.inside = +v; felt = passed = 0; trail = []; acc = 0; if (S.inside) { while (inn[at] < 0) step(); felt = passed = 0; } trail = [at]; show(); });
 $("tries").innerHTML = TRY.map((t, n) => `<button data-v="${n}">${t[0]}<span>${t[1]}</span></button>`).join("");
-on("tries", v => { Object.assign(S, TRY[v][2]); if (!S.speed && !calm) S.speed = 1; remake(true); scrollTo({ top: 0, behavior: calm ? "auto" : "smooth" }); });
-const ro = new ResizeObserver(() => drawChart()); ro.observe($("chart"));
+on("tries", v => { Object.assign(S, { two: "none", stir: 0 }, TRY[v][2]); if (!S.speed && !calm) S.speed = 1; remake(true); (TRY[v][2].two && innerWidth < 860 ? $("secbox") : document.body).scrollIntoView({ behavior: calm ? "auto" : "smooth" }); });
+const ro = new ResizeObserver(() => { drawChart(); game.draw(); }); ro.observe($("chart")); ro.observe($("stage"));
+// Guess the gap. The light really wanders through one of three wholes, and only the four places are shown.
+const game = (() => {
+  const LAND = [["path", .01], ["home", 0], ["path", 1]], ABC = "ABCD", made = [];
+  let n = 0, map = 0, W, x = 0, y = 0, went = [], mine = -1, tries = 0, right = 0, told = {}, shown = 0, job = 0;
+  const steps = g => g.toLocaleString("en-US") + (g > 1 ? " steps" : " step");
+  const label = b => { const c = W.cuts; return b ? b < 3 ? c[b - 1] + 1 + " to " + c[b] + " steps" : c[2] + 1 + " or more" : "1 to " + c[0] + " steps"; };
+  const go = P => { let s = GAP[y]; went = [s]; x = y; do { let u = Math.random(), j = 0; const r = P[s]; while (j < N - 1 && (u -= r[j]) > 0) j++; s = j; went.push(s); } while (!GAP.includes(s)); y = GAP.indexOf(s); };
+  function land(v) { n = v; tries = right = 0; told = {}; if (!made[n]) { const P = world(...LAND[n], 3); made[n] = { P, ...guessing(P, settled(P), GAP) }; } W = made[n]; y = 0; next(); }
+  function next() { cancelAnimationFrame(job); go(W.P); mine = -1; shown = 0; paint(); }
+  function answer(b) {
+    if (mine >= 0) return; mine = b; tries++; const g = went.length - 1; if (b === range(W.cuts, g)) right++;
+    (told[ABC[x] + ABC[y]] ??= []).unshift(g); shown = calm || !map ? went.length - 1 : 0; paint();
+    if (shown < g) { const t0 = performance.now(), T = Math.min(2600, 300 + 45 * g), f = t => { shown = Math.min(g, Math.floor(g * (t - t0) / T)); draw(); if (shown < g) job = requestAnimationFrame(f); }; job = requestAnimationFrame(f); }
+    $("next").focus({ preventScroll: true });
+  }
+  function paint() {
+    const g = went.length - 1, hit = range(W.cuts, g), done = mine >= 0;
+    for (const [id, v] of [["gworld", n], ["gmap", map]]) for (const b of $(id).children) b.setAttribute("aria-pressed", +b.dataset.v === v);
+    $("ask").textContent = done ? (mine === hit ? "Right. " : "No. ") + "The whole took " + steps(g) + ". To you it was no time at all." : (x === y ? "You were in " + ABC[x] + ", and here you are in " + ABC[y] + " again." : "You were in " + ABC[x] + ". Now you are in " + ABC[y] + ".") + " How many steps did the whole take?";
+    $("guess").innerHTML = [0, 1, 2, 3].map(b => `<button data-v="${b}"${done ? " disabled" : ""} class="${done && b === hit ? "right" : ""}${done && b === mine ? " mine" : ""}">${done && b === hit ? "✓ " : done && b === mine ? "✕ " : ""}${label(b)}</button>`).join("");
+    $("next").disabled = !done;
+    const m = Math.max(tries, 1), one = v => tries ? v.toFixed(1) : "0"; $("sy").style.width = 100 * right / m + "%"; $("ny").textContent = right + " of " + tries;
+    $("sb").style.width = 100 * W.blind + "%"; $("nb").textContent = "about " + one(W.blind * tries); $("sm").style.width = 100 * W.map + "%"; $("nm").textContent = "about " + one(W.map * tries);
+    $("mapbar").style.visibility = tries >= 10 ? "" : "hidden";
+    const p = luck(tries, right, W.blind), odds = p < .1 ? "only 1 time in " + Math.round(1 / p).toLocaleString("en-US") : "about " + Math.round(100 * p) + " times in 100";
+    $("found").textContent = tries < 10 ? "Ten rounds or more, and you’ll see whether you beat luck." : "Luck alone would do this well " + odds + ". " + (n ? (p < .05 ? "And luck is what it was, because there" : "There") + " is nothing to find here. " + (n === 1 ? "Every trip goes by way of the middle, so your move doesn’t say how long it took. A map would only tell you that the number is always even." : "Every move hides the same mix of gaps. A map wouldn’t help you.")
+      : p < .05 ? "You’re on to something: on this path most moves have a length of their own. But " + (map ? "it took a map." : "you had to be told.") : map ? "Look at the numbers on the map: they are the usual lengths." : "Look at the notes: some moves take the same number of steps again and again.");
+    $("notes").innerHTML = Object.keys(told).sort().map(k => `<div>${k[0]} to ${k[1]}: ${told[k].slice(0, 5).join(", ")}${told[k].length > 5 ? " …" : ""}</div>`).join("") || "Nothing yet.";
+    draw();
+  }
+  function disc(c, a, b, r, k, on) { c.globalAlpha = 1; if (on) { c.drawImage(glow, a - 2.3 * r, b - 2.3 * r, 4.6 * r, 4.6 * r); } dot(c, a, b, r); c.fillStyle = on ? C.hot : "#5b332b"; c.fill(); c.strokeStyle = C.hot; c.lineWidth = 2; c.stroke(); c.fillStyle = on ? "#2b0d06" : C.cream; c.font = `700 ${Math.round(r * 1.05)}px system-ui,sans-serif`; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(ABC[k], a, b + 1); }
+  function draw() {
+    if (!W) return; const [c, w, H] = fit($("stage")), note = s => { c.globalAlpha = 1; c.fillStyle = C.soft; c.font = "600 13px system-ui,sans-serif"; c.textAlign = "center"; c.textBaseline = "alphabetic"; c.fillText(s, w / 2, H - 10); };
+    $("stage").setAttribute("aria-label", map ? "A map of the whole with your four places on it" : "Your four places. You were in " + ABC[x] + ", now in " + ABC[y]);
+    if (!map) {
+      const r = Math.min(30, w / 13), X = k => w / 2 + (k - 1.5) * w / 4.4, Y = H * .56;
+      c.strokeStyle = C.cream; c.lineWidth = 3; c.lineCap = "round"; c.globalAlpha = .9; c.beginPath();
+      const a = X(x), b = X(y), top = Y - r - 14 - (x === y ? 34 : 14 + 11 * Math.abs(x - y));
+      if (x === y) c.bezierCurveTo ? (c.moveTo(a - r * .6, Y - r - 6), c.bezierCurveTo(a - r * 1.8, top - 14, a + r * 1.8, top - 14, a + r * .6, Y - r - 8)) : 0; else { c.moveTo(a, Y - r - 6); c.quadraticCurveTo((a + b) / 2, top - 30, b, Y - r - 10); } c.stroke();
+      const tx = x === y ? a + r * .6 : b, ty = Y - r - 6, dir = x === y ? -.5 : Math.sign(b - a) * .5; c.beginPath(); c.moveTo(tx - 8 - dir * 6, ty - 9); c.lineTo(tx, ty); c.lineTo(tx + 8 - dir * 6, ty - 9); c.stroke();
+      for (let k = 0; k < 4; k++) disc(c, X(k), Y, r, k, k === y); note("This is all you have: one moment, then the next"); return;
+    }
+    const R = H / 2 - 30, cx = w / 2, cy = H / 2 - 12, home = n === 1, spin = i => 2 * Math.PI * (home ? (i - 1) / 119 : (i - 1) / 120) - Math.PI / 2;
+    const at = i => n === 2 ? [cx + spot[i][0] * (R + 14), cy + spot[i][1] * (R + 6)] : home && !i ? [cx, cy] : [cx + R * Math.cos(spin(i)), cy + R * Math.sin(spin(i))];
+    if (!n) { c.strokeStyle = C.line; c.lineWidth = 2; dot(c, cx, cy, R); c.stroke(); }
+    c.fillStyle = C.glass; for (let i = 0; i < N; i++) { const [a, b] = at(i); dot(c, a, b, home && !i ? 5 : 1.6); c.fill(); }
+    if (mine >= 0) { c.strokeStyle = C.cream; c.lineWidth = 2; c.globalAlpha = went.length > 40 && n ? .35 : .75; c.beginPath(); for (let q = 0; q <= shown; q++) c.lineTo(...at(went[q])); c.stroke(); c.globalAlpha = 1; if (shown < went.length - 1) { c.fillStyle = "#fff"; dot(c, ...at(went[shown]), 5); c.fill(); } }
+    if (!n) { c.fillStyle = C.cream; c.font = "600 14px system-ui,sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; [[6, 10], [21, 20], [48.5, 35], [93.5, 55]].forEach(([i, s]) => c.fillText(s, cx + (R - 20) * Math.cos(spin(i)), cy + (R - 20) * Math.sin(spin(i)))); }
+    GAP.forEach((i, k) => { const [a, b] = at(i); disc(c, a, b, 13, k, k === y); });
+    note(["120 steps a lap. 1 step in 100 is a leap", "Out from the middle to anywhere, and back again", "Every step goes anywhere at all"][n]);
+  }
+  on("gworld", v => land(+v)); on("gmap", v => { map = +v; land(n); }); on("guess", v => answer(+v)); $("next").addEventListener("click", next);
+  return { draw, start: () => land(0) };
+})();
 let begun = false;
-const begin = d => { if (begun) return; begun = true; S = { ...START, ...(d && d.kind ? d : {}) }; mix = S.inside; remake(true); requestAnimationFrame(frame); };
+const begin = d => { if (begun) return; begun = true; S = { ...START, ...(d && d.kind ? d : {}) }; mix = S.inside; remake(true); game.start(); requestAnimationFrame(frame); };
 window.claude?.hot?.snapshot?.(() => S);
 if (window.claude?.hot?.ready) { window.claude.hot.ready(begin); setTimeout(begin, 1500); } else begin(window.claude?.hot?.data);
 }

@@ -1,0 +1,14 @@
+The light behind the static: noise falls, and an even glow that it was hiding shows, first in the middle of sight
+the noise falls 25 times and the light grows from 1.0 to 43.0 degrees in radius
+  the body's noise falls                       TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+  with its grain, averaged over 1 look         no tunnel (many lights; 0 of 40 frames pass)
+  with its grain, averaged over 10 looks       TUNNEL in 29 of 40 frames, light radius 2.5 to 41.4 deg, grows
+  with its grain, averaged over 100 looks      TUNNEL in 40 of 40 frames, light radius 1.9 to 42.9 deg, grows
+  the noise comes back                         TUNNEL in 40 of 40 frames, light radius 43.1 to 1.7 deg, does not grow
+  dull: the noise stays as it is               TUNNEL in 40 of 40 frames, light radius 1.7 to 1.7 deg, does not grow
+  a brain with an even map                     no tunnel (too wide; 0 of 40 frames pass)
+  a glow that brightens 25 times while the noise stays gives exactly the first film: only the ratio counts
+check, made of noisy cells one by one, against the formula, 10 times quieter: 0 deg 1.00/1.00, 2 deg 0.97/0.98, 5 deg 0.90/0.90, 10 deg 0.72/0.73, 20 deg 0.41/0.42, 40 deg 0.16/0.16, 80 deg 0.04/0.04
+how much quieter for how large a light: 5 deg: 3 times, 10 deg: 6 times, 20 deg: 12 times, 45 deg: 26 times, 90 deg: 52 times
+first size and fall by dice: 300 of 300 make a tunnel, 288 grow
+from 5 to 80 degrees, half the final size comes after 74 % of the time. The brain's wave has the same curve, to the last digit

@@ -9,6 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import every_tunnel  # noqa: E402
 import tunnel_sides  # noqa: E402
+import tunnel_sources  # noqa: E402
 import tunnel_views  # noqa: E402
 
 np = tunnel_views.np
@@ -35,7 +36,24 @@ def test_the_pages_give_the_right_number_of_tunnels():
     assert f"built {len(ROWS)} ways" in front and said in " ".join(front.split())
     assert f"all {len(ROWS)} yourself" in front and f"## All {len(ROWS)} tunnels" in front
     assert f"Eight of the {len(ROWS)}," in page and len(every_tunnel.MOVING) == 8
-    assert f"has tried {len(ROWS)} ways" in page and ticks == 10 and "Ten have one" in page
+    assert f"has tried {len(ROWS)} ways" in page and ticks == 12 and "Twelve have one" in page
+
+
+def test_the_chart_of_sources_is_the_one_the_program_makes():
+    """If this fails after a change to tunnels.tsv or tunnel_facts.py, run python tools/tunnel_sources.py."""
+    tunnel_sources.check(ROWS)
+    data, holds = tunnel_sources.tables(ROWS)
+    for path, text in ((tunnel_sources.TABLE, data), (tunnel_sources.HOLDS, holds), (tunnel_sources.PAGE, tunnel_sources.page(ROWS))):
+        assert open(path, encoding="utf-8").read() == text, os.path.basename(path)
+    assert len(data.splitlines()) == len(ROWS) + 1 and len({line.count("\t") for line in data.splitlines()}) == 1
+
+
+def test_the_other_pages_give_the_charts_counts():
+    c = tunnel_sources.tally(ROWS)
+    assert c["ways"] == sum(r["kind"] == "way" for r in ROWS)
+    said = f"{c['light put in']} of the {c['ways']} ways through"
+    for name in ("source/00_front_page.md", "source/09_every_tunnel.md", "tunnels-to-play-with.html"):
+        assert said in " ".join(open(os.path.join(ROOT, "docs", name), encoding="utf-8").read().split()), name
 
 
 def test_every_view_can_be_drawn_and_none_is_broken():
@@ -76,7 +94,7 @@ def test_a_ray_that_only_just_misses_a_hole_is_bent_as_in_the_books():
 
 def test_the_pictures_are_on_disk():
     folder = os.path.join(ROOT, "figures", "tunnels")
-    names = {f"{kind}_{r['key']}.png" for r in ROWS for kind in ("card", "pair")} | {"moving_in.gif", "going_in.gif", "all_at_once.png"}
+    names = {f"{kind}_{r['key']}.png" for r in ROWS for kind in ("card", "pair")} | {"moving_in.gif", "going_in.gif", "all_at_once.png", "what_each_rests_on.png"}
     assert names == set(os.listdir(folder))
 
 

@@ -147,6 +147,8 @@ def main():
             for name, t in pages.items():
                 scanned = without_corrections(t)
                 for hit in occurrences(scanned, bad):
+                    if scanned[max(hit - 4, 0):hit] in ("toy ", "oys "):
+                        continue                            # "toy 96.5" names a program
                     if is_correction_note(scanned, hit, len(bad)):
                         continue
                     problems.append(

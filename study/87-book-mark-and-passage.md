@@ -30,9 +30,9 @@ $r$ is the width, 1 at the start, and $q$ is the share one traveller holds open,
 
 **Window.** The barrier is a surface you see through, as a fish sees the sky ([section 76](76-tunnels-in-a-changed-state.md#76-tunnels-in-a-changed-state)):
 
-$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\ e^{-t/\tau}.$$
+$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\left(1-\frac tT\right)^2.$$
 
-$\theta$ is the radius of the round light, and $n$ is how unlike the two sides are. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 11°, 24°, 40° and 56° at equal steps of $\tau$. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
+$\theta$ is the radius of the round light, $n$ is how unlike the two sides are, and $T$ is the time until they are the same. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 8°, 15°, 36° and 90° at each quarter of $T$, and reaches half its final size at 81 % (toy 87.4). How $n$ falls is chosen, not worked out. It is the same law as in section 76 and in the pictures. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
 
 ### How the three passages differ
 
@@ -396,6 +396,9 @@ closing, traveller holds 15 % open: 86 % still fit back through; first light 16 
 """Level 4 - A barrier you can see through: the light grows, and nothing passes at the sides.
 
 Status: [Proposed here] Ordinary optics (Snell's window) borrowed as a picture.
+
+The two sides grow alike by the law of toy 76.3, n = 1 + 11 (1 - share of the time)^2, which ends with them the same.
+That law is chosen and not worked out. Until version 1.16.0 this toy had another, which never quite ended.
 """
 import os
 import sys
@@ -414,11 +417,12 @@ def seen_at(outside, ratio):
 
 
 def main(quick=False):
-    t = np.linspace(0, 4, 50 if quick else 400)
-    ratio = 1 + (12 - 1) * np.exp(-t)                      # the two sides become alike
+    t = np.linspace(0, 100, 101 if quick else 401)
+    ratio = 1 + (12 - 1) * (1 - t / 100) ** 2              # the two sides become alike
     size = window(ratio)
-    for want in (0, 1, 2, 3, 4):
-        print(f"time {want}: light {np.interp(want, t, size):.0f} degrees in radius")
+    for want in (0, 25, 50, 75, 100):
+        print(f"after {want:3d} % of the time: light {np.interp(want, t, size):.0f} degrees in radius")
+    print(f"half its final size after {np.interp(45, size, t):.0f} % of the time")
     n = 3
     rim, inner = window(n), seen_at(60, n)
     share = (rim - inner) / rim
@@ -442,9 +446,9 @@ def main(quick=False):
     a.set_title("Evenly spread things beyond the window\ncrowd toward its rim")
     b.plot(t, size, color=ORANGE, lw=3)
     b.axhline(0, color=BLUE, lw=3)
-    b.text(2.2, size[-1] * .93, "size of the light", color=ORANGE, ha="right")
-    b.text(4, 2.2, "movement of things at the sides", color=BLUE, ha="right")
-    b.set_xlabel("time, as the two sides become alike")
+    b.text(88, 70, "size of the light", color=ORANGE, ha="right")
+    b.text(100, 2.2, "movement of things at the sides", color=BLUE, ha="right")
+    b.set_xlabel("share of the time until the two sides are alike (%)")
     b.set_ylabel("degrees")
     b.set_title("It grows while everything else stays still")
     faint_grid(b)
@@ -458,18 +462,19 @@ if __name__ == "__main__":
 Output of `python run_toys.py 87/04 -v`:
 
 ```text
-time 0: light 5 degrees in radius
-time 1: light 11 degrees in radius
-time 2: light 24 degrees in radius
-time 3: light 40 degrees in radius
-time 4: light 56 degrees in radius
+after   0 % of the time: light 5 degrees in radius
+after  25 % of the time: light 8 degrees in radius
+after  50 % of the time: light 15 degrees in radius
+after  75 % of the time: light 36 degrees in radius
+after 100 % of the time: light 90 degrees in radius
+half its final size after 81 % of the time
 with the sides 3 to 1, the window is 19.5 degrees; the outer third of the far side sits in its last 14 % (one part in 7)
 the first third of the far side fills 49 % of the radius
 ```
 
 ![A barrier you can see through: the light grows, and nothing passes at the sides](../figures/87_book_mark_and_passage/04_the_window.png)
 
-*Limits:* Ordinary optics borrowed as a picture. Nothing says that a barrier before the fundamental would bend light.
+*Limits:* Ordinary optics borrowed as a picture. How the two sides grow alike is a chosen law. Nothing says that a barrier before the fundamental would bend light.
 
 </details>
 

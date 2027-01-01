@@ -1,0 +1,16 @@
+Hearing something faint: if one noise hides both the light and a remote view, what should the records show?
+half-blank sessions: 1,188 right of 3,885 = 30.6 %, luck 25 %. The signal, if there is one, is 0.21 of the noise
+make the same person quieter than in such a session, and the light and the hits rise together
+     1 times quieter: light    1 degrees, right 30.6 % of the time with 4 pictures, 13.5 % with 10
+   1.5 times quieter: light    2 degrees, right 33.6 % of the time with 4 pictures, 15.6 % with 10
+     2 times quieter: light    3 degrees, right 36.6 % of the time with 4 pictures, 17.9 % with 10
+     3 times quieter: light    4 degrees, right 43.0 % of the time with 4 pictures, 22.9 % with 10
+     5 times quieter: light    8 degrees, right 56.2 % of the time with 4 pictures, 35.1 % with 10
+    10 times quieter: light   17 degrees, right 83.5 % of the time with 4 pictures, 69.2 % with 10
+    25 times quieter: light   43 degrees, right 100.0 % of the time with 4 pictures, 99.9 % with 10
+  twice luck takes 4.1 times less noise. A light 6 degrees wide would go with it
+T6: someone whose light has reached 43 degrees should name a hidden picture out of 10 in 100 % of cases
+  the largest hidden-picture study asked 28 survivors of a stopped heart, and nobody named the picture. How many had a light and a picture isn't reported, so this can't be scored
+the earlier review (known before this toy, so no test): half-blank senses +0.142, other quieting +0.110, ordinary -0.029
+T5, the later review: half-blank senses +0.119 (9 studies), other quieting +0.045 (19 studies), ordinary +0.050 (15 studies)
+  both quieted kinds above ordinary: no; all quieted minus ordinary +0.019, 95 % range -0.061 to +0.098: NOT PASSED

@@ -71,6 +71,8 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **What only this view says.** Experience can be changed on purpose and the changes measured: complexity, precision and harmonic spread move together with reports. It is the study's main source of within-person, repeatable tests.
 
+- **Derived here.** **[D]** The same asymmetry in humans, measured on 600 surgical recordings, is 2.53 ug/mL of propofol, and it goes when the dose is read 75 s earlier going in and later coming out, which is inside the averaging window of the monitor that marks the crossing ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)). It is not a second piece of support for neural inertia, and the mouse result, which was corrected for brain concentration, still is.
+
 **What it shares.** REBUS is the free-energy principle (section 6) with one parameter changed. The form constants are section 14's cortical model of near-death tunnels, and lab tunnels are section 15's tests T2 and T4. Complexity measures are cousins of IIT's $\Phi$ (section 2) and of PCI. Ketamine and dreams are cases of experience without behaviour, which section 10 needs. The onset of form constants at a gain threshold is one more onset in "Recurring unexplained structure".
 
 **Where it conflicts.** REBUS and FEP use the same mathematics for different targets: FEP says brains minimise prediction error, REBUS says psychedelics let it run high on purpose. Complexity-based readings conflict with global workspace theory (section 5), which ties consciousness to a stable broadcast rather than to diversity. The throat framework (section 15) is in direct conflict wherever lab tunnels match near-death tunnels.

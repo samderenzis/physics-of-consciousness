@@ -43,6 +43,7 @@ python tools/sliver_to_play_with.py  # section 84's sliver and its whole, worked
 python tools/the_stone.py            # section 89's meteorite, refitted from its published table
 python tools/sorting_picture.py      # section 89's 23 signs, counted and drawn
 python tools/every_tunnel.py         # every tunnel of the front page, from inside and from the side (a minute or two)
+python tools/tunnel_sources.py       # makes the page and the table of where each tunnel comes from (a few seconds)
 python tools/tunnels_to_play_with.py  # makes docs/tunnels-to-play-with.html from the same programs (about a minute and a half)
 ```
 
@@ -69,6 +70,9 @@ toys/_people_stars.py     the model bodies and measures shared by section 45's t
 toys/_star_mind.py        the model star of section 54, and toys/_star_mind_tests.py its tests
 toys/_cross_tools.py      colours and small helpers shared by sections 56 to 58
 toys/_walk.py             the walk round the colours, shared by sections 91 and 92
+toys/_surgery.py          the four tables worked out once from the surgical recordings, for section 97
+toys/_sides.py            the eye that looks through its own noise, shared by sections 94 and 95; toys/_sides_scores.py prints their scores
+toys/_brain_map.py        the brain's map of sight and the width of its stripes, shared by sections 14, 17 and 40 and the tunnel pictures
 toys/NN_section/LL_*.py   five toys per section, level 01 (simplest) to 05
 figures/NN_section/*.png  figures written by the toys (committed; see below)
 tests/test_toys.py        smoke test of every toy plus analytic checks
@@ -80,12 +84,14 @@ docs/source/shared.tsv    quantities more than one section states, with the valu
 docs/VERSION              draft version stamped into the README
 docs/question-sheet.md    the whole sheet of section 88, with its consent page, care page and scoring rules. Not used with anyone
 docs/source/00_front_page.md  the front page. 00_about.md and 00_header.md make study/about.md
-docs/source/tunnels.tsv   the 36 tunnels, one to a line, with what is said of each
+docs/source/tunnels.tsv   the 42 tunnels, one to a line, with what is said of each
+docs/source/10_tunnel_sources.md  where each tunnel comes from, made by tools/tunnel_sources.py; tunnel_data_nearby.md is its last part
 docs/index.html           the first page of the play site; the *-to-play-with.html pages are what it opens
 docs/sliver-to-play-with.html  the sliver of section 84, to open in a browser
 docs/tunnels-to-play-with.html  every tunnel, to slide along
 docs/twelve-tunnels-to-play-with.html, docs/weird-toys-to-play-with.html, docs/coin-to-play-with.html
                           the moving toys of sections 75 to 82
+docs/noise-to-play-with.html  two sheets of dots, and a light behind static: sections 94 and 95
 docs/rings-to-play-with.html  section 92's test of your own colours
 papers/lottery/           a short paper on section 91's lottery test, with its programs and logs; they need files a reader downloads, so nothing here runs them
 docs/.nojekyll            tells GitHub Pages to serve docs/ as it is
@@ -93,7 +99,7 @@ docs/link-preview.png     the picture other sites show beside a link to the stud
 docs/history/             working notes from versions 1.4.4 to 1.6.3, kept for the record
 LICENSE                   MIT for the code, CC BY 4.0 for the writing and figures
 CITATION.cff              how to cite, in the format GitHub's cite button reads
-data/                     blank rescoring sheets for section 17, and the tables behind sections 42, 45, 50, 52 to 54, 57, 60, 63 to 69, 77, 85, 86 and 89 to 92; data/README.md says where each came from
+data/                     blank rescoring sheets for section 17, and the tables behind sections 42, 45, 50, 52 to 54, 57, 60, 63 to 69, 77, 85, 86, 89 to 94 and 96, and the chart of where each tunnel comes from; data/README.md says where each came from
 tools/build_readme.py     rebuilds README.md from docs/ and toys/
 tools/check_verify.py     publication gate: fails while verify marks remain
 tools/check_labels.py     fails if a claim in any section or a toy has no status label
@@ -121,6 +127,8 @@ tools/kappa.py            Cohen's kappa for the section 17 rescoring
 tools/sliver_to_play_with.py  the numbers behind section 84's sliver, which the page in docs/ must match
 tools/the_stone.py        the refit and picture of section 89's meteorite
 tools/sorting_picture.py  the counts and picture of section 89's sorting
+tools/tunnel_facts.py     what each tunnel rests on, where its light comes from, and what sets it apart
+tools/tunnel_sources.py   makes the page, the table and the picture of where each tunnel comes from
 tools/every_tunnel.py     draws figures/tunnels/, and prints how wide each light is along the way
 tools/tunnels_to_play_with.py  works every tunnel out at 25 places and fills in docs/source/tunnels_to_play_with.html, which holds the page's words and working parts
 tools/tunnel_views.py     what each tunnel looks like from inside, from its own toy or formula
@@ -129,7 +137,7 @@ tools/recurring_structure.py  threshold classes shared by sections 4, 5, 7, 14, 
 .github/workflows/ci.yml  tests, every toy, every gate, the rebuild check and the publication gate
 ```
 
-tools/check_figures.py holds the two halves of the figure contract: every image a page shows resolves to a file on disk, and every figure on disk is shown by some page, so a renamed toy leaves neither a broken image nor an orphan. It also fails if the figures pass a 50 MB budget (45 MB until version 1.14.0), since a repository people clone should not carry hundreds of megabytes of plots.
+tools/check_figures.py holds the two halves of the figure contract: every image a page shows resolves to a file on disk, and every figure on disk is shown by some page, so a renamed toy leaves neither a broken image nor an orphan. It also fails if the figures pass a 55 MB budget (45 MB until version 1.14.0, 50 MB until version 1.16.0), since a repository people clone should not carry hundreds of megabytes of plots.
 
 tools/evenness.py and tools/sampler_equations.py report rather than fail. The first
 measures every section on the same yardsticks so uneven breadth is visible, and the
@@ -139,7 +147,7 @@ The figures are committed, because the README shows them inline and a reader on 
 
 ### Version numbers
 
-Version 1.0.0 was the first version published here. Version 1.1.0 was built and never published, because a second round of the audit found eleven more faults in it; 1.2.0 is the first version that carries both rounds. The numbers before it, which ran as
+Version 1.0.0 was the first version published here. Version 1.1.0 was built and never published, because a second round of the audit found eleven more faults in it, and 1.14.0, 1.15.0 and 1.16.0 were built and went out inside the version after them; 1.2.0 is the first version that carries both rounds. The numbers before it, which ran as
 high as 0.9.37 in one copy and 0.43.0 in another, were internal working numbers from before
 anything was published, and they did not run in a single sequence, so they are not worth
 tracing. Treat 1.0.0 as the start of the record. From here each change raises the number in
@@ -247,6 +255,37 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.17.0 adds four sections, three tunnels, a page to play with and two statements by the author. Version 1.16.0 was never
+published by itself, so this is the first version to carry what the paragraphs under it describe.
+
+Sections 94 and 95 build the author's idea that this side of the tunnel is noisy, and the other side quiet or noisy too. A quiet far side still
+stands: when the brain's own noise falls, an even glow behind it shows in the middle of sight first. It makes 42 tunnels, of which 12 stand, 11
+have a catch and 19 have failed. The records of remote viewing from 2009 to 2018 don't show the gain that quiet should bring.
+
+Section 96 asks what would follow if lives could leak into one another. A leak can come out of one shared thing by itself, and then
+the living should leak first. Hardly any case on file is of someone who was alive. Five ways were tried: four have a catch and one failed.
+
+Section 97 is the study's own central test, run at last. Recurring structure 1 says the brain sits near one threshold, and the test written for it asks for the autocorrelation time of cortical signals through a dose ramp down and up. Put to 1,460 public recordings of anaesthesia, the slowing is not there (4 % where the mark was 20 %), the hysteresis is all reading delay, and the exponent cannot be fitted to an induction that takes three minutes. The measure itself turns out to follow the spectrum, so the test needs rewriting before it is run again.
+
+Section 59 gains two statements by the author, word for word as approved. The front page now calls this a playground for ideas.
+The short paper on lottery crowds is now also a preprint on rxiVerse, number [2612.0057](https://rxiverse.org/abs/2612.0057), not peer reviewed.
+
+Version 1.16.0 adds one section, a page and three tunnels, and gives the sliver game three new parts.
+
+Section 93 builds three more ways to make a tunnel, by marks written down before any program existed. A whirlpool still
+stands, a shiny pipe works with a catch, and the brain's own sense of going forward didn't hold up: it gives the pull, and its light
+shrinks. That makes 39, of which 11 stand, 9 have a catch and 19 have failed.
+
+The new page, [where each tunnel comes from](tunnel-sources.md#where-each-tunnel-comes-from), lists the settings behind every one. Most were chosen by us, and
+in 12 of the 14 ways through we put the light there. The page of every tunnel and the play page now say so, and say for each what sets it
+apart from the tunnel it is most easily mixed up with.
+
+Making that list turned up mistakes. The brain's rings and rays had been drawn 6 to 7 times too wide, and four pictures, four toys and the
+raters' packet are redrawn at a published width. That width is one estimate. The other changes are in the table below. No verdict moved.
+
+The sliver of section 84 can now be played from inside, by guessing its gaps. A bar shows where the whole's news goes, and a second
+sliver can be put in the same whole.
+
 Version 1.15.2 changes no result, claim, toy or section. It repairs 342 formulas, out of about 4,000, that were right in
 the source and wrong on the page. They stood on 78 of the study's pages, and this time every published page was
 read back as GitHub had made it. The gate above had looked for only six of the characters that lose a backslash.
@@ -272,7 +311,8 @@ in 1,537 draws of the French lottery and 948 of EuroMillions, about 31 billion t
 a ball. The other leaders were tried on borrowed data and none won. Section 92 takes the best bet,
 the walk round the colours, to the measured eyes of eight people. On the ring chosen beforehand the turn is
 3 degrees, where the mark was 20. On stronger colours all eight turn the same way, which was seen afterwards and is a
-lead. The page `docs/rings-to-play-with.html` lets anyone try it.
+lead. The page `docs/noise-to-play-with.html  two sheets of dots, and a light behind static: sections 94 and 95
+docs/rings-to-play-with.html` lets anyone try it.
 
 The lottery test also stands as a short paper, in `papers/lottery/`. The lotteries' own tables are in neither
 place, because their sites forbid handing them on. The totals are, with a program for readers who download the
@@ -805,7 +845,7 @@ same: in 16 it is a thermal time, $\hbar/k_BT_H$, in seconds, and in 19 an inver
 $1/k_BT$, in J⁻¹. Section 19's now carries a subscript so the two do not collide in the
 combined document.
 
-Three smaller faults go with them. Section 96 said three sources could not be read and listed
+Three smaller faults go with them. The limitations page said three sources could not be read and listed
 four. Section 92 said anything reaching ordinary matter does so through one of its four channels,
 which the weak interaction contradicts; it reaches matter too, and the claim is now the one that
 holds, which is about range and cross-section rather than about the list being exhaustive.
@@ -891,11 +931,11 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 91, two claims rows | Section 1 needs 46 per group or 441; section 20's bilking arm takes 1,060 sessions | The sections had already been corrected and these rows had not followed them | Survives: the rows now say what their sections say |
 | 30, rounding | 2,591 an arm printed as 2,590, and three arms as 7,771 | A sample size rounds up, and every arm has to reach the minimum, so three arms is three times the rounded arm and not the rounded total | Survives: the figures move by one and two |
 | 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the *thermal* floor. This page's own next bullet says the floor a neuron clears is higher, so the field is below the floor by about forty times on the kinder reading of the channel-noise figure | Does not survive as stated. This correction was itself wrong, and the first 1.8.5 row below replaces it |
-| 94, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
-| 95, open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
+| The frontier page, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
+| Open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
 | 8, the Arrhenius conversion | Ea = 0.56, 0.66 and 1.16 eV, slopes 23.0, 25.3 and 45.9 | 0.54, 0.64 and 1.12 eV, slopes 22.2, 24.5 and 44.3. A Q10 measured over an interval fixes Ea from its endpoints; a forward 10 K step from the midpoint overstates it by 3.3 per cent | Survives, and barely moves: metabolism still answers to temperature 15 to 30 times more steeply than any decoherence channel |
 | 30, the chance agreement (1.5.0) | 16 indicators on a three-level scale, so chance agreement is one third | One third only where both teams mark the three levels evenly. Expected agreement is the two teams' marginals multiplied level by level and summed, so 60/25/15 takes 58 items for the same floor and 80/10/10 takes 132, against 38 for even marks (toy 30.1) | Survives on the condition it always rested on: the 38 is not withdrawn, and it is no longer stated as though the scale fixed it |
-| 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
+| Limitations, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
 | 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
 | Sources, Umbricht 2000 (1.6.2) | Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers | Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. The DOI, journal, volume and pages were right and the title belonged to a different Umbricht paper, the 2002 one in *Biological Psychiatry* | Survives: the figures the study quotes, 27 and 21 per cent in 20 volunteers, are the ketamine paper's, which is the one the DOI names |
 | 8, the exponent ratio | The exponents differ by a factor of 15 to 31 | 15 to 30 at the central $Q_{10}$ values, and 9 to 30 once the one published uncertainty is carried through. 31 was never reachable: the steepest of the three ratios is 29.6 | Survives as an order of magnitude or more in every interval, and stops being uniform |
@@ -976,7 +1016,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 10, choosing people against training them (1.14.0) | The newest review shows that training doesn't help | It didn't test training. An older review did | The first half stands |
 | 9 and toy 9.3, truth against payoff (1.14.0) | Truth dies out in 26 generations | 27, and the set-up gives truth no chance from the start | As a worst case only |
 | 11 and toy 11.2, two laws of feeling (1.14.0) | The toy shows that Stevens' law fits better | It must, because its data were made that way. Stevens (1957) is the evidence | Survives |
-| 95 and 99, the mass of TON 618 (1.14.0) | No source names it, with a quotation that isn't in the abstract | Two papers do, at $6.6\times10^{10}$ and $4.1\times10^{10}$ suns | The check is closed |
+| Open checks and sources, the mass of TON 618 (1.14.0) | No source names it, with a quotation that isn't in the abstract | Two papers do, at $6.6\times10^{10}$ and $4.1\times10^{10}$ suns | The check is closed |
 | 34 and toy 34.5, how links learn (1.14.0) | Unlinked links fade to 0.084 | To about one half. The toy had given both cells the same random spikes | Survives |
 | 34, 91 and toy 34.4, trials for Eccles's idea (1.14.0) | 22,039 a block, and 1,367 for each age band | 44,373 and 2,591. The first set came from formulas for one sample and for a difference | Survives, at twice the price |
 | 37, 91 and toy 37.2, a brain against granite (1.14.0) | 13.2 powers of ten more power for its weight | 10.1. The figure for granite had no source and was a thousand times too low | Survives |
@@ -997,8 +1037,8 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 89, how often a faint gives a light (1.14.0) | Nobody had counted | 2 of 22 volunteers, and none a border or the dead (Martial et al. 2024) | New. The ordinary route looks weaker for those three |
 | 92, what stops a hidden photon (1.14.0) | A metal box | It goes through metal, which is how laboratories look for it | Does not survive |
 | 38, 91 and 93, the cost of steering a brain (1.14.0) | 13.5 µW, on 100 billion neurons | 11.6 µW, on 86 billion | Survives |
-| 94, the xenon result in rats (1.14.0) | Nobody has followed it up | Two later studies in mice have, and they point different ways | Weaker |
-| 96, what failed a check (1.14.0) | Nothing borrowed from the literature | 22 of 125 statements in sections 40 to 61, and more since | Does not survive |
+| The frontier page, the xenon result in rats (1.14.0) | Nobody has followed it up | Two later studies in mice have, and they point different ways | Weaker |
+| Limitations, what failed a check (1.14.0) | Nothing borrowed from the literature | 22 of 125 statements in sections 40 to 61, and more since | Does not survive |
 | 81 and toy 81.1, the spirit board (1.14.0) | 61 % of messages by nobody with seven hands | 60 %. Exact ties between letters had been settled by a computer's last digit | Survives |
 | 50, 59 and 80, three toys of the same kind (1.14.0) | All 400 skies; 1.6 and 4.4 % of skies | 398 of 400; 1.8 and 4.1 %. The random skies had hung on the machine that drew them | Survives |
 | 23, whether a sleeping brain's network loses dimension (1.14.0) | The modelled fall was no bigger than its own noise, 0.55 to 0.98 of the spread, which counted against the route | The fall is 2.6 to 3.8 times its spread. Each network had been measured from one starting point only | Does not survive. It now counts for the route |
@@ -1026,6 +1066,13 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 84, a price on every choice (1.15.0) | Practice very nearly sinks it | Practice breaks it. Choosing among 1,023 costs about 25 ms more than among 31, and the way out left open looks shut | Does not survive |
 | 57, soft links between minds (1.15.0) | A faint link could align anyone | Only a few. Links that add up to more than twice the wandering would lock everybody in step | Survives, for close pairs |
 | 58 and 90, the turn of a carried colour (1.15.0) | A turn of 76 to 80 degrees, against the walk, on a strong ring | That is the formula's. Eight measured people average 3 degrees on the ring chosen first, and turn the other way on a stronger one | The idea survives as a lead. The formula's size and direction don't |
+| 14, 17 and 40, the width of the brain's rings (1.16.0) | Each ring 2.85 times the last, about 4 in view, from a width of 18 mm set by hand and given as if it were the model's own | 1.15 to 1.20 times the last, two dozen or more, at a published 2.4 to 3.2 mm, which is one estimate | Survives. The light grows as it did, and no score changes |
+| 14, how long the rush lasts (1.16.0) | 780 to 160 ms, at speeds with no source, on a map that differed from the rest of the toy | 1.3 s at the one speed measured on that map, and 741 to 148 ms at the assumed ones | Survives, and is slower |
+| 76, the squeezed link's plain rival (1.16.0) | None | A shiny pipe with no pull has the same rings in the same places (section 93) | Survives, with its rings no longer a sign of it |
+| 87, how the window opens (1.16.0) | 5, 11, 24, 40 and 56 degrees at equal steps, by a law that section 76 and the pictures didn't use | 5, 8, 15, 36 and 90 degrees, by the one law used everywhere. It is chosen, not worked out | Survives |
+| The page of every tunnel, its lights (1.16.0) | Only brightness, depth rings and stars were chosen | Most starts, speeds and brightnesses were, and the light itself in 12 of 14 ways through | Softer |
+| The page of every tunnel, two lights that don't grow (1.16.0) | The light of the budding world hardly grows, and the one doorway's doesn't | Both jump about and then fill the view at the neck itself. Neither grows steadily, which is what the rule asks | Survives |
+| 13, whether quiet helps remote viewing (1.17.0) | The idea survives in its general form, since going quiet of any kind beats not doing so | In the studies of 2009 to 2018 all quieted kinds together lead by 0.019, and anything from -0.061 to 0.098 would fit | Softer |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from

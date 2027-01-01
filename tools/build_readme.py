@@ -19,6 +19,7 @@ study, only in study/), 00_header.md, 01_notation.md,
 02_find_your_idea.md, 03_methods.md, parts/part_N.md, sections/NN_*.md,
 04_keep_in_mind.md, 05_when_physics_had_to_catch_up.md, 06_start_here.md,
 07_reading_paths.md, 08_three_levels.md, 09_every_tunnel.md with tunnels.tsv,
+10_tunnel_sources.md (made by tools/tunnel_sources.py),
 89_cross_links.md, 90_synthesis.md, 91_claims.md, 92_interface.md, 93_profile.md,
 94_frontier.md, 95_open_checks.md, 96_limitations.md, 97_samplers.md,
 98_running.md and 99_sources.md. Sections are grouped into four Parts (PARTS below) but keep
@@ -60,10 +61,10 @@ PARTS = [
     ("I", [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 25, 26, 27, 28, 29, 30, 31, 34, 35,
            43, 44, 55, 83, 84, 85]),
     ("II", [13, 14, 17, 20, 22, 32, 33, 38, 39, 40, 41, 42, 60, 61, 62,
-            66, 68, 69, 75, 76, 88]),
+            66, 68, 69, 75, 76, 88, 93, 94, 95, 96]),
     ("III", [15, 16, 18, 19, 21, 23, 24, 36, 37, 45, 46, 47, 48, 49, 50, 51, 52,
              53, 54, 56, 57, 58, 59, 63, 64, 65, 67, 70, 71, 72, 73, 74, 77, 78,
-             86, 87, 89, 90, 91, 92]),
+             86, 87, 89, 90, 91, 92, 97]),
     ("IV", [79, 80, 81, 82]),
 ]
 
@@ -372,7 +373,7 @@ def main():
                     lambda m: canon_block(m.group(1)),
                     re.sub(r"<!-- TUNNEL PAIRS (\w+) -->", lambda m: tunnel_pairs(m.group(1)),
                            read(n).replace("<!-- SHARED -->", shared_block())))
-             for n in ("06_start_here.md", "09_every_tunnel.md", "01_notation.md", "02_find_your_idea.md",
+             for n in ("06_start_here.md", "09_every_tunnel.md", "10_tunnel_sources.md", "01_notation.md", "02_find_your_idea.md",
                        "07_reading_paths.md", "08_three_levels.md", "04_keep_in_mind.md",
                        "05_when_physics_had_to_catch_up.md", "03_methods.md")]
     tail = [read(n) for n in ("89_cross_links.md", "90_synthesis.md", "91_claims.md", "92_interface.md",
@@ -441,6 +442,21 @@ TUNNEL_KINDS = [
     ("edge", "An edge or a window", "nothing to travel down"),
 ]
 TUNNEL_STATE = {"open": ("✓", "Still standing"), "partly": ("◐", "Works, with a catch"), "no": ("✕", "Didn't hold up")}
+# Where the light in the pictures comes from, in a sentence. tools/tunnel_facts.py says which holds for each.
+TUNNEL_LIGHT = {
+    "formula": "It comes out of the formula.",
+    "shape": "Its size comes from the formula, and we chose its brightness.",
+    "sky": "It's an ordinary sky, bent by the formula.",
+    "view": "It's only the ordinary view in front of you.",
+    "added": "We put it there. The formula gives its size, and no reason for it.",
+    "none": "There is none."}
+
+
+def tunnel_apart(key):
+    """What sets one tunnel apart from the one it is most easily mixed up with, and where its light comes from."""
+    from tunnel_facts import F
+    name = {r["key"]: r["name"] for r in tunnel_rows()}
+    return name[F[key]["alike"]], F[key]["apart"], F[key]["same"], TUNNEL_LIGHT[F[key]["light"]]
 
 
 # The play pages are served from docs/ by GitHub Pages, which is switched on by hand in the repository's settings. While it
@@ -483,9 +499,12 @@ def tunnel_pairs(kind):
         sign, state = TUNNEL_STATE[r["state"]]
         secs = [int(n) for n in r["sections"].split()]
         where = " and ".join(f"[section {n}](#{slug(titles[n])})" for n in secs)
+        rival, apart, same, light = tunnel_apart(r["key"])
         out.append(f"#### {r['name']}\n\n"
                    f"![{r['name']}, from inside and from the side](figures/tunnels/pair_{r['key']}.png)\n\n"
                    f"**From inside:** {r['inside']} **The other view:** {r['side']}\n\n"
+                   f"**What sets it apart from {rival}:** {apart}" + (f" *{same}*" if same else "") + "\n\n"
+                   f"**Its light:** {light}\n\n"
                    f"**{sign} {state}: {r['note']}.** {r['verdict']} ({where[0].upper() + where[1:]})")
     return "\n\n".join(out)
 
@@ -510,7 +529,7 @@ def split_build(header, sec_text, front, tail, parts):
         files[path] = text.strip() + "\n"
         order.append((path, headings(text, 2)[0] if headings(text, 2) else ""))
 
-    front_names = ("start-here", "every-tunnel", "notation", "find-your-idea", "reading-paths",
+    front_names = ("start-here", "every-tunnel", "tunnel-sources", "notation", "find-your-idea", "reading-paths",
                    "three-levels", "keep-in-mind", "when-physics-had-to-catch-up",
                    "methods")
     # zip stops at the shorter of the two and says nothing, so adding a page to the

@@ -64,11 +64,11 @@
 13/03	Binomial power analysis with assumed hit rates. The bounds added here read the published Stouffer z and mean effect size as if they described one pooled binomial sample, which 30 studies of unequal size are not, so they are approximations; the paper gives no per-study trial counts in the copy read, so a properly weighted bound cannot be computed from it.
 13/04	Simulated null experiments; the selection rules are chosen to show the bias.
 13/05	Literal resonance model with assumed width and efficiency; the decisive test is a design, not a result. The information per trial assumes errors spread evenly over the decoys, so it is a floor: the same hit rate with the errors concentrated on one decoy carries sixty times more.
-14/01	Mathematical map only; does not model cortical activity.
-14/02	Prescribed travelling wave; no neural dynamics. The left panel keeps the illustrative 15 mm per e-fold of eccentricity; the right panel uses the measured Horton and Hoyt (1991) factor instead, and the two differ near the fovea because that factor carries the 0.75 degree offset. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
+14/01	Mathematical map only; does not model cortical activity. The width of the stripes is one published estimate, whose paper names no study for it.
+14/02	Prescribed travelling wave; no neural dynamics. Both panels use the Horton and Hoyt (1991) factor. The one measured speed is for blobs going round a ring, not outward, in six people. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
 14/03	Swift-Hohenberg normal form, not a full excitatory-inhibitory model; parameters chosen to form stripes; one 64 x 64 patch, so defects lower the RMS below the ideal-stripe value.
 14/04	Uniform noise under an assumed magnification law; not fitted to reports.
-14/05	Placeholder parameters; illustrative oxygen curve and thresholds, not patient data.
+14/05	Placeholder parameters; illustrative oxygen curve and thresholds, not patient data. The measured times beside them are for one eye with its blood stopped, and for awareness after high g, not for a stopped heart.
 15/01	Placeholder parameters (b0 = 1); geometry of the proposed framework, not of physical space.
 15/02	Placeholder parameters; geodesics of the proposed surface, not of spacetime.
 15/03	Placeholder parameters (v = 1, b = 1); only the cap v / b is a shape (see the sweeps). The throat is frozen here, which the framework's own P3 does not allow: with b opening there is no cap at onset at all, and toy 15.4 prices what is left of it.
@@ -82,7 +82,7 @@
 17/01	Scores are this study's own judgements; blind rescoring by two raters has not been done.
 17/02	Idealised aberration and Schwarzschild optics on a synthetic sky.
 17/03	Massless Ellis-Bronnikov throat of radius 1 on a synthetic sky.
-17/04	Photon ring from a thin model gas; cortical and tunnel-vision images are models of percepts, not recordings.
+17/04	Photon ring from a thin model gas; cortical and tunnel-vision images are models of percepts, not recordings. The width of the brain's rings is one published estimate.
 17/05	Placeholder parameters for looming; side-by-side images are synthetic.
 18/01	Light-cone bookkeeping with idealised records; no realistic noise or loss.
 18/02	Small finite clock and system; Page-Wootters conditioning only.
@@ -432,7 +432,7 @@
 87/01	All readers are made up. The published size is quoted and not recomputed.
 87/02	Later solvers may have had hints and may be different people, so this record can't support the idea and can only limit it.
 87/03	One reader sorted the 57 accounts and the count was known beforehand. Silence about a second tunnel is not proof that there was none.
-87/04	Ordinary optics borrowed as a picture. Nothing says that a barrier before the fundamental would bend light.
+87/04	Ordinary optics borrowed as a picture. How the two sides grow alike is a chosen law. Nothing says that a barrier before the fundamental would bend light.
 87/05	Hours are rough and leave out planning, approval and the million solvers.
 88/01	How strongly people nod along is a guess: about 35 in 100 do. Real people were not asked.
 88/02	The share of people who can answer each question is a guess from public accounts.
@@ -459,3 +459,28 @@
 92/03	The sets differ in task, screen and fitting as well as in how the eye was set, so the cause is a reading and not a finding.
 92/04	The misses are read off published pictures to about three pixels, for four people.
 92/05	The made-up people miss by 20 % at random. Real people may miss more, or lean one way.
+93/01	The cells are a monkey's, and that all of them fire alike is assumed. How strongly a full vote feels, and how long a speck lives, are chosen. Whether a false feeling of moving really carries what is seen is not known.
+93/02	The pipe, its light and its smooth wall are put in. For an eye off the middle the two ways of swaying are kept apart, which is only roughly right.
+93/03	The surface formula holds well out from the mouth and is stretched to it. The length is chosen, the light is put in, and the walls are taken as dark. The check on carried light uses a round drain without spin.
+93/04	The look-alikes were picked by the hand that built the models. The curves start at 5 degrees and stop at 80, and another start would change the gaps a little.
+93/05	The scores are judgements by the hand that built the models. The whirlpool's score repeats that of the throat with a wind, trait for trait, so it isn't independent support.
+94/01	The rule for how noise carries a crowd is textbook. That a mind is moved like a grain, how fast the noise falls from side to side, and how firmly a body holds on are chosen.
+94/02	The glow is put in. The eye is taken to average over patches of a fixed size in degrees, and the smallest light and the 50 microvolts are chosen. The test sees no tunnel in a single grainy glance.
+94/03	All of the brain's electrical activity is read as noise. The timings are averages from published abstracts, the small early rise is left out, and the straight fall between them is assumed.
+94/04	The links between answers are weak and come from memory. The accounts were marked by one machine reader. That time is the partner of clearness is a guess.
+94/05	One noise for both the light and the target is assumed. The averages are the review's own, some of its studies overlap in method, and the paper was read through a page-reading tool.
+95/01	Equal noises are chosen, and so is the evenness of the fall. The eye and the glow are those of toy 94.2.
+95/02	Which way the wheel's pawl leans and how loud the far side is are chosen. The size of a hop has no meaning in metres.
+95/03	The signal's strength and the threshold are chosen. Real cells have softer thresholds, which flattens the peak.
+95/04	The chain is a textbook toy and not a brain. The neck and its touching sides are borrowed from the mathematics of black holes, where only the link has been worked out for real atoms.
+95/05	The sheets are perfect coins. For viewers, a link is modelled as sharing the whole choice now and then, which is the kindest form.
+96/01	How uneven the sheet is, and so how rare a leak is, is free to choose. One life is one number, so nothing here is a memory. What a tone would be in a person is not said.
+96/02	The ring, its evenness and the 60 years are chosen. The published counts come from files that looked only among the dead, and the gaps were read through an encyclopedia.
+96/03	That a hold on life exists and loosens is assumed. Speeds have no meaning in minutes, and the best one was looked for. The counts were made by different people asking different things.
+96/04	That a life is four states of a chain, or a user of paths, is the whole of the assumption. The bits count what could be learned in principle by someone who knows the habits of the whole.
+96/05	The leak is put in by hand. How ordinary the statements are, and that half are private, is chosen. The students of each group are worked out from published percentages of 20.
+97/01	One forehead channel through a monitor's own filters, and the moment consciousness goes is taken from an index computed from that same signal, so the test is partly circular whatever it shows. The awake baseline is drawn from a longer stretch than the minute before the crossing, which biases the share rising upward by about two points (toy 97.4). Patients, not recordings, were split, but the 1,460 read are the earlier case numbers rather than a random draw.
+97/02	The centre of the power is a five-band weighted mean, not a spectral peak, and the windows are a one-in-eight sample. A quarter period is the right comparison only for a single rhythm; a signal with two rhythms is not described by either number. It shows what the measure follows, not that no relaxation time exists in the signal.
+97/03	The effect-site concentration is a model's output with the patient's own height, weight and age in it, not a measurement, and no brain concentration was measured. The reading delay that removes the hysteresis is inferred from the shape of the curve, not from the monitor's specification, which was not read. Propofol carries the descent and a volatile agent usually carries the ascent, so the two limbs are not the same drug in most patients.
+97/04	The made-up series are AR(1), the simplest thing that has a relaxation time and nothing else; a real EEG has rhythms, and the measure behaves differently on those (toy 97.2). The null share of 52 % is for the window counts of this test and no other.
+97/05	A design, not a measurement. The ramp is an exact power law with independent scatter on each window, which no brain will give; the drift term is a single smooth factor standing in for everything that moves with the drug. Nothing here says such an experiment is safe or has been approved.

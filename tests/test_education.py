@@ -83,7 +83,7 @@ def test_a_status_attached_by_hand_is_caught(sandbox):
 def test_a_canonical_marker_pointing_nowhere_is_caught(sandbox):
     """A marker naming a section that does not exist would silently emit nothing."""
     gate, folder = sandbox
-    edit(folder, gate.PILOT, "<!-- CANON 01 -->", "<!-- CANON 97 -->")
+    edit(folder, gate.PILOT, "<!-- CANON 01 -->", "<!-- CANON 99 -->")
     assert gate.main() == 1
 
 

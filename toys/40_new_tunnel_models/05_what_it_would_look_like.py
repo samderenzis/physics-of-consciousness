@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, rng  # noqa: E402
+import _brain_map as bm  # noqa: E402
 
 
 def load(name):
@@ -50,8 +51,8 @@ def smooth_noise(shape, g, k=1):
 
 def front_frame(e, f, a, g):
     w = np.log((e + 0.75) / (a + 0.75))
-    rings = 0.55 + 0.45 * np.cos(6.0 * w + 0.05 * np.cos(3 * f) + 0.15 * smooth_noise(e.shape, g, 3))
-    return edge(e, a, 0.04 * a + 0.8) * rings + 0.10 * (1 - edge(e, a, 1)) * (0.5 + 0.5 * np.cos(6.0 * w)) * np.exp(-w)
+    wave = bm.stripes(e, f, 180 / len(e), phase=-0.05 * np.cos(3 * f) - 0.15 * smooth_noise(e.shape, g, 3))
+    return edge(e, a, 0.04 * a + 0.8) * (0.55 + 0.45 * wave) + 0.10 * (1 - edge(e, a, 1)) * (0.5 + 0.5 * wave) * np.exp(-w)
 
 
 def static_frame(e, f, a, g):

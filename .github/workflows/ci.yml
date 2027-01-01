@@ -35,7 +35,7 @@ jobs:
           python tools/the_stone.py
           python tools/sorting_picture.py
       - name: The pictures of every tunnel
-        run: python tools/every_tunnel.py
+        run: python tools/tunnel_sources.py && python tools/every_tunnel.py
 
   toys-and-readme:
     if: ${{ !startsWith(github.ref, 'refs/tags/') }}

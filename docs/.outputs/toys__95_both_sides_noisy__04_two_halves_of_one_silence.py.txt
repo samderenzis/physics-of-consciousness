@@ -1,0 +1,13 @@
+Two halves of one silence: cut a perfectly quiet thing in two and both sides are noisy, hottest at the cut
+a silent chain of   8: disorder of the whole 0.00 bits, of the left half 0.82, of the right half 0.82
+a silent chain of  40: disorder of the whole 0.00 bits, of the left half 1.28, of the right half 1.28
+a silent chain of 200: disorder of the whole 0.00 bits, of the left half 1.68, of the right half 1.68
+the noise: the count wobbles by 0.60 on one side and 0.60 on the other. Added together the wobble is nothing at all. Unlinked it would be 0.84
+the noise is hottest at the cut: temperature by distance, from the state itself / from theory
+  1: 0.160/0.160, 2: 0.081/0.082, 3: 0.055/0.056, 4: 0.042/0.044, 5: 0.035/0.038, 6: 0.031/0.034, 7: 0.029/0.032
+in empty space, if you hold still beside such an edge: 0.36 thousandths of a degree at 1 metre; as hot as your body at 1.2 micrometres
+the linked noise rises, and the neck opens from 3 to 72 degrees
+  linked and touching                          TUNNEL in 29 of 40 frames, light radius 2.8 to 44.2 deg, grows
+  dull: the same noises, no link               no tunnel (no light; 0 of 40 frames pass)
+start and end by dice: 300 of 300 make a tunnel, 266 grow
+T3, a hum or rush with the tunnel: 87 accounts, 9 tell of a sound, 25 of a tunnel, 4 of both; link +0.78, p 0.13, place 11 of 24: NOT PASSED

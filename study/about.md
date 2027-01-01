@@ -3,7 +3,7 @@
 ### What this study asks
 
 What can established physics say about where consciousness comes from, and what can
-it not say? Ninety-two sections take one idea each, from Orch OR and integrated
+it not say? Ninety-seven sections take one idea each, from Orch OR and integrated
 information through the electromagnetic field theories and on to near-death reports,
 telepathy, remote viewing, hauntings, black holes, trance, stars, death and a coin flip. Each gives its idea the strongest form it has, works out what
 would have to be physically true for it to hold, and names the observation that would
@@ -95,7 +95,7 @@ enough to have seen that 11 %, the step fails ([section 4](../study/04-cemi-fiel
 
 ### What it has got wrong
 
-The record holds 172 corrections so far. Each is listed with what it said, what it says
+The record holds 179 corrections so far. Each is listed with what it said, what it says
 now, and whether the conclusion it was supporting survived, so a reader who quoted an
 earlier version can find out. Three of them:
 
@@ -103,7 +103,7 @@ earlier version can find out. Three of them:
 |---|---|---|---|
 | 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.48 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.01 | Survives, and strengthens |
 | 4, the noise floor | The brain's own field is about forty times too weak to be felt over a neuron's own noise | Within a factor of a few of it. The old figure guessed how far a field moves a cell's voltage, and the measured value is twelve times larger | Does not survive |
-| 94, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
+| The frontier page, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
 
 Every gate in this repository passed every one of these. That is the useful fact about
 them, and the [Limitations](../study/limitations.md) now say what it means: a gate holds a
@@ -117,11 +117,11 @@ machinery is there to make the work checkable, not to make it true.
 
 | Part | What it does |
 |---|---|
-| 92 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
-| 460 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
-| 2,597 labelled claims | Established, Contested, Speculative, or Proposed here |
+| 97 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
+| 485 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
+| 2,748 labelled claims | Established, Contested, Speculative, or Proposed here |
 | 27 automated checks | run on every push, with a rebuild that fails if a built page differs by more than its date and a computer's rounding |
-| 172 published corrections | with the figure each one replaced |
+| 179 published corrections | with the figure each one replaced |
 
 None of that establishes that anything here is correct. It establishes that the figures
 the checks can reach match the programs, that the pages match their sources, and that the record of what
@@ -136,7 +136,7 @@ evidence either way, and **Proposed here** for something worked out in this stud
 that nobody has tested. An idea labelled Speculative is not being advanced as true.
 It is being taken seriously enough to find out what would make it false.
 
-**Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-seven sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, one on where consciousness came from, one on what meditators perceive, one on trance, one on where a fundamental consciousness would enter a human life, two that take the main theories one term further and one that sets them all before the same mind. Part II tests twenty-one anomalous claims against physics, among them the full record of remote viewing, a version of it built to be tested, the evidence about death, accounts of hauntings and near-death experiences read by rules fixed first, and a question sheet for asking new people. Part III builds forty constructions of its own. They ask what sort of thing consciousness could be, set people beside every kind of star, take black holes further, trace the universe backwards, add one new term to each of twelve known formulas and grow twenty new theories from crossing the old ones. One of them sets out the view of this study's author, one tests it, where it won none of its tests, and five ask what its fundamental thing would be like. Two more set out the choices it still has to make and the boldest versions that could lose, and one asks of every sign whether it came with consciousness or was made on the way. The last three rank 119 bold ideas by size and by how well they could lose, push the seven leaders until they give, and take the best of those to real eyes. Part IV is play. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 460 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
+**Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-seven sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, one on where consciousness came from, one on what meditators perceive, one on trance, one on where a fundamental consciousness would enter a human life, two that take the main theories one term further and one that sets them all before the same mind. Part II tests twenty-five anomalous claims against physics, among them the full record of remote viewing, a version of it built to be tested, the evidence about death, accounts of hauntings and near-death experiences read by rules fixed first, a question sheet for asking new people, six more ways to make the tunnel, three of them out of noise, lives that might leak into one another, and the study's own central test run on a thousand surgeries. Part III builds forty-one constructions of its own. They ask what sort of thing consciousness could be, set people beside every kind of star, take black holes further, trace the universe backwards, add one new term to each of twelve known formulas and grow twenty new theories from crossing the old ones. One of them sets out the view of this study's author, one tests it, where it won none of its tests, and five ask what its fundamental thing would be like. Two more set out the choices it still has to make and the boldest versions that could lose, and one asks of every sign whether it came with consciousness or was made on the way. The last three rank 119 bold ideas by size and by how well they could lose, push the seven leaders until they give, and take the best of those to real eyes. Part IV is play. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 485 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
 It is a working draft toward a paper. Every claim in a section's properties, predictions and evidence lists carries one of four labels, and so do each section's status line and each toy. The plain summaries and the criticism lists report context and objections in prose and carry no tags. The labels matter more than the prose:
 

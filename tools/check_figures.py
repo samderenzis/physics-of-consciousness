@@ -22,7 +22,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = os.path.join(ROOT, "study")
 FIGURES = os.path.join(ROOT, "figures")
-BUDGET_MB = 50.0  # 40 until version 1.13.0, 45 until version 1.14.0, whose pictures of every tunnel took the total past it
+BUDGET_MB = 60.0  # 40 until version 1.13.0, 45 until 1.14.0 (the pictures of every tunnel), 50 until 1.16.0 (three more tunnels, finer rings), 55 until 1.17.0 (four sections, twenty toys)
 IMAGE = re.compile(r"!\[[^\]]*\]\(([^)]+)\)|<img src=\"([^\"]+)\"")
 
 

@@ -1,0 +1,26 @@
+A whirlpool: a funnel that something drains down, and why its light and a real point of no return can't go together
+a measured whirlpool goes round 14.3 times as fast as it goes in, so from 10 mouth radii out to the mouth
+  the water circles 5.2 times
+while the rider falls, water passes round the rim of the mouth 4.0 times: once for every 3.5 mouth radii of length
+  light the flow doesn't carry                 TUNNEL in 38 of 40 frames, light radius 4.3 to 33.1 deg, grows
+  dull: still water, no funnel                 no tunnel (too wide; 0 of 40 frames pass)
+  half its final size after 96 % of the ride
+light the flow does carry, by flow over light speed at the mouth
+  flow 0, no point of no return                TUNNEL in 39 of 40 frames, light radius 3.8 to 37.3 deg, grows
+      the mouth, lit or dark, is 3.8 to 50.3 degrees
+  flow 0.3, no point of no return              TUNNEL in 40 of 40 frames, light radius 3.9 to 44.8 deg, grows
+      the mouth, lit or dark, is 4.0 to 44.8 degrees
+  flow 0.6, no point of no return              TUNNEL in 39 of 40 frames, light radius 4.7 to 15.7 deg, grows
+      the mouth, lit or dark, is 4.8 to 46.5 degrees
+  flow 0.9, no point of no return              TUNNEL in 39 of 40 frames, light radius 5.7 to 19.2 deg, grows
+      the mouth, lit or dark, is 5.8 to 53.4 degrees
+  flow 1, point of no return at 1.00           no tunnel (no light; 0 of 40 frames pass)
+      the mouth, lit or dark, is 6.1 to 53.7 degrees
+  flow 1.5, point of no return at 1.22         no tunnel (no light; 0 of 40 frames pass)
+      the mouth, lit or dark, is 7.5 to 27.4 degrees
+check: rays followed step by step at 4 mouth radii out, just inside and just outside the edge
+  flow 0.3: from the mouth, from elsewhere
+  flow 0.6: from the mouth, from elsewhere
+  flow 0.9: from the mouth, from elsewhere
+how long the light needs to come out to 15 mouth radii (14 with no flow): flow 0.6: 14.8, flow 0.9: 15.7, flow 0.99: 16.9, flow 0.9999: 19.3
+length, start, kind of light and flow by dice: 229 of 300 make a tunnel, 229 grow; 71 had a flow faster than its light

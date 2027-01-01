@@ -2,3 +2,8 @@ cortical stripes along y -> rings (tunnel): sign changes along a radius 7, aroun
 stripes along x -> rays: sign changes along a radius 0, around a circle 16
 oblique stripes -> spirals: sign changes along a radius 6, around a circle 8
 rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r -> 0
+from 0.5 to 90 degrees is 74.1 mm of brain surface
+  the wide stripes above   18.12 mm: each ring 2.85 times the last,  4.1 rings, or  6.0 rays
+  published, narrowest      2.40 mm: each ring 1.15 times the last, 30.9 rings, or 45.3 rays
+  used here                 2.67 mm: each ring 1.17 times the last, 27.8 rings, or 40.7 rays
+  published, widest         3.20 mm: each ring 1.20 times the last, 23.2 rings, or 34.0 rays

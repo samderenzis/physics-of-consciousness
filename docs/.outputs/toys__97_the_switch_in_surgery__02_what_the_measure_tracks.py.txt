@@ -1,0 +1,12 @@
+Is an autocorrelation time a relaxation time, or a disguised frequency?
+  windows: 3096
+  measured time against the centre of the power:  Spearman -0.850
+  measured time against the share in 1 to 4 Hz:   Spearman +0.944
+  measured time against the share in 8 to 14 Hz:  Spearman -0.788
+  band of centre frequency, measured time, and a quarter of that period:
+      4.0 Hz (n   622):  measured   89.9 ms,  quarter period   62.1 ms,  ratio 1.45
+      5.6 Hz (n   621):  measured   70.2 ms,  quarter period   44.7 ms,  ratio 1.57
+      6.9 Hz (n   620):  measured   36.4 ms,  quarter period   36.5 ms,  ratio 1.00
+      8.2 Hz (n   619):  measured   25.7 ms,  quarter period   30.7 ms,  ratio 0.84
+     10.3 Hz (n   620):  measured   19.9 ms,  quarter period   24.2 ms,  ratio 0.82
+  the measured time stays within a factor of 1.91 of the quarter period across the range, while the time itself changes by a factor of 4.5

@@ -240,6 +240,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Schwartz, E. L. (1977). Spatial mapping in the primate sensory projection. *Biological Cybernetics* 25, 181–194.
 - Ermentrout, G. B. & Cowan, J. D. (1979). A mathematical theory of visual hallucination patterns. *Biological Cybernetics* 34, 137–150.
 - Bressloff, P. C., Cowan, J. D., Golubitsky, M., Thomas, P. J. & Wiener, M. C. (2001). Geometric visual hallucinations, Euclidean symmetry and the functional architecture of striate cortex. *Philosophical Transactions of the Royal Society B* 356, 299–330.
+- Pearson, J., Chiou, R., Rogers, S., Wicken, M., Heitmann, S. & Ermentrout, B. (2016). Sensory dynamics of visual hallucinations in the normal population. *eLife* 5, e17072. doi: [10.7554/eLife.17072](https://doi.org/10.7554/eLife.17072). Read in full. Grey blobs seen in flickering light, kept to a ring, move 5.6 cm a second on the map of sight at 6, 8 and 10 degrees out, in 6 people. The only measured speed in toy 14.2.
+- Grove, E. J., Hewitt, T., Seth, A. K., Macpherson, F., Crook, J. & Schwartzman, D. J. (2026). A large-scale computer-vision mapping of the geometric structures of stroboscopically-induced visual hallucinations. *PLOS ONE* 21(12), e0343853. doi: [10.1371/journal.pone.0343853](https://doi.org/10.1371/journal.pone.0343853). Read through a page-reading tool. The counts of 9,700 drawings by what they show.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2022). Reproducing sensory induced hallucinations via neural fields. arXiv:2207.03901 [preprint]. No journal version is listed on arXiv. The same results appear in published papers, and the sections cite that work: doi:10.1109/icip46576.2022.9898022.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2023). Cortical origins of MacKay-type visual illusions: a case for the non-linearity. *IFAC-PapersOnLine* 56(2), doi:10.1016/j.ifacol.2023.10.1613 (conference proceedings, so reviewed but lighter than a journal paper; abstract read, journal record from the arXiv listing for arXiv:2212.04827). This is the MacKay-effect paper, and its own finding is that the MacKay effect is essentially linear.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2024). Reproducibility via neural fields of visual illusions induced by localized stimuli. *Discrete and Continuous Dynamical Systems - B*, doi:10.3934/dcdsb.2024135 (abstract read, journal record from the arXiv listing for arXiv:2401.09108). This is the Billock and Tsou paper, and its own finding is that the nonlinearity of the neural response is what matters for the funnel pattern.
@@ -264,6 +266,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Schira, M. M. et al. (2007). Two-dimensional mapping of the central and parafoveal visual field to human visual cortex. *Journal of Neurophysiology* 97(6), 4284. doi: [10.1152/jn.00972.2006](https://doi.org/10.1152/jn.00972.2006). A later fit of human cortical magnification, $19.2/(E+0.77)$, used in toy 14.2 only to show that the shape of the predicted expansion does not depend on which fit is taken. Read as its fitted constants reported elsewhere, not as a paper.
 - Martial, C. et al. (2017). Temporality of features in near-death experience narratives. *Frontiers in Human Neuroscience* 11, 311. doi: [10.3389/fnhum.2017.00311](https://doi.org/10.3389/fnhum.2017.00311). 154 near-death narratives coded for the order of their features, cited in section 14 and open check 53 for what has and has not been coded. Read as its record.
 - Whinnery, J. E. (1997). Psychophysiologic correlates of unconsciousness and near-death experiences. *Journal of Near-Death Studies* 15(4), 231–258.
+- Whinnery, T. & Forster, E. M. (2015). Neurologic state transitions in the eye and brain: kinetics of loss and recovery of vision and consciousness. *Visual Neuroscience* 32, E008. doi: [10.1017/S095252381500005X](https://doi.org/10.1017/S095252381500005X). Abstract read through PubMed. Side vision went after 5.04 s and all sight after 8.73 s in 104 people who pressed on an eye until its blood stopped, and sight was whole 2.74 s after release. Awareness after high g took 5.29 s.
 - Striem-Amit, E., Ovadia-Caro, S., Caramazza, A., Margulies, D. S., Villringer, A. & Amedi, A. (2015). Functional connectivity of visual cortex in the blind follows retinotopic organization principles. *Brain* 138, 1679–1695. doi: [10.1093/brain/awv083](https://doi.org/10.1093/brain/awv083). Abstract read through PubMed: 11 people blind from birth and 18 sighted.
 - Ring, K. & Cooper, S. (1997). Near-death and out-of-body experiences in the blind: a study of apparent eyeless vision. *Journal of Near-Death Studies* 16(2), 101–147.
 - Einstein, A. & Rosen, N. (1935). The particle problem in the general theory of relativity. *Physical Review* 48, 73.
@@ -739,6 +742,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Romani, G. L., Williamson, S. J. & Kaufman, L. (1982). Tonotopic organization of the human auditory cortex. *Science* 216, 1339-1340. doi: [10.1126/science.7079770](https://doi.org/10.1126/science.7079770). Abstract read through PubMed.
 - Salari, V. et al. (2025). Imaging ultraweak photon emission from living and dead mice and from plants under stress. *Journal of Physical Chemistry Letters* 16(17), 4354-4362. doi: [10.1021/acs.jpclett.4c03546](https://doi.org/10.1021/acs.jpclett.4c03546). Abstract read through PubMed.
 - Schaette, R. & Kempter, R. (2009). Predicting tinnitus pitch from patients' audiograms with a computational model for the development of neuronal hyperactivity. *Journal of Neurophysiology* 101(6), 3042-3052. doi: [10.1152/jn.91256.2008](https://doi.org/10.1152/jn.91256.2008). Abstract read through PubMed.
+- Shenyan, O., Lisi, M., Greenwood, J. A., Skipper, J. I. & Dekker, T. M. (2024). Visual hallucinations induced by Ganzflicker and Ganzfeld differ in frequency, complexity, and content. *Scientific Reports* 14, 2353. doi: [10.1038/s41598-024-52372-1](https://doi.org/10.1038/s41598-024-52372-1). Read in the parts that mention tunnels, and in abstract. Evidence against the lost station.
+- Deblais, A., Xie, K., Lewin-Jones, P., Aarts, D., Herrada, M. A., Eggers, J., Sprittles, J. E. & Bonn, D. (2024). Early stages of drop coalescence. arXiv:2402.00500 [preprint]. Read through a page-reading tool. It gathers measurements of the neck between two merging drops, which grows as the square root of time. The law was in toy 40.2 without a source until version 1.16.0.
 
 **41. More ways minds could match: sixteen readings, and the arms that separate them**
 - Abitbol, P. (2009). An experiment on intercultural tacit coordination: preliminary report. MPRA paper 23474. Read through a summary of the full text, so wording was not checked by eye. It is the source here for the 87 % who say heads.
@@ -1141,7 +1146,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 
 **64. Shapes that must exist**
 - Tozzi, A., Bormashenko, E. & Jausovec, N. (2021). Topology of EEG wave fronts. *Cognitive Neurodynamics* 15(5), 887. On the hairy ball theorem applied to EEG, cited in the text as hairy ball. doi:10.1007/s11571-021-09668-z. Abstract read.
-- Bressloff, P. C. et al. (2002). What geometric visual hallucinations tell us about the visual cortex. *Neural Computation* 14, 473. doi: [10.1162/089976602317250861](https://doi.org/10.1162/089976602317250861). Abstract read through PubMed.
+- Bressloff, P. C., Cowan, J. D., Golubitsky, M., Thomas, P. J. & Wiener, M. C. (2002). What geometric visual hallucinations tell us about the visual cortex. *Neural Computation* 14, 473. doi: [10.1162/089976602317250861](https://doi.org/10.1162/089976602317250861). Pages 476 and 486 read here, and the abstract through PubMed. Page 476 gives about 30 to 36 stripes across the view and 2.4 to 3.2 mm for each, and names no study for the count. Sections 14 and 17 use it for the width of the brain's rings.
 - Gosselin, F. & Schyns, P. G. (2003). Superstitious perceptions reveal properties of internal representations. *Psychological Science* 14, 505. doi: [10.1111/1467-9280.03452](https://doi.org/10.1111/1467-9280.03452). Abstract read through PubMed.
 - Hoel, E. (2021). The overfitted brain: dreams evolved to assist generalization. *Patterns* 2(5), 100244. doi: [10.1016/j.patter.2021.100244](https://doi.org/10.1016/j.patter.2021.100244). Abstract read through PubMed.
 - Toner, J. & Tu, Y. (1995). Long-range order in a two-dimensional dynamical XY model: how birds fly together. *Physical Review Letters* 75, 4326. doi: [10.1103/PhysRevLett.75.4326](https://doi.org/10.1103/PhysRevLett.75.4326). Record checked in PubMed; the paper was not opened.
@@ -1257,6 +1262,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Swingle, B. (2012). Constructing holographic spacetimes using entanglement renormalization. arXiv:1209.3304. Read through a summary of the full text, so wording was not checked by eye.
 - Carlip, S. (2009). Spontaneous dimensional reduction in short-distance quantum gravity? arXiv:0909.3329. Read through a summary of the full text, so wording was not checked by eye.
 - Schaeffer's way of gluing random surfaces and the expected number of doorways in a random order (arXiv:0809.2258) were read through a summary or taken from general knowledge.
+- Alon, N., Bollobás, B., Brightwell, G. & Janson, S. (1994). Linear extensions of a random partial order. *Annals of Applied Probability* 4, 108. Not opened. Toy 75.3 names it for how often a moment is linked to every other.
+- Tajik, M. et al. (2023). Experimental verification of the area law of mutual information in a quantum field simulator. *Nature Physics*. doi: [10.1038/s41567-023-02027-1](https://doi.org/10.1038/s41567-023-02027-1), arXiv:2206.10563. Abstract read. Named on the page of where each tunnel comes from.
 
 **76. Tunnels in a changed state**
 - Zurek, W. H. (1995). Cosmological experiments in superfluids and superconductors. arXiv:cond-mat/9502119. Read through a summary of the full text, so wording was not checked by eye.
@@ -1264,6 +1271,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Hatano, N. & Nelson, D. R. (1996). *Physical Review Letters* 77, 570. Not opened; the fact is textbook or well known.
 - Weidemann, S. et al. (2020). Topological funneling of light. *Science* 368, 311. Title, and the abstract of a related preprint, arXiv:2004.01990.
 - Snell's window is textbook optics, checked on an encyclopedia page.
+- Lee, K., Kim, S., Kim, T. & Shin, Y. (2023). Observation of universal Kibble-Zurek scaling in an atomic Fermi superfluid. arXiv:2310.05437 [preprint]. Read through a page-reading tool. The count of whirls follows a power of 0.68. Named on the page of where each tunnel comes from.
+- Baker, M., Cea, P., Chelnokov, V., Cosmai, L. & Papa, A. (2024). Unveiling the flux tube structure in full QCD. arXiv:2409.20168 [preprint]. Read through a page-reading tool. Named on the page of where each tunnel comes from.
 
 **77. One coin flip, followed all the way**
 - Bartoš, F. et al. (2023). Fair coins tend to land on the same side they started: evidence from 350,757 flips. *Journal of the American Statistical Association* (2025). doi:10.1080/01621459.2025.2516210. arXiv:2310.04153. Read through a reading tool.
@@ -1393,3 +1402,110 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Toko, K., Chao, J. & Lenz, R. (2010). On curvature of color spaces and its implications. *CGIV 2010*. Summary only. It has no walk round a ring.
 - Judd and Farup, on the saddle, and United States patent 6,093,153 are listed under section 58.
 - Not read, and it bears straight on the eye's setting: Krauskopf & Gegenfurtner (1992), on telling colours apart when the eye is used to each in turn.
+
+**93. Three more tunnels**
+- Graziano, M. S. A., Andersen, R. A. & Snowden, R. J. (1994). Tuning of MST neurons to spiral motions. *Journal of Neuroscience* 14(1), 54-67. The counts of cells by favourite pattern: of 57 with a clear peak, 24 expansion, 16 expanding spirals, 9 rotation, 4 contracting spirals, 4 contraction. Read through a page-reading tool. Cited in section 93.
+- Britten, K. H. & van Wezel, R. J. A. (1998). Electrical microstimulation of cortical area MST biases heading perception in monkeys. *Nature Neuroscience* 1(1), 59-63. doi:[10.1038/259](https://doi.org/10.1038/259). Abstract read through PubMed. Cited in section 93.
+- Zhang, R., Kwon, O.-S. & Tadin, D. (2013). Illusory movement of stationary stimuli in the visual periphery: evidence for a strong centrifugal prior in motion processing. *Journal of Neuroscience* 33(10), 4415-4423. The outward lean, strongest near 8 degrees a second, for patterns 40 degrees out, in 5 and 4 people. Read through a page-reading tool; end page not checked. Cited in section 93.
+- Bubka, A., Bonato, F. & Palmisano, S. (2008). Expanding and contracting optic-flow patterns and vection. *Perception* 37(5), 704-711. Inward patterns gave faster and stronger vection. Abstract read. Cited in section 93, as evidence against its first model.
+- Dary, Z., Lenggenhager, B., Lagarde, S., Medina Villalon, S., Bartolomei, F. & Lopez, C. (2023). Neural bases of the bodily self as revealed by electrical brain stimulation: a systematic review. *Human Brain Mapping* 44(7), 2936-2959. doi:[10.1002/hbm.26253](https://doi.org/10.1002/hbm.26253). 43 patients with whole-body translation, 39 with falling, 31 with floating. Read through a page-reading tool, not to the end. Cited in section 93.
+- Marschall, L. A. & Marschall, E. B. (1983). Reflections in a polished tube. *The Physics Teacher* 21. Abstract read, volume and year from its record. Cited in section 93.
+- Pike, J. N. (1991). Singly reflected skew rays inside a hollow tube: an exact cardioid solution for incident rim rays. *Applied Optics* 30(22), 3246-3252. Abstract read. Cited in section 93.
+- Visser, M. (1998). Acoustic black holes: horizons, ergospheres and Hawking radiation. arXiv:gr-qc/9712010. Read through a page-reading tool in part; its credit to Unruh (1981) was read, its bathtub formulas were not reached. Cited in section 93.
+- Lemos, J. P. S. (2013). Rotating analogue black holes: quasinormal modes and tails, superresonance, and sonic bombs and plants in the draining bathtub acoustic hole. arXiv:1312.7176. The draining bathtub's flow and its two edges, read through a page-reading tool. Cited in section 93.
+- Torres, T., Patrick, S., Coutant, A., Richartz, M., Tedford, E. W. & Weinfurtner, S. (2017). Rotational superradiant scattering in a vortex flow. *Nature Physics* 13, 833-836. doi:10.1038/nphys4151, arXiv:1612.06180. The surface formula, the core sizes 1.34 and 1.39 cm and the turning rates 69.4 and 4.52 per second were read through a page-reading tool. Cited in section 93.
+- Already in the list, cited again in section 93: Blackmore & Troscianko (1989), Drab (1981), Lerner et al. (2026). Of the 2026 preprint only press coverage was reached this time, which has the comparison to passive vection.
+- Pam Reynolds's words about a tornado were read on near-death.com, a collection page, and not in the original book.
+
+**94. The quiet side**
+- Lançon, P., Batrouni, G., Lobry, L. & Ostrowsky, N. (2001). Drift without flux: Brownian walker with a space-dependent diffusion coefficient. *Europhysics Letters* 54. arXiv:cond-mat/0005004. Read through a page-reading tool. Cited in section 94.
+- Frangipane, G. et al. (2018). Dynamic density shaping of photokinetic E. coli. *eLife* 7, e36608. Read through a page-reading tool (PMC6092124). Density goes as one over speed on the fast side, and departs from it where cells are slow and crowded. Cited in section 94.
+- Zhou, Q., Sariola, V., Latifi, K. & Liimatainen, V. (2016). Controlling the motion of multiple objects on a Chladni plate. *Nature Communications* 7, 12764. Read through a page-reading tool (PMC5023966). It finds a steady drift to the still lines and calls them attractors, so real plates do more than the toy's random kicks. Cited in section 94.
+- Visser, G. H., Wieneke, G. H., Van Huffelen, A. C., De Vries, J. W. & Bakker, P. F. (2001). The development of spectral EEG changes during short periods of circulatory arrest. *Journal of Clinical Neurophysiology* 18(2), 169-177. doi:[10.1097/00004691-200103000-00009](https://doi.org/10.1097/00004691-200103000-00009). Abstract read through PubMed. Cited in section 94.
+- Xu, G. et al. (2023), listed under section 14. Read in full. Cited in section 94.
+- American Clinical Neurophysiology Society, Guideline 6: minimum technical standards for EEG recording in suspected cerebral death. Read through a page-reading tool, for the 2 microvolts. Cited in section 94.
+- Koch, R. H., Van Harlingen, D. J. & Clarke, J. (1982). Measurements of quantum noise in resistively shunted Josephson junctions. *Physical Review B* 26. Abstract read at osti.gov. Cited in section 94.
+- Jia, W. et al. (2024). Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit. *Science* 385. arXiv:2404.14569. Read through a page-reading tool. Cited in section 94.
+- Storm, L. & Tressoldi, P. (2020). Meta-analysis of free-response studies 2009-2018: assessing the noise-reduction model ten years on. *Journal of the Society for Psychical Research* 84(4), from page 193. Read through a page-reading tool. Cited in section 94.
+- Honorton, C. (1977). Psi and internal attention states. In *Handbook of Parapsychology*. Not opened, read through a later review. Cited in section 94 for who had the idea.
+- Parnia et al. (2014, 2023), listed under section 14. Here read only through the Psi Encyclopedia's article, for 28 interviews and no picture named. Cited in section 94.
+- Blackmore & Troscianko (1989), Drab (1981) and Kondziella et al. (2019), already in the list. Cited in section 94.
+
+**95. Both sides noisy**
+- Bang, J., Pan, R., Hoang, T. M., Ahn, J., Jarzynski, C., Quan, H. T. & Li, T. (2018). Experimental realization of Feynman's ratchet. *New Journal of Physics* 20. arXiv:1711.04968. Read through a page-reading tool. Cited in section 95.
+- Simonotto, E. et al. (1997). Visual perception of stochastic resonance. *Physical Review Letters* 78, 1186. Abstract read. Cited in section 95.
+- Potok, W. et al. (2023). Contrast detection is enhanced by deterministic, high-frequency transcranial alternating current stimulation. *Journal of Neurophysiology* 130(2), 458-473. doi:[10.1152/jn.00465.2022](https://doi.org/10.1152/jn.00465.2022). Abstract read through PubMed. Cited in section 95.
+- Stevens, P. (2005). The effect of weak magnetic fields on a random event generator. *European Journal of Parapsychology* 20. Not opened, read through the Psi Encyclopedia. He had stochastic resonance in this field first, for mind over matter. Cited in section 95.
+- Kaufman, A. M. et al. (2016). Quantum thermalization through entanglement in an isolated many-body system. *Science* 353. arXiv:1603.04409. Read through a page-reading tool. Cited in section 95.
+- Joshi, M. K. et al. (2023). Exploring large-scale entanglement in quantum simulation. *Nature* 624. arXiv:2306.00057. Read through a page-reading tool. Cited in section 95.
+- Van Raamsdonk, M. (2010), listed under section 12. It credits the two-sided black hole to Maldacena, whose paper (2001) wasn't opened. Cited in section 95.
+- Gao, P., Jafferis, D. L. & Wall, A. C. (2017), already in the list. Cited in section 95.
+- Naor, M. & Shamir, A. (1994). Visual cryptography. Told in Wikipedia, paper not opened. Cited in section 95.
+- arXiv:2205.06591, notes on the experimental observation of the Unruh effect. Read through a page-reading tool. It claims a measurement; others still propose one (arXiv:2607.17744, title only). Behind "beyond dispute" in section 95. Unruh (1976) and Bisognano & Wichmann were not opened.
+
+**96. Lives that leak**
+- Greyson, B. (2021). Near-death experiences and claims of past-life memories. *Journal of Near-Death Studies* 39(3), 212-226. doi:[10.17514/JNDS-2021-39-3-P212-226](https://doi.org/10.17514/JNDS-2021-39-3-P212-226). Author's copy, read through a page-reading tool. Cited in section 96.
+- Matlock, J. G. (2025). Past-life memories as after-effects of near-death experiences: a pilot study. *Journal of Near-Death Studies* 43(1), 31-61. doi:[10.17514/JNDS-2025-43-1-p31-61](https://doi.org/10.17514/JNDS-2025-43-1-p31-61). Abstract read through a page-reading tool. Cited in section 96.
+- Gibbs, J. C. (2025). "I was home:" near-death experiences and the reincarnation hypothesis. *Journal of Near-Death Studies* 43(1), 4-30. doi:[10.17514/JNDS-2025-43-1-p4-30](https://doi.org/10.17514/JNDS-2025-43-1-p4-30). Publisher's page, read through a page-reading tool. It gives the counts for Moody and for the NDERF site. That site was not opened. Cited in section 96.
+- Wells, A. D. (1993). Reincarnation beliefs among near-death experiencers. *Journal of Near-Death Studies* 12. Copy on near-death.com, read through a page-reading tool. Its group sizes don't quite add up. Cited in section 96.
+- Carvalho, S. M., Tucker, J. & Moreira-Almeida, A. (2025). Who does report past-life memories? *International Journal for the Psychology of Religion*. doi:[10.1080/10508619.2025.2521573](https://doi.org/10.1080/10508619.2025.2521573). Not opened, read through a PsyPost report. Cited in section 96.
+- Haraldsson, E. (2003). Children who speak of past-life experiences: is there a psychological explanation? *Psychology and Psychotherapy* 76, 55-67. doi:[10.1348/14760830260569256](https://doi.org/10.1348/14760830260569256). Abstract read through PubMed. Cited in section 96.
+- Haraldsson, E. (2011), surveys in Iceland and Virginia. Not opened, read through the Psi Encyclopedia. Cited in section 96.
+- Barker, D. R. & Pasricha, S. K. (1979), survey in northern India. Not opened, read through the Psi Encyclopedia. Cited in section 96.
+- Stevenson, I. (1986), and Cook, E. W. et al. (1983). Not opened. The gaps by people and the share of cases solved are told in the Psi Encyclopedia article on patterns in reincarnation cases. Cited in section 96.
+- Baker, R. A. (1982). The effect of suggestion on past-lives regression. *American Journal of Clinical Hypnosis* 25. doi:[10.1080/00029157.1982.10404067](https://doi.org/10.1080/00029157.1982.10404067). Abstract read (60 students, three groups of 20). The 85, 60 and 10 % are from a student paper at scholarworks.sfasu.edu and from skepdic.com, which agree. Cited in section 96.
+- Spanos, N. P., Menary, E., Gabora, N. J., DuBreuil, S. C. & Dewhirst, B. (1991). Secondary identity enactments during hypnotic past-life regression. *Journal of Personality and Social Psychology* 61, 308-320. Not opened, read through hypnosisandsuggestion.com and in the student paper above. Cited in section 96.
+- Pyun, Y. D. & Kim, Y. J. (2009). Experimental production of past-life memories in hypnosis. *International Journal of Clinical and Experimental Hypnosis* 57(3), 269-278. doi:[10.1080/00207140902881031](https://doi.org/10.1080/00207140902881031). Abstract read through PubMed. Cited in section 96.
+- Peters, M. J. V., Horselenberg, R., Jelicic, M. & Merckelbach, H. (2007). The false fame illusion in people with memories about a previous life. *Consciousness and Cognition* 16, 162-169. Abstract read at the university's page. Cited in section 96.
+- Meyersburg, C. A. et al. (2009). False memory propensity in people reporting recovered memories of past lives. *Journal of Abnormal Psychology*. Not opened, read through a later paper of the same group (dash.harvard.edu 8862147). Cited in section 96.
+- James, W. (1909). The confidences of a "psychical researcher". *American Magazine* 68, 589. Quoted from the Psi Encyclopedia article on James. Cited in section 96.
+- Sheldrake, R. Quest Magazine interview, sheldrake.org. Read through a page-reading tool. Cited in section 96.
+- Chari, Rhine, Rogo, Braude and Sudduth: named in the Psi Encyclopedia article on criticisms of reincarnation case studies. None opened for this. Cited in section 96.
+- Population Reference Bureau (2022). How many people have ever lived on Earth? 117 billion born and 8 billion alive. Read through a page-reading tool. Cited in section 96.
+- Billy, J. et al. (2008). *Nature* 453, 891, and Roati, G. et al. (2008). *Nature* 453, 895. Told in Sanchez-Palencia & Lewenstein's review, arXiv:0911.0629, read through a page-reading tool. Cited in section 96.
+- Shevchenko, S. N., Ashhab, S. & Nori, F. (2010). Landau-Zener-Stückelberg interferometry. *Physics Reports* 492, 1. arXiv:0911.1917. Read through a page-reading tool, for both formulas. Cited in section 96.
+
+**97. The switch in surgery**
+- Lee, H. C., Park, Y., Yoon, S. B., Yang, S. M., Park, D. & Jung, C. W. (2022). VitalDB, a
+  high-fidelity multi-parameter vital signs database in surgical patients. *Scientific Data*
+  9(1), 279. doi: [10.1038/s41597-022-01411-5](https://doi.org/10.1038/s41597-022-01411-5).
+  Full text read through PubMed Central (PMC9178032). Gives the 6,388 cases, the device table
+  (BIS Vista, two EEG waves at 128 Hz and six numeric tracks, in 5,566 of the cases), the
+  clinical table, the exclusion of 663 of 7,051 eligible cases, and the statement that the data
+  are deliberately left unfiltered, so that electrocautery and sensor noise are still in them.
+  Single hospital, single ethnicity, which the authors name as the dataset's own limit.
+- Lee, H. C. & Jung, C. W. (2022). VitalDB: a high-fidelity multi-parameter vital signs database
+  in surgical patients (version 1.0.0). *PhysioNet*. doi:
+  [10.13026/czw8-9p62](https://doi.org/10.13026/czw8-9p62). The copy actually read. Its page
+  states the licence (Creative Commons Attribution 4.0 International) and the open access policy,
+  and carries `SHA256SUMS.txt`, against which every file read here was checked. Page read, files
+  fetched from the project's own S3 bucket.
+- VitalDB dataset page, vitaldb.net/dataset. Read for the data use agreement and the track list.
+  It states the same CC BY 4.0 licence, requires that no attempt be made to re-identify anyone,
+  and passes the same licence to anyone who receives the data onward. It names the tracks used
+  here: `BIS/BIS`, `BIS/EEG1_WAV` and `EEG2_WAV` at 128 Hz, `BIS/SQI`, `BIS/SR`, `BIS/EMG`,
+  `Orchestra/PPF20_CE` and `PPF20_CP`, `Primus/EXP_SEVO` and `EXP_DES`, and the clinical fields
+  `anestart`, `aneend`, `opstart`, `opend`, `ane_type`. No account, signature or application is
+  needed for the PhysioNet copy.
+- Toker, D. et al. (2022). Consciousness is supported by near-critical slow cortical
+  electrodynamics. *PNAS* 119(7), e2024455119. doi:
+  [10.1073/pnas.2024455119](https://doi.org/10.1073/pnas.2024455119). Already in the study's
+  source list; not re-read here. It is the source of the study's claim that waking sits near a
+  critical point, which this section does not test and does not contradict: it measures a
+  different quantity.
+- Friedman, E. B. et al. (2010). A conserved behavioral state barrier impedes transitions between
+  anesthetic-induced unconsciousness and wakefulness. *PLoS One* 5(7), e11903. doi:
+  [10.1371/journal.pone.0011903](https://doi.org/10.1371/journal.pone.0011903). Already in the
+  study's source list, full text read there. The mouse asymmetry it reports survives a correction
+  for brain concentration; the human asymmetry measured here does not survive a correction for
+  when the clock is read, and the two are not the same claim.
+- Kuizenga, M. H. et al. (2018). Test of neural inertia in humans during general anaesthesia.
+  *British Journal of Anaesthesia* 120(3), 525-536. doi:
+  [10.1016/j.bja.2017.11.072](https://doi.org/10.1016/j.bja.2017.11.072). In the study's source
+  list, abstract read there, not re-opened here. It is the nearest published version of this
+  test, and it used deliberate slow ramps in both directions, which is exactly what the surgical
+  recordings lack.
+- Pullon, R. M. et al. (2022), cited in section 65 as the best
+  published support for slowing before an abrupt change under a slow propofol ramp. Not re-opened
+  here. If that result holds, the most likely reason this test missed is the one section 65
+  already gives: the recordings here step through the edge too fast to bracket it.

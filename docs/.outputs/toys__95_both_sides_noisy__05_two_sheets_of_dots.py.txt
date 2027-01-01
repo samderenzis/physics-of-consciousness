@@ -1,0 +1,17 @@
+Two sheets of dots: each side pure noise, and a light when you lay them together
+black spots: 50.0 % of one sheet and 50.0 % of the other. What either tells about the picture: 0.0000 bits a spot
+  what both tell together: 0.579 bits a spot, all there is (0.579)
+when only a share of the spots is linked, how bright the light is against its surround
+  100% linked: +1.00
+   50% linked: +0.50
+   20% linked: +0.20
+    5% linked: +0.05
+    0% linked: +0.00
+as a film: linked sheets make tunnel, unlinked ones make no tunnel
+two sealed viewers, 16 even pictures: by luck they choose the same one in 6.25 % of double sessions
+  if 30% of their choices are linked: the same one 34.4 % of the time, 20 double sessions, pass at 5
+  if 20% of their choices are linked: the same one 25.0 % of the time, 40 double sessions, pass at 8
+  if 10% of their choices are linked: the same one 15.6 % of the time, 100 double sessions, pass at 13
+  if 5% of their choices are linked: the same one 10.9 % of the time, 380 double sessions, pass at 36
+  their hits on the target can stay at luck all the while: the link is with each other, and no message passes
+habits, if both like one picture (16% instead of 6.2%): the same one in 7.3 % of sessions, and in 7.1 % when each is set against the other's NEXT session. A true link shows only in the first

@@ -1,0 +1,15 @@
+Is the different dose going in and coming out a fold, or a clock?
+  patients with both crossings and a modelled dose: 600
+    dose read   0 s earlier going down and later coming up:  hysteresis +2.53 ug/mL, above zero in  96 % of 600
+    dose read  15 s earlier going down and later coming up:  hysteresis +2.30 ug/mL, above zero in  95 % of 600
+    dose read  30 s earlier going down and later coming up:  hysteresis +2.03 ug/mL, above zero in  91 % of 600
+    dose read  45 s earlier going down and later coming up:  hysteresis +1.54 ug/mL, above zero in  80 % of 600
+    dose read  60 s earlier going down and later coming up:  hysteresis +0.83 ug/mL, above zero in  64 % of 600
+    dose read  75 s earlier going down and later coming up:  hysteresis +0.03 ug/mL, above zero in  51 % of 600
+    dose read  90 s earlier going down and later coming up:  hysteresis -0.79 ug/mL, above zero in  42 % of 600
+    dose read 120 s earlier going down and later coming up:  hysteresis -1.03 ug/mL, above zero in  31 % of 600
+    dose read 150 s earlier going down and later coming up:  hysteresis -1.09 ug/mL, above zero in  23 % of 600
+    dose read 180 s earlier going down and later coming up:  hysteresis -1.14 ug/mL, above zero in  20 % of 600
+  delay that wipes the hysteresis out: median 67 s (455 of 600 patients; the rest need more than 180 s)
+  the dose moves +0.37 ug/mL a minute going down and -0.05 coming up, a factor of 7.6
+  so the whole of it is within the reading delay of a monitor that averages over tens of seconds: this test cannot tell a fold from a clock.

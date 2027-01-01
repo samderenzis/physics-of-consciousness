@@ -32,8 +32,9 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 ### Extrapolated properties (neural account)
 
-- **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. For $\lambda=15$ mm and cortical waves at 0.1 to 0.5 m/s a ring crosses the field in 780 to 160 ms (toy 14.2). Spreading depolarisation is far slower (about 26 min to cross), so it cannot produce the rushing.
-- **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989).
+- **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. One speed has been measured on this map. Grey blobs that healthy people see in flickering light move at 5.6 cm a second, as fast at 10 degrees from the middle as at 6 ([Pearson et al. 2016](https://doi.org/10.7554/eLife.17072), six people). At that speed a ring takes 1.3 s to go from 0.5 to 90 degrees. Those blobs went round a ring and not outward, so this is the nearest measurement and not the thing itself. Faster waves, at 0.1 to 0.5 m/s, would take 741 to 148 ms (toy 14.2), a range assumed here without a source. Spreading depolarisation is far slower (about 25 min to cross), so it cannot produce the rushing.
+- **[C]** **How fine the rings are.** The one estimate found gives the brain's stripes a width of 2.4 to 3.2 mm, about 30 to 36 across the view (Bressloff et al. 2002, page 476, which names no study for the count). On the measured map each ring is then 1.15 to 1.20 times the last, with some 23 to 31 of them between 0.5 and 90 degrees, and rays would number 34 to 45 (toy 14.1). Until version 1.16.0 the pictures here used stripes about 18 mm wide, set by hand, and showed 4 rings. *Wrong if* people who draw such a tunnel at its true size draw a handful of wide rings.
+- **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989). The opposite makes the same light: if the noise falls and an even glow lies behind it, the glow shows in the middle first ([section 94](94-the-quiet-side.md#94-the-quiet-side), added in version 1.17.0).
 - **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every constant cortical speed (toy 14.2).
   - **[P]** **What it leans on.** Only the magnitude of the speed cancels, and three parameters carry the result. The starting eccentricity $E_0$ has never been measured, and sweeping it from 0.1° to 2° moves the first-10° figure by 15.3 points but the half-radius by 4.9, so the half-radius is the figure to quote and the 50.2 % is not. The assumed final radius of 90° matters less, moving the half-radius by 2 points between 60° and 105°. The condition that does the work is constant speed: for $v(t)\propto t^{p}$ the cortical distance goes as $t^{p+1}$, so the half-radius fraction is $0.840^{1/(p+1)}$, which is 70.6 % for a decelerating front and 91.7 % for a strongly accelerating one. A power law is one family of speed profiles and does not exhaust them.
   - **[P]** **What separates a cortical front from a throat.** An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 % (both model outputs of toy 14.2, not figures from the literature; on a map measured out to 60° by Wu et al. 2012 the front's figure is 81.9 % for a final radius of 90° and 80.0 % for 60°, so quote it as 80 to 84 %), a separation that narrows to about 7 points if the front accelerates strongly, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front.
@@ -47,7 +48,7 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
   - **[P]** **The test.** What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen ($\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies), comparing them by AIC or cross-validated error, and counting a win for the model linear in $E$ in most subjects as telling against this account.
   - **[P]** **Its limits.** Three limits hold whatever it returns. The test reaches only as far in eccentricity as the published data goes: the retinotopic maps are centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°, so a reanalysis would cover the early and middle curve and could not touch the half-radius at 84 % or the late rush. Over the range it does reach the shapes still separate, with 10° falling at 76.6 % of elapsed time under this section's prediction against 48.7 % under constant angular speed, normalising to a 20° endpoint (toy 14.2).
   - **[P]** **Data that could serve.** Time-resolved traces do exist: Lashley (1941) timed one aura at five moments, redrawn by Dahlem and Hadjikhani (2009), Grüsser (1995) had drawings every one to two minutes, and Hansen et al. (2013) digitised more than 1,000 attacks drawn by one person over 18 years. Whether that digitised set can be had is not known (open check 56). The third limit comes with them: not every aura is a steady outward front. Hansen and colleagues report auras that start at the edge and run inward, that stop early, and that vanish and reappear elsewhere. So a test may use only auras that start near the centre, and has to say how many it left out. Even a clean result would license nothing about near-death reports directly; it would show the magnification step sound and leave the application conditional. **Proposed here.**
-- **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
+- **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times). Measured times sit beside it: in 104 people who stopped the blood in one eye by pressing on it, side vision went after 5.0 s, all sight after 8.7 s, and sight was whole again 2.7 s after the blood returned ([Whinnery & Forster 2015](https://doi.org/10.1017/S095252381500005X), abstract read). The model has side vision going at 2.0 s, so its clock is too fast for an eye. A stopped heart may differ from both.
 
 ### Extrapolation: the tunnel as a real physical structure (*Speculative*)
 
@@ -90,7 +91,7 @@ $$ds^2=d\rho^2+(\rho^2+b^2)\ d\theta^2$$
 - NDEs are often vivid and highly structured, more than typical hypoxic confusion; critics argue a failing brain should not produce clearer experience than usual (Greyson and van Lommel take this view).
 - Many NDEs occur without hypoxia (for example in fear of imminent death), which argues for a general mechanism such as disinhibition, not oxygen alone.
 - Timing is hard to establish: experiences may form during loss or recovery of consciousness rather than during the arrest.
-- **Stripes alone don't make a tunnel.** Only stripes that cross the map one way are seen as rings; crossing the other way they are rays, and slantwise they are spirals. The equation has no favourite direction, and toy 14.3's own run happened to settle into rays. So the account owes a reason why a failing brain would so often pick rings. A front moving outward from the centre (toy 14.2) or the bright centre of toy 14.4 supplies one; the stripe instability by itself does not.
+- **Stripes alone don't make a tunnel.** Only stripes that cross the map one way are seen as rings; crossing the other way they are rays, and slantwise they are spirals. The equation has no favourite direction, and toy 14.3's own run happened to settle into rays. So the account owes a reason why a failing brain would so often pick rings. A front moving outward from the centre (toy 14.2) or the bright centre of toy 14.4 supplies one; the stripe instability by itself does not. Healthy brains don't lean toward rings either. Of 9,700 drawings made after flickering light, 1,377 were sorted as rays and other turning shapes, 821 as rings and spirals, and 267 as spirals alone ([Grove et al. 2026](https://doi.org/10.1371/journal.pone.0343853)).
 - The slowing exponent this section contributes to the synthesis is set by a parameter, as section 29's is. The Swift-Hohenberg integration grows a stripe amplitude from $u_0=10^{-3}$ at a rate $r$ to a steady value proportional to $\sqrt{r}$, so its time carries the same logarithm of the start: the fitted exponent is 0.907 from $10^{-3}$, 0.831 from $10^{-2}$ and 0.937 from $10^{-4}$. The two sections therefore report the same 0.91 because they chose the same starting amplitude, not because two independent models agree (`tools/recurring_structure.py`, **Derived here**).
 
 ### Constraint ledger
@@ -112,6 +113,8 @@ Against the [physics held fixed](about.md#physics-held-fixed):
 **Added in version 1.12.0.** In the first large hidden-picture study only 0.44 of a person was placed to see a picture ([section 66](66-is-there-such-a-thing-as-death.md#66-is-there-such-a-thing-as-death)). Some who say yes to a tunnel describe a cave, a tube or no walls ([section 68](68-what-the-witnesses-say.md#68-what-the-witnesses-say)). In [section 64](64-shapes-that-must-exist.md#64-shapes-that-must-exist) the tunnel is what is left of a sense of direction, and then something is felt behind as well.
 
 **Added in version 1.13.0.** A sign that an ordinary route makes just as often carries no news, however many people tell it. [Section 89](89-birthmarks.md#89-birthmarks-and-later-marks) asks that of the tunnel and the light, and can't tell for either, with a lean towards made on the way. [Section 88](88-question-sheet.md#88-a-question-sheet-for-the-way-there-and-back) has a question sheet that would part the brain's picture from three others.
+
+**Added in version 1.16.0.** [Section 93](93-three-more-tunnels.md#93-three-more-tunnels) has another part of the brain do the pulling. More of its motion cells answer to outward streaming than to inward, so if all of them fire alike, what is left over is a feeling of going forward. That gives the pull and not the light. [Where each tunnel comes from](tunnel-sources.md#where-each-tunnel-comes-from) lists which numbers behind this section's four pictures were measured and which were chosen.
 
 ### Toys
 
@@ -140,12 +143,19 @@ cortex appears in the visual field as:
 These are Kluver's form constants, the geometry Ermentrout & Cowan (1979) and
 Bressloff et al. (2001) used to explain drug and flicker hallucinations,
 and the standard neural account of the NDE tunnel.
+
+The top row draws a few wide stripes, so that the idea can be seen. The bottom row
+draws the width that Bressloff et al. (2002, page 476) give, 2.4 to 3.2 mm of brain
+surface. That is one estimate, and the paper names no study for it. Until version
+1.16.0 every picture here used the wide stripes, about 18 mm, as if they were the
+model's own.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
+import _brain_map as bm  # noqa: E402
 
 
 def visual_field_image(kx, ky, n=400, rmin=0.02):
@@ -163,13 +173,23 @@ def visual_field_image(kx, ky, n=400, rmin=0.02):
     return img
 
 
+def at_the_published_width(n):
+    """The same three patterns with stripes of the published width, on the measured map, out to 90 degrees."""
+    xs = np.linspace(-90, 90, n)
+    X, Y = np.meshgrid(xs, xs)
+    e, f = np.hypot(X, Y), np.arctan2(Y, X)
+    slant = round(bm.K * 4 / np.hypot(6, 4))                  # the slant of the wide spiral, 6 to 4
+    for across, around in ((bm.K, 0), (0.0, bm.RAYS), (np.sqrt(bm.K ** 2 - slant ** 2), slant)):
+        yield np.where(e <= 90, bm.stripes(e, f, 180 / n, across, around), np.nan)
+
+
 def main(quick=False):
     n = 200 if quick else 400
     cases = [((6.0, 0), "cortical stripes along y -> rings (tunnel)"),
              ((0.0, 8), "stripes along x -> rays"),
              ((6.0, 4), "oblique stripes -> spirals")]
-    fig, ax = plt.subplots(1, 3, figsize=(13, 4.3))
-    for a_, ((kx, ky), title) in zip(ax, cases):
+    fig, axes = plt.subplots(2, 3, figsize=(13, 9.4), gridspec_kw={"hspace": 0.18})
+    for a_, ((kx, ky), title) in zip(axes[0], cases):
         img = visual_field_image(kx, ky, n=n)
         a_.imshow(img, cmap="gray", extent=[-1, 1, -1, 1])
         a_.set(title=title, xticks=[], yticks=[])
@@ -181,6 +201,16 @@ def main(quick=False):
         nc = np.sum(np.diff(np.sign(circular)) != 0)
         print(f"{title}: sign changes along a radius {nr}, around a circle {nc}")
     print("rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r -> 0")
+    wide = 2 * np.pi * bm.A / 6
+    length = bm.millimetres(0.5, 90)
+    print(f"from 0.5 to 90 degrees is {length:.1f} mm of brain surface")
+    for name, width in (("the wide stripes above", wide), ("published, narrowest", bm.STRIPE_LEAST),
+                        ("used here", bm.STRIPE_MM), ("published, widest", bm.STRIPE_MOST)):
+        print(f"  {name:24s}{width:6.2f} mm: each ring {bm.ring_ratio(width):.2f} times the last, "
+              f"{length / width:4.1f} rings, or {2 * np.pi * bm.A / width:4.1f} rays")
+    for a_, img, title in zip(axes[1], at_the_published_width(400 if quick else 1000), ("rings", "rays", "spirals")):
+        a_.imshow(img, cmap="gray", extent=[-1, 1, -1, 1])
+        a_.set(title=f"{title}, with stripes {bm.STRIPE_MM} mm wide", xticks=[], yticks=[])
     savefig(fig, __file__)
 
 
@@ -195,11 +225,16 @@ cortical stripes along y -> rings (tunnel): sign changes along a radius 7, aroun
 stripes along x -> rays: sign changes along a radius 0, around a circle 16
 oblique stripes -> spirals: sign changes along a radius 6, around a circle 8
 rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r -> 0
+from 0.5 to 90 degrees is 74.1 mm of brain surface
+  the wide stripes above   18.12 mm: each ring 2.85 times the last,  4.1 rings, or  6.0 rays
+  published, narrowest      2.40 mm: each ring 1.15 times the last, 30.9 rings, or 45.3 rays
+  used here                 2.67 mm: each ring 1.17 times the last, 27.8 rings, or 40.7 rays
+  published, widest         3.20 mm: each ring 1.20 times the last, 23.2 rings, or 34.0 rays
 ```
 
 ![why stripes in visual cortex are seen as tunnels](../figures/14_nde_tunnel/01_log_polar_map.png)
 
-*Limits:* Mathematical map only; does not model cortical activity.
+*Limits:* Mathematical map only; does not model cortical activity. The width of the stripes is one published estimate, whose paper names no study for it.
 
 </details>
 
@@ -210,24 +245,23 @@ rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r ->
 """Level 2 - a travelling cortical wave is seen as rushing down a tunnel.
 Status: [Contested] (labels as in the README's label table).
 
-A wave front moving across V1 at constant speed v in the x = ln r direction
-reaches eccentricity r(t) = r0 exp(v t / lambda) in the visual field
-(lambda = cortical length per e-fold of eccentricity). Rings born at the
-centre therefore expand ever faster, the optic flow of moving forward
-through a tube. The toy computes ring radii, apparent speed and the time a
-ring takes to cross the field, for cortical speeds typical of spreading
-activity (0.1-0.5 m/s for travelling waves; spreading depolarisation is
-much slower, mm per minute), with lambda ~ 15 mm.
-
-The second half of the toy asks what survives when the speed is unknown,
-which is the usual case: no account times its own tunnel. Written against
-the measured magnification factor of Horton and Hoyt (1991),
-M(E) = 17.3/(E + 0.75) mm per degree, a front moving outward at constant
-cortical speed gives
+On the measured map of Horton and Hoyt (1991), M(E) = 17.3/(E + 0.75) mm of
+brain surface per degree, a front moving outward at constant speed v gives
 
     E(t) = (E0 + 0.75) exp(v t / 17.3) - 0.75
 
-and the *shape* of that expansion, plotted against fraction of elapsed time
+Rings born at the centre therefore expand ever faster, the optic flow of
+moving forward through a tube. The toy computes ring radii, apparent speed and
+the time a ring takes to cross the field. One speed has been measured on this
+map: grey blobs that healthy people see in flickering light move at 5.6 cm a
+second, the same at 6, 8 and 10 degrees from the middle (Pearson et al. 2016,
+six people). They went round a ring and not outward, so it is the nearest
+measurement and not the thing itself. Travelling waves of 0.1 to 0.5 m/s are
+set beside it, a range taken here without a source. Spreading depolarisation is
+far slower, mm per minute.
+
+The second half of the toy asks what survives when the speed is unknown,
+which is the usual case: no account times its own tunnel. The *shape* of that expansion, plotted against fraction of elapsed time
 rather than against seconds, does not depend on v at all. The cortical speed
 cancels. That matters because it is the one prediction here that a report
 can be tested against without a stopwatch.
@@ -244,9 +278,11 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
+import _brain_map as bm  # noqa: E402
 
 # Horton and Hoyt (1991): linear cortical magnification, mm of V1 per degree
-HH_A, HH_E2 = 17.3, 0.75
+HH_A, HH_E2 = bm.A, bm.E2
+BLOBS = 56.0                    # mm/s, the measured speed of flicker's grey blobs (Pearson et al. 2016)
 E_START, E_EDGE = 0.5, 90.0     # degrees, matching the panel on the left
 
 
@@ -477,21 +513,18 @@ def starting_size_block():
 
 
 def main(quick=False):
-    lam = 0.015                     # m of cortex per e-fold of eccentricity (illustrative)
-    r0, r_edge = 0.5, 90.0          # degrees: foveal start, edge of field
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.6, 4.2))
-    for v in [0.1, 0.3, 0.5]:
-        T = lam / v * np.log(r_edge / r0)
+    for v, whose in ((BLOBS, "measured, in flicker"), (100.0, "assumed"), (300.0, "assumed"), (500.0, "assumed")):
+        T = crossing_time(v)
         t = np.linspace(0, T, 300)
-        r = r0 * np.exp(v * t / lam)
+        r = eccentricity(t, v)
         speed = np.gradient(r, t)
-        print(f"cortical speed {v:.1f} m/s: ring crosses 0.5 -> 90 deg in {T*1000:.0f} ms; "
+        print(f"cortical speed {v / 1000:.3g} m/s ({whose}): ring crosses 0.5 -> 90 deg in {T*1000:.0f} ms; "
               f"apparent speed rises from {speed[0]:.0f} to {speed[-1]:.0f} deg/s")
-        ax.plot(t * 1000, r, label=f"v = {v} m/s")
-    v_sd = 3e-3 / 60
-    print(f"spreading depolarisation (~3 mm/min): crossing takes {lam / v_sd * np.log(r_edge / r0) / 60:.0f} min")
+        ax.plot(t * 1000, r, label=f"v = {v / 1000:.3g} m/s, {whose}", lw=2.4 if v == BLOBS else 1.3)
+    print(f"spreading depolarisation (~3 mm/min): crossing takes {crossing_time(3.0):.0f} min")
     ax.set(xlabel="time (ms)", ylabel="ring eccentricity (deg)", title="Constant cortical speed = accelerating tunnel")
-    ax.legend()
+    ax.legend(fontsize=8, loc="upper right", bbox_to_anchor=(0.98, 0.99))
 
     first_ten, last_ten = scale_free_block()
     laws = robustness_block()
@@ -536,10 +569,11 @@ if __name__ == "__main__":
 Output of `python run_toys.py 14/02 -v`:
 
 ```text
-cortical speed 0.1 m/s: ring crosses 0.5 -> 90 deg in 779 ms; apparent speed rises from 3 to 595 deg/s
-cortical speed 0.3 m/s: ring crosses 0.5 -> 90 deg in 260 ms; apparent speed rises from 10 to 1784 deg/s
-cortical speed 0.5 m/s: ring crosses 0.5 -> 90 deg in 156 ms; apparent speed rises from 17 to 2974 deg/s
-spreading depolarisation (~3 mm/min): crossing takes 26 min
+cortical speed 0.056 m/s (measured, in flicker): ring crosses 0.5 -> 90 deg in 1324 ms; apparent speed rises from 4 to 292 deg/s
+cortical speed 0.1 m/s (assumed): ring crosses 0.5 -> 90 deg in 741 ms; apparent speed rises from 7 to 521 deg/s
+cortical speed 0.3 m/s (assumed): ring crosses 0.5 -> 90 deg in 247 ms; apparent speed rises from 22 to 1562 deg/s
+cortical speed 0.5 m/s (assumed): ring crosses 0.5 -> 90 deg in 148 ms; apparent speed rises from 36 to 2604 deg/s
+spreading depolarisation (~3 mm/min): crossing takes 25 min
 
 Shape of the expansion, with the cortical speed unknown:
   reaching the first 10 deg takes 50.2 % of the whole crossing
@@ -659,7 +693,7 @@ A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):
 
 ![a travelling cortical wave is seen as rushing down a tunnel](../figures/14_nde_tunnel/02_moving_wave_looming.png)
 
-*Limits:* Prescribed travelling wave; no neural dynamics. The left panel keeps the illustrative 15 mm per e-fold of eccentricity; the right panel uses the measured Horton and Hoyt (1991) factor instead, and the two differ near the fovea because that factor carries the 0.75 degree offset. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
+*Limits:* Prescribed travelling wave; no neural dynamics. Both panels use the Horton and Hoyt (1991) factor. The one measured speed is for blobs going round a ring, not outward, in six people. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
 
 </details>
 
@@ -878,6 +912,13 @@ toy prints when each threshold is crossed for three arrest scenarios. All
 time constants and thresholds are placeholders to be fitted to data such
 as AWARE II's EEG recordings (Parnia et al. 2023); the ordering, not the
 seconds, is the prediction.
+
+Measured times that sit nearby are printed beside them. When 104 healthy people
+pressed on an eye until its blood stopped, side vision went after 5.0 s and all
+sight after 8.7 s, and sight was whole again 2.7 s after the blood came back.
+After high g in a centrifuge, awareness took 5.3 s to come back (Whinnery &
+Forster 2015, abstract read). An eye without blood is not a stopped heart, so the
+stand-ins are left as they are.
 """
 import os
 import sys
@@ -886,6 +927,18 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
 TH_PERIPH, TH_DISINHIB, TH_LOC = 0.75, 0.6, 0.4    # fractions of normal oxygen
+EYE_SIDES, EYE_ALL, EYE_BACK = 5.04, 8.73, 2.74    # s, one eye with its blood stopped (Whinnery & Forster 2015)
+AWARE_BACK = 5.29                                  # s, awareness after high g, from the same paper
+
+
+def measured_beside(t):
+    """The measured times, and what fade time would give them with this toy's own first threshold."""
+    ours = crossing(t, oxygen(t), TH_PERIPH)
+    print(f"measured, one eye with its blood stopped: side vision gone at {EYE_SIDES:.1f} s, all sight at {EYE_ALL:.1f} s, "
+          f"sight whole again {EYE_BACK:.1f} s after the blood returns")
+    print(f"    the stand-in has side vision going at {ours:.1f} s; to go at {EYE_SIDES:.1f} s its fade time would have to be "
+          f"{-EYE_SIDES / np.log(TH_PERIPH):.0f} s and not 7")
+    print(f"    after high g awareness came back at {AWARE_BACK:.1f} s, {AWARE_BACK - EYE_BACK:.1f} s later than an eye's sight does")
 
 
 def oxygen(t, tau=7.0, cpr_at=None, cpr_level=0.55, tau_cpr=10.0):
@@ -931,6 +984,9 @@ def main(quick=False):
             print(f"    oxygen climbs back above the consciousness threshold at {back:.1f} s (awareness during CPR possible)")
         ax[0].plot(t, o, label=name)
         ax[1].plot(t, field_radius(o), label=name)
+    measured_beside(t)
+    ax[1].plot([EYE_SIDES, EYE_ALL], [90, 0], "k^", ms=7, label="measured in one eye:\nsides go, all goes")
+    ax[1].legend()
     for th in (TH_PERIPH, TH_DISINHIB, TH_LOC):
         ax[0].axhline(th, color="k", lw=0.5, ls=":")
     ax[0].set(xlabel="time after arrest (s)", ylabel="brain oxygen (fraction)", title="Oxygen and thresholds")
@@ -950,10 +1006,13 @@ no CPR: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6
 CPR at 5 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6 s; loss of consciousness: never
 CPR at 12 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6 s; loss of consciousness at 6.4 s
     oxygen climbs back above the consciousness threshold at 21.0 s (awareness during CPR possible)
+measured, one eye with its blood stopped: side vision gone at 5.0 s, all sight at 8.7 s, sight whole again 2.7 s after the blood returns
+    the stand-in has side vision going at 2.0 s; to go at 5.0 s its fade time would have to be 18 s and not 7
+    after high g awareness came back at 5.3 s, 2.5 s later than an eye's sight does
 ```
 
 ![a timeline of tunnel vision, tunnel imagery and loss of consciousness after the heart stops (illustrative model)](../figures/14_nde_tunnel/05_hypoxia_timeline.png)
 
-*Limits:* Placeholder parameters; illustrative oxygen curve and thresholds, not patient data.
+*Limits:* Placeholder parameters; illustrative oxygen curve and thresholds, not patient data. The measured times beside them are for one eye with its blood stopped, and for awareness after high g, not for a stopped heart.
 
 </details>

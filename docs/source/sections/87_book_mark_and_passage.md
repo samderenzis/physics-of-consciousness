@@ -30,9 +30,9 @@ $r$ is the width, 1 at the start, and $q$ is the share one traveller holds open,
 
 **Window.** The barrier is a surface you see through, as a fish sees the sky ([section 76](#76-tunnels-in-a-changed-state)):
 
-$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\ e^{-t/\tau}.$$
+$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\left(1-\frac tT\right)^2.$$
 
-$\theta$ is the radius of the round light, and $n$ is how unlike the two sides are. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 11°, 24°, 40° and 56° at equal steps of $\tau$. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
+$\theta$ is the radius of the round light, $n$ is how unlike the two sides are, and $T$ is the time until they are the same. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 8°, 15°, 36° and 90° at each quarter of $T$, and reaches half its final size at 81 % (toy 87.4). How $n$ falls is chosen, not worked out. It is the same law as in section 76 and in the pictures. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
 
 ### How the three passages differ
 

@@ -1,6 +1,6 @@
 # No sign that crowds foresee the lottery
 
-**[Read the paper](lottery-paper.pdf)** (eight pages, of which the last three are details and sources). A preprint of 31 December 2026, not peer reviewed.
+**[Read the paper](lottery-paper.pdf)** (eight pages, of which the last three are details and sources). A preprint of 31 December 2026, not peer reviewed. It's also a [preprint on rxiVerse, number 2612.0057](https://rxiverse.org/abs/2612.0057), not peer reviewed there either.
 
 If people could sense what was coming, even faintly, a few too many lottery tickets would match the draw. In 2,485 draws of two lotteries, with about 31 billion tickets, they don't. A lean of 1 % a ball toward the coming numbers, shared by all tickets, is ruled out. A smaller one, or a few gifted people, is not. About half the tickets are reported to be picked by machine, and for the other half alone the limit is about 1.4 % in the French Loto and 0.8 % in EuroMillions.
 

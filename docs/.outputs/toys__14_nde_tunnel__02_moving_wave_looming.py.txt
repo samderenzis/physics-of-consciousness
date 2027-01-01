@@ -1,7 +1,8 @@
-cortical speed 0.1 m/s: ring crosses 0.5 -> 90 deg in 779 ms; apparent speed rises from 3 to 595 deg/s
-cortical speed 0.3 m/s: ring crosses 0.5 -> 90 deg in 260 ms; apparent speed rises from 10 to 1784 deg/s
-cortical speed 0.5 m/s: ring crosses 0.5 -> 90 deg in 156 ms; apparent speed rises from 17 to 2974 deg/s
-spreading depolarisation (~3 mm/min): crossing takes 26 min
+cortical speed 0.056 m/s (measured, in flicker): ring crosses 0.5 -> 90 deg in 1324 ms; apparent speed rises from 4 to 292 deg/s
+cortical speed 0.1 m/s (assumed): ring crosses 0.5 -> 90 deg in 741 ms; apparent speed rises from 7 to 521 deg/s
+cortical speed 0.3 m/s (assumed): ring crosses 0.5 -> 90 deg in 247 ms; apparent speed rises from 22 to 1562 deg/s
+cortical speed 0.5 m/s (assumed): ring crosses 0.5 -> 90 deg in 148 ms; apparent speed rises from 36 to 2604 deg/s
+spreading depolarisation (~3 mm/min): crossing takes 25 min
 
 Shape of the expansion, with the cortical speed unknown:
   reaching the first 10 deg takes 50.2 % of the whole crossing

@@ -30,7 +30,7 @@ was ever likely to produce and is enough to justify it.
 share a citation, so that pass took the synthesis grid from 305 pairs to 307, and the number sharing
 a measurement rose from 59 to 64. The count that matters, pairs related in idea with nothing
 measurable in common, fell from 246 to 243. The sections added since, in versions 1.9.0 to
-1.15.0, have taken those three figures to 785, 158 and 627, which is still nearly four fifths. That is a small movement on a large number, and
+1.17.0, have taken those three figures to 827, 175 and 652, which is still nearly four fifths. That is a small movement on a large number, and
 saying so plainly is better than presenting five cross-links as though they had closed the gap.
 Working the rest down is the same labour repeated, and the method above is written out so that
 anyone can take the next pair.

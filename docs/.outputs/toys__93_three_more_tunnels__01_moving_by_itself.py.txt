@@ -1,0 +1,21 @@
+Moving by itself: cells that say "you are going forward" fire with nothing to see
+cells by favourite pattern: outward 24, outward spiral 16, turning 9, inward spiral 4, inward 4
+all firing alike, the votes add up to 0.50 of a full forward vote; with even numbers of each, 0.00
+  another 57 cells from the same brain would give 0.33 to 0.66
+a small patch firing at random (each cell 5 spikes on average): how often does it feel forward, within 45 degrees?
+    5 cells: forward 77 %, backward 2.5 %; dull version forward 25 %, backward 24 %
+   20 cells: forward 97 %, backward 0.1 %; dull version forward 25 %, backward 25 %
+   57 cells: forward 100 %, backward 0.0 %; dull version forward 25 %, backward 25 %
+  200 cells: forward 100 %, backward 0.0 %; dull version forward 25 %, backward 25 %
+at full firing you seem to go 5.0 tube radii a second, 2.50 in one life of a speck
+  check, specks followed one by one against the formula, by angle: 0-10: 0.61/0.59, 10-20: 0.40/0.39, 20-40: 0.27/0.27, 40-60: 0.23/0.23, 60-90: 0.25/0.25
+  the firing rises                             no tunnel (not dark round it; 0 of 40 frames pass)
+  the firing dies away again                   no tunnel (not dark round it; 0 of 40 frames pass)
+  dull: as many cells for every pattern        no tunnel (too wide; 0 of 40 frames pass)
+how wide the crowded middle is, by how far you seem to go in one life of a speck
+  0.3: 90 deg, 1: 25 deg, 2: 12 deg, 5: 5 deg, 10: 2 deg, 30: 1 deg
+  the faster the feeling, the SMALLER the light
+a tunnel shows only from 3.75 on, 1.5 times the full firing assumed here, and then the bright middle is 6 degrees and shrinking
+speed and length of life by dice: 137 of 300 make a tunnel, 0 grow
+the outward lean measured in healthy eyes is about 8 degrees a second, 40 degrees out: that is 0.34 tube radii a second
+  a light carried along at that speed would take 33 s to open from 5 to 80 degrees, and the specks alone would show no tunnel: none

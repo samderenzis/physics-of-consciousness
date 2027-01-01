@@ -99,7 +99,7 @@ Section 17's rule: **2** by itself, **1** partly, inverted or under extra assump
 - **[P]** **N3** says voices left behind should slow and sink in pitch, by an octave at the throat, since a listener carried at speed $u$ hears $c/(c+u)$ of the pitch (toy 40.4). Reports in which room voices stay normal to the end count against a flow.
 - **[P]** **N1** says a life review is spread by the logarithm of age: in a 50-year-old, 60 % of it on the last year and 5.2 % on the first 20 years, against 40 % if it were even. About 20 dated memories tell the two apart (toy 40.3). Reviews are often said to hold long-forgotten childhood scenes, so this may already count against it.
 - **[P]** **N1** ties sound to light: one front, so the rush should rise in pitch while the light grows. A sound that falls, or that comes without any light in most cases, refutes the single front.
-- **[P]** **N2** says the noise in sound and in sight begin together, only when input is lost. Tunnels as common under drugs that leave the senses working, at the same rate as in arrest, refute it; that is section 15's test T2.
+- **[P]** **N2** says the noise in sound and in sight begin together, only when input is lost. Tunnels as common under drugs that leave the senses working, at the same rate as in arrest, refute it; that is section 15's test T2. [Section 94](#94-the-quiet-side), added in version 1.17.0, turns N2 over: there the noise dies away, and the light is what it was drowning. Whether it ended in a hiss or in silence would part them.
 
 ### Evidence for
 
@@ -116,6 +116,7 @@ Section 17's rule: **2** by itself, **1** partly, inverted or under extra assump
 - The witness check rests on two retrospective collections, one of them read here only in quotations. Which counts each model predicts is again this study's judgement.
 - N3 says what a flow would do and not what is flowing. Section 15's surface is a representation, so its wind is a third postulate on top of the throat, and N3 should be dropped if the throat is.
 - N1 needs a front to reach auditory and memory areas, and nothing shows that one does. A cortical wave is also not obliged to keep one speed across areas.
+- **[C]** N2 has a finding against it. The same 30 healthy people were shown a flickering light and a blank, even one that starves sight of news. They told of tunnels and spirals after the flicker and not after the blank light ([Shenyan et al. 2024](https://doi.org/10.1038/s41598-024-52372-1), read in the parts that mention tunnels). Quiet senses alone didn't make a tunnel there. A brain short of blood may differ, so N2 keeps its place, with this against it.
 - In toy 40.3 a memory network starts recalling when its input stops whether or not its gain is raised, so the gain does not explain the life review; the loss of input does.
 - Every account comes from someone who came back. No report can describe crossing a true line of no return, so the absence of such reports supports no model.
 - A trained meditator sitting in the dark has reported a tunnel with lights streaming past ([section 43](#43-what-meditators-perceive-and-what-it-says-about-consciousness)), so failing circulation is not needed for one. That helps N1 and N2, which ask only for lost input, and tells against reading any tunnel as a sign of death.
@@ -147,6 +148,8 @@ Against the [physics held fixed](#physics-held-fixed):
 **Added in version 1.12.0.** The wind that carries a traveller needs care: in [section 76](#76-tunnels-in-a-changed-state) a medium that carries light as well puts the light behind.
 
 **Added in version 1.13.0.** A sign that an ordinary route makes just as often carries no news, however many people tell it. [Section 89](#89-birthmarks-and-later-marks) says what would tell the light's two origins apart: whether it grows on the curve that the brain's map predicts. [Section 88](#88-a-question-sheet-for-the-way-there-and-back) puts the question of how it grows on a full sheet.
+
+**Added in version 1.16.0.** N3 counts both a light ahead and a line of no return. If the wind carries the light, the two can't go together: a flow slower than its light shows the light and has no such line, and a faster one has the line and is dark ([section 93](#93-three-more-tunnels)). So N3 also needs light that the wind doesn't carry. That section's whirlpool is N3's near relative, and scores the same. What sets them apart is that a whirlpool's walls turn, and that it only ever narrows.
 
 ### Toys
 

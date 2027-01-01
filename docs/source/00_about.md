@@ -3,7 +3,7 @@
 ### What this study asks
 
 What can established physics say about where consciousness comes from, and what can
-it not say? Ninety-two sections take one idea each, from Orch OR and integrated
+it not say? Ninety-seven sections take one idea each, from Orch OR and integrated
 information through the electromagnetic field theories and on to near-death reports,
 telepathy, remote viewing, hauntings, black holes, trance, stars, death and a coin flip. Each gives its idea the strongest form it has, works out what
 would have to be physically true for it to hold, and names the observation that would
@@ -95,7 +95,7 @@ enough to have seen that 11 %, the step fails ([section 4](study/04-cemi-field.m
 
 ### What it has got wrong
 
-The record holds 172 corrections so far. Each is listed with what it said, what it says
+The record holds 179 corrections so far. Each is listed with what it said, what it says
 now, and whether the conclusion it was supporting survived, so a reader who quoted an
 earlier version can find out. Three of them:
 
@@ -103,7 +103,7 @@ earlier version can find out. Three of them:
 |---|---|---|---|
 | 36, the dilution radius | Two hidden dimensions at 1 TeV need a radius of 2.41 mm | 0.48 mm. Section 23 defines the Planck mass as reduced and section 36 used the unreduced one, a factor of 5.01 | Survives, and strengthens |
 | 4, the noise floor | The brain's own field is about forty times too weak to be felt over a neuron's own noise | Within a factor of a few of it. The old figure guessed how far a field moves a cell's voltage, and the measured value is twelve times larger | Does not survive |
-| 94, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
+| The frontier page, the xenon sizing | Six cells and roughly 120 animals | 1,110. The 120 was six cells at 20 an arm, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing |
 
 Every gate in this repository passed every one of these. That is the useful fact about
 them, and the [Limitations](study/limitations.md) now say what it means: a gate holds a
@@ -117,11 +117,11 @@ machinery is there to make the work checkable, not to make it true.
 
 | Part | What it does |
 |---|---|
-| 92 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
-| 460 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
-| 2,597 labelled claims | Established, Contested, Speculative, or Proposed here |
+| 97 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
+| 485 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
+| 2,748 labelled claims | Established, Contested, Speculative, or Proposed here |
 | 27 automated checks | run on every push, with a rebuild that fails if a built page differs by more than its date and a computer's rounding |
-| 172 published corrections | with the figure each one replaced |
+| 179 published corrections | with the figure each one replaced |
 
 None of that establishes that anything here is correct. It establishes that the figures
 the checks can reach match the programs, that the pages match their sources, and that the record of what

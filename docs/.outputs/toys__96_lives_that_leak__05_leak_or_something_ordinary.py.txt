@@ -1,0 +1,25 @@
+A leak against luck, hearsay, suggestion and the searcher's own choice
+statements right afterwards: luck 32 %, things heard 59 %, searcher's choice 76 %, suggestion 60 %, a leak 60 %
+
+sign                                     luck       things heard  searcher's choice         suggestion             a leak   leak apart from
+private less public                      0.01              -0.56               0.01               0.00              -0.01   1 of 4
+rare less common                         0.01               0.16               0.06               0.14               0.18   2 of 4
+sealed less afterwards                   0.00               0.00               0.00              -0.28               0.00   1 of 4
+right person top of 20                   0.04               0.65               1.00               0.68               0.74   2 of 4
+lead over the next best                 -6.75              -2.62               0.34              -2.44              -2.21   2 of 4
+
+right person picked first among 20 who also died, as care is added (luck gives 5 %)
+  luck              as usually done:   4 %   words sealed first:   4 %   private ones only:   4 %   searched with other words:   4 %   
+  things heard      as usually done:  64 %   words sealed first:  64 %   private ones only:   4 %   searched with other words:   5 %   
+  searcher's choice as usually done: 100 %   words sealed first: 100 %   private ones only:  81 %   searched with other words:   4 %   
+  suggestion        as usually done:  69 %   words sealed first:   5 %   private ones only:   5 %   searched with other words:   5 %   
+  a leak            as usually done:  73 %   words sealed first:  74 %   private ones only:  48 %   searched with other words:  48 %   
+
+a fair test. One real case is picked right 48 % of the time, on about 7.5 private things
+  a leak in 30 % of cases: 111 cases, pass at 15 right
+  a leak in 10 % of cases: 694 cases, pass at 55 right
+  a leak in 3 % of cases: 6,261 cases, pass at 369 right
+  and it can't tell a leak from cheating or a hidden contact in the same share of cases
+
+hypnosis, 60 students, 20 told each thing: past lives are real and exciting: 17 past lives, may work, may not: 12 past lives, it is nonsense: 2 past lives
+  first against last by luck: 1 in 297,801. A leak shouldn't care what the hypnotist says

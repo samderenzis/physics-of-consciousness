@@ -1,0 +1,26 @@
+column	what it holds
+key	The short name used by the programs
+name	The name on the page
+kind	What sort of thing makes it
+verdict	How the study says it stands
+sections	Sections of the study that work it out
+principle	The idea in one plain sentence
+formula	The core formula, in TeX
+light	Where the light in the picture comes from
+numbers_measured	PHYSICS: numbers someone measured, with the source
+numbers_theory	PHYSICS: numbers that follow from the formula or a textbook
+numbers_estimated	PHYSICS: numbers from one published estimate, whose paper names no measurement
+numbers_chosen	PHYSICS: numbers this study picked by hand
+sources	What the study cites for it
+source_missing	Where a source or a reason is missing
+light_width	Radius of the light in degrees at the start, half way and the end of the play page's slider
+half_size_at	Share of the way, in per cent, at which a light going from 5 to 80 degrees reaches half its final size
+reports_for	WITNESSES: what people report that fits
+reports_against	WITNESSES or a plain gap: what doesn't fit
+nearest	The tunnel it is most easily mixed up with
+sets_apart	What sets it apart from that one
+same_look	Where two can't be told apart by looking
+ask	The one question to put to someone who was there
+data_to_add	Real measurements nearby that could be added
+could_change_verdict	Whether that data could change the verdict
+rank	How much the data is worth adding, 1 is best, empty is not worth it

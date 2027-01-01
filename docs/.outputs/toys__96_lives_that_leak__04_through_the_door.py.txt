@@ -1,0 +1,11 @@
+What can get through: a last word, a habit, never a story
+two lives in one chain, 4,000 random wholes: 0.081 bits in the middle case, 1.37 at most, and never over 2
+  about anything before the last moment: rounding only
+  dull twin, two separate chains: rounding only
+  one person out of 21,000 takes 14.4 bits: 8 perfect crossings, or 177 ordinary ones
+a worn whole, one fork used by one life and then by the next: 1 uses each 0.08 bits, 3 uses each 0.31 bits, 10 uses each 0.81 bits, 30 uses each 1.45 bits, 100 uses each 2.25 bits, 300 uses each 3.02 bits
+  dull twin, no wear: rounding only
+  at 30 uses, one person takes 10 forks that both lives use, if nobody else has used them
+  with others there before: 0 others 1.4502 bits, 10 forks, 1 others 0.1873 bits, 77 forks, 2 others 0.0795 bits, 181 forks, 5 others 0.0196 bits, 732 forks, 10 others 0.0059 bits, 2,447 forks, 20 others 0.0016 bits, 8,866 forks, 50 others 0.0003 bits, 52,018 forks
+  the order of events: left, left, right has chance 0.0833, and right, left, left 0.0833. The wear they leave is the same, so no later life can tell them apart
+  donors: if all who ever lived had worn it alike, 93 % of the wear would be from the dead, and none of it from any one of them

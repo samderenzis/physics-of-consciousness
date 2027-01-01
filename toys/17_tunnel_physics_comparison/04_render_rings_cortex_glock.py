@@ -12,7 +12,9 @@ Three more candidates, rendered so they can be set beside toys 02 and 03.
   * Cortical tunnel (CONTESTED MODEL, Ermentrout & Cowan 1979; Bressloff et
     al. 2001; Blackmore & Troscianko 1989): stripes of activity across V1,
     constant along the angle axis, map through w = ln z to rings evenly
-    spaced in ln r; noise that is uniform on the cortex is magnified near
+    spaced in ln r. The stripes are 2.67 mm wide on the measured map, the middle
+    of one published estimate (toys/_brain_map.py); until version 1.16.0 they
+    were 18 mm, set by hand. Noise that is uniform on the cortex is magnified near
     the fovea, so the centre is brightest; a front of excitation moving out
     across the cortex at constant speed makes the light grow exponentially.
   * Tunnel vision (ESTABLISHED physiology, e.g. G-induced loss of
@@ -24,6 +26,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, rng, savefig  # noqa: E402
+import _brain_map as bm  # noqa: E402
 import importlib.util  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location(
@@ -65,14 +68,17 @@ def photon_ring_image(n):
     return np.interp(bb, grid, prof), grid, prof
 
 
-def cortical_frame(n, front, k=6.0, seed=0):
+def cortical_frame(n, front, seed=0):
     x, y = np.meshgrid(np.linspace(-1, 1, n), np.linspace(-1, 1, n))
     r = np.hypot(x, y) + 1e-6
     w = np.log(r / 1.0)                       # cortical distance from the edge of the field
-    stripes = 0.5 * (1 + np.cos(k * w))
+    stripes = 0.5 * (1 + bm.stripes(90 * r, 0.0, 180 / n))
     active = 1 / (1 + np.exp((w - front) / 0.08))
     g = rng(seed)
-    noise = g.random((n, n)) < 0.002 / r**2   # uniform cortical noise, magnified near the fovea
+    wide = max(1, n // 320)                   # how many dots a speck is across, so that it still shows in a fine picture
+    few = -(-n // wide)
+    grain = np.kron(g.random((few, few)), np.ones((wide, wide)))[:n, :n]
+    noise = grain < 0.002 / r**2              # uniform cortical noise, magnified near the fovea
     img = active * (0.4 + 0.6 * stripes) + 0.15 * stripes + noise
     return np.where(r <= 1, img, np.nan)
 
@@ -84,7 +90,7 @@ def tunnel_vision_frame(n, visible_deg):
 
 
 def main(quick=False):
-    n = 161 if quick else 321
+    n, fine = (161, 321) if quick else (321, 963)           # the brain's rings are finer than the rest
     img, grid, prof = photon_ring_image(n)
     peak_b = grid[np.argmax(prof)]
     print(f"photon ring: brightest at b = {peak_b:.4f} (b_c = {BC:.4f}); centre {prof[0]:.2f} vs ring {prof.max():.2f}")
@@ -99,7 +105,9 @@ def main(quick=False):
     print("cortical tunnel: front at w = " + ", ".join(f"{f}" for f in fronts)
           + " gives a bright centre of radius " + ", ".join(f"{np.exp(f):.2f}" for f in fronts)
           + " of the field: equal cortical steps, exponentially growing light")
-    print(f"cortical rings are evenly spaced in ln r with ratio e^(2pi/k) = {np.exp(2 * np.pi / 6):.2f} between rings")
+    print("cortical rings are evenly spaced on the map, each "
+          f"{bm.ring_ratio():.2f} times the last at the stripe width used ({bm.ring_ratio(bm.STRIPE_LEAST):.2f} to "
+          f"{bm.ring_ratio(bm.STRIPE_MOST):.2f} over the published range)")
     print("tunnel vision: the visible island shrinks (60, 30, 10 deg) as blood flow falls: light SHRINKS")
 
     fig, ax = plt.subplots(3, 3, figsize=(10, 10))
@@ -109,7 +117,7 @@ def main(quick=False):
     ax[0, 1].set(xlabel="b - b_c (outside)", title="brightness piles up at b_c")
     ax[0, 2].axis("off")
     for j, f in enumerate(fronts):
-        ax[1, j].imshow(cortical_frame(n, f), cmap="inferno")
+        ax[1, j].imshow(cortical_frame(fine, f), cmap="inferno")
         ax[1, j].set_title(f"cortical tunnel, front {f}")
     for j, v in enumerate((60, 30, 10)):
         ax[2, j].imshow(tunnel_vision_frame(n, v), cmap="inferno")

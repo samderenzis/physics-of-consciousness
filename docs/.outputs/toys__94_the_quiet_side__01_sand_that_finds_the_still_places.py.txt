@@ -1,0 +1,9 @@
+Sand that finds the still places: when does noise by itself carry things to the quiet side?
+noise 25 times stronger here than there. Share that ends up in the quiet half
+  sand on a shaking plate (a = 0)    96 %, walked out step by step: 97 %
+  swimmers (as 1 / speed)            83 %, walked out step by step: 84 %
+  a bead in heat balance (a = 1)     50 %, measured: no gathering
+the louder this side is, the more are carried off: 1 times: 50 %, 1.5 times: 60 %, 2 times: 67 %, 3 times: 75 %, 5 times: 83 %, 10 times: 91 %, 25 times: 96 %
+  with a body that holds on (firmness 5): 1 times: 8 %, 1.5 times: 23 %, 2 times: 36 %, 3 times: 54 %, 5 times: 72 %, 10 times: 86 %, 25 times: 95 %
+  so the pull is strongest in a loud, healthy body and fades as the body goes quiet: the wrong way round
+the plate: half the sand ends where the shaking is under 0.000, where spread at random it would be under 0.51

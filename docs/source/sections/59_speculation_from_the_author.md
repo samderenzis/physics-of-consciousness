@@ -193,6 +193,22 @@ Sections 33 and 50 ask what the background says about a consciousness-first univ
 - *Taken up in:* [section 74](#74-how-stable-would-it-be-and-what-would-that-mean). The version that fits best is a base that never changes with awareness burning on top of it like a flame. A drug or [a coin flip](#78-does-the-coin-reach-consciousness-or-only-awareness) reaches the flame and not the base.
 - *Cost:* **[P]** a base that never changes can't be told from no base, unless it pushes back on awareness in a way that varies.
 
+**15. Lives that leak.**
+
+> I think lives could leak into one another, if the rest of this picture is right. That might be why some people, children and adults, seem to remember a life that wasn't theirs.
+
+- *What is on record:* **[C]** [section 66](#66-is-there-such-a-thing-as-death) has more than 2,500 cases of young children who tell of a past life, mostly from one university group. They tie for first place there, at 8 of 30. Of adults, 2 to 10 % claim one in surveys, and nobody has checked those claims.
+- *Strongest ordinary explanation:* families who had already met, adults who filled gaps, and a search that went on until something fitted.
+- *What it asks for:* **[P]** most of this section promises that the root goes on and not the person. A leak of memories would be more than that. Something that belongs to one life would have to be kept, and turn up in another.
+- *Taken up in:* [section 96](#96-lives-that-leak). A leak can come out of one shared thing by itself. Then the living should leak into each other first, and hardly any case on file is of someone who was still alive.
+
+**16. Noise on both sides.**
+
+> There may be a lot of noise on this side of the tunnel because of human biology, and the opposite on the other side. Or both sides may be noisy in some way. I don't know how it would work, but it may have something to do with remote viewing too.
+
+- *Taken up in:* [section 94](#94-the-quiet-side), with a quiet far side, and [section 95](#95-both-sides-noisy), with noise on both. A quiet far side makes a tunnel that still stands, if there is a glow for the quiet to uncover.
+- *The remote viewing half:* **[C]** studies from 2009 to 2018 show no clear gain from making people quieter. **[P]** Getting something *through* the noise would make the brain a receiver, which statement 6 sets aside. Section 95 has a form in which nothing is received.
+
 **What the idea would have to say.** Sections [86](#86-where-the-authors-theory-has-to-choose) to [88](#88-a-question-sheet-for-the-way-there-and-back) work out what this idea would have to say before a test could sink it. The versions there are the study's. Everything turns on whether something from the fundamental ever comes back up and changes what people know or do. The author hasn't decided, so both forms are kept side by side.
 
 ### Core formula

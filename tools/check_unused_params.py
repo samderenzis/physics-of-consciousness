@@ -81,6 +81,8 @@ def names_read(tree):
     for sub in ast.walk(tree):
         if isinstance(sub, ast.Name) and isinstance(sub.ctx, ast.Load):
             read.add(sub.id)
+        elif isinstance(sub, ast.Attribute) and isinstance(sub.ctx, ast.Load) and isinstance(sub.value, ast.Name):
+            read.add(sub.attr)                              # a shared module's constant, read as bm.RAYS
     return read
 
 

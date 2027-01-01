@@ -9,7 +9,7 @@ model says is happening. The inside views are in tunnel_views.py and share their
 import textwrap
 
 import tunnel_views as T
-from tunnel_views import np, rng, toy
+from tunnel_views import bm, np, rng, toy
 
 GROUND, PANEL, INK, SOFT = "#0d0a17", "#171226", "#f1edf9", "#b3a9cc"
 LIGHT, WALL, FAINT, YOU, COOL = "#ffb648", "#9a7ff0", "#4d4270", "#ffffff", "#7fd6e8"
@@ -92,28 +92,29 @@ def sheet(ax, img, title="the brain's map of sight"):
 
 
 def map_grid(rows=240, cols=460):
-    """Points on the sheet: x is the logarithm of the angle from the middle of sight, y the way round."""
-    return np.meshgrid(np.linspace(np.log(0.05), 0, cols), np.linspace(-np.pi, np.pi, rows))
+    """Points on the sheet: x is the place on the map, from 4.5 degrees to the rim of sight, and y the way round."""
+    return np.meshgrid(np.linspace(bm.along(4.5), 0, cols), np.linspace(-np.pi, np.pi, rows))
 
 
 def brain_wave(ax, u):
     w, _ = map_grid()
-    front = np.log(T.wave_edge(u) / 90)
-    stripes = 0.5 * (1 + np.cos(6 * w))
+    front = bm.along(T.wave_edge(u))
+    stripes = 0.5 * (1 + np.cos(bm.K * w))
     sheet(ax, (0.30 + 0.62 * stripes) / (1 + np.exp((w - front) / 0.05)) + 0.10 * stripes)
-    x = np.interp(front, [np.log(0.05), 0], SHEET[:2])
+    x = np.interp(front, [bm.along(4.5), 0], SHEET[:2])
     ax.annotate("", (min(x + 2.2, 7.6), 0), (x + 0.2, 0), arrowprops={"arrowstyle": "-|>", "color": YOU, "lw": 2.5})
     say(ax, min(x + 1.4, 5.0), 0.8, "the wave", YOU)
 
 
 def funnel(ax, u):
-    _, f = map_grid()
-    sheet(ax, 0.08 + 0.62 * (0.5 + 0.5 * np.cos(8 * f - 2 * np.pi * u)) ** 1.5)
+    _, f = map_grid(rows=600)
+    sheet(ax, 0.08 + 0.62 * (0.5 + 0.5 * np.cos(bm.RAYS * f - 2 * np.pi * u)) ** 1.5)
 
 
 def spiral(ax, u):
-    w, f = map_grid()
-    sheet(ax, 0.06 + 0.72 * (0.5 + 0.5 * np.cos(6 * w + 4 * f - 4 * np.pi * u)) ** 1.6)
+    w, f = map_grid(rows=600)
+    arms = 24                                                  # as in tunnel_views.spiral
+    sheet(ax, 0.06 + 0.72 * (0.5 + 0.5 * np.cos(np.sqrt(bm.K ** 2 - arms ** 2) * w + arms * f - 4 * np.pi * u)) ** 1.6)
 
 
 def rising_noise(ax, u):
@@ -127,12 +128,13 @@ def rising_noise(ax, u):
 
 def many_maps(ax, u):
     p = u
+    across = bm.K * (bm.along(80) - bm.along(5)) / 13.2        # the map of sight from 5 to 80 degrees; the other two are drawn alike
     names = (("your sight", ("middle", "edge")), ("pitch", ("low", "high")), ("your past", ("this week", "childhood")))
     for k, (name, (lo, hi)) in enumerate(names):
         y = 2.9 - 2.9 * k
-        x = np.linspace(-6.6, 6.6, 300)[None, :]
+        x = np.linspace(-6.6, 6.6, 900)[None, :]
         front = -6.6 + 13.2 * p
-        img = (0.25 + 0.55 * (0.5 + 0.5 * np.cos(1.9 * (x - front)))) / (1 + np.exp((x - front) / 0.12)) + 0.05
+        img = (0.25 + 0.55 * (0.5 + 0.5 * np.cos(across * (x - front)))) / (1 + np.exp((x - front) / 0.12)) + 0.05
         ax.imshow(img, extent=(-6.6, 6.6, y - 0.62, y + 0.62), cmap="inferno", vmin=0, vmax=1, aspect="auto", zorder=1)
         say(ax, -6.6, y + 1.0, name, INK, ha="left")
         say(ax, -6.6, y - 1.05, lo, SOFT, ha="left", size=SIZE - 2)
@@ -658,3 +660,107 @@ def thin_slice(ax, u):
     ax.scatter(x[kept], y[kept], s=46, color=LIGHT, zorder=3)
     you(ax, 0.35, 0.0, label=False)
     say(ax, 0, 4.35, "your world is only the strip", INK)
+
+
+# --- three more (section 93) ------------------------------------------------------------------------------------
+def own_motion(ax, u):
+    """The votes of 57 cells, all firing alike. The bright part of each bar is how hard they fire so far."""
+    rows = (("cells for out", 24 + 16, LIGHT), ("cells for turning", 9, SOFT), ("cells for in", 4 + 4, COOL))
+    for k, (name, n, colour) in enumerate(rows):
+        y = 2.3 - 1.75 * k
+        ax.fill_between([-1.2, -1.2 + n * 0.2], y - 0.48, y + 0.48, color=colour, alpha=0.22, lw=0, zorder=2)
+        ax.fill_between([-1.2, -1.2 + n * 0.2 * u], y - 0.48, y + 0.48, color=colour, lw=0, zorder=3)
+        say(ax, -1.6, y, name, INK, ha="right")
+        say(ax, -1.2 + n * 0.2 + 0.25, y, f"{n}", SOFT, ha="left", size=SIZE - 2)
+    say(ax, 0, 4.15, "all fire alike, so the most win", SOFT)
+    ax.annotate("", (0.4 + 5.6 * u, -3.5), (-1.2, -3.5), arrowprops={"arrowstyle": "-|>", "color": YOU, "lw": 6, "mutation_scale": 28}, zorder=5)
+    say(ax, -1.6, -3.5, "you feel", YOU, ha="right")
+
+
+def shiny_pipe(ax, u):
+    """The straight way to the light, and the ways with one and two bounces."""
+    r, end = 1.9, 6.0
+    x = np.linspace(-9, end, 50)
+    tube(ax, x, np.full(50, r), rings=9, lean=0.2)
+    glow(ax, end, XW, -r, r, power=0.2, top=0.9)
+    me = -6.4 + 9.6 * u
+    span = end - me
+    for hits, alpha in ((0, 1.0), (1, 0.8), (2, 0.6)):
+        for s in (-1, 1):
+            if hits == 0:
+                ax.plot([me, end], [0, s * 0.8 * r], color=LIGHT, lw=2.2, zorder=6)
+                continue
+            piece = span / (2 * hits)                          # the wall is met at 1, 3, 5 ... pieces along
+            xs = [me] + [me + piece * (2 * k + 1) for k in range(hits)] + [end]
+            ys = [0] + [s * r * (-1) ** k for k in range(hits)] + [0]
+            ax.plot(xs, ys, color=LIGHT, lw=1.7, alpha=alpha, zorder=6)
+    you(ax, me, label=False)
+    say(ax, me, -2.75, "you", YOU)
+    say(ax, 0, 3.7, "one light, seen by many ways", INK)
+
+
+def whirlpool(ax, u):
+    """The funnel lying on its side: the still surface at the left, the mouth at the right."""
+    t = toy(93, 3)
+    at = lambda z: -7.0 + 12.4 * z / t.DEEP
+    z = np.linspace(t.DEEP / 60, t.DEEP, 600)
+    wide = 1.05 * t.funnel(z)
+    ax.fill_between(at(z), -wide, wide, color=WALL, alpha=0.13, lw=0, zorder=2)
+    glow(ax, at(t.DEEP), XW, -1.05, 1.05, power=0.2, top=0.9)
+    turn = np.linspace(0, t.swirl_over_drain() * np.log(10), 1600)
+    r = 10 * np.exp(-turn / t.swirl_over_drain())
+    y, front = 1.05 * r * np.cos(turn - 6 * u), np.sin(turn - 6 * u) > 0
+    for part, a in ((front, 0.95), (~front, 0.3)):
+        ax.plot(at(t.DEEP / r ** 2), np.where(part, y, np.nan), color=COOL, lw=2, alpha=a, zorder=3)
+    for s in (-1, 1):
+        ax.plot(at(z), s * wide, color=WALL, lw=2.6, zorder=4)
+    you(ax, at(T.pool_depth(u)), label=False)
+    say(ax, max(at(T.pool_depth(u)), -5.6), -2.9, "you", YOU)
+    say(ax, 1.6, 3.7, "the water spins as it drains", COOL)
+    say(ax, 6.0, -2.4, "the mouth", LIGHT)
+
+
+# --- noise on one side, and on both (sections 94 and 95) ---------------------------------------------------------
+def shaking(x, size, seed, k=3.0):
+    """A line that shakes as hard as the noise is strong at each place."""
+    z = T.ndimage.gaussian_filter1d(rng(seed).normal(size=len(x)), k)
+    return z / z.std() * size
+
+
+def quiet_side(ax, u):
+    """Your noise over the even glow. As the noise shrinks, the glow is no longer hidden."""
+    x = np.linspace(-7, 7, 1600)
+    level = 25.0 ** -u
+    ax.fill_between([-7, 7], -0.5, 0.5, color=LIGHT, alpha=0.9, lw=0, zorder=2)
+    for k in range(3):
+        ax.plot(x, shaking(x, 2.4 * level, 940 + k + int(40 * u)), color=COOL, lw=1.3, alpha=0.75, zorder=3)
+    say(ax, 0, 4.0, "your body's noise", COOL)
+    say(ax, 0, -3.7, "an even glow, always there", LIGHT)
+
+
+def quiet_between(ax, u):
+    """Two noises with a calm place between them, and where you are."""
+    x = np.linspace(-7, 7, 2200)
+    quiet = toy(95, 1).quieter((x + 7) / 14)
+    for k in range(3):
+        ax.plot(x, shaking(x, 1.35 / quiet, 950 + k + int(40 * u)), color=COOL, lw=1.3, alpha=0.75, zorder=3)
+    you(ax, -7 + 14 * u, 0, label=False)
+    say(ax, -7 + 14 * u, -1.5 if 0.25 < u < 0.75 else -3.3, "you", YOU)
+    say(ax, -4.6, 4.1, "your noise", COOL)
+    say(ax, 4.6, 4.1, "its noise", COOL)
+
+
+def two_halves(ax, u):
+    """Two noisy halves, each the other turned over, joined by a neck as wide as the noise is strong."""
+    p = T.linked_noise(u)
+    x = np.linspace(-7, 7, 700)
+    r = np.sqrt((2.6 * p) ** 2 + (0.42 * x) ** 2)
+    tube(ax, x, r, rings=8)
+    glow(ax, 0.0, XW, -2.6 * p, 2.6 * p, power=0.7, top=0.8)
+    s = np.linspace(0.15, 6.8, 900)
+    wave = shaking(s, 1.0, 960) * p * 0.75 / np.sqrt(0.35 + s)
+    ax.plot(-s, wave, color=COOL, lw=1.5, zorder=6)
+    ax.plot(s, -wave, color=YOU, lw=1.5, zorder=6)
+    say(ax, -4.4, 4.2, "this side's noise", COOL)
+    say(ax, 4.4, 4.2, "the same, turned over", YOU)
+    say(ax, 0, -4.2, "the neck: how strongly they're linked", WALL)

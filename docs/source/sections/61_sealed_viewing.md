@@ -106,6 +106,8 @@ $$\varepsilon_{\text{future eyes}}=\varepsilon_0\ S\ e^{-t/\tau},\qquad \varepsi
 - **[P]** **What counts against it:** 537 or fewer. That rules out a strong ability (60 % right) in that viewer. A 55 % ability would still slip past about one time in five, and something as faint as 51.5 % would need about 2,950 sessions.
 - **[P]** **What would void it:** a decoy score of 538 or more, which means the draw or the scoring is broken.
 
+**Two viewers, added in version 1.17.0.** If two people were linked with nothing received, their *mistakes* should match. Seal two of them apart with the same sixteen pictures. Luck gives the same choice in 6.25 % of double sessions, and a link of 10 % would show in 100 of them, with a pass at 13 ([section 95](#95-both-sides-noisy), toy 95.5).
+
 ### Predictions and falsifiers
 
 - **[P]** **Sealed viewing.** 538 or more right of 1,000. **Falsifier:** 537 or fewer in 250 sessions, and again in a second person who did well at first.

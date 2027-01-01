@@ -1,0 +1,19 @@
+Nearest look-alikes: each new tunnel beside the old one it is easiest to mistake it for
+share of the trip gone when the light is half its final size, all from 5 to 80 degrees
+  shiny pipe                         97 %
+  matt pipe, or the squeezed link    91 %
+  whirlpool                          93 %
+  throat with a wind                 98 %
+  the brain's wave                   74 %
+widest gap between two growing lights, in degrees
+  shiny pipe and matt pipe, or the squeezed link: 25
+  whirlpool and throat with a wind: 28
+  whirlpool and matt pipe, or the squeezed link: 8
+  shiny pipe and throat with a wind: 15
+  shiny pipe and the brain's wave: 45
+where the rings sit, in degrees
+  shiny pipe         3.8, 11.3, 18.4, 25.0, 31.0   second gap over first: 0.95
+  squeezed link      3.8, 11.3, 18.4, 25.0, 31.0   second gap over first: 0.95
+  the brain's wave   3.8, 10.9, 31.0, 88.3   second gap over first: 2.85
+turn the brain up: bright middle of 'moving by itself' 25, 16, 12, 9 degrees; of 'static in the middle' 46, 64, 90, 90
+  one shrinks and the other grows

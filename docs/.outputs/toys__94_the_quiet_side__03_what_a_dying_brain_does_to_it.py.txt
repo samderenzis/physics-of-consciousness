@@ -1,0 +1,15 @@
+What a dying brain does to it: the light behind the static, driven by published recordings
+heart stopped for 60 s: the light passes 5 degrees at 21 s and falls below it again at 107 s
+heart stopped for 60 s: the light passes 20 degrees at 27 s and falls below it again at 77 s
+heart stopped for 60 s: the light passes 40 degrees at 30 s and falls below it again at 62 s
+  opening from 2 to 40 degrees takes 13 s, closing takes 63 s
+  if the rhythms take 60 s to return, closing takes 50 s
+  if the rhythms take 90 s to return, closing takes 75 s
+  the opening, as a film                       TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+a stop of 20 s: the light never gets past 4 degrees. Of 10 s: 1
+a surge before the fall: how large is the light then?
+    2 times the power: 0.5 degrees
+   10 times the power: gone
+  391 times the power: gone
+if the cells that carry the glow go quiet too (0 not at all, 1 as much as the noise)
+  0: 43 deg, 0.25: 19 deg, 0.5: 8 deg, 0.75: 3 deg, 1: 1 deg

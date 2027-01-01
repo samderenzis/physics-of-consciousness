@@ -33,7 +33,7 @@ program or the lines of arithmetic that produced it, and no further.
 
 **The constructions in Part III are not findings and are not peer reviewed, and Part IV is play.** They are labelled **Proposed here** throughout. Their purpose is to make a vague idea precise enough to be wrong, and that is all a reader should take from them.
 
-**The synthesis grid is a judgement.** Its 785 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
+**The synthesis grid is a judgement.** Its 827 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
 
 **Labels are this study's calls.** Nobody else has reviewed them. The label table under the abstract defines what each one claims, so a reader can disagree with a specific label rather than with the scheme.
 

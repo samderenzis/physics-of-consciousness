@@ -1,0 +1,13 @@
+A wheel that noise turns: what could carry you across, hold you here while you are well, and bring you back?
+drive, as a share of the free speed: well -0.45, as loud as the far side +0.00, silent +0.36
+while well: at home or one hop from it 83 % of the time
+heart stopped for 60 s: the drive points out from 23 s to 97 s, 37 s after the heart is going again
+  farthest, on average, 23 hops out at 97 s; home again at 159 s for the middle person, and by 300 s for 100 %
+rival, a far side always exactly as loud as you, 75 s with no wall: +0.3 hops on average, give or take 7. No direction
+how loud is the far side, as a share of a healthy body, and what follows
+   1.5: you'd be carried off while well
+     1: out for 120 s, then home
+   0.5: out for 101 s, then home
+   0.2: out for 75 s, then home
+  0.08: out for 49 s, then home
+  0.03: nothing would ever happen

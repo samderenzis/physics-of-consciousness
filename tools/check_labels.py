@@ -28,7 +28,7 @@ CLAIM_HEADINGS = ("Extrapolated properties", "Extrapolation", "Predictions", "Ev
                   "Physics the mechanism rests on", "Empirical support")
 LABEL = re.compile(r"\*\*\[(?:E|C|S|P|C/S)\]\*\*|\*\*(?:Established|Contested|Speculative|Proposed here)\b")
 ITEM = re.compile(r"\s*(?:[-*]|\d+\.) ")
-FIRST, LAST = 1, 92
+FIRST, LAST = 1, 97
 
 
 def scan():

@@ -77,6 +77,7 @@ def test_the_tunnel_page_says_what_the_list_says():
             assert p[k] == r[k]
         for k in ("note", "inside", "side", "verdict"):
             assert p[k] == maker.plain(r[k]), r["key"]
+        assert p["apart"] == [maker.F[r["key"]]["alike"], *maker.tunnel_apart(r["key"])[:3]] and p["glow"] == maker.tunnel_apart(r["key"])[3]
         assert p["sections"] == r["sections"].split() and len(p["frames"]) == maker.STEPS
         if p["light"]:
             for u, seen in zip(maker.places(), p["light"]):

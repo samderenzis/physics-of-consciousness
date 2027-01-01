@@ -1,0 +1,22 @@
+A shiny pipe: one light seen again and again in a smooth round wall
+share of light a smooth glassy wall sends back, by how steeply the light meets it
+   1 degrees: 90 %
+   3 degrees: 74 %
+  10 degrees: 39 %
+  30 degrees: 9 %
+  90 degrees: 4 %
+rings from 15 radii away end at 3.8, 11.3, 18.4, 25.0, 31.0 degrees. Gaps 7.5, 7.1, 6.6, 5.9: the rings of the squeezed link (toy 76.2), to the last digit
+  smooth wall                                  TUNNEL in 38 of 40 frames, light radius 7.2 to 43.5 deg, grows
+  dull: matt black wall                        TUNNEL in 38 of 40 frames, light radius 3.8 to 43.5 deg, grows
+the glow against the opening itself, in degrees from the middle
+   15 radii away: opening 3.81, glow 7.39
+   60 radii away: opening 0.95, glow 3.72
+  240 radii away: opening 0.24, glow 1.86
+  four times nearer makes the opening 4 times wider and the glow 2.00 times: it opens as a square root
+other walls, same walk
+  barely denser than air, index 1.1            TUNNEL in 38 of 40 frames, light radius 4.7 to 43.5 deg, grows
+  water, index 1.33                            TUNNEL in 38 of 40 frames, light radius 6.6 to 43.5 deg, grows
+  glass, index 1.5                             TUNNEL in 38 of 40 frames, light radius 7.2 to 43.5 deg, grows
+  diamond, index 2.4                           TUNNEL in 38 of 40 frames, light radius 7.8 to 43.5 deg, grows
+  glass, eye halfway to the wall               TUNNEL in 38 of 40 frames, light radius 7.7 to 41.0 deg, grows
+length, wall and place of the eye by dice: 300 of 300 make a tunnel, 300 grow

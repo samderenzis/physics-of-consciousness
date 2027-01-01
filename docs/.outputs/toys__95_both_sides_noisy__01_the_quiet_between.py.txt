@@ -1,0 +1,9 @@
+The quiet between: noise here, noise there, and the way is the calm part
+walkers set off from this side. After a long time 90 % are in the middle third, 5 % on the far side, 5 % still here
+  with noise on this side only: 10 % in the middle third, 89 % on the far side
+  from the very middle, as many steps later 90 % haven't left the middle third
+the whole crossing: the light opens to 40 degrees half way and is back at 1 at the end
+  right across                                 TUNNEL in 40 of 40 frames, light radius 1.7 to 1.7 deg, does not grow
+  as far as the middle, and staying            TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+  dull: noise on this side only                TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+both noises by dice: 300 of 300 make a tunnel, 102 grow and stay grown

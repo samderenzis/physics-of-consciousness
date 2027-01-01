@@ -1,5 +1,5 @@
 photon ring: brightest at b = 2.5981 (b_c = 2.5981); centre 1.00 vs ring 9.22
 sub-ring offsets b - b_c at swept angle 2pi, 3pi, 4pi: 8.22e-02, 3.31e-03, 1.40e-04; ratios 0.040, 0.042 (theory e^-pi = 0.043)
 cortical tunnel: front at w = -2.0, -1.0, -0.3 gives a bright centre of radius 0.14, 0.37, 0.74 of the field: equal cortical steps, exponentially growing light
-cortical rings are evenly spaced in ln r with ratio e^(2pi/k) = 2.85 between rings
+cortical rings are evenly spaced on the map, each 1.17 times the last at the stripe width used (1.15 to 1.20 over the published range)
 tunnel vision: the visible island shrinks (60, 30, 10 deg) as blood flow falls: light SHRINKS

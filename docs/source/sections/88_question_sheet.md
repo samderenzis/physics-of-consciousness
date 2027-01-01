@@ -86,6 +86,10 @@ On made-up worlds with 200 people the sheet named the right one 99 times in 100.
 
 **Where it conflicts.** With reading published collections as they stand. Where one list has been asked of everybody with no made-up items, the yeses can't be weighed.
 
+**Added in version 1.16.0.** [Section 93](#93-three-more-tunnels) has three questions that would part its tunnels from their look-alikes. Did you feel yourself moving before you saw anything? Were the walls turning? Did the rings look like copies of the light? They aren't on the sheet yet, because its numbers were worked out without them.
+
+**Added in version 1.17.0.** Sections [94](#94-the-quiet-side) and [95](#95-both-sides-noisy) add three more, and they aren't on the sheet either. As the light grew, did the static grow with it or go away? Was the edge of the light soft, sharp or ringed? Was the noise loudest right at the border? [Section 96](#96-lives-that-leak) adds two. Did you remember a life that wasn't yours, during it or since? As far as you know, was that person dead or living?
+
 ### Toys
 
 <!-- TOYS 88 -->

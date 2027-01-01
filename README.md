@@ -1,47 +1,58 @@
 # Physics and the origin of consciousness
 
-**Why do some people who come close to death see a tunnel with a light in it?**
+**Where does consciousness come from, and what can physics say about it?**
 
-This study built 36 ways to make one, each from its own formula. So far 10 still stand, 8 work with a catch, and 18 have
-failed. It's a working draft, written with AI assistance and not peer reviewed. It treats 92 ideas about the mind the same
-way: make the best case, try to break it, and say what broke.
+This is a playground for ideas about consciousness. It takes 97 of them, from brain theories and black holes to
+telepathy and near-death experiences, and treats each one the same way: make the best case for it, work out what would
+have to be true, try to break it, and say what broke. It's a working draft, written with AI assistance and not peer
+reviewed.
+
+**A good place to start: why do some people who come close to death see a tunnel with a light in it?** The study
+built 42 ways to make one, each from its own formula. So far 12 still stand, 11 work with a catch, and 19 have failed.
 
 <a href="https://samderenzis.github.io/physics-of-consciousness/tunnels-to-play-with.html"><img src="figures/tunnels/going_in.gif" width="600" alt="Three ways in, one after another, each seen from inside and from the side. The brain's wave is still standing, the wormhole works with a catch, and the black hole didn't hold up"></a>
 
-### [▶ Slide down all 36 yourself](https://samderenzis.github.io/physics-of-consciousness/tunnels-to-play-with.html)
+### [▶ Slide down all 42 yourself](https://samderenzis.github.io/physics-of-consciousness/tunnels-to-play-with.html)
 
 It opens in your browser, on a phone or a computer, with nothing to install.
 
 When you're done, try [The sliver and the whole](https://samderenzis.github.io/physics-of-consciousness/sliver-to-play-with.html):
 choose how big a small part of something vast is and where it sits, and see when its moments are richer than the whole's.
-It's a made-up world to try an idea in, not proof of it. There are [four more things to play
+It's a made-up world to try an idea in, not proof of it. There are [five more things to play
 with](https://samderenzis.github.io/physics-of-consciousness/) too.
 
 *The black hole failed mainly because its light shrinks as you go in. In the one collection of accounts known to have
 counted this, 22 of 30 people said that the light grew.*
 
-**Working draft v1.15.2, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft). [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
+**Working draft v1.17.0, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft). [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 No human specialist has checked it. Every claim says how well it is supported.
 
 ## What turned up
 
+- **A mind could fall into a giant black hole and not notice the edge.** At the one in the middle of our galaxy, you would
+  have about 28 more seconds to think. What happens then depends on which theory of consciousness is right
+  ([section 16](study/16-black-hole.md)).
+- **One made-up mind splits the theories of consciousness.** It was put into twelve states, and each theory had to say
+  whether anything was felt. The brain theories agreed in 7. What divides them best is a mind that is awake with nothing in
+  it: some say it is fully conscious, and others say nobody is there ([section 85](study/85-one-mind-many-judges.md)).
+- **The author's own theory was put to the test, and won nothing:** 0 wins, 3 losses and 1 tie. The core of it couldn't be
+  tested as it is worded ([section 67](study/67-our-own-test.md)).
 - **Lottery crowds don't seem to sense what is coming.** Two lotteries, about 31 billion tickets, and no sign that people
   lean toward the numbers about to be drawn. A shared lean of 1 % a ball is ruled out, and a smaller one isn't.
-  [Read the short paper](papers/lottery/README.md), with everything you need to repeat it.
+  [Read the short paper](papers/lottery/README.md), with everything you need to repeat it. It's also a
+  [preprint on rxiVerse, 2612.0057](https://rxiverse.org/abs/2612.0057), not peer reviewed.
 - **A hundred people can look telepathic with no telepathy at all.** Each has to find their own number in half of a
   hundred boxes, without a word. By luck, all hundred would almost never manage it. With one simple plan they do, 31 % of
   the time ([section 81](study/81-play-crowds.md)).
 - **A plain faint does part of what a near-death experience does.** Of 22 volunteers who were made to faint, 16 felt
   outside their body and 8 felt one with everything. Two saw a light. None met a border or the dead
   ([section 89](study/89-birthmarks.md)).
-- **A spirit board can spell words that nobody meant.** In a model with four hands on the pointer, half of the messages
-  were real words that none of the four had in mind ([section 81](study/81-play-crowds.md)).
-- **The author's own theory was put to the test, and won nothing:** 0 wins, 3 losses and 1 tie. The core of it couldn't be
-  tested as it is worded ([section 67](study/67-our-own-test.md)).
 
 <details>
-<summary><b>Four more</b></summary>
+<summary><b>Five more</b></summary>
 
+- **A spirit board can spell words that nobody meant.** In a model with four hands on the pointer, half of the messages
+  were real words that none of the four had in mind ([section 81](study/81-play-crowds.md)).
 - **A small part can have richer moments than its whole,** and never notice its own gaps. In one made-up world, four
   places out of 120 had 6.9 times the news in each moment that the whole had
   ([section 84](study/84-what-consciousness-is.md)).
@@ -55,12 +66,42 @@ No human specialist has checked it. Every claim says how well it is supported.
 
 </details>
 
-## All 36 tunnels
+## Where would you like to go in?
 
-[![All 36 tunnels seen from inside, in three groups: 10 still stand, 8 work with a catch, 18 have failed](figures/tunnels/all_at_once.png)](study/every-tunnel.md)
+| If this is you | Start here |
+| --- | --- |
+| **I'm new to all of this** | [Start here](study/start-here.md), a short guide with three good first pages |
+| **I came for the big question** | [Where the theories of consciousness meet, and where they clash](study/synthesis.md) |
+| **Something happened to me** | [What the witnesses say](study/68-what-the-witnesses-say.md), and [how to write down your own](study/about.md#if-you-have-seen-something-yourself) so that it counts |
+| **I have a question** | [Find your idea](study/find-your-idea.md): 343 plain questions, each with the page that takes it apart |
+| **I like physics** | [What happens to a mind that falls into a black hole](study/16-black-hole.md), and [known formulas with one new term each](study/56-basic-formulas.md) |
+| **I want the brain theories** | [One made-up mind, set before ten of them](study/85-one-mind-many-judges.md) |
+| **I want to argue with it** | [What is still wrong](study/open-checks.md), [what it can't do](study/limitations.md), and [every claim with its source](study/claims.md) |
+| **I write code, or I am an AI** | [AGENTS.md](AGENTS.md) |
+
+<details>
+<summary><b>Run one of the 485 programs in a minute</b></summary>
+
+```bash
+pip install numpy matplotlib scipy
+python run_toys.py 81/02 -v
+```
+
+This is the hundred people and the boxes. In a few seconds it prints their chance by luck, `8e-31`, and their chance with
+the plan, `31.2%`. Then it shows the trick: each person alone is still right only half the time. The plan makes them fail
+together. All 485 programs work like this one. Change a number and run it again.
+
+</details>
+
+## All 42 tunnels
+
+[![All 42 tunnels seen from inside, in three groups: 12 still stand, 11 work with a catch, 19 have failed](figures/tunnels/all_at_once.png)](study/every-tunnel.md)
 
 Tap the picture to see each one from inside and from its side. Still standing only means that nothing has sunk it yet, and
-ten can't all be right. The brain's wave has by far the most support, and most of the others are guesses that nobody has tested.
+twelve can't all be right. The brain's wave has by far the most support, and most of the others are guesses that nobody has tested.
+
+Most of the numbers behind them were chosen by us, and in 14 of the 16 ways through we put the light at the end ourselves.
+[Where each tunnel comes from](study/tunnel-sources.md) says which is which, and what sets each one apart from its look-alikes.
 
 <details>
 <summary><b>Each one by name</b></summary>
@@ -81,6 +122,8 @@ ten can't all be right. The brain's wave has by far the most support, and most o
 <a href="study/every-tunnel.md#a-walk-in-its-own-wake"><img src="figures/tunnels/card_own_wake.png" width="107" alt="A walk in its own wake: didn't hold up, nothing to see"></a>
 <a href="study/every-tunnel.md#lost-bearings"><img src="figures/tunnels/card_lost_bearings.png" width="107" alt="Lost bearings: didn't hold up, no light"></a>
 <a href="study/every-tunnel.md#the-last-two-points"><img src="figures/tunnels/card_two_points.png" width="107" alt="The last two points: still standing, is something behind you?"></a>
+<a href="study/every-tunnel.md#moving-by-itself"><img src="figures/tunnels/card_own_motion.png" width="107" alt="Moving by itself: didn't hold up, the light shrinks"></a>
+<a href="study/every-tunnel.md#light-behind-the-static"><img src="figures/tunnels/card_quiet_side.png" width="107" alt="Light behind the static: still standing, it is a glow we put there"></a>
 </p>
 
 **A way through:** a real shape, so it has a side.
@@ -92,12 +135,16 @@ ten can't all be right. The brain's wave has by far the most support, and most o
 <a href="study/every-tunnel.md#a-throat-with-a-wind"><img src="figures/tunnels/card_wind.png" width="107" alt="A throat with a wind: still standing, adds pull and sound"></a>
 <a href="study/every-tunnel.md#two-drops-merging"><img src="figures/tunnels/card_drops.png" width="107" alt="Two drops merging: didn't hold up, no way back"></a>
 <a href="study/every-tunnel.md#space-coming-apart"><img src="figures/tunnels/card_coming_apart.png" width="107" alt="Space coming apart: still standing, it closes behind you"></a>
-<a href="study/every-tunnel.md#the-budding-world"><img src="figures/tunnels/card_budding.png" width="107" alt="The budding world: works, with a catch, the light hardly grows"></a>
-<a href="study/every-tunnel.md#the-one-doorway"><img src="figures/tunnels/card_doorway.png" width="107" alt="The one doorway: works, with a catch, the light doesn't grow"></a>
+<a href="study/every-tunnel.md#the-budding-world"><img src="figures/tunnels/card_budding.png" width="107" alt="The budding world: works, with a catch, the light only jumps about"></a>
+<a href="study/every-tunnel.md#the-one-doorway"><img src="figures/tunnels/card_doorway.png" width="107" alt="The one doorway: works, with a catch, the light only jumps about"></a>
 <a href="study/every-tunnel.md#the-last-road"><img src="figures/tunnels/card_last_road.png" width="107" alt="The last road: didn't hold up, its bends hide the light"></a>
 <a href="study/every-tunnel.md#cracks-in-the-freeze"><img src="figures/tunnels/card_crack.png" width="107" alt="Cracks in the freeze: works, with a catch, the light doesn't grow"></a>
 <a href="study/every-tunnel.md#the-squeezed-link"><img src="figures/tunnels/card_squeezed_link.png" width="107" alt="The squeezed link: still standing, a steady pull"></a>
 <a href="study/every-tunnel.md#open-both-ways"><img src="figures/tunnels/card_open_both_ways.png" width="107" alt="Open both ways: didn't hold up, hardly anyone returns by it"></a>
+<a href="study/every-tunnel.md#a-shiny-pipe"><img src="figures/tunnels/card_shiny_pipe.png" width="107" alt="A shiny pipe: works, with a catch, a plain pipe does it too"></a>
+<a href="study/every-tunnel.md#a-whirlpool"><img src="figures/tunnels/card_whirlpool.png" width="107" alt="A whirlpool: still standing, it has to turn"></a>
+<a href="study/every-tunnel.md#the-quiet-between"><img src="figures/tunnels/card_quiet_between.png" width="107" alt="The quiet between: works, with a catch, the light closes again"></a>
+<a href="study/every-tunnel.md#two-halves-of-one-silence"><img src="figures/tunnels/card_two_halves.png" width="107" alt="Two halves of one silence: works, with a catch, both sides must also touch"></a>
 </p>
 
 **Only light, bent or squeezed:** no tube at all.
@@ -125,32 +172,6 @@ ten can't all be right. The brain's wave has by far the most support, and most o
 
 </details>
 
-## Where would you like to go in?
-
-| If this is you | Start here |
-| --- | --- |
-| **I'm new to all of this** | [Start here](study/start-here.md), a short guide with three good first pages |
-| **Something happened to me** | [What the witnesses say](study/68-what-the-witnesses-say.md), and [how to write down your own](study/about.md#if-you-have-seen-something-yourself) so that it counts |
-| **I have a question** | [Find your idea](study/find-your-idea.md): 332 plain questions, each with the page that takes it apart |
-| **I like physics** | [Known formulas with one new term each](study/56-basic-formulas.md) |
-| **I want the brain theories** | [One made-up mind, set before ten of them](study/85-one-mind-many-judges.md) |
-| **I want to argue with it** | [What is still wrong](study/open-checks.md), [what it can't do](study/limitations.md), and [every claim with its source](study/claims.md) |
-| **I write code, or I am an AI** | [AGENTS.md](AGENTS.md) |
-
-<details>
-<summary><b>Run one of the 460 programs in a minute</b></summary>
-
-```bash
-pip install numpy matplotlib scipy
-python run_toys.py 81/02 -v
-```
-
-This is the hundred people and the boxes. In a few seconds it prints their chance by luck, `8e-31`, and their chance with
-the plan, `31.2%`. Then it shows the trick: each person alone is still right only half the time. The plan makes them fail
-together. All 460 programs work like this one. Change a number and run it again.
-
-</details>
-
 ## How you could help
 
 - **If you have been in the tunnel:** as the light grew, did anything pass by at your sides? And was there anything behind
@@ -166,7 +187,7 @@ together. All 460 programs work like this one. Change a number and run it again.
 
 ## How far to trust it
 
-The record holds 172 corrections so far. Each one says what the study claimed, what it says now, and whether the
+The record holds 179 corrections so far. Each one says what the study claimed, what it says now, and whether the
 conclusion survived. [Read them all](study/running.md#corrections), or see [how the study checks itself](study/about.md).
 
 What the author thinks is kept apart, in [section 59](study/59-speculation-from-the-author.md), in statements that the
@@ -178,12 +199,13 @@ has the full reference. The code is under the MIT licence, and the writing and p
 ## Contents
 
 <details>
-<summary><b>All 92 sections, and the pages round them</b></summary>
+<summary><b>All 97 sections, and the pages round them</b></summary>
 
 
 - [About this study](study/about.md)
 - [Start here](study/start-here.md)
 - [Every tunnel, from inside and from the side](study/every-tunnel.md)
+- [Where each tunnel comes from](study/tunnel-sources.md)
 - [Shared notation and glossary](study/notation.md)
 - [Find your idea](study/find-your-idea.md)
 - [Reading paths](study/reading-paths.md)
@@ -241,6 +263,10 @@ has the full reference. The code is under the MIT licence, and the writing and p
   - [75. Tunnels made of links](study/75-tunnels-made-of-links.md)
   - [76. Tunnels in a changed state](study/76-tunnels-in-a-changed-state.md)
   - [88. A question sheet for the way there and back](study/88-question-sheet.md)
+  - [93. Three more tunnels](study/93-three-more-tunnels.md)
+  - [94. The quiet side](study/94-the-quiet-side.md)
+  - [95. Both sides noisy](study/95-both-sides-noisy.md)
+  - [96. Lives that leak](study/96-lives-that-leak.md)
 - [Part III: Constructions proposed in this study](study/part-iii.md)
   - [15. A proposed base mathematics for the tunnel](study/15-tunnel-framework.md)
   - [16. Consciousness and the black hole: what happens to a mind that falls in](study/16-black-hole.md)
@@ -282,6 +308,7 @@ has the full reference. The code is under the MIT licence, and the writing and p
   - [90. Which bold ideas to bet on](study/90-which-to-bet-on.md)
   - [91. The bets, pushed until they give](study/91-the-bets-pushed.md)
   - [92. The walk round the colours, on real eyes](study/92-walk-on-real-eyes.md)
+  - [97. The switch, tested on a thousand surgeries](study/97-the-switch-in-surgery.md)
 - [Part IV: Play](study/part-iv.md)
   - [79. Play: time and fate](study/79-play-time-and-fate.md)
   - [80. Play: who am I?](study/80-play-who-am-i.md)

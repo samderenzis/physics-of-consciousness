@@ -1,0 +1,7 @@
+A little noise helps: for a listener with a threshold, perfect quiet is as bad as a roar
+a signal at 60% of the threshold is told best when the noise is 0.51 of the threshold
+  how well, as a share of the best: noise 0.1: 0 %, noise 0.3: 15 %, noise 0.5: 57 %, noise 1: 100 %, noise 2: 71 %, noise 5: 30 %, noise 25: 6 %
+  the best noise for other signals: 30% of the threshold: 0.56, 50% of the threshold: 0.53, 80% of the threshold: 0.45, 95% of the threshold: 0.37
+rival, no threshold: noise 0.1: 10.0 times, noise 0.5: 2.0 times, noise 1: 1.0 times, noise 2: 0.5 times as good as at 1, and never a peak
+a heart stopped for 60 s, with the best level half way between well and silent: good hearing from 20 to 24 s and again from 87 to 110 s. In the silence between, 1.4 % of the best
+a test: give viewers a hiss at a level drawn by lot. To see 30.6 % against 27.7 % takes 4,995 sessions a level; for 40 % against 30 %, 452

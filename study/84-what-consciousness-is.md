@@ -135,18 +135,40 @@ It is a consequence of known mathematics that a small search didn't find written
 
 **[P] Being small isn't enough.** The law $\mu_A h_A\le h$ says how rich a small part's moments *may* be, not how rich they are. A program with a whole of 120 places and a sliver of a few of them shows what decides the rest.
 
-- **Where the sliver sits.** Let the whole follow one long path and leap anywhere on 1 step in 100. Four places far apart have 6.9 times the whole's news in a moment. The same number side by side, with the same share of the time, have 0.8 times.
+- **Where the sliver sits.** Let the whole follow one long path and leap anywhere on 1 step in 100. Four places *far apart* have 6.9 times the whole's news in a moment, because a leap can slip into any of the long waits. The same number *side by side*, with the same share of the time, have 0.8 times, because the next place is nearly sure. *Scattered* ones came out between the two at every size and on every throw tried.
 - **How calm the whole is.** With 10 leaps in 100 the best sliver far apart reaches 2.6 times, with 30 in 100 it reaches 1.5. When every step is a leap no sliver can win: its best is $\log_2 k$ bits against $\log_2 120$.
 - **Not too small.** One place alone has no news at all, however tiny its share. It is always the same moment. On the calm path the best size is 4 places, on wilder ones it is larger.
-- **Company matters.** Let the whole return to its middle place after every step out. Then 100 outer places have 1.9 times its news. Add the middle place, and the sliver falls just below the whole.
+- **Company matters.** Let the whole return to its middle place after every step out. Then all outer places are alike, so arranging them changes nothing. A hundred of them have 1.9 times the whole's news. Add the middle place, and the sliver falls just below the whole.
 
-**The gaps, with one caution.** The sliver has no moment in which a gap could be felt. But its moves can carry a clue. On the calm path, after a move to the next of its places the gap was exactly 30 steps 92 % of the time, and after any other move 3 %. Someone *outside*, with a map of the whole, could use that. The sliver has no map, so "never felt" stands, and "leaves no trace" would be too strong.
+**Where the rest goes [E as mathematics].** The exact rule in 5 can be drawn as one bar: the whole's news, split between the sliver's moments and its gaps.
 
-**What it doesn't show.** The worlds are made up. "Rich" here means hard to guess, not deep and not pleasant. Using this for people is a wild guess. In this mathematics the whole is itself a mind, which the author hasn't said. And it is about having moments at all, not about self-awareness.
+- Four places far apart are there 3.3 % of the time and have 22.9 % of the news. Side by side they have 2.7 %.
+- One place alone has none of it. Everything is in its gaps.
+- When the whole always comes home, a sliver of all 119 outer places is there half the time and has *all* the news. Nothing is hidden, because every gap leads through the middle and could only have gone one way.
 
-![Where a sliver sits and how calm the whole is decide who has the richer moments](../figures/tools/sliver_to_play_with.png)
+**Guess the gap.** The sliver has no moment in which a gap could be felt. But its moves can carry a clue for someone *outside* who has a map of the whole. Take four places at uneven distances, and let somebody guess after each move how long the sliver was gone, in four ranges that each come up about a quarter of the time.
 
-The program is `tools/sliver_to_play_with.py`. [The page to play with](../docs/sliver-to-play-with.html) makes the same sums: download it and open it in a browser. A test holds the two together.
+| The whole | The same guess every time | The best guess, with a map |
+|---|---|---|
+| calm path, 1 % leaps | 25 % right | 87 % right |
+| 5 % leaps | 25 % | 55 % |
+| 10 % leaps | 26 % | 38 % |
+| 30 % leaps | 27 % | 27 % |
+| every step a leap | 26 % | 26 % |
+| always comes home | 26 % | 26 % |
+
+A strict whole can give as little away as a wild one: when it always comes home, a move says nothing about how long it took. The sliver has no map and is never told an answer, so "never felt" stands, and "leaves no trace" would be too strong. With the four places evenly spaced, a move to the next one took exactly 30 steps 92 % of the time, and any other move 3 %.
+
+**Two slivers in one whole. Could either tell that the other is there? No [E as mathematics].** A second sliver that only watches changes nothing, so every moment of the first is what it would have been. The reason goes deeper than that. What a sliver lives through is a chain of its own, and a whole made of just those places, with those habits and nothing else in it, would live the same life. So even a perfect diary couldn't show that there is another sliver, or anything outside at all.
+
+- **Someone outside with a map** can do better. On the calm path, with both slivers side by side and far from each other, one move of the first tells whether the second had a moment in between, right 94 % of the time against 80 % without looking. When the whole always comes home, looking doesn't help.
+- **If the second one acts**, and the light leaps anywhere from its places, the first may find that its own habits have changed. With both far apart on the calm path, a perfect diary needs about 6 moments before the odds are 100 to 1. With both side by side it needs about 1,060. When the whole always comes home it could never notice, though the second is stirring the light all the while. Even where the change shows, the diary can't say what made it.
+
+**What it doesn't show.** The worlds are made up. "Rich" here means hard to guess, not deep and not pleasant. Using this for people is a wild guess, and two slivers are not two people. In this mathematics the whole is itself a mind, which the author hasn't said. And it is about having moments at all, not about self-awareness.
+
+![Where a sliver sits, how calm the whole is, where the news goes, and how well a gap can be guessed](../figures/tools/sliver_to_play_with.png)
+
+The program is `tools/sliver_to_play_with.py`. [The page to play with](../docs/sliver-to-play-with.html) makes the same sums: download it and open it in a browser. A test holds the two together. On the page you can move the sliver, guess the gaps yourself, and put in the second one.
 
 ### Extrapolated properties
 

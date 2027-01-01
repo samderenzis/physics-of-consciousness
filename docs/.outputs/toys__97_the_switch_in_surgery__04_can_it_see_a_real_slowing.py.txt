@@ -1,0 +1,9 @@
+Could this method have seen a slowing if one were there?
+  200 runs each, 20 s windows, exactly the rules of the fixed test
+    a real threefold slowing (20 -> 60 ms):  reads higher in 100 % of runs, median change  +193 %
+    nothing slowing at all (20 ms throughout): reads higher in  52 % of runs, median change    +0 %
+    the method can see a real slowing, and leaves a flat series alone
+  what that makes of the measured result
+    real patients: higher in 56 %, median change +4 %
+    no-slowing null from these runs: 52 %, so the share says nothing much; the size is 48 times smaller than a threefold slowing
+    one patient's reading wanders by 10 % either way with nothing happening, which is why a patient count and not a single recording decides this

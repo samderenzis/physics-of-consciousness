@@ -146,6 +146,10 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 75 | Tunnels made of links | Proposed here | a neck where links fade | whether anyone passes the same place twice | Published models; tunnel reading untested |
 | 76 | Tunnels in a changed state | Proposed here | the window's half-angle | whether things pass by at the sides | Textbook optics; tunnel reading untested |
 | 88 | A question sheet for the way there and back | Proposed here | yeses with the nodding taken off | about 220 people, after an ethics board | Tried on made-up people only |
+| 93 | Three more tunnels | Proposed here | $F=0.50$, a vote for going forward | whether the walls turn, and whether the pull comes first | Peer-reviewed counts of cells; the rest derived here |
+| 94 | The quiet side | Proposed here | $E+0.75=(E_0+0.75)N_0/N$ | whether the static thins as the light grows | Textbook averaging; the glow is put in by us |
+| 95 | Both sides noisy | Proposed here | $S_{\rm here}=S_{\rm there}$, $S_{\rm both}=0$ | two sealed viewers whose mistakes match | Peer-reviewed physics in atoms; the tunnel reading untested |
+| 96 | Lives that leak | Speculative | $s=\frac{2J^2}{\delta^2+4J^2}$, how much of one life is the other | search for a living match as well; 111 cases with sealed words | Counts of cases, several read second-hand; the models are toys |
 | | **Part III: Constructions proposed in this study** | | | | |
 | 15 | Proposed tunnel framework | Proposed here | throat metric | model-discrimination tests | None yet (proposed here) |
 | 16 | Consciousness and the black hole | Established clocks; contested horizon physics; mappings proposed here | $\tau_{\rm in}$, $k$, $S_{BH}$ | gravitational-wave echoes; unitarity of evaporation | Replicated (relativity); horizon physics theoretical; 2026 preprint |

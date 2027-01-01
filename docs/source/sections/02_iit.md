@@ -126,7 +126,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **Added in version 1.10.0.** The rule that only the largest whole counts is a choice, put in because experience seems to have one definite edge. Section 56 writes a softer rule beside it, in which every overlapping whole gets a share, and gives back the strict one at its limit. Section 57 lets the count depend on how long one looks.
 
-**Added in version 1.12.0.** Readings that make consciousness a change of phase meet a miss fixed beforehand in [section 65](#65-how-subtle-things-announce-themselves): slowing at an edge showed in 4 of 12 people, where 9 were needed.
+**Added in version 1.12.0.** Readings that make consciousness a change of phase meet a miss fixed beforehand in [section 65](#65-how-subtle-things-announce-themselves): slowing at an edge showed in 4 of 12 people, where 9 were needed, and in 504 more it showed in 57 %, where 60 % were needed ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)).
 
 ### Toys
 

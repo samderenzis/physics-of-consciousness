@@ -1,0 +1,16 @@
+Does the brain slow down as it goes under, in 1,460 real surgeries?
+  patients with an awake baseline and a clean minute before the crossing: 504
+  TEST FIXED BEFOREHAND
+    autocorrelation time, 1 to 45 Hz   (primary  ) rises in  57 % of 504, median change    +4 %
+    the same with 1 to 4 Hz taken out  (control A) rises in  60 % of 504, median change    +6 %
+    what an AR(2) fit leaves over      (control B) rises in  88 % of 504, median change   +68 %
+    pass mark: primary in 60 % of patients and +20 %  ->  NOT met
+    both controls in 55 % and positive  ->  met
+    VERDICT: MISSED
+  SECOND TEST FIXED BEFOREHAND, the shape of a crossing
+    largest autocorrelation time within 120 s of the crossing in 66 % of 1017 patients, against 28 % of the windows lying in that band
+    the same on the 4 to 45 Hz measure: 48 %
+    VERDICT: PASSED (pass mark 50 %)
+    patients per bin: 163 to 504
+    median over patients, awake = 1, from 6 minutes before the crossing to 5 after:
+      -330 s 0.99  -270 s 0.98  -210 s 0.99  -150 s 0.99   -90 s 0.99   -30 s 1.04   +30 s 1.03   +90 s 0.60  +150 s 0.57  +210 s 0.50  +270 s 0.48  +330 s 0.46

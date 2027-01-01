@@ -1,10 +1,10 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.15.2, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.17.0, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
-**Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-seven sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, one on where consciousness came from, one on what meditators perceive, one on trance, one on where a fundamental consciousness would enter a human life, two that take the main theories one term further and one that sets them all before the same mind. Part II tests twenty-one anomalous claims against physics, among them the full record of remote viewing, a version of it built to be tested, the evidence about death, accounts of hauntings and near-death experiences read by rules fixed first, and a question sheet for asking new people. Part III builds forty constructions of its own. They ask what sort of thing consciousness could be, set people beside every kind of star, take black holes further, trace the universe backwards, add one new term to each of twelve known formulas and grow twenty new theories from crossing the old ones. One of them sets out the view of this study's author, one tests it, where it won none of its tests, and five ask what its fundamental thing would be like. Two more set out the choices it still has to make and the boldest versions that could lose, and one asks of every sign whether it came with consciousness or was made on the way. The last three rank 119 bold ideas by size and by how well they could lose, push the seven leaders until they give, and take the best of those to real eyes. Part IV is play. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 460 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
+**Abstract.** This working study asks what established physics can and cannot say about where consciousness comes from. Part I holds twenty-seven sections: twelve on physical and physics-adjacent ideas about consciousness, six main contemporary theories that are not physical in the narrow sense, one collecting the physical quantities measured to track conscious states, one on older ideas of mind refined into something testable, one on where consciousness came from, one on what meditators perceive, one on trance, one on where a fundamental consciousness would enter a human life, two that take the main theories one term further and one that sets them all before the same mind. Part II tests twenty-five anomalous claims against physics, among them the full record of remote viewing, a version of it built to be tested, the evidence about death, accounts of hauntings and near-death experiences read by rules fixed first, a question sheet for asking new people, six more ways to make the tunnel, three of them out of noise, lives that might leak into one another, and the study's own central test run on a thousand surgeries. Part III builds forty-one constructions of its own. They ask what sort of thing consciousness could be, set people beside every kind of star, take black holes further, trace the universe backwards, add one new term to each of twelve known formulas and grow twenty new theories from crossing the old ones. One of them sets out the view of this study's author, one tests it, where it won none of its tests, and five ask what its fundamental thing would be like. Two more set out the choices it still has to make and the boldest versions that could lose, and one asks of every sign whether it came with consciousness or was made on the way. The last three rank 119 bold ideas by size and by how well they could lose, push the seven leaders until they give, and take the best of those to real eyes. Part IV is play. Every section is in one format: status, core formula, predictions and falsifiers, evidence, criticism and five runnable Python toys, 485 in all. Every claim in the properties, predictions and evidence lists is labelled by how well it is supported. Read against each other, the theories share one testable structure: nearly all need a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch, which an anaesthesia dose ramp can decide. On current evidence, the anomalies examined here need no new physics.
 
 It is a working draft toward a paper. Every claim in a section's properties, predictions and evidence lists carries one of four labels, and so do each section's status line and each toy. The plain summaries and the criticism lists report context and objections in prose and carry no tags. The labels matter more than the prose:
 
@@ -40,6 +40,7 @@ Sources are cited as (Author year) and listed in [Sources](#sources). An entry m
 
 - [Start here](#start-here)
 - [Every tunnel, from inside and from the side](#every-tunnel-from-inside-and-from-the-side)
+- [Where each tunnel comes from](#where-each-tunnel-comes-from)
 - [Shared notation and glossary](#shared-notation-and-glossary)
 - [Find your idea](#find-your-idea)
 - [Reading paths](#reading-paths)
@@ -97,6 +98,10 @@ Sources are cited as (Author year) and listed in [Sources](#sources). An entry m
   - [75. Tunnels made of links](#75-tunnels-made-of-links)
   - [76. Tunnels in a changed state](#76-tunnels-in-a-changed-state)
   - [88. A question sheet for the way there and back](#88-a-question-sheet-for-the-way-there-and-back)
+  - [93. Three more tunnels](#93-three-more-tunnels)
+  - [94. The quiet side](#94-the-quiet-side)
+  - [95. Both sides noisy](#95-both-sides-noisy)
+  - [96. Lives that leak](#96-lives-that-leak)
 - [Part III: Constructions proposed in this study](#part-iii-constructions-proposed-in-this-study)
   - [15. A proposed base mathematics for the tunnel](#15-a-proposed-base-mathematics-for-the-tunnel)
   - [16. Consciousness and the black hole: what happens to a mind that falls in](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in)
@@ -138,6 +143,7 @@ Sources are cited as (Author year) and listed in [Sources](#sources). An entry m
   - [90. Which bold ideas to bet on](#90-which-bold-ideas-to-bet-on)
   - [91. The bets, pushed until they give](#91-the-bets-pushed-until-they-give)
   - [92. The walk round the colours, on real eyes](#92-the-walk-round-the-colours-on-real-eyes)
+  - [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries)
 - [Part IV: Play](#part-iv-play)
   - [79. Play: time and fate](#79-play-time-and-fate)
   - [80. Play: who am I?](#80-play-who-am-i)
@@ -176,7 +182,7 @@ It takes the main ideas about where consciousness comes from, and the strange ex
 bring to that question, and asks the same things of each. What would physics have to be like for
 this to be true? What speaks for it and against it? What result would sink it?
 
-There are 92 sections in four Parts: theories of consciousness, anomalous claims tested against
+There are 97 sections in four Parts: theories of consciousness, anomalous claims tested against
 physics, the study's own constructions, and a short Part that is only play. Each section has five
 small programs that work out its numbers and draw its pictures. The author's own view
 is kept apart, in [Speculation from the author](#59-speculation-from-the-author).
@@ -211,7 +217,7 @@ status and the falsifiers are reproduced beside each concept for exactly that re
 
 ### How to read a section
 
-Each of the 92 sections has much the same shape, and you can enter at whichever part suits you.
+Each of the 97 sections has much the same shape, and you can enter at whichever part suits you.
 
 - **Plain summary**: the idea in ordinary language, no mathematics.
 - **Core formula**: the mathematics, with every symbol defined.
@@ -261,12 +267,12 @@ symbols and the terms.
 
 ## Every tunnel, from inside and from the side
 
-Some people who come close to death tell of a tunnel with a light in it. This study has tried 36 ways to make one. Here
+Some people who come close to death tell of a tunnel with a light in it. This study has tried 42 ways to make one. Here
 they all are, drawn in one style, each from its own formula or its own toy.
 
 ![Eight round views moving inward together. In six a light grows until it fills the view. In the last two, above a black hole and near light speed, it shrinks](../figures/tunnels/moving_in.gif)
 
-*Eight of the 36, going in together. In the last two the light shrinks.*
+*Eight of the 42, going in together. In the last two the light shrinks.*
 
 **How to read the pictures.** The round picture is what you would see: straight ahead is the middle, and the rim is 90 degrees
 to your side. The picture beside it is the same thing from outside. There you are the white dot, and you look to the right.
@@ -281,15 +287,21 @@ to your side. The picture beside it is the same thing from outside. There you ar
 | An edge or a window | It has a face and no length |
 
 **What the marks mean.** ✓ means still standing: it passed the test that its own section set. ◐ means that it makes a tunnel,
-with a catch. ✕ means that it failed. A tick isn't a sign that something is likely. Ten have one, and they
+with a catch. ✕ means that it failed. A tick isn't a sign that something is likely. Twelve have one, and they
 can't all be right. The brain's wave has by far the most support.
 
 **Why it matters if the light grows.** One collection of accounts looked. Of 30 people who told of a light in a tunnel, 22 said
 that it grew ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)). That is one source, from
 1981, and it wasn't only about near-death experiences. If it is right, every tunnel whose light shrinks is out.
 
-**What is chosen and not worked out.** How bright a wall is drawn, the faint rings that mark equal steps of depth on it, and the
-made-up sky of stars that the bent-light views share. These are pictures of models. No witness is being illustrated.
+**What is chosen and not worked out.** Most of it. The law behind each tunnel is worked out. Where it starts, how fast it goes and
+how bright things look were mostly picked by us, and so were the faint rings that mark depth on a wall and the made-up stars.
+**In 14 of the 16 ways through we also put the light at the far end.** We also put in the glow of Light behind the static. Only 5 tunnels, all made in the head, make light of their own.
+[Where each tunnel comes from](#where-each-tunnel-comes-from) lists every number and says which kind it is. These are pictures of
+models. No witness is being illustrated.
+
+**How to tell them apart.** Many look alike. So each one below is set beside the tunnel it is most easily mixed up with, and says
+what only it has.
 
 **[Slide along them yourself](../docs/tunnels-to-play-with.html).** Download that page and open it, or use the
 [play pages](https://samderenzis.github.io/physics-of-consciousness/). The pictures here come from `tools/every_tunnel.py`.
@@ -302,6 +314,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Rings round a light that grows. The wave keeps one speed, and to you it looks faster and faster. **The other view:** This is the brain's map of sight, where the rings are plain stripes.
 
+**What sets it apart from The squeezed link:** The gaps between its rings widen toward the sides. The squeezed link's are widest next to the light. Its light also keeps speeding up to the very end, and nothing pulls on you. *One wave, three maps looks exactly like it. That one adds sound and memory.*
+
+**Its light:** It comes out of the formula.
+
 **✓ Still standing: the best supported.** The best supported of them all, and still contested. It gives the tunnel, the light and the rush. It gives no border and no place beyond, and it still owes a reason why a failing brain would so often pick rings. ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
 #### A funnel of rays
@@ -309,6 +325,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![A funnel of rays, from inside and from the side](../figures/tunnels/pair_funnel.png)
 
 **From inside:** Rays from a single point. **The other view:** The same stripes, running the other way across the map.
+
+**What sets it apart from A spiral:** Its lines run straight in and never cross. A spiral's arms wind round as they go in.
+
+**Its light:** There is none.
 
 **◐ Works, with a catch: no light at its end.** Drugs and flickering light make patterns like this in healthy people. It has no light at its end. ([section 14](#14-the-near-death-tunnel))
 
@@ -318,6 +338,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** One turning arm after another, all from the middle. **The other view:** Stripes that run slantwise across the map.
 
+**What sets it apart from A funnel of rays:** It turns as it goes in, and rays run straight. Section 64 says a spiral and a tunnel would be one state of the same brain.
+
+**Its light:** There is none.
+
 **◐ Works, with a catch: no light at its end.** Seen with drugs and flicker too. In [section 64](#64-shapes-that-must-exist) a tunnel and a spiral would be the same state. ([section 14](#14-the-near-death-tunnel))
 
 #### Static in the middle
@@ -325,6 +349,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![Static in the middle, from inside and from the side](../figures/tunnels/pair_rising_noise.png)
 
 **From inside:** Static, thickest in the middle, spreading until it fills your sight. **The other view:** Every part of the map crackles equally. The middle of sight has far more map than the edge, so it looks brightest.
+
+**What sets it apart from The brain's wave:** It is snow that thickens, with no walls, no rings and nothing moving outward. The brain's wave has a front you could follow with your eyes. Moving by itself has specks too, but they stream outward and its bright middle shrinks. This one's grows. Light behind the static is this one turned over: there the static thins out as the light grows. *The lost station looks much the same. The difference is the cause: here the noise rises, there the senses fade.*
+
+**Its light:** It comes out of the formula.
 
 **✓ Still standing: an idea from 1989.** Blackmore and Troscianko's idea. Contested, and still standing. ([section 14](#14-the-near-death-tunnel))
 
@@ -334,6 +362,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** The same growing rings. **The other view:** The brain has other maps laid out in the same way. One wave across all three would give a light, a rush of sound and a life review.
 
+**What sets it apart from The brain's wave:** It ties sound to light: the rush must rise in pitch as the light grows. The brain's wave says nothing of sound. *In pictures it is the brain wave.*
+
+**Its light:** It comes out of the formula.
+
 **✓ Still standing: adds sound and memory.** Holds up in its own section. Nobody has shown that such a wave reaches the maps of sound and memory. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
 #### The lost station
@@ -342,13 +374,21 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Static that fills with light. **The other view:** As news from the senses fades, the brain turns itself up until it hears its own noise, like a radio that has lost its station.
 
-**✓ Still standing: the brain hears itself.** Holds up in its own section. It gives the light and a hiss, and no border. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
+**What sets it apart from Static in the middle:** It needs the senses to go quiet first, so it allows no tunnel while the room is still seen and heard. Static in the middle allows one at any time. *It looks like Static in the middle.*
+
+**Its light:** It comes out of the formula.
+
+**✓ Still standing: the brain hears itself.** Holds up in its own section. It gives the light and a hiss, and no border. One finding is against it: healthy people shown a blank, even light told of no tunnels. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
 #### Tunnel vision
 
 ![Tunnel vision, from inside and from the side](../figures/tunnels/pair_shrinking_sight.png)
 
 **From inside:** Your ordinary view, closing in from the edge. **The other view:** The eye, cut through. The outer part of its back wall loses blood first.
+
+**What sets it apart from Sight coming back:** It closes, and Sight coming back opens. In both, the light is only the room you were already looking at. *Any one frame is identical to Sight coming back. Only the direction differs.*
+
+**Its light:** It's only the ordinary view in front of you.
 
 **✕ Didn't hold up: the light shrinks.** Real, and pilots know it well. But this light shrinks. And of 50 people losing their side vision to an eye disease, none chose the picture with a black tunnel. ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
@@ -358,6 +398,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Your ordinary view, opening from the middle. **The other view:** The same eye, with blood returning.
 
+**What sets it apart from Tunnel vision:** It opens, and Tunnel vision closes. It opens at an even pace, where the brain's wave creeps and then rushes. *Any one frame is identical to Tunnel vision.*
+
+**Its light:** It's only the ordinary view in front of you.
+
 **✕ Didn't hold up: it comes at the end.** It would put the tunnel at the end of the experience. People put it at the start. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
 #### A walk in its own wake
@@ -365,6 +409,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![A walk in its own wake, from inside and from the side](../figures/tunnels/pair_own_wake.png)
 
 **From inside:** Nothing. This one has no tunnel and no light. **The other view:** A bouncing drop of oil rides waves that it made itself, and can be made to run its own path backwards.
+
+**What sets it apart from One wave, three maps:** It is all memory and no picture. One wave, three maps gives a light and a sound as well.
+
+**Its light:** There is none.
 
 **✕ Didn't hold up: nothing to see.** It gives a life review and nothing else. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
@@ -374,6 +422,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A view that swims, and swims more toward the sides. **The other view:** With nothing to say where you are, the guess at which way is ahead wanders.
 
+**What sets it apart from The last two points:** Nothing holds still here. In The last two points, everything streams from one spot that never moves.
+
+**Its light:** There is none.
+
 **✕ Didn't hold up: no light.** It explains being out of the body and out of time, and not the light. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
 #### The last two points
@@ -382,7 +434,35 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Everything streams from one still point. **The other view:** Your sense of direction as a ball round you. When it calms down, exactly two still points are left, and no amount of calming removes them.
 
+**What sets it apart from Lost bearings:** It says something just as definite is at your back. In Lost bearings nothing is fixed at all.
+
+**Its light:** There is none.
+
 **✓ Still standing: is something behind you?.** Untested. It says that something is just as definite at your back, and nobody has asked. It doesn't explain the light. ([section 64](#64-shapes-that-must-exist))
+
+#### Moving by itself
+
+![Moving by itself, from inside and from the side](../figures/tunnels/pair_own_motion.png)
+
+**From inside:** Specks that stream outward from straight ahead, thickest in the middle. The harder the pull, the smaller that bright middle. **The other view:** Cells that answer to streaming, by the kind they like best. When all of them fire alike, the outward ones win and you feel yourself go forward.
+
+**What sets it apart from Static in the middle:** The feeling of moving comes first, and the specks stream outward. Turn the brain up and its bright middle shrinks, where static's grows. *A single still picture of it could pass for Static in the middle.*
+
+**Its light:** It comes out of the formula.
+
+**✕ Didn't hold up: the light shrinks.** It gives the pull before there is anything to see, which few others do. But its bright middle only shrinks as the pull grows, and at the strength assumed here it isn't dark enough round it to be a tunnel. Static in the middle does the opposite: its light grows. ([section 93](#93-three-more-tunnels))
+
+#### Light behind the static
+
+![Light behind the static, from inside and from the side](../figures/tunnels/pair_quiet_side.png)
+
+**From inside:** Static, and then a light that opens from the middle and keeps growing. The grain is thickest at its rim. **The other view:** Your body's noise lies over an even glow. When the noise shrinks, the glow is there. It never moved and never changed.
+
+**What sets it apart from Static in the middle:** Here the static goes, and the light is what it was hiding. In Static in the middle the static is the light, and it thickens. *A still picture could pass for Static in the middle. It grows exactly as The brain's wave does, without the rings. A glow that simply brightened would look identical.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**✓ Still standing: it is a glow we put there.** Still standing. The roundness and the growing come out by themselves, because the middle of sight has the most cells to average with. The glow itself was put in. A glow that simply brightened would look exactly the same. ([section 94](#94-the-quiet-side))
 
 ### A way through
 
@@ -392,6 +472,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A round window on another sky, with your own sky bent round it. It grows as you near it. **The other view:** The standard picture of its shape: a throat between two places.
 
+**What sets it apart from A throat in experience:** It is out there in the room, so a camera would see it. A camera would see nothing of a throat in experience. *From inside, both are a round window that grows by the same rule.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
 **◐ Works, with a catch: not at a bedside.** Its light grows, which most rivals can't do. But a real one at a bedside is ruled out. It would bend the light in the room and pull on everything near it. ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
 #### A throat in experience
@@ -400,15 +484,23 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A light that appears in a flash, and then grows at a rate with a limit. **The other view:** It is closed at first and opens as the brain's hold weakens. The dashed lines are earlier moments.
 
+**What sets it apart from A wormhole:** It is in the experience and not in the room. It starts shut and opens as the brain fails, where a wormhole is simply there. Its rush has a top speed, and the brain's wave has none. *From inside it looks like a wormhole without the bent room, and much like Space coming apart.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
 **✓ Still standing: the study's own.** The study's own idea. It is about the shape of experience and not of space, and it is untested. ([section 15](#15-a-proposed-base-mathematics-for-the-tunnel))
 
 #### A bridge that shuts
 
 ![A bridge that shuts, from inside and from the side](../figures/tunnels/pair_pinched_bridge.png)
 
-**From inside:** A dark hole in a bent sky. Nothing shows through. **The other view:** The bridge inside the simplest black hole, at four moments. It pinches off before light can cross.
+**From inside:** A dark hole in a bent sky. From outside, nothing shows through. **The other view:** The bridge inside the simplest black hole, at four moments. It pinches off before light can cross.
 
-**✕ Didn't hold up: shuts too fast.** No way through. ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
+**What sets it apart from Space coming apart:** It shuts before you reach it. Space coming apart shuts behind you.
+
+**Its light:** There is none.
+
+**✕ Didn't hold up: shuts too fast.** No way through. Someone who fell in could see light from the other side, and never reach it. ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
 #### A throat with a wind
 
@@ -416,13 +508,21 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A light that waits, and then rushes. **The other view:** The same throat with something flowing through it. Past the dashed line nothing gets back.
 
-**✓ Still standing: adds pull and sound.** The highest score in [section 40](#40-new-models-for-where-the-tunnel-comes-from). It adds the pull, the sound and the point of no return. It doesn't say what is flowing, and a wind that carried light as well would put the light behind you. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
+**What sets it apart from A whirlpool:** It opens out again past its waist, and nothing in it turns. A whirlpool only ever narrows, and its walls wind round you. Beside a plain throat, something carries you here, harder the nearer you get, and past the light is a line you can't come back over. *Its light alone grows almost like a whirlpool's.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**✓ Still standing: adds pull and sound.** The highest score in [section 40](#40-new-models-for-where-the-tunnel-comes-from). It adds the pull, the sound and the point of no return. It doesn't say what is flowing. If the wind carries light as well, a light ahead and a point of no return can't go together ([section 93](#93-three-more-tunnels)). ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
 #### Two drops merging
 
 ![Two drops merging, from inside and from the side](../figures/tunnels/pair_drops.png)
 
 **From inside:** A light that bursts open and then slows. **The other view:** Two drops touch and the neck between them widens, all by itself.
+
+**What sets it apart from Sight coming back:** Its light bursts open and then slows, half its final size after 2 % of the way. Sight coming back takes 47 %, and the brain's wave 75 %.
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
 
 **✕ Didn't hold up: no way back.** There would be no way back, and 8 people in one collection went back through. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
@@ -432,6 +532,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A light that waits, then rushes open. **The other view:** Space read off from links that are fading. Nobody drew this neck. It is where the links are weakest.
 
+**What sets it apart from The budding world:** The failing links make it, and it shuts behind you. The budding world's tunnel was always there and stays open. This one also says the shortest arrests should give no tunnel. *One frame looks the same as The budding world, and nearly the same as Climbing out of a well.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
 **✓ Still standing: it closes behind you.** Still standing. Of 57 people who tell of coming back, 5 passed anything on the way home, and this one shuts behind you. ([section 75](#75-tunnels-made-of-links) and [section 87](#87-bolder-versions-the-book-the-mark-and-the-passage))
 
 #### The budding world
@@ -440,7 +544,11 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A small light, far off. **The other view:** Glue thousands of squares together at random, and small worlds bud off on thin stalks.
 
-**◐ Works, with a catch: the light hardly grows.** It makes tunnels for most people who start there. The light hardly ever grows. ([section 75](#75-tunnels-made-of-links))
+**What sets it apart from Space coming apart:** The tunnel was always there, stays open, and depends only on where you start. Space coming apart makes one and then shuts it. *One frame looks the same as Space coming apart.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**◐ Works, with a catch: the light only jumps about.** It makes tunnels for most people who start there. The light jumps about, and opens only at the stalk itself. ([section 75](#75-tunnels-made-of-links))
 
 #### The one doorway
 
@@ -448,13 +556,21 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A light with ragged walls. **The other view:** A world made only of causes. Now and then comes a moment that everything before leads through.
 
-**◐ Works, with a catch: the light doesn't grow.** It makes a tunnel at every gate, with your whole past directly behind you. The light doesn't grow. ([section 75](#75-tunnels-made-of-links))
+**What sets it apart from The budding world:** It goes one way only, through time and not space, with your whole past at your back. In the budding world you can wander back in.
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**◐ Works, with a catch: the light only jumps about.** It makes a tunnel at every gate, with your whole past directly behind you. The light jumps about, and opens only at the gate. ([section 75](#75-tunnels-made-of-links))
 
 #### The last road
 
 ![The last road, from inside and from the side](../figures/tunnels/pair_last_road.png)
 
-**From inside:** Crooked walls, and no light. **The other view:** A web that keeps only the links it uses, until a few winding roads are left.
+**From inside:** Crooked walls, and no light but a speck early on. **The other view:** A web that keeps only the links it uses, until a few winding roads are left.
+
+**What sets it apart from Cracks in the freeze:** Its bends hide the light nearly all the way. A few cracks are straight enough to see down.
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
 
 **✕ Didn't hold up: its bends hide the light.** One link wide isn't enough. ([section 75](#75-tunnels-made-of-links))
 
@@ -464,6 +580,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A glow down a winding tube. **The other view:** When something freezes fast, thin tubes of the old state can be left in it.
 
+**What sets it apart from The last road:** A sudden collapse gives more tunnels than a slow one, and most people get none. The last road comes from slow pruning.
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
+
 **◐ Works, with a catch: the light doesn't grow.** It makes a tunnel for a few of the people inside a crack. The light doesn't grow. ([section 76](#76-tunnels-in-a-changed-state))
 
 #### The squeezed link
@@ -472,7 +592,11 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Rings of light with the widest gap next to the middle. **The other view:** A tie between two things, squeezed into a straight tube by stuff that dislikes it.
 
-**✓ Still standing: a steady pull.** Still standing. The light grows and the pull never weakens. Its rings are spaced the opposite way to the brain's, so careful drawings could tell them apart. ([section 76](#76-tunnels-in-a-changed-state))
+**What sets it apart from A shiny pipe:** It pulls you, with the same strength all the way, and it makes its own tube. A shiny pipe has the same rings in the same places, with the widest gap next to the light, but nothing in it pulls. A plain open tube has no rings and no pull. *Without the pull it can't be told from A shiny pipe.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**✓ Still standing: a steady pull.** Still standing. The light grows and the pull never weakens. Its rings are spaced the opposite way to the brain's, so careful drawings could tell the two apart. A shiny pipe has the same rings and no pull. ([section 76](#76-tunnels-in-a-changed-state))
 
 #### Open both ways
 
@@ -480,7 +604,59 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Walls passing by, and a light that grows. **The other view:** The plainest tube there is, open at both ends. The study gives this one no formula.
 
+**What sets it apart from The squeezed link:** You should pass it twice, once each way, and nothing pulls. The squeezed link pulls all the way. *A shiny pipe looks like it wherever its rings are too faint to see.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
 **✕ Didn't hold up: hardly anyone returns by it.** Of 31 people who went out by a tunnel, a dark or a pull and tell of coming back, 1 passed it again. ([section 87](#87-bolder-versions-the-book-the-mark-and-the-passage))
+
+#### A shiny pipe
+
+![A shiny pipe, from inside and from the side](../figures/tunnels/pair_shiny_pipe.png)
+
+**From inside:** A bright light in a soft glow, with rings round it. Each ring is the same light again, after one more bounce. **The other view:** A straight tube with a smooth wall. The lines are ways for one light to reach you.
+
+**What sets it apart from The squeezed link:** Nothing pulls. Its rings are the light itself, seen again after one bounce, two and three, so they change when it changes. The squeezed link makes its own tube, and pulls with the same strength all the way. *Its rings sit exactly where the squeezed link's do. Without rings it looks like Open both ways.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**◐ Works, with a catch: a plain pipe does it too.** It makes a growing light, but so does a pipe with black walls. Its rings sit exactly where the squeezed link's do. That one also pulls you, and this one doesn't. ([section 93](#93-three-more-tunnels))
+
+#### A whirlpool
+
+![A whirlpool, from inside and from the side](../figures/tunnels/pair_whirlpool.png)
+
+**From inside:** A light at the bottom of a turning funnel. The walls wind round and narrow toward it. **The other view:** A funnel lying on its side. Water goes round about five times on its way in, and you fall down the middle.
+
+**What sets it apart from A throat with a wind:** Its walls turn, and it only ever narrows. The throat with a wind doesn't turn, and past its waist it opens out again. *Its light alone grows almost like that of a plain tube: never more than 8 degrees apart.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**✓ Still standing: it has to turn.** It scores level with the throat with a wind, because it is a close relative. What sets it apart: the walls turn, and it only ever narrows. If the flow carries the light, it can show you a light or have a line of no return, not both. ([section 93](#93-three-more-tunnels))
+
+#### The quiet between
+
+![The quiet between, from inside and from the side](../figures/tunnels/pair_quiet_between.png)
+
+**From inside:** A light that opens until you are half way, and then closes as another kind of static comes up. **The other view:** Noise at this end, noise at that end, and a calm stretch between them, where things tend to stay.
+
+**What sets it apart from Light behind the static:** A second noise begins beyond the light, and the light closes if you go on. In Light behind the static it only ever opens. *It looks exactly like Light behind the static as far as half way.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**◐ Works, with a catch: the light closes again.** It gives a restful place and a border behind the light. But the light shrinks again if you go on, and up to half way nobody could tell it from the light behind the static. ([section 95](#95-both-sides-noisy))
+
+#### Two halves of one silence
+
+![Two halves of one silence, from inside and from the side](../figures/tunnels/pair_two_halves.png)
+
+**From inside:** A light with shimmering walls that opens as the noise gets stronger. **The other view:** Two noisy halves. Each noise is the other turned over, so together they are silent. The neck is as wide as the noise they share.
+
+**What sets it apart from A wormhole:** The noise is the link. It is loudest at the border, and gone for whoever lets go. A wormhole is silent, and its light isn't tied to any noise. *It looks like a wormhole with a plain light behind it.*
+
+**Its light:** We put it there. The formula gives its size, and no reason for it.
+
+**◐ Works, with a catch: both sides must also touch.** The best idea of the three, and as a tunnel a wormhole in new clothes. It needs an extra step: linked is not enough to let anyone through, the two sides must also touch. ([section 95](#95-both-sides-noisy))
 
 ### Only light, bent or squeezed
 
@@ -490,6 +666,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** The entire sky squeezed into one bright disc. **The other view:** The paths of the light that reaches you.
 
+**What sets it apart from Climbing out of a well:** Going in shrinks the light. Climbing out of a well is the same view run the other way, and there it grows. *One frame is the same as Climbing out of a well. Only the direction differs.*
+
+**Its light:** It's an ordinary sky, bent by the formula.
+
 **✕ Didn't hold up: the light shrinks.** It looks the part, with a pull and a point of no return. But the light shrinks as you go down, and no known hole is big enough for a body to hang there. ([section 16](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
 #### Falling into one
@@ -497,6 +677,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![Falling into one, from inside and from the side](../figures/tunnels/pair_free_fall.png)
 
 **From inside:** A dark disc ahead, and the sky squeezed into a band at your sides. **The other view:** Light overtaking you as you fall. Nothing marks the moment you cross the edge.
+
+**What sets it apart from The ring of light:** The middle is a dark disc that swells as you fall, and the sky is pressed into a broad band at your sides. The ring of light is a thin line, seen from far off.
+
+**Its light:** It's an ordinary sky, bent by the formula.
 
 **✕ Didn't hold up: dark ahead.** A ring, and no tunnel. ([section 16](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
@@ -506,6 +690,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Everything brightens at once. **The other view:** Deep inside a spinning hole, light from outside piles up on you.
 
+**What sets it apart from A wall of new space:** Everything brightens at once, with no edge round it. A wall of new space stays a small dot.
+
+**Its light:** It's an ordinary sky, bent by the formula.
+
 **✕ Didn't hold up: a flash, no frame.** A flash with no frame round it, and nothing to go toward. ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison) and [section 48](#48-black-hole-further-in-answers-on-disputed-physics-and-the-ideas-that-failed))
 
 #### Near light speed
@@ -513,6 +701,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![Near light speed, from inside and from the side](../figures/tunnels/pair_high_speed.png)
 
 **From inside:** The sky crowds into a bright patch ahead. **The other view:** Light from every side, as it reaches someone moving almost as fast as light.
+
+**What sets it apart from Above a black hole:** Speed does it and not place, so slowing down opens the view again. Above a black hole you would have to climb.
+
+**Its light:** It's an ordinary sky, bent by the formula.
 
 **✕ Didn't hold up: the light shrinks.** The faster you go, the smaller the patch. ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
@@ -522,6 +714,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A thin bright ring with a dark middle. **The other view:** Light that only just misses a black hole can go round it.
 
+**What sets it apart from Falling into one:** Its light is a thin bright rim round a dark middle. Falling into one gives a broad band of sky.
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
+
 **✕ Didn't hold up: dark in the middle.** The wrong way round: the light is at the rim. ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison))
 
 #### Climbing out of a well
@@ -529,6 +725,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![Climbing out of a well, from inside and from the side](../figures/tunnels/pair_climbing_out.png)
 
 **From inside:** Stars, squeezed ahead and then opening. **The other view:** Leaving a black hole's edge, as if it ran backwards.
+
+**What sets it apart from Above a black hole:** The light grows here and shrinks above a black hole. It opens early, half size after 35 % of the way, where the brain's wave takes 75 %. *One frame is the same as Above a black hole.*
+
+**Its light:** It's an ordinary sky, bent by the formula.
 
 **✕ Didn't hold up: no way back.** The light grows here. Gravity's tunnels narrow on the way in and open on the way out. But nobody could turn back, and 8 people did. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
@@ -538,6 +738,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A light that grows steadily. **The other view:** Falling through scale and not distance. Each level is half as deep as the last, and light runs in arcs.
 
+**What sets it apart from Open both ways:** Nothing that anyone could see, and that is its catch. *It cannot be told from a walk down a plain passage.*
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
+
 **◐ Works, with a catch: a plain walk looks the same.** It makes a growing light, but so does walking down any passage. ([section 75](#75-tunnels-made-of-links))
 
 #### The stretching room
@@ -545,6 +749,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![The stretching room, from inside and from the side](../figures/tunnels/pair_stretching_room.png)
 
 **From inside:** One light ahead and another behind, both getting smaller. **The other view:** A room that shrinks along one line and grows across it.
+
+**What sets it apart from Rising through fog:** It has two lights with clear edges, one ahead and one behind, and both shrink. Fog has one soft glow that spreads. *One frame looks like Rising through fog.*
+
+**Its light:** It's an ordinary sky, bent by the formula.
 
 **◐ Works, with a catch: the light only shrinks.** It makes a tunnel. Its light can only shrink. ([section 75](#75-tunnels-made-of-links))
 
@@ -556,6 +764,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** One round light, and a dark mirror round it. **The other view:** Look up from under water, and the entire world above fits in a circle. No tube is needed.
 
+**What sets it apart from The squeezed link:** The light grows while nothing passes at the sides, because you aren't going anywhere. In the squeezed link the walls stream by.
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
+
 **✓ Still standing: it grows as you stay still.** Still standing, and the simplest of all. The light grows while you stay still. That counts against it a little: in one careful set all but one of 28 tunnels came with a feeling of moving. ([section 76](#76-tunnels-in-a-changed-state) and [section 87](#87-bolder-versions-the-book-the-mark-and-the-passage))
 
 #### Rising through fog
@@ -563,6 +775,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![Rising through fog, from inside and from the side](../figures/tunnels/pair_fog.png)
 
 **From inside:** A soft glow with no edge. **The other view:** Straight ahead is the shortest way out, so it is the brightest.
+
+**What sets it apart from The stretching room:** Its light has no edge, fades into the grey, and grows. The stretching room's lights are sharp and shrink. *One frame looks like The stretching room.*
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
 
 **✕ Didn't hold up: never a pinpoint.** Its light can never begin as a pinpoint. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
@@ -572,6 +788,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** A dot that stays a dot. **The other view:** A wall coming at almost the speed of light arrives together with its own picture.
 
+**What sets it apart from The inner horizon:** The light stays a dot, about 1 degree, until the moment it hits. At the inner horizon the whole view blazes.
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
+
 **✕ Didn't hold up: a dot until it hits.** You would see no tunnel, and then nothing at all. ([section 40](#40-new-models-for-where-the-tunnel-comes-from))
 
 #### The one-way world
@@ -579,6 +799,10 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 ![The one-way world, from inside and from the side](../figures/tunnels/pair_one_way.png)
 
 **From inside:** Dark. **The other view:** A current that carries you carries the light as well.
+
+**What sets it apart from A throat with a wind:** The current carries the light too, and that puts the light at your back. In a throat with a wind it is ahead of you.
+
+**Its light:** It's an ordinary sky, bent by the formula.
 
 **✕ Didn't hold up: the light is behind you.** The light is behind you. It is ahead only if you walk back against the stream. ([section 76](#76-tunnels-in-a-changed-state))
 
@@ -588,13 +812,889 @@ made-up sky of stars that the bent-light views share. These are pictures of mode
 
 **From inside:** Dozens of small lights. **The other view:** Your world is a slice through a bigger pattern, and the slice gets thinner.
 
+**What sets it apart from A spiral:** It has dozens of small lights and no centre. A spiral has one centre and no light.
+
+**Its light:** Its size comes from the formula, and we chose its brightness.
+
 **✕ Didn't hold up: many lights at once.** Up to 197 openings at once, and never one. ([section 76](#76-tunnels-in-a-changed-state))
 
 ### What these pictures can't tell you
 
 They show what each idea says, and not whether it is true. Every one was drawn by the study that thought of it. Nobody who has
-been in such a tunnel has said which of them it looked like, and that would be worth more than all 36. If you have, write down
+been in such a tunnel has said which of them it looked like, and that would be worth more than all 42. If you have, write down
 what you saw before you look any further, and then see [how to make a report that counts](../study/about.md#if-you-have-seen-something-yourself).
+
+## Where each tunnel comes from
+
+<!-- Made by tools/tunnel_sources.py from docs/source/tunnels.tsv and tools/tunnel_facts.py. Change those, and run it again. -->
+
+Nobody has measured any of these 42 tunnels. What people report is one kind of evidence, and what a formula rests on is
+another. This page keeps the two apart. For each tunnel it says which numbers were measured, which follow from theory and
+which we picked, and what sets it apart from the one it is most easily mixed up with.
+
+**Of 157 settings behind the 42 tunnels, 11 were measured, 40 follow from theory, 4 rest on one published estimate, and 102
+were chosen by us.** 33 of the 42 rest on no measured number. For the black holes and the fish's window that is no fault,
+because a tested law does the work there. For the others it is a gap. One reader, an AI, listed the settings from the
+programs, and another might split a few of them differently. 6 of the 11 measured ones are the same thing, the brain's map of
+sight, because 6 tunnels are drawn on it.
+
+**We put the light there ourselves in 14 of the 16 ways through.** The formula says how large it looks and not why there is one.
+The glow in Light behind the static, which is made in the head, was put there by us as well.
+Only 5 tunnels, all made in the head, make light of their own.
+
+![A row of squares for each tunnel: blue for measured, green for theory, purple for a published estimate, orange for chosen](../figures/tunnels/what_each_rests_on.png)
+
+**The estimate** is the width of the brain's stripes, 2.4 to 3.2 mm, and it sets how many rings, rays or spiral arms four of the
+tunnels show. It comes from one paper (Bressloff et al. 2002, page 476), which names no study for its count. The pictures use
+the middle of it. Until version 1.16.0 they used about 18 mm, set by hand, which made the rings 6 to 7 times too wide.
+
+The same facts are in `data/tunnel_sources.tsv`, one line to a tunnel, with `data/tunnel_sources_columns.tsv` to say what each column holds.
+
+### What people report
+
+These are counts of what was told, and not measurements of a tunnel.
+
+| What was asked or counted | Result | Where from |
+|---|---|---|
+| Said the light grew | 22 of 30 who told of a light in a tunnel | Drab 1981: 71 tunnels, not all near death. Read second hand |
+| Said the light grew, when nobody asked | 1 of 31 who told of a light, and 29 said nothing about its size | our own count in published accounts, one reader, not blind |
+| Were moving | 67 of 71, and 27 of 28 | Drab 1981; Lerner et al. 2026 |
+| Told of a tunnel at all | 19 of 62, 6 of 23, 1 of 22 | van Lommel et al. 2001; Xue et al. 2026; Ohkado & Greyson 2014 |
+| Tunnel had no colour | 22 of 28 | Lerner et al. 2026 |
+| Walls ran parallel | 6 of 28 | Lerner et al. 2026 |
+| Went back through it | 8 of 71, and 1 of 31 who left by a passage and told the return | Drab 1981; our own count, one reader |
+| Chose a black tunnel as their view | 0 of 50 people losing side vision | Crabb et al. 2013 |
+
+### The chart
+
+The four counts at the end of each row are its settings: measured, from theory, one published estimate, chosen by us.
+
+
+#### Made in the head: side by side
+
+| Tunnel | The idea | What sets it apart | Its light | Measured, theory, estimate, chosen |
+|---|---|---|---|---|
+| **[The brain's wave](#the-brains-wave)** (still standing) | A wave crosses the sheet of brain that handles sight, and because the middle of sight has most of the sheet, an even wave looks like a light rushing open. | *Beside The squeezed link:* The gaps between its rings widen toward the sides. The squeezed link's are widest next to the light. Its light also keeps speeding up to the very end, and nothing pulls on you. | comes out of the formula | 2, 0, 1, 3 |
+| **[A funnel of rays](#a-funnel-of-rays)** (works, with a catch) | The same stripes, laid the other way across the brain's map of sight, look like rays from one point. | *Beside A spiral:* Its lines run straight in and never cross. A spiral's arms wind round as they go in. | none | 0, 0, 1, 2 |
+| **[A spiral](#a-spiral)** (works, with a catch) | Stripes that run slantwise across the brain's map of sight look like turning arms. | *Beside A funnel of rays:* It turns as it goes in, and rays run straight. Section 64 says a spiral and a tunnel would be one state of the same brain. | none | 0, 0, 1, 2 |
+| **[Static in the middle](#static-in-the-middle)** (still standing) | Every part of the brain's map crackles equally, and the middle of sight looks brightest because it has the most map. | *Beside The brain's wave:* It is snow that thickens, with no walls, no rings and nothing moving outward. The brain's wave has a front you could follow with your eyes. Moving by itself has specks too, but they stream outward and its bright middle shrinks. This one's grows. Light behind the static is this one turned over: there the static thins out as the light grows. | comes out of the formula | 1, 0, 0, 3 |
+| **[One wave, three maps](#one-wave-three-maps)** (still standing) | The brain has maps of sight, of pitch and perhaps of the past, and one wave crossing all three would give a light, a rush of sound and a life review. | *Beside The brain's wave:* It ties sound to light: the rush must rise in pitch as the light grows. The brain's wave says nothing of sound. | comes out of the formula | 1, 0, 1, 3 |
+| **[The lost station](#the-lost-station)** (still standing) | As news from the senses fades, the brain turns itself up until it hears its own noise. | *Beside Static in the middle:* It needs the senses to go quiet first, so it allows no tunnel while the room is still seen and heard. Static in the middle allows one at any time. | comes out of the formula | 1, 0, 0, 3 |
+| **[Tunnel vision](#tunnel-vision)** (didn't hold up) | As blood pressure falls, the edge of sight fails first and the ordinary view closes in. | *Beside Sight coming back:* It closes, and Sight coming back opens. In both, the light is only the room you were already looking at. | the ordinary view in front of you | 0, 0, 0, 2 |
+| **[Sight coming back](#sight-coming-back)** (didn't hold up) | As blood comes back, sight opens again from the middle outward. | *Beside Tunnel vision:* It opens, and Tunnel vision closes. It opens at an even pace, where the brain's wave creeps and then rushes. | the ordinary view in front of you | 0, 0, 0, 2 |
+| **[A walk in its own wake](#a-walk-in-its-own-wake)** (didn't hold up) | A bouncing drop is steered by the waves it left behind, and can be made to run its own path backwards. | *Beside One wave, three maps:* It is all memory and no picture. One wave, three maps gives a light and a sound as well. | none | 0, 0, 0, 2 |
+| **[Lost bearings](#lost-bearings)** (didn't hold up) | With no landmarks, the brain's guess at which way it faces wanders off. | *Beside The last two points:* Nothing holds still here. In The last two points, everything streams from one spot that never moves. | none | 0, 0, 0, 2 |
+| **[The last two points](#the-last-two-points)** (still standing) | A sense of direction laid over a ball round you can never be combed flat, so when it calms down exactly two still points are left. | *Beside Lost bearings:* It says something just as definite is at your back. In Lost bearings nothing is fixed at all. | none | 0, 1, 0, 2 |
+| **[Moving by itself](#moving-by-itself)** (didn't hold up) | More of the brain's motion cells answer to outward streaming than to inward, so if all of them fire alike, what is left over is a feeling of going forward. | *Beside Static in the middle:* The feeling of moving comes first, and the specks stream outward. Turn the brain up and its bright middle shrinks, where static's grows. | comes out of the formula | 1, 2, 0, 4 |
+| **[Light behind the static](#light-behind-the-static)** (still standing) | An even glow is hidden by the body's own noise. When the noise falls, the glow shows first in the middle of sight, where the most brain cells help to average, and then spreads. | *Beside Static in the middle:* Here the static goes, and the light is what it was hiding. In Static in the middle the static is the light, and it thickens. | put there by us | 2, 2, 0, 3 |
+
+#### A way through: side by side
+
+| Tunnel | The idea | What sets it apart | Its light | Measured, theory, estimate, chosen |
+|---|---|---|---|---|
+| **[A wormhole](#a-wormhole)** (works, with a catch) | Two places are joined by a throat in space, and through it you see another sky. | *Beside A throat in experience:* It is out there in the room, so a camera would see it. A camera would see nothing of a throat in experience. | put there by us | 0, 1, 0, 3 |
+| **[A throat in experience](#a-throat-in-experience)** (still standing) | The shape of experience itself has a narrow place, and it opens as the brain's hold weakens. | *Beside A wormhole:* It is in the experience and not in the room. It starts shut and opens as the brain fails, where a wormhole is simply there. Its rush has a top speed, and the brain's wave has none. | put there by us | 0, 0, 0, 5 |
+| **[A bridge that shuts](#a-bridge-that-shuts)** (didn't hold up) | The simplest black hole holds a bridge to another place, and it pinches off before light can cross. | *Beside Space coming apart:* It shuts before you reach it. Space coming apart shuts behind you. | none | 0, 1, 0, 1 |
+| **[A throat with a wind](#a-throat-with-a-wind)** (still standing) | Something flows through the throat like a river through a narrow gap, and carries you with it. | *Beside A whirlpool:* It opens out again past its waist, and nothing in it turns. A whirlpool only ever narrows, and its walls wind round you. Beside a plain throat, something carries you here, harder the nearer you get, and past the light is a line you can't come back over. | put there by us | 0, 1, 0, 3 |
+| **[Two drops merging](#two-drops-merging)** (didn't hold up) | Two separate things touch, and the neck between them springs open by itself. | *Beside Sight coming back:* Its light bursts open and then slows, half its final size after 2 % of the way. Sight coming back takes 47 %, and the brain's wave 75 %. | put there by us | 0, 1, 0, 2 |
+| **[Space coming apart](#space-coming-apart)** (still standing) | If space is made of links, fading links pull it into a neck and then break it. | *Beside The budding world:* The failing links make it, and it shuts behind you. The budding world's tunnel was always there and stays open. This one also says the shortest arrests should give no tunnel. | put there by us | 0, 1, 0, 3 |
+| **[The budding world](#the-budding-world)** (works, with a catch) | Surfaces glued together at random grow small worlds on thin stalks. | *Beside Space coming apart:* The tunnel was always there, stays open, and depends only on where you start. Space coming apart makes one and then shuts it. | put there by us | 0, 1, 0, 2 |
+| **[The one doorway](#the-one-doorway)** (works, with a catch) | In a world made only of causes, now and then comes a moment that everything before leads through. | *Beside The budding world:* It goes one way only, through time and not space, with your whole past at your back. In the budding world you can wander back in. | put there by us | 0, 1, 0, 2 |
+| **[The last road](#the-last-road)** (didn't hold up) | A web that keeps only the links it uses shrinks to a few winding roads. | *Beside Cracks in the freeze:* Its bends hide the light nearly all the way. A few cracks are straight enough to see down. | put there by us | 0, 1, 0, 2 |
+| **[Cracks in the freeze](#cracks-in-the-freeze)** (works, with a catch) | When something freezes fast, thin tubes of the old state get trapped in it. | *Beside The last road:* A sudden collapse gives more tunnels than a slow one, and most people get none. The last road comes from slow pruning. | its size comes from the formula, its brightness was chosen | 0, 1, 0, 3 |
+| **[The squeezed link](#the-squeezed-link)** (still standing) | A tie between two things is squeezed into a straight tube by stuff that dislikes it. | *Beside A shiny pipe:* It pulls you, with the same strength all the way, and it makes its own tube. A shiny pipe has the same rings in the same places, with the widest gap next to the light, but nothing in it pulls. A plain open tube has no rings and no pull. | put there by us | 0, 1, 0, 3 |
+| **[Open both ways](#open-both-ways)** (didn't hold up) | A plain tube, open at both ends. | *Beside The squeezed link:* You should pass it twice, once each way, and nothing pulls. The squeezed link pulls all the way. | put there by us | 0, 0, 0, 3 |
+| **[A shiny pipe](#a-shiny-pipe)** (works, with a catch) | Every smooth wall turns into a mirror for light that only skims it, so one light at the end of a pipe is seen again and again as rings. | *Beside The squeezed link:* Nothing pulls. Its rings are the light itself, seen again after one bounce, two and three, so they change when it changes. The squeezed link makes its own tube, and pulls with the same strength all the way. | put there by us | 0, 3, 0, 3 |
+| **[A whirlpool](#a-whirlpool)** (still standing) | Something drains away, spinning, and the funnel it opens carries you down to a light at its mouth. | *Beside A throat with a wind:* Its walls turn, and it only ever narrows. The throat with a wind doesn't turn, and past its waist it opens out again. | put there by us | 1, 4, 0, 4 |
+| **[The quiet between](#the-quiet-between)** (works, with a catch) | Two sides are noisy and the way between them is calm, so things drift in and stay, and the glow behind the static shows only there. | *Beside Light behind the static:* A second noise begins beyond the light, and the light closes if you go on. In Light behind the static it only ever opens. | put there by us | 1, 2, 0, 2 |
+| **[Two halves of one silence](#two-halves-of-one-silence)** (works, with a catch) | One silent thing, cut in two, is noisy on both sides, and each noise is the other turned over. The more noise they share, the wider the neck between them. | *Beside A wormhole:* The noise is the link. It is loudest at the border, and gone for whoever lets go. A wormhole is silent, and its light isn't tied to any noise. | put there by us | 0, 2, 0, 3 |
+
+#### Only light, bent or squeezed: side by side
+
+| Tunnel | The idea | What sets it apart | Its light | Measured, theory, estimate, chosen |
+|---|---|---|---|---|
+| **[Above a black hole](#above-a-black-hole)** (didn't hold up) | Just above a black hole, gravity squeezes the whole sky into one disc overhead. | *Beside Climbing out of a well:* Going in shrinks the light. Climbing out of a well is the same view run the other way, and there it grows. | an ordinary sky, bent by the formula | 1, 1, 0, 1 |
+| **[Falling into one](#falling-into-one)** (didn't hold up) | Falling freely into a black hole, you see a dark disc ahead and the sky pushed round to the sides. | *Beside The ring of light:* The middle is a dark disc that swells as you fall, and the sky is pressed into a broad band at your sides. The ring of light is a thin line, seen from far off. | an ordinary sky, bent by the formula | 0, 1, 0, 1 |
+| **[The inner horizon](#the-inner-horizon)** (didn't hold up) | Deep inside a spinning black hole, all the light that ever falls in piles up on you at once. | *Beside A wall of new space:* Everything brightens at once, with no edge round it. A wall of new space stays a small dot. | an ordinary sky, bent by the formula | 0, 1, 0, 2 |
+| **[Near light speed](#near-light-speed)** (didn't hold up) | Near the speed of light, the whole sky crowds into a patch ahead. | *Beside Above a black hole:* Speed does it and not place, so slowing down opens the view again. Above a black hole you would have to climb. | an ordinary sky, bent by the formula | 0, 1, 0, 2 |
+| **[The ring of light](#the-ring-of-light)** (didn't hold up) | Light that just misses a black hole can go round it, and makes a thin bright ring. | *Beside Falling into one:* Its light is a thin bright rim round a dark middle. Falling into one gives a broad band of sky. | its size comes from the formula, its brightness was chosen | 0, 2, 0, 1 |
+| **[Climbing out of a well](#climbing-out-of-a-well)** (didn't hold up) | Hovering run backwards: leaving a black hole's edge, the sky opens from a point. | *Beside Above a black hole:* The light grows here and shrinks above a black hole. It opens early, half size after 35 % of the way, where the brain's wave takes 75 %. | an ordinary sky, bent by the formula | 0, 1, 0, 2 |
+| **[Through the levels](#through-the-levels)** (works, with a catch) | You fall through scale and not distance, and each level is half as deep as the last. | *Beside Open both ways:* Nothing that anyone could see, and that is its catch. | its size comes from the formula, its brightness was chosen | 0, 1, 0, 2 |
+| **[The stretching room](#the-stretching-room)** (works, with a catch) | A room shrinks along one line and grows across it. | *Beside Rising through fog:* It has two lights with clear edges, one ahead and one behind, and both shrink. Fog has one soft glow that spreads. | an ordinary sky, bent by the formula | 0, 1, 0, 1 |
+
+#### An edge or a window: side by side
+
+| Tunnel | The idea | What sets it apart | Its light | Measured, theory, estimate, chosen |
+|---|---|---|---|---|
+| **[The fish's window](#the-fishs-window)** (still standing) | Light bends at a border, so from the slow side everything beyond fits inside one circle. | *Beside The squeezed link:* The light grows while nothing passes at the sides, because you aren't going anywhere. In the squeezed link the walls stream by. | its size comes from the formula, its brightness was chosen | 0, 1, 0, 3 |
+| **[Rising through fog](#rising-through-fog)** (didn't hold up) | Rising through fog, the way straight up is the shortest, so it is brightest. | *Beside The stretching room:* Its light has no edge, fades into the grey, and grows. The stretching room's lights are sharp and shrink. | its size comes from the formula, its brightness was chosen | 0, 1, 0, 2 |
+| **[A wall of new space](#a-wall-of-new-space)** (didn't hold up) | A wall of new space comes at almost the speed of light, together with its own picture. | *Beside The inner horizon:* The light stays a dot, about 1 degree, until the moment it hits. At the inner horizon the whole view blazes. | its size comes from the formula, its brightness was chosen | 0, 1, 0, 2 |
+| **[The one-way world](#the-one-way-world)** (didn't hold up) | A current that carries you carries the light as well. | *Beside A throat with a wind:* The current carries the light too, and that puts the light at your back. In a throat with a wind it is ahead of you. | an ordinary sky, bent by the formula | 0, 1, 0, 3 |
+| **[The thin slice](#the-thin-slice)** (didn't hold up) | Your world is a slice through a bigger pattern, and as the slice thins, gaps open in it. | *Beside A spiral:* It has dozens of small lights and no centre. A spiral has one centre and no light. | its size comes from the formula, its brightness was chosen | 0, 1, 0, 3 |
+
+### One by one
+
+<details>
+<summary><b>✓ The brain's wave</b></summary>
+
+A wave crosses the sheet of brain that handles sight, and because the middle of sight has most of the sheet, an even wave looks like a light rushing open. It is still standing ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside The squeezed link:** The gaps between its rings widen toward the sides. The squeezed link's are widest next to the light. Its light also keeps speeding up to the very end, and nothing pulls on you.
+- **Where the look can't tell them apart:** One wave, three maps looks exactly like it. That one adds sound and memory.
+- **Ask a witness:** Were there rings, and were the gaps widest near the light or out at the sides?
+- **Formula:** $E(t)=(E_0+0.75)\ e^{vt/17.3}-0.75$.
+- **Measured:** 17.3 mm and 0.75 degrees, the map of sight (Horton & Hoyt 1991), in the toys and in the picture; a speed of 5.6 cm a second on that map, for blobs that flicker makes go round a ring (Pearson et al. 2016).
+- **One published estimate:** stripes 2.67 mm wide, the middle of 2.4 to 3.2 (Bressloff et al. 2002).
+- **Chosen by us:** faster waves, 0.1 to 0.5 m/s, no source found; a start at 0.5 degrees in the toy, 4.5 in the picture; soft edge of 0.08.
+- **Its light:** comes out of the formula.
+- **Reports that fit:** 22 of 30 said the light grew (Drab 1981). 67 of 71 were moving. **That don't:** Gives no border and no place beyond. Lab patterns made by flicker are often strongly coloured, and 22 of 28 tunnels had no colour.
+- **Rests on:** Horton & Hoyt 1991; Ermentrout & Cowan 1979; Bressloff et al. 2001, 2002; Blackmore & Troscianko 1989; Pearson et al. 2016. Sections 14 and 17. **Missing:** A measured speed for a wave that runs outward, and a measurement behind the width of its rings.
+- **Data that could be added:** The speed of a flicker pattern that runs outward. The one now used went round a ring, at the same speed 6, 8 and 10 degrees from the middle. **Could it change the verdict?** Could. At that speed the rush lasts about 1.3 seconds. A speed that changed with distance would sink the model.
+
+</details>
+
+<details>
+<summary><b>◐ A funnel of rays</b></summary>
+
+The same stripes, laid the other way across the brain's map of sight, look like rays from one point. It works, with a catch ([section 14](#14-the-near-death-tunnel)).
+
+- **Beside A spiral:** Its lines run straight in and never cross. A spiral's arms wind round as they go in.
+- **Ask a witness:** Did lines run toward the middle, or go round it?
+- **Formula:** $I=\cos(k\phi)$, with $k$ rays round the circle.
+- **One published estimate:** 41 rays, from stripes 2.67 mm wide (Bressloff et al. 2002).
+- **Chosen by us:** how fast they turn; how the middle fades.
+- **Its light:** none.
+- **Reports that fit:** Rays and turning patterns are the commonest clear group in 9,700 drawings made after flickering light (14 %). **That don't:** No light at the end.
+- **Rests on:** Ermentrout & Cowan 1979; Bressloff et al. 2001, 2002. Section 14. **Missing:** A measurement behind the width of the stripes.
+- **Data that could be added:** Counts of rays, rings, spirals and nets in 9,700 drawings (Dreamachine study 2026). **Could it change the verdict?** No for this one, since it still has no light. It bears on the brain wave: if rays are commoner than rings, why would a dying brain pick rings?
+
+</details>
+
+<details>
+<summary><b>◐ A spiral</b></summary>
+
+Stripes that run slantwise across the brain's map of sight look like turning arms. It works, with a catch ([section 14](#14-the-near-death-tunnel)).
+
+- **Beside A funnel of rays:** It turns as it goes in, and rays run straight. Section 64 says a spiral and a tunnel would be one state of the same brain.
+- **Ask a witness:** Did it turn, and which way?
+- **Formula:** $I=\cos(k_1\ln r+k_2\phi)$.
+- **One published estimate:** stripes 2.67 mm wide (Bressloff et al. 2002).
+- **Chosen by us:** 24 arms, which sets the slant; how fast it turns.
+- **Its light:** none.
+- **Reports that fit:** Spirals were 267 of 9,700 flicker drawings (3 %). **That don't:** No light at the end.
+- **Rests on:** Ermentrout & Cowan 1979; Bressloff et al. 2001, 2002. Sections 14 and 64. **Missing:** A source for the slant and the number of arms.
+- **Data that could be added:** The same 9,700 drawings. **Could it change the verdict?** No.
+
+</details>
+
+<details>
+<summary><b>✓ Static in the middle</b></summary>
+
+Every part of the brain's map crackles equally, and the middle of sight looks brightest because it has the most map. It is still standing ([section 14](#14-the-near-death-tunnel)).
+
+- **Beside The brain's wave:** It is snow that thickens, with no walls, no rings and nothing moving outward. The brain's wave has a front you could follow with your eyes. Moving by itself has specks too, but they stream outward and its bright middle shrinks. This one's grows. Light behind the static is this one turned over: there the static thins out as the light grows.
+- **Where the look can't tell them apart:** The lost station looks much the same. The difference is the cause: here the noise rises, there the senses fade.
+- **Ask a witness:** Was the light made of specks, or was it smooth?
+- **Formula:** $n(E)\propto\frac{1}{E\ (E+1)}$ specks per area.
+- **Measured:** the shape of the map, from Horton & Hoyt 1991, but with 1.0 degree in place of their 0.75.
+- **Chosen by us:** 20,000 specks; noise from half to 16 times the start; the level where it stops getting brighter.
+- **Its light:** comes out of the formula.
+- **Reports that fit:** 22 of 30 said the light grew. **That don't:** It starts as a wide patch, 22 degrees in the picture, not a distant point.
+- **Rests on:** Blackmore & Troscianko 1989. Section 14. **Missing:** A reason for 1.0 degree. How noisy a failing brain gets.
+- **Data that could be added:** The same test of 30 people under a blank, even light (Shenyan et al. 2024), and a map of far side vision (Chen & Wada 2026, abstract read). **Could it change the verdict?** Hardly. The map would change how fast the last part fills.
+
+</details>
+
+<details>
+<summary><b>✓ One wave, three maps</b></summary>
+
+The brain has maps of sight, of pitch and perhaps of the past, and one wave crossing all three would give a light, a rush of sound and a life review. It is still standing ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside The brain's wave:** It ties sound to light: the rush must rise in pitch as the light grows. The brain's wave says nothing of sound.
+- **Where the look can't tell them apart:** In pictures it is the brain wave.
+- **Ask a witness:** Did the sound rise in pitch as the light grew?
+- **Formula:** $q(t)=q_0\ e^{vt/\lambda}$ on every map.
+- **Measured:** the map of sight (Horton & Hoyt 1991).
+- **One published estimate:** the same stripes as the brain's wave.
+- **Chosen by us:** a pitch map from 50 to 12,000 Hz; a past that runs from one day to 50 years; 5 to 80 degrees.
+- **Its light:** comes out of the formula.
+- **Reports that fit:** Sound, light and life review do turn up together in some accounts. **That don't:** Old childhood scenes, which it says should be rare.
+- **Rests on:** Section 40, with section 14 for the wave. **Missing:** Any sign that a wave reaches the maps of sound and memory.
+- **Data that could be added:** A recording that shows one wave crossing sight and hearing areas in a failing brain. None was found. **Could it change the verdict?** Would decide it, if it existed.
+
+</details>
+
+<details>
+<summary><b>✓ The lost station</b></summary>
+
+As news from the senses fades, the brain turns itself up until it hears its own noise. It is still standing ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside Static in the middle:** It needs the senses to go quiet first, so it allows no tunnel while the room is still seen and heard. Static in the middle allows one at any time.
+- **Where the look can't tell them apart:** It looks like Static in the middle.
+- **Ask a witness:** Had the room gone silent and dark before the light came?
+- **Formula:** $g=\frac{1}{\sqrt{s^2+n^2}}$, with $s=e^{-t/\tau}$.
+- **Measured:** the map of sight (Horton & Hoyt 1991).
+- **Chosen by us:** noise 0.0096, set so that the light runs across the whole view; the grain of the static; 5 to 80 degrees.
+- **Its light:** comes out of the formula.
+- **Reports that fit:** A meditator sitting in the dark told of a tunnel with lights streaming past (section 43). **That don't:** No border. Healthy people shown a blank, even light don't tell of tunnels.
+- **Rests on:** Reichert et al. 2013 and Schaette & Kempter 2009 for the turning up, both models. Section 40. **Missing:** How much a failing brain turns itself up.
+- **Data that could be added:** 30 healthy people saw both a flickering light and a blank, even one that starves sight of news. Tunnels and spirals were told after the flicker and not after the blank light (Shenyan et al. 2024). **Could it change the verdict?** Could, against it: quiet senses alone did not give a tunnel there. A brain short of blood may differ.
+
+</details>
+
+<details>
+<summary><b>✕ Tunnel vision</b></summary>
+
+As blood pressure falls, the edge of sight fails first and the ordinary view closes in. It didn't hold up ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside Sight coming back:** It closes, and Sight coming back opens. In both, the light is only the room you were already looking at.
+- **Where the look can't tell them apart:** Any one frame is identical to Sight coming back. Only the direction differs.
+- **Ask a witness:** Was the light the room you were in, or something else?
+- **Formula:** edge $=90\ (1-0.95\ u)$, a straight line drawn by hand.
+- **Chosen by us:** the straight-line closing; in toy 14.5: failure levels 0.75, 0.6 and 0.4, and a fade time of 7 s.
+- **Its light:** the ordinary view in front of you.
+- **Reports that fit:** Real, and common in pilots. **That don't:** The light shrinks. 0 of 50 people losing their side vision chose the picture with a black tunnel (Crabb et al. 2013).
+- **Rests on:** Whinnery 1997; Whinnery & Whinnery 1990. Sections 14 and 17. **Missing:** A source for the line that the outer part of the eye's back wall loses blood first. Its timings are stand-ins, and toy 14.5 now prints measured ones beside them.
+- **Data that could be added:** Timings from 104 people who stopped the blood in one eye by pressing on it: side vision goes after 5.0 s and all sight after 8.7 s (Whinnery & Forster 2015, abstract read). **Could it change the verdict?** No. The stand-in in toy 14.5 has side vision going at 2.0 s, in a stopped heart.
+
+</details>
+
+<details>
+<summary><b>✕ Sight coming back</b></summary>
+
+As blood comes back, sight opens again from the middle outward. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside Tunnel vision:** It opens, and Tunnel vision closes. It opens at an even pace, where the brain's wave creeps and then rushes.
+- **Where the look can't tell them apart:** Any one frame is identical to Tunnel vision.
+- **Ask a witness:** Did the tunnel come first or last?
+- **Formula:** edge grows in a straight line with time (assumed).
+- **Chosen by us:** the straight line; 5 to 80 degrees.
+- **Its light:** the ordinary view in front of you.
+- **Reports that fit:** The light grows. **That don't:** It would come at the end. 44 of 71 put the tunnel first.
+- **Rests on:** Section 40. **Missing:** Any measured opening curve.
+- **Data that could be added:** The same paper: sight is whole again 2.7 s after blood returns to an eye, and awareness takes 5.3 s to come back after high g. **Could it change the verdict?** It makes the cross firmer: the opening would be over before anyone was there to see it.
+
+</details>
+
+<details>
+<summary><b>✕ A walk in its own wake</b></summary>
+
+A bouncing drop is steered by the waves it left behind, and can be made to run its own path backwards. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside One wave, three maps:** It is all memory and no picture. One wave, three maps gives a light and a sound as well.
+- **Ask a witness:** Did your life run backwards, in order?
+- **Formula:** a drop steered by the sum of its past waves.
+- **Chosen by us:** the drawing, a hand-made ripple pattern; how long the waves last.
+- **Its light:** none.
+- **Reports that fit:** A life review. **That don't:** No tunnel and no light.
+- **Rests on:** Section 40, toy 40.4 and its sources on walking drops. **Missing:** Any link to sight.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ Lost bearings</b></summary>
+
+With no landmarks, the brain's guess at which way it faces wanders off. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside The last two points:** Nothing holds still here. In The last two points, everything streams from one spot that never moves.
+- **Ask a witness:** Did the scene swing round, or stream past?
+- **Formula:** the error grows as $\sqrt{t}$ until something resets it.
+- **Chosen by us:** how fast the view swims; 90 views laid over each other.
+- **Its light:** none.
+- **Reports that fit:** Being out of the body, told in 53 % of 154 accounts (Martial et al. 2017). **That don't:** No light and no tunnel.
+- **Rests on:** Section 40. **Missing:** A measured drift for someone who can't feel the ground.
+- **Data that could be added:** Drift of the sense of direction without landmarks, in 30 people (open data licence). **Could it change the verdict?** No. It would replace a made-up drift with a real one.
+
+</details>
+
+<details>
+<summary><b>✓ The last two points</b></summary>
+
+A sense of direction laid over a ball round you can never be combed flat, so when it calms down exactly two still points are left. It is still standing ([section 64](#64-shapes-that-must-exist)).
+
+- **Beside Lost bearings:** It says something just as definite is at your back. In Lost bearings nothing is fixed at all.
+- **Ask a witness:** Was anything behind you?
+- **Formula:** $\sum(\mathrm{still\ points})=2$.
+- **From theory:** exactly 2, a theorem.
+- **Chosen by us:** the spacing of the streaks; that the feeling of direction behaves like such a ball.
+- **Its light:** none.
+- **Reports that fit:** Nobody has been asked. **That don't:** It doesn't explain the light.
+- **Rests on:** A textbook theorem. Section 64. **Missing:** Any test of whether the brain's sense of direction works this way.
+- **Data that could be added:** Answers to that one question. No published count was found. **Could it change the verdict?** Would decide it.
+
+</details>
+
+<details>
+<summary><b>✕ Moving by itself</b></summary>
+
+More of the brain's motion cells answer to outward streaming than to inward, so if all of them fire alike, what is left over is a feeling of going forward. It didn't hold up ([section 93](#93-three-more-tunnels)).
+
+- **Beside Static in the middle:** The feeling of moving comes first, and the specks stream outward. Turn the brain up and its bright middle shrinks, where static's grows.
+- **Where the look can't tell them apart:** A single still picture of it could pass for Static in the middle.
+- **Ask a witness:** Did you feel yourself moving before you saw anything?
+- **Formula:** $F=\frac{\sum_j n_j\cos\phi_j}{\sum_j n_j}=0.50$ and $\rho(E)=\int_0^\infty e^{-s}\left(\frac{\sin E_0}{\sin E}\right)^3ds$.
+- **Measured:** cells by favourite flow, in monkeys: 24 outward, 16 outward spiral, 9 turning, 4 inward spiral, 4 inward (Graziano, Andersen & Snowden 1994).
+- **From theory:** half a full forward vote, 0.50; a bright middle of 25 degrees at 1 tube radius a lifetime and 5 degrees at 5.
+- **Chosen by us:** full firing means 10 tube radii a second; a speck lives half a second; all cells fire alike; spirals split evenly between the two hands.
+- **Its light:** comes out of the formula.
+- **Reports that fit:** 67 of 71 were moving (Drab 1981), and 27 of 28 (Lerner et al. 2026), carried and not steering. **That don't:** 22 of 30 said the light grew. Healthy viewers feel inward streaming more strongly than outward (Bubka et al. 2008). Of 58 near-death accounts with no tunnel, 6 tell of being moved through the dark, and 5 of those also had a light.
+- **Rests on:** Graziano, Andersen & Snowden 1994; Britten & van Wezel 1998; Zhang, Kwon & Tadin 2013. First ideas: Blackmore & Troscianko 1989; Lerner et al. 2026. Section 93. **Missing:** How strong the feeling is when these cells fire in a person, and whether it moves what is seen.
+- **Data that could be added:** What people report when the motion areas are stimulated during surgery, asked about sight as well as movement. **Could it change the verdict?** No for the light. It could raise it as the source of the pull.
+
+</details>
+
+<details>
+<summary><b>✓ Light behind the static</b></summary>
+
+An even glow is hidden by the body's own noise. When the noise falls, the glow shows first in the middle of sight, where the most brain cells help to average, and then spreads. It is still standing ([section 94](#94-the-quiet-side)).
+
+- **Beside Static in the middle:** Here the static goes, and the light is what it was hiding. In Static in the middle the static is the light, and it thickens.
+- **Where the look can't tell them apart:** A still picture could pass for Static in the middle. It grows exactly as The brain's wave does, without the rings. A glow that simply brightened would look identical.
+- **Ask a witness:** As the light grew, did the static grow with it, or go away?
+- **Formula:** $B=\frac{S}{1+S}$, $S=\frac{s^2n(E)}{N^2}$, $n(E)\propto\frac{1}{(E+0.75)^2}$.
+- **Measured:** the map of sight, 0.75 degrees (Horton & Hoyt 1991); timings of 56 stopped hearts: changes from about 15 s, flat by about 30 s, fast rhythms back in 60 to 90 s (Visser et al. 2001), in toy 94.3.
+- **From theory:** the light is as many times wider as the noise is lower: 43 degrees at 25 times; half its final size after 74 % of the way.
+- **Chosen by us:** 25 times quieter: 50 microvolts for a healthy recording over the 2 at which a guideline calls one silent; a first light of 1 degree; averaging over patches of a fixed size.
+- **Its light:** put there by us.
+- **Reports that fit:** 22 of 30 said the light grew (Drab 1981). Of 285 people, those with clearer senses more often had the light, 4th of 15 links (Kondziella et al. 2019). **That don't:** All 11 with simple noises had failing circulation (Drab 1981), when this model has the noise falling. The link with clear senses was 15th of 24 in 87 accounts.
+- **Rests on:** Horton & Hoyt 1991; Visser et al. 2001; Xu et al. 2023. The noisy twin: Blackmore & Troscianko 1989. Section 94. **Missing:** Any reason why there would be a glow, and whether a silent cortex can see at all.
+- **Data that could be added:** Timed brain recordings from survivors who tell of a light. **Could it change the verdict?** Could. A light seen during a surge of activity would sink it.
+
+</details>
+
+<details>
+<summary><b>◐ A wormhole</b></summary>
+
+Two places are joined by a throat in space, and through it you see another sky. It works, with a catch ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside A throat in experience:** It is out there in the room, so a camera would see it. A camera would see nothing of a throat in experience.
+- **Where the look can't tell them apart:** From inside, both are a round window that grows by the same rule.
+- **Ask a witness:** Did the room around the opening look bent?
+- **Formula:** $\alpha=\arcsin\frac{b}{\sqrt{\rho^2+b^2}}$.
+- **From theory:** how the throat bends light.
+- **Chosen by us:** a start 6 throat widths away; a steady walking pace; the far side painted brighter than the near side.
+- **Its light:** put there by us.
+- **Reports that fit:** A light that grows, and a real place beyond. **That don't:** No pull, no sound and no point of no return. It would bend the light in the room.
+- **Rests on:** Ellis 1973; Morris & Thorne 1988. Sections 14 and 17. **Missing:** A reason why the far side should be brighter.
+- **Data that could be added:** Nothing worth adding. The light bending is exact.
+
+</details>
+
+<details>
+<summary><b>✓ A throat in experience</b></summary>
+
+The shape of experience itself has a narrow place, and it opens as the brain's hold weakens. It is still standing ([section 15](#15-a-proposed-base-mathematics-for-the-tunnel)).
+
+- **Beside A wormhole:** It is in the experience and not in the room. It starts shut and opens as the brain fails, where a wormhole is simply there. Its rush has a top speed, and the brain's wave has none.
+- **Where the look can't tell them apart:** From inside it looks like a wormhole without the bent room, and much like Space coming apart.
+- **Ask a witness:** Near the end, was the light still speeding up, or had it settled to a steady rush?
+- **Formula:** $b=b_0\sqrt{1-\kappa/\kappa_c}$ and $\frac{d\alpha}{dt}=\frac{vb}{\rho^2+b^2}$ once open.
+- **Chosen by us:** the opening point, 0.6; a fade time of 7 s; a drift of half a throat a second; a start 5 throats away; a throat width of 1.
+- **Its light:** put there by us.
+- **Reports that fit:** A light that grows. **That don't:** Untested.
+- **Rests on:** The study's own idea, on Ellis's shape. Section 15. **Missing:** Any measured value at all. Every number is a stand-in.
+- **Data that could be added:** How long side vision and awareness take to fail (Whinnery & Forster 2015; Smith et al. 2011 on Rossen's 1943 experiment). **Could it change the verdict?** No, but it would put real seconds where stand-ins are.
+
+</details>
+
+<details>
+<summary><b>✕ A bridge that shuts</b></summary>
+
+The simplest black hole holds a bridge to another place, and it pinches off before light can cross. It didn't hold up ([section 14](#14-the-near-death-tunnel) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside Space coming apart:** It shuts before you reach it. Space coming apart shuts behind you.
+- **Ask a witness:** Did the way close before you got there?
+- **Formula:** $r_{\min}(t)$ falls to 0 in about $\pi GM/c^3$.
+- **From theory:** the bridge and its closing.
+- **Chosen by us:** where the viewer stands, 6 down to 1.6 radii.
+- **Its light:** none.
+- **Reports that fit:** A throat that shuts. **That don't:** Nothing shows through from outside.
+- **Rests on:** Einstein & Rosen 1935. Sections 14 and 17. **Missing:** A source for how fast it shuts.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✓ A throat with a wind</b></summary>
+
+Something flows through the throat like a river through a narrow gap, and carries you with it. It is still standing ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside A whirlpool:** It opens out again past its waist, and nothing in it turns. A whirlpool only ever narrows, and its walls wind round you. Beside a plain throat, something carries you here, harder the nearer you get, and past the light is a line you can't come back over.
+- **Where the look can't tell them apart:** Its light alone grows almost like a whirlpool's.
+- **Ask a witness:** Did the pull get stronger, and did voices behind you sink in pitch?
+- **Formula:** $(1-\mathrm{Fr}^2)\frac{du}{u}=-\frac{dR}{R}$.
+- **From theory:** the speed of a river in a gap.
+- **Chosen by us:** a loss of 0.25, which sets the line of no return; 5 to 80 degrees; a flow that later turns round, so people can come back.
+- **Its light:** put there by us.
+- **Reports that fit:** Pull, roar, and a line you can't come back over, all from one cause. **That don't:** 20 left by the far end and lived, and 8 went back through. It needs its two extra assumptions for both. If the wind carries the light, a light ahead and a line of no return can't go together (section 93).
+- **Rests on:** River flow is textbook. Section 40. **Missing:** What is flowing.
+- **Data that could be added:** Flow through a narrow gap has been measured in water and in cold atoms. None was opened here. **Could it change the verdict?** No. The flow is not in doubt, only what would be flowing.
+
+</details>
+
+<details>
+<summary><b>✕ Two drops merging</b></summary>
+
+Two separate things touch, and the neck between them springs open by itself. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside Sight coming back:** Its light bursts open and then slows, half its final size after 2 % of the way. Sight coming back takes 47 %, and the brain's wave 75 %.
+- **Ask a witness:** Did it burst open and then slow, or creep and then rush?
+- **Formula:** neck radius $\propto\sqrt{t}$.
+- **From theory:** the square root, the known law for thin liquids.
+- **Chosen by us:** a fixed viewing distance; 5 to 80 degrees.
+- **Its light:** put there by us.
+- **Reports that fit:** Joining something larger. **That don't:** No way back, and 8 went back through.
+- **Rests on:** Deblais et al. 2024, for the law. Section 40, toy 40.2.
+- **Data that could be added:** The law has been measured on real drops, with a multiplier of 1 to 1.25 (gathered in arXiv 2402.00500). The number isn't used here. **Could it change the verdict?** No.
+
+</details>
+
+<details>
+<summary><b>✓ Space coming apart</b></summary>
+
+If space is made of links, fading links pull it into a neck and then break it. It is still standing ([section 75](#75-tunnels-made-of-links) and [section 87](#87-bolder-versions-the-book-the-mark-and-the-passage)).
+
+- **Beside The budding world:** The failing links make it, and it shuts behind you. The budding world's tunnel was always there and stays open. This one also says the shortest arrests should give no tunnel.
+- **Where the look can't tell them apart:** One frame looks the same as The budding world, and nearly the same as Climbing out of a well.
+- **Ask a witness:** On the way back, did you pass the same place again?
+- **Formula:** $R=\sqrt{S/s_0}$.
+- **From theory:** 0.30 a cell for the shared amount (Srednicki 1993), 0.32 in the toy.
+- **Chosen by us:** a ball of 10 rings of links in 40; links faded to 1 %; which ring fades.
+- **Its light:** put there by us.
+- **Reports that fit:** Only 5 of 57 passed anything on the way back, which fits a way that shuts. **That don't:** Ordinary shared chance gives the same neck, so nothing in it needs quantum physics.
+- **Rests on:** Srednicki 1993; Van Raamsdonk 2010. Section 75.
+- **Data that could be added:** The law behind it, that sharing goes with surface, has been measured in cold atoms (Tajik et al. 2023, abstract read). **Could it change the verdict?** No. It firms up the physics and says nothing about people.
+
+</details>
+
+<details>
+<summary><b>◐ The budding world</b></summary>
+
+Surfaces glued together at random grow small worlds on thin stalks. It works, with a catch ([section 75](#75-tunnels-made-of-links)).
+
+- **Beside Space coming apart:** The tunnel was always there, stays open, and depends only on where you start. Space coming apart makes one and then shuts it.
+- **Where the look can't tell them apart:** One frame looks the same as Space coming apart.
+- **Ask a witness:** Did the light change size smoothly, or in jumps?
+- **Formula:** chance of a neck of length $L$ falls as a power of $L$.
+- **From theory:** how often necks turn up.
+- **Chosen by us:** 6,000 squares; one lucky start, number 502.
+- **Its light:** put there by us.
+- **Reports that fit:** 82 of 100 starting points meet a tunnel. **That don't:** The light doesn't grow steadily. It jumps between 2 and 20 degrees, then fills the view at the stalk itself.
+- **Rests on:** Jain & Mathur 1992. Section 75.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>◐ The one doorway</b></summary>
+
+In a world made only of causes, now and then comes a moment that everything before leads through. It works, with a catch ([section 75](#75-tunnels-made-of-links)).
+
+- **Beside The budding world:** It goes one way only, through time and not space, with your whole past at your back. In the budding world you can wander back in.
+- **Ask a witness:** Was your life behind you as you went through?
+- **Formula:** a gate is a moment linked to every other moment.
+- **From theory:** how rare gates are.
+- **Chosen by us:** a link chance of 0.35; one lucky world, number 503.
+- **Its light:** put there by us.
+- **Reports that fit:** Your whole past lies right behind you there. **That don't:** The light doesn't grow steadily. It goes from 45 degrees down to 23 and then fills the view at the gate.
+- **Rests on:** Counting results read in summary (arXiv 0809.2258). The toy names Alon and others 1994. Section 75. **Missing:** Alon et al. 1994 was not opened.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ The last road</b></summary>
+
+A web that keeps only the links it uses shrinks to a few winding roads. It didn't hold up ([section 75](#75-tunnels-made-of-links)).
+
+- **Beside Cracks in the freeze:** Its bends hide the light nearly all the way. A few cracks are straight enough to see down.
+- **Ask a witness:** Was the tunnel straight?
+- **Formula:** a used link thickens and an unused one fades.
+- **From theory:** the rule, fitted to slime mould by others.
+- **Chosen by us:** 900 points; the width of a road.
+- **Its light:** put there by us.
+- **Reports that fit:** Dark walls close by. **That don't:** Its bends hide the light.
+- **Rests on:** Tero, Kobayashi & Nakagaki 2007. Section 75. **Missing:** The page doesn't mention that a tiny light does show early on, in 9 of 40 frames.
+- **Data that could be added:** 3,134 maps of real slime mould networks (Slime Mold Graph Repository). Reuse terms not stated. **Could it change the verdict?** No. Real networks bend too.
+
+</details>
+
+<details>
+<summary><b>◐ Cracks in the freeze</b></summary>
+
+When something freezes fast, thin tubes of the old state get trapped in it. It works, with a catch ([section 76](#76-tunnels-in-a-changed-state)).
+
+- **Beside The last road:** A sudden collapse gives more tunnels than a slow one, and most people get none. The last road comes from slow pruning.
+- **Ask a witness:** How suddenly did it happen?
+- **Formula:** $L\propto\tau^{-n}$, tubes per area against freezing time.
+- **From theory:** power of 0.5 in the simplest theory, 0.40 in the toy.
+- **Chosen by us:** a freezing time of 10; a box of 48 by 48 by 48; how brightly the old state glows.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** Tunnels are only told by some, which fits 4 of 40. **That don't:** The light doesn't grow.
+- **Rests on:** Zurek 1995. Section 76.
+- **Data that could be added:** Whirls counted in a cold gas cooled at different speeds: the power came out at 0.68, theory says 0.67, and the count stops rising for the fastest coolings (arXiv 2310.05437). **Could it change the verdict?** No, but it adds a limit the study lacks: past some speed, faster gives no more.
+
+</details>
+
+<details>
+<summary><b>✓ The squeezed link</b></summary>
+
+A tie between two things is squeezed into a straight tube by stuff that dislikes it. It is still standing ([section 76](#76-tunnels-in-a-changed-state)).
+
+- **Beside A shiny pipe:** It pulls you, with the same strength all the way, and it makes its own tube. A shiny pipe has the same rings in the same places, with the widest gap next to the light, but nothing in it pulls. A plain open tube has no rings and no pull.
+- **Where the look can't tell them apart:** Without the pull it can't be told from A shiny pipe.
+- **Ask a witness:** Were the gaps between the rings widest next to the light?
+- **Formula:** $a=\sqrt{\frac{\Phi}{\pi c}}$.
+- **From theory:** the width of the tube, 2.00 by the sum and 1.91 in the toy.
+- **Chosen by us:** the amount of tie and how much it is disliked; a tube 30 long; walls that hand back 0.4 of the light.
+- **Its light:** put there by us.
+- **Reports that fit:** A light that grows, and a pull. **That don't:** Untested. No careful drawings of rings have been counted.
+- **Rests on:** 't Hooft 2003. Section 76. **Missing:** A reason for 0.4. It sets how bright the rings are, not where they are.
+- **Data that could be added:** Computer studies of the force between quarks show such a tube, about half a femtometre wide and the same width along its length (arXiv 2409.20168). **Could it change the verdict?** No. It shows that nature makes such tubes, at a size far below an atom.
+
+</details>
+
+<details>
+<summary><b>✕ Open both ways</b></summary>
+
+A plain tube, open at both ends. It didn't hold up ([section 87](#87-bolder-versions-the-book-the-mark-and-the-passage)).
+
+- **Beside The squeezed link:** You should pass it twice, once each way, and nothing pulls. The squeezed link pulls all the way.
+- **Where the look can't tell them apart:** A shiny pipe looks like it wherever its rings are too faint to see.
+- **Ask a witness:** Did you come back through it?
+- **Formula:** $\alpha=\arctan\frac{a}{L}$, not in the study.
+- **Chosen by us:** a tube 14 long; a width of 1; the far light.
+- **Its light:** put there by us.
+- **Reports that fit:** 8 people in one collection went back through. **That don't:** Only 1 of 31 who went out by a passage and tell the return passed one again.
+- **Rests on:** Section 87, which gives it no formula. **Missing:** Its formula. The page says so.
+- **Data that could be added:** A fresh count with the question asked outright. **Could it change the verdict?** Could. 8 or more of 31 would bring it back.
+
+</details>
+
+<details>
+<summary><b>◐ A shiny pipe</b></summary>
+
+Every smooth wall turns into a mirror for light that only skims it, so one light at the end of a pipe is seen again and again as rings. It works, with a catch ([section 93](#93-three-more-tunnels)).
+
+- **Beside The squeezed link:** Nothing pulls. Its rings are the light itself, seen again after one bounce, two and three, so they change when it changes. The squeezed link makes its own tube, and pulls with the same strength all the way.
+- **Where the look can't tell them apart:** Its rings sit exactly where the squeezed link's do. Without rings it looks like Open both ways.
+- **Ask a witness:** Did the rings look like copies of the light, and did anything pull you?
+- **Formula:** $\tan\theta_m=\frac{2m+1}{L}$, brightness $\frac12(R_s^{\ m}+R_p^{\ m})$.
+- **From theory:** rings at 3.8, 11.3, 18.4, 25.0 and 31.0 degrees; a wall sends back 90 % at 1 degree and 4 % head on (Fresnel's law); the glow opens as a square root.
+- **Chosen by us:** from 15 to 0.3 pipe radii away, as the squeezed link has it; a glassy wall, index 1.5; the eye on the middle line.
+- **Its light:** put there by us.
+- **Reports that fit:** 22 of 30 said the light grew (Drab 1981). **That don't:** Walls ran parallel in only 6 of 28 tunnels (Lerner et al. 2026). Nothing in it moves you, and 67 of 71 were moving.
+- **Rests on:** Marschall & Marschall 1983; Pike 1991 (abstracts read). Section 93. **Missing:** Any reason why there would be a pipe.
+- **Data that could be added:** Careful drawings with rings, measured from the middle. **Could it change the verdict?** Could sink it, and the squeezed link with it, if most rings are bunched at the light.
+
+</details>
+
+<details>
+<summary><b>✓ A whirlpool</b></summary>
+
+Something drains away, spinning, and the funnel it opens carries you down to a light at its mouth. It is still standing ([section 93](#93-three-more-tunnels)).
+
+- **Beside A throat with a wind:** Its walls turn, and it only ever narrows. The throat with a wind doesn't turn, and past its waist it opens out again.
+- **Where the look can't tell them apart:** Its light alone grows almost like that of a plain tube: never more than 8 degrees apart.
+- **Ask a witness:** Were the walls turning, and did it open out again at the far end?
+- **Formula:** $h=H\left(1-\frac{a^2}{r^2}\right)$, turning $\varphi=\frac CD\ln\frac{r_0}{r}$, lit only if $M\lt1$.
+- **Measured:** spin over drain 14.3, worked out from the core of a real whirlpool: turning at 69.4 radians a second at 1.34 cm, and the inward flow 4.52 at 1.39 cm (Torres et al. 2017).
+- **From theory:** water circles 5.2 times on its way in; it passes round the mouth 4.0 times during the fall; the fall is as fast as a dropped stone; a light needs a flow slower than light in it.
+- **Chosen by us:** a funnel 14 mouth radii long; the ride starts where it is 10 wide; dark walls; light that the flow doesn't carry.
+- **Its light:** put there by us.
+- **Reports that fit:** 22 of 30 said the light grew. 67 of 71 were moving. A few people liken theirs to a tornado or vortex: 2 of 47 public accounts, unasked. **That don't:** Hardly anyone says that the walls turned, but nobody has asked. Of 67 who moved, only 14 went down.
+- **Rests on:** Unruh 1981 (through Visser 1998); Lemos 2013; Torres et al. 2017. Section 93. **Missing:** What is flowing, and where to. The same gap as in A throat with a wind.
+- **Data that could be added:** A question about turning, put to people who recall the walls. **Could it change the verdict?** Could sink it, if most recall walls that stood still.
+
+</details>
+
+<details>
+<summary><b>◐ The quiet between</b></summary>
+
+Two sides are noisy and the way between them is calm, so things drift in and stay, and the glow behind the static shows only there. It works, with a catch ([section 95](#95-both-sides-noisy)).
+
+- **Beside Light behind the static:** A second noise begins beyond the light, and the light closes if you go on. In Light behind the static it only ever opens.
+- **Where the look can't tell them apart:** It looks exactly like Light behind the static as far as half way.
+- **Ask a witness:** Did another kind of noise begin beyond the light?
+- **Formula:** $p(x)\propto\frac{1}{D(x)}$, with the noise $D$ high at both ends, and the light of section 94.
+- **Measured:** the map of sight (Horton & Hoyt 1991).
+- **From theory:** 90 % of walkers end in the middle third; 40 degrees half way, and 1 at either end.
+- **Chosen by us:** equal noise on both sides, 25 times the quiet; an even fall and rise.
+- **Its light:** put there by us.
+- **Reports that fit:** A border that comes after the light, and rest. **That don't:** The light should shrink for whoever goes on, and 22 of 30 said that it grew (Drab 1981). By its own rule, noise on one side alone does better.
+- **Rests on:** Section 95. **Missing:** What the far side's noise would be.
+- **Data that could be added:**  **Could it change the verdict?** 
+
+</details>
+
+<details>
+<summary><b>◐ Two halves of one silence</b></summary>
+
+One silent thing, cut in two, is noisy on both sides, and each noise is the other turned over. The more noise they share, the wider the neck between them. It works, with a catch ([section 95](#95-both-sides-noisy)).
+
+- **Beside A wormhole:** The noise is the link. It is loudest at the border, and gone for whoever lets go. A wormhole is silent, and its light isn't tied to any noise.
+- **Where the look can't tell them apart:** It looks like a wormhole with a plain light behind it.
+- **Ask a witness:** Was the noise loudest right at the border?
+- **Formula:** $T(x)=\frac{\hbar c}{2\pi k_Bx}$, $S_{\mathrm{here}}=S_{\mathrm{there}}$, $S_{\mathrm{both}}=0$, $\sin E=\frac{N_{\mathrm{linked}}}{N_{\mathrm{most}}}$.
+- **From theory:** a chain of 200 has 1.68 bits of disorder on each side and none together; 0.36 thousandths of a degree at 1 metre from the cut.
+- **Chosen by us:** the neck opens in step with the linked noise, from 5 to 95 % of the most; the two sides also touch, which lets you through; how the wall shimmers.
+- **Its light:** put there by us.
+- **Reports that fit:** Sounds and tunnels lean together in 87 accounts, but not past the mark, 11th of 24 links. Fast brain rhythms surge in some dying people (Xu et al. 2023). **That don't:** Linking alone lets nobody through, and 20 of 71 left by the far end (Drab 1981), so it needs the extra step.
+- **Rests on:** Gao, Jafferis & Wall 2017; Van Raamsdonk 2010. Measured in atoms, printed beside the model: Kaufman et al. 2016; Joshi et al. 2023. Section 95. **Missing:** Any link of this kind that survives body heat.
+- **Data that could be added:** Timed brain recordings from survivors who tell of a light. **Could it change the verdict?** Could raise it, if lights go with surges.
+
+</details>
+
+<details>
+<summary><b>✕ Above a black hole</b></summary>
+
+Just above a black hole, gravity squeezes the whole sky into one disc overhead. It didn't hold up ([section 16](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside Climbing out of a well:** Going in shrinks the light. Climbing out of a well is the same view run the other way, and there it grows.
+- **Where the look can't tell them apart:** One frame is the same as Climbing out of a well. Only the direction differs.
+- **Ask a witness:** Did the light shrink as you moved?
+- **Formula:** $\sin\alpha=\frac{3\sqrt3}{2}\ \frac{\sqrt{1-1/r}}{r}$.
+- **Measured:** 46 g, the most a body has borne, for what is survivable.
+- **From theory:** the size of the disc.
+- **Chosen by us:** a path from 1.5 to 1.004 radii.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** Pull and a line of no return. **That don't:** The light shrinks as you go in.
+- **Rests on:** Textbook relativity. Sections 16 and 17.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ Falling into one</b></summary>
+
+Falling freely into a black hole, you see a dark disc ahead and the sky pushed round to the sides. It didn't hold up ([section 16](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in) and [section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside The ring of light:** The middle is a dark disc that swells as you fall, and the sky is pressed into a broad band at your sides. The ring of light is a thin line, seen from far off.
+- **Ask a witness:** Was the middle dark?
+- **Formula:** dark disc of $\sin\alpha=\frac{3\sqrt3}{2}\ \frac{\sqrt{1-1/r}}{r}$, shifted by your speed.
+- **From theory:** all of the view.
+- **Chosen by us:** a path from 1.5 to 0.045 radii.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** You cross without noticing. **That don't:** Dark ahead, not light.
+- **Rests on:** Textbook relativity. Sections 16 and 17.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ The inner horizon</b></summary>
+
+Deep inside a spinning black hole, all the light that ever falls in piles up on you at once. It didn't hold up ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison) and [section 48](#48-black-hole-further-in-answers-on-disputed-physics-and-the-ideas-that-failed)).
+
+- **Beside A wall of new space:** Everything brightens at once, with no edge round it. A wall of new space stays a small dot.
+- **Ask a witness:** Did the light get bigger, or only brighter?
+- **Formula:** brightness grows without limit near $r_-$.
+- **From theory:** the pile-up.
+- **Chosen by us:** a spin of 0.9 and one path; brightness drawn as its square root, so that it fits on a screen.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** All of time at once. **That don't:** A flash with no frame.
+- **Rests on:** Textbook relativity. Sections 17 and 48.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ Near light speed</b></summary>
+
+Near the speed of light, the whole sky crowds into a patch ahead. It didn't hold up ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside Above a black hole:** Speed does it and not place, so slowing down opens the view again. Above a black hole you would have to climb.
+- **Ask a witness:** Did it get smaller the faster you went?
+- **Formula:** $\cos\theta'=\frac{\cos\theta+\beta}{1+\beta\cos\theta}$.
+- **From theory:** how the sky crowds.
+- **Chosen by us:** speeds up to 0.995 of light; a steady gain in speed.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** Great speed. **That don't:** The light shrinks as you speed up.
+- **Rests on:** Textbook relativity. Section 17.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ The ring of light</b></summary>
+
+Light that just misses a black hole can go round it, and makes a thin bright ring. It didn't hold up ([section 17](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison)).
+
+- **Beside Falling into one:** Its light is a thin bright rim round a dark middle. Falling into one gives a broad band of sky.
+- **Ask a witness:** Was the light at the rim or in the middle?
+- **Formula:** $b_c=\frac{3\sqrt3}{2}\ r_s$.
+- **From theory:** the size of the ring; each next ring 0.043 of the last.
+- **Chosen by us:** gas that fades as one over distance squared.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** Rings. **That don't:** Dark in the middle.
+- **Rests on:** Textbook relativity. Section 17.
+- **Data that could be added:** Pictures of two real black holes exist. They show the same ring and add nothing here. **Could it change the verdict?** No.
+
+</details>
+
+<details>
+<summary><b>✕ Climbing out of a well</b></summary>
+
+Hovering run backwards: leaving a black hole's edge, the sky opens from a point. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside Above a black hole:** The light grows here and shrinks above a black hole. It opens early, half size after 35 % of the way, where the brain's wave takes 75 %.
+- **Where the look can't tell them apart:** One frame is the same as Above a black hole.
+- **Ask a witness:** Was the light half its final size early or late?
+- **Formula:** near the edge $\alpha\approx\frac12\ b_c\ (r-1)$.
+- **From theory:** how the sky opens.
+- **Chosen by us:** leaving at just escape speed; 5 to 80 degrees.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** The light grows. **That don't:** Nobody could turn back, and 8 did.
+- **Rests on:** Textbook relativity. Section 40.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>◐ Through the levels</b></summary>
+
+You fall through scale and not distance, and each level is half as deep as the last. It works, with a catch ([section 75](#75-tunnels-made-of-links)).
+
+- **Beside Open both ways:** Nothing that anyone could see, and that is its catch.
+- **Where the look can't tell them apart:** It cannot be told from a walk down a plain passage.
+- **Ask a witness:** No question would tell.
+- **Formula:** $\alpha=2\arctan\frac{1}{z}$.
+- **From theory:** light runs in arcs.
+- **Chosen by us:** 7 halvings; the light at the bottom.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** A light that grows steadily. **That don't:** Walking down any passage looks the same.
+- **Rests on:** Swingle 2012. Section 75.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>◐ The stretching room</b></summary>
+
+A room shrinks along one line and grows across it. It works, with a catch ([section 75](#75-tunnels-made-of-links)).
+
+- **Beside Rising through fog:** It has two lights with clear edges, one ahead and one behind, and both shrink. Fog has one soft glow that spreads.
+- **Where the look can't tell them apart:** One frame looks like Rising through fog.
+- **Ask a witness:** Was there a light behind you as well?
+- **Formula:** sides $\propto t^{-1/3},\ t^{2/3},\ t^{2/3}$.
+- **From theory:** the three powers.
+- **Chosen by us:** a stretch of up to 1,000 times.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** A frame round a light. **That don't:** The light only shrinks.
+- **Rests on:** Kasner's solution, textbook. Section 75.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✓ The fish's window</b></summary>
+
+Light bends at a border, so from the slow side everything beyond fits inside one circle. It is still standing ([section 76](#76-tunnels-in-a-changed-state) and [section 87](#87-bolder-versions-the-book-the-mark-and-the-passage)).
+
+- **Beside The squeezed link:** The light grows while nothing passes at the sides, because you aren't going anywhere. In the squeezed link the walls stream by.
+- **Ask a witness:** Did anything pass by at your sides as the light grew?
+- **Formula:** $\theta=\arcsin\frac1n$.
+- **From theory:** the size of the circle for each $n$, a law of light.
+- **Chosen by us:** $n$ from 12 to 1; how $n$ falls, a square law; an even glow beyond.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** A round light with dark all round it, and a border. **That don't:** Nothing moves, and all but 1 of 28 tunnels came with a feeling of moving (Lerner et al. 2026).
+- **Rests on:** Snell's law, textbook. Sections 76 and 87. **Missing:** A reason why $n$ should fall.
+- **Data that could be added:** A small test: show people a light that only grows, on a dark screen, and ask whether they feel they are moving. No published measurement of exactly this was found. **Could it change the verdict?** Could, either way. If a growing light alone feels like moving, its one weak point goes.
+
+</details>
+
+<details>
+<summary><b>✕ Rising through fog</b></summary>
+
+Rising through fog, the way straight up is the shortest, so it is brightest. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside The stretching room:** Its light has no edge, fades into the grey, and grows. The stretching room's lights are sharp and shrink.
+- **Where the look can't tell them apart:** One frame looks like The stretching room.
+- **Ask a witness:** Did the light have an edge?
+- **Formula:** $\sec\alpha=1+\frac{\ln2}{\tau}$.
+- **From theory:** how fog dims light.
+- **Chosen by us:** a thickness from 400 to 0.001; 5 to 80 degrees.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** A soft light. **That don't:** It can never be a pinpoint.
+- **Rests on:** Beer's law, textbook. Section 40.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ A wall of new space</b></summary>
+
+A wall of new space comes at almost the speed of light, together with its own picture. It didn't hold up ([section 40](#40-new-models-for-where-the-tunnel-comes-from)).
+
+- **Beside The inner horizon:** The light stays a dot, about 1 degree, until the moment it hits. At the inner horizon the whole view blazes.
+- **Ask a witness:** Did the light ever get bigger?
+- **Formula:** $x^2-t^2=R_0^2$.
+- **From theory:** the wall's path.
+- **Chosen by us:** born 50 widths away; that it glows.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** Sudden. **That don't:** A dot, and then nothing.
+- **Rests on:** Coleman's bubble, textbook. Section 40. **Missing:** A named source in the list.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ The one-way world</b></summary>
+
+A current that carries you carries the light as well. It didn't hold up ([section 76](#76-tunnels-in-a-changed-state)).
+
+- **Beside A throat with a wind:** The current carries the light too, and that puts the light at your back. In a throat with a wind it is ahead of you.
+- **Ask a witness:** Were you facing the light, or was it behind you?
+- **Formula:** light gains the speed of the current.
+- **From theory:** light in a current.
+- **Chosen by us:** a current of half the speed of light; a passage 44 long; a fade over 2.
+- **Its light:** an ordinary sky, bent by the formula.
+- **Reports that fit:** A border. **That don't:** The light is behind you.
+- **Rests on:** Hatano & Nelson 1996, not opened. Section 76.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+<details>
+<summary><b>✕ The thin slice</b></summary>
+
+Your world is a slice through a bigger pattern, and as the slice thins, gaps open in it. It didn't hold up ([section 76](#76-tunnels-in-a-changed-state)).
+
+- **Beside A spiral:** It has dozens of small lights and no centre. A spiral has one centre and no light.
+- **Ask a witness:** Was there one light or many?
+- **Formula:** points kept only if they fall inside the slice.
+- **From theory:** the pattern.
+- **Chosen by us:** a slice from 1 down to 0.15; a reach of 6; that the gaps glow.
+- **Its light:** its size comes from the formula, its brightness was chosen.
+- **Reports that fit:** None. **That don't:** Up to 197 lights at once, never one.
+- **Rests on:** Pattern theory, textbook. Section 76.
+- **Data that could be added:** Nothing worth adding.
+
+</details>
+
+### Measurements that sit nearby
+
+None of these measured a near-death tunnel. They measured something close to a part of a model. Two of them are in the
+programs since version 1.16.0, one is printed beside a model, and the rest could be added.
+
+| What was measured | For which tunnel | What it does | In the study? |
+|---|---|---|---|
+| **How fast a made-up pattern crosses the brain's map of sight.** Grey blobs that people see in flickering light go 5.6 cm a second on the map, and just as fast at 6, 8 and 10 degrees from the middle. Six people. [Pearson et al. 2016](https://doi.org/10.7554/eLife.17072) | The brain's wave; One wave, three maps | It tests one steady speed, and passes it over that short range. A light would take about 1.3 seconds to go from 0.5 to 90 degrees. The blobs went round a ring and not outward, so this is the nearest measure and not the thing itself | Yes, in toy 14.2 |
+| **How wide the brain's stripes are.** About 30 to 36 across the view, 2.4 to 3.2 mm each. [Bressloff et al. 2002](https://doi.org/10.1162/089976602317250861), page 476. An estimate, with no study named for it | The brain's wave; One wave, three maps; A funnel of rays; A spiral | It replaced 18 mm, set by hand | Yes, in the pictures and in toys 14.1, 17.4 and 40.5 |
+| **When sight fails and returns.** In 104 people who stopped the blood in one eye by pressing on it, side vision went after 5.0 s and all sight after 8.7 s. Sight was whole again 2.7 s after the blood returned. Awareness takes 5.3 s to come back after high g. [Whinnery & Forster 2015](https://doi.org/10.1017/S095252381500005X), abstract read | Tunnel vision; Sight coming back; A throat in experience | It shows how rough the stand-in times are. An eye without blood is not a stopped heart, so it doesn't replace them | Beside toy 14.5 |
+| **What the brain draws by itself.** Of 9,700 drawings made after flickering light, 1,377 were rays and turning shapes, 821 rings and spirals, and 267 spirals alone. [Grove et al. 2026](https://doi.org/10.1371/journal.pone.0343853) | A funnel of rays; A spiral; The brain's wave | Rays beat rings. That sharpens an open question: why would a failing brain pick rings? | In section 14 |
+| **Whether quiet senses alone make a tunnel.** The same 30 people had a flickering light and a blank, even one. Tunnels and spirals were told after the flicker and not after the blank light. [Shenyan et al. 2024](https://doi.org/10.1038/s41598-024-52372-1), read in the parts that mention tunnels | The lost station; Static in the middle | The strongest point found against The lost station. A brain short of blood may still differ, so it isn't a knockout | In section 40 |
+| **Trapped whirls in a fast-cooled gas.** The count follows a power of 0.68, and it stops rising for the fastest coolings. [Lee et al. 2023](https://arxiv.org/abs/2310.05437), preprint | Cracks in the freeze | It would add a limit: past some speed, a faster collapse gives no more tunnels | Not yet |
+| **The tube between quarks.** About half a femtometre wide, and the same width along its length, in computer studies. [Baker et al. 2024](https://arxiv.org/abs/2409.20168), preprint | The squeezed link | It shows that nature makes such tubes, far smaller than an atom | Not yet |
+| **Sharing that goes with surface, in cold atoms.** [Tajik et al. 2023](https://arxiv.org/abs/2206.10563), abstract read | Space coming apart | It firms up the law under it | Not yet |
+
+**Better witness data** may be worth more than any of these. The accounts of [Lerner et al. 2026](https://doi.org/10.3389/fpsyg.2026.1760389)
+come with drawings and with curves of how fast people felt they moved, from 50 people and 28 tunnels. The paper doesn't
+analyse the curves. They are the nearest thing to a timed tunnel that was found, and they could tell a creep and a rush from a burst.
+
+**Nobody seems to have measured** whether a light that only grows feels like moving. That is the one weak point of the fish's
+window, and a small test could settle it.
 
 ## Shared notation and glossary
 
@@ -744,6 +1844,10 @@ The last column says what kind of source the key evidence is: **replicated** (in
 | 75 | Tunnels made of links | Proposed here | a neck where links fade | whether anyone passes the same place twice | Published models; tunnel reading untested |
 | 76 | Tunnels in a changed state | Proposed here | the window's half-angle | whether things pass by at the sides | Textbook optics; tunnel reading untested |
 | 88 | A question sheet for the way there and back | Proposed here | yeses with the nodding taken off | about 220 people, after an ethics board | Tried on made-up people only |
+| 93 | Three more tunnels | Proposed here | $F=0.50$, a vote for going forward | whether the walls turn, and whether the pull comes first | Peer-reviewed counts of cells; the rest derived here |
+| 94 | The quiet side | Proposed here | $E+0.75=(E_0+0.75)N_0/N$ | whether the static thins as the light grows | Textbook averaging; the glow is put in by us |
+| 95 | Both sides noisy | Proposed here | $S_{\rm here}=S_{\rm there}$, $S_{\rm both}=0$ | two sealed viewers whose mistakes match | Peer-reviewed physics in atoms; the tunnel reading untested |
+| 96 | Lives that leak | Speculative | $s=\frac{2J^2}{\delta^2+4J^2}$, how much of one life is the other | search for a living match as well; 111 cases with sealed words | Counts of cases, several read second-hand; the models are toys |
 | | **Part III: Constructions proposed in this study** | | | | |
 | 15 | Proposed tunnel framework | Proposed here | throat metric | model-discrimination tests | None yet (proposed here) |
 | 16 | Consciousness and the black hole | Established clocks; contested horizon physics; mappings proposed here | $\tau_{\rm in}$, $k$, $S_{BH}$ | gravitational-wave echoes; unitarity of evaporation | Replicated (relativity); horizon physics theoretical; 2026 preprint |
@@ -916,7 +2020,7 @@ If an idea of yours is not here, the nearest section is usually the one sharing 
 | the mind can influence random events or machines | [20. Psychology anomalies](#20-surprising-results-in-psychology-what-physics-they-would-point-to-and-what-they-point-to-so-far) | Mixed, labelled line by line |
 | scientists found a psychic gene | [20. Psychology anomalies](#20-surprising-results-in-psychology-what-physics-they-would-point-to-and-what-they-point-to-so-far) | **Speculative**: three studies name three different genes (TNRC18, MUC19, ARHGEF18), none confirmed by another, and the first one's own authors call random sampling the conservative reading. The [synthesis](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain) has all three |
 | memory and form are inherited by resonance with the past, not only by genes | [Synthesis](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain) | **Speculative**: the one published test found no effect, and the idea has no carrier, coupling or scale to price |
-| the theories contradict each other, so one of them must be wrong | [Synthesis](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain) | **Established** that 627 of the 785 related pairs share no measurement at all, so most of them cannot yet be compared |
+| the theories contradict each other, so one of them must be wrong | [Synthesis](#synthesis-where-the-theories-meet-where-they-clash-and-what-a-unified-account-must-explain) | **Established** that 652 of the 827 related pairs share no measurement at all, so most of them cannot yet be compared |
 | the Earth's natural frequency links brains together | [13. Telepathy and remote viewing](#13-telepathy-and-remote-viewing-treated-as-if-true), and [31. Measured correlations](#31-measured-correlations-which-physical-quantities-track-conscious-states) for what such a field can do | Not supported, and the field strength is ruled out by two force laws |
 | someone knew about a past event they had no way of knowing about | [32. Knowing past events and the distant present](#32-if-knowing-reached-past-events-and-the-distant-present-what-record-would-be-read) | Not supported, and the usual version of it is section 13's claim with an older target |
 | a psychic can see the past, or read it from an object | [32. Knowing past events and the distant present](#32-if-knowing-reached-past-events-and-the-distant-present-what-record-would-be-read) | Not supported; the section works out what there would be left to read |
@@ -968,6 +2072,20 @@ If an idea of yours is not here, the nearest section is usually the one sharing 
 | the near-death tunnel is the same thing as a black hole's tunnel | [16. Consciousness and the black hole](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in), and [17. The tunnel against known physics](#17-the-nde-tunnel-against-known-physics-a-trait-by-structure-comparison) | The resemblance stays a resemblance: the light shrinks rather than grows, and the place is unreachable |
 | mediums have been tested properly and failed | [Section 18](#18-spacetime-and-consciousness-why-a-view-from-outside-time-would-still-look-like-being-there) | **Contested.** The best-known blind test was 25 readings, which could only have caught an ability more than twice chance, and the outcome it reported runs below chance rather than at it |
 | something pulls you down the tunnel, like a current | [40. New models for where the tunnel comes from](#40-new-models-for-where-the-tunnel-comes-from) | **Proposed here:** a throat with a flow is the best new model on this study's own scoring |
+| it felt like being sucked down a drain, or up into a tornado | [93. Three more tunnels](#93-three-more-tunnels) | **Proposed here:** a whirlpool makes such a tunnel, and scores level with the best. Its walls would have to turn, and nobody has asked |
+| I was pulled before I saw anything | [93. Three more tunnels](#93-three-more-tunnels) | **Proposed here:** the brain's motion cells lean toward going forward, so if all of them fire alike you would feel yourself go. That gives a pull and no growing light |
+| the tunnel was shiny, with rings of light | [93. Three more tunnels](#93-three-more-tunnels) | **Proposed here:** a smooth wall shows one light again and again as rings. A tube that pulls you has the same rings, in the same places |
+| this side of the tunnel is noisy because of the body, and the other side is quiet | [94. The quiet side](#94-the-quiet-side) | **Proposed here:** it makes a growing round light, if a glow is there to be uncovered. It doesn't pull |
+| both sides are noisy | [95. Both sides noisy](#95-both-sides-noisy) | **Proposed here:** both can be noisy and silent together, as two halves of one quiet thing |
+| you see more, or view better, when your mind is quiet | [94. The quiet side](#94-the-quiet-side) | **Contested:** the size it should have isn't in the records of 2009 to 2018 |
+| something held me here, let go, and brought me back | [95. Both sides noisy](#95-both-sides-noisy) | **Proposed here:** a wheel turned by the difference of two noises does all three |
+| lives leak into one another | [96. Lives that leak](#96-lives-that-leak) | **Speculative:** it can come out of a shared thing by itself, but then the living should leak first |
+| adults remember past lives too | [96. Lives that leak](#96-lives-that-leak) | **Contested:** 2 to 10 % say so in surveys. Under hypnosis, most of it is what people were told to find |
+| people come back from near death remembering a past life | [96. Lives that leak](#96-lives-that-leak) | **Contested:** it is told, perhaps by 1 in 70. Nobody has counted it against people who came as close without an experience |
+| all my lives are happening at once | [96. Lives that leak](#96-lives-that-leak) | **Speculative:** then half of what leaks in should come from lives that haven't begun |
+| the mind switches off at a tipping point, the way water freezes | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries), and [5. Global neuronal workspace](#5-global-neuronal-workspace-gnw) | **Contested.** The study's own test of this was run on 1,460 surgeries and the slowing it predicts was not found: 4 % where 20 % was the mark |
+| it takes more anaesthetic to go under than to wake up, so the brain resists changing state | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries), and [29. Altered states](#29-altered-states-psychedelics-meditation-sleep-and-dreams) | **Contested.** It does, by 2.5 ug/mL in 96 % of 600 patients, but reading the dose 75 s later wipes it out. In mice, corrected for brain concentration, it survives |
+| how fast the brain recovers from a knock can be read off a recording of it sitting still | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries) | **Established** that it cannot: on a resting signal the measure follows the rhythms, not the recovery (Spearman -0.85 with the centre of the power) |
 | the rushing sound and the life review are part of the same thing as the light | [40. New models for where the tunnel comes from](#40-new-models-for-where-the-tunnel-comes-from) | **Proposed here:** one wave crossing several maps in the brain would give all three |
 | the dark of the tunnel is just your sight closing in | [49. What a mind and a black hole could share](#49-what-a-mind-and-a-black-hole-could-share) | Mostly not: of 50 people losing side vision, none chose a picture with a black tunnel |
 | meditation can switch off the self and leave awareness | [43. What meditators perceive, and what it says about consciousness](#43-what-meditators-perceive-and-what-it-says-about-consciousness) | Contested, with interviews and a brain signal behind it |
@@ -1171,7 +2289,7 @@ If you want to know which proposed mechanisms have actually been measured agains
 
 ## Reading paths
 
-Three routes through the same 92 sections, by background rather than by topic. Nothing here is
+Three routes through the same 97 sections, by background rather than by topic. Nothing here is
 new material: each entry links to a section that already exists, and every claim keeps the
 label it carries there. If you would rather enter by subject, [Find your idea](#find-your-idea)
 maps ordinary ways of putting an idea to the section that deals with it.
@@ -1276,7 +2394,7 @@ reader who stops at Level 1 meets exactly the label and the falsifier that a rea
 through the formula meets, and because the panel is generated at build time there is no second
 copy of it to drift out of date.
 
-This is a pilot of eight concepts, not a layer over all 92 sections.
+This is a pilot of eight concepts, not a layer over all 97 sections.
 
 ### 1. Objective reduction: gravity collapsing a quantum state
 
@@ -1569,7 +2687,7 @@ The **evidence grade** says what kind of record stands behind it, and it is the 
 | **Expert statement** | A signed declaration or consensus statement by named researchers, not a measurement. |
 | **First-person report** | Something a person reports having noticed, their own or another's. It can establish that an experience was had and what it was like, and it is often the first notice anyone takes of a thing worth measuring. It cannot by itself choose between explanations of that experience, because memory reorganises around what happened next and near misses go unrecorded. A report made before the outcome was known, dated, with its confidence and its misses, carries more than one made after. |
 
-Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 509 graded lines, 323 of them in the evidence lists, and 26 lines reporting an absence, with 110 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
+Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 538 graded lines, 351 of them in the evidence lists, and 26 lines reporting an absence, with 112 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
 
 The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 and 12, and labelled Contested because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
 
@@ -1643,7 +2761,7 @@ in this study are stated in more than one place, or are a measured constant that
 several sections price their arguments against, so they are kept in one file,
 `docs/source/shared.tsv`, with the sections that state each one. A second gate, `tools/check_claim_sources.py`, holds the other end of the same problem: every author-year citation in the claims table has to appear in the sources list, and every reference to a toy, 966 of them across these pages, has to point at a toy that is on disk. It also reports the sources list's own entries that nothing else in the study names, which is how four citations missing from the prose were found. A third, `tools/check_limits_figures.py`, does the same for the per-toy limits notes: every toy has to have one, and a figure a note quotes that its toy does not hold is reported for reading. That found a percentage stated from the wrong base, where two notes described one gap as 14.5 per cent in both directions.
 
-The same question can be asked of the study's own falsifiers, and the answer is worth printing. The 92 sections list 412 of them. 356 state a number or a formula a measurement could come out against, four of them a magnitude written in words rather than digits, such as picotesla or the Earth's field. 17 say outright that nothing is predicted, which is the honest answer for pure panpsychism, for the free energy principle as a principle, for an idle hidden property, for a push aimed at single events, and for two versions of the author's view, and each is labelled. A further 18 would be settled by one clear instance, because no sample is involved: a logical requirement, an existence challenge, or a single decisive observation. Asking those for a sample size is asking the wrong question, so the gate now records each one with its reason. The remaining 21 give a direction without a magnitude: they say an effect should appear or a region should carry the content, and a null result of any size would read as a failure to find rather than as a refutation. Open check 46 keeps them as work to do. Section 30's indicator audit was the first one sized, then section 20's four and then sections 17, 31 and 34's, then the batch in sections 1, 2, 8, 10 and 19, because in each case the arithmetic was already in the study. Where it was not, the reason is recorded rather than a number invented.
+The same question can be asked of the study's own falsifiers, and the answer is worth printing. The 97 sections list 433 of them. 373 state a number or a formula a measurement could come out against, four of them a magnitude written in words rather than digits, such as picotesla or the Earth's field. 17 say outright that nothing is predicted, which is the honest answer for pure panpsychism, for the free energy principle as a principle, for an idle hidden property, for a push aimed at single events, and for two versions of the author's view, and each is labelled. A further 18 would be settled by one clear instance, because no sample is involved: a logical requirement, an existence challenge, or a single decisive observation. Asking those for a sample size is asking the wrong question, so the gate now records each one with its reason. The remaining 25 give a direction without a magnitude: they say an effect should appear or a region should carry the content, and a null result of any size would read as a failure to find rather than as a refutation. Open check 46 keeps them as work to do. Section 30's indicator audit was the first one sized, then section 20's four and then sections 17, 31 and 34's, then the batch in sections 1, 2, 8, 10 and 19, because in each case the arithmetic was already in the study. Where it was not, the reason is recorded rather than a number invented.
 `tools/check_shared.py` fails if any of those sections stops stating its figure,
 and fails if any page of the study states a figure this study has retired, so a
 corrected number cannot come back. The scan reaches the claims table, the
@@ -2377,7 +3495,7 @@ Against the [physics held fixed](#physics-held-fixed):
 
 **Added in version 1.10.0.** The rule that only the largest whole counts is a choice, put in because experience seems to have one definite edge. Section 56 writes a softer rule beside it, in which every overlapping whole gets a share, and gives back the strict one at its limit. Section 57 lets the count depend on how long one looks.
 
-**Added in version 1.12.0.** Readings that make consciousness a change of phase meet a miss fixed beforehand in [section 65](#65-how-subtle-things-announce-themselves): slowing at an edge showed in 4 of 12 people, where 9 were needed.
+**Added in version 1.12.0.** Readings that make consciousness a change of phase meet a miss fixed beforehand in [section 65](#65-how-subtle-things-announce-themselves): slowing at an edge showed in 4 of 12 people, where 9 were needed, and in 504 more it showed in 57 %, where 60 % were needed ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)).
 
 ### Toys
 
@@ -4315,7 +5433,7 @@ $$\tau\frac{dx}{dt}=-x+S\big(w\ x+I(t)-\theta\big),\qquad S(z)=\frac{1}{1+e^{-z/
 - $x$: workspace activity (0 to 1); $\tau$: time constant (20 ms in the toys).
 - $w$: recurrent weight; $I(t)$: bottom-up input from a stimulus; $\theta$: threshold; $T$: softness of the sigmoid.
 
-With $w=1$, $\theta=0.5$, $T=0.08$ the system has two stable states for inputs between $-0.225$ and $+0.225$, the fold points where $x(1-x)=T/w$ (toy 5.1). Ramping the input up and back down at toy 5.2's finite speed, it ignites at $I=+0.247$ and switches off only at $I=-0.247$: hysteresis, widened by the slowing down near each fold (toy 5.2; see "Recurring unexplained structure").
+With $w=1$, $\theta=0.5$, $T=0.08$ the system has two stable states for inputs between $-0.225$ and $+0.225$, the fold points where $x(1-x)=T/w$ (toy 5.1). Ramping the input up and back down at toy 5.2's finite speed, it ignites at $I=+0.247$ and switches off only at $I=-0.247$: hysteresis, widened by the slowing down near each fold (toy 5.2; see "Recurring unexplained structure"). A measured human hysteresis is worth less than it looks: [section 97](#97-the-switch-tested-on-a-thousand-surgeries) finds 2.53 ug/mL in 96 % of 600 patients under anaesthesia, and all of it fits inside the delay with which the index that marks the crossing is read.
 
 **Where the 20 ms comes from.** That time constant is a parameter, not a measurement, so toy 5.2 also asks what cortical anatomy gives. One recurrent loop costs two conduction times plus a synapse at each end, $t_{\text{loop}}=2L/v+2d_{\text{syn}}$. With the axonal conduction velocities measured in awake cortex by Swadlow (1990), 1.31, 2.15, 2.53 and 12.92 m/s for four classes of efferent neuron, with cortical path lengths from a 2 cm local hop to a 15 cm interhemispheric route, and with $d_{\text{syn}}=1$ ms, seven of the sixteen pairs fall between 15 and 50 ms. Tens of milliseconds is therefore not a special number: it is the ordinary consequence of axon diameters and cortical distances, and a theory that arrives at 25 ms has matched the wiring rather than predicted anything (**Recomputed here**). The arithmetic does rule one route out. Between the hemispheres at callosal velocity a loop costs 142 ms, seven times the constant used here, which agrees with the reading Ringo et al. (1994) take from fibre diameters, that the average myelinated fibre between the human temporal lobes carries a one-way delay of over 25 ms, and with their argument that time-critical work therefore stays inside one hemisphere. At these loop times the 300 ms ignition below is 6 to 17 loops.
 
@@ -11774,6 +12892,8 @@ Against the [physics held fixed](#physics-held-fixed):
 ### In light of the others
 
 **What only this view says.** Experience can be changed on purpose and the changes measured: complexity, precision and harmonic spread move together with reports. It is the study's main source of within-person, repeatable tests.
+
+- **Derived here.** **[D]** The same asymmetry in humans, measured on 600 surgical recordings, is 2.53 ug/mL of propofol, and it goes when the dose is read 75 s earlier going in and later coming out, which is inside the averaging window of the monitor that marks the crossing ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)). It is not a second piece of support for neural inertia, and the mouse result, which was corrected for brain concentration, still is.
 
 **What it shares.** REBUS is the free-energy principle (section 6) with one parameter changed. The form constants are section 14's cortical model of near-death tunnels, and lab tunnels are section 15's tests T2 and T4. Complexity measures are cousins of IIT's $\Phi$ (section 2) and of PCI. Ketamine and dreams are cases of experience without behaviour, which section 10 needs. The onset of form constants at a gain threshold is one more onset in "Recurring unexplained structure".
 
@@ -21406,18 +22526,40 @@ It is a consequence of known mathematics that a small search didn't find written
 
 **[P] Being small isn't enough.** The law $\mu_A h_A\le h$ says how rich a small part's moments *may* be, not how rich they are. A program with a whole of 120 places and a sliver of a few of them shows what decides the rest.
 
-- **Where the sliver sits.** Let the whole follow one long path and leap anywhere on 1 step in 100. Four places far apart have 6.9 times the whole's news in a moment. The same number side by side, with the same share of the time, have 0.8 times.
+- **Where the sliver sits.** Let the whole follow one long path and leap anywhere on 1 step in 100. Four places *far apart* have 6.9 times the whole's news in a moment, because a leap can slip into any of the long waits. The same number *side by side*, with the same share of the time, have 0.8 times, because the next place is nearly sure. *Scattered* ones came out between the two at every size and on every throw tried.
 - **How calm the whole is.** With 10 leaps in 100 the best sliver far apart reaches 2.6 times, with 30 in 100 it reaches 1.5. When every step is a leap no sliver can win: its best is $\log_2 k$ bits against $\log_2 120$.
 - **Not too small.** One place alone has no news at all, however tiny its share. It is always the same moment. On the calm path the best size is 4 places, on wilder ones it is larger.
-- **Company matters.** Let the whole return to its middle place after every step out. Then 100 outer places have 1.9 times its news. Add the middle place, and the sliver falls just below the whole.
+- **Company matters.** Let the whole return to its middle place after every step out. Then all outer places are alike, so arranging them changes nothing. A hundred of them have 1.9 times the whole's news. Add the middle place, and the sliver falls just below the whole.
 
-**The gaps, with one caution.** The sliver has no moment in which a gap could be felt. But its moves can carry a clue. On the calm path, after a move to the next of its places the gap was exactly 30 steps 92 % of the time, and after any other move 3 %. Someone *outside*, with a map of the whole, could use that. The sliver has no map, so "never felt" stands, and "leaves no trace" would be too strong.
+**Where the rest goes [E as mathematics].** The exact rule in 5 can be drawn as one bar: the whole's news, split between the sliver's moments and its gaps.
 
-**What it doesn't show.** The worlds are made up. "Rich" here means hard to guess, not deep and not pleasant. Using this for people is a wild guess. In this mathematics the whole is itself a mind, which the author hasn't said. And it is about having moments at all, not about self-awareness.
+- Four places far apart are there 3.3 % of the time and have 22.9 % of the news. Side by side they have 2.7 %.
+- One place alone has none of it. Everything is in its gaps.
+- When the whole always comes home, a sliver of all 119 outer places is there half the time and has *all* the news. Nothing is hidden, because every gap leads through the middle and could only have gone one way.
 
-![Where a sliver sits and how calm the whole is decide who has the richer moments](../figures/tools/sliver_to_play_with.png)
+**Guess the gap.** The sliver has no moment in which a gap could be felt. But its moves can carry a clue for someone *outside* who has a map of the whole. Take four places at uneven distances, and let somebody guess after each move how long the sliver was gone, in four ranges that each come up about a quarter of the time.
 
-The program is `tools/sliver_to_play_with.py`. [The page to play with](../docs/sliver-to-play-with.html) makes the same sums: download it and open it in a browser. A test holds the two together.
+| The whole | The same guess every time | The best guess, with a map |
+|---|---|---|
+| calm path, 1 % leaps | 25 % right | 87 % right |
+| 5 % leaps | 25 % | 55 % |
+| 10 % leaps | 26 % | 38 % |
+| 30 % leaps | 27 % | 27 % |
+| every step a leap | 26 % | 26 % |
+| always comes home | 26 % | 26 % |
+
+A strict whole can give as little away as a wild one: when it always comes home, a move says nothing about how long it took. The sliver has no map and is never told an answer, so "never felt" stands, and "leaves no trace" would be too strong. With the four places evenly spaced, a move to the next one took exactly 30 steps 92 % of the time, and any other move 3 %.
+
+**Two slivers in one whole. Could either tell that the other is there? No [E as mathematics].** A second sliver that only watches changes nothing, so every moment of the first is what it would have been. The reason goes deeper than that. What a sliver lives through is a chain of its own, and a whole made of just those places, with those habits and nothing else in it, would live the same life. So even a perfect diary couldn't show that there is another sliver, or anything outside at all.
+
+- **Someone outside with a map** can do better. On the calm path, with both slivers side by side and far from each other, one move of the first tells whether the second had a moment in between, right 94 % of the time against 80 % without looking. When the whole always comes home, looking doesn't help.
+- **If the second one acts**, and the light leaps anywhere from its places, the first may find that its own habits have changed. With both far apart on the calm path, a perfect diary needs about 6 moments before the odds are 100 to 1. With both side by side it needs about 1,060. When the whole always comes home it could never notice, though the second is stirring the light all the while. Even where the change shows, the diary can't say what made it.
+
+**What it doesn't show.** The worlds are made up. "Rich" here means hard to guess, not deep and not pleasant. Using this for people is a wild guess, and two slivers are not two people. In this mathematics the whole is itself a mind, which the author hasn't said. And it is about having moments at all, not about self-awareness.
+
+![Where a sliver sits, how calm the whole is, where the news goes, and how well a gap can be guessed](../figures/tools/sliver_to_play_with.png)
+
+The program is `tools/sliver_to_play_with.py`. [The page to play with](../docs/sliver-to-play-with.html) makes the same sums: download it and open it in a browser. A test holds the two together. On the page you can move the sliver, guess the gaps yourself, and put in the second one.
 
 ### Extrapolated properties
 
@@ -22694,7 +23836,7 @@ What twelve results did to the odds
 
 ## Part II: Anomalous claims tested against physics
 
-Sections 13, 14, 17, 20 and 22 take claims from outside mainstream science (telepathy and remote viewing, the near-death "tunnel", surprising results in psychology, and instant telepathy at any distance) and test them against the [physics held fixed](#physics-held-fixed) and against the data. They are included as stress tests of physics, not as endorsements. On current evidence none of these anomalies requires new physics; each section states exactly what would have to change if one were real, and what it would cost. Sections 32, 33, 38 and 39 follow the same rule for witnessing the past, for which universe such claims would need, for hauntings and for what people say they were told. Sections 40 to 42 were added in version 1.9.0: ten more models of the tunnel, more ways two minds could match, and sudden turns of awareness, lucky and unlucky together. Sections 60 and 61 were added in version 1.10.0: the remote viewing record with theories built from its raw data alone, and a version of the test designed so that nobody can leak, judge or guess the answer. Section 62 was split out of section 22 in version 1.11.0: section 22 keeps what physics would have to give up for instant telepathy, and section 62 holds the tests and what each one costs. Version 1.12.0 added five more. Section 66 ranks the evidence about death, sections 68 and 69 read public accounts by rules fixed beforehand, and sections 75 and 76 try eleven new ways to make a tunnel. Section 88, added in version 1.13.0, is a sheet of questions that would part one picture of the tunnel from another. It hasn't been used with anyone.
+Sections 13, 14, 17, 20 and 22 take claims from outside mainstream science (telepathy and remote viewing, the near-death "tunnel", surprising results in psychology, and instant telepathy at any distance) and test them against the [physics held fixed](#physics-held-fixed) and against the data. They are included as stress tests of physics, not as endorsements. On current evidence none of these anomalies requires new physics; each section states exactly what would have to change if one were real, and what it would cost. Sections 32, 33, 38 and 39 follow the same rule for witnessing the past, for which universe such claims would need, for hauntings and for what people say they were told. Sections 40 to 42 were added in version 1.9.0: ten more models of the tunnel, more ways two minds could match, and sudden turns of awareness, lucky and unlucky together. Sections 60 and 61 were added in version 1.10.0: the remote viewing record with theories built from its raw data alone, and a version of the test designed so that nobody can leak, judge or guess the answer. Section 62 was split out of section 22 in version 1.11.0: section 22 keeps what physics would have to give up for instant telepathy, and section 62 holds the tests and what each one costs. Version 1.12.0 added five more. Section 66 ranks the evidence about death, sections 68 and 69 read public accounts by rules fixed beforehand, and sections 75 and 76 try eleven new ways to make a tunnel. Section 88, added in version 1.13.0, is a sheet of questions that would part one picture of the tunnel from another. It hasn't been used with anyone. Section 93, added in version 1.16.0, builds three more tunnels, by marks written down first: a whirlpool, a shiny pipe, and the brain's own sense of going forward. Sections 94 to 96 were added in version 1.17.0. The first two build tunnels out of noise, with a quiet far side and with noise on both sides, and the third asks what would be left behind if lives leaked into one another.
 
 ## 13. Telepathy and remote viewing, treated as if true
 
@@ -23120,6 +24262,8 @@ of writing them as a specification is that any candidate, known or not, can be h
 A detail of the 2010 meta-analysis bears on this section. The model the analysis set out to assess holds that reducing sensory noise raises the effect, so it predicts that ganzfeld, which does that deliberately, beats both other kinds of study. According to PubMed, it beat one and not the other: the 29 ganzfeld studies gave 0.142 against -0.029 for 14 standard free-response studies, a difference the authors call significant, but against 0.110 for 16 non-ganzfeld noise-reduction studies the ganzfeld mean was not significantly higher ([DOI](https://doi.org/10.1037/a0019457)). So the prediction holds against studies with no noise reduction at all and fails to separate ganzfeld from other ways of reducing noise.
 
 Two readings, and the section should state both. The model survives in its general form, since noise reduction of any kind outperforms none. It fails in the specific form that makes ganzfeld the method of choice, which matters because almost every strong claim in this literature rests on ganzfeld studies in particular. The same paper reports that selected participants outperformed unselected ones only in the ganzfeld condition, which pulls the other way, so the honest summary is that the ganzfeld is where the selection effect lives without being where the noise-reduction effect is strongest.
+
+**Added in version 1.17.0.** The review that followed, for 2009 to 2018, weakens the general form too. Half-blank senses gave 0.119, other ways of going quiet 0.045, and ordinary waking 0.050 (Storm & Tressoldi 2020). All quieted studies together lead by 0.019, and anything from -0.061 to 0.098 would fit ([section 94](#94-the-quiet-side), toy 94.5).
 
 ### The decisive experiment
 
@@ -24525,8 +25669,9 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
 
 ### Extrapolated properties (neural account)
 
-- **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. For $\lambda=15$ mm and cortical waves at 0.1 to 0.5 m/s a ring crosses the field in 780 to 160 ms (toy 14.2). Spreading depolarisation is far slower (about 26 min to cross), so it cannot produce the rushing.
-- **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989).
+- **[C]** **Motion down the tunnel.** A wave moving across cortex at constant speed reaches eccentricity $r(t)=r_0e^{vt/\lambda}$, so rings expand ever faster, the optic flow of rushing forward. One speed has been measured on this map. Grey blobs that healthy people see in flickering light move at 5.6 cm a second, as fast at 10 degrees from the middle as at 6 ([Pearson et al. 2016](https://doi.org/10.7554/eLife.17072), six people). At that speed a ring takes 1.3 s to go from 0.5 to 90 degrees. Those blobs went round a ring and not outward, so this is the nearest measurement and not the thing itself. Faster waves, at 0.1 to 0.5 m/s, would take 741 to 148 ms (toy 14.2), a range assumed here without a source. Spreading depolarisation is far slower (about 25 min to cross), so it cannot produce the rushing.
+- **[C]** **How fine the rings are.** The one estimate found gives the brain's stripes a width of 2.4 to 3.2 mm, about 30 to 36 across the view (Bressloff et al. 2002, page 476, which names no study for the count). On the measured map each ring is then 1.15 to 1.20 times the last, with some 23 to 31 of them between 0.5 and 90 degrees, and rays would number 34 to 45 (toy 14.1). Until version 1.16.0 the pictures here used stripes about 18 mm wide, set by hand, and showed 4 rings. *Wrong if* people who draw such a tunnel at its true size draw a handful of wide rings.
+- **[C]** **Light at the end.** Cortical magnification is highest at the centre of gaze, so rising random noise looks like a bright centre that grows: its half-brightness radius grows from 23° to filling the field as noise rises sixteen-fold (toy 14.4; Blackmore & Troscianko 1989). The opposite makes the same light: if the noise falls and an even glow lies behind it, the glow shows in the middle first ([section 94](#94-the-quiet-side), added in version 1.17.0).
 - **[P]** **The expansion has a shape, and the shape does not depend on the speed.** A front moving outward at constant cortical speed across the magnification factor of Horton and Hoyt (1991), $M(E)=17.3/(E+0.75)$ mm per degree, puts the bright region's angular radius at $E(t)=(E_0+0.75)e^{vt/17.3}-0.75$. Plotted against fraction of elapsed time rather than against seconds, $v$ cancels, which matters because no account times its own tunnel: reaching the first 10° takes 50.2 % of the episode and the last 10° take 2.7 %, at every constant cortical speed (toy 14.2).
   - **[P]** **What it leans on.** Only the magnitude of the speed cancels, and three parameters carry the result. The starting eccentricity $E_0$ has never been measured, and sweeping it from 0.1° to 2° moves the first-10° figure by 15.3 points but the half-radius by 4.9, so the half-radius is the figure to quote and the 50.2 % is not. The assumed final radius of 90° matters less, moving the half-radius by 2 points between 60° and 105°. The condition that does the work is constant speed: for $v(t)\propto t^{p}$ the cortical distance goes as $t^{p+1}$, so the half-radius fraction is $0.840^{1/(p+1)}$, which is 70.6 % for a decelerating front and 91.7 % for a strongly accelerating one. A power law is one family of speed profiles and does not exhaust them.
   - **[P]** **What separates a cortical front from a throat.** An Ellis throat approached at constant speed accelerates too, both its first and second derivatives staying positive all the way in, so acceleration by itself separates nothing. What separates them is how late the rush comes: the cortical front reaches half its final radius 84 % of the way through the episode and the throat at 99 % (both model outputs of toy 14.2, not figures from the literature; on a map measured out to 60° by Wu et al. 2012 the front's figure is 81.9 % for a final radius of 90° and 80.0 % for 60°, so quote it as 80 to 84 %), a separation that narrows to about 7 points if the front accelerates strongly, so an account of watching a tunnel widen through much of the experience tells against the throat and one of a sudden opening at the end tells against the front.
@@ -24540,7 +25685,7 @@ For $r<0$ noise decays; for $r>0$ stripes of wavelength $2\pi/q_0$ grow, with se
   - **[P]** **The test.** What aura could carry is the magnification step alone, and the discriminating quantity is the shape rather than the duration: fit each subject's front eccentricity against time with three rivals and the rule fixed before any data is seen ($\ln(E+0.75)$ linear in $t$, as predicted here; $E$ linear in $t$, if the percept moves at constant angular speed; and $\ln(E+0.75)\propto t^{p+1}$ with $p$ free, so that a departure from the first can be told apart from a wave whose own speed varies), comparing them by AIC or cross-validated error, and counting a win for the model linear in $E$ in most subjects as telling against this account.
   - **[P]** **Its limits.** Three limits hold whatever it returns. The test reaches only as far in eccentricity as the published data goes: the retinotopic maps are centred at 1.5°, 3.8° and 10.3°, with one V1 time course near 20°, so a reanalysis would cover the early and middle curve and could not touch the half-radius at 84 % or the late rush. Over the range it does reach the shapes still separate, with 10° falling at 76.6 % of elapsed time under this section's prediction against 48.7 % under constant angular speed, normalising to a 20° endpoint (toy 14.2).
   - **[P]** **Data that could serve.** Time-resolved traces do exist: Lashley (1941) timed one aura at five moments, redrawn by Dahlem and Hadjikhani (2009), Grüsser (1995) had drawings every one to two minutes, and Hansen et al. (2013) digitised more than 1,000 attacks drawn by one person over 18 years. Whether that digitised set can be had is not known (open check 56). The third limit comes with them: not every aura is a steady outward front. Hansen and colleagues report auras that start at the edge and run inward, that stop early, and that vanish and reappear elsewhere. So a test may use only auras that start near the centre, and has to say how many it left out. Even a clean result would license nothing about near-death reports directly; it would show the magnification step sound and leave the application conditional. **Proposed here.**
-- **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times).
+- **[C]** **Timing.** An illustrative oxygen model gives peripheral loss at about 2 s after arrest, tunnel imagery from about 3.6 s, and loss of consciousness at about 6.4 s; with CPR the sequence can be avoided or run backwards (toy 14.5; thresholds are placeholders, so only the order of events is claimed, not the times). Measured times sit beside it: in 104 people who stopped the blood in one eye by pressing on it, side vision went after 5.0 s, all sight after 8.7 s, and sight was whole again 2.7 s after the blood returned ([Whinnery & Forster 2015](https://doi.org/10.1017/S095252381500005X), abstract read). The model has side vision going at 2.0 s, so its clock is too fast for an eye. A stopped heart may differ from both.
 
 ### Extrapolation: the tunnel as a real physical structure (*Speculative*)
 
@@ -24583,7 +25728,7 @@ $$ds^2=d\rho^2+(\rho^2+b^2)\ d\theta^2$$
 - NDEs are often vivid and highly structured, more than typical hypoxic confusion; critics argue a failing brain should not produce clearer experience than usual (Greyson and van Lommel take this view).
 - Many NDEs occur without hypoxia (for example in fear of imminent death), which argues for a general mechanism such as disinhibition, not oxygen alone.
 - Timing is hard to establish: experiences may form during loss or recovery of consciousness rather than during the arrest.
-- **Stripes alone don't make a tunnel.** Only stripes that cross the map one way are seen as rings; crossing the other way they are rays, and slantwise they are spirals. The equation has no favourite direction, and toy 14.3's own run happened to settle into rays. So the account owes a reason why a failing brain would so often pick rings. A front moving outward from the centre (toy 14.2) or the bright centre of toy 14.4 supplies one; the stripe instability by itself does not.
+- **Stripes alone don't make a tunnel.** Only stripes that cross the map one way are seen as rings; crossing the other way they are rays, and slantwise they are spirals. The equation has no favourite direction, and toy 14.3's own run happened to settle into rays. So the account owes a reason why a failing brain would so often pick rings. A front moving outward from the centre (toy 14.2) or the bright centre of toy 14.4 supplies one; the stripe instability by itself does not. Healthy brains don't lean toward rings either. Of 9,700 drawings made after flickering light, 1,377 were sorted as rays and other turning shapes, 821 as rings and spirals, and 267 as spirals alone ([Grove et al. 2026](https://doi.org/10.1371/journal.pone.0343853)).
 - The slowing exponent this section contributes to the synthesis is set by a parameter, as section 29's is. The Swift-Hohenberg integration grows a stripe amplitude from $u_0=10^{-3}$ at a rate $r$ to a steady value proportional to $\sqrt{r}$, so its time carries the same logarithm of the start: the fitted exponent is 0.907 from $10^{-3}$, 0.831 from $10^{-2}$ and 0.937 from $10^{-4}$. The two sections therefore report the same 0.91 because they chose the same starting amplitude, not because two independent models agree (`tools/recurring_structure.py`, **Derived here**).
 
 ### Constraint ledger
@@ -24605,6 +25750,8 @@ Against the [physics held fixed](#physics-held-fixed):
 **Added in version 1.12.0.** In the first large hidden-picture study only 0.44 of a person was placed to see a picture ([section 66](#66-is-there-such-a-thing-as-death)). Some who say yes to a tunnel describe a cave, a tube or no walls ([section 68](#68-what-the-witnesses-say)). In [section 64](#64-shapes-that-must-exist) the tunnel is what is left of a sense of direction, and then something is felt behind as well.
 
 **Added in version 1.13.0.** A sign that an ordinary route makes just as often carries no news, however many people tell it. [Section 89](#89-birthmarks-and-later-marks) asks that of the tunnel and the light, and can't tell for either, with a lean towards made on the way. [Section 88](#88-a-question-sheet-for-the-way-there-and-back) has a question sheet that would part the brain's picture from three others.
+
+**Added in version 1.16.0.** [Section 93](#93-three-more-tunnels) has another part of the brain do the pulling. More of its motion cells answer to outward streaming than to inward, so if all of them fire alike, what is left over is a feeling of going forward. That gives the pull and not the light. [Where each tunnel comes from](#where-each-tunnel-comes-from) lists which numbers behind this section's four pictures were measured and which were chosen.
 
 ### Toys
 
@@ -24633,12 +25780,19 @@ cortex appears in the visual field as:
 These are Kluver's form constants, the geometry Ermentrout & Cowan (1979) and
 Bressloff et al. (2001) used to explain drug and flicker hallucinations,
 and the standard neural account of the NDE tunnel.
+
+The top row draws a few wide stripes, so that the idea can be seen. The bottom row
+draws the width that Bressloff et al. (2002, page 476) give, 2.4 to 3.2 mm of brain
+surface. That is one estimate, and the paper names no study for it. Until version
+1.16.0 every picture here used the wide stripes, about 18 mm, as if they were the
+model's own.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
+import _brain_map as bm  # noqa: E402
 
 
 def visual_field_image(kx, ky, n=400, rmin=0.02):
@@ -24656,13 +25810,23 @@ def visual_field_image(kx, ky, n=400, rmin=0.02):
     return img
 
 
+def at_the_published_width(n):
+    """The same three patterns with stripes of the published width, on the measured map, out to 90 degrees."""
+    xs = np.linspace(-90, 90, n)
+    X, Y = np.meshgrid(xs, xs)
+    e, f = np.hypot(X, Y), np.arctan2(Y, X)
+    slant = round(bm.K * 4 / np.hypot(6, 4))                  # the slant of the wide spiral, 6 to 4
+    for across, around in ((bm.K, 0), (0.0, bm.RAYS), (np.sqrt(bm.K ** 2 - slant ** 2), slant)):
+        yield np.where(e <= 90, bm.stripes(e, f, 180 / n, across, around), np.nan)
+
+
 def main(quick=False):
     n = 200 if quick else 400
     cases = [((6.0, 0), "cortical stripes along y -> rings (tunnel)"),
              ((0.0, 8), "stripes along x -> rays"),
              ((6.0, 4), "oblique stripes -> spirals")]
-    fig, ax = plt.subplots(1, 3, figsize=(13, 4.3))
-    for a_, ((kx, ky), title) in zip(ax, cases):
+    fig, axes = plt.subplots(2, 3, figsize=(13, 9.4), gridspec_kw={"hspace": 0.18})
+    for a_, ((kx, ky), title) in zip(axes[0], cases):
         img = visual_field_image(kx, ky, n=n)
         a_.imshow(img, cmap="gray", extent=[-1, 1, -1, 1])
         a_.set(title=title, xticks=[], yticks=[])
@@ -24674,6 +25838,16 @@ def main(quick=False):
         nc = np.sum(np.diff(np.sign(circular)) != 0)
         print(f"{title}: sign changes along a radius {nr}, around a circle {nc}")
     print("rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r -> 0")
+    wide = 2 * np.pi * bm.A / 6
+    length = bm.millimetres(0.5, 90)
+    print(f"from 0.5 to 90 degrees is {length:.1f} mm of brain surface")
+    for name, width in (("the wide stripes above", wide), ("published, narrowest", bm.STRIPE_LEAST),
+                        ("used here", bm.STRIPE_MM), ("published, widest", bm.STRIPE_MOST)):
+        print(f"  {name:24s}{width:6.2f} mm: each ring {bm.ring_ratio(width):.2f} times the last, "
+              f"{length / width:4.1f} rings, or {2 * np.pi * bm.A / width:4.1f} rays")
+    for a_, img, title in zip(axes[1], at_the_published_width(400 if quick else 1000), ("rings", "rays", "spirals")):
+        a_.imshow(img, cmap="gray", extent=[-1, 1, -1, 1])
+        a_.set(title=f"{title}, with stripes {bm.STRIPE_MM} mm wide", xticks=[], yticks=[])
     savefig(fig, __file__)
 
 
@@ -24688,11 +25862,16 @@ cortical stripes along y -> rings (tunnel): sign changes along a radius 7, aroun
 stripes along x -> rays: sign changes along a radius 0, around a circle 16
 oblique stripes -> spirals: sign changes along a radius 6, around a circle 8
 rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r -> 0
+from 0.5 to 90 degrees is 74.1 mm of brain surface
+  the wide stripes above   18.12 mm: each ring 2.85 times the last,  4.1 rings, or  6.0 rays
+  published, narrowest      2.40 mm: each ring 1.15 times the last, 30.9 rings, or 45.3 rays
+  used here                 2.67 mm: each ring 1.17 times the last, 27.8 rings, or 40.7 rays
+  published, widest         3.20 mm: each ring 1.20 times the last, 23.2 rings, or 34.0 rays
 ```
 
 ![why stripes in visual cortex are seen as tunnels](../figures/14_nde_tunnel/01_log_polar_map.png)
 
-*Limits:* Mathematical map only; does not model cortical activity.
+*Limits:* Mathematical map only; does not model cortical activity. The width of the stripes is one published estimate, whose paper names no study for it.
 
 </details>
 
@@ -24703,24 +25882,23 @@ rings bunch toward the centre: spacing is uniform in ln r, so it shrinks as r ->
 """Level 2 - a travelling cortical wave is seen as rushing down a tunnel.
 Status: [Contested] (labels as in the README's label table).
 
-A wave front moving across V1 at constant speed v in the x = ln r direction
-reaches eccentricity r(t) = r0 exp(v t / lambda) in the visual field
-(lambda = cortical length per e-fold of eccentricity). Rings born at the
-centre therefore expand ever faster, the optic flow of moving forward
-through a tube. The toy computes ring radii, apparent speed and the time a
-ring takes to cross the field, for cortical speeds typical of spreading
-activity (0.1-0.5 m/s for travelling waves; spreading depolarisation is
-much slower, mm per minute), with lambda ~ 15 mm.
-
-The second half of the toy asks what survives when the speed is unknown,
-which is the usual case: no account times its own tunnel. Written against
-the measured magnification factor of Horton and Hoyt (1991),
-M(E) = 17.3/(E + 0.75) mm per degree, a front moving outward at constant
-cortical speed gives
+On the measured map of Horton and Hoyt (1991), M(E) = 17.3/(E + 0.75) mm of
+brain surface per degree, a front moving outward at constant speed v gives
 
     E(t) = (E0 + 0.75) exp(v t / 17.3) - 0.75
 
-and the *shape* of that expansion, plotted against fraction of elapsed time
+Rings born at the centre therefore expand ever faster, the optic flow of
+moving forward through a tube. The toy computes ring radii, apparent speed and
+the time a ring takes to cross the field. One speed has been measured on this
+map: grey blobs that healthy people see in flickering light move at 5.6 cm a
+second, the same at 6, 8 and 10 degrees from the middle (Pearson et al. 2016,
+six people). They went round a ring and not outward, so it is the nearest
+measurement and not the thing itself. Travelling waves of 0.1 to 0.5 m/s are
+set beside it, a range taken here without a source. Spreading depolarisation is
+far slower, mm per minute.
+
+The second half of the toy asks what survives when the speed is unknown,
+which is the usual case: no account times its own tunnel. The *shape* of that expansion, plotted against fraction of elapsed time
 rather than against seconds, does not depend on v at all. The cortical speed
 cancels. That matters because it is the one prediction here that a report
 can be tested against without a stopwatch.
@@ -24737,9 +25915,11 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
+import _brain_map as bm  # noqa: E402
 
 # Horton and Hoyt (1991): linear cortical magnification, mm of V1 per degree
-HH_A, HH_E2 = 17.3, 0.75
+HH_A, HH_E2 = bm.A, bm.E2
+BLOBS = 56.0                    # mm/s, the measured speed of flicker's grey blobs (Pearson et al. 2016)
 E_START, E_EDGE = 0.5, 90.0     # degrees, matching the panel on the left
 
 
@@ -24970,21 +26150,18 @@ def starting_size_block():
 
 
 def main(quick=False):
-    lam = 0.015                     # m of cortex per e-fold of eccentricity (illustrative)
-    r0, r_edge = 0.5, 90.0          # degrees: foveal start, edge of field
     fig, (ax, bx) = plt.subplots(1, 2, figsize=(11.6, 4.2))
-    for v in [0.1, 0.3, 0.5]:
-        T = lam / v * np.log(r_edge / r0)
+    for v, whose in ((BLOBS, "measured, in flicker"), (100.0, "assumed"), (300.0, "assumed"), (500.0, "assumed")):
+        T = crossing_time(v)
         t = np.linspace(0, T, 300)
-        r = r0 * np.exp(v * t / lam)
+        r = eccentricity(t, v)
         speed = np.gradient(r, t)
-        print(f"cortical speed {v:.1f} m/s: ring crosses 0.5 -> 90 deg in {T*1000:.0f} ms; "
+        print(f"cortical speed {v / 1000:.3g} m/s ({whose}): ring crosses 0.5 -> 90 deg in {T*1000:.0f} ms; "
               f"apparent speed rises from {speed[0]:.0f} to {speed[-1]:.0f} deg/s")
-        ax.plot(t * 1000, r, label=f"v = {v} m/s")
-    v_sd = 3e-3 / 60
-    print(f"spreading depolarisation (~3 mm/min): crossing takes {lam / v_sd * np.log(r_edge / r0) / 60:.0f} min")
+        ax.plot(t * 1000, r, label=f"v = {v / 1000:.3g} m/s, {whose}", lw=2.4 if v == BLOBS else 1.3)
+    print(f"spreading depolarisation (~3 mm/min): crossing takes {crossing_time(3.0):.0f} min")
     ax.set(xlabel="time (ms)", ylabel="ring eccentricity (deg)", title="Constant cortical speed = accelerating tunnel")
-    ax.legend()
+    ax.legend(fontsize=8, loc="upper right", bbox_to_anchor=(0.98, 0.99))
 
     first_ten, last_ten = scale_free_block()
     laws = robustness_block()
@@ -25029,10 +26206,11 @@ if __name__ == "__main__":
 Output of `python run_toys.py 14/02 -v`:
 
 ```text
-cortical speed 0.1 m/s: ring crosses 0.5 -> 90 deg in 779 ms; apparent speed rises from 3 to 595 deg/s
-cortical speed 0.3 m/s: ring crosses 0.5 -> 90 deg in 260 ms; apparent speed rises from 10 to 1784 deg/s
-cortical speed 0.5 m/s: ring crosses 0.5 -> 90 deg in 156 ms; apparent speed rises from 17 to 2974 deg/s
-spreading depolarisation (~3 mm/min): crossing takes 26 min
+cortical speed 0.056 m/s (measured, in flicker): ring crosses 0.5 -> 90 deg in 1324 ms; apparent speed rises from 4 to 292 deg/s
+cortical speed 0.1 m/s (assumed): ring crosses 0.5 -> 90 deg in 741 ms; apparent speed rises from 7 to 521 deg/s
+cortical speed 0.3 m/s (assumed): ring crosses 0.5 -> 90 deg in 247 ms; apparent speed rises from 22 to 1562 deg/s
+cortical speed 0.5 m/s (assumed): ring crosses 0.5 -> 90 deg in 148 ms; apparent speed rises from 36 to 2604 deg/s
+spreading depolarisation (~3 mm/min): crossing takes 25 min
 
 Shape of the expansion, with the cortical speed unknown:
   reaching the first 10 deg takes 50.2 % of the whole crossing
@@ -25152,7 +26330,7 @@ A measured cortical wave, for scale (migraine aura, Hadjikhani 2001):
 
 ![a travelling cortical wave is seen as rushing down a tunnel](../figures/14_nde_tunnel/02_moving_wave_looming.png)
 
-*Limits:* Prescribed travelling wave; no neural dynamics. The left panel keeps the illustrative 15 mm per e-fold of eccentricity; the right panel uses the measured Horton and Hoyt (1991) factor instead, and the two differ near the fovea because that factor carries the 0.75 degree offset. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
+*Limits:* Prescribed travelling wave; no neural dynamics. Both panels use the Horton and Hoyt (1991) factor. The one measured speed is for blobs going round a ring, not outward, in six people. The speed-free shape holds only for that magnification law, a constant cortical speed and the stated start and end eccentricities; it is not independent of them. The Ellis curve is one approach, at constant proper speed over the same angular span, and no ray tracing or illumination model stands behind it: it is a geometric boundary, not a rendered bright disc. Disinhibition is taken to read as brightness, which is an assumption about perception and not a result. The toy now prints the same shape under two later fits, Schira (2007) and Duncan and Boynton (2003), the second a power law rather than a log form, and the first ten degrees take 50.2, 50.1 and 46.8 per cent of the episode under the three: the shape does not rest on one fit, though the exact figures do. Horton and Hoyt's human constants are themselves macaque values scaled by an area ratio, from imaging of three patients with field defects, and the paper has not been read here.
 
 </details>
 
@@ -25371,6 +26549,13 @@ toy prints when each threshold is crossed for three arrest scenarios. All
 time constants and thresholds are placeholders to be fitted to data such
 as AWARE II's EEG recordings (Parnia et al. 2023); the ordering, not the
 seconds, is the prediction.
+
+Measured times that sit nearby are printed beside them. When 104 healthy people
+pressed on an eye until its blood stopped, side vision went after 5.0 s and all
+sight after 8.7 s, and sight was whole again 2.7 s after the blood came back.
+After high g in a centrifuge, awareness took 5.3 s to come back (Whinnery &
+Forster 2015, abstract read). An eye without blood is not a stopped heart, so the
+stand-ins are left as they are.
 """
 import os
 import sys
@@ -25379,6 +26564,18 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
 TH_PERIPH, TH_DISINHIB, TH_LOC = 0.75, 0.6, 0.4    # fractions of normal oxygen
+EYE_SIDES, EYE_ALL, EYE_BACK = 5.04, 8.73, 2.74    # s, one eye with its blood stopped (Whinnery & Forster 2015)
+AWARE_BACK = 5.29                                  # s, awareness after high g, from the same paper
+
+
+def measured_beside(t):
+    """The measured times, and what fade time would give them with this toy's own first threshold."""
+    ours = crossing(t, oxygen(t), TH_PERIPH)
+    print(f"measured, one eye with its blood stopped: side vision gone at {EYE_SIDES:.1f} s, all sight at {EYE_ALL:.1f} s, "
+          f"sight whole again {EYE_BACK:.1f} s after the blood returns")
+    print(f"    the stand-in has side vision going at {ours:.1f} s; to go at {EYE_SIDES:.1f} s its fade time would have to be "
+          f"{-EYE_SIDES / np.log(TH_PERIPH):.0f} s and not 7")
+    print(f"    after high g awareness came back at {AWARE_BACK:.1f} s, {AWARE_BACK - EYE_BACK:.1f} s later than an eye's sight does")
 
 
 def oxygen(t, tau=7.0, cpr_at=None, cpr_level=0.55, tau_cpr=10.0):
@@ -25424,6 +26621,9 @@ def main(quick=False):
             print(f"    oxygen climbs back above the consciousness threshold at {back:.1f} s (awareness during CPR possible)")
         ax[0].plot(t, o, label=name)
         ax[1].plot(t, field_radius(o), label=name)
+    measured_beside(t)
+    ax[1].plot([EYE_SIDES, EYE_ALL], [90, 0], "k^", ms=7, label="measured in one eye:\nsides go, all goes")
+    ax[1].legend()
     for th in (TH_PERIPH, TH_DISINHIB, TH_LOC):
         ax[0].axhline(th, color="k", lw=0.5, ls=":")
     ax[0].set(xlabel="time after arrest (s)", ylabel="brain oxygen (fraction)", title="Oxygen and thresholds")
@@ -25443,11 +26643,14 @@ no CPR: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6
 CPR at 5 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6 s; loss of consciousness: never
 CPR at 12 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6 s; loss of consciousness at 6.4 s
     oxygen climbs back above the consciousness threshold at 21.0 s (awareness during CPR possible)
+measured, one eye with its blood stopped: side vision gone at 5.0 s, all sight at 8.7 s, sight whole again 2.7 s after the blood returns
+    the stand-in has side vision going at 2.0 s; to go at 5.0 s its fade time would have to be 18 s and not 7
+    after high g awareness came back at 5.3 s, 2.5 s later than an eye's sight does
 ```
 
 ![a timeline of tunnel vision, tunnel imagery and loss of consciousness after the heart stops (illustrative model)](../figures/14_nde_tunnel/05_hypoxia_timeline.png)
 
-*Limits:* Placeholder parameters; illustrative oxygen curve and thresholds, not patient data.
+*Limits:* Placeholder parameters; illustrative oxygen curve and thresholds, not patient data. The measured times beside them are for one eye with its blood stopped, and for awareness after high g, not for a stopped heart.
 
 </details>
 
@@ -25505,7 +26708,7 @@ Sources for the cells: S2, S3 and S5 from section 16 and Hamilton & Polhemus (20
 - **[P]** **Best pair:** the cortical map plus the inner horizon covers 15 of 18 points; the cortical map plus a throat (the combination section 15 already uses) covers 12, missing the point of no return.
 - **[E]** **What the newest coding adds, and what it does not.** Lerner and colleagues have coded 108 visual spaces from 47 people, 28 of them tunnels (2026, doi:10.64898/2026.11.26.769601 [preprint]). Felt self-motion appears in all but one tunnel and is almost always passive, being carried or pulled rather than swimming forward. A companion paper ties a space's shape to its remembered colour (*Frontiers in Psychology* 2026). Of 28 cone-shaped spaces, its nearest thing to a tunnel, 22 were without colour, against 4 of 31 wide arches. That contrast held in every test they ran; the contrasts with the other shapes did not. The counts match the preprint's, so the two papers probably rest on one set of reports. Neither trait is scored in the matrix above, and both would separate structures that the present traits do not. The *Frontiers* paper codes shape, extent and colour and asked about speed; as far as its text could be searched, it does not code change in the light's size, which is the trait this section's test turns on, and neither does the group's 2025 preprint. The full text of the November 2026 preprint was not reached. A count of the published descriptions themselves found one light that grew among 31, with 29 saying nothing about size (section 14), so the newest and best-coded corpus does not replace Drab's 1981 figures.
 - **[E]** **What is not in this comparison, and why.** The leading neuroscientific accounts of near-death experience make no claim about the geometry of the tunnel. REM-sleep intrusion, temporal-lobe and limbic activation, and NMDA or ketamine models all bear on who has these experiences and on their content, not on whether a bright region grows or shrinks as the experiencer moves toward it (Martial et al. 2025 for the current synthesis). They are absent from the table because the table scores one thing they do not address, not because they have been weighed and found wanting.
-- **[P]** **Ring spacing distinguishes them.** Spacetime structures stack thin rings at an edge, each 0.043 times the last (photon sphere or throat), so only one or two would ever be visible. The cortical map gives rings evenly spaced in $\ln r$ across the whole field (ratio 2.85 for toy 17.4's wavenumber). Reports of several evenly spaced rings favour the cortex.
+- **[P]** **Ring spacing distinguishes them.** Spacetime structures stack thin rings at an edge, each 0.043 times the last (photon sphere or throat), so only one or two would ever be visible. The cortical map gives rings evenly spaced in $\ln r$ across the whole field (each about 1.15 to 1.20 times the last at the one published stripe width of 2.4 to 3.2 mm, so two dozen or more of them; toy 17.4). Reports of several evenly spaced rings favour the cortex.
 
 ### Implications for the tunnel framework (section 15)
 
@@ -25559,6 +26762,8 @@ Against the [physics held fixed](#physics-held-fixed):
 **Where it conflicts.** Section 15: P6 is a redshift hill that pushes outward, while reports describe a pull (R4). Section 16: the hovering view scores highest overall but its disc shrinks on descent, the wrong way for R3. Section 14: the wormhole, called there the closest known object, scores 8 against 10 for hovering above a horizon, though it is one of only two of the nine that loom correctly.
 
 **Added in version 1.12.0.** Three questions are worth adding for witnesses: was anything behind you ([section 64](#64-shapes-that-must-exist)), did you pass the same place on the way back ([section 75](#75-tunnels-made-of-links)), and did things pass by at the sides while the light grew ([section 76](#76-tunnels-in-a-changed-state))?
+
+**Added in version 1.16.0.** The brain's rings in toy 17.4 and in the raters' packet were 6 to 7 times too wide, because their width had been set by hand. They now follow a published estimate. No score changes. The light grows as it did, and the rings are still rings. [Section 93](#93-three-more-tunnels) scores three more tunnels on this sheet: a whirlpool has 14, a shiny pipe 8 and moving by itself 4.
 
 ### Toys
 
@@ -25939,7 +27144,9 @@ Three more candidates, rendered so they can be set beside toys 02 and 03.
   * Cortical tunnel (CONTESTED MODEL, Ermentrout & Cowan 1979; Bressloff et
     al. 2001; Blackmore & Troscianko 1989): stripes of activity across V1,
     constant along the angle axis, map through w = ln z to rings evenly
-    spaced in ln r; noise that is uniform on the cortex is magnified near
+    spaced in ln r. The stripes are 2.67 mm wide on the measured map, the middle
+    of one published estimate (toys/_brain_map.py); until version 1.16.0 they
+    were 18 mm, set by hand. Noise that is uniform on the cortex is magnified near
     the fovea, so the centre is brightest; a front of excitation moving out
     across the cortex at constant speed makes the light grow exponentially.
   * Tunnel vision (ESTABLISHED physiology, e.g. G-induced loss of
@@ -25951,6 +27158,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, rng, savefig  # noqa: E402
+import _brain_map as bm  # noqa: E402
 import importlib.util  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location(
@@ -25992,14 +27200,17 @@ def photon_ring_image(n):
     return np.interp(bb, grid, prof), grid, prof
 
 
-def cortical_frame(n, front, k=6.0, seed=0):
+def cortical_frame(n, front, seed=0):
     x, y = np.meshgrid(np.linspace(-1, 1, n), np.linspace(-1, 1, n))
     r = np.hypot(x, y) + 1e-6
     w = np.log(r / 1.0)                       # cortical distance from the edge of the field
-    stripes = 0.5 * (1 + np.cos(k * w))
+    stripes = 0.5 * (1 + bm.stripes(90 * r, 0.0, 180 / n))
     active = 1 / (1 + np.exp((w - front) / 0.08))
     g = rng(seed)
-    noise = g.random((n, n)) < 0.002 / r**2   # uniform cortical noise, magnified near the fovea
+    wide = max(1, n // 320)                   # how many dots a speck is across, so that it still shows in a fine picture
+    few = -(-n // wide)
+    grain = np.kron(g.random((few, few)), np.ones((wide, wide)))[:n, :n]
+    noise = grain < 0.002 / r**2              # uniform cortical noise, magnified near the fovea
     img = active * (0.4 + 0.6 * stripes) + 0.15 * stripes + noise
     return np.where(r <= 1, img, np.nan)
 
@@ -26011,7 +27222,7 @@ def tunnel_vision_frame(n, visible_deg):
 
 
 def main(quick=False):
-    n = 161 if quick else 321
+    n, fine = (161, 321) if quick else (321, 963)           # the brain's rings are finer than the rest
     img, grid, prof = photon_ring_image(n)
     peak_b = grid[np.argmax(prof)]
     print(f"photon ring: brightest at b = {peak_b:.4f} (b_c = {BC:.4f}); centre {prof[0]:.2f} vs ring {prof.max():.2f}")
@@ -26026,7 +27237,9 @@ def main(quick=False):
     print("cortical tunnel: front at w = " + ", ".join(f"{f}" for f in fronts)
           + " gives a bright centre of radius " + ", ".join(f"{np.exp(f):.2f}" for f in fronts)
           + " of the field: equal cortical steps, exponentially growing light")
-    print(f"cortical rings are evenly spaced in ln r with ratio e^(2pi/k) = {np.exp(2 * np.pi / 6):.2f} between rings")
+    print("cortical rings are evenly spaced on the map, each "
+          f"{bm.ring_ratio():.2f} times the last at the stripe width used ({bm.ring_ratio(bm.STRIPE_LEAST):.2f} to "
+          f"{bm.ring_ratio(bm.STRIPE_MOST):.2f} over the published range)")
     print("tunnel vision: the visible island shrinks (60, 30, 10 deg) as blood flow falls: light SHRINKS")
 
     fig, ax = plt.subplots(3, 3, figsize=(10, 10))
@@ -26036,7 +27249,7 @@ def main(quick=False):
     ax[0, 1].set(xlabel="b - b_c (outside)", title="brightness piles up at b_c")
     ax[0, 2].axis("off")
     for j, f in enumerate(fronts):
-        ax[1, j].imshow(cortical_frame(n, f), cmap="inferno")
+        ax[1, j].imshow(cortical_frame(fine, f), cmap="inferno")
         ax[1, j].set_title(f"cortical tunnel, front {f}")
     for j, v in enumerate((60, 30, 10)):
         ax[2, j].imshow(tunnel_vision_frame(n, v), cmap="inferno")
@@ -26057,13 +27270,13 @@ Output of `python run_toys.py 17/04 -v`:
 photon ring: brightest at b = 2.5981 (b_c = 2.5981); centre 1.00 vs ring 9.22
 sub-ring offsets b - b_c at swept angle 2pi, 3pi, 4pi: 8.22e-02, 3.31e-03, 1.40e-04; ratios 0.040, 0.042 (theory e^-pi = 0.043)
 cortical tunnel: front at w = -2.0, -1.0, -0.3 gives a bright centre of radius 0.14, 0.37, 0.74 of the field: equal cortical steps, exponentially growing light
-cortical rings are evenly spaced in ln r with ratio e^(2pi/k) = 2.85 between rings
+cortical rings are evenly spaced on the map, each 1.17 times the last at the stripe width used (1.15 to 1.20 over the published range)
 tunnel vision: the visible island shrinks (60, 30, 10 deg) as blood flow falls: light SHRINKS
 ```
 
 ![render photon rings, the cortical tunnel and tunnel vision](../figures/17_tunnel_physics_comparison/04_render_rings_cortex_glock.png)
 
-*Limits:* Photon ring from a thin model gas; cortical and tunnel-vision images are models of percepts, not recordings.
+*Limits:* Photon ring from a thin model gas; cortical and tunnel-vision images are models of percepts, not recordings. The width of the brain's rings is one published estimate.
 
 </details>
 
@@ -36459,7 +37672,7 @@ Section 17's rule: **2** by itself, **1** partly, inverted or under extra assump
 - **[P]** **N3** says voices left behind should slow and sink in pitch, by an octave at the throat, since a listener carried at speed $u$ hears $c/(c+u)$ of the pitch (toy 40.4). Reports in which room voices stay normal to the end count against a flow.
 - **[P]** **N1** says a life review is spread by the logarithm of age: in a 50-year-old, 60 % of it on the last year and 5.2 % on the first 20 years, against 40 % if it were even. About 20 dated memories tell the two apart (toy 40.3). Reviews are often said to hold long-forgotten childhood scenes, so this may already count against it.
 - **[P]** **N1** ties sound to light: one front, so the rush should rise in pitch while the light grows. A sound that falls, or that comes without any light in most cases, refutes the single front.
-- **[P]** **N2** says the noise in sound and in sight begin together, only when input is lost. Tunnels as common under drugs that leave the senses working, at the same rate as in arrest, refute it; that is section 15's test T2.
+- **[P]** **N2** says the noise in sound and in sight begin together, only when input is lost. Tunnels as common under drugs that leave the senses working, at the same rate as in arrest, refute it; that is section 15's test T2. [Section 94](#94-the-quiet-side), added in version 1.17.0, turns N2 over: there the noise dies away, and the light is what it was drowning. Whether it ended in a hiss or in silence would part them.
 
 ### Evidence for
 
@@ -36476,6 +37689,7 @@ Section 17's rule: **2** by itself, **1** partly, inverted or under extra assump
 - The witness check rests on two retrospective collections, one of them read here only in quotations. Which counts each model predicts is again this study's judgement.
 - N3 says what a flow would do and not what is flowing. Section 15's surface is a representation, so its wind is a third postulate on top of the throat, and N3 should be dropped if the throat is.
 - N1 needs a front to reach auditory and memory areas, and nothing shows that one does. A cortical wave is also not obliged to keep one speed across areas.
+- **[C]** N2 has a finding against it. The same 30 healthy people were shown a flickering light and a blank, even one that starves sight of news. They told of tunnels and spirals after the flicker and not after the blank light ([Shenyan et al. 2024](https://doi.org/10.1038/s41598-024-52372-1), read in the parts that mention tunnels). Quiet senses alone didn't make a tunnel there. A brain short of blood may differ, so N2 keeps its place, with this against it.
 - In toy 40.3 a memory network starts recalling when its input stops whether or not its gain is raised, so the gain does not explain the life review; the loss of input does.
 - Every account comes from someone who came back. No report can describe crossing a true line of no return, so the absence of such reports supports no model.
 - A trained meditator sitting in the dark has reported a tunnel with lights streaming past ([section 43](#43-what-meditators-perceive-and-what-it-says-about-consciousness)), so failing circulation is not needed for one. That helps N1 and N2, which ask only for lost input, and tells against reading any tunnel as a sign of death.
@@ -36507,6 +37721,8 @@ Against the [physics held fixed](#physics-held-fixed):
 **Added in version 1.12.0.** The wind that carries a traveller needs care: in [section 76](#76-tunnels-in-a-changed-state) a medium that carries light as well puts the light behind.
 
 **Added in version 1.13.0.** A sign that an ordinary route makes just as often carries no news, however many people tell it. [Section 89](#89-birthmarks-and-later-marks) says what would tell the light's two origins apart: whether it grows on the curve that the brain's map predicts. [Section 88](#88-a-question-sheet-for-the-way-there-and-back) puts the question of how it grows on a full sheet.
+
+**Added in version 1.16.0.** N3 counts both a light ahead and a line of no return. If the wind carries the light, the two can't go together: a flow slower than its light shows the light and has no such line, and a faster one has the line and is dark ([section 93](#93-three-more-tunnels)). So N3 also needs light that the wind doesn't carry. That section's whirlpool is N3's near relative, and scores the same. What sets them apart is that a whirlpool's walls turn, and that it only ever narrows.
 
 ### Toys
 
@@ -37343,6 +38559,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag, rng  # noqa: E402
+import _brain_map as bm  # noqa: E402
 
 
 def load(name):
@@ -37372,8 +38589,8 @@ def smooth_noise(shape, g, k=1):
 
 def front_frame(e, f, a, g):
     w = np.log((e + 0.75) / (a + 0.75))
-    rings = 0.55 + 0.45 * np.cos(6.0 * w + 0.05 * np.cos(3 * f) + 0.15 * smooth_noise(e.shape, g, 3))
-    return edge(e, a, 0.04 * a + 0.8) * rings + 0.10 * (1 - edge(e, a, 1)) * (0.5 + 0.5 * np.cos(6.0 * w)) * np.exp(-w)
+    wave = bm.stripes(e, f, 180 / len(e), phase=-0.05 * np.cos(3 * f) - 0.15 * smooth_noise(e.shape, g, 3))
+    return edge(e, a, 0.04 * a + 0.8) * (0.55 + 0.45 * wave) + 0.10 * (1 - edge(e, a, 1)) * (0.5 + 0.5 * wave) * np.exp(-w)
 
 
 def static_frame(e, f, a, g):
@@ -40153,6 +41370,8 @@ $$\varepsilon_{\text{future eyes}}=\varepsilon_0\ S\ e^{-t/\tau},\qquad \varepsi
 - **[P]** **What counts against it:** 537 or fewer. That rules out a strong ability (60 % right) in that viewer. A 55 % ability would still slip past about one time in five, and something as faint as 51.5 % would need about 2,950 sessions.
 - **[P]** **What would void it:** a decoy score of 538 or more, which means the draw or the scoring is broken.
 
+**Two viewers, added in version 1.17.0.** If two people were linked with nothing received, their *mistakes* should match. Seal two of them apart with the same sixteen pictures. Luck gives the same choice in 6.25 % of double sessions, and a link of 10 % would show in 100 of them, with a pass at 13 ([section 95](#95-both-sides-noisy), toy 95.5).
+
 ### Predictions and falsifiers
 
 - **[P]** **Sealed viewing.** 538 or more right of 1,000. **Falsifier:** 537 or fewer in 250 sessions, and again in a second person who did well at first.
@@ -41832,6 +43051,7 @@ The rules were written before the papers were opened, though after the headline 
 - *What doesn't fit it:* **[P]** if memories had been reshaped after the match, the cases without notes should look much better than those with notes. They don't.
 - *What was never counted:* **[P]** how many other people the words would fit. About 21,000 people die within reach of a search in three years, on round figures. With 15 statements, luck finds a match as good as the usual one if each statement fits more than about 28 % of ordinary dead people (toy 66.3). "I had a brother" does. A right name doesn't.
 - **[C]** The best-known American case has lost ground. The boy had seen a film with wartime carrier footage and visited a flight museum before the statements that impressed people (Sudduth 2021). The investigator disputes this.
+- **[P]** **Another way to read them, added in version 1.17.0.** A leak between lives would give the same cases with nobody going on. Then living people should turn up as the source too, and they hardly do: 37 of more than 2,000 ([section 96](#96-lives-that-leak)).
 
 **3. Mediums in blind tests**
 
@@ -41954,7 +43174,7 @@ With $g^\ast=6$ this gives 83 % for old memories ($s=1$) and 74 % for recent one
 - *Why it is better:* it doesn't wait for the one patient in a thousand who reports looking down. In ordinary arrests the same question needs at least 3,100 with a picture in every room.
 - *What it decides:* a pass would mean that something perceived without a working brain. That is B, and possibly A. A blank would count against one in ten perceiving it, and says little about one in fifty.
 
-**The cheap one that could start now.** **[P]** Take the lists of statements from the child cases that were written down first. Then ask how many of 100 ordinary dead people from the same district each statement fits. No new cases are needed. If a typical statement fits more than about 28 % of them, the best matches are what luck and a good search would find. If it fits under 10 %, luck is out.
+**The cheap one that could start now.** **[P]** Take the lists of statements from the child cases that were written down first. Then ask how many of 100 ordinary dead people from the same district each statement fits. No new cases are needed. If a typical statement fits more than about 28 % of them, the best matches are what luck and a good search would find. If it fits under 10 %, luck is out. Search with half of the words and test with the other half. Otherwise the searcher's own choice of the best match looks like a hit (toy 96.5).
 
 **Already running.** **[E]** A New York study is recording brain waves in people with end-stage dementia, to catch a clear moment as it happens. First results are expected in 2027.
 
@@ -45677,7 +46897,7 @@ $$U(D)=c\ |D|\quad\text{if }|D|\le c,\qquad U(D)=\tfrac12D^2+\tfrac12c^2\quad\te
 | Toy | A tunnel? | Does the light grow? | The dull version | By dice | Passage or barrier |
 |---|---|---|---|---|---|
 | Cracks in the freeze | yes, for 4 of 40 people inside a crack | no | walls and points: 0 of 40 each | the 40 are the dice | passage |
-| The squeezed link | yes, 38 of 40 frames | yes, 4.7 to 43 degrees | none | 242 of 300, 188 grow | passage |
+| The squeezed link | yes, 38 of 40 frames | yes, 4.7 to 43 degrees | none; a shiny pipe looks the same, without the pull ([section 93](#93-three-more-tunnels)) | 242 of 300, 188 grow | passage |
 | The fish's window | yes, 32 of 40 frames | yes, 4.7 to 43 degrees, without moving | none | 296 of 400, 89 grow | a barrier you can see through |
 | The one-way world | not ahead; yes when walking back | yes, walking back | none | ahead 0 of 300, walking back 108 | barrier |
 | The thin slice | no: up to 197 windows at once | no | none | 0 of 30 | neither |
@@ -45732,6 +46952,8 @@ $$U(D)=c\ |D|\quad\text{if }|D|\le c,\qquad U(D)=\tfrac12D^2+\tfrac12c^2\quad\te
 **Where it conflicts.** With section 14, whose brain map gives the opposite spacing of rings.
 
 **Added in version 1.13.0.** The window becomes a version of the author's theory in [section 87](#87-bolder-versions-the-book-the-mark-and-the-passage), with the two sides growing alike. The question above is the third one on the sheet in [section 88](#88-a-question-sheet-for-the-way-there-and-back).
+
+**Added in version 1.16.0.** The rings are not the squeezed link's alone. In [section 93](#93-three-more-tunnels) a plain pipe with a smooth wall has them in exactly the same places. By the rule used here that isn't a failure, because the odd part of the link is its steady pull, and the pipe has none. But rings by themselves can no longer be taken as a sign of the link.
 
 ### Toys
 
@@ -46767,6 +47989,10 @@ On made-up worlds with 200 people the sheet named the right one 99 times in 100.
 
 **Where it conflicts.** With reading published collections as they stand. Where one list has been asked of everybody with no made-up items, the yeses can't be weighed.
 
+**Added in version 1.16.0.** [Section 93](#93-three-more-tunnels) has three questions that would part its tunnels from their look-alikes. Did you feel yourself moving before you saw anything? Were the walls turning? Did the rings look like copies of the light? They aren't on the sheet yet, because its numbers were worked out without them.
+
+**Added in version 1.17.0.** Sections [94](#94-the-quiet-side) and [95](#95-both-sides-noisy) add three more, and they aren't on the sheet either. As the light grew, did the static grow with it or go away? Was the edge of the light soft, sharp or ringed? Was the noise loudest right at the border? [Section 96](#96-lives-that-leak) adds two. Did you remember a life that wasn't yours, during it or since? As far as you know, was that person dead or living?
+
 ### Toys
 
 | Level | File | What it shows |
@@ -47188,13 +48414,3574 @@ readers agree on 90 %: each is right 95 % of the time, a real gap of 20 points l
 
 </details>
 
+## 93. Three more tunnels
+
+**Status: Proposed here.** Light in a polished tube, draining water as a likeness of a black hole, and brain cells that answer to outward streaming are **Established**. Using them for the near-death tunnel is this study's play, and so is every score.
+
+### Plain summary
+
+Three more ways to make a tunnel with a light, built after the study's author said yes to all three. The marks they had to pass, and guesses at the outcome, were written down before any program existed.
+
+| | What makes it | Verdict |
+|---|---|---|
+| **Moving by itself** | brain cells that say "you are going forward" fire with nothing to see | ✕ didn't hold up |
+| **A shiny pipe** | one light, and its own reflections in a smooth round wall | ◐ works, with a catch |
+| **A whirlpool** | something drains away, spinning, and opens a funnel | ✓ still standing |
+
+- **Moving by itself is the best reason yet for the pull, and it can't make the light.** More of these cells like outward streaming than inward. If all of them fire alike, the votes don't cancel. What is left is a feeling of going forward, at half strength. But the harder it pulls, the smaller the bright middle gets. People say the light grew.
+- **A shiny pipe is mostly an old one of ours in plainer clothes.** Its rings sit exactly where those of the squeezed link do ([section 76](#76-tunnels-in-a-changed-state)). A plain black pipe also makes a tunnel with a growing light, and that is the catch.
+- **A whirlpool scores as high as our best, because it is a close relative of it.** On nine traits it matches the throat with a wind ([section 40](#40-new-models-for-where-the-tunnel-comes-from)) in every cell. What is new is that it has to turn, and a rule about light: if the flow carries the light, a whirlpool can show you a light or have a line that nothing gets back over, and never both.
+
+### Who had each idea first
+
+- **Moving by itself.** Blackmore and Troscianko (1989) already wrote that sight leans toward outward movement, and that seen movement is easily taken for moving oneself. Lerner and colleagues (2026) suggest that people in near-death tunnels feel what you feel when the train next to yours pulls out. New here: the votes added up from measured counts, and the light that shrinks.
+- **A shiny pipe.** Marschall and Marschall (1983) described the rings in a polished tube, and Pike (1991) worked out the first of them. No use of it for near-death reports was found. New here: that a smooth wall is enough, and how the glow opens.
+- **A whirlpool.** Unruh compared flowing fluid with a black hole in 1981, the draining bathtub is a standard form of it (Visser 1998; Lemos 2013), and Torres and colleagues (2017) built one. People have compared their own passage to a tornado. No worked model for near-death reports was found. New here: the ride, the turning, and the light-or-no-return rule for a tunnel.
+
+A search that finds nothing doesn't show that nothing is there.
+
+### Core formula
+
+**1. Moving by itself.** Each cell votes for its favourite pattern, as an arrow at angle $\phi$ from "outward". With $n_j$ cells at $\phi_j$, all firing alike,
+
+$$F=\frac{\sum_j n_j\cos\phi_j}{\sum_j n_j}=\frac{24+16\cos45^\circ-4\cos45^\circ-4}{57}=0.50$$
+
+- $F$: how much forward motion is felt, as a share of the most possible. The counts are 24 outward, 16 outward spiral, 9 turning, 4 inward spiral and 4 inward (Graziano, Andersen & Snowden 1994, in monkeys).
+
+Specks that are born evenly over the view and carried by that feeling crowd at the middle, because nothing moves there:
+
+$$\rho(E)=\int_0^\infty e^{-s}\left(\frac{\sin E_0}{\sin E}\right)^3ds,\qquad \cot E_0=\cot E+xs$$
+
+- $\rho$: how crowded the view is at angle $E$ from straight ahead, with 1 where nothing moves; $E_0$: where a speck was born; $s$: its age, in lifetimes of a speck; $x$: how many tube radii you seem to travel in one lifetime.
+
+At $x=1$ the crowd is half as thick at 25 degrees, at $x=5$ at 5 degrees. **Faster means smaller.**
+
+**2. A shiny pipe.** Seen from the middle line, $L$ tube radii from the light, ring number $m$ ends at
+
+$$\tan\theta_m=\frac{2m+1}{L},\qquad B=\tfrac12\left(R_s^{\ m}+R_p^{\ m}\right)$$
+
+- $m$: how many times the light has bounced, with 0 for the light itself; $\theta$: angle from the middle; $B$: brightness of the ring; $R_s$, $R_p$: the share that a smooth wall sends back for light swaying each of two ways (Fresnel's law).
+
+A glassy wall sends back 90 % of light that skims it at 1 degree and 4 % of light that meets it head on. So from far away the first rings melt into one soft glow. That glow is about $1/\sqrt L$ wide where the opening is $1/L$: four times nearer makes the opening four times as wide and the glow only twice (toy 93.2).
+
+**3. A whirlpool.** The surface of draining, spinning water and the path of what floats in it are
+
+$$h=H\left(1-\frac{a^2}{r^2}\right),\qquad \varphi=\frac CD\ln\frac{r_0}{r}$$
+
+- $h$: height of the surface at distance $r$ from the middle; $H$: height far away; $a$: radius of the mouth; $C$: strength of the spin; $D$: strength of the drain; $\varphi$: angle turned since distance $r_0$.
+
+From the core sizes and turning rates that Torres and colleagues measured, $C/D=14.3$, so the water circles 5.2 times between ten mouth radii and one (toy 93.3).
+
+**What the flow does to light that it carries.** Let the flow at the mouth be $M$ times as fast as light runs in it, falling as $1/r^2$. A ray with aim $b$ gets out only if
+
+$$b\lt\frac{r}{\sqrt{1-M^2/r^4}}\quad\text{at every } r\text{ on its way}$$
+
+- $b$: how far from the middle the ray would pass if nothing bent it, in mouth radii.
+
+For $M\lt1$ the mouth is lit, and it looks larger the faster the flow. For $M\ge1$ nothing comes out. The mouth is a black disc, and there is a line that nothing gets back over. One number decides, and it can't be on both sides of 1.
+
+### How they were judged
+
+**[P]** Four marks, all borrowed from the study and fixed beforehand (`data/section93_fixed_rules.md`). A: the tunnel test of [section 75](#75-tunnels-made-of-links). B: the light at least doubles. C: a dull version, with the odd part taken out, must not do both. D: no contradiction with the seven witness counts of section 40. All four make a tick. A and D without B or C make a half. Anything else fails.
+
+| | A tunnel? | Does the light grow? | The dull version | By dice | Verdict |
+|---|---|---|---|---|---|
+| Moving by itself | no, 0 of 40 frames | no | even numbers of cells: no | 137 of 300, none grow | ✕ |
+| A shiny pipe | yes, 38 of 40 | yes, 7.2 to 43.5 degrees | a matt black pipe: **yes, both** | 300 of 300, all grow | ◐ |
+| A whirlpool | yes, 38 of 40 | yes, 4.3 to 33.1 degrees | still water: no | 229 of 300, all grow | ✓ |
+
+- **[P]** **Moving by itself nearly made a tunnel.** Its bright middle isn't dark enough all round. It takes 1.5 times the full firing assumed here before the test passes. No setting makes the light grow, so the best it could have earned is a half.
+- **[P]** **A guess that was wrong.** Moving by itself was expected to earn a half. The other two came out as guessed.
+- **[P]** **The whirlpool's tick is a kind one.** From the light alone it is hard to tell from a plain straight tube: the two never differ by more than 8 degrees. It passes mark C because its odd part, the draining, also makes the funnel. Light that the flow doesn't carry was assumed, as section 40 assumed for its wind.
+
+### What sets each one apart
+
+| | Easiest to mistake for | What they share | What only this one has | The question that parts them |
+|---|---|---|---|---|
+| **Moving by itself** | **Static in the middle** | specks, thickest straight ahead | The feeling comes first and the specks stream outward. Turn the brain up and the bright middle **shrinks**. Static has no streaming, and its middle **grows** | Did you feel yourself moving before you saw anything? |
+| **A shiny pipe** | **The squeezed link** | the same rings, in the same places | The rings are the **light itself, seen again**, so they change when it changes. Nothing pulls. The link's tube is made by a pull that never weakens | Did the rings look like copies of the light, and did anything pull you? |
+| **A whirlpool** | **A throat with a wind** | a flow that carries you, a roar, a last line | The walls **turn**, and the tunnel **only narrows**. The throat doesn't turn, and past its waist it opens out again | Were the walls turning, and did it open out again at the far end? |
+
+Three more pairs are easy to mix up.
+
+- **[P]** **The whirlpool and the spiral** ([section 14](#14-the-near-death-tunnel)). Both turn. The spiral is a flat pattern in the brain with no light in it. The whirlpool has depth, a light, and a fall.
+- **[P]** **The whirlpool and falling into a black hole** ([section 16](#16-consciousness-and-the-black-hole-what-happens-to-a-mind-that-falls-in)). It is the same mathematics of a flow that outruns waves. The hole is dark ahead, always. A whirlpool slower than its light is lit.
+- **[P]** **Moving by itself and the last two points** ([section 64](#64-shapes-that-must-exist)). In both, all streams from one spot. The two points are what is left when a sense of direction goes **quiet**. This one is what comes when it gets **loud**.
+
+And one test by timing: from 5 to 80 degrees, half the final size comes at 93 % of the ride for the whirlpool, 97 % for the pipe's glow, 91 % for a plain pipe, 98 % for the throat with a wind and 74 % for the brain's wave (toy 93.4). The pipe's glow and the wind can't be told apart that way.
+
+### How they score
+
+**[P]** On section 17's nine traits, by its rule, out of 18: the whirlpool 14, level with the best of the 30 older ones that have scores (the throat with a wind). Scored harshly it has 9 to the throat's 12, because its light and its line of no return may not go together. The shiny pipe has 8, with 13 older ones above it. Moving by itself has 4, with 25 above it. If every score may slip a point, the whirlpool lands between 1st and 5th place, the pipe between 6th and 24th. The same hand built and scored them, so they lean.
+
+### Extrapolated properties
+
+- **[S]** **Zero isn't stillness.** We take rest for the natural state of a mind with nothing in it. The brain's motion code isn't balanced, so when all of it hums alike the reading isn't "still" but "going". A mind that has lost everything else would feel itself leaving, before there is anywhere to leave to. *Wrong if* people who report the pull almost always saw something first.
+- **[S]** **The figures on the wall are one figure.** In a shiny pipe the light returns after one bounce, two and three, and so would whoever stands in it. A crowd lining the way would be one person, repeated, every second one the wrong way round. *Wrong if* figures along a tunnel are told as doing different things.
+- **[S]** **One light, many bounces.** Taken further: separate minds could be one light met after a different number of reflections, each dimmer by its own count. This is a picture and not a theory, and nothing here tests it. It is this study's play and not the author's view.
+- **[S]** **To see the light is to be on the near side of the line.** If the light is carried by what carries you, then a light ahead means that the flow hasn't yet outrun it, and the way back is open. Past the line there would be no light to see. Everyone who tells of a light came back, as this says they must, but so would any idea, since only those who come back can tell. *Wrong if* many people crossed a border they knew to be final **and** still had the light in front of them.
+
+### Predictions and falsifiers
+
+- **[P]** **The whirlpool turns.** While you fall, water passes round the rim of the mouth four times for a funnel 14 mouth radii long, which is once for every 3.5 mouth radii of length. **Falsifier:** 27 or more of 42 people who recall the walls say they were still.
+- **[P]** **The pipe's rings close up toward the sides.** Gaps of 7.5, 7.1, 6.6 and 5.9 degrees, the widest next to the light. **Falsifier:** in 20 careful drawings with rings, most have them bunched round the light. This would sink the squeezed link too.
+- **[P]** **The pull comes first.** **Falsifier:** 27 or more of 42 people say that they saw the tunnel before they felt themselves move.
+- **[P]** **The pull can come alone.** Moving by itself needs no picture. **Falsifier:** in 100 accounts hardly anyone is carried along with nothing at all to see. The first look is not kind: of the 58 near-death accounts in [section 68](#68-what-the-witnesses-say) with no tunnel told, 6 describe being moved through something dark or closed in, and 5 of those 6 also had a light. That count was made after the model was built.
+
+### Evidence for
+
+- **Peer-reviewed.** **[E]** Of 57 cells sorted by the flow they liked best, 40 liked outward streaming or an outward spiral and 8 the inward kinds (Graziano, Andersen & Snowden 1994, in monkeys).
+- **Peer-reviewed.** **[E]** A small current into the same area often tilted monkeys' judgement of where they were heading (Britten & van Wezel 1998, abstract read).
+- **Peer-reviewed.** **[C]** People feel their whole body moved when parts of the brain are stimulated during surgery. One review counts 43 patients with a feeling of being shifted and 39 of falling (Dary et al. 2023). None of those it covers told of a tunnel or of anything seen moving (read through a page tool, and not to its last pages).
+- **Peer-reviewed.** **[E]** Still patterns far out in the side of the eye seem to drift outward when shown briefly, and a built-in lean of about 8 degrees a second explains it (Zhang, Kwon & Tadin 2013, a handful of people).
+- **Peer-reviewed.** **[E]** A polished tube with a light at its end shows a spot and bright rings round it (Marschall & Marschall 1983).
+- **Peer-reviewed.** **[E]** A spinning drain in a water tank behaved toward waves as a turning black hole should (Torres et al. 2017).
+- **First-person report.** **[P]** One well-known witness, Pam Reynolds, likened her passage to being drawn up in a tornado. Of the 47 public accounts listed in [section 69](#69-odd-ways-to-look-at-the-accounts), 2 were marked as a vortex. That is few, and nobody had asked.
+
+### Criticism
+
+- **[E]** **The brain's bias may run the other way in what people feel.** In healthy viewers, patterns that stream **inward** give a faster and stronger feeling of moving than ones that stream outward (Bubka, Bonato & Palmisano 2008). A count of cells is not a feeling, and this is the strongest thing against the first model.
+- **[E]** **Seeming to move isn't moving.** After watching a waterfall, still rocks seem to climb, though they stay where they are. If the pull is of that kind, a light would seem to come nearer and never be larger. Our first model can't say which.
+- **[P]** **The outward lean of a healthy eye is slow.** It is worth 0.34 tube radii a second. At that pace a light would take 33 seconds to open from 5 to 80 degrees. A rush needs the cells to fire far harder than that.
+- **[P]** **Nobody has said why there would be a pipe.** The squeezed link at least makes its own tube.
+- **[E]** **Few tunnels have straight walls.** Walls ran parallel in 6 of 28 tunnels in one coding (Lerner et al. 2026). That counts against a pipe and a little toward a funnel.
+- **[P]** **The whirlpool is a third reading of one idea.** With the throat with a wind and the fall into a black hole it shares the whole notion of a flow that outruns its waves. Its tick should not be counted as fresh support for that notion.
+- **[P]** **Water needs a down.** Of 67 people who moved, 48 went along, 14 down and 5 up (Drab 1981). A faller feels no down, so this was scored as silent and not as a contradiction. A stricter reader would mark it against the whirlpool, and then it fails.
+- **[P]** **We put the light there.** In the pipe and the whirlpool the light at the far end isn't made by the model. It was put in, as it was for nearly every way through in this study.
+- **[P]** The walls were taken as dark, except in the pipe. If the funnel's own walls shine at more than about a third of the light, the test no longer sees a tunnel.
+
+### Constraint ledger
+
+| Keeps | Bends | Cost of the bend |
+|---|---|---|
+| F1 to F6 for all three. The first is ordinary brain science. The other two are read as shapes of experience, in the sense of section 15 | none as toys; a real funnel or pipe at a bedside would be seen by everyone in the room | ruled out in ordinary space |
+
+### In light of the others
+
+**What only this section says.** The pull and the light may have different sources: what makes the pull here shrinks the light. And a light ahead and a line of no return can't both come from one flow, if the flow carries the light.
+
+**What it shares.** Section 40 has the wind, and its own warning that a wind that carries light puts the light behind. Section 76 has the pipe's rings and the one-way world. Section 14 has the wave that makes outward streaming by itself, with the feeling of motion following from what is seen.
+
+**Where it conflicts.** With the squeezed link's claim to have no dull rival: a shiny pipe with no pull looks the same. With the throat with a wind, whose top score counts both a light and a line of no return.
+
+### Toys
+
+| Level | File | What it shows |
+|---|---|---|
+| 1 | [`01_moving_by_itself.py`](../toys/93_three_more_tunnels/01_moving_by_itself.py) | Moving by itself: cells that say "you are going forward" fire with nothing to see. |
+| 2 | [`02_shiny_pipe.py`](../toys/93_three_more_tunnels/02_shiny_pipe.py) | A shiny pipe: one light seen again and again in a smooth round wall. |
+| 3 | [`03_whirlpool.py`](../toys/93_three_more_tunnels/03_whirlpool.py) | A whirlpool: a funnel that something drains down, and why its light and a real point of no return can't go together. |
+| 4 | [`04_nearest_look_alikes.py`](../toys/93_three_more_tunnels/04_nearest_look_alikes.py) | Nearest look-alikes: each new tunnel beside the old one it is easiest to mistake it for. |
+| 5 | [`05_scores_and_verdicts.py`](../toys/93_three_more_tunnels/05_scores_and_verdicts.py) | Scores and verdicts: the three new tunnels on the sheets the others were scored on. |
+
+<details>
+<summary><b>Level 1: <code>01_moving_by_itself.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 1 - Moving by itself: cells that say "you are going forward" fire with nothing to see.
+Status: [Proposed here] The cell counts are measured in monkeys; reading them as a near-death tunnel is this study's play.
+
+When you walk, everything you see streams outward from where you are headed, and some brain cells answer to
+just that. Of 57 such cells sorted by their favourite pattern, 24 liked outward streaming, 16 an outward
+spiral, 9 turning, 4 an inward spiral and 4 inward streaming (Graziano, Andersen & Snowden 1994). Let every one
+of them fire alike, with nothing in front of the eyes. Their votes don't cancel, because the outward ones are
+in the majority. What is left over is a feeling of going forward.
+Put in: specks that appear evenly all over the view and live half a second, carried by that feeling as if you
+moved down a tube. No light is put in. Dull version: as many cells for every pattern.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+# favourite pattern (degrees round from outward streaming) and how many cells; the two hands are split evenly
+NAMES = ["outward", "outward spiral", "turning", "inward spiral", "inward"]
+CELLS = [(0, 24), (45, 8), (-45, 8), (90, 4.5), (-90, 4.5), (135, 2), (-135, 2), (180, 4)]
+EVEN = [(a, 57 / 8) for a in (0, 45, -45, 90, -90, 135, -135, 180)]
+FULL, LIFE = 10.0, 0.5          # tube radii a second if every cell voted outward; seconds that a speck lives
+
+
+def votes(cells):
+    """The sum of the votes for one unit of firing each, as a share of all. Real part: forward. Imaginary: turning."""
+    a, n = np.array(cells, float).T
+    return np.sum(n * np.exp(1j * np.radians(a))) / n.sum()
+
+
+def specks(theta, x):
+    """How crowded the view is at each angle once births, drift and deaths balance.
+
+    x is how far you seem to go, in tube radii, in one life of a speck. A speck at angle E was born at
+    cot(E0) = cot(E) + x s, a share s of a life ago, and the drift thins the crowd by (sin E0 / sin E)^3.
+    """
+    e = np.radians(np.clip(theta, 0.05, 179.9))
+    q = (np.arange(160) + 0.5) / 160
+    s, w = -np.log(1 - q ** 2), 2 * q / 160                          # ages of the specks now alive, fine steps near birth
+    c = 1 / np.tan(e)[..., None] + x * s
+    return ((1 / np.sqrt(1 + c ** 2) / np.sin(e)[..., None]) ** 3 * w).sum(-1)
+
+
+def half_radius(x):
+    """Angle where the crowd is half as thick as straight ahead; 90 if it never thins that far in front."""
+    t = np.geomspace(0.05, 90, 700)
+    low = np.flatnonzero(specks(t, x) < 0.5)
+    return float(t[low[0]]) if len(low) else 90.0
+
+
+def by_hand(x, n, g):
+    """The same thing with real specks: born anywhere, drifting, dying. A check on the formula."""
+    e0 = np.arccos(g.uniform(-1, 1, n))
+    e = np.arctan2(1.0, 1 / np.tan(e0) - x * g.exponential(1.0, n))
+    edges = np.radians([0, 10, 20, 40, 60, 90])
+    got = np.histogram(e, edges)[0] / (n * np.diff(-np.cos(edges)) / 2)
+    fine = [np.linspace(a, b, 200) for a, b in zip(edges[:-1], edges[1:])]
+    want = [np.average(specks(np.degrees(f), x), weights=np.sin(f)) for f in fine]
+    return edges, got, want
+
+
+def film_of(xs, S):
+    line = np.r_[np.geomspace(0.05, 5, 40), np.linspace(6, 90, 85)]
+    return np.array([np.interp(S["theta"], line, specks(line, x)) * S["ok"] for x in xs])
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    S = sky()
+    lean, flat = votes(CELLS), votes(EVEN)
+    print("cells by favourite pattern: " + ", ".join(f"{n} {k}" for n, k in zip(NAMES, (24, 16, 9, 4, 4))))
+    print(f"all firing alike, the votes add up to {lean.real:.2f} of a full forward vote; with even numbers of each, {abs(flat):.2f}")
+    g, draws = rng(931), 2000 if quick else 20000
+    a, n = np.array(CELLS, float).T
+    pick = g.choice(len(a), size=(draws, 57), p=n / n.sum())
+    boot = np.exp(1j * np.radians(a[pick])).mean(1).real
+    print(f"  another 57 cells from the same brain would give {np.percentile(boot, 2.5):.2f} to {np.percentile(boot, 97.5):.2f}")
+    print("a small patch firing at random (each cell 5 spikes on average): how often does it feel forward, within 45 degrees?")
+    odds = {}
+    for size in (5, 20, 57, 200):
+        row = []
+        for cells in (CELLS, EVEN):
+            aa, nn = np.array(cells, float).T
+            who = g.choice(len(aa), size=(draws, size), p=nn / nn.sum())
+            v = (g.poisson(5, (draws, size)) * np.exp(1j * np.radians(aa[who]))).sum(1)
+            row += [100 * np.mean(np.abs(np.angle(v)) < np.pi / 4), 100 * np.mean(np.abs(np.angle(v)) > 3 * np.pi / 4)]
+        odds[size] = row
+        print(f"  {size:3d} cells: forward {row[0]:.0f} %, backward {row[1]:.1f} %; dull version forward {row[2]:.0f} %, backward {row[3]:.0f} %")
+
+    top = FULL * lean.real * LIFE
+    print(f"at full firing you seem to go {FULL * lean.real:.1f} tube radii a second, {top:.2f} in one life of a speck")
+    edges, got, want = by_hand(top, 40000 if quick else 500000, g)
+    print("  check, specks followed one by one against the formula, by angle: "
+          + ", ".join(f"{np.degrees(p):.0f}-{np.degrees(q):.0f}: {x:.2f}/{y:.2f}" for p, q, x, y in zip(edges[:-1], edges[1:], got, want)))
+    u = np.linspace(0, 1, 40)
+    rise = film_of(top * u, S)
+    up = verdict(rise, S)
+    print(say("the firing rises", up))
+    print(say("the firing dies away again", verdict(rise[::-1], S)))
+    print(say("dull: as many cells for every pattern", verdict(film_of(FULL * abs(flat) * LIFE * u, S), S)))
+    print("how wide the crowded middle is, by how far you seem to go in one life of a speck")
+    print("  " + ", ".join(f"{x:g}: {half_radius(x):.0f} deg" for x in (0.3, 1, 2, 5, 10, 30)))
+    print("  the faster the feeling, the SMALLER the light")
+
+    need = next(x for x in np.arange(1, 20, 0.25) if verdict(film_of(np.full(5, x), S), S)["tunnel"])
+    print(f"a tunnel shows only from {need:.2f} on, {need / top:.1f} times the full firing assumed here, and then the bright middle is {half_radius(need):.0f} degrees and shrinking")
+
+    c, m = sky(3.0), 60 if quick else 300
+    hit = grow = 0
+    for _ in range(m):
+        q = verdict(film_of(10 ** g.uniform(-1, 2) * u, c), c)
+        hit, grow = hit + q["tunnel"], grow + q["grows"]
+    print(f"speed and length of life by dice: {hit} of {m} make a tunnel, {grow} grow")
+
+    k = 8.0 / np.sin(np.radians(40)) ** 2
+    wait = (1 / np.tan(np.radians(5)) - 1 / np.tan(np.radians(80))) / np.radians(k)
+    print(f"the outward lean measured in healthy eyes is about 8 degrees a second, 40 degrees out: that is {np.radians(k):.2f} tube radii a second")
+    print(f"  a light carried along at that speed would take {wait:.0f} s to open from 5 to 80 degrees, and the specks alone would show no tunnel: "
+          f"{'tunnel' if verdict(film_of(np.radians(k) * LIFE * u, S), S)['tunnel'] else 'none'}")
+
+    fig = plt.figure(figsize=(11, 10.4))
+    gs = fig.add_gridspec(2, 4, height_ratios=[1.35, 1])
+    ax = fig.add_subplot(gs[0, :2], projection="polar")
+    ax.set_theta_zero_location("N")
+    for ang, num in CELLS:
+        ax.bar(np.radians(ang), num, width=np.radians(38), color=ORANGE if abs(ang) < 90 else BLUE, alpha=0.9)
+    ax.set_xticks(np.radians([0, 45, 90, 135, 180, 225, 270, 315]),
+                  ["outward", "", "turning", "", "inward", "", "turning", ""], fontsize=13)
+    ax.set_yticks([10, 20])
+    ax.set_title("57 cells, by the flow they like best", loc="center")
+    ax = fig.add_subplot(gs[0, 2:])
+    xs = np.geomspace(0.2, 40, 60)
+    ax.semilogx(xs, [half_radius(x) for x in xs], color=ORANGE)
+    ax.axvline(top, color=SOFT, lw=1, ls="--")
+    ax.text(top * 1.12, 80, "full firing", fontsize=12, color=SOFT)
+    ax.set(xlabel="how far you seem to go in one\nlife of a speck (tube radii)", ylabel="radius of the bright middle (degrees)",
+           title="The faster it feels,\nthe smaller the light")
+    faint_grid(ax)
+    strip([fig.add_subplot(gs[1, i]) for i in range(4)], rise, S, [2, 12, 22, 39], ["firing starts", "a third", "over half", "full"])
+    finish(fig, __file__, "Even firing doesn't cancel: it feels like going forward, and it leaves a bright middle that shrinks", 60)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 93/01 -v`:
+
+```text
+Moving by itself: cells that say "you are going forward" fire with nothing to see
+cells by favourite pattern: outward 24, outward spiral 16, turning 9, inward spiral 4, inward 4
+all firing alike, the votes add up to 0.50 of a full forward vote; with even numbers of each, 0.00
+  another 57 cells from the same brain would give 0.33 to 0.66
+a small patch firing at random (each cell 5 spikes on average): how often does it feel forward, within 45 degrees?
+    5 cells: forward 77 %, backward 2.5 %; dull version forward 25 %, backward 24 %
+   20 cells: forward 97 %, backward 0.1 %; dull version forward 25 %, backward 25 %
+   57 cells: forward 100 %, backward 0.0 %; dull version forward 25 %, backward 25 %
+  200 cells: forward 100 %, backward 0.0 %; dull version forward 25 %, backward 25 %
+at full firing you seem to go 5.0 tube radii a second, 2.50 in one life of a speck
+  check, specks followed one by one against the formula, by angle: 0-10: 0.61/0.59, 10-20: 0.40/0.39, 20-40: 0.27/0.27, 40-60: 0.23/0.23, 60-90: 0.25/0.25
+  the firing rises                             no tunnel (not dark round it; 0 of 40 frames pass)
+  the firing dies away again                   no tunnel (not dark round it; 0 of 40 frames pass)
+  dull: as many cells for every pattern        no tunnel (too wide; 0 of 40 frames pass)
+how wide the crowded middle is, by how far you seem to go in one life of a speck
+  0.3: 90 deg, 1: 25 deg, 2: 12 deg, 5: 5 deg, 10: 2 deg, 30: 1 deg
+  the faster the feeling, the SMALLER the light
+a tunnel shows only from 3.75 on, 1.5 times the full firing assumed here, and then the bright middle is 6 degrees and shrinking
+speed and length of life by dice: 137 of 300 make a tunnel, 0 grow
+the outward lean measured in healthy eyes is about 8 degrees a second, 40 degrees out: that is 0.34 tube radii a second
+  a light carried along at that speed would take 33 s to open from 5 to 80 degrees, and the specks alone would show no tunnel: none
+```
+
+![Moving by itself: cells that say "you are going forward" fire with nothing to see](../figures/93_three_more_tunnels/01_moving_by_itself.png)
+
+*Limits:* The cells are a monkey's, and that all of them fire alike is assumed. How strongly a full vote feels, and how long a speck lives, are chosen. Whether a false feeling of moving really carries what is seen is not known.
+
+</details>
+
+<details>
+<summary><b>Level 2: <code>02_shiny_pipe.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 2 - A shiny pipe: one light seen again and again in a smooth round wall.
+Status: [Proposed here] The rings in a polished tube are established optics (Marschall & Marschall 1983; Pike 1991); the tunnel reading is this study's play.
+
+Look down a smooth tube with a light at its far end. You see the light, and round it bright rings: the same
+light after one bounce, two bounces, and so on. Nothing has to be polished. Every smooth wall turns into a
+mirror when light only skims it (Fresnel's law), so the first rings are nearly as bright as the light itself and
+run together into one soft glow, wider than the opening. Put in: an even light at the far end and a wall that is
+smooth, like glass (index 1.5). Dull version: the same tube with a matt black wall.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import BLUE, ORANGE, faint_grid, finish  # noqa: E402
+
+LONG, NEAR, GLASS = 15.0, 0.3, 1.5          # tube radii from the far end, as toy 76.2 has it; index of a glassy wall
+
+
+def sent_back(glance, n):
+    """Share of light a smooth wall sends back at this glancing angle (radians), for the two ways light can sway."""
+    ci = np.sin(glance)
+    root = np.sqrt(n * n - 1 + ci ** 2)
+    return ((ci - root) / (ci + root)) ** 2, ((n * n * ci - root) / (n * n * ci + root)) ** 2
+
+
+def bounces(depth, off, S):
+    """How often a line of sight touches the wall before the far end, and the angle it skims at. off: eye off the middle."""
+    th = np.radians(np.minimum(S["theta"], 89.9))
+    square = np.sqrt(1 - (off * np.sin(S["phi"])) ** 2)
+    first = square - off * np.cos(S["phi"])
+    across = depth * np.tan(th)
+    hits = np.where(across < first, 0, 1 + np.floor((across - first) / (2 * square)))
+    return hits, np.arcsin(np.clip(np.sin(th) * square, 0, 1))
+
+
+def pipe(depth, n, S, off=0.0, shine=True):
+    """The view down the tube. Light that sways the two ways is followed apart, because the wall treats them differently."""
+    hits, glance = bounces(depth, off, S)
+    if not shine:
+        return (hits == 0) * 1.0 * S["ok"]
+    a, b = sent_back(glance, n)
+    return 0.5 * (a ** hits + b ** hits) * S["ok"]
+
+
+def walk(S, n=GLASS, long_=LONG, off=0.0, shine=True, frames=40):
+    return np.array([pipe(d, n, S, off, shine) for d in np.linspace(long_, NEAR, frames)])
+
+
+def glow_edge(depth, n):
+    """Angle at which the smooth glow falls to half, with the steps of the rings evened out."""
+    th = np.radians(np.linspace(0.02, 89.9, 9000))
+    a, b = sent_back(th, n)
+    h = np.maximum(depth * np.tan(th) / 2, 0)
+    return float(np.degrees(th[np.argmax(0.5 * (a ** h + b ** h) < 0.5)]))
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    S = sky()
+    print("share of light a smooth glassy wall sends back, by how steeply the light meets it")
+    for g in (1, 3, 10, 30, 90):
+        a, b = sent_back(np.radians(g), GLASS)
+        print(f"  {g:2d} degrees: {50 * (a + b):.0f} %")
+    edges = np.degrees(np.arctan((2 * np.arange(5) + 1) / LONG))
+    print("rings from 15 radii away end at " + ", ".join(f"{e:.1f}" for e in edges) + " degrees. Gaps "
+          + ", ".join(f"{e:.1f}" for e in np.diff(edges)) + ": the rings of the squeezed link (toy 76.2), to the last digit")
+    film, matt = walk(S), walk(S, shine=False)
+    v, w = verdict(film, S), verdict(matt, S)
+    print(say("smooth wall", v))
+    print(say("dull: matt black wall", w))
+    print("the glow against the opening itself, in degrees from the middle")
+    for d in (15.0, 60.0, 240.0):
+        print(f"  {d:3.0f} radii away: opening {np.degrees(np.arctan(1 / d)):.2f}, glow {glow_edge(d, GLASS):.2f}")
+    r = glow_edge(60, GLASS) / glow_edge(240, GLASS)
+    print(f"  four times nearer makes the opening 4 times wider and the glow {r:.2f} times: it opens as a square root")
+    print("other walls, same walk")
+    for n, name in ((1.1, "barely denser than air"), (1.33, "water"), (1.5, "glass"), (2.4, "diamond")):
+        print(say(f"{name}, index {n:g}", verdict(walk(S, n), S)))
+    print(say("glass, eye halfway to the wall", verdict(walk(S, off=0.5), S)))
+    g, m, c = rng(932), 60 if quick else 300, sky(3.0)
+    hit = grow = 0
+    for _ in range(m):
+        q = verdict(walk(c, g.uniform(1.1, 3), g.uniform(5, 60), g.uniform(0, 0.8)), c)
+        hit, grow = hit + q["tunnel"], grow + q["grows"]
+    print(f"length, wall and place of the eye by dice: {hit} of {m} make a tunnel, {grow} grow")
+
+    fig = plt.figure(figsize=(11, 11.4))
+    gs = fig.add_gridspec(3, 4, height_ratios=[1, 1, 1.15])
+    k = [0, 20, 33, 38]
+    note = ["15 radii away", "half way", "nearly there", "at the end"]
+    strip([fig.add_subplot(gs[0, i]) for i in range(4)], film, S, k, note)
+    strip([fig.add_subplot(gs[1, i]) for i in range(4)], matt, S, k, ["dull: a matt pipe", "", "", ""])
+    ax = fig.add_subplot(gs[2, :2])
+    line = np.linspace(0, 60, 1200)
+    L = {"theta": line, "phi": np.zeros_like(line), "ok": np.ones_like(line, bool)}
+    ax.fill_between(line, pipe(LONG, GLASS, L), color=ORANGE, alpha=0.35, lw=0)
+    ax.plot(line, pipe(LONG, GLASS, L), color=ORANGE)
+    ax.plot(line, pipe(LONG, GLASS, L, shine=False), color=BLUE)
+    ax.set(xlabel="degrees from the middle", ylabel="brightness", title="One light and its reflections (orange).\nThe light alone (blue)")
+    ax = fig.add_subplot(gs[2, 2:])
+    d = np.geomspace(1, 300, 60)
+    ax.loglog(d, np.degrees(np.arctan(1 / d)), color=BLUE, label="the opening")
+    ax.loglog(d, [glow_edge(x, GLASS) for x in d], color=ORANGE, label="the glow")
+    ax.invert_xaxis()
+    ax.set(xlabel="tube radii still to go", ylabel="degrees from the middle", title="The glow opens more gently")
+    ax.legend()
+    faint_grid(ax)
+    finish(fig, __file__, "One light and its own reflections make a glow with rings. A matt pipe makes a tunnel too, without them", 60)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 93/02 -v`:
+
+```text
+A shiny pipe: one light seen again and again in a smooth round wall
+share of light a smooth glassy wall sends back, by how steeply the light meets it
+   1 degrees: 90 %
+   3 degrees: 74 %
+  10 degrees: 39 %
+  30 degrees: 9 %
+  90 degrees: 4 %
+rings from 15 radii away end at 3.8, 11.3, 18.4, 25.0, 31.0 degrees. Gaps 7.5, 7.1, 6.6, 5.9: the rings of the squeezed link (toy 76.2), to the last digit
+  smooth wall                                  TUNNEL in 38 of 40 frames, light radius 7.2 to 43.5 deg, grows
+  dull: matt black wall                        TUNNEL in 38 of 40 frames, light radius 3.8 to 43.5 deg, grows
+the glow against the opening itself, in degrees from the middle
+   15 radii away: opening 3.81, glow 7.39
+   60 radii away: opening 0.95, glow 3.72
+  240 radii away: opening 0.24, glow 1.86
+  four times nearer makes the opening 4 times wider and the glow 2.00 times: it opens as a square root
+other walls, same walk
+  barely denser than air, index 1.1            TUNNEL in 38 of 40 frames, light radius 4.7 to 43.5 deg, grows
+  water, index 1.33                            TUNNEL in 38 of 40 frames, light radius 6.6 to 43.5 deg, grows
+  glass, index 1.5                             TUNNEL in 38 of 40 frames, light radius 7.2 to 43.5 deg, grows
+  diamond, index 2.4                           TUNNEL in 38 of 40 frames, light radius 7.8 to 43.5 deg, grows
+  glass, eye halfway to the wall               TUNNEL in 38 of 40 frames, light radius 7.7 to 41.0 deg, grows
+length, wall and place of the eye by dice: 300 of 300 make a tunnel, 300 grow
+```
+
+![A shiny pipe: one light seen again and again in a smooth round wall](../figures/93_three_more_tunnels/02_shiny_pipe.png)
+
+*Limits:* The pipe, its light and its smooth wall are put in. For an eye off the middle the two ways of swaying are kept apart, which is only roughly right.
+
+</details>
+
+<details>
+<summary><b>Level 3: <code>03_whirlpool.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 3 - A whirlpool: a funnel that something drains down, and why its light and a real point of no return can't go together.
+Status: [Proposed here] Draining water as a likeness of a black hole is established (Unruh 1981; Visser 1998; Torres et al. 2017); the tunnel reading is this study's play.
+
+Pull the plug, let the water spin, and a funnel opens. The fall is as fast as anything dropped from the surface, so
+a rider is carried without feeling a force. The toy rides down the middle and looks at the mouth, where the far
+side shines. Then it asks what carries the light. If the light runs through the same stuff that drains away, as
+sound does in water, the flow drags it down too. A light ahead then needs a flow slower than light at the mouth, and
+a place that nothing at all gets back from needs one that is faster. No whirlpool has both. (A rider who is merely
+too slow to swim back is another matter.)
+Put in: how long the funnel is (14 times as deep as its mouth is wide from the middle) and that the far side
+shines. Dull version: the same water standing still.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.integrate import solve_ivp  # noqa: E402
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+DEEP, WIDE, STOP = 14.0, 10.0, 0.3          # in mouth radii: depth, width of the funnel where the ride starts, where it ends
+SPIN = (69.4, 1.34)                         # Torres et al. 2017: fastest turning (1/s) and size (cm) of the core
+DRAIN = (4.52, 1.39)                        # the same for the flow inward
+
+
+def swirl_over_drain():
+    """Far out the speeds are (rate x size^2) / r, round and inward. Their ratio is the same everywhere."""
+    return SPIN[0] * SPIN[1] ** 2 / (DRAIN[0] * DRAIN[1] ** 2)
+
+
+def ride(deep=DEEP, wide=WIDE, stop=STOP, frames=40):
+    """Depth below the still surface at even moments: speed is sqrt(2 g depth), so the root of the depth grows evenly."""
+    return np.linspace(np.sqrt(deep) / wide, np.sqrt(deep - stop), frames) ** 2
+
+
+def funnel(depth, deep=DEEP):
+    """How wide the funnel is at a depth: from h = H (1 - a^2 / r^2), with a = 1 the mouth."""
+    return np.sqrt(deep / depth)
+
+
+def disc(edge, lit, S):
+    if not lit:
+        return 0.0 * S["ok"]
+    return np.where(S["theta"] < edge, float(lit), 0.02) * S["ok"]
+
+
+def straight(S, deep=DEEP, wide=WIDE):
+    """Light that the flow doesn't carry: the mouth, seen down the funnel."""
+    edge = np.degrees(np.arctan2(1.0, deep - ride(deep, wide)))
+    return np.array([disc(e, 1.0, S) for e in edge]), edge
+
+
+def tightest(m, r):
+    """The widest aim that still gets from the mouth out to r. m: flow over light speed at the mouth, falling as 1/r^2."""
+    turn = (3 * m * m) ** 0.25                              # where light can just circle
+    at = np.clip(turn, 1.0, np.maximum(r, 1.0))
+    slow = 1 - (m / at ** 2) ** 2
+    return np.where(slow > 0, at / np.sqrt(np.maximum(slow, 1e-12)), np.inf)
+
+
+def carried_edge(m, r):
+    """Edge of the mouth for a rider who drifts with the flow at r. Aim b = r sin(angle) / (1 - flow cos(angle))."""
+    w, b = m / r ** 2, tightest(m, r)
+    lo, hi = np.zeros_like(r), np.arccos(np.clip(w, 0, 1))
+    for _ in range(60):
+        mid = 0.5 * (lo + hi)
+        less = r * np.sin(mid) < b * (1 - w * np.cos(mid))
+        lo, hi = np.where(less, mid, lo), np.where(less, hi, mid)
+    return np.degrees(0.5 * (lo + hi))
+
+
+def carried(S, m, start=DEEP + 1, stop=1 + STOP, frames=40):
+    """Light that the flow carries. The mouth is a ball of radius 1 that everything drains into."""
+    if m <= 0:
+        r = np.linspace(start, stop, frames)
+    else:
+        r = np.linspace(start ** 3, stop ** 3, frames) ** (1 / 3)   # drifting in at m / r^2
+    edge = carried_edge(m, r)
+    return np.array([disc(e, m < 1, S) for e in edge]), edge
+
+
+def reaches(m, r, angle):
+    """Follow one ray backwards in time from the rider: does it come from the mouth? A check on the formula."""
+    k = np.array([-np.cos(angle), np.sin(angle)])            # ahead is inward; the light travels the other way
+    k = -k
+
+    def back(t, y):
+        x, q = y[:2], y[2:]
+        d = np.hypot(*x)
+        flow = -m * x / d ** 3
+        grad = -m * (np.eye(2) / d ** 3 - 3 * np.outer(x, x) / d ** 5)
+        return -np.r_[q / np.hypot(*q) + flow, -grad @ q] + 0 * t
+
+    def mouth(t, y):
+        return np.hypot(*y[:2]) - 1 + 0 * t
+
+    def far(t, y):
+        return np.hypot(*y[:2]) - 3 * r + 0 * t
+    mouth.terminal = far.terminal = True
+    s = solve_ivp(back, (0, 60 * r), [r, 0, *k], events=(mouth, far), rtol=1e-8, atol=1e-10)
+    return len(s.t_events[0]) > 0
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    S = sky()
+    ratio = swirl_over_drain()
+    print(f"a measured whirlpool goes round {ratio:.1f} times as fast as it goes in, so from 10 mouth radii out to the mouth")
+    print(f"  the water circles {ratio * np.log(10) / (2 * np.pi):.1f} times")
+    z = ride()
+    laps = np.sqrt(2 * DEEP) * (np.sqrt(2 * z[-1]) - np.sqrt(2 * z[0])) / (2 * np.pi)
+    print(f"while the rider falls, water passes round the rim of the mouth {laps:.1f} times: once for every {DEEP / laps:.1f} mouth radii of length")
+    film, edge = straight(S)
+    print(say("light the flow doesn't carry", verdict(film, S)))
+    print(say("dull: still water, no funnel", verdict(np.array([np.ones_like(film[0]) * S["ok"]] * 40), S)))
+    print(f"  half its final size after {100 * np.interp(edge[-1] / 2, edge, np.linspace(0, 1, 40)):.0f} % of the ride")
+    print("light the flow does carry, by flow over light speed at the mouth")
+    films = {}
+    for m in (0.0, 0.3, 0.6, 0.9, 1.0, 1.5):
+        f, e = carried(S, m)
+        films[m] = (f, e)
+        line = np.sqrt(m) if m >= 1 else 0
+        print(say(f"flow {m:g}, {'point of no return at ' + format(line, '.2f') if line else 'no point of no return'}", verdict(f, S)))
+        print(f"      the mouth, lit or dark, is {e[0]:.1f} to {e[-1]:.1f} degrees")
+    print("check: rays followed step by step at 4 mouth radii out, just inside and just outside the edge")
+    for m in (0.3, 0.6, 0.9):
+        a = np.radians(carried_edge(m, np.array([4.0]))[0])
+        print(f"  flow {m:g}: {'from the mouth' if reaches(m, 4.0, 0.98 * a) else 'from elsewhere'}, "
+              f"{'from the mouth' if reaches(m, 4.0, 1.02 * a) else 'from elsewhere'}")
+    r = np.linspace(1, 15, 200001)
+    print("how long the light needs to come out to 15 mouth radii (14 with no flow): "
+          + ", ".join(f"flow {m:g}: {np.trapezoid(1 / (1 - m / r ** 2), r):.1f}" for m in (0.6, 0.9, 0.99, 0.9999)))
+    g, n, c = rng(933), 60 if quick else 300, sky(3.0)
+    hit = grow = dark = 0
+    for _ in range(n):
+        deep = g.uniform(5, 60)
+        if g.random() < 0.5:
+            f, _ = straight(c, deep, g.uniform(3, 30))
+        else:
+            m = g.uniform(0, 2)
+            dark += m >= 1
+            f, _ = carried(c, m, start=deep + 1)
+        q = verdict(f, c)
+        hit, grow = hit + q["tunnel"], grow + q["grows"]
+    print(f"length, start, kind of light and flow by dice: {hit} of {n} make a tunnel, {grow} grow; {dark} had a flow faster than its light")
+
+    fig = plt.figure(figsize=(11, 11.6))
+    gs = fig.add_gridspec(3, 4, height_ratios=[1.25, 1, 1])
+    ax = fig.add_subplot(gs[0, :2])
+    d = np.linspace(DEEP / 100, DEEP, 400)
+    for s in (-1, 1):
+        ax.plot(s * funnel(d), -d, color=BLUE)
+    ax.plot([-1, 1], [-DEEP, -DEEP], color=ORANGE, lw=5)
+    t = np.linspace(0, ratio * np.log(10), 1500)
+    rr = 10 * np.exp(-t / ratio)
+    ax.plot(rr * np.cos(t), -DEEP / rr ** 2, color=SOFT, lw=1)
+    ax.set(title="The funnel, and the path of the water", xlim=(-10, 10), xticks=[], yticks=[-DEEP, 0], yticklabels=["mouth", "surface"])
+    ax = fig.add_subplot(gs[0, 2:])
+    ax.axvspan(0, 1, color=ORANGE, alpha=0.18, lw=0)
+    ax.axvspan(1, 2, color="#191919", alpha=0.8, lw=0)
+    ms = np.linspace(0.01, 1.99, 100)
+    ax.plot(ms, [carried_edge(m, np.array([4.0]))[0] for m in ms], color=BLUE, lw=3)
+    ax.text(0.5, 30, "a light ahead,\nand a way back", ha="center", fontsize=13)
+    ax.text(1.5, 30, "a way of\nno return,\nand no light", ha="center", fontsize=13, color="white")
+    ax.set(xlabel="flow at the mouth over speed of light in it", ylabel="size of the mouth (degrees)", xlim=(0, 2), ylim=(0, 40),
+           title="Same mouth, lit or dark")
+    faint_grid(ax)
+    k = [0, 20, 33, 38]
+    strip([fig.add_subplot(gs[1, i]) for i in range(4)], film, S, k, ["setting off", "half way", "", "at the mouth"])
+    strip([fig.add_subplot(gs[2, i]) for i in range(4)], np.maximum(films[1.5][0], 0) + 0.03, S, k, ["the flow outruns its light", "", "", "still dark"])
+    finish(fig, __file__, "If the flow carries the light, a whirlpool can show you a light or keep everything for good, not both", 60)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 93/03 -v`:
+
+```text
+A whirlpool: a funnel that something drains down, and why its light and a real point of no return can't go together
+a measured whirlpool goes round 14.3 times as fast as it goes in, so from 10 mouth radii out to the mouth
+  the water circles 5.2 times
+while the rider falls, water passes round the rim of the mouth 4.0 times: once for every 3.5 mouth radii of length
+  light the flow doesn't carry                 TUNNEL in 38 of 40 frames, light radius 4.3 to 33.1 deg, grows
+  dull: still water, no funnel                 no tunnel (too wide; 0 of 40 frames pass)
+  half its final size after 96 % of the ride
+light the flow does carry, by flow over light speed at the mouth
+  flow 0, no point of no return                TUNNEL in 39 of 40 frames, light radius 3.8 to 37.3 deg, grows
+      the mouth, lit or dark, is 3.8 to 50.3 degrees
+  flow 0.3, no point of no return              TUNNEL in 40 of 40 frames, light radius 3.9 to 44.8 deg, grows
+      the mouth, lit or dark, is 4.0 to 44.8 degrees
+  flow 0.6, no point of no return              TUNNEL in 39 of 40 frames, light radius 4.7 to 15.7 deg, grows
+      the mouth, lit or dark, is 4.8 to 46.5 degrees
+  flow 0.9, no point of no return              TUNNEL in 39 of 40 frames, light radius 5.7 to 19.2 deg, grows
+      the mouth, lit or dark, is 5.8 to 53.4 degrees
+  flow 1, point of no return at 1.00           no tunnel (no light; 0 of 40 frames pass)
+      the mouth, lit or dark, is 6.1 to 53.7 degrees
+  flow 1.5, point of no return at 1.22         no tunnel (no light; 0 of 40 frames pass)
+      the mouth, lit or dark, is 7.5 to 27.4 degrees
+check: rays followed step by step at 4 mouth radii out, just inside and just outside the edge
+  flow 0.3: from the mouth, from elsewhere
+  flow 0.6: from the mouth, from elsewhere
+  flow 0.9: from the mouth, from elsewhere
+how long the light needs to come out to 15 mouth radii (14 with no flow): flow 0.6: 14.8, flow 0.9: 15.7, flow 0.99: 16.9, flow 0.9999: 19.3
+length, start, kind of light and flow by dice: 229 of 300 make a tunnel, 229 grow; 71 had a flow faster than its light
+```
+
+![A whirlpool: a funnel that something drains down, and why its light and a real point of no return can't go together](../figures/93_three_more_tunnels/03_whirlpool.png)
+
+*Limits:* The surface formula holds well out from the mouth and is stretched to it. The length is chosen, the light is put in, and the walls are taken as dark. The check on carried light uses a round drain without spin.
+
+</details>
+
+<details>
+<summary><b>Level 4: <code>04_nearest_look_alikes.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 4 - Nearest look-alikes: each new tunnel beside the old one it is easiest to mistake it for.
+Status: [Proposed here] Both sides of every pair are drawn by this study's own programs.
+
+A new tunnel is only worth having if something tells it from the old ones. Three measures are taken from the
+views themselves. How the light grows: all start at 5 degrees, stop at 80, and the widest gap between two curves
+is noted, with the share of the trip gone at half the final size. Where the rings sit. And what is left over
+that a person could say. A small gap means that no account of how the light grew could tell the two apart.
+"""
+import importlib.util
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+from _common import np, plt, quick_flag, toy_title  # noqa: E402
+from _weird import AQUA, BLUE, ORANGE, SOFT, VIOLET, faint_grid, finish  # noqa: E402
+
+
+def load(folder, name):
+    path = os.path.join(os.path.dirname(HERE), folder, name)
+    spec = importlib.util.spec_from_file_location(name[:2] + folder[:2], path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def window(angle, a0=5.0, a1=80.0):
+    """Cut a growing curve (even steps in time) to a0..a1 degrees and give it on 200 even steps of its own time."""
+    angle = np.asarray(angle)
+    t = np.arange(len(angle), dtype=float)
+    lo, hi = np.interp([a0, a1], angle, t)
+    return np.interp(np.linspace(lo, hi, 200), t, angle)
+
+
+def half(c):
+    return 100 * np.interp(c[-1] / 2, c, np.linspace(0, 1, len(c)))
+
+
+def curves(n):
+    """How each light grows at an even pace, or falling, each from far enough out to start under 5 degrees."""
+    pipe, pool, t2 = load("93_three_more_tunnels", "02_shiny_pipe.py"), load("93_three_more_tunnels", "03_whirlpool.py"), load("40_new_tunnel_models", "02_how_late_is_the_rush.py")
+    old = t2.raw_curves(n)
+
+    def even(name):
+        t, a = old[next(k for k in old if k.startswith(name + " "))]
+        return np.interp(np.linspace(t[0], t[-1], 60 * n), t, a)
+    walk = np.linspace(60, 0.05, 40 * n)
+    tube = np.degrees(np.arctan(1 / walk))
+    long_ = np.linspace(60, 0.05, n)
+    glow = np.maximum(np.array([pipe.glow_edge(d, pipe.GLASS) for d in long_]), np.degrees(np.arctan(1 / long_)))
+    z = pool.ride(14.0, 10.0, 0.05, 40 * n)
+    return {"shiny pipe": window(np.maximum.accumulate(glow)), "matt pipe, or the squeezed link": window(tube),
+            "whirlpool": window(np.degrees(np.arctan(1 / (14.0 - z)))), "throat with a wind": window(even("N3")),
+            "the brain's wave": window(even("N1"))}
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    C = curves(150 if quick else 400)
+    print("share of the trip gone when the light is half its final size, all from 5 to 80 degrees")
+    for k, c in C.items():
+        print(f"  {k:34s} {half(c):.0f} %")
+    pairs = [("shiny pipe", "matt pipe, or the squeezed link"), ("whirlpool", "throat with a wind"),
+             ("whirlpool", "matt pipe, or the squeezed link"), ("shiny pipe", "throat with a wind"), ("shiny pipe", "the brain's wave")]
+    print("widest gap between two growing lights, in degrees")
+    for a, b in pairs:
+        print(f"  {a} and {b}: {np.max(np.abs(C[a] - C[b])):.0f}")
+
+    pipe = load("93_three_more_tunnels", "02_shiny_pipe.py")
+    n = np.arange(5)
+    rings = {"shiny pipe": np.degrees(np.arctan((2 * n + 1) / pipe.LONG)), "squeezed link": np.degrees(np.arctan((2 * n + 1) * 2.0 / 30.0))}
+    first = rings["shiny pipe"][0]
+    rings["the brain's wave"] = first * np.exp(2 * np.pi / 6) ** n
+    print("where the rings sit, in degrees")
+    for k, r in rings.items():
+        gaps = np.diff(r)
+        print(f"  {k:18s} " + ", ".join(f"{x:.1f}" for x in r if x < 90) + f"   second gap over first: {gaps[1] / gaps[0]:.2f}")
+
+    move, noise = load("93_three_more_tunnels", "01_moving_by_itself.py"), load("14_nde_tunnel", "04_noise_bright_centre.py")
+    top = move.FULL * move.votes(move.CELLS).real * move.LIFE
+    drive = np.array([0.4, 0.6, 0.8, 1.0])
+    mine = [move.half_radius(top * d) for d in drive]
+    theirs = [noise.bright_radius(x, np.random.default_rng(934), spots_per_unit=20000)[2] for x in (2, 4, 8, 16)]
+    print("turn the brain up: bright middle of 'moving by itself' " + ", ".join(f"{a:.0f}" for a in mine)
+          + " degrees; of 'static in the middle' " + ", ".join(f"{a:.0f}" for a in theirs))
+    print("  one shrinks and the other grows")
+
+    fig, axes = plt.subplots(1, 3, figsize=(13, 5.4), gridspec_kw={"width_ratios": [1.5, 1.2, 1]})
+    ax, p = axes[0], np.linspace(0, 100, 200)
+    for (k, c), col, ls in zip(C.items(), (ORANGE, BLUE, VIOLET, AQUA, SOFT), ("-", "-", "-", "--", ":")):
+        ax.plot(p, c, color=col, ls=ls, label=k)
+    ax.set(xlabel="share of the trip gone (%)", ylabel="radius of the light (degrees)", title="How the light grows")
+    ax.legend(loc="upper left")
+    faint_grid(ax)
+    ax = axes[1]
+    for y, (k, r), col in zip((2, 1, 0), rings.items(), (ORANGE, BLUE, SOFT)):
+        r = r[r < 90]
+        ax.plot(r, np.full(len(r), y), "|", ms=34, mew=4, color=col)
+        ax.text(1, y + 0.33, k, fontsize=13)
+    ax.set(ylim=(-0.5, 2.7), xlim=(0, 90), yticks=[], xlabel="degrees from the middle", title="Where the rings sit")
+    ax = axes[2]
+    x = np.arange(4)
+    ax.plot(x, mine, "o-", color=ORANGE, label="moving by itself")
+    ax.plot(x, theirs, "o-", color=BLUE, label="static in the middle")
+    ax.set(xticks=[0, 3], xticklabels=["low", "high"], xlabel="how hard the brain fires", ylabel="bright middle (degrees)", title="Turned up, one\nshrinks, one grows")
+    ax.legend()
+    faint_grid(ax)
+    finish(fig, __file__, "What tells the new ones from the old: the timing for the pipe, the turning for the whirlpool, the direction for the cells", 80)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 93/04 -v`:
+
+```text
+Nearest look-alikes: each new tunnel beside the old one it is easiest to mistake it for
+share of the trip gone when the light is half its final size, all from 5 to 80 degrees
+  shiny pipe                         97 %
+  matt pipe, or the squeezed link    91 %
+  whirlpool                          93 %
+  throat with a wind                 98 %
+  the brain's wave                   74 %
+widest gap between two growing lights, in degrees
+  shiny pipe and matt pipe, or the squeezed link: 25
+  whirlpool and throat with a wind: 28
+  whirlpool and matt pipe, or the squeezed link: 8
+  shiny pipe and throat with a wind: 15
+  shiny pipe and the brain's wave: 45
+where the rings sit, in degrees
+  shiny pipe         3.8, 11.3, 18.4, 25.0, 31.0   second gap over first: 0.95
+  squeezed link      3.8, 11.3, 18.4, 25.0, 31.0   second gap over first: 0.95
+  the brain's wave   3.8, 10.9, 31.0, 88.3   second gap over first: 2.85
+turn the brain up: bright middle of 'moving by itself' 25, 16, 12, 9 degrees; of 'static in the middle' 46, 64, 90, 90
+  one shrinks and the other grows
+```
+
+![Nearest look-alikes: each new tunnel beside the old one it is easiest to mistake it for](../figures/93_three_more_tunnels/04_nearest_look_alikes.png)
+
+*Limits:* The look-alikes were picked by the hand that built the models. The curves start at 5 degrees and stop at 80, and another start would change the gaps a little.
+
+</details>
+
+<details>
+<summary><b>Level 5: <code>05_scores_and_verdicts.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 5 - Scores and verdicts: the three new tunnels on the sheets the others were scored on.
+Status: [Proposed here] The same hand built the models and scored them, so the totals lean and are not evidence.
+
+Nothing new is measured here. The scores that don't depend on a picture were written down before any of the
+three was built (data/section93_fixed_rules.md), and the first three traits are read off the programs. Section 17's rule: 2 by
+itself, 1 partly, the wrong way round or with extra assumptions, 0 absent. The older scores are section 17's,
+section 40's and section 76's own, unchanged.
+"""
+import importlib.util
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _weird import BLUE, finish  # noqa: E402
+
+
+def load(folder, name):
+    path = os.path.join(os.path.dirname(HERE), folder, name)
+    spec = importlib.util.spec_from_file_location(name[:2] + folder[:2], path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+#   sections 17's nine: shape, dark with a light, grows | pull, sounds, time, review, no return, beyond || peace, coming back, some have none
+LATER = {"Moving by itself": ([2, 0, 0, 0, 0, 0], [2, 0, 0, 0, 0, 0], [0, 1, 2]),
+         "A shiny pipe": ([0, 1, 0, 0, 0, 2], [0, 0, 0, 0, 0, 1], [0, 2, 1]),
+         "A whirlpool": ([2, 2, 1, 0, 2, 2], [2, 1, 0, 0, 0, 1], [0, 1, 1])}
+WITNESS = {"Moving by itself": [1, 0, 0, 1, 0, 0, 0], "A shiny pipe": [0, 0, 1, 0, 0, 0, 1], "A whirlpool": [1, 0, 0, 0, 1, 0, 1]}
+
+
+def run_all():
+    """Tests A, B and C, straight from the three programs at their fixed settings."""
+    move, pipe, pool = (load("93_three_more_tunnels", n) for n in ("01_moving_by_itself.py", "02_shiny_pipe.py", "03_whirlpool.py"))
+    view = move.sky()
+    u = np.linspace(0, 1, 40)
+    lean, flat = (abs(move.votes(c)) * move.FULL * move.LIFE for c in (move.CELLS, move.EVEN))
+    ones = np.array([np.ones_like(view["theta"]) * view["ok"]] * 40)
+    return {"Moving by itself": (move.verdict(move.film_of(lean * u, view), view), move.verdict(move.film_of(flat * u, view), view)),
+            "A shiny pipe": (pipe.verdict(pipe.walk(view), view), pipe.verdict(pipe.walk(view, shine=False), view)),
+            "A whirlpool": (pool.verdict(pool.straight(view)[0], view), pool.verdict(ones, view))}
+
+
+def first_three(v, name):
+    """Shape, light and growth from the picture. A light put in by hand at the far end scores 1, as in section 40."""
+    shape = 2 if v["tunnel"] else 1
+    light = 1 if name != "Moving by itself" else (2 if v["tunnel"] else 1)
+    return [shape, light, 2 if v["grows"] else 0]
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    got, facts = run_all(), load("40_new_tunnel_models", "01_new_scores.py")
+    kind, harsh, end = {}, {}, {}
+    print("model | tunnel | grows | dull version does both | contradicts a witness count | verdict")
+    for n, (v, d) in got.items():
+        bad = [facts.FACTS[j][0] for j, w in enumerate(WITNESS[n]) if w < 0]
+        both = d["tunnel"] and d["grows"]
+        end[n] = ("didn't hold up" if not v["tunnel"] or bad else "still standing" if v["grows"] and not both else "works, with a catch")
+        print(f"  {n:18s} {str(v['tunnel']):5s} {str(v['grows']):5s} {str(both):5s} {', '.join(bad) or 'none'} | {end[n]}")
+        a = first_three(v, n)
+        kind[n], harsh[n] = a + LATER[n][0], a + LATER[n][1]
+    old = dict(facts.OLD)
+    old.update({n: s[0] for n, s in facts.NEW.items()})
+    play = load("76_tunnels_in_a_changed_state", "05_dice_and_scores.py").SCORES
+    old.update({n: s[:9] for n, s in play.items()})
+    every = {**old, **kind}
+    names = sorted(every, key=lambda n: -sum(every[n]))
+    print(f"section 17's nine traits, out of 18, {len(old)} older ones and the three")
+    for n in kind:
+        above = sum(sum(s) > sum(kind[n]) for s in old.values())
+        level = sum(sum(s) == sum(kind[n]) for s in old.values())
+        print(f"  {n:18s} {sum(kind[n]):2d}, scored harshly {sum(harsh[n]):2d}: {above} older ones above it, {level} level with it")
+    print("  the best: " + ", ".join(f"{n} {sum(every[n])}" for n in names[:6]))
+    twelve = {n: sum(s) for n, s in play.items()}
+    twelve.update({n: sum(kind[n]) + sum(LATER[n][2]) for n in kind})
+    print("section 76's twelve traits, out of 24: " + ", ".join(f"{n.split(' ', 1)[1] if n[0] == '7' else n} {twelve[n]}" for n in sorted(twelve, key=lambda n: -twelve[n])[:8]))
+    print("  and " + ", ".join(f"{n} {twelve[n]}" for n in kind))
+    A, g, draws = np.array([every[n] for n in names]), rng(935), 2000 if quick else 20000
+    where = np.zeros((draws, 3))
+    for k in range(draws):
+        t = np.clip(A + g.choice([-1, 0, 1], A.shape, p=[0.2, 0.6, 0.2]), 0, 2).sum(1)
+        where[k] = [np.sum(t > t[names.index(n)]) + 1 for n in kind]
+    print("place among all if every score may slip a point (middle nine tenths): "
+          + ", ".join(f"{n} {np.percentile(where[:, i], 5):.0f} to {np.percentile(where[:, i], 95):.0f}" for i, n in enumerate(kind)))
+    pair = max(((np.maximum(kind["Moving by itself"], s).sum(), n) for n, s in old.items() if n.startswith(("S8", "N1", "N2"))))
+    alone = {n: sum(old[n]) for n in old if n.startswith(("S8", "N1", "N2"))}
+    print("does the feeling of moving add anything to a tunnel made in the head? "
+          + ", ".join(f"{n} {alone[n]} becomes {np.maximum(kind['Moving by itself'], old[n]).sum()}" for n in alone) + f" (best {pair[0]})")
+
+    fig, ax = plt.subplots(figsize=(11, 14))
+    ax.imshow(A, cmap="Oranges", vmin=0, vmax=3, aspect="auto")
+    for r, n in enumerate(names):
+        for c in range(9):
+            ax.text(c, r, every[n][c], ha="center", va="center", color="#191919", fontsize=11)
+        if n in kind:
+            ax.add_patch(plt.Rectangle((-0.48, r - 0.47), 8.96, 0.94, fill=False, ec=BLUE, lw=3))
+    ax.set_xticks(range(9), facts.TRAITS, rotation=40, ha="right")
+    ax.set_yticks(range(len(names)), [f"{n}   {sum(every[n])}" for n in names], fontsize=12)
+    for lab, n in zip(ax.get_yticklabels(), names):
+        lab.set_fontweight("bold" if n in kind else "normal")
+    ax.spines[:].set_visible(False)
+    ax.tick_params(length=0)
+    finish(fig, __file__, "The three new ones (in blue) on section 17's nine traits, beside the older ones. Our own scores, so read them as a sketch", 62)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 93/05 -v`:
+
+```text
+Scores and verdicts: the three new tunnels on the sheets the others were scored on
+model | tunnel | grows | dull version does both | contradicts a witness count | verdict
+  Moving by itself   False False False none | didn't hold up
+  A shiny pipe       True  True  True  none | works, with a catch
+  A whirlpool        True  True  False none | still standing
+section 17's nine traits, out of 18, 30 older ones and the three
+  Moving by itself    4, scored harshly  4: 25 older ones above it, 3 level with it
+  A shiny pipe        8, scored harshly  6: 13 older ones above it, 4 level with it
+  A whirlpool        14, scored harshly  9: 0 older ones above it, 1 level with it
+  the best: N3 throat with a wind 14, A whirlpool 14, N1 one front, many maps 13, N4 climb out of a well 13, N2 lost station 11, N7 merging drops 11
+section 76's twelve traits, out of 24: A whirlpool 16, The fish's window 14, Coming apart 12, The one doorway 11, The squeezed link 11, A shiny pipe 11, The budding world 10, Through the levels 9
+  and Moving by itself 7, A shiny pipe 11, A whirlpool 16
+place among all if every score may slip a point (middle nine tenths): Moving by itself 18 to 32, A shiny pipe 6 to 24, A whirlpool 1 to 5
+does the feeling of moving add anything to a tunnel made in the head? S8 cortical map 9 becomes 9, N1 one front, many maps 13 becomes 13, N2 lost station 11 becomes 12, N10 lost reference 8 becomes 8 (best 13)
+```
+
+![Scores and verdicts: the three new tunnels on the sheets the others were scored on](../figures/93_three_more_tunnels/05_scores_and_verdicts.png)
+
+*Limits:* The scores are judgements by the hand that built the models. The whirlpool's score repeats that of the throat with a wind, trait for trait, so it isn't independent support.
+
+</details>
+
+## 94. The quiet side
+
+**Status: Proposed here.** Averaging that beats noise, noise that carries things toward the calm, and the noise left at absolute zero are **Established**. Using them for the near-death tunnel is this study's play, and so is every score. That anything is there to be remotely viewed is **Contested**.
+
+### Plain summary
+
+The study's author had an idea: on this side of the tunnel there may be a lot of noise, because of human biology, and on the other side the opposite ([section 59](#59-speculation-from-the-author), statement 16). This section builds that. [Section 95](#95-both-sides-noisy) builds the author's second thought, that both sides may be noisy. The marks to pass and a guess for each toy were written down before any program existed.
+
+- **It makes a tunnel, and a new one.** Let a faint, even glow be everywhere, and let the body's noise hide it. Then let the noise fall. The glow shows in the middle of sight first, because the middle has the most brain cells to average with. So a round light opens straight ahead and grows, though nothing round was put in. It is still standing.
+- **It turns an old idea over.** Blackmore and Troscianko (1989) let the noise rise, and the noise was the light. Here the noise falls, and the light is what it was hiding.
+- **The pull doesn't work.** Noise can carry things to a quiet place. But it pulls hardest on the loudest body, so it would take the living and spare the dying.
+- **It has a price.** If the glow is made by the same cells that go quiet, no light opens. Something has to be left shining when the brain isn't.
+- **Remote viewing fits the idea, and the later records don't.** Quiet ought to help a great deal. In studies from 2009 to 2018, quieting people in general did no better than leaving them as they were.
+
+### What "the opposite" could mean
+
+| Reading | What it says | Where it goes |
+|---|---|---|
+| Quiet | the same world with less noise | this section |
+| Ordered, or cold | even the last noise stays, a floor that nothing gets under | toy 94.4 |
+| No biology at all | no body, so no noise, and no cells to see with either | it needs a seer without a brain, and no toy can test that |
+| Turned over | the far side's noise is ours with every sign changed | [section 95](#95-both-sides-noisy), the strongest of the four |
+
+### Core formula
+
+**The light behind the static.** An even glow of size $s$ meets cells with noise $N$. Averaging the $n$ cells that serve one square degree lowers the noise by $\sqrt n$, and the best guess of the glow is
+
+$$B=\frac{S}{1+S},\qquad S=\frac{s^2 n(E)}{N^2},\qquad n(E)\propto\frac{1}{(E+0.75)^2}$$
+
+- $B$: how much of the glow is seen, from 0 to 1; $S$: signal over noise, as power; $E$: angle from straight ahead, in degrees. The last part is the brain's measured map of sight ([section 14](#14-the-near-death-tunnel)).
+
+The edge of the light is where $S=1$, so with $N_0$ the noise at the start and $E_0$ the light's first radius,
+
+$$E_{\mathrm{light}}+0.75=(E_0+0.75)\ \frac{N_0}{N}$$
+
+**Half the noise, twice the light.** Only the ratio counts, so a glow that brightens while the noise stays looks exactly the same.
+
+**The pull.** Random kicks whose strength $D$ changes from place to place leave a crowd spread as
+
+$$p(x)\propto D(x)^{\ a-1}$$
+
+- $a=0$: each kick is sized by where you stand, as for sand on a shaking plate. $a=1$: heat balance, where nothing gathers.
+
+**The floor.** Noise at frequency $f$ and temperature $T$ never falls below half a step of energy:
+
+$$P=\frac{hf}{2}\coth\frac{hf}{2k_BT}\ \ge\ \frac{hf}{2}$$
+
+**A remote view through the same noise.** A signal stands out by $d=s/N$, and the chance of picking the right one of $k$ pictures is
+
+$$h=\int\varphi(z-d)\ \Phi(z)^{k-1}\ dz$$
+
+- $\varphi$, $\Phi$: the bell curve and the area under it. This $N$ is taken to be the $N$ that hides the light. That is the only link between the two halves of the author's idea, and it is an assumption.
+
+### How it was judged
+
+**[P]** The four marks of [section 93](#93-three-more-tunnels), fixed beforehand (`data/section94_fixed_rules.md`). The fingerprint (SHA-256) taken before building begins f25f1f0d2321a3c9. Two lines that quoted private messages have been taken out since, so the file here gives another.
+
+| A tunnel? | Does the light grow? | The dull version, noise that stays | Contradicts a witness count? | By dice | Verdict |
+|---|---|---|---|---|---|
+| yes, 40 of 40 frames | yes, 1.7 to 43.1 degrees | a small light that never grows | no, by our reading | 300 of 300, 288 grow | ✓ still standing |
+
+- **[P]** **The size of the fall is anchored.** An ordinary brain recording was taken as 50 microvolts, and one counts as silent under 2. That is 25 times, and it opens the light to 43 degrees. Filling the view takes 52 times.
+- **[P]** **It needs the brain's map.** With an even map the whole glow comes up at once, and there is no tunnel.
+- **[P]** **With the grain left in,** one glance shows only speckle. Averaged over 10 looks it passes in 29 frames of 40.
+- **[P]** **A strict reader would fail it.** In one collection all 11 reports of simple noises came from people whose circulation was failing. If the body's noise falls, why is a noise heard then? This was scored as silent and not as a contradiction, before the toy was built.
+
+It scores 11 of 18 on section 17's traits, 6 if scored harshly. Three of the 30 older ones that have scores are above it, and two level. The same hand built and scored it.
+
+### What sets it apart
+
+| Easiest to mistake for | What they share | What only this one has | The question that parts them |
+|---|---|---|---|
+| **The brain's wave** | the light grows on exactly the same curve | no rings, and a very soft rim: from 80 % to 20 % of full brightness, the angle grows fourfold | Was the edge of the light sharp, ringed, or soft and grainy? |
+| **Static in the middle** | grain, and a bright middle that spreads | there the static thickens until it is all light. Here it thins out | As the light grew, did the static grow with it, or go away? |
+| **The lost station** | a brain losing its senses | there you hear the brain's own noise. Here you hear what it was drowning | Did it end in a hiss, or in silence? |
+
+### Extrapolated properties
+
+- **[S]** **The light isn't coming nearer.** Nothing moves. It was there all along at the same strength, on every side, and you are getting quieter. *Wrong if* people who turned round in it found darkness behind them.
+- **[S]** **An always-on thing gets an edge.** Something even and constant can't be noticed, for want of anything to compare it with ([section 50](#50-black-holes-and-stars-traced-backwards-and-what-the-oldest-light-teaches)). Falling noise supplies the comparison: the part you can see stands against the part you can't yet. *Wrong if* the light is told as one thing in one place, with a far side.
+- **[S]** **A living person would be the noisiest place to look from.** Whatever is faint and always there would be found last by the wide awake. It makes near death a clear view and not a strange one. This is this study's stretch and not the author's statement.
+- **[S]** **No side is ever silent.** Even at absolute zero some noise stays. At a fast brain rhythm, 40 a second, that floor is 568,302 times lower in size than body heat, so a silent brain is nowhere near it. Whoever rested on the floor could make one thing clearer only by blurring its partner. We guessed the partner was time, tested it, and it failed.
+
+### On a real dying brain
+
+**[P]** Fed with the timings of 56 people whose hearts were stopped during surgery, the light would pass 5 degrees at 21 seconds and 40 degrees at 30. After a stop of 60 seconds it would take 63 seconds to close again, against 13 to open (toy 94.3). A stop of 20 seconds gives a light of 4 degrees at most.
+
+**[C]** **A dying brain can also get busier.** In 2 of 4 dying patients the fastest rhythms surged between 2 and 391 times before they ended (Xu et al. 2023). At 10 times the power the light is gone. So this model says that the light comes after the surge and never during it.
+
+### Remote viewing
+
+The idea that quiet helps is not new. Honorton proposed it in 1977, and it is why sessions are run with the senses half blanked. What is new here is the size it ought to have if one noise hides both the light and the target.
+
+- **[P]** **It should be easy to see.** Half-blank sessions stand at 1,188 right of 3,885, or 30.6 %, where luck gives 25 %. Three times quieter should give 43.0 %, and ten times 83.5 %. A witness whose light has opened to 43 degrees should name one picture of 10 nearly always (toy 94.5).
+- **[C]** **The later records don't show the slope.** The mark was fixed before the review was opened: both kinds of quieted study must beat the ordinary ones. The averages over 2009 to 2018 are 0.119 for half-blank senses, 0.045 for dream, hypnosis and meditation, and 0.050 for ordinary waking (Storm & Tressoldi 2020). All quieted studies together lead by 0.019, and anything from -0.061 to 0.098 would fit. **Not passed.** Half-blank senses alone still look better, on 9 studies.
+- **[C]** **Nobody in the largest hidden-picture study named the picture.** It had 28 interviews. How many of them had a light and a picture over them isn't reported, so this can't be scored either way.
+- **[P]** **A tension for the author to weigh.** This half needs something to arrive and be picked up through noise. That makes the brain a receiver, and the author doesn't hold that it is one. The light needs no such thing if the glow is not a message. Section 95 has a form of remote viewing with nothing received.
+
+### Predictions and falsifiers
+
+- **[P]** **The rim is soft and grainy.** **Falsifier:** 27 or more of 42 people who recall the rim say that it was sharp.
+- **[P]** **Noise first, then light, then silence.** **Falsifier:** 27 or more of 42 people who had both say that the sound grew along with the light.
+- **[P]** **It opens fast and closes slowly.** **Falsifier:** 27 or more of 42 people who came back the same way say that the light went out at a stroke.
+- **[P]** **The light comes when the recording is quiet.** **Falsifier:** in witnesses whose brains were recorded, lights are told as often after a surge with no quiet as after a quiet spell. This is the test that would settle it, and it needs timed recordings from survivors.
+- **[P]** **One hidden picture would do.** **Falsifier of the shared noise:** 3 witnesses with a wide light and a picture in view all fail to pick it out of 10.
+
+### Evidence for
+
+- **Peer-reviewed.** **[E]** The middle of sight has far more of the brain's map than the edge ([section 14](#14-the-near-death-tunnel)).
+- **Peer-reviewed.** **[E]** Swimming bacteria crowd where light slows them, nearly as one over their speed (Frangipane et al. 2018).
+- **Peer-reviewed.** **[E]** The noise left near absolute zero has been measured in a circuit (Koch, Van Harlingen & Clarke 1982, abstract read), and a gravitational-wave detector has been squeezed up to 3 decibels under its usual quantum limit (Jia et al. 2024).
+- **Peer-reviewed.** **[P]** Of 285 people who answered a near-death scale, those with clearer senses also more often had the light. It is the 4th strongest of 15 links. That met half of a mark fixed beforehand. In 87 public accounts it was 15th of 24, so the test as a whole was **not passed** (toy 94.4).
+
+### Criticism
+
+- **[P]** **We put the glow there.** The roundness, the place and the growing come out by themselves. The light doesn't.
+- **[E]** **Quiet cells don't see.** In ordinary brain science the cells that make the noise also carry the picture. If they share half the quieting, the light stops at 8 degrees, and if they share all of it, nothing opens at all.
+- **[P]** **The pull runs the wrong way round.** Carried by noise, 96 % of grains end on the quiet side when this side is 25 times louder, and 50 % when both are equally quiet. A body that holds on makes it worse: 95 % against 8 %. The pull would be strongest in health (toy 94.1).
+- **[E]** **And it isn't a law.** A bead near a wall, in heat balance, showed no gathering in a week or more (Lançon et al. 2001). A body at an even temperature is nearer to that than to sand on a plate. Even on a real plate, beads are steered to the still lines and not only jiggled there (Zhou et al. 2016).
+- **[P]** **Quiet isn't rich.** Less noise makes a faint thing clear. It doesn't make a place, a meeting or a life review.
+- **[P]** **A plainer rival looks the same.** A glow that simply brightens, with the noise left alone, can't be told from this by eye.
+- **[P]** **Clear senses did not go with lost time,** which was our other guess: last of 15 links in the 285 people.
+
+### Constraint ledger
+
+| Keeps | Bends | Cost of the bend |
+|---|---|---|
+| F1 to F6 for the light, read as ordinary seeing through noise | F3, if the glow has no source, or if a remote view comes through with nothing sent | an even glow with no source is the study's own addition, and nothing supports it |
+
+### In light of the others
+
+**What only this section says.** A growing round light can be what is left when noise goes, with nothing moving and nothing round behind it. And one number, how quiet you are, would set both the size of the light and the odds of a remote view.
+
+**What it shares.** Section 14 has the map and the noisy twin of this idea. Section 40 has the lost station. Section 50 has the thing too even to notice. Sections 13, 60 and 61 have the record of remote viewing, and what psychics themselves say about going quiet.
+
+**Where it conflicts.** With section 14's static in the middle, where more noise means more light. With the surge in dying brains, if that is when the light is seen.
+
+### Toys
+
+| Level | File | What it shows |
+|---|---|---|
+| 1 | [`01_sand_that_finds_the_still_places.py`](../toys/94_the_quiet_side/01_sand_that_finds_the_still_places.py) | Sand that finds the still places: when does noise by itself carry things to the quiet side? |
+| 2 | [`02_the_light_behind_the_static.py`](../toys/94_the_quiet_side/02_the_light_behind_the_static.py) | The light behind the static: noise falls, and an even glow that it was hiding shows, first in the middle of sight. |
+| 3 | [`03_what_a_dying_brain_does_to_it.py`](../toys/94_the_quiet_side/03_what_a_dying_brain_does_to_it.py) | What a dying brain does to it: the light behind the static, driven by published recordings. |
+| 4 | [`04_never_quite_silent.py`](../toys/94_the_quiet_side/04_never_quite_silent.py) | Never quite silent: how quiet can the other side be, and does clearness go with the light or with lost time? |
+| 5 | [`05_hearing_something_faint.py`](../toys/94_the_quiet_side/05_hearing_something_faint.py) | Hearing something faint: if one noise hides both the light and a remote view, what should the records show? |
+
+<details>
+<summary><b>Level 1: <code>01_sand_that_finds_the_still_places.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 1 - Sand that finds the still places: when does noise by itself carry things to the quiet side?
+Status: [Proposed here] Things gathering where they are shaken least is established for some kinds of noise; a mind doing so is this study's play.
+
+MEASURED. Swimming bacteria crowd where light makes them slow, close to one over their speed (Frangipane et al. 2018). A bead near a
+wall, in heat balance, does not: its spread stayed even for a week or more (Lancon et al. 2001).
+BORROWED. The textbook rule for both. Where random kicks have strength D, the crowd settles as D to the power (a - 1). Kicks sized by where
+you stand have a = 0, as with sand on a plate. Heat balance has a = 1. Swimmers crowd as 1 / speed.
+STRETCHED. From here on "you" are the grain, and the noise is your body's, 25 times stronger here than there.
+Rival: heat balance, where there is noise everywhere and nobody goes anywhere.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _sides import FALL, walkers  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, VIOLET, blank, faint_grid, finish  # noqa: E402
+
+X = np.linspace(0, 1, 4001)      # 0 is this side, 1 is the quiet side
+HOLD = 5.0                       # how firmly the body holds on, against the quiet side's own noise: chosen
+
+
+def share_far(ratio, a):
+    """Share of the crowd in the quiet half. The noise falls evenly on a log scale by this ratio from side to side."""
+    p = ratio ** (-2 * (1 - X) * (1 - a))              # D^(a - 1), with D = ratio^(2 (1 - x))
+    return float(p[X >= 0.5].sum() / p.sum())
+
+
+def share_far_held(ratio, hold):
+    """The same for sand, with a steady pull toward this side."""
+    d = ratio ** (2 * (1 - X))
+    lean = np.r_[0, np.cumsum(0.5 * (1 / d[1:] + 1 / d[:-1]) * np.diff(X))]
+    p = np.exp(-hold * lean) / d
+    return float(p[X >= 0.5].sum() / p.sum())
+
+
+def swimmers(ratio, n, steps, g):
+    """They swim straight at a speed set by where they are, and turn round at random moments. No noise at all in the speed."""
+    x, way = g.uniform(0, 1, n), g.choice([-1.0, 1.0], n)
+    for _ in range(steps):
+        x = x + way * 0.02 * ratio ** (-x)
+        way = np.where((x < 0) | (x > 1), -way, way)
+        x = np.where(x < 0, -x, np.where(x > 1, 2 - x, x))
+        way = np.where(g.random(n) < 0.05, -way, way)
+    return float(np.mean(x >= 0.5))
+
+
+def plate(n, steps, g):
+    """Sand on a square plate that shakes in one of its own patterns."""
+    p = g.uniform(0, 1, (n, 2))
+
+    def shake(q):
+        c = np.cos(np.pi * q * 3), np.cos(np.pi * q * 5)
+        return np.abs(c[0][:, 0] * c[1][:, 1] - c[1][:, 0] * c[0][:, 1])
+    for _ in range(steps):
+        p = p + 0.03 * shake(p)[:, None] * g.standard_normal(p.shape)
+        p = np.abs(p)
+        p = 1 - np.abs(1 - p)
+    return p, shake(p)
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    g, n = rng(941), 2000 if quick else 20000
+    print(f"noise {FALL:.0f} times stronger here than there. Share that ends up in the quiet half")
+    sand = float(np.mean(walkers(lambda x: 0.35 * FALL ** (-x), n, 1500 if quick else 6000, g) >= 0.5))
+    swim = swimmers(FALL, n, 4000 if quick else 12000, g)
+    rows = [("sand on a shaking plate (a = 0)", share_far(FALL, 0.0), sand), ("swimmers (as 1 / speed)", share_far(FALL, 0.5), swim),
+            ("a bead in heat balance (a = 1)", share_far(FALL, 1.0), None)]
+    for name, want, got in rows:
+        print(f"  {name:34s} {100 * want:.0f} %" + (f", walked out step by step: {100 * got:.0f} %" if got is not None else ", measured: no gathering"))
+
+    ratios = np.array([1, 1.5, 2, 3, 5, 10, 25])
+    free, held = [share_far(r, 0.0) for r in ratios], [share_far_held(r, HOLD) for r in ratios]
+    print("the louder this side is, the more are carried off: "
+          + ", ".join(f"{r:g} times: {100 * f:.0f} %" for r, f in zip(ratios, free)))
+    print(f"  with a body that holds on (firmness {HOLD:g}): " + ", ".join(f"{r:g} times: {100 * h:.0f} %" for r, h in zip(ratios, held)))
+    print("  so the pull is strongest in a loud, healthy body and fades as the body goes quiet: the wrong way round")
+
+    dust, calm = plate(1500 if quick else 6000, 400 if quick else 1500, g)
+    print(f"the plate: half the sand ends where the shaking is under {np.median(calm):.3f}, where spread at random it would be under {np.median(plate(6000, 0, g)[1]):.2f}")
+
+    fig, axes = plt.subplots(1, 3, figsize=(13.5, 5.3), gridspec_kw={"width_ratios": [1, 1.05, 1.15]})
+    ax = axes[0]
+    ax.plot(*dust.T, ".", color=ORANGE, ms=2.2, alpha=0.6)
+    ax.set(aspect="equal", xlim=(0, 1), ylim=(0, 1), title="Sand on a shaking plate runs\nto the lines that stand still")
+    blank(ax)
+    ax = axes[1]
+    for y, (name, want, _), col in zip((2, 1, 0), (("sand", rows[0][1], 0), ("swimmers", rows[1][1], 0), ("heat balance", rows[2][1], 0)), (ORANGE, VIOLET, SOFT)):
+        ax.barh(y, 100 * want, 0.55, color=col)
+        ax.text(3, y, name, color="white", va="center", fontsize=13, fontweight="bold")
+        ax.text(100 * want + 2, y, f"{100 * want:.0f} %", va="center", fontsize=13)
+    ax.axvline(50, color=SOFT, ls="--", lw=1)
+    ax.set(xlim=(0, 115), yticks=[], xticks=[0, 50, 100], xlabel="ends up in the quiet half (%)", title="It depends on the noise")
+    ax = axes[2]
+    r = np.geomspace(1, 25, 60)
+    ax.semilogx(r, [100 * share_far(q, 0.0) for q in r], color=ORANGE, label="nothing holds you")
+    ax.semilogx(r, [100 * share_far_held(q, HOLD) for q in r], color=BLUE, label="your body holds on")
+    ax.set(xlabel="how much louder this side is", ylabel="carried to the quiet side (%)", ylim=(0, 105), xticks=[1, 5, 25],
+           xticklabels=["dying,\nsilent", "5", "alive,\n25 times"], title="The pull is strongest in the\nloudest body, not the dying one")
+    ax.legend(loc="lower right")
+    faint_grid(ax)
+    finish(fig, __file__, "Noise alone can carry things to the quiet side, but it would pull the living harder than the dying", 74)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 94/01 -v`:
+
+```text
+Sand that finds the still places: when does noise by itself carry things to the quiet side?
+noise 25 times stronger here than there. Share that ends up in the quiet half
+  sand on a shaking plate (a = 0)    96 %, walked out step by step: 97 %
+  swimmers (as 1 / speed)            83 %, walked out step by step: 84 %
+  a bead in heat balance (a = 1)     50 %, measured: no gathering
+the louder this side is, the more are carried off: 1 times: 50 %, 1.5 times: 60 %, 2 times: 67 %, 3 times: 75 %, 5 times: 83 %, 10 times: 91 %, 25 times: 96 %
+  with a body that holds on (firmness 5): 1 times: 8 %, 1.5 times: 23 %, 2 times: 36 %, 3 times: 54 %, 5 times: 72 %, 10 times: 86 %, 25 times: 95 %
+  so the pull is strongest in a loud, healthy body and fades as the body goes quiet: the wrong way round
+the plate: half the sand ends where the shaking is under 0.000, where spread at random it would be under 0.51
+```
+
+![Sand that finds the still places: when does noise by itself carry things to the quiet side?](../figures/94_the_quiet_side/01_sand_that_finds_the_still_places.png)
+
+*Limits:* The rule for how noise carries a crowd is textbook. That a mind is moved like a grain, how fast the noise falls from side to side, and how firmly a body holds on are chosen.
+
+</details>
+
+<details>
+<summary><b>Level 2: <code>02_the_light_behind_the_static.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 2 - The light behind the static: noise falls, and an even glow that it was hiding shows, first in the middle of sight.
+Status: [Proposed here] Averaging over many cells beats noise, and the middle of sight has the most cells: both established. The glow is put in.
+
+MEASURED. The brain's map of sight: cells for a square degree thin out as 1 / (E + 0.75)^2 from the middle (Horton & Hoyt 1991).
+BORROWED. Averaging n cells lowers noise by the root of n. The best guess from noisy cells is the signal times S / (1 + S).
+STRETCHED. Let a faint glow fill everything, the same in every direction, and let the body's noise hide it. Nothing round and nothing in
+the middle is put in. Then let the noise fall 25 times. This is the reverse of Blackmore and Troscianko's idea of 1989, where the noise
+rises and IS the light. Rival: the same eye and glow with steady noise. Two more are run: a brain whose map is even, and a glow that
+brightens while the noise stays.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _sides import FALL, HH, START, edge_of, fall_evenly, film, seen  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+
+def by_cells(quieter, theta, cells, g):
+    """A check with real noisy cells: average the ones serving a square degree, then make the best guess."""
+    n = np.maximum(1, np.round(cells / (theta + HH) ** 2)).astype(int)
+    noise = np.sqrt(cells) / (START + HH) / quieter                  # so that S = 1 at START when nothing has got quieter
+    got = 1 + noise * g.standard_normal((4000, len(theta))) / np.sqrt(n)
+    s = n / noise ** 2
+    return (got * s / (1 + s)).mean(0)
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    S, g = sky(), rng(942)
+    q = fall_evenly()
+    e = edge_of(q)
+    v = verdict(film(q, S), S)
+    print(f"the noise falls {FALL:.0f} times and the light grows from {e[0]:.1f} to {e[-1]:.1f} degrees in radius")
+    print(say("the body's noise falls", v))
+    for looks in (1, 10, 100):
+        print(say(f"with its grain, averaged over {looks} look{'s' * (looks > 1)}", verdict(film(q, S, gen=g, looks=looks), S)))
+    print(say("the noise comes back", verdict(film(q[::-1], S), S)))
+    print(say("dull: the noise stays as it is", verdict(film(np.ones(40), S), S)))
+    even = np.array([np.full_like(S["theta"], 1 / (1 + (START + HH) ** 2 / x ** 2)) * S["ok"] for x in q])
+    print(say("a brain with an even map", verdict(even, S)))
+    print("  a glow that brightens 25 times while the noise stays gives exactly the first film: only the ratio counts")
+    t = np.array([0.0, 2, 5, 10, 20, 40, 80])
+    print("check, made of noisy cells one by one, against the formula, 10 times quieter: "
+          + ", ".join(f"{a:.0f} deg {x:.2f}/{y:.2f}" for a, x, y in zip(t, by_cells(10, t, 4e4, g), seen(t, edge_of(10.0)))))
+    print("how much quieter for how large a light: " + ", ".join(f"{a} deg: {(a + HH) / (START + HH):.0f} times" for a in (5, 10, 20, 45, 90)))
+    c, m = sky(3.0), 60 if quick else 300
+    hit = grow = 0
+    for _ in range(m):
+        w = verdict(film(fall_evenly(10 ** g.uniform(np.log10(2), 3)), c, start=10 ** g.uniform(-1, 1)), c)
+        hit, grow = hit + w["tunnel"], grow + w["grows"]
+    print(f"first size and fall by dice: {hit} of {m} make a tunnel, {grow} grow")
+    u = np.linspace(0, 1, 400)
+    a = edge_of((80.75 / 5.75) ** u, 5.0)
+    print(f"from 5 to 80 degrees, half the final size comes after {100 * np.interp(40, a, u):.0f} % of the time. The brain's wave has the same curve, to the last digit")
+
+    fig = plt.figure(figsize=(12.5, 8.4))
+    gs = fig.add_gridspec(2, 5, height_ratios=[1, 1.35])
+    k = [0, 14, 24, 32, 39]
+    grain = film(q, S, gen=rng(9420), looks=6)
+    strip([fig.add_subplot(gs[0, i]) for i in range(5)], np.clip(grain, 0, 1.15), S, k,
+          [f"{q[i]:.0f} times quieter" if i else "the body's full noise" for i in k])
+    ax = fig.add_subplot(gs[1, :3])
+    th = np.linspace(0, 90, 300)
+    for x, col in ((1, SOFT), (3, "#c9a37f"), (8, ORANGE), (25, BLUE)):
+        ax.plot(th, 100 * seen(th, edge_of(x)), color=col)
+        level = {1: 9, 3: 30, 8: 48, 25: 60}[x]
+        ax.text(np.interp(-level, -100 * seen(th, edge_of(x)), th) + 1.5, level, f"{x} times quieter" if x > 1 else "full noise", color=col, fontsize=13)
+    ax.set(xlabel="angle from straight ahead (degrees)", ylabel="how much of the glow you see (%)", ylim=(0, 104), title="The glow is the same everywhere. The middle clears first")
+    faint_grid(ax)
+    ax = fig.add_subplot(gs[1, 3:])
+    x = np.geomspace(1, 60, 100)
+    ax.loglog(x, edge_of(x), color=ORANGE)
+    ax.axvline(FALL, color=SOFT, ls="--", lw=1)
+    ax.text(FALL / 1.08, 1.4, "silent\nrecording", ha="right", color=SOFT, fontsize=12)
+    ax.set(xticks=[1, 5, 25], xticklabels=["1", "5", "25"], yticks=[1, 10, 43, 90], yticklabels=["1", "10", "43", "90"], xlabel="how many times quieter", ylabel="radius of the light (degrees)",
+           title="Half the noise, twice the light")
+    ax.minorticks_off()
+    faint_grid(ax)
+    finish(fig, __file__, "Take away the static and a light opens straight ahead, though the glow behind it is the same everywhere", 74)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 94/02 -v`:
+
+```text
+The light behind the static: noise falls, and an even glow that it was hiding shows, first in the middle of sight
+the noise falls 25 times and the light grows from 1.0 to 43.0 degrees in radius
+  the body's noise falls                       TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+  with its grain, averaged over 1 look         no tunnel (many lights; 0 of 40 frames pass)
+  with its grain, averaged over 10 looks       TUNNEL in 29 of 40 frames, light radius 2.5 to 41.4 deg, grows
+  with its grain, averaged over 100 looks      TUNNEL in 40 of 40 frames, light radius 1.9 to 42.9 deg, grows
+  the noise comes back                         TUNNEL in 40 of 40 frames, light radius 43.1 to 1.7 deg, does not grow
+  dull: the noise stays as it is               TUNNEL in 40 of 40 frames, light radius 1.7 to 1.7 deg, does not grow
+  a brain with an even map                     no tunnel (too wide; 0 of 40 frames pass)
+  a glow that brightens 25 times while the noise stays gives exactly the first film: only the ratio counts
+check, made of noisy cells one by one, against the formula, 10 times quieter: 0 deg 1.00/1.00, 2 deg 0.97/0.98, 5 deg 0.90/0.90, 10 deg 0.72/0.73, 20 deg 0.41/0.42, 40 deg 0.16/0.16, 80 deg 0.04/0.04
+how much quieter for how large a light: 5 deg: 3 times, 10 deg: 6 times, 20 deg: 12 times, 45 deg: 26 times, 90 deg: 52 times
+first size and fall by dice: 300 of 300 make a tunnel, 288 grow
+from 5 to 80 degrees, half the final size comes after 74 % of the time. The brain's wave has the same curve, to the last digit
+```
+
+![The light behind the static: noise falls, and an even glow that it was hiding shows, first in the middle of sight](../figures/94_the_quiet_side/02_the_light_behind_the_static.png)
+
+*Limits:* The glow is put in. The eye is taken to average over patches of a fixed size in degrees, and the smallest light and the 50 microvolts are chosen. The test sees no tunnel in a single grainy glance.
+
+</details>
+
+<details>
+<summary><b>Level 3: <code>03_what_a_dying_brain_does_to_it.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 3 - What a dying brain does to it: the light behind the static, driven by published recordings.
+Status: [Proposed here] The timings are measured. Reading all of the brain's electrical activity as noise is this study's assumption.
+
+MEASURED. In 56 people whose hearts were stopped for a moment during surgery, the brain's slower rhythms first rose a little, fell from
+about 15 seconds on, and the recording was flat after about 30. The fast rhythms took 60 to 90 seconds to come back (Visser et al. 2001).
+In 2 of 4 dying patients the fastest rhythms surged, 2 to 391 times in power, before they stopped (Xu et al. 2023).
+BORROWED. The eye of toy 94.2.
+STRETCHED. All of that activity is taken as the noise that hides the glow. Rival: the glow is carried by the same cells, so what quiets
+the noise dims the glow as well. Noise falling as N and glow as N to the power b leaves the light to grow as N to the power (b - 1).
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import np, plt, quick_flag, toy_title  # noqa: E402
+from _sides import FALL, START, edge_of, film  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import AQUA, BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+FADE, FLAT_AT, BACK = 15.0, 30.0, 75.0        # seconds: the fall begins, the recording is flat, the return takes (60 to 90)
+
+
+def loudness(t, stopped, back=BACK, surge=1.0):
+    """The noise, 1 when well. The heart stops at 0 and is restarted at `stopped`. surge: factor in amplitude from 5 s to the fade."""
+    down = np.interp(t, [0, FADE, FLAT_AT], [0, 0, -np.log(FALL)])
+    low = np.interp(stopped, [0, FADE, FLAT_AT], [0, 0, -np.log(FALL)])
+    up = np.interp(t, [stopped, stopped + back], [low, 0])
+    n = np.exp(np.where(t < stopped, down, up))
+    return n * np.where((t > 5) & (t < FADE) & (t < stopped), surge, 1.0)
+
+
+def when(t, edge, size):
+    """First moment the light is this large, and last."""
+    big = np.flatnonzero(edge >= size)
+    return (t[big[0]], t[big[-1]]) if len(big) else (np.nan, np.nan)
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    S = sky(2.0 if quick else 1.0)
+    t = np.linspace(0, 160, 1601)
+    e = edge_of(1 / loudness(t, 60.0))
+    for size in (5, 20, 40):
+        a, b = when(t, e, size)
+        print(f"heart stopped for 60 s: the light passes {size} degrees at {a:.0f} s and falls below it again at {b:.0f} s")
+    print(f"  opening from 2 to 40 degrees takes {when(t, e, 40)[0] - when(t, e, 2)[0]:.0f} s, closing takes {when(t, e, 2)[1] - when(t, e, 40)[1]:.0f} s")
+    for back in (60.0, 90.0):
+        f = edge_of(1 / loudness(t, 60.0, back))
+        print(f"  if the rhythms take {back:.0f} s to return, closing takes {when(t, f, 2)[1] - when(t, f, 40)[1]:.0f} s")
+    k = np.linspace(15, 30, 40)
+    print(say("the opening, as a film", verdict(film(1 / loudness(k, 60.0), S), S)))
+    short = edge_of(1 / loudness(t, 20.0))
+    print(f"a stop of 20 s: the light never gets past {short.max():.0f} degrees. Of 10 s: {edge_of(1 / loudness(t, 10.0)).max():.0f}")
+    print("a surge before the fall: how large is the light then?")
+    for power in (2, 10, 391):
+        q = edge_of(1 / np.sqrt(power))
+        print(f"  {power:3d} times the power: " + (f"{q:.1f} degrees" if q > 0 else "gone"))
+    print("if the cells that carry the glow go quiet too (0 not at all, 1 as much as the noise)")
+    share = np.array([0, 0.25, 0.5, 0.75, 1.0])
+    print("  " + ", ".join(f"{b:g}: {edge_of(FALL ** (1 - b)):.0f} deg" for b in share))
+
+    fig = plt.figure(figsize=(12.5, 8.6))
+    gs = fig.add_gridspec(2, 5, height_ratios=[1.45, 1])
+    ax = fig.add_subplot(gs[0, :3])
+    for stop, col, name, at in ((60.0, ORANGE, "heart stopped 60 s", (66, 42)), (20.0, AQUA, "20 s", (24, 6))):
+        ax.plot(t, edge_of(1 / loudness(t, stop)), color=col)
+        ax.text(*at, name, color=col, fontsize=13)
+    ax.plot(t[t < 60], np.maximum(edge_of(1 / loudness(t[t < 60], 60.0, surge=4.0)), 0), color=BLUE, ls=":", lw=2.5)
+    ax.annotate("a surge\nputs it out", (10, 0.4), (1.5, 33), color=BLUE, fontsize=13, arrowprops={"arrowstyle": "->", "color": BLUE})
+    ax.axvspan(30, 60, color="#eeeeee", lw=0, zorder=0)
+    ax.text(45, 25, "recording\nflat", ha="center", color=SOFT, fontsize=12)
+    ax.set(xlabel="seconds since the heart stopped", ylabel="radius of the light (degrees)", ylim=(0, 47), xlim=(0, 140), title="It opens in seconds and closes in a minute")
+    faint_grid(ax)
+    ax = fig.add_subplot(gs[0, 3:])
+    b = np.linspace(0, 1, 50)
+    ax.plot(100 * b, edge_of(FALL ** (1 - b)), color=ORANGE)
+    ax.axhline(START, color=SOFT, ls="--", lw=1)
+    ax.set(xlabel="how much of the quieting the glow\nshares with the noise (%)", ylabel="largest light (degrees)", ylim=(0, 47), title="If the same cells carry\nboth, nothing opens")
+    faint_grid(ax)
+    at = np.array([5.0, 18, 24, 45, 100])
+    strip([fig.add_subplot(gs[1, i]) for i in range(5)], film(1 / loudness(at, 60.0), sky()), sky(), range(5), [f"{x:.0f} s" for x in at])
+    finish(fig, __file__, "On real timings the light would open between 15 and 30 seconds, but only if the glow isn't made by the cells that go quiet", 80)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 94/03 -v`:
+
+```text
+What a dying brain does to it: the light behind the static, driven by published recordings
+heart stopped for 60 s: the light passes 5 degrees at 21 s and falls below it again at 107 s
+heart stopped for 60 s: the light passes 20 degrees at 27 s and falls below it again at 77 s
+heart stopped for 60 s: the light passes 40 degrees at 30 s and falls below it again at 62 s
+  opening from 2 to 40 degrees takes 13 s, closing takes 63 s
+  if the rhythms take 60 s to return, closing takes 50 s
+  if the rhythms take 90 s to return, closing takes 75 s
+  the opening, as a film                       TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+a stop of 20 s: the light never gets past 4 degrees. Of 10 s: 1
+a surge before the fall: how large is the light then?
+    2 times the power: 0.5 degrees
+   10 times the power: gone
+  391 times the power: gone
+if the cells that carry the glow go quiet too (0 not at all, 1 as much as the noise)
+  0: 43 deg, 0.25: 19 deg, 0.5: 8 deg, 0.75: 3 deg, 1: 1 deg
+```
+
+![What a dying brain does to it: the light behind the static, driven by published recordings](../figures/94_the_quiet_side/03_what_a_dying_brain_does_to_it.png)
+
+*Limits:* All of the brain's electrical activity is read as noise. The timings are averages from published abstracts, the small early rise is left out, and the straight fall between them is assumed.
+
+</details>
+
+<details>
+<summary><b>Level 4: <code>04_never_quite_silent.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 4 - Never quite silent: how quiet can the other side be, and does clearness go with the light or with lost time?
+Status: [Proposed here] The noise that is left at absolute zero is established and measured. A mind resting on it is this study's play.
+
+MEASURED. The noise that stays at the lowest temperatures was seen in an electrical circuit (Koch, Van Harlingen & Clarke 1982). A
+gravitational-wave detector has pushed its noise up to 3 decibels under the usual quantum limit, by squeezing (Jia et al. 2024).
+BORROWED. Noise power hf/2 x coth(hf / 2kT): never nothing, half a step of energy is left. Squeezing makes one side of a pair quieter and
+the other louder by as much.
+STRETCHED. (1) If clearness is low noise, clear senses should go with a large light. (2) If clearness is squeezed below the floor, it is
+paid for in the partner. Let that be time. Then clear senses should go with lost time. Both were turned into tests before the answers
+were opened (FIXED-RULES.md, T1 and T2). Rival: people who report much report everything, so each link is ranked among all others.
+"""
+import csv
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.stats import norm, spearmanr  # noqa: E402
+from _account_tools import NEAR_DEATH, accounts  # noqa: E402
+from _common import H, KB, ROOT, np, plt, quick_flag, toy_title  # noqa: E402
+from _sides import FALL, HH, START  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+BODY = 310.0
+
+
+def above_floor(f, temp):
+    """Noise power over what is left at absolute zero."""
+    return 1 / np.tanh(H * f / (2 * KB * temp))
+
+
+def asked_links(first="senses"):
+    """285 people, 16 answers each: how strongly every other answer goes with this one (rank correlation, one-sided p)."""
+    with open(os.path.join(ROOT, "data", "section67_test", "data", "neardeath_answers.tsv"), encoding="utf-8") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    names = [k for k in rows[0] if k != "danger"]
+    col = {k: np.array([float(r[k]) for r in rows]) for k in names}
+    out = {k: spearmanr(col[first], col[k], alternative="greater") for k in names if k != first}
+    return {k: (float(r.statistic), float(r.pvalue)) for k, r in out.items()}, len(rows)
+
+
+def told_links(first="realer"):
+    """Near-death accounts: does telling of one thing go with telling of another? Log odds ratio, half a count added, one-sided p."""
+    rows = accounts(NEAR_DEATH)
+    names = [k[:-2] for k in rows[0] if k.endswith("_T")]
+    yes = {k: np.array([r[k + "_T"] == "y" for r in rows]) for k in names}
+    out = {}
+    for k in names:
+        if k != first:
+            a, b = yes[first], yes[k]
+            t = np.array([np.sum(a & b), np.sum(a & ~b), np.sum(~a & b), np.sum(~a & ~b)]) + 0.5
+            lor = float(np.log(t[0] * t[3] / t[1] / t[2]))
+            out[k] = (lor, float(norm.sf(lor / np.sqrt((1 / t).sum()))))
+    return out, len(rows), int(yes[first].sum())
+
+
+def place(links, name):
+    return 1 + sum(v[0] > links[name][0] for v in links.values())
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    for f, what in ((40.0, "a fast brain rhythm, 40 a second"), (np.log(3) * KB * BODY / H, "where heat and the floor are equal"), (5.5e14, "green light")):
+        p = above_floor(f, BODY)
+        print(f"  {what:36s} body heat puts the noise {p:.3g} times over the floor" + (f" ({f / 1e12:.1f} million million a second)" if 1e12 < f < 1e14 else ""))
+    room = np.sqrt(above_floor(40.0, BODY))
+    print(f"at 40 a second the floor is {room:,.0f} times lower in size. A silent recording is only {FALL:.0f} times lower")
+    print(f"  the light of toy 94.2 fills the view once the noise is {(90 + HH) / (START + HH):.0f} times lower, long before the floor")
+    db = 3.0
+    print(f"squeezing by {db:.0f} decibels: one side {10 ** (-db / 20):.2f} of the floor, its partner {10 ** (db / 20):.2f}. The product stays 1")
+
+    ask, n = asked_links()
+    tell, m, k = told_links()
+    verdicts = {}
+    for name, test, top_a, top_t in (("light", "T1, clear senses with the light", 4, 6), ("time", "T2, clear senses with lost time", 4, 6)):
+        a, t = place(ask, name), place(tell, name)
+        good = [ask[name][0] > 0 and ask[name][1] < 0.05 and a <= top_a, tell[name][0] > 0 and tell[name][1] < 0.05 and t <= top_t]
+        verdicts[name] = all(good)
+        print(f"{test}: {n} people asked, link {ask[name][0]:.2f}, p {ask[name][1]:.1g}, place {a} of {len(ask)} ({'pass' if good[0] else 'miss'}); "
+              f"{m} accounts, {k} tell of it, link {tell[name][0]:+.2f}, p {tell[name][1]:.2f}, place {t} of {len(tell)} ({'pass' if good[1] else 'miss'}): "
+              f"{'PASSED' if all(good) else 'NOT PASSED'}")
+    print("  what clear senses go with most, asked: " + ", ".join(f"{q} {v[0]:.2f}" for q, v in sorted(ask.items(), key=lambda z: -z[1][0])[:6]))
+    print("  and told: " + ", ".join(f"{q} {v[0]:+.2f}" for q, v in sorted(tell.items(), key=lambda z: -z[1][0])[:6]))
+
+    fig, axes = plt.subplots(1, 3, figsize=(13.5, 5.6), gridspec_kw={"width_ratios": [1.15, 0.9, 1.25]})
+    ax = axes[0]
+    temp = np.geomspace(1e-3, 1e4, 300)
+    f = 6.2e9
+    ax.loglog(temp, above_floor(f, temp), color=ORANGE)
+    ax.axhline(1, color=BLUE, ls="--", lw=1.5)
+    ax.text(1.5e-3, 0.62, "the floor: never less than this", color=BLUE, fontsize=12.5)
+    ax.plot([BODY], [above_floor(f, BODY)], "o", color=ORANGE, ms=9)
+    ax.text(BODY / 1.5, above_floor(f, BODY) * 1.2, "body heat", ha="right", fontsize=13)
+    ax.set(xlabel="temperature (kelvin)", ylabel="noise, as times the floor", title="Cool a thing down and\nsome noise stays", ylim=(0.5, 1e5))
+    faint_grid(ax)
+    ax = axes[1]
+    a = np.linspace(0, 2 * np.pi, 200)
+    ax.plot(np.cos(a), np.sin(a), color=SOFT, ls="--")
+    ax.fill(2.2 * np.cos(a), np.sin(a) / 2.2, color=ORANGE, alpha=0.35, lw=0)
+    ax.plot(2.2 * np.cos(a), np.sin(a) / 2.2, color=ORANGE)
+    ax.annotate("", (0, 1.0), (0, 2.0), arrowprops={"arrowstyle": "-|>", "color": BLUE, "lw": 2.5})
+    ax.annotate("", (0, -1.0), (0, -2.0), arrowprops={"arrowstyle": "-|>", "color": BLUE, "lw": 2.5})
+    ax.text(0, 2.15, "what: clear", ha="center", fontsize=13)
+    ax.text(0, -2.5, "when: blurred", ha="center", fontsize=13)
+    ax.set(aspect="equal", xlim=(-2.5, 2.5), ylim=(-2.8, 2.8), xticks=[], yticks=[], title="Squeeze one, and\nthe other spreads")
+    ax.spines[:].set_visible(False)
+    ax = axes[2]
+    order = sorted(ask, key=lambda q: ask[q][0])
+    ax.barh(range(len(order)), [ask[q][0] for q in order], color=[ORANGE if q == "light" else BLUE if q == "time" else "#cfcfcf" for q in order])
+    words = {"otherworld": "another world", "elsewhere": "events elsewhere", "body": "out of the body", "past": "own past"}
+    ax.set_yticks(range(len(order)), [words.get(q, q) for q in order], fontsize=11.5)
+    ax.set(xlabel="link with clear senses", title=f"{n} people: what clear\nsenses go with")
+    faint_grid(ax, "x")
+    finish(fig, __file__, "No side can be silent, but the floor lies far below any brain. " + (
+        "Clear senses do go with the light" if verdicts["light"] else "Clear senses don't single out the light"), 78)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 94/04 -v`:
+
+```text
+Never quite silent: how quiet can the other side be, and does clearness go with the light or with lost time?
+  a fast brain rhythm, 40 a second     body heat puts the noise 3.23e+11 times over the floor
+  where heat and the floor are equal   body heat puts the noise 2 times over the floor (7.1 million million a second)
+  green light                          body heat puts the noise 1 times over the floor
+at 40 a second the floor is 568,302 times lower in size. A silent recording is only 25 times lower
+  the light of toy 94.2 fills the view once the noise is 52 times lower, long before the floor
+squeezing by 3 decibels: one side 0.71 of the floor, its partner 1.41. The product stays 1
+T1, clear senses with the light: 285 people asked, link 0.28, p 8e-07, place 4 of 15 (pass); 87 accounts, 14 tell of it, link +0.25, p 0.34, place 15 of 24 (miss): NOT PASSED
+T2, clear senses with lost time: 285 people asked, link 0.01, p 0.4, place 15 of 15 (miss); 87 accounts, 14 tell of it, link +1.34, p 0.03, place 7 of 24 (miss): NOT PASSED
+  what clear senses go with most, asked: elsewhere 0.31, body 0.30, oneness 0.28, light 0.28, border 0.23, future 0.21
+  and told: allround +3.01, noself +2.69, outbody +2.01, one +1.91, vanish +1.67, knowing +1.50
+```
+
+![Never quite silent: how quiet can the other side be, and does clearness go with the light or with lost time?](../figures/94_the_quiet_side/04_never_quite_silent.png)
+
+*Limits:* The links between answers are weak and come from memory. The accounts were marked by one machine reader. That time is the partner of clearness is a guess.
+
+</details>
+
+<details>
+<summary><b>Level 5: <code>05_hearing_something_faint.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 5 - Hearing something faint: if one noise hides both the light and a remote view, what should the records show?
+Status: [Contested] Quiet helping a faint signal is textbook, and an old idea in this field (Honorton and Braud, 1970s). That there is a signal is contested.
+
+MEASURED. Picture-guessing sessions with four choices, by how quiet the person was kept: half-blank senses (ganzfeld), other quieting
+(dream, hypnosis, meditation, relaxation), or neither. Reviews of 1992 to 2008 and of 2009 to 2018 (Storm, Tressoldi & Di Risio 2010;
+Storm & Tressoldi 2020).
+BORROWED. Signal detection: how far a signal stands out is its size over the noise, d = s / N.
+STRETCHED. N is the same noise that hides the light in toy 94.2. Then one number links the two: the light's width and the hit rate.
+Rival: there is no signal, so quiet changes nothing. The pass mark for the later review was fixed before it was opened (T5).
+Such a signal needs something to arrive and be picked up, which the author's own view of the brain does not hold.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.optimize import brentq  # noqa: E402
+from scipy.stats import norm  # noqa: E402
+from _common import np, plt, quick_flag, toy_title  # noqa: E402
+from _sides import FALL, edge_of  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+Z = np.linspace(-8, 60, 14001)
+# kind of session: average effect, spread between studies, number of studies, for the earlier and the later review
+EARLIER = {"half-blank senses": (0.142, 29), "other quieting": (0.110, 16), "ordinary": (-0.029, 14)}
+LATER = {"half-blank senses": (0.119, 0.15, 9), "other quieting": (0.045, 0.10, 19), "ordinary": (0.050, 0.13, 15)}
+POOLED = (1188, 3885)            # hits and tries of all half-blank, four-choice sessions, as the later review counts them
+
+
+def right(d, k=4):
+    """Chance of picking the right one of k when it stands out by d."""
+    return float(np.trapezoid(norm.pdf(Z - d) * norm.cdf(Z) ** (k - 1), Z))
+
+
+def stands_out(rate, k=4):
+    return brentq(lambda d: right(d, k) - rate, -2, 10)
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    rate = POOLED[0] / POOLED[1]
+    d0 = stands_out(rate)
+    print(f"half-blank sessions: {POOLED[0]:,} right of {POOLED[1]:,} = {100 * rate:.1f} %, luck 25 %. The signal, if there is one, is {d0:.2f} of the noise")
+    print("make the same person quieter than in such a session, and the light and the hits rise together")
+    for q in (1, 1.5, 2, 3, 5, 10, FALL):
+        print(f"  {q:4g} times quieter: light {edge_of(q):4.0f} degrees, right {100 * right(q * d0):.1f} % of the time with 4 pictures, {100 * right(q * d0, 10):.1f} % with 10")
+    need = brentq(lambda q: right(q * d0) - 0.5, 1, 50)
+    print(f"  twice luck takes {need:.1f} times less noise. A light {edge_of(need):.0f} degrees wide would go with it")
+    print(f"T6: someone whose light has reached {edge_of(FALL):.0f} degrees should name a hidden picture out of 10 in {100 * right(FALL * d0, 10):.0f} % of cases")
+    print("  the largest hidden-picture study asked 28 survivors of a stopped heart, and nobody named the picture. How many had a light and a picture isn't reported, so this can't be scored")
+
+    print("the earlier review (known before this toy, so no test): " + ", ".join(f"{k} {v[0]:+.3f}" for k, v in EARLIER.items()))
+    m = {k: v[0] for k, v in LATER.items()}
+    n = np.array([LATER[k][2] for k in ("half-blank senses", "other quieting")])
+    mean = np.array([LATER[k][0] for k in ("half-blank senses", "other quieting")])
+    sd = np.array([LATER[k][1] for k in ("half-blank senses", "other quieting")])
+    quiet = float(n @ mean / n.sum())
+    spread = np.sqrt(((n - 1) @ sd ** 2 + n @ (mean - quiet) ** 2) / (n.sum() - 1))
+    gap = quiet - m["ordinary"]
+    err = np.sqrt(spread ** 2 / n.sum() + LATER["ordinary"][1] ** 2 / LATER["ordinary"][2])
+    order = min(m["half-blank senses"], m["other quieting"]) > m["ordinary"]
+    print("T5, the later review: " + ", ".join(f"{k} {v[0]:+.3f} ({v[2]} studies)" for k, v in LATER.items()))
+    print(f"  both quieted kinds above ordinary: {'yes' if order else 'no'}; all quieted minus ordinary {gap:+.3f}, 95 % range {gap - 1.96 * err:+.3f} to {gap + 1.96 * err:+.3f}: "
+          f"{'PASSED' if order and gap - 1.96 * err > 0 else 'NOT PASSED'}")
+
+    fig, axes = plt.subplots(1, 2, figsize=(13, 6), gridspec_kw={"width_ratios": [1.1, 1]})
+    ax = axes[0]
+    q = np.geomspace(1, 25, 60)
+    ax.plot(q, [100 * right(x * d0) for x in q], color=ORANGE)
+    ax.plot(q, np.full(len(q), 25.0), color=SOFT, ls="--")
+    ax.text(24, 27.5, "luck, if there is no signal", ha="right", color=SOFT, fontsize=13)
+    ax.annotate("where the living\nrecords are", (1.3, 32), (6.5, 38), fontsize=13, arrowprops={"arrowstyle": "->", "color": SOFT})
+    ax.annotate("where the light\nfills half your view", (24.4, 99), (15.5, 74), fontsize=13, arrowprops={"arrowstyle": "->", "color": SOFT})
+    ax.set(xlabel="how many times quieter", ylabel="names the right picture of four (%)", ylim=(0, 104), title="If one noise hides both, a near-death\nwitness should hardly miss")
+    faint_grid(ax)
+    ax = axes[1]
+    for i, k in enumerate(LATER):
+        ax.bar(i - 0.2, EARLIER[k][0], 0.36, color="#cfcfcf", label="1992 to 2008, known before" if i == 0 else None)
+        half = 1.96 * LATER[k][1] / np.sqrt(LATER[k][2])
+        ax.bar(i + 0.2, LATER[k][0], 0.36, color=ORANGE if i < 2 else BLUE, label="2009 to 2018, the test" if i == 0 else None)
+        ax.plot([i + 0.2] * 2, [LATER[k][0] - half, LATER[k][0] + half], color="#191919", lw=1.6)
+    ax.axhline(0, color="#191919", lw=1)
+    ax.set_xticks(range(3), ["senses\nhalf blank", "dream, hypnosis,\nmeditation", "ordinary\nwaking"])
+    ax.set(ylabel="average effect (0 is luck)", title="Ten more years: quieting in general\nno longer beats ordinary sessions")
+    ax.legend()
+    faint_grid(ax)
+    finish(fig, __file__, "Quiet should help a great deal if anything is there to hear. The later records don't show it", 78)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 94/05 -v`:
+
+```text
+Hearing something faint: if one noise hides both the light and a remote view, what should the records show?
+half-blank sessions: 1,188 right of 3,885 = 30.6 %, luck 25 %. The signal, if there is one, is 0.21 of the noise
+make the same person quieter than in such a session, and the light and the hits rise together
+     1 times quieter: light    1 degrees, right 30.6 % of the time with 4 pictures, 13.5 % with 10
+   1.5 times quieter: light    2 degrees, right 33.6 % of the time with 4 pictures, 15.6 % with 10
+     2 times quieter: light    3 degrees, right 36.6 % of the time with 4 pictures, 17.9 % with 10
+     3 times quieter: light    4 degrees, right 43.0 % of the time with 4 pictures, 22.9 % with 10
+     5 times quieter: light    8 degrees, right 56.2 % of the time with 4 pictures, 35.1 % with 10
+    10 times quieter: light   17 degrees, right 83.5 % of the time with 4 pictures, 69.2 % with 10
+    25 times quieter: light   43 degrees, right 100.0 % of the time with 4 pictures, 99.9 % with 10
+  twice luck takes 4.1 times less noise. A light 6 degrees wide would go with it
+T6: someone whose light has reached 43 degrees should name a hidden picture out of 10 in 100 % of cases
+  the largest hidden-picture study asked 28 survivors of a stopped heart, and nobody named the picture. How many had a light and a picture isn't reported, so this can't be scored
+the earlier review (known before this toy, so no test): half-blank senses +0.142, other quieting +0.110, ordinary -0.029
+T5, the later review: half-blank senses +0.119 (9 studies), other quieting +0.045 (19 studies), ordinary +0.050 (15 studies)
+  both quieted kinds above ordinary: no; all quieted minus ordinary +0.019, 95 % range -0.061 to +0.098: NOT PASSED
+```
+
+![Hearing something faint: if one noise hides both the light and a remote view, what should the records show?](../figures/94_the_quiet_side/05_hearing_something_faint.png)
+
+*Limits:* One noise for both the light and the target is assumed. The averages are the review's own, some of its studies overlap in method, and the paper was read through a page-reading tool.
+
+</details>
+
+## 95. Both sides noisy
+
+**Status: Proposed here.** Wheels that noise turns, faint signals that a little noise helps, and a silent whole with two noisy halves are **Established** and measured. Using them for near death or remote viewing is this study's play, and so is every score.
+
+### Plain summary
+
+The author's second thought was that both sides may be noisy in some way. Taken seriously it leads somewhere better than the first ([section 94](#94-the-quiet-side)).
+
+- **A quiet gap between two noises** makes a calm place to rest in, with a border behind the light. It doesn't take you across, and the light closes again if you go on. It works, with a catch.
+- **Two different noises can drive a wheel.** This is the missing pull. It holds you here while you are well, carries you out when your body goes quieter than the far side, and brings you home by itself when the body comes back.
+- **A little noise can help.** For a listener with a threshold, perfect silence is as deaf as a roar.
+- **The best of them joins both of the author's thoughts.** Take one perfectly silent thing and cut it in two. Each half is noisy, noisiest at the cut, and each noise is the other turned over. Together they are silent again. So both sides can be noisy, the far side can be our opposite, and it can still be quiet, all at once. This is real physics, and has been measured in atoms.
+- **As a tunnel it is a wormhole in new clothes,** and it needs one extra step, so it earns a half.
+- **It gives remote viewing a new test.** If two people's noises are linked, nothing is received, and their mistakes should match.
+
+### Core formula
+
+**1. The wheel.** A one-way wheel between two noises turns at
+
+$$v\propto e^{-\varepsilon/N_{\mathrm{far}}}-e^{-\varepsilon/N_{\mathrm{you}}}$$
+
+- $\varepsilon$: the step its pawl has to climb; $N$: the two noises. It turns out when the far side is louder than you, home when you are louder, and not at all when they are equal.
+
+**2. A listener with a threshold** hears a faint signal $s$ under a limit $\theta$ as well as
+
+$$d=\frac{p-q}{\sqrt{\tfrac12\left[p(1-p)+q(1-q)\right]}},\qquad p=1-\Phi\left(\frac{\theta-s}{N}\right),\quad q=1-\Phi\left(\frac{\theta}{N}\right)$$
+
+which is nothing at $N=0$, highest at a middling noise, and nothing again in a roar.
+
+**3. Two halves of one silence.** Next to the cut, the noise of either half has the temperature
+
+$$T(x)=\frac{\hbar c}{2\pi k_B\ x},\qquad S_{\mathrm{here}}=S_{\mathrm{there}},\qquad S_{\mathrm{both}}=0$$
+
+- $x$: distance from the cut; $S$: disorder. At 1 metre that is 0.36 thousandths of a degree. It is as hot as a body at 1.2 micrometres (toy 95.4).
+
+In the simplest black hole with two outsides, such halves are joined by a neck whose radius grows with the shared noise, so from a fixed place it fills
+
+$$E=\arcsin\frac{N_{\mathrm{linked}}}{N_{\mathrm{most}}}$$
+
+**4. Two sheets.** Toss a coin $a$ for every spot of one sheet and make the other $b=a$ where a picture is dark and $b=1-a$ where it is light. Each sheet is pure chance. The picture is where they differ.
+
+### How they were judged
+
+**[P]** The marks of section 93, fixed beforehand, with one more: because the last model needs an extra assumption, its best possible verdict was set at a half.
+
+| | A tunnel? | Does the light grow? | The dull version | By dice | Verdict |
+|---|---|---|---|---|---|
+| **The quiet between** | yes, 40 of 40 frames | no, it opens and closes | noise on one side only: **yes, both** | 300 of 300, 102 grow and stay grown | ◐ works, with a catch |
+| **Two halves of one silence** | yes, 29 of 40 | yes, 2.8 to 44.2 degrees | the same noises with no link: nothing at all | 300 of 300, 266 grow | ◐ works, with a catch |
+
+On section 17's traits the quiet between has 11 of 18, and 5 scored harshly. Two halves of one silence has 13, and 8 scored harshly, with one of the 30 older ones above it. The same hand built and scored them.
+
+- **[P]** **The extra assumption.** Linked halves have a neck between them that lets nobody through. It opens only if the two sides also touch (Gao, Jafferis & Wall 2017). Of 71 people in one collection 20 left by an opening at the far end (section 40), so linking alone is contradicted.
+- **[P]** **Up to half way nobody could tell the two versions apart.** The quiet between looks exactly like the light behind the static until the light begins to shrink.
+
+### What sets the three apart
+
+| | The light opens when | Its rim | The way back | What you'd ask |
+|---|---|---|---|---|
+| **Light behind the static** (94) | the body goes quiet | soft and grainy | the noise returns and the light closes over a minute | Did the static thin out as the light grew? |
+| **The quiet between** | the same, and it closes if you go on | soft | you were at rest, between two unrests | Did another kind of noise begin beyond the light? |
+| **Two halves of one silence** | the shared noise gets **stronger** | sharp | the noise fades and the neck narrows | Was it loudest right at the border, and silent once you let go? |
+
+**The brain recordings could part them.** The first needs a light in the quiet. The last needs it in the surge. Both the quiet and the surge have been recorded, but not yet beside a light that the same person told of, as far as we found.
+
+### The wheel
+
+**[P]** On the timings of toy 94.3, with the far side's hum set half way between a healthy and a silent body: a healthy person is at home, or one hop from it, 83 % of the time. When the heart stops, the wheel turns out at 23 seconds. It keeps turning out until 97 seconds, which is 37 seconds **after** the heart is going again. The middle person is home at 159 seconds (toy 95.2).
+
+That repairs the worst fault of section 94, whose pull was strongest in the healthy. Here your own noise is what holds you. It also says something new: the farthest point of the trip lies after the rescue. A far side as loud as your healthy body, or a little quieter, still works. One louder would carry you off while well, and one quieter than a silent body would never move you at all.
+
+### Remote viewing
+
+- **[P]** **A little noise helps.** With a signal at 60 % of the threshold, a noise of half the threshold is best. At a tenth of that best level nothing is heard, and at 25 times it 6 % is left (toy 95.3). Such viewers would do worse in perfect quiet. The hiss that many laboratories play in the headphones would then be a help and not a comfort.
+- **[P]** **Twice in passing.** A stopped heart takes the noise through the best level once on the way out, from 20 to 24 seconds, and once on the way home, from 87 to 110. In the silence between, hearing is at 1.4 % of its best. Things seen from outside the body should be of the first moments and the last ones.
+- **[S]** **Nothing received.** Two sheets of dots hold no message, however long one of them is studied. If this side and the other are two such halves, a person never gets anything from there. What they have is a noise of their own that happens to match. This needs no receiver, and is nearer to the author's view than section 94's version. The same thing forbids messages: anyone could find the match only by comparing notes.
+
+### Extrapolated properties
+
+- **[S]** **The noise is the bond.** We take the body's noise for dirt on the window. Here it is the mark of the cut, and the more of it is shared, the wider the way. A side with no noise at all would be a side with no link. *Wrong if* the wide lights are told by people whose brains were silent throughout.
+- **[S]** **Holding on is what makes it loud.** Beside such a cut, whoever holds their place finds it hot and noisy, and whoever lets go falls through and finds nothing there at all. That would be the peace, and the end of the roar. *Wrong if* the noise is told as loudest in the light.
+- **[S]** **The border is the loudest place.** Two noisy sides are at their noisiest where they meet. A person drifting toward calm would be turned back from it, from both sides. *Wrong if* the border is told as the quietest part of the way.
+- **[S]** **Neither side can know that the other exists.** All that either can find in itself is chance. It would take someone who had been on both sides, or two people comparing, to see that there was a picture. *Wrong if* one person's noise, alone, is ever shown to hold a message.
+
+### Predictions and falsifiers
+
+- **[P]** **Two viewers' mistakes match.** Two people, sealed apart, choose among 16 even pictures for the same session. By luck they pick the same one 6.25 % of the time. **Falsifier of a 10 % link:** fewer than 13 matches in 100 double sessions. Set each against the other's next session to remove shared habits.
+- **[P]** **A hiss has a best level.** Give viewers a hiss at a level drawn by lot. **Falsifier:** scores fall steadily as the hiss gets louder, or don't change. To see 40 % against 30 % takes 452 sessions a level, and to see the size of today's best records takes 4,995.
+- **[P]** **The trip outlasts the rescue.** **Falsifier:** in 20 timed accounts, none of the last things seen comes after the heart was going again.
+- **[P]** **The rim is sharp, for the last model.** **Falsifier:** 27 or more of 42 people who recall the rim say that it was soft.
+
+### Evidence for
+
+- **Peer-reviewed.** **[E]** A bead between two noises was carried one way with one side at 30 K, the other way at 3,000 K, and not at all when they were equal (Bang et al. 2018).
+- **Peer-reviewed.** **[E]** Weak currents over the sight area lower the faintest contrast that people can see, at the best strength (Potok et al. 2023, 28 people). How well a picture shows through flicker depends on the flicker's strength (Simonotto et al. 1997, abstract read).
+- **Peer-reviewed.** **[E]** In a row of six atoms each part looked warm while the whole stayed in one pure state (Kaufman et al. 2016). In a chain of 51 ions the noise of a piece was hot at the cut and cooler inside (Joshi et al. 2023).
+- **Peer-reviewed.** **[E]** A picture can be split into two sheets that say nothing apart (Naor & Shamir 1994).
+- **Peer-reviewed.** **[C]** In the mathematics of black holes, less sharing between two halves pulls them apart until the way between them pinches off (Van Raamsdonk 2010). It is proven for no real space.
+
+### Criticism
+
+- **[P]** **The records say nothing for it.** A rush or hum should go with the tunnel. Of 87 accounts 9 tell of a sound and 25 of a tunnel, and 4 have both. The link leans the right way but is 11th of 24, so the mark was **not passed**.
+- **[E]** **A brain is not one half of a pure state.** The link between quantum halves is lost to warm surroundings almost at once ([section 8](#8-tegmark-decoherence-numbers-and-consciousness-as-a-state-of-matter)). The atoms were held near absolute zero. Taken literally for a body, this fails.
+- **[E]** **The heat beside a horizon has not been seen beyond dispute.** One team says that it has measured it, and others are still proposing how to.
+- **[P]** **The wheel is picked to fit.** Which way its pawl leans was chosen, and so was the far side's loudness. A pawl the other way round would throw the healthy out.
+- **[P]** **The gap adds a border and loses the light.** By its own rule it does no better than noise on one side.
+- **[P]** **We put the light there, again,** in all of them.
+- **[C]** **Linked viewers could look like cheats.** Two people who share a clue also make the same mistakes. The sealing has to be good.
+
+### Constraint ledger
+
+| Keeps | Bends | Cost of the bend |
+|---|---|---|
+| F1 to F6 for the wheel, the threshold and the sheets, and for two halves that only match | F1, if a person's brain is taken as one half of a pure quantum state; F2, if the match were ever used as a message | a link that survives body heat, which nothing known allows |
+
+### In light of the others
+
+**What only this section says.** Both sides can be noisy and the whole silent. The body's own noise can be what holds a person here, and a difference of noises can bring them back.
+
+**What it shares.** Section 75 has a space made of links that closes when they fade. Section 40 has the throat with a wind. Section 59 has two things with one root that match without a message. Section 61 has the sixteen even pictures.
+
+**Where it conflicts.** With section 94: there the light opens in the quiet, and here in the noise. With section 8, if any of it is meant of a warm brain.
+
+### Toys
+
+| Level | File | What it shows |
+|---|---|---|
+| 1 | [`01_the_quiet_between.py`](../toys/95_both_sides_noisy/01_the_quiet_between.py) | The quiet between: noise here, noise there, and the way is the calm part. |
+| 2 | [`02_a_wheel_that_noise_turns.py`](../toys/95_both_sides_noisy/02_a_wheel_that_noise_turns.py) | A wheel that noise turns: what could carry you across, hold you here while you are well, and bring you back? |
+| 3 | [`03_a_little_noise_helps.py`](../toys/95_both_sides_noisy/03_a_little_noise_helps.py) | A little noise helps: for a listener with a threshold, perfect quiet is as bad as a roar. |
+| 4 | [`04_two_halves_of_one_silence.py`](../toys/95_both_sides_noisy/04_two_halves_of_one_silence.py) | Two halves of one silence: cut a perfectly quiet thing in two and both sides are noisy, hottest at the cut. |
+| 5 | [`05_two_sheets_of_dots.py`](../toys/95_both_sides_noisy/05_two_sheets_of_dots.py) | Two sheets of dots: each side pure noise, and a light when you lay them together. |
+
+<details>
+<summary><b>Level 1: <code>01_the_quiet_between.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 1 - The quiet between: noise here, noise there, and the way is the calm part.
+Status: [Proposed here] Things gathering where they are shaken least is established for some noises. The rest is this study's play.
+
+MEASURED. As in toy 94.1: swimmers crowd where they are slowed, and sand runs to the still lines of a plate.
+BORROWED. The same walk and the same eye as section 94.
+STRETCHED. The far side now has a noise of its own, as strong as the body's. The traveller goes from one to the other.
+Rival: noise on this side only (toy 94.2). If that does as well, the second noise adds nothing to the picture.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _sides import FALL, edge_of, fall_evenly, film, walkers  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+
+def quieter(u, near=FALL, far=FALL):
+    """How many times quieter than at the start, along the way from this side (0) to that side (1)."""
+    u = np.asarray(u, float)
+    return np.where(u < 0.5, near ** (2 * u), near * far ** (1 - 2 * u))
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    g, n = rng(951), 1500 if quick else 6000
+    kick = lambda x: 0.35 / quieter(x)  # noqa: E731
+    end = walkers(kick, n, 1000 if quick else 4000, g, start=0.02)
+    mid = np.abs(end - 0.5) < 1 / 6
+    print(f"walkers set off from this side. After a long time {100 * mid.mean():.0f} % are in the middle third, {100 * np.mean(end > 2 / 3):.0f} % on the far side, "
+          f"{100 * np.mean(end < 1 / 3):.0f} % still here")
+    one = walkers(lambda x: 0.35 * FALL ** (-x), n, 1000 if quick else 4000, g, start=0.02)
+    print(f"  with noise on this side only: {100 * np.mean(np.abs(one - 0.5) < 1 / 6):.0f} % in the middle third, {100 * np.mean(one > 2 / 3):.0f} % on the far side")
+    again = walkers(kick, n, 1000 if quick else 4000, g, start=0.5)
+    print(f"  from the very middle, as many steps later {100 * np.mean(np.abs(again - 0.5) < 1 / 6):.0f} % haven't left the middle third")
+
+    S, u = sky(), np.linspace(0, 1, 40)
+    e = edge_of(quieter(u))
+    print(f"the whole crossing: the light opens to {e.max():.0f} degrees half way and is back at {e[-1]:.0f} at the end")
+    print(say("right across", verdict(film(quieter(u), S), S)))
+    print(say("as far as the middle, and staying", verdict(film(quieter(np.minimum(u * 1.6, 0.5)), S), S)))
+    print(say("dull: noise on this side only", verdict(film(fall_evenly(), S), S)))
+    c, m = sky(3.0), 60 if quick else 300
+    hit = grow = 0
+    for _ in range(m):
+        v = verdict(film(quieter(u, 10 ** g.uniform(0.3, 3), 10 ** g.uniform(0, 3)), c), c)
+        hit, grow = hit + v["tunnel"], grow + v["grows"]
+    print(f"both noises by dice: {hit} of {m} make a tunnel, {grow} grow and stay grown")
+
+    fig = plt.figure(figsize=(12.5, 8.6))
+    gs = fig.add_gridspec(2, 10, height_ratios=[1.3, 1])
+    ax = fig.add_subplot(gs[0, :5])
+    x = np.linspace(0, 1, 300)
+    ax.fill_between(x, 0, 100 / quieter(x), color=BLUE, alpha=0.18, lw=0)
+    ax.plot(x, 100 / quieter(x), color=BLUE)
+    h, b = np.histogram(end, 40, (0, 1))
+    ax.bar((b[1:] + b[:-1]) / 2, 100 * h / h.max(), 1 / 42, color=ORANGE, alpha=0.85)
+    ax.text(0.5, 105, "walkers", ha="center", color=ORANGE, fontsize=13)
+    ax.text(0.1, 70, "your noise", color=BLUE, fontsize=13)
+    ax.text(0.9, 70, "its noise", color=BLUE, fontsize=13, ha="right")
+    ax.set(xticks=[0, 0.5, 1], xticklabels=["this side", "the way", "that side"], yticks=[], ylim=(0, 115), title="Shaken from both ends,\nthings end up in the gap")
+    ax = fig.add_subplot(gs[0, 5:])
+    ax.plot(100 * u, e, color=ORANGE, label="noise on both sides")
+    ax.plot(100 * u, edge_of(fall_evenly()), color=SOFT, ls="--", label="noise on this side only")
+    ax.set(xlabel="how far across (%)", ylabel="radius of the light (degrees)", title="The light opens,\nand then it closes again", ylim=(0, 56))
+    ax.legend(loc="upper left", fontsize=11)
+    faint_grid(ax)
+    k = np.array([0.05, 0.3, 0.5, 0.7, 0.95])
+    strip([fig.add_subplot(gs[1, 2 * i:2 * i + 2]) for i in range(5)], np.clip(film(quieter(k), S, gen=g, looks=6), 0, 1.15), S, range(5),
+          ["leaving", "", "half way", "", "arriving"])
+    finish(fig, __file__, "Noise on both sides makes a calm place to rest in, with a border behind the light. It doesn't take you across", 74)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 95/01 -v`:
+
+```text
+The quiet between: noise here, noise there, and the way is the calm part
+walkers set off from this side. After a long time 90 % are in the middle third, 5 % on the far side, 5 % still here
+  with noise on this side only: 10 % in the middle third, 89 % on the far side
+  from the very middle, as many steps later 90 % haven't left the middle third
+the whole crossing: the light opens to 40 degrees half way and is back at 1 at the end
+  right across                                 TUNNEL in 40 of 40 frames, light radius 1.7 to 1.7 deg, does not grow
+  as far as the middle, and staying            TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+  dull: noise on this side only                TUNNEL in 40 of 40 frames, light radius 1.7 to 43.1 deg, grows
+both noises by dice: 300 of 300 make a tunnel, 102 grow and stay grown
+```
+
+![The quiet between: noise here, noise there, and the way is the calm part](../figures/95_both_sides_noisy/01_the_quiet_between.png)
+
+*Limits:* Equal noises are chosen, and so is the evenness of the fall. The eye and the glow are those of toy 94.2.
+
+</details>
+
+<details>
+<summary><b>Level 2: <code>02_a_wheel_that_noise_turns.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 2 - A wheel that noise turns: what could carry you across, hold you here while you are well, and bring you back?
+Status: [Proposed here] A one-way wheel between two different noises turns, and turns back when they trade places: established and measured.
+
+MEASURED. A plastic bead between a bath at 296 K and a second one made by feedback: with the second at 30 K it went one way, at 296 K nowhere,
+at 3,000 K the other way (Bang et al. 2018, a realization of Feynman's ratchet).
+BORROWED. Speed = exp(-1 / far noise) - exp(-1 / near noise), both measured in the pawl's own step.
+STRETCHED. The wheel is you. The near noise is your body's, on the published timings of toy 94.3. The far side hums steadily, half way
+(on a log scale) between a healthy body and a silent one, which is chosen. Rival: a far side exactly as loud as you, always.
+"""
+import importlib.util
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.dirname(HERE))
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _sides import FALL  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+FAR = 1 / np.sqrt(FALL)              # the far side's noise, as a share of a healthy body's
+HOP, DT = 1.0, 0.05                  # hops a second when nothing stands in the way; time step
+
+
+def body_noise(t, stopped):
+    path = os.path.join(os.path.dirname(HERE), "94_the_quiet_side", "03_what_a_dying_brain_does_to_it.py")
+    spec = importlib.util.spec_from_file_location("dying", path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.loudness(t, stopped)
+
+
+def drive(near, far=FAR):
+    """Average speed of the wheel, out (+) or home (-), as a share of the free speed. The pawl's step is set at the far noise."""
+    return np.exp(-1.0) - np.exp(-far / near)
+
+
+def ride(near, g, people, far=FAR):
+    """Each hop out is set off by the far noise and each hop home by the body's. Nobody can go past home."""
+    x = np.zeros(people)
+    out = np.empty((len(near), people), np.float32)
+    for k, a in enumerate(near):
+        x += g.random(people) < HOP * DT * np.exp(-1.0)
+        x -= g.random(people) < HOP * DT * np.exp(-far / a)
+        x = np.maximum(x, 0)
+        out[k] = x
+    return out
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    g, people = rng(952), 300 if quick else 2000
+    print("drive, as a share of the free speed: " + ", ".join(f"{w} {drive(a):+.2f}" for w, a in (("well", 1.0), ("as loud as the far side", FAR), ("silent", 1 / FALL))))
+    t = np.arange(-60, 520, DT)
+    near = np.where(t < 0, 1.0, body_noise(np.maximum(t, 0), 60.0))
+    x = ride(near, g, people)
+    mid = x.mean(1)
+    before = x[t < 0].ravel()
+    print(f"while well: at home or one hop from it {100 * np.mean(before <= 1):.0f} % of the time")
+    turn = t[np.flatnonzero(drive(near) > 0)]
+    print(f"heart stopped for 60 s: the drive points out from {turn[0]:.0f} s to {turn[-1]:.0f} s, {turn[-1] - 60:.0f} s after the heart is going again")
+    after = np.flatnonzero(t > 135)
+    home = np.array([t[after[np.argmax(c <= 1)]] if (c <= 1).any() else np.inf for c in x[after].T])
+    print(f"  farthest, on average, {mid.max():.0f} hops out at {t[mid.argmax()]:.0f} s; home again at {np.median(home):.0f} s for the middle person, and by 300 s for {100 * np.mean(home <= 300):.0f} %")
+    even = np.exp(-1.0) * HOP * DT
+    same = sum((g.random(4000) < even).astype(float) - (g.random(4000) < even) for _ in range(1500))
+    print(f"rival, a far side always exactly as loud as you, 75 s with no wall: {same.mean():+.1f} hops on average, give or take {same.std():.0f}. No direction")
+    print("how loud is the far side, as a share of a healthy body, and what follows")
+    for far in (1.5, 1.0, 0.5, FAR, 0.08, 0.03):
+        d = np.exp(-1.0) - np.exp(-far / near)
+        well, low = d[0], d.max()
+        what = "you'd be carried off while well" if well > 0 else "nothing would ever happen" if low <= 0 else f"out for {np.sum(d > 0) * DT:.0f} s, then home"
+        print(f"  {far:4.2g}: {what}")
+
+    fig, axes = plt.subplots(1, 2, figsize=(12.5, 5.6), gridspec_kw={"width_ratios": [1, 1.35]})
+    ax = axes[0]
+    a = np.geomspace(1 / 30, 1.3, 200)
+    ax.semilogx(a, 100 * drive(a), color=ORANGE)
+    ax.axhline(0, color=SOFT, lw=1)
+    for v, w, dy in ((1 / FALL, "silent", -9), (FAR, "as loud as\nthe far side", 7), (1.0, "well", 7)):
+        ax.plot([v], [100 * drive(v)], "o", color=ORANGE, ms=9)
+        ax.text(v * (1.12 if v < 0.9 else 0.95), 100 * drive(v) + dy, w, fontsize=12.5, ha="left" if v < 0.9 else "right")
+    ax.set(xticks=[0.04, 0.2, 1], xticklabels=["1/25", "1/5", "1"], xlabel="your body's noise", ylabel="drive: out above, home below (%)", title="Turn the noise down and\nthe wheel turns round")
+    ax.minorticks_off()
+    faint_grid(ax)
+    ax = axes[1]
+    for c in x.T[:40]:
+        ax.plot(t[::20], c[::20], color=BLUE, alpha=0.13, lw=1)
+    ax.plot(t, mid, color=ORANGE, lw=3)
+    ax.axvspan(0, 60, color="#eeeeee", lw=0, zorder=0)
+    ax.text(30, 41, "heart\nstopped", ha="center", color=SOFT, fontsize=12.5)
+    ax.set(xlabel="seconds", ylabel="how far from home (hops)", xlim=(-60, 300), title="Held at home, carried out,\nbrought back")
+    faint_grid(ax)
+    finish(fig, __file__, "Two different noises can hold you here while you're well, carry you out when you go quiet, and bring you home again", 74)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 95/02 -v`:
+
+```text
+A wheel that noise turns: what could carry you across, hold you here while you are well, and bring you back?
+drive, as a share of the free speed: well -0.45, as loud as the far side +0.00, silent +0.36
+while well: at home or one hop from it 83 % of the time
+heart stopped for 60 s: the drive points out from 23 s to 97 s, 37 s after the heart is going again
+  farthest, on average, 23 hops out at 97 s; home again at 159 s for the middle person, and by 300 s for 100 %
+rival, a far side always exactly as loud as you, 75 s with no wall: +0.3 hops on average, give or take 7. No direction
+how loud is the far side, as a share of a healthy body, and what follows
+   1.5: you'd be carried off while well
+     1: out for 120 s, then home
+   0.5: out for 101 s, then home
+   0.2: out for 75 s, then home
+  0.08: out for 49 s, then home
+  0.03: nothing would ever happen
+```
+
+![A wheel that noise turns: what could carry you across, hold you here while you are well, and bring you back?](../figures/95_both_sides_noisy/02_a_wheel_that_noise_turns.png)
+
+*Limits:* Which way the wheel's pawl leans and how loud the far side is are chosen. The size of a hop has no meaning in metres.
+
+</details>
+
+<details>
+<summary><b>Level 3: <code>03_a_little_noise_helps.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 3 - A little noise helps: for a listener with a threshold, perfect quiet is as bad as a roar.
+Status: [Proposed here] That a little noise can lift a faint signal over a threshold is established. A remote view helped that way is this study's play.
+
+MEASURED. How well people make out a picture under flickering noise hangs on how strong the noise is (Simonotto et al. 1997), and weak currents over
+the sight area lower the faintest contrast people can see, at the best strength and not at others (Potok et al. 2023, 28 people).
+BORROWED. A cell that fires when signal plus noise pass a threshold. How well firing tells signal from no signal has a peak.
+STRETCHED. The far side's own hum is the helping noise. As a dying body goes quiet it passes the best level once on the way out, and once
+more on the way home. Rival: a listener with no threshold, for whom less noise is always better (toy 94.5).
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.stats import norm  # noqa: E402
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _sides import FALL  # noqa: E402
+from _view import sky, strip  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, blank, faint_grid, finish  # noqa: E402
+
+FAINT = 0.6                      # the signal, as a share of the threshold: chosen, anything under 1 is too faint alone
+
+
+def tells(noise, signal=FAINT, limit=1.0):
+    """How well one cell's firing tells signal from none, in units of its own scatter."""
+    p, q = norm.sf((limit - signal) / noise), norm.sf(limit / noise)
+    return (p - q) / np.sqrt(np.maximum((p * (1 - p) + q * (1 - q)) / 2, 1e-300))
+
+
+def people_needed(p1, p2, power=0.8, alpha=0.01):
+    """Sessions a group to tell two hit rates apart, one-sided."""
+    z = norm.isf(alpha) + norm.isf(1 - power)
+    return int(np.ceil(z ** 2 * (p1 * (1 - p1) + p2 * (1 - p2)) / (p1 - p2) ** 2))
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    n = np.geomspace(0.02, 20, 4000)
+    d = tells(n)
+    best = n[d.argmax()]
+    print(f"a signal at {FAINT:.0%} of the threshold is told best when the noise is {best:.2f} of the threshold")
+    print("  how well, as a share of the best: " + ", ".join(f"noise {x:g}: {100 * tells(np.array([x * best]))[0] / d.max():.0f} %" for x in (0.1, 0.3, 0.5, 1, 2, 5, 25)))
+    print("  the best noise for other signals: " + ", ".join(f"{s:.0%} of the threshold: {n[tells(n, s).argmax()]:.2f}" for s in (0.3, 0.5, 0.8, 0.95)))
+    print("rival, no threshold: " + ", ".join(f"noise {x:g}: {1 / x:.1f} times" for x in (0.1, 0.5, 1, 2)) + " as good as at 1, and never a peak")
+
+    t = np.linspace(0, 160, 1601)
+    fall = np.interp(t, [0, 15, 30, 60, 135], [0, 0, -np.log(FALL), -np.log(FALL), 0])
+    ok = tells(best * 5 * np.exp(fall)) / d.max()                    # healthy noise put 5 times over the best, silence 5 times under it
+    up = np.flatnonzero((ok > 0.8) & (t < 60)), np.flatnonzero((ok > 0.8) & (t > 60))
+    print(f"a heart stopped for 60 s, with the best level half way between well and silent: good hearing from {t[up[0][0]]:.0f} to {t[up[0][-1]]:.0f} s and again "
+          f"from {t[up[1][0]]:.0f} to {t[up[1][-1]]:.0f} s. In the silence between, {100 * ok[(t > 31) & (t < 59)].mean():.1f} % of the best")
+    rate = (1188 / 3885, 0.277)
+    print(f"a test: give viewers a hiss at a level drawn by lot. To see {100 * rate[0]:.1f} % against {100 * rate[1]:.1f} % takes {people_needed(*rate):,} sessions a level; "
+          f"for 40 % against 30 %, {people_needed(0.4, 0.3):,}")
+
+    S, g = sky(1.0), rng(953)
+    light = FAINT * np.exp(-(S["theta"] / 22) ** 4)
+    film = []
+    for x in (0.12, 1.0, 5.0):
+        looks = 12 if quick else 30
+        film.append(np.mean([(light + x * best * g.standard_normal(light.shape) > 1) for _ in range(looks)], 0) * S["ok"])
+    film = np.array([f / max(f.max(), 1e-9) if f.max() > 0 else f for f in film])
+
+    fig = plt.figure(figsize=(12.5, 9.2))
+    gs = fig.add_gridspec(2, 6, height_ratios=[1.05, 1])
+    ax3 = [fig.add_subplot(gs[0, 2 * i:2 * i + 2]) for i in range(3)]
+    strip(ax3, film, S, range(3), ["too quiet: nothing gets through", "a little noise: there it is", "too loud: lost again"])
+    for a in ax3:
+        blank(a)
+    ax = fig.add_subplot(gs[1, :3])
+    x = np.geomspace(0.05, 25, 300)
+    ax.semilogx(x, 100 * tells(x * best) / d.max(), color=ORANGE, label="a listener with a threshold")
+    ax.semilogx(x, np.minimum(100 / x, 100), color=SOFT, ls="--", label="one without")
+    ax.set(xlabel="noise, as times the best level", ylabel="how well it hears (% of best)", xticks=[0.1, 1, 10], xticklabels=["0.1", "1", "10"], title="Perfect quiet is deaf")
+    ax.minorticks_off()
+    ax.legend(loc="lower center", fontsize=11)
+    faint_grid(ax)
+    ax = fig.add_subplot(gs[1, 3:])
+    ax.plot(t, 100 * ok, color=BLUE)
+    ax.axvspan(0, 60, color="#eeeeee", lw=0, zorder=0)
+    ax.text(45, 50, "heart\nstopped", ha="center", color=SOFT, fontsize=12)
+    ax.set(xlabel="seconds", ylabel="how well it hears (% of best)", title="Twice, in passing:\nonce out, once home")
+    faint_grid(ax)
+    finish(fig, __file__, "With a threshold, a little noise is what lets a faint thing through, and silence shuts it out", 74)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 95/03 -v`:
+
+```text
+A little noise helps: for a listener with a threshold, perfect quiet is as bad as a roar
+a signal at 60% of the threshold is told best when the noise is 0.51 of the threshold
+  how well, as a share of the best: noise 0.1: 0 %, noise 0.3: 15 %, noise 0.5: 57 %, noise 1: 100 %, noise 2: 71 %, noise 5: 30 %, noise 25: 6 %
+  the best noise for other signals: 30% of the threshold: 0.56, 50% of the threshold: 0.53, 80% of the threshold: 0.45, 95% of the threshold: 0.37
+rival, no threshold: noise 0.1: 10.0 times, noise 0.5: 2.0 times, noise 1: 1.0 times, noise 2: 0.5 times as good as at 1, and never a peak
+a heart stopped for 60 s, with the best level half way between well and silent: good hearing from 20 to 24 s and again from 87 to 110 s. In the silence between, 1.4 % of the best
+a test: give viewers a hiss at a level drawn by lot. To see 30.6 % against 27.7 % takes 4,995 sessions a level; for 40 % against 30 %, 452
+```
+
+![A little noise helps: for a listener with a threshold, perfect quiet is as bad as a roar](../figures/95_both_sides_noisy/03_a_little_noise_helps.png)
+
+*Limits:* The signal's strength and the threshold are chosen. Real cells have softer thresholds, which flattens the peak.
+
+</details>
+
+<details>
+<summary><b>Level 4: <code>04_two_halves_of_one_silence.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 4 - Two halves of one silence: cut a perfectly quiet thing in two and both sides are noisy, hottest at the cut.
+Status: [Proposed here] Both sides noisy and the whole silent is established and measured. A tunnel or a death made of it is this study's play.
+
+MEASURED. Six atoms in a row: every part looked warm and disordered while the whole stayed in one pure state (Kaufman et al. 2016). In 51
+trapped ions the noise of a piece had a temperature that varies from place to place, as theory asks (Joshi et al. 2023).
+BORROWED. The noise at a distance d from the cut has the temperature hbar c / (2 pi k d) (Unruh 1976; Bisognano & Wichmann 1975-76). In the
+simplest black hole with two outsides, the two noisy halves are joined by a neck as wide as the noise is strong (Maldacena 2001).
+STRETCHED. This side and the other are the two halves. The noise is not dirt on the window but the mark of the cut. Whoever holds on to a
+place on one side hears it, and whoever lets go hears nothing. Rival: the same two noises with no link. Then there is no neck.
+Run as linked AND touching, which is an extra assumption, because a neck that is only linked lets nobody through.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _account_tools import NEAR_DEATH, accounts  # noqa: E402
+from _common import C, HBAR, KB, np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _view import say, sky, strip, verdict  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+
+def ground(n):
+    """A chain of n places holding n/2 particles in its lowest, silent state: who shares with whom."""
+    k = np.arange(1, n // 2 + 1)
+    s = np.sqrt(2 / (n + 1)) * np.sin(np.pi * np.outer(np.arange(1, n + 1), k) / (n + 1))
+    return s @ s.T
+
+
+def disorder(c):
+    """Entropy in bits of a piece of that state."""
+    v = np.clip(np.linalg.eigvalsh((c + c.T) / 2), 1e-15, 1 - 1e-15)
+    return float(-(v * np.log2(v) + (1 - v) * np.log2(1 - v)).sum())
+
+
+def warmth(n):
+    """Temperature of the right half's noise at each link, from the state itself, and what theory asks."""
+    h = n // 2
+    v, w = np.linalg.eigh(ground(n)[h:, h:])
+    v = np.clip(v, 1e-15, 1 - 1e-15)
+    g = (w * np.log((1 - v) / v)) @ w.T
+    d = np.arange(1, h)
+    return d, 1 / (2 * np.abs(np.diag(g, 1))), 1 / (2 * n * np.sin(np.pi * d / n))
+
+
+def swing(n):
+    """How much the number of particles wobbles in each half, and in both together."""
+    c, h = ground(n), n // 2
+    left, right = (float(np.trace(a) - np.sum(a * a)) for a in (c[:h, :h], c[h:, h:]))
+    both = left + right - 2 * float(np.sum(c[:h, h:] ** 2))
+    return left, right, both
+
+
+def neck(x, S, linked=True):
+    """The neck from a fixed place: it fills arcsin(linked noise over the most the place allows)."""
+    a = np.degrees(np.arcsin(np.clip(x, 0, 1)))
+    return np.array([np.where(S["theta"] < q, 1.0, 0.02) * S["ok"] if linked and q > 0 else 0.0 * S["ok"] for q in a]), a
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    for n in (8, 40, 200):
+        c = ground(n)
+        print(f"a silent chain of {n:3d}: disorder of the whole {abs(disorder(c)):.2f} bits, of the left half {disorder(c[:n // 2, :n // 2]):.2f}, of the right half {disorder(c[n // 2:, n // 2:]):.2f}")
+    a, b, both = swing(200)
+    print(f"the noise: the count wobbles by {np.sqrt(a):.2f} on one side and {np.sqrt(b):.2f} on the other. Added together the wobble is "
+          f"{'nothing at all' if abs(both) < 1e-9 else format(both, '.2g')}. Unlinked it would be {np.sqrt(a + b):.2f}")
+    d, seen, want = warmth(16)
+    print("the noise is hottest at the cut: temperature by distance, from the state itself / from theory")
+    print("  " + ", ".join(f"{k}: {s:.3f}/{w:.3f}" for k, s, w in zip(d, seen, want)))
+    there = lambda m: HBAR * C / (2 * np.pi * KB * m)  # noqa: E731
+    print(f"in empty space, if you hold still beside such an edge: {1e3 * there(1.0):.2f} thousandths of a degree at 1 metre; as hot as your body at {1e6 * there(1.0) / 310:.1f} micrometres")
+
+    S = sky()
+    x = np.linspace(0.05, 0.95, 40)
+    film, edge = neck(x, S)
+    print(f"the linked noise rises, and the neck opens from {edge[0]:.0f} to {edge[-1]:.0f} degrees")
+    print(say("linked and touching", verdict(film, S)))
+    print(say("dull: the same noises, no link", verdict(neck(x, S, linked=False)[0], S)))
+    g, n, c = rng(954), 60 if quick else 300, sky(3.0)
+    hit = grow = 0
+    for _ in range(n):
+        v = verdict(neck(np.linspace(g.uniform(0, 0.3), g.uniform(0.3, 1), 40), c)[0], c)
+        hit, grow = hit + v["tunnel"], grow + v["grows"]
+    print(f"start and end by dice: {hit} of {n} make a tunnel, {grow} grow")
+
+    rows = accounts(NEAR_DEATH)
+    names = [k[:-2] for k in rows[0] if k.endswith("_T") and k != "sound_T"]
+    yes = {k: np.array([r[k + "_T"] == "y" for r in rows]) for k in [*names, "sound"]}
+
+    def link(k):
+        t = np.array([np.sum(yes["sound"] & yes[k]), np.sum(yes["sound"] & ~yes[k]), np.sum(~yes["sound"] & yes[k]), np.sum(~yes["sound"] & ~yes[k])]) + 0.5
+        return np.log(t[0] * t[3] / t[1] / t[2]), np.sqrt((1 / t).sum())
+    from scipy.stats import norm
+    lor, err = link("tunnel")
+    spot = 1 + sum(link(k)[0] > lor for k in names)
+    p = norm.sf(lor / err)
+    print(f"T3, a hum or rush with the tunnel: {len(rows)} accounts, {yes['sound'].sum()} tell of a sound, {yes['tunnel'].sum()} of a tunnel, {np.sum(yes['sound'] & yes['tunnel'])} of both; "
+          f"link {lor:+.2f}, p {p:.2f}, place {spot} of {len(names)}: {'PASSED' if lor > 0 and p < 0.05 and spot <= 6 else 'NOT PASSED'}")
+
+    fig = plt.figure(figsize=(12.5, 9.4))
+    gs = fig.add_gridspec(2, 10, height_ratios=[1.35, 1])
+    ax = fig.add_subplot(gs[0, :5])
+    k = np.arange(1, 60)
+    heat = 1 / (2 * 200 * np.sin(np.pi * k / 200))
+    ax.plot(k, heat, color=ORANGE)
+    ax.plot(-k, heat, color=BLUE)
+    ax.fill_between(k, 0, heat, color=ORANGE, alpha=0.2, lw=0)
+    ax.fill_between(-k, 0, heat, color=BLUE, alpha=0.2, lw=0)
+    ax.axvline(0, color=SOFT, ls="--", lw=1.2)
+    ax.text(-30, 0.075, "this side:\nnoisy", ha="center", color=BLUE, fontsize=14)
+    ax.text(30, 0.075, "the other side:\nnoisy", ha="center", color=ORANGE, fontsize=14)
+    ax.set(xticks=[0], xticklabels=["the cut"], yticks=[], ylim=(0, 0.17), title="Noise on both sides,\nloudest at the border")
+    ax = fig.add_subplot(gs[0, 5:])
+    ax.bar([0, 1, 2], [disorder(ground(200)[:100, :100]), disorder(ground(200)[100:, 100:]), 0.0], 0.6, color=[BLUE, ORANGE, SOFT])
+    ax.plot([1.7, 2.3], [0, 0], color=SOFT, lw=5)
+    ax.text(2, 0.07, "0", ha="center", fontsize=15)
+    ax.set_xticks([0, 1, 2], ["this side", "the other\nside", "both\ntogether"])
+    ax.set(ylabel="disorder (bits)", title="Put them together\nand the noise is gone")
+    faint_grid(ax)
+    strip([fig.add_subplot(gs[1, 2 * i:2 * i + 2]) for i in range(5)], film, S, [0, 10, 20, 30, 39], ["faint linked noise", "", "the neck opens", "", "strong linked noise"])
+    finish(fig, __file__, "Both sides can be noisy because they are two halves of one silence, and what joins them is the noise itself", 74)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 95/04 -v`:
+
+```text
+Two halves of one silence: cut a perfectly quiet thing in two and both sides are noisy, hottest at the cut
+a silent chain of   8: disorder of the whole 0.00 bits, of the left half 0.82, of the right half 0.82
+a silent chain of  40: disorder of the whole 0.00 bits, of the left half 1.28, of the right half 1.28
+a silent chain of 200: disorder of the whole 0.00 bits, of the left half 1.68, of the right half 1.68
+the noise: the count wobbles by 0.60 on one side and 0.60 on the other. Added together the wobble is nothing at all. Unlinked it would be 0.84
+the noise is hottest at the cut: temperature by distance, from the state itself / from theory
+  1: 0.160/0.160, 2: 0.081/0.082, 3: 0.055/0.056, 4: 0.042/0.044, 5: 0.035/0.038, 6: 0.031/0.034, 7: 0.029/0.032
+in empty space, if you hold still beside such an edge: 0.36 thousandths of a degree at 1 metre; as hot as your body at 1.2 micrometres
+the linked noise rises, and the neck opens from 3 to 72 degrees
+  linked and touching                          TUNNEL in 29 of 40 frames, light radius 2.8 to 44.2 deg, grows
+  dull: the same noises, no link               no tunnel (no light; 0 of 40 frames pass)
+start and end by dice: 300 of 300 make a tunnel, 266 grow
+T3, a hum or rush with the tunnel: 87 accounts, 9 tell of a sound, 25 of a tunnel, 4 of both; link +0.78, p 0.13, place 11 of 24: NOT PASSED
+```
+
+![Two halves of one silence: cut a perfectly quiet thing in two and both sides are noisy, hottest at the cut](../figures/95_both_sides_noisy/04_two_halves_of_one_silence.png)
+
+*Limits:* The chain is a textbook toy and not a brain. The neck and its touching sides are borrowed from the mathematics of black holes, where only the link has been worked out for real atoms.
+
+</details>
+
+<details>
+<summary><b>Level 5: <code>05_two_sheets_of_dots.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 5 - Two sheets of dots: each side pure noise, and a light when you lay them together.
+Status: [Proposed here] Splitting a picture into two sheets that say nothing apart is established (Naor & Shamir 1994). Two sides of a tunnel as two sheets is this study's play.
+
+MEASURED. It works with printed sheets, and needs nothing but laying one on the other.
+BORROWED. Toss a coin for every spot of the first sheet. Make the second the same where the picture is dark and the opposite where it is light.
+STRETCHED. This is the strongest reading of "on the other side it's the opposite": its noise is ours, turned over. Neither side can know it
+alone, however long it looks. For two viewers of one hidden target it gives another kind of test: their mistakes should match.
+Rival: two sheets with no link, and viewers who only share habits.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.stats import binom  # noqa: E402
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _view import sky, verdict  # noqa: E402
+from _weird import ORANGE, blank, faint_grid, finish  # noqa: E402
+
+PICTURES = 16                                     # section 61's sixteen balanced pictures
+
+
+def sheets(picture, linked, g):
+    """Two sheets of black (1) and clear (0) spots. A share `linked` of the spots follows the rule and the rest are tossed afresh."""
+    one = g.integers(0, 2, picture.shape)
+    other = np.where(picture, 1 - one, one)
+    return one, np.where(g.random(picture.shape) < linked, other, g.integers(0, 2, picture.shape))
+
+
+def bits(a, b):
+    """Shared information between two yes/no pictures, in bits a spot."""
+    p = np.histogram2d(a.ravel(), b.ravel(), bins=2)[0] / a.size
+    q = p.sum(1, keepdims=True) * p.sum(0, keepdims=True)
+    return float(np.sum(p[p > 0] * np.log2(p[p > 0] / q[p > 0])))
+
+
+def sessions(p0, p1, alpha=0.01, power=0.8):
+    """Fewest double sessions, and the pass mark, to tell an agreement rate p1 from p0."""
+    for n in range(10, 20000, 10):
+        mark = int(binom.isf(alpha, n, p0)) + 1
+        if binom.sf(mark - 1, n, p1) >= power:
+            return n, mark
+    return None, None
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    g, size = rng(955), 160 if quick else 400
+    y, x = np.mgrid[-1:1:size * 1j, -1:1:size * 1j]
+    light = np.hypot(x, y) < 0.42
+    a, b = sheets(light, 1.0, g)
+    apart = np.mean([bits(a, light), bits(b, light)])
+    print(f"black spots: {100 * a.mean():.1f} % of one sheet and {100 * b.mean():.1f} % of the other. What either tells about the picture: {apart:.4f} bits a spot")
+    print(f"  what both tell together: {bits((a != b).astype(int), light):.3f} bits a spot, all there is ({bits(light, light):.3f})")
+    print("when only a share of the spots is linked, how bright the light is against its surround")
+    for share in (1.0, 0.5, 0.2, 0.05, 0.0):
+        p, q = sheets(light, share, g)
+        d = p != q
+        print(f"  {share:4.0%} linked: {d[light].mean() - d[~light].mean():+.2f}")
+
+    S, film, ragged = sky(), [], []
+    for r in np.linspace(3, 45, 40):
+        p, q = sheets(S["theta"] < r, 1.0, g)
+        film.append((p != q) * S["ok"])
+        p, q = sheets(S["theta"] < r, 0.0, g)
+        ragged.append((p != q) * S["ok"])
+    print(f"as a film: linked sheets {'make' if verdict(np.array(film, float), S)['tunnel'] else 'make no'} tunnel, unlinked ones {'make' if verdict(np.array(ragged, float), S)['tunnel'] else 'make no'} tunnel")
+
+    luck = 1 / PICTURES
+    print(f"two sealed viewers, {PICTURES} even pictures: by luck they choose the same one in {100 * luck:.2f} % of double sessions")
+    for link in (0.3, 0.2, 0.1, 0.05):
+        p = luck + link * (1 - luck)
+        n, mark = sessions(luck, p)
+        print(f"  if {link:.0%} of their choices are linked: the same one {100 * p:.1f} % of the time, {n} double sessions, pass at {mark}")
+    print("  their hits on the target can stay at luck all the while: the link is with each other, and no message passes")
+    g2, n = rng(9550), 20000
+    habit = np.r_[0.16, np.full(15, 0.84 / 15)]
+    v, w = g2.choice(16, n, p=habit), g2.choice(16, n, p=habit)
+    print(f"habits, if both like one picture ({habit[0]:.0%} instead of {luck:.1%}): the same one in {100 * np.mean(v == w):.1f} % of sessions, "
+          f"and in {100 * np.mean(v == np.roll(w, 1)):.1f} % when each is set against the other's NEXT session. A true link shows only in the first")
+
+    fig, axes = plt.subplots(1, 4, figsize=(14, 5.6), gridspec_kw={"width_ratios": [1, 1, 1, 1.15]})
+    m = 110
+    y, x = np.mgrid[-1:1:m * 1j, -1:1:m * 1j]
+    small = np.hypot(x, y) < 0.42
+    p, q = sheets(small, 1.0, rng(9551))
+    for ax, im, name in zip(axes, (p, q, 1 - (p != q)), ("this side", "the other side", "laid together")):
+        ax.imshow(im, cmap="gray_r", vmin=0, vmax=1, interpolation="nearest")
+        ax.set_title(name, loc="center", fontsize=16)
+        blank(ax)
+    ax = axes[3]
+    links = np.array([0.05, 0.1, 0.2, 0.3])
+    ax.loglog(100 * links, [sessions(luck, luck + s * (1 - luck))[0] for s in links], "o-", color=ORANGE, ms=8)
+    ax.set(xticks=[5, 10, 20, 30], xticklabels=["5", "10", "20", "30"], yticks=[30, 100, 300, 1000], yticklabels=["30", "100", "300", "1,000"], ylim=(15, 1500), xlabel="how strongly two viewers\nare linked (%)", ylabel="double sessions needed", title="A fair test")
+    ax.minorticks_off()
+    ax.set_box_aspect(1)
+    faint_grid(ax)
+    finish(fig, __file__, "Each sheet is only noise. The light is in how they match", 90)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 95/05 -v`:
+
+```text
+Two sheets of dots: each side pure noise, and a light when you lay them together
+black spots: 50.0 % of one sheet and 50.0 % of the other. What either tells about the picture: 0.0000 bits a spot
+  what both tell together: 0.579 bits a spot, all there is (0.579)
+when only a share of the spots is linked, how bright the light is against its surround
+  100% linked: +1.00
+   50% linked: +0.50
+   20% linked: +0.20
+    5% linked: +0.05
+    0% linked: +0.00
+as a film: linked sheets make tunnel, unlinked ones make no tunnel
+two sealed viewers, 16 even pictures: by luck they choose the same one in 6.25 % of double sessions
+  if 30% of their choices are linked: the same one 34.4 % of the time, 20 double sessions, pass at 5
+  if 20% of their choices are linked: the same one 25.0 % of the time, 40 double sessions, pass at 8
+  if 10% of their choices are linked: the same one 15.6 % of the time, 100 double sessions, pass at 13
+  if 5% of their choices are linked: the same one 10.9 % of the time, 380 double sessions, pass at 36
+  their hits on the target can stay at luck all the while: the link is with each other, and no message passes
+habits, if both like one picture (16% instead of 6.2%): the same one in 7.3 % of sessions, and in 7.1 % when each is set against the other's NEXT session. A true link shows only in the first
+```
+
+![Two sheets of dots: each side pure noise, and a light when you lay them together](../figures/95_both_sides_noisy/05_two_sheets_of_dots.png)
+
+*Limits:* The sheets are perfect coins. For viewers, a link is modelled as sharing the whole choice now and then, which is the kindest form.
+
+</details>
+
+## 96. Lives that leak
+
+**Status: Speculative.** Waves that stay put in an uneven medium, levels that cross, and the mathematics of chains and worn paths are **Established**. That a life is any of these things is this study's play. Every model, mark and score is **Proposed here**.
+
+### Plain summary
+
+The author thinks that lives could leak into one another, if the rest of the picture is right, in children and in adults ([section 59](#59-speculation-from-the-author), statement 15). This section builds five versions of that, near death among them, and asks what a real leak would leave behind. Nothing here shows that lives leak.
+
+- **A leak can come out by itself.** Put many lives in one uneven thing and nobody has to type a leak in. Most lives stay sealed. A few pairs end up half each other. That is how the best cases are told: rare, strong, and about one person.
+- **Near death is the best place for it.** Loosen a life's hold, bring it back at a middling speed, and 86 % of the model's travellers return with a quarter or more of someone else in them, against 17 % of those who stayed at home. It doesn't wear off.
+- **The trouble is not the leak. It is the dead.** In every version the living leak into each other first. Of more than 2,000 children's cases on file, fewer than 1 in 50 are of someone who was still alive when the child was born.
+- **That trouble has a loophole.** Nobody looks for a living match. If lives leak, some children who "remember a past life" should be describing a living stranger.
+- **No single sign gives a leak away.** Four kinds of care together would, and 111 cases would be enough if 3 in 10 are real. No study has done all four.
+- **What adults find under hypnosis is mostly what they were told to find.** In one experiment 85 % found a past life when told it was exciting, and 10 % when told it was nonsense.
+
+None of the five versions is still standing. Four work with a catch and one failed.
+
+### The author's idea
+
+The author's view is one fundamental thing beneath the normal laws, with consciousness a small sliver of it ([section 59](#59-speculation-from-the-author)). If lives come out of one thing, they might not be perfectly apart. The models below are this study's pictures of that. None of them is the author's theory.
+
+**No receiver here.** In all five, two lives are parts of one thing. Nothing is sent out and nothing is picked up, by a brain or by anything else. That keeps to the author's view, and it is what sets these models apart from most of their neighbours.
+
+### Who had similar ideas
+
+- **William James (1909)** wrote of a common consciousness "against which our individuality builds but accidental fences, and into which our several minds plunge as into a mother-sea". It is the nearest old neighbour. James also thought of the brain as letting a wider mind through, which the author doesn't.
+- **Rupert Sheldrake** says in an interview that people might tune in to the memories of someone who has died, and that this wouldn't make them that person. The second half is the author's leak. The tuning isn't.
+- **Chari, Rhine and Rogo** put some past-life cases down to extrasensory perception, and **Braude** and **Sudduth** to psychic ability in the living.
+- **Bruce Greyson**, in a paper of 2021, suggests that lives may be lived at the same time and not in a row, because people near death speak of time standing still. That is close to our first version, and it meets the same trouble with the living.
+- **A program by another AI**, seen before this was built, has shared cores and a leak. Its leak is typed in and then found again, so it can't show anything. Here the leak has to come out by itself.
+
+New here, as far as a short search found: lives as held waves, the crossing and coming back for near death, and the argument about the living.
+
+### Core formula
+
+**1. Two lives in one sheet.** Two held waves with tones $\delta$ apart, touching with strength $J$, share on average
+
+$$s=\frac{2J^2}{\delta^2+4J^2}$$
+
+- $s$: how much of one life is the other. It is never above a half, and it is exactly as large in both directions. A share of 25 % needs $\delta\le2J$ and a share of 1 % needs $\delta\le14J$, so about **1 in 7** of those that leak at all leak strongly, whatever $J$ is.
+
+**2. Out past another life, and back.** With $v$ the speed at which the hold loosens,
+
+$$P=e^{-2\pi J^2/v},\qquad s_{\mathrm{back}}=2P(1-P)$$
+
+- $P$: the chance to pass another life without noticing. Too fast gives $P=1$ and too slow gives $P=0$. Both bring you back as you were. In between you don't come back whole.
+
+**3. How open can the living be?** If what a life leaves fades in $T$ years, and newborn lives are open for their first $w$ years,
+
+$$\text{share of living donors}=\frac{2w}{2w+T}$$
+
+**4. What one person costs.** To point at one of $N$ people takes $\log_2N$ bits: 14.4 for the 21,000 who died within reach of a search ([section 66](#66-is-there-such-a-thing-as-death)).
+
+### The five versions
+
+The marks were fixed before any program existed (`data/section96_fixed_rules.md`). The fingerprint (SHA-256) taken then begins 95adb2667f123808. Three quoted private messages have been taken out since, so the file here gives another. M1: the leak comes out by itself and a dull twin has none. M2: strong leaks happen and come mostly from one life. M3: at least 90 % come from lives that are over. M4: enough can pass to point to one person. M5: if the model has a clock, the published gaps fit one clock.
+
+| Version | M1 | M2 | M3 | M4 | M5 | Verdict |
+|---|---|---|---|---|---|---|
+| **One sheet**, all lives present at once | yes | yes | **no** | can't say | no clock | ◐ works, with a catch |
+| **A mark that fades** | yes | yes | **no** | can't say | **no** | ✕ didn't hold up |
+| **The hold loosens** near death | yes | yes | **no** | can't say | no clock | ◐ works, with a catch |
+| **A door** between two parts of one chain | yes | can't say | can't say | **no** | no clock | ◐ works, with a catch |
+| **Worn paths** | yes | **no** | can't say | only if few share them | no clock | ◐ works, with a catch |
+
+The marks are kind. By their letter the door earns its half, though it can't carry anything that people report.
+
+**1. One sheet.** Each of 900 lives is a wave held in its own place. Two share only if their tones nearly agree. With tones 300 touches apart, half of all lives are under 0.5 % someone else, 6.4 % are a quarter or more, and for 98 % of those one donor gives at least half (toy 96.1). The donor is a near twin: its tone is about 100 times closer than an ordinary neighbour's. How rare this is depends on a number that we are free to choose, so rarity is no evidence.
+
+**2. A mark that fades.** A life leaves something behind that fades in 10 years. Only 1 % of strong leaks came from a life that was over. With 50 years it was 26 %, and with a thing that never forgets 48 %, but then the leaks turned into mixtures of many people (toy 96.2). Lives also filled up slowly: 4.5 % someone else before age 7 and 12.0 % after 30. Children are said to do the opposite, and adults to do it too.
+
+**3. The hold loosens.** This is the version for near-death experiences. At the far point most of the traveller is elsewhere. What comes back depends on the speed and on how far out it went: loosen the hold by a tenth of its range and it does little more than staying at home would, by half of it and more than 80 % come back changed (toy 96.3). Two things follow that could be checked: **closer to death should mean more past lives**, and the change should be lasting.
+
+**4. A door.** In the consciousness-first picture of [section 84](#84-what-consciousness-is-one-term-further) two lives are two small parts of one chain. All that the second can learn of the first is its last moment, 0.08 bits in the middle case and never more than 2. About anything earlier it learns exactly nothing (toy 96.4). It would take 8 perfect crossings to point at one person. A whole with no memory can't leak a life.
+
+**5. Worn paths.** So let the whole be worn by use, as grass is. Then habits pass: how often each way was taken. The order never does. Left, left, right and right, left, left leave the same wear. **What could come through is a taste, a fear or a skill, and never a story with dates.** With nobody else on the paths, 10 shared habits point to one person. With 50 others before, it takes 52,018, because nobody can say whose habit it was.
+
+### Why only the dead?
+
+**[P]** This is the strongest thing against the idea, and it came from the toys and not from a critic. Any thing that two lives share, the living share now. Whatever lets a dead person's life into a child lets a living neighbour's in sooner, because a living one is still there at full strength. All lives present at once makes it worse: then half the donors haven't been born yet.
+
+**What the files say.** **[C]** Greyson's paper of 2021 gives 37 cases in the University of Virginia's files where the person died *after* the child was born, out of more than 2,000. The mark for a timeless leak was 10 %. It got under 2 %. **Not passed.**
+
+**A way out, tried after seeing this.** Let a life be open only at its start. Half the gaps in the files are under 15 months, so the marks would have to fade in about 1.8 years. Then a child open until age 5 would mostly pick up other children, 85 %. To get down to what the files show, a life could be open for only **6 days**. So if this is right the door is shut within a week of whenever a life begins, and it opens again only when the hold loosens near death. That would leave adults who were never close to death without an explanation.
+
+**The loophole.** **[P]** Families and researchers look for the match among the dead, because that is what "past life" means. A child who described a living stranger would be written down as unsolved. In the United States 80 % of cases are (Cook et al. 1983, through the Psi Encyclopedia). We found no report of anyone searching among the living.
+
+**One clock doesn't fit either.** **[C]** The middle time between the two lives is 4 months among the Haida, 8 among the Druze, 12 in India, 16 in Sri Lanka, 21 in Burma, 34 among the Igbo and 141 in the United States (Stevenson 1986, through the same source). That is 35 times from end to end, and the mark allowed 3. Physics would not know which people it was in. Customs of believing and searching would. Under hypnosis, too, the gap between lives follows what the hypnotist believes (Spanos et al. 1991, as told in a later paper).
+
+### Children, adults and near death: what has been counted
+
+| Who | How many | What was found |
+|---|---|---|
+| Children, northern India | **[C]** about 1 in 450 people | 19 cases, 16 of them matched to someone (Barker & Pasricha 1979) |
+| Adults asked in surveys | **[C]** 2 % to 10 % | Iceland and Virginia. Nobody checked the claims (Haraldsson 2011) |
+| Adults in Brazil | **[C]** 402 who claim it | first memory at about 20 on average, without hypnosis. Nothing was checked (Carvalho, Tucker & Moreira-Almeida 2025) |
+| Students under hypnosis | **[E]** 35 of 110 | found a past life, often with its history wrong (Spanos et al. 1991) |
+| People near death, interviewed | **[C]** 1 of 14 | saw past lives. 3 of 14 had a sense of having lived before (Wells 1993) |
+| People near death, the first book | **[C]** 0 of 50 | (Moody 1975, as Gibbs 2025 gives it) |
+| People near death, a public site | **[C]** over 50 of 3,598 | mention previous lives, 1.4 % (Gibbs 2025) |
+
+**Adults: how far does suggestion go?** A long way, for hypnosis. **[E]** Of 60 students, 17 of 20 found a past life when told that it was exciting, 12 of 20 when told that it might not work, and 2 of 20 when told that it was nonsense (Baker 1982). Luck gives a gap that wide between the first and last groups about once in 300,000 tries. **[E]** In 64 Korean men it was how easily they could be hypnotised that decided it, and not whether they believed (Pyun & Kim 2009). **[E]** Adults who report past lives also make more mistakes about where a memory came from: they take a name seen earlier for a famous one (Peters et al. 2007), and recall words that were never on the list (Meyersburg et al. 2009, 15 against 15).
+
+**What suggestion doesn't reach.** **[C]** Most adults in the Brazilian survey weren't hypnotised. **[E]** Thirty Lebanese children with such memories were no more suggestible than thirty without, though they daydreamed and drifted off more (Haraldsson 2003). Being open to a mistake isn't proof of one. But nobody has checked the adults' claims in a way that could tell.
+
+**Near death: nobody has made the count that matters.** People do come back with them. **[C]** One pilot study describes 10 people, picked for having them, whose past-life memories began or grew stronger afterwards (Matlock 2025). **[C]** Greyson tells of two: one with nothing that could be checked, and one whose match was suggested by a psychic and then found by a daughter. No study compares people near death who had an experience with people as near who didn't, and none asks whether being closer to death matters. So two of our tests, fixed beforehand, **could not be run**. A fair count needs 342 people in each group to see 16 % against 8 %.
+
+### What a real leak would leave behind
+
+Made-up cases of 15 statements were drawn from luck, from things heard, from words that drift toward the person afterwards, from a searcher who takes the best match of 21,000, and from a leak. Five signs had been picked beforehand.
+
+**[P]** **Not one of the five is enough alone.** Private details as good as public ones: luck does that too. Right person ahead of 20 others: hearsay does it. A clear lead over the next best: the searcher's choice does it better. And the choice alone makes 76 % of statements right, which is what the published cases have, 77 %.
+
+**[P]** **Four kinds of care together leave nothing else** (toy 96.5). The first is to hide the right person among 20 who also died, and count how often that person is picked. Luck gives 5 %. The other three are added one after another.
+
+| Cause | As usually done | Words sealed first | Private ones only | Searched with other words |
+|---|---|---|---|---|
+| Luck | 4 % | 4 % | 4 % | 4 % |
+| Suggestion | 69 % | **5 %** | 5 % | 5 % |
+| Things heard | 64 % | 64 % | **4 %** | 5 % |
+| The searcher's choice | 100 % | 100 % | 81 % | **4 %** |
+| **A leak** | 73 % | 74 % | 48 % | **48 %** |
+
+"Searched with other words" was added after the first runs, when the three planned steps let the searcher's choice through. It means: find the person with the public statements, then test with the private ones.
+
+**The fair test.** **[P]** Write the words down before anyone searches. Split them into what a stranger could have heard and what only the family knew. Search with the first, and include the living. Give a judge who knows nothing the second, with 20 people who fit equally well. If 30 % of cases are real it takes **111 cases, and 15 right is a pass**. If 10 % are, 694. If 3 % are, 6,261. Only 33 cases with words written down first have been published.
+
+### Extrapolated properties
+
+- **[S]** **You are somebody's other half.** If one sheet is right the sharing is even. Whoever remembers being someone else is being remembered by them. Somewhere a person has unexplained pictures of your kitchen. *Wrong if* matched people are found and the memories only ever run one way.
+- **[S]** **The one you leak into isn't near you. They are like you.** The donor is the one whose tone is nearly yours. Past-life matches would then be found by temperament and not by village. *Wrong if* matches keep turning up within 25 km, as they do now, once the whole country is searched.
+- **[S]** **Dying slowly mixes, dying fast seals.** A sudden stop and return should leave you yourself. A long drift out and back should leave someone else's memories in you. *Wrong if* past lives are as common after a 20-second collapse as after days in intensive care.
+- **[S]** **Fears travel, facts don't.** If the whole is only worn by use, a child could get a dead sailor's dread of water, and could never get the ship's name. Every correct name would count against this version. *Wrong if* sealed names come out right.
+- **[S]** **A crowd of the dead is nobody.** About 93 % of everyone who ever lived is dead. If all of them wore the same paths, what comes up in you from below is human nature, with no one's name on it. That would be a leak from every life at once, and we would call it instinct.
+
+### Predictions and falsifiers
+
+- **[P]** **The living leak too.** Search the unsolved cases among the living as well. **Falsifier of every version with a shared thing:** 20 cases pass the fair test and none is of a living person. That would put the living under 14 % of donors.
+- **[P]** **Closer to death, more past lives.** **Falsifier of the loosened hold:** among 342 people near death with an experience and 342 without, past-life claims are as common in both, or don't rise with how close the body came.
+- **[P]** **It lasts.** **Falsifier:** past-life memories that began near death are mostly gone in the same people ten years later.
+- **[P]** **No change with what people are told.** A leak can't hear the hypnotist. **Falsifier of hypnosis as a way to it:** already met, 85 % against 10 %.
+- **[P]** **One clock.** **Falsifier of a fading mark:** the gaps between lives differ from people to people by more than 3 times. Already met, 35 times.
+
+### Evidence for
+
+- **Peer-reviewed.** **[E]** Waves of matter stop and stay put in an uneven medium (Billy et al. 2008; Roati et al. 2008, both read through a review).
+- **Peer-reviewed.** **[E]** A level moved past another and back ends up changed most often at a middling speed (Shevchenko, Ashhab & Nori 2010 [review]).
+- **Peer-reviewed.** **[C]** In 33 cases a child's words were written down before the match was found, and the two families were strangers in all of them. About 77 % of statements were right, the same as in the others (Schouten & Stevenson 1998, read second-hand).
+- **First-person report.** **[C]** Past-life memories are told by children, by adults without hypnosis, and by some people after a near-death experience.
+
+### Criticism
+
+- **[P]** **The living.** See above. Nothing in this section gets round it except by assuming a door that is open for days.
+- **[E]** **Nobody has found such a thing.** No experiment shows that two brains share a medium of this kind. The real waves that do this are atoms near absolute zero and electrons in bad metals.
+- **[P]** **A tone is only a word here.** What about a person would be their "tone" isn't said, so "near twins leak" can't be tested yet.
+- **[P]** **One life is one number in toys 1 to 3.** So they can't show that a *memory* passes, only that something does.
+- **[P]** **How rare a leak is was free to choose.** One in 450 takes one setting, and so would one in ten.
+- **[E]** **The counts come mostly from believers in the question,** and several were read through an encyclopedia run by a society for psychical research.
+- **[P]** **The leak in toy 5 is put in by hand.** That toy only asks what one would look like, and its answer depends on how ordinary the statements are, which was chosen.
+- **[P]** **Guesses made beforehand:** 2 right, 2 partly, 1 wrong. The wrong one matters most. We had guessed that a mark would leak only from the past.
+
+### Constraint ledger
+
+| Keeps | Bends | Cost of the bend |
+|---|---|---|
+| F1 to F6 for the door and the worn paths, read as mathematics about moments and not about brains | F3 and F5, if what leaks changes what a brain remembers or says | something has to act on a brain and leave a trace in its energy or odds. Section 51 gives the limits |
+| F1 to F6 as toys for the sheet, the mark and the loosened hold | F1 and F2, if all lives are present at once and one not yet begun can be remembered | news from the future, which no experiment has shown |
+
+### In light of the others
+
+**What only this section says.** If lives can leak, the question isn't how the dead get in. It is why the living don't.
+
+**What it shares.** [Section 66](#66-is-there-such-a-thing-as-death) has the children's cases, and its sum for how far luck goes is used here. Section 84 has lives as slivers, where two slivers can't tell that the other is there; here the same mathematics says how little could pass between them. Section 51 limits what could push a brain. Section 68 has the accounts of people near death, whose table has no column for past lives.
+
+**Where it conflicts.** With section 66, which takes the children's cases as a sign that a *person* goes on. A leak needs nobody to go on. With [section 9](#9-consciousness-first-theories), if its chains have no memory: then no life could leak into another at all.
+
+**Beside the author's view.** It fits easily with one thing beneath everything. It adds something the author hasn't said, that the living would be mixed as well. The author's split between consciousness and self-awareness helps it: what leaks could be experience, with no self attached, and the child supplies the "I".
+
+### Toys
+
+| Level | File | What it shows |
+|---|---|---|
+| 1 | [`01_lives_in_one_sheet.py`](../toys/96_lives_that_leak/01_lives_in_one_sheet.py) | Many lives in one thing: most are sealed, and a few are half somebody else. |
+| 2 | [`02_which_way_in_time.py`](../toys/96_lives_that_leak/02_which_way_in_time.py) | Why only the dead? A shared thing lets the living in first. |
+| 3 | [`03_when_the_hold_loosens.py`](../toys/96_lives_that_leak/03_when_the_hold_loosens.py) | Near death the hold loosens: out past other lives, and back with part of one. |
+| 4 | [`04_through_the_door.py`](../toys/96_lives_that_leak/04_through_the_door.py) | What can get through: a last word, a habit, never a story. |
+| 5 | [`05_leak_or_something_ordinary.py`](../toys/96_lives_that_leak/05_leak_or_something_ordinary.py) | A leak against luck, hearsay, suggestion and the searcher's own choice. |
+
+<details>
+<summary><b>Level 1: <code>01_lives_in_one_sheet.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 1 - Many lives in one thing: most are sealed, and a few are half somebody else.
+Status: [Proposed here] That waves in an uneven medium stay put, and that near-equal neighbours share, is established. That a life is such a wave is this study's play.
+
+MEASURED. Waves in an uneven medium stop spreading and stay where they are (Anderson; seen directly in cold atoms by Billy et al. 2008 and Roati et al. 2008).
+BORROWED. Two such waves whose tones nearly agree share each other completely, however weak the touch between them (Mott's resonant pairs).
+STRETCHED. Each of 900 lives is one place on a sheet, with a tone of its own, touching four others. Nobody tells the program who leaks into whom:
+the shares are worked out from the whole sheet at once. Dull twin: the same lives, touching nothing.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from _common import left_over, np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _weird import BLUE, INK, ORANGE, SOFT, blank, faint_grid, finish  # noqa: E402
+
+SIDE = 30
+STRONG = 0.25                     # fixed beforehand: a quarter or more from elsewhere
+
+
+def sheet(width, touch, r, side=SIDE):
+    """Tones drawn evenly from a range, and the table of who touches whom (edges joined round)."""
+    n = side * side
+    tone = r.uniform(-width / 2, width / 2, n)
+    table, at = np.diag(tone), np.arange(n).reshape(side, side)
+    for axis in (0, 1):
+        a, b = at.ravel(), np.roll(at, -1, axis).ravel()
+        table[a, b] = table[b, a] = touch
+    return tone, table
+
+
+def shares(table):
+    """Row i: where what is in life i came from, averaged over all time."""
+    v = np.linalg.eigh(table)[1] ** 2
+    return v @ v.T
+
+
+def look(width, touch, draws, offset):
+    """Foreign share, the largest donor's part of it, and how far apart the two tones are, for every life."""
+    out = []
+    for k in range(draws):
+        tone, table = sheet(width, touch, rng(offset + k))
+        p = shares(table)
+        twoway = float(abs(p - p.T).max())
+        np.fill_diagonal(p, 0)
+        foreign, donor = p.sum(1), p.argmax(1)
+        map_ = tone.reshape(SIDE, SIDE)
+        beside = np.sort([abs(map_ - np.roll(map_, d, axis)).ravel() for axis in (0, 1) for d in (1, -1)], 0)
+        out.append(np.array([foreign, p.max(1), abs(tone - tone[donor]), beside[1:3].mean(0)]))
+    return np.concatenate(out, 1), twoway
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    alone = look(300, 0.0, 1, 9900)[0]
+    print(f"dull twin, lives that touch nothing: largest foreign share {left_over(alone[0].max())}")
+    widths = (20, 80, 300, 1000) if quick else (10, 20, 40, 80, 150, 300, 600, 1000)
+    print("how uneven   middle life   strong leaks   one donor gives half or more   strong, of all above 1 %")
+    rows = []
+    for w in widths:
+        (f, top, apart, near), twoway = look(w, 1.0, 1 if quick else 8, 9901)
+        s = f >= STRONG
+        rows.append((w, s.mean()))
+        print(f"{w:10d} {100 * np.median(f):11.2f} % {100 * s.mean():11.1f} % {100 * (top[s] >= f[s] / 2).mean():25.0f} % {s.sum() / (f > 0.01).sum():22.2f}")
+        if w == 300:
+            keep = f, top, apart, near, s
+    f, top, apart, near, s = keep
+    print(f"the pair sum: a share of 1 % needs tones within {np.sqrt(2 / 0.01 - 4):.0f} touches, one of 25 % within {np.sqrt(2 / 0.25 - 4):.0f}. So 1 in {np.sqrt(196) / 2:.0f} of those that leak at all is strong")
+    print(f"at 300, a strong donor's tone is {np.median(apart[s]):.1f} away in the middle case, an ordinary neighbour's {np.median(near):.0f}: {np.median(near) / np.median(apart[s]):.0f} times closer")
+    print(f"two-way: what A has of B, less what B has of A, is at most {left_over(twoway)}")
+    rate = 16.0
+    print(f"strong leaks go as {rate:.0f} over the unevenness once it is large: at 1000 that is {100 * rate / 1000:.1f} %, found {100 * rows[-1][1]:.1f} %")
+    print(f"one life in 450, as counted in northern India, would take an unevenness of {rate * 450:,.0f} touches. That number is free, so the rarity is no evidence")
+
+    tone, table = sheet(300, 1.0, rng(9990))
+    p = shares(table)
+    np.fill_diagonal(p, 0)
+    foreign = p.sum(1)
+    fig, ax = plt.subplots(1, 2, figsize=(13, 6.6), gridspec_kw={"width_ratios": [1, 1.05]})
+    y, x = np.divmod(np.arange(SIDE * SIDE), SIDE)
+    ax[0].scatter(x, y, s=34, c="#dbe6f3", lw=0)
+    strong = foreign >= STRONG
+    for i in np.flatnonzero(strong):
+        j = p[i].argmax()
+        if abs(x[i] - x[j]) < 3 and abs(y[i] - y[j]) < 3:
+            ax[0].plot([x[i], x[j]], [y[i], y[j]], color=ORANGE, lw=3, zorder=1)
+    ax[0].scatter(x[strong], y[strong], s=70, c=ORANGE, lw=0, zorder=2)
+    ax[0].set_aspect("equal")
+    blank(ax[0])
+    ax[0].set_title(f"900 lives: {strong.sum()} are a quarter or more someone else")
+    grid = np.geomspace(0.001, 0.5, 200)
+    ax[1].loglog(100 * grid, [100 * (f > g).mean() for g in grid], color=BLUE, lw=3, label="the sheet")
+    ax[1].loglog(100 * grid, 100 * 8 / 300 * np.sqrt(np.maximum(2 / grid - 4, 1e-9)), color=SOFT, ls="--", label="the pair sum, by hand")
+    ax[1].axvspan(25, 50, color=ORANGE, alpha=0.15, lw=0)
+    ax[1].text(24, 1.15, "strong", color=INK, ha="right", fontsize=12)
+    ax[1].set(xlim=(0.1, 50), ylim=(1, 100), xlabel="how much of a life came from elsewhere (%)", ylabel="lives with at least that much (%)", title="Mostly faint, sometimes half")
+    ax[1].set_xticks([0.1, 1, 10, 50], ["0.1", "1", "10", "50"])
+    ax[1].set_yticks([1, 10, 100], ["1", "10", "100"])
+    ax[1].minorticks_off()
+    ax[1].legend(loc="lower left")
+    faint_grid(ax[1])
+    finish(fig, __file__, "If lives share one uneven thing, most are sealed and a few pairs are half each other", 78)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 96/01 -v`:
+
+```text
+Many lives in one thing: most are sealed, and a few are half somebody else
+dull twin, lives that touch nothing: largest foreign share rounding only
+how uneven   middle life   strong leaks   one donor gives half or more   strong, of all above 1 %
+        10       90.89 %       100.0 %                         0 %                   1.00
+        20       63.47 %        91.2 %                        10 %                   0.91
+        40       29.44 %        55.2 %                        49 %                   0.55
+        80        7.87 %        25.6 %                        81 %                   0.28
+       150        2.12 %        13.0 %                        93 %                   0.20
+       300        0.49 %         6.4 %                        98 %                   0.17
+       600        0.12 %         3.2 %                        99 %                   0.17
+      1000        0.04 %         2.0 %                       100 %                   0.17
+the pair sum: a share of 1 % needs tones within 14 touches, one of 25 % within 2. So 1 in 7 of those that leak at all is strong
+at 300, a strong donor's tone is 0.9 away in the middle case, an ordinary neighbour's 91: 101 times closer
+two-way: what A has of B, less what B has of A, is at most rounding only
+strong leaks go as 16 over the unevenness once it is large: at 1000 that is 1.6 %, found 2.0 %
+one life in 450, as counted in northern India, would take an unevenness of 7,200 touches. That number is free, so the rarity is no evidence
+```
+
+![Many lives in one thing: most are sealed, and a few are half somebody else](../figures/96_lives_that_leak/01_lives_in_one_sheet.png)
+
+*Limits:* How uneven the sheet is, and so how rare a leak is, is free to choose. One life is one number, so nothing here is a memory. What a tone would be in a person is not said.
+
+</details>
+
+<details>
+<summary><b>Level 2: <code>02_which_way_in_time.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 2 - Why only the dead? A shared thing lets the living in first.
+Status: [Proposed here] Swings that pass their motion on and lose it with time are established. That a life leaves a mark in a shared thing is this study's play.
+
+MEASURED. Of more than 2,000 children's cases on file, 37 are of someone who died after the child was born (Greyson 2021). The middle time
+between the two lives runs from 4 months among the Haida to 141 in the United States (Stevenson 1986, through the Psi Encyclopedia).
+BORROWED. Swings that touch one another through the places they hang from, with loss.
+STRETCHED. A life is a swing with its own tone, hung on a shared ring for 60 years. When it ends, what it was stays and fades. Each life's share is
+kept under its own label, so the program never says who leaks into whom. Dull twin: a mark that is gone within weeks.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.linalg import expm  # noqa: E402
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _weird import BLUE, INK, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+LIFE, PLACES, EVERY, STEP, STRONG = 60.0, 24, 2.5, 0.5, 0.25
+GAPS = {"Haida": 4, "Druze": 8, "India": 12, "Sri Lanka": 16, "Burma": 21, "Igbo": 34, "United States": 141}     # months, middle case
+
+
+def timeless(reach, offset, lives=700):
+    """Lives all present at once, touching more the nearer their dates. Whose life does each strong leak come from?"""
+    r = rng(offset)
+    born = np.sort(r.uniform(0, lives * EVERY, lives))
+    table = np.exp(-abs(born[:, None] - born[None]) / reach)
+    np.fill_diagonal(table, r.uniform(-1, 1, lives) * 100 * reach / EVERY)
+    v = np.linalg.eigh(table)[1] ** 2
+    p = v @ v.T
+    np.fill_diagonal(p, 0)
+    mid = (born > 300) & (born < born[-1] - 300)
+    s = np.flatnonzero(mid & (p.sum(1) >= STRONG))
+    return born[s] - born[p[s].argmax(1)]
+
+
+def marks(width, fade, offset, lives, open_for=None):
+    """One history of lives on a ring. Returns, for each life counted, its table of shares: over all its years, before 7, and after 30."""
+    r = rng(offset)
+    born = np.round(np.cumsum(r.exponential(EVERY, lives)) / STEP) * STEP
+    place, tone = r.integers(0, PLACES, lives), r.uniform(-width / 2, width / 2, lives)
+    ground, loss = r.uniform(-width / 2, width / 2, PLACES), (0.5 / fade if fade else 0.0)
+    here, wave, nxt, t, last = np.zeros(0, int), np.zeros((PLACES, lives), complex), 0, born[0], None
+    total = np.zeros((3, lives, lives))
+    at = np.arange(PLACES)
+    while t < born[-1]:
+        new = []
+        while nxt < lives and born[nxt] <= t:
+            new.append(nxt)
+            nxt += 1
+        if new:
+            row = np.zeros((len(new), lives), complex)
+            row[range(len(new)), new] = 1
+            wave, here = np.vstack([wave, row]), np.r_[here, new].astype(int)
+        age = t - born[here]
+        keep = age < LIFE + 5 * fade
+        wave, here, age = np.vstack([wave[:PLACES], wave[PLACES:][keep]]), here[keep], age[keep]
+        over = age >= LIFE
+        touch = over | (age < (open_for or LIFE))
+        now = (tuple(here), tuple(over), tuple(touch))
+        if now != last:
+            last, n, q = now, PLACES + len(here), PLACES + np.arange(len(here))
+            table = np.zeros((n, n), complex)
+            table[np.arange(n), np.arange(n)] = np.r_[ground - 1j * loss, tone[here] - 1j * loss * over]
+            table[at, (at + 1) % PLACES] = table[(at + 1) % PLACES, at] = 1
+            table[q, place[here]] = table[place[here], q] = touch
+            step = expm(-1j * table * STEP)
+        wave = step @ wave
+        live = np.flatnonzero(~over)
+        e = abs(wave[PLACES + live]) ** 2
+        e /= e.sum(1, keepdims=True)
+        for k, want in enumerate((age[live] >= 0, age[live] < 7, age[live] >= 30)):
+            total[k, here[live[want]]] += e[want]
+        t += STEP
+    count = np.flatnonzero((born < born[-1] - LIFE) & (born > born[0] + 2 * LIFE))
+    out = []
+    for p in total:
+        p = p[count] / p[count].sum(1, keepdims=True)
+        p[np.arange(len(count)), count] = 0
+        out.append(p)
+    return born, count, out
+
+
+def histories(width, fade, offset, runs, lives=260, open_for=None):
+    """Several histories put together: foreign share, top donor's share, born how much earlier, share under 7, share after 30, share from ended lives."""
+    got = []
+    for k in range(runs):
+        born, count, (p, young, old) = marks(width, fade, offset + k, lives, open_for)
+        ended = born[count][:, None] - born[None] >= LIFE
+        got.append((p.sum(1), p.max(1), born[count] - born[p.argmax(1)], young.sum(1), old.sum(1), (p * ended).sum(1)))
+    return [np.concatenate(x) for x in zip(*got)]
+
+
+def kinds(ahead):
+    """Share of donors whose life was over, was going on, or had not begun when this one began."""
+    return [float((ahead >= LIFE).mean()), float(((ahead < LIFE) & (ahead >= 0)).mean()), float((ahead < 0).mean())]
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    runs, lives = (1, 200) if quick else (4, 260)
+    say = lambda k: f"over {100 * k[0]:3.0f} %, under way {100 * k[1]:3.0f} %, not yet begun {100 * k[2]:3.0f} %"  # noqa: E731
+    bars = {}
+    print("whose life is the strong leak from, at the moment the new life begins?")
+    for reach in (10, 100):
+        a = np.concatenate([timeless(reach, 9910 + k) for k in range(2 if quick else 8)])
+        print(f"  all lives at once, touching within about {reach:3d} years: {say(kinds(a))}   ({len(a)} leaks)")
+        bars[f"all at once,\nreach {reach} years"] = kinds(a)
+    cases = [(20, 0.1, None), (20, 10, None), (20, 50, None), (20, 50, 5), (20, 0, None)] if not quick else [(20, 0.1, None), (20, 10, None)]
+    for width, fade, open_for in cases:
+        f, top, ahead, young, old, ended = histories(width, fade, 9920, runs, lives, open_for)
+        s = f >= STRONG
+        name = (f"mark fades in {fade:g} years" if fade else "the ring itself never forgets") + (f", open only to age {open_for}" if open_for else "")
+        print(f"  {name}: {say(kinds(ahead[s]))}   ({s.sum()} of {len(s)} lives, one donor gives half in {100 * (top[s] >= f[s] / 2).mean():.0f} %)")
+        print(f"      share from ended lives {100 * ended.mean():.2f} %. Foreign share before age 7: {100 * young.mean():.1f} %, after 30: {100 * old.mean():.1f} %")
+        if fade > 1:
+            bars[f"mark, {fade} years" + (f",\nopen to age {open_for}" if open_for else "")] = kinds(ahead[s])
+    print(f"on file: {37} of more than 2,000 died after the child was born, under {100 * 37 / 2000:.1f} %")
+
+    print("\nsum: what would it take? Ended lives leave marks that fade in T years, and the living are open for the first w years only.")
+    fade = 15 / 12 / np.log(2)
+    print(f"  half the gaps are under 15 months, so T is about {fade:.1f} years")
+    for w in (5, 1, 0.1):
+        print(f"  open for {w:g} years: {100 * 2 * w / (2 * w + fade):.0f} % of donors would be other living children")
+    share = 37 / 2000
+    print(f"  to keep that under {100 * share:.1f} %, a life could be open for only {365 * share / (1 - share) * fade / 2:.0f} days")
+    print(f"  a check: if 20 cases passed a fair test and none was of a living person, the living would be under {100 * (1 - 0.05 ** (1 / 20)):.0f} % of donors")
+    lo, hi = min(GAPS.values()), max(GAPS.values())
+    print(f"one clock? Middle gaps from {lo} to {hi} months, {hi / lo:.0f} times apart. The mark allowed 3")
+
+    fig, ax = plt.subplots(1, 2, figsize=(13.5, 6.4), gridspec_kw={"width_ratios": [1.35, 1]})
+    left = np.zeros(len(bars))
+    y = np.arange(len(bars))[::-1]
+    for k, (col, word) in enumerate(((ORANGE, "over"), (BLUE, "under way"), ("#b9c7d6", "not yet begun"))):
+        v = 100 * np.array([b[k] for b in bars.values()])
+        ax[0].barh(y, v, left=left, color=col, label=word, height=0.62)
+        left = left + v
+    ax[0].barh([-1], [98.15], color=ORANGE, height=0.62)
+    ax[0].barh([-1], [1.85], left=98.15, color=BLUE, height=0.62)
+    ax[0].set_yticks(list(y) + [-1], list(bars) + ["children's cases\non file"])
+    ax[0].axhline(-0.5, color=SOFT, lw=1)
+    ax[0].set(xlim=(0, 100), xlabel="whose life it was, when the new life began (%)", title="The toys leak from the living. The cases don't")
+    ax[0].legend(ncol=3, loc="upper center", bbox_to_anchor=(0.45, -0.13))
+    names = list(GAPS)
+    ax[1].barh(range(len(names))[::-1], [GAPS[n] for n in names], color=ORANGE, height=0.62)
+    for i, n in enumerate(names):
+        ax[1].text(GAPS[n] + 2, len(names) - 1 - i, GAPS[n], va="center", color=INK)
+    ax[1].set_yticks(range(len(names))[::-1], names)
+    ax[1].set(xlabel="middle gap between the two lives (months)", xlim=(0, 160), title="And no one clock fits the gaps")
+    faint_grid(ax[1], "x")
+    finish(fig, __file__, "If lives can leak, the living should leak into each other first", 84)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 96/02 -v`:
+
+```text
+Why only the dead? A shared thing lets the living in first
+whose life is the strong leak from, at the moment the new life begins?
+  all lives at once, touching within about  10 years: over   0 %, under way  50 %, not yet begun  50 %   (183 leaks)
+  all lives at once, touching within about 100 years: over  24 %, under way  27 %, not yet begun  49 %   (144 leaks)
+  mark fades in 0.1 years: over   0 %, under way   5 %, not yet begun  95 %   (288 of 754 lives, one donor gives half in 76 %)
+      share from ended lives 0.00 %. Foreign share before age 7: 0.3 %, after 30: 36.4 %
+  mark fades in 10 years: over   1 %, under way  48 %, not yet begun  51 %   (109 of 754 lives, one donor gives half in 75 %)
+      share from ended lives 0.35 %. Foreign share before age 7: 4.5 %, after 30: 12.0 %
+  mark fades in 50 years: over  26 %, under way  45 %, not yet begun  28 %   (170 of 754 lives, one donor gives half in 65 %)
+      share from ended lives 4.47 %. Foreign share before age 7: 8.5 %, after 30: 15.2 %
+  mark fades in 50 years, open only to age 5: over  45 %, under way  48 %, not yet begun   7 %   (82 of 754 lives, one donor gives half in 61 %)
+      share from ended lives 5.11 %. Foreign share before age 7: 7.8 %, after 30: 9.2 %
+  the ring itself never forgets: over  48 %, under way  37 %, not yet begun  15 %   (247 of 754 lives, one donor gives half in 26 %)
+      share from ended lives 11.25 %. Foreign share before age 7: 16.2 %, after 30: 21.8 %
+on file: 37 of more than 2,000 died after the child was born, under 1.9 %
+
+sum: what would it take? Ended lives leave marks that fade in T years, and the living are open for the first w years only.
+  half the gaps are under 15 months, so T is about 1.8 years
+  open for 5 years: 85 % of donors would be other living children
+  open for 1 years: 53 % of donors would be other living children
+  open for 0.1 years: 10 % of donors would be other living children
+  to keep that under 1.8 %, a life could be open for only 6 days
+  a check: if 20 cases passed a fair test and none was of a living person, the living would be under 14 % of donors
+one clock? Middle gaps from 4 to 141 months, 35 times apart. The mark allowed 3
+```
+
+![Why only the dead? A shared thing lets the living in first](../figures/96_lives_that_leak/02_which_way_in_time.png)
+
+*Limits:* The ring, its evenness and the 60 years are chosen. The published counts come from files that looked only among the dead, and the gaps were read through an encyclopedia.
+
+</details>
+
+<details>
+<summary><b>Level 3: <code>03_when_the_hold_loosens.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 3 - Near death the hold loosens: out past other lives, and back with part of one.
+Status: [Proposed here] What two crossing levels do is established. That the hold on a life loosens near death is this study's play.
+
+MEASURED. When one level is moved past another it may stay itself or change places, and the speed decides (Landau, Zener). Out and back, the chance
+to end up changed is highest at a middling speed (Shevchenko, Ashhab & Nori 2010).
+BORROWED. The sheet of toy 1, 12 by 12. One life's tone is raised by part of the range and brought back. Everything else stays as it was.
+STRETCHED. The raised tone is a body losing its hold. Dull twins: the same trip on a sheet where nothing touches, and the same time with no trip.
+Last, what has been counted about past lives and near-death experiences, and how many people a fair count would take.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import scipy.fft as fft  # noqa: E402
+from scipy.stats import norm  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _weird import BLUE, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+SIDE, WIDTH, STRONG, FINE = 12, 100.0, 0.25, 0.02
+
+
+def trip(speed, people, offset, lift=0.5, touch=1.0, after=0.0, moves=True):
+    """Foreign share at the end, the largest donor's share, and the foreign share at the far point.
+    With moves=False the same time goes by and nothing is raised."""
+    r, c = rng(offset), SIDE // 2
+    tone = r.uniform(-WIDTH / 2, WIDTH / 2, (people, SIDE, SIDE))
+    tone[:, c, c] = r.uniform(-WIDTH / 2, 0, people)                    # from the lower half, so that there is room to rise
+    time = lift * WIDTH / speed
+    steps = max(int(np.ceil(time / FINE)), 8)
+    h = time / steps
+    k = 2 * np.cos(2 * np.pi * np.arange(SIDE) / SIDE)
+
+    def go(wave, count, step, height):
+        hop, turn = np.exp(-1j * touch * (k[:, None] + k[None]) * step), np.exp(-0.5j * tone * step)
+        for s in range(count):
+            own = np.exp(-0.5j * height(s) * step)
+            wave = wave * turn
+            wave[:, c, c] *= own
+            wave = fft.ifft2(fft.fft2(wave) * hop) * turn
+            wave[:, c, c] *= own
+        return wave
+
+    wave = np.zeros((people, SIDE, SIDE), complex)
+    wave[:, c, c] = 1
+    wave = go(wave, steps, h, lambda s: moves * lift * WIDTH * (s + 0.5) / steps)
+    far = 1 - abs(wave[:, c, c]) ** 2
+    wave = go(wave, steps, h, lambda s: moves * lift * WIDTH * (1 - (s + 0.5) / steps))
+    ends = [abs(wave) ** 2]
+    if after:
+        seen = []
+        for _ in range(20):
+            wave = go(wave, int(after / 20 / FINE), FINE, lambda s: 0.0)
+            seen.append(abs(wave) ** 2)
+        ends.append(np.mean(seen, 0))
+    p = ends[-1]
+    foreign = 1 - p[:, c, c]
+    p = p.copy()
+    p[:, c, c] = 0
+    return foreign, p.reshape(people, -1).max(1), far
+
+
+def a_group(p1, p2, power=0.9, alpha=0.05):
+    """People in each group to tell two shares apart, two-sided."""
+    z = norm.isf(alpha / 2) + norm.isf(1 - power)
+    return int(np.ceil(z * z * (p1 * (1 - p1) + p2 * (1 - p2)) / (p1 - p2) ** 2))
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    people = 100 if quick else 400
+    none = trip(10, people, 9930, touch=0.0)[0]
+    still = trip(10, people, 9930, moves=False)[0]
+    print(f"dull twins. Nothing touches: foreign share at most {left_over(none.max())}. No trip, same time as at speed 10: {100 * (still >= STRONG).mean():.0f} % have a strong leak")
+    speeds = (1e4, 300, 30, 10, 1) if quick else (1e4, 3e3, 1e3, 300, 100, 50, 30, 20, 10, 5, 3, 2, 1, 0.5, 0.3)
+    found = []
+    print("speed     strong leak at the end   one donor gives half of it   elsewhere at the far point")
+    for v in speeds:
+        f, top, far = trip(v, people if v >= 1 else people // 2, 9931)
+        s = f >= STRONG
+        found.append((v, s.mean(), far.mean()))
+        one = f"{100 * (top[s] >= f[s] / 2).mean():.0f} %" if s.any() else "-"
+        print(f"{v:8g} {100 * s.mean():12.0f} % {one:>25} {100 * far.mean():25.0f} %")
+    found = np.array(found)
+    best = found[found[:, 1].argmax()]
+    print(f"the speed that changes people most: {best[0]:g}, with {100 * best[1]:.0f} % strong. For a single other life it can't pass 50 % on average (the double-crossing sum, 2P(1-P))")
+    print("how far out, at that speed: " + ", ".join(f"{100 * d:.0f} % of the range: {100 * (trip(best[0], people, 9932, lift=d)[0] >= STRONG).mean():.0f} %" for d in (0.05, 0.1, 0.25, 0.5)))
+    now, later = trip(best[0], people, 9933)[0], trip(best[0], people, 9933, after=20.0 if quick else 100.0)[0]
+    print(f"does it wear off? Strong at the return: {100 * (now >= STRONG).mean():.0f} %. Averaged over a long time afterwards: {100 * (later >= STRONG).mean():.0f} %")
+
+    print("\nwhat has been counted: past lives told of in or after a near-death experience")
+    for who, k, n in (("Moody 1975, as Gibbs 2025 gives it", 0, 50), ("Wells 1993, a review of past lives", 1, 14), ("Wells 1993, a sense of having lived before", 3, 14), ("Gibbs 2025, entries on a public site, at least", 50, 3598)):
+        print(f"  {who}: {k} of {n:,} = {100 * k / n:.1f} %")
+    print(f"  if 1.4 % were right, none in 50 would turn up {100 * (1 - 50 / 3598) ** 50:.0f} % of the time")
+    print("  a fair count, people near death with an experience against people as near without one:")
+    for a, b in ((0.02, 0.04), (0.08, 0.16), (0.08, 0.24)):
+        print(f"    {100 * a:.0f} % against {100 * b:.0f} %: {a_group(a, b):,} in each group")
+
+    fig, ax = plt.subplots(1, 2, figsize=(13, 6))
+    ax[0].semilogx(found[:, 0], 100 * found[:, 1], "o-", color=ORANGE, lw=3)
+    ax[0].invert_xaxis()
+    ax[0].set(xlabel="fast          speed of the trip          slow", ylabel="come back a quarter or more\nsomeone else (%)", ylim=(-3, 100), title="Too fast, and nothing happens")
+    ax[0].set_xticks([1e4, 1e2, 1], ["10,000", "100", "1"])
+    ax[0].minorticks_off()
+    faint_grid(ax[0])
+    depth = np.linspace(0.02, 0.5, 6 if quick else 13)
+    ax[1].plot(100 * depth, [100 * (trip(best[0], people, 9934, lift=d)[0] >= STRONG).mean() for d in depth], "o-", color=BLUE, lw=3)
+    ax[1].axhline(100 * (still >= STRONG).mean(), color=SOFT, ls="--")
+    ax[1].text(50, 100 * (still >= STRONG).mean() + 2, "no trip", color=SOFT, ha="right")
+    ax[1].set(xlabel="how far the hold loosens (% of the range)", ylabel="", ylim=(-3, 100), title="The further out, the more comes back")
+    faint_grid(ax[1])
+    finish(fig, __file__, "Loosen a life's hold and bring it back, and it can return with part of another life in it", 78)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 96/03 -v`:
+
+```text
+Near death the hold loosens: out past other lives, and back with part of one
+dull twins. Nothing touches: foreign share at most rounding only. No trip, same time as at speed 10: 17 % have a strong leak
+speed     strong leak at the end   one donor gives half of it   elsewhere at the far point
+   10000            0 %                         -                         0 %
+    3000            0 %                         -                         0 %
+    1000            0 %                         -                         1 %
+     300            0 %                       0 %                         4 %
+     100           34 %                      59 %                        11 %
+      50           72 %                      72 %                        22 %
+      30           79 %                      70 %                        33 %
+      20           80 %                      65 %                        45 %
+      10           86 %                      69 %                        66 %
+       5           77 %                      74 %                        84 %
+       3           62 %                      78 %                        91 %
+       2           42 %                      74 %                        94 %
+       1           36 %                      78 %                        95 %
+     0.5           44 %                      82 %                        95 %
+     0.3           44 %                      79 %                        96 %
+the speed that changes people most: 10, with 86 % strong. For a single other life it can't pass 50 % on average (the double-crossing sum, 2P(1-P))
+how far out, at that speed: 5 % of the range: 21 %, 10 % of the range: 22 %, 25 % of the range: 57 %, 50 % of the range: 82 %
+does it wear off? Strong at the return: 82 %. Averaged over a long time afterwards: 86 %
+
+what has been counted: past lives told of in or after a near-death experience
+  Moody 1975, as Gibbs 2025 gives it: 0 of 50 = 0.0 %
+  Wells 1993, a review of past lives: 1 of 14 = 7.1 %
+  Wells 1993, a sense of having lived before: 3 of 14 = 21.4 %
+  Gibbs 2025, entries on a public site, at least: 50 of 3,598 = 1.4 %
+  if 1.4 % were right, none in 50 would turn up 50 % of the time
+  a fair count, people near death with an experience against people as near without one:
+    2 % against 4 %: 1,524 in each group
+    8 % against 16 %: 342 in each group
+    8 % against 24 %: 106 in each group
+```
+
+![Near death the hold loosens: out past other lives, and back with part of one](../figures/96_lives_that_leak/03_when_the_hold_loosens.png)
+
+*Limits:* That a hold on life exists and loosens is assumed. Speeds have no meaning in minutes, and the best one was looked for. The counts were made by different people asking different things.
+
+</details>
+
+<details>
+<summary><b>Level 4: <code>04_through_the_door.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 4 - What can get through: a last word, a habit, never a story.
+Status: [Proposed here] The mathematics of chains and of Polya's urn is established. Reading two lives into it is this study's play.
+
+KNOWN. In a chain of moments the next one depends on the present one and on nothing before it. A smaller mind is a part of the chain, seen only in
+its own few states (section 84). In Polya's urn each use of a way makes that way likelier, and the order of the uses leaves no trace at all.
+FIRST HALF. Two lives are two parts of one chain. How much does the second learn of the first as the whole passes from one to the other?
+SECOND HALF. The whole is worn by use, as a path is. One life goes before, another comes after. Dull twins: two separate chains, and a whole that
+doesn't wear. The measure is bits. Picking one of the 21,000 people who died within reach of a search (toy 66.3) takes 14.4.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.special import betaln, gammaln  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _weird import BLUE, GREEN, ORANGE, SOFT, faint_grid, finish  # noqa: E402
+
+STATES, PART = 24, 4
+ONE_PERSON = np.log2(21000)
+
+
+def bits(joint):
+    """Shared news of two things, from their table of chances."""
+    joint = joint / joint.sum()
+    a, b = joint.sum(1, keepdims=True), joint.sum(0, keepdims=True)
+    ok = joint > 0
+    return float((joint[ok] * np.log2(joint[ok] / (a * b)[ok])).sum())
+
+
+def door(p, first, second):
+    """Bits that the second life's opening moment holds about the first life's last one, and about the one before that
+    once the last is known."""
+    both = first + second
+    out = [i for i in range(len(p)) if i not in both]
+    seen = p[np.ix_(both, both)] + p[np.ix_(both, out)] @ np.linalg.solve(np.eye(len(out)) - p[np.ix_(out, out)], p[np.ix_(out, both)])
+    v = np.linalg.matrix_power(seen, 4096)[0]
+    k = len(first)
+    cross = v[:k, None] * seen[:k, k:]
+    earlier = v[:k, None, None] * seen[:k, :k, None] * seen[None, :k, k:]          # one before, last, opening
+    given = sum(earlier[:, j].sum() * bits(earlier[:, j]) for j in range(k)) / earlier.sum()
+    return bits(cross), given
+
+
+def urn(n, a, b):
+    """Chances of 0 to n uses of the first way, when the two ways start with weights a and b and each use adds one."""
+    k = np.arange(n + 1)
+    return np.exp(gammaln(n + 1) - gammaln(k + 1) - gammaln(n - k + 1) + betaln(a + k, b + n - k) - betaln(a, b))
+
+
+def worn(n, others=0, wear=1.0):
+    """Bits about one life's habit at one fork, read from the next life's. Others have used it n times each before.
+    Start weight of each way is 1, and a use adds `wear`. The others' wear is known, so only this donor counts."""
+    total, steps = 0.0, others * n
+    seen = urn(steps, 1 / wear, 1 / wear)
+    for before in range(steps + 1):
+        if seen[before] < 1e-7:
+            continue
+        a, b = 1 / wear + before, 1 / wear + steps - before
+        here = urn(n, a, b)
+        total += seen[before] * bits(np.array([here[k] * urn(n, a + k, b + n - k) for k in range(n + 1)]))
+    return total
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    r, tries = rng(9940), (300 if quick else 4000)
+    got = np.empty((tries, 2))
+    for i in range(tries):
+        p = r.dirichlet(np.full(STATES, 10 ** r.uniform(-1.8, 0.5)), STATES) * 0.999 + 0.001 / STATES
+        pick = r.permutation(STATES)[:2 * PART].tolist()
+        got[i] = door(p, pick[:PART], pick[PART:])
+    print(f"two lives in one chain, {tries:,} random wholes: {np.median(got[:, 0]):.3f} bits in the middle case, {got[:, 0].max():.2f} at most, and never over {np.log2(PART):.0f}")
+    print(f"  about anything before the last moment: {left_over(got[:, 1].max(), 1e-9)}")
+    print(f"  dull twin, two separate chains: {left_over(bits(np.outer(np.full(PART, 0.25), [0.4, 0.3, 0.2, 0.1])))}")
+    print(f"  one person out of 21,000 takes {ONE_PERSON:.1f} bits: {int(np.ceil(ONE_PERSON / np.log2(PART)))} perfect crossings, or {int(np.ceil(ONE_PERSON / np.median(got[:, 0]))):,} ordinary ones")
+
+    uses = (1, 3, 10, 30, 100) if quick else (1, 3, 10, 30, 100, 300)
+    alone = [worn(n) for n in uses]
+    print("a worn whole, one fork used by one life and then by the next: " + ", ".join(f"{n} uses each {b:.2f} bits" for n, b in zip(uses, alone)))
+    print(f"  dull twin, no wear: {left_over(worn(30, wear=1e-9), 1e-6)}")
+    n = 30
+    each = worn(n)
+    print(f"  at {n} uses, one person takes {int(np.ceil(ONE_PERSON / each))} forks that both lives use, if nobody else has used them")
+    crowd = (0, 1, 2, 5, 10) if quick else (0, 1, 2, 5, 10, 20, 50)
+    many = [worn(n, m) for m in crowd]
+    print("  with others there before: " + ", ".join(f"{m} others {b:.4f} bits, {int(np.ceil(ONE_PERSON / b)):,} forks" for m, b in zip(crowd, many)))
+    a, b = ("L", "L", "R"), ("R", "L", "L")
+
+    def chance(seq):
+        w, out = {"L": 1, "R": 1}, 1.0
+        for s in seq:
+            out *= w[s] / (w["L"] + w["R"])
+            w[s] += 1
+        return out
+    print(f"  the order of events: left, left, right has chance {chance(a):.4f}, and right, left, left {chance(b):.4f}. The wear they leave is the same, so no later life can tell them apart")
+    print(f"  donors: if all who ever lived had worn it alike, {100 * (1 - 8 / 117):.0f} % of the wear would be from the dead, and none of it from any one of them")
+
+    fig, ax = plt.subplots(1, 2, figsize=(13, 6.2))
+    ax[0].hist(got[:, 0], bins=np.linspace(0, 2, 41), color=BLUE)
+    ax[0].axvline(2, color=ORANGE, lw=3)
+    ax[0].text(1.95, ax[0].get_ylim()[1] * 0.6, "the most a door\nof four can pass", ha="right", color=ORANGE)
+    ax[0].set(xlabel="bits that pass from one life to the next", ylabel="made-up wholes", title=f"Through a door: a last word.\nOne person takes {ONE_PERSON:.1f} bits")
+    faint_grid(ax[0])
+    ax[1].plot(crowd, [ONE_PERSON / b for b in many], "o-", color=GREEN, lw=3)
+    ax[1].set_yscale("log")
+    top = np.array([10, 100, 1000, 10000, 100000, 1000000])
+    top = top[top < 3 * ONE_PERSON / many[-1]]
+    ax[1].set_yticks(top, [f"{t:,}" for t in top])
+    ax[1].minorticks_off()
+    ax[1].set(xlabel="other lives that used the same paths before", ylabel="shared habits needed\nto point to one person", title="On worn paths: habits,\nand a crowd hides whose")
+    faint_grid(ax[1])
+    ax[1].spines["left"].set_color(SOFT)
+    finish(fig, __file__, "A shared chain passes a last word, and a worn one passes habits. Neither can pass a story", 80)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 96/04 -v`:
+
+```text
+What can get through: a last word, a habit, never a story
+two lives in one chain, 4,000 random wholes: 0.081 bits in the middle case, 1.37 at most, and never over 2
+  about anything before the last moment: rounding only
+  dull twin, two separate chains: rounding only
+  one person out of 21,000 takes 14.4 bits: 8 perfect crossings, or 177 ordinary ones
+a worn whole, one fork used by one life and then by the next: 1 uses each 0.08 bits, 3 uses each 0.31 bits, 10 uses each 0.81 bits, 30 uses each 1.45 bits, 100 uses each 2.25 bits, 300 uses each 3.02 bits
+  dull twin, no wear: rounding only
+  at 30 uses, one person takes 10 forks that both lives use, if nobody else has used them
+  with others there before: 0 others 1.4502 bits, 10 forks, 1 others 0.1873 bits, 77 forks, 2 others 0.0795 bits, 181 forks, 5 others 0.0196 bits, 732 forks, 10 others 0.0059 bits, 2,447 forks, 20 others 0.0016 bits, 8,866 forks, 50 others 0.0003 bits, 52,018 forks
+  the order of events: left, left, right has chance 0.0833, and right, left, left 0.0833. The wear they leave is the same, so no later life can tell them apart
+  donors: if all who ever lived had worn it alike, 93 % of the wear would be from the dead, and none of it from any one of them
+```
+
+![What can get through: a last word, a habit, never a story](../figures/96_lives_that_leak/04_through_the_door.png)
+
+*Limits:* That a life is four states of a chain, or a user of paths, is the whole of the assumption. The bits count what could be learned in principle by someone who knows the habits of the whole.
+
+</details>
+
+<details>
+<summary><b>Level 5: <code>05_leak_or_something_ordinary.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 5 - A leak against luck, hearsay, suggestion and the searcher's own choice.
+Status: [Proposed here] The cases are made up. The counts from hypnosis are published.
+
+A child or an adult says 15 things about a life. Each thing fits a share of ordinary people by luck, and half of them are private, which means that
+nobody could have told them. A person who died is found. The right answers can come from five places: luck, things heard, a searcher who takes the best
+match of 21,000, words that drift toward the person afterwards, and a leak. Hearsay, drift and leak are set to be right equally often, so that none
+wins by being stronger. A leak is put in here on purpose. The question is only what it would look like, and not whether there is one.
+Last, how many cases a fair test needs, and what people under hypnosis did when they were told different things.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from scipy.stats import binom, fisher_exact  # noqa: E402
+from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _weird import BLUE, GREEN, INK, ORANGE, SOFT, VIOLET, faint_grid, finish  # noqa: E402
+
+SAID, POOL, ALIKE, RIGHT = 15, 21000, 20, 0.60
+SHAPE = (1.2, 2.5)                     # how ordinary the statements are: chosen, 32 % of people fit the average one
+SOURCES = ("luck", "things heard", "searcher's choice", "suggestion", "a leak")
+STEPS = ("as usually done", "words sealed first", "private ones only", "searched with other words")
+TOLD = {"past lives are real and exciting": 17, "may work, may not": 12, "it is nonsense": 2}      # of 20 each (Baker 1982)
+
+
+def cases(source, many, r):
+    """Made-up cases. Returns how ordinary each statement is, which are private, and hits: sealed, afterwards, and with the person
+    found by the public words only. Also the lead over the best of the rest."""
+    fits = r.beta(*SHAPE, (many, SAID))
+    private = r.random((many, SAID)) < 0.5
+    base = fits.mean()
+    lucky = r.random((many, SAID)) < fits
+    sealed, after, split, lead = lucky.copy(), lucky.copy(), lucky.copy(), np.zeros(many)
+    extra = (RIGHT - base) / (1 - base)
+    if source == "things heard":
+        sealed = lucky | (~private & (r.random((many, SAID)) < 2 * extra))
+        after = split = sealed
+    elif source == "suggestion":
+        after = lucky | (r.random((many, SAID)) < extra)
+    elif source == "a leak":
+        sealed = lucky | (r.random((many, SAID)) < extra)
+        after = split = sealed
+    for i in range(many):
+        crowd = r.random((POOL, SAID), dtype=np.float32) < fits[i]
+        score = crowd.sum(1)
+        if source == "searcher's choice":
+            sealed[i] = after[i] = crowd[score.argmax()]
+            split[i] = crowd[(crowd & ~private[i]).sum(1).argmax()]
+            score[score.argmax()] = 0
+        lead[i] = after[i].sum() - score.max()
+    return fits, private, sealed, after, split, lead
+
+
+def top(hits, fits, use, r, times=20):
+    """Share of cases where the right person scores highest among 20, ties shared out."""
+    won = np.zeros(len(fits))
+    for _ in range(times):
+        others = ((r.random((len(fits), ALIKE - 1, SAID)) < fits[:, None]) & use[:, None]).sum(2)
+        mine = (hits & use).sum(1)[:, None]
+        won += (others <= mine).all(1) / (1 + (others == mine).sum(1))
+    return won / times
+
+
+def signs(c, r):
+    """The five signs fixed beforehand, one value for each case."""
+    fits, private, sealed, after, _, lead = c
+    gain = after - fits
+    mean = lambda x, w: (x * w).sum(1) / np.maximum(w.sum(1), 1)  # noqa: E731
+    rare = fits < np.median(fits)
+    return [mean(gain, private) - mean(gain, ~private), mean(gain, rare) - mean(gain, ~rare), (sealed.mean(1) - after.mean(1)),
+            top(after, fits, np.ones_like(private), r), lead]
+
+
+def wanted(hit, luck=1 / ALIKE, power=0.9, alpha=0.001):
+    """Fewest cases, and the pass mark, for a 90 % chance to see it at 1 in 1,000 for a false alarm."""
+    n = np.arange(5, 200000)
+    need = binom.isf(alpha, n, luck) + 1
+    ok = binom.sf(need - 1, n, hit) >= power
+    first = n[len(ok) - np.argmin(ok[::-1])] if not ok.all() else n[0]           # from here on it always holds
+    return int(first), int(binom.isf(alpha, first, luck) + 1)
+
+
+def main(quick=False):
+    print(toy_title(__file__))
+    r, many = rng(9950), (60 if quick else 200)
+    made = {s: cases(s, many, r) for s in SOURCES}
+    print("statements right afterwards: " + ", ".join(f"{s} {100 * c[3].mean():.0f} %" for s, c in made.items()))
+    table = {s: signs(c, r) for s, c in made.items()}
+    names = ("private less public", "rare less common", "sealed less afterwards", "right person top of 20", "lead over the next best")
+    print(f"\n{'sign':26s}" + "".join(f"{s:>19s}" for s in SOURCES) + "   leak apart from")
+    for k, name in enumerate(names):
+        m = {s: (np.mean(v[k]), np.std(v[k], ddof=1) / np.sqrt(many)) for s, v in table.items()}
+        leak = m["a leak"]
+        z = {s: (leak[0] - m[s][0]) / max(np.hypot(leak[1], m[s][1]), 1e-9) for s in SOURCES[:-1]}
+        apart = [s for s in z if abs(z[s]) >= 3]
+        useful = len(apart) == 4 and len({np.sign(v) for v in z.values()}) == 1
+        print(f"{name:26s}" + "".join(f"{m[s][0]:19.2f}" for s in SOURCES) + f"   {len(apart)} of 4{', useful alone' if useful else ''}")
+
+    print(f"\nright person picked first among {ALIKE} who also died, as care is added (luck gives 5 %)")
+    stair = {}
+    for s, (fits, private, sealed, after, split, _) in made.items():
+        every = np.ones_like(private)
+        stair[s] = [100 * top(h, fits, u, r).mean() for h, u in ((after, every), (sealed, every), (sealed, private), (split, private))]
+        print(f"  {s:18s}" + "".join(f"{n}: {v:3.0f} %   " for n, v in zip(STEPS, stair[s])))
+
+    hit = stair["a leak"][-1] / 100
+    print(f"\na fair test. One real case is picked right {100 * hit:.0f} % of the time, on about {SAID / 2:g} private things")
+    for share in (0.30, 0.10, 0.03):
+        n, mark = wanted(share * hit + (1 - share) / ALIKE)
+        print(f"  a leak in {100 * share:.0f} % of cases: {n:,} cases, pass at {mark:,} right")
+    print("  and it can't tell a leak from cheating or a hidden contact in the same share of cases")
+
+    a, b = TOLD["past lives are real and exciting"], TOLD["it is nonsense"]
+    print("\nhypnosis, 60 students, 20 told each thing: " + ", ".join(f"{k}: {v} past lives" for k, v in TOLD.items()))
+    print(f"  first against last by luck: 1 in {1 / fisher_exact([[a, 20 - a], [b, 20 - b]])[1]:,.0f}. A leak shouldn't care what the hypnotist says")
+
+    fig, ax = plt.subplots(1, 2, figsize=(13.5, 6.6), gridspec_kw={"width_ratios": [1.5, 1]})
+    look = dict(zip(SOURCES, ((SOFT, ":"), (BLUE, "-"), (GREEN, "-"), (VIOLET, "-"), (ORANGE, "-"))))
+    for s in SOURCES:
+        col, ls = look[s]
+        ax[0].plot(range(4), stair[s], "o", ls=ls, color=col, lw=4 if s == "a leak" else 2.5)
+    for s, x, y, side in (("a leak", 3.06, stair["a leak"][3], "left"), ("searcher's choice", 2.06, stair["searcher's choice"][2] + 3, "left"), ("things heard", 0.3, stair["things heard"][1] - 6, "left"),
+                          ("suggestion", 0.12, 22, "left"), ("luck", 0.0, stair["luck"][0] + 4, "left")):
+        ax[0].text(x, y, s, color=look[s][0], ha=side, fontsize=13)
+    ax[0].set_xticks(range(4), ["as usually\ndone", "words\nsealed first", "private\nones only", "searched with\nother words"])
+    ax[0].set(ylim=(0, 105), xlim=(-0.2, 3.6), ylabel="right person picked out of 20 (%)", title="Each kind of care removes one ordinary cause")
+    faint_grid(ax[0])
+    ax[1].bar(range(3), [100 * v / 20 for v in TOLD.values()], color=[ORANGE, "#f7b48f", "#fbdcca"], width=0.65)
+    for i, v in enumerate(TOLD.values()):
+        ax[1].text(i, 100 * v / 20 + 2, f"{100 * v / 20:.0f} %", ha="center", color=INK)
+    ax[1].set_xticks(range(3), ["told it is\nexciting", "told it may\nor may not work", "told it is\nnonsense"])
+    ax[1].set(ylim=(0, 105), ylabel="found a past life (%)", title="Under hypnosis, people find\nwhat they were told to find")
+    faint_grid(ax[1])
+    finish(fig, __file__, "No single sign gives a leak away, but four kinds of care together would leave nothing else", 84)
+
+
+if __name__ == "__main__":
+    main(quick=quick_flag())
+```
+
+Output of `python run_toys.py 96/05 -v`:
+
+```text
+A leak against luck, hearsay, suggestion and the searcher's own choice
+statements right afterwards: luck 32 %, things heard 59 %, searcher's choice 76 %, suggestion 60 %, a leak 60 %
+
+sign                                     luck       things heard  searcher's choice         suggestion             a leak   leak apart from
+private less public                      0.01              -0.56               0.01               0.00              -0.01   1 of 4
+rare less common                         0.01               0.16               0.06               0.14               0.18   2 of 4
+sealed less afterwards                   0.00               0.00               0.00              -0.28               0.00   1 of 4
+right person top of 20                   0.04               0.65               1.00               0.68               0.74   2 of 4
+lead over the next best                 -6.75              -2.62               0.34              -2.44              -2.21   2 of 4
+
+right person picked first among 20 who also died, as care is added (luck gives 5 %)
+  luck              as usually done:   4 %   words sealed first:   4 %   private ones only:   4 %   searched with other words:   4 %   
+  things heard      as usually done:  64 %   words sealed first:  64 %   private ones only:   4 %   searched with other words:   5 %   
+  searcher's choice as usually done: 100 %   words sealed first: 100 %   private ones only:  81 %   searched with other words:   4 %   
+  suggestion        as usually done:  69 %   words sealed first:   5 %   private ones only:   5 %   searched with other words:   5 %   
+  a leak            as usually done:  73 %   words sealed first:  74 %   private ones only:  48 %   searched with other words:  48 %   
+
+a fair test. One real case is picked right 48 % of the time, on about 7.5 private things
+  a leak in 30 % of cases: 111 cases, pass at 15 right
+  a leak in 10 % of cases: 694 cases, pass at 55 right
+  a leak in 3 % of cases: 6,261 cases, pass at 369 right
+  and it can't tell a leak from cheating or a hidden contact in the same share of cases
+
+hypnosis, 60 students, 20 told each thing: past lives are real and exciting: 17 past lives, may work, may not: 12 past lives, it is nonsense: 2 past lives
+  first against last by luck: 1 in 297,801. A leak shouldn't care what the hypnotist says
+```
+
+![A leak against luck, hearsay, suggestion and the searcher's own choice](../figures/96_lives_that_leak/05_leak_or_something_ordinary.png)
+
+*Limits:* The leak is put in by hand. How ordinary the statements are, and that half are private, is chosen. The students of each group are worked out from published percentages of 20.
+
+</details>
+
 ## Part III: Constructions proposed in this study
 
-> **Speculation boundary.** Everything in Part III is model-building. Sections 15, 18, 19, 21, 23, 24, 36, 37, 45 to 54, 56 to 59, 63 to 65, 67, 70 to 74, 77, 78, 86, 87 and 89 to 92, and the mappings of the origin views in section 16, build constructions that are new in this study or new combinations of existing physics. Every construct has a stated falsifier, and none is a finding. The physics each one rests on is labelled **Established** where it is; the construction itself is **Proposed here** or **Speculative**, and nothing in this Part raises the status of anything it uses. The [speculation ledger](#speculation-ledger) in the synthesis lists the main constructs, each with the physics it rests on, its falsifier and its cheapest test.
+> **Speculation boundary.** Everything in Part III is model-building. Sections 15, 18, 19, 21, 23, 24, 36, 37, 45 to 54, 56 to 59, 63 to 65, 67, 70 to 74, 77, 78, 86, 87, 89 to 92 and 97, and the mappings of the origin views in section 16, build constructions that are new in this study or new combinations of existing physics. Every construct has a stated falsifier, and none is a finding. The physics each one rests on is labelled **Established** where it is; the construction itself is **Proposed here** or **Speculative**, and nothing in this Part raises the status of anything it uses. The [speculation ledger](#speculation-ledger) in the synthesis lists the main constructs, each with the physics it rests on, its falsifier and its cheapest test.
 
 Sections 53 and 54 were added in version 1.10.0 and carry the comparison with stars to every kind of star and to a model star given a mind. Sections 56 to 58 belong together: one new term in each of twelve formulas, then twenty theories grown from crossing old ones, wild on purpose and each asked what it would mean if it were true. Section 59 sets out the view of this study's author, in statements the author approved, with the study's own comments kept apart from them.
 
-Sections 63 to 65, 67, 70 to 74, 77 and 78 were added in version 1.12.0. Sections 63 and 64 borrow curves and shapes from physics that has nothing to do with minds. Section 65 asks how hidden things show themselves in physics, and whether a mind does. Section 67 puts the author's view to tests written down before the data were opened, and it did not win one. Sections 70 to 74 take up the author's questions about the fundamental: what it would be like, how big a part of it consciousness is, what comes out of it, whether there are other universes, and whether it has to be stable. Sections 77 and 78 follow one coin flip from the thumb to the mind.
+Section 97, added in version 1.17.0, is the study's own central test run on public recordings of anaesthesia. Sections 63 to 65, 67, 70 to 74, 77 and 78 were added in version 1.12.0. Sections 63 and 64 borrow curves and shapes from physics that has nothing to do with minds. Section 65 asks how hidden things show themselves in physics, and whether a mind does. Section 67 puts the author's view to tests written down before the data were opened, and it did not win one. Sections 70 to 74 take up the author's questions about the fundamental: what it would be like, how big a part of it consciousness is, what comes out of it, whether there are other universes, and whether it has to be stable. Sections 77 and 78 follow one coin flip from the thumb to the mind.
 
 Version 1.13.0 added three more. Section 86 finds five choices that the author's theory leaves open, and shows that one of them decides whether the others can be tested. The author has made none of them, so the versions stand side by side. Section 87 takes the boldest versions that could still lose. Section 89 asks of 23 signs whether each came with consciousness or could have been made on the way.
 
@@ -67832,6 +72619,22 @@ Sections 33 and 50 ask what the background says about a consciousness-first univ
 - *Taken up in:* [section 74](#74-how-stable-would-it-be-and-what-would-that-mean). The version that fits best is a base that never changes with awareness burning on top of it like a flame. A drug or [a coin flip](#78-does-the-coin-reach-consciousness-or-only-awareness) reaches the flame and not the base.
 - *Cost:* **[P]** a base that never changes can't be told from no base, unless it pushes back on awareness in a way that varies.
 
+**15. Lives that leak.**
+
+> I think lives could leak into one another, if the rest of this picture is right. That might be why some people, children and adults, seem to remember a life that wasn't theirs.
+
+- *What is on record:* **[C]** [section 66](#66-is-there-such-a-thing-as-death) has more than 2,500 cases of young children who tell of a past life, mostly from one university group. They tie for first place there, at 8 of 30. Of adults, 2 to 10 % claim one in surveys, and nobody has checked those claims.
+- *Strongest ordinary explanation:* families who had already met, adults who filled gaps, and a search that went on until something fitted.
+- *What it asks for:* **[P]** most of this section promises that the root goes on and not the person. A leak of memories would be more than that. Something that belongs to one life would have to be kept, and turn up in another.
+- *Taken up in:* [section 96](#96-lives-that-leak). A leak can come out of one shared thing by itself. Then the living should leak into each other first, and hardly any case on file is of someone who was still alive.
+
+**16. Noise on both sides.**
+
+> There may be a lot of noise on this side of the tunnel because of human biology, and the opposite on the other side. Or both sides may be noisy in some way. I don't know how it would work, but it may have something to do with remote viewing too.
+
+- *Taken up in:* [section 94](#94-the-quiet-side), with a quiet far side, and [section 95](#95-both-sides-noisy), with noise on both. A quiet far side makes a tunnel that still stands, if there is a glow for the quiet to uncover.
+- *The remote viewing half:* **[C]** studies from 2009 to 2018 show no clear gain from making people quieter. **[P]** Getting something *through* the noise would make the brain a receiver, which statement 6 sets aside. Section 95 has a form in which nothing is received.
+
 **What the idea would have to say.** Sections [86](#86-where-the-authors-theory-has-to-choose) to [88](#88-a-question-sheet-for-the-way-there-and-back) work out what this idea would have to say before a test could sink it. The versions there are the study's. Everything turns on whether something from the fundamental ever comes back up and changes what people know or do. The author hasn't decided, so both forms are kept side by side.
 
 ### Core formula
@@ -70972,7 +75775,7 @@ $$\mathrm{AC}_1\approx e^{-\lambda\Delta t},\qquad \mathrm{Var}=\frac{\sigma^2}{
 
 All tests used OpenNeuro ds005620: awake with eyes closed and two depths of propofol, 62 scalp channels, 30 seconds each. The marks are in `data/section65_measures/fixed-before-data.md`.
 
-**Slowing down: missed (toy 65.2).** The memory from one moment to the next had to rise in at least 9 of 12 people, by at least 0.05. It rose in 4, and the middle change was -0.003. One measure chosen after the miss did rise in 10 of 12, so it is a lead and not a result. **[E]** Published work points the same way: under propofol and xenon the brain moved away from the critical point and not towards an edge (Maschke et al. 2024).
+**Slowing down: missed (toy 65.2).** The memory from one moment to the next had to rise in at least 9 of 12 people, by at least 0.05. It rose in 4, and the middle change was -0.003. One measure chosen after the miss did rise in 10 of 12, so it is a lead and not a result. **Missed again, in 504 people.** [section 97](#97-the-switch-tested-on-a-thousand-surgeries) repeats this test on 1,460 surgical recordings, through the loss of consciousness itself rather than at fixed depths, and misses it by the same margin: the measure rises in 57 % of patients against a mark of 60 %, and by 4 % against 20 %. The guess made here, that slow waves were doing the work, now has a number: the measure tracks the share of power below 4 Hz at Spearman +0.94. **[E]** Published work points the same way: under propofol and xenon the brain moved away from the critical point and not towards an edge (Maschke et al. 2024).
 
 **Needing the whole: undecided (toy 65.3).** The gap between awake and sedated in a complexity index was still growing at 62 channels, which is what the mark asked for. But toy 65.5 shows that this sign fires on 92 % of systems whose parts aren't linked at all. The solid part is the control: with the links between channels destroyed, only 4 % of the gap was left, so the gap is about links and not about rhythms. The sedated side also scores *higher*, which the steady rhythm of closed eyes explains by itself.
 
@@ -78662,9 +83465,9 @@ $r$ is the width, 1 at the start, and $q$ is the share one traveller holds open,
 
 **Window.** The barrier is a surface you see through, as a fish sees the sky ([section 76](#76-tunnels-in-a-changed-state)):
 
-$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\ e^{-t/\tau}.$$
+$$\theta(t)=\arcsin\frac1{n(t)},\qquad n(t)=1+(n_0-1)\left(1-\frac tT\right)^2.$$
 
-$\theta$ is the radius of the round light, and $n$ is how unlike the two sides are. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 11°, 24°, 40° and 56° at equal steps of $\tau$. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
+$\theta$ is the radius of the round light, $n$ is how unlike the two sides are, and $T$ is the time until they are the same. **The bold term is $n(t)$: the two sides grow alike,** so the light grows while nobody moves. **Worked:** with $n_0=12$ the light has a radius of 5°, then 8°, 15°, 36° and 90° at each quarter of $T$, and reaches half its final size at 81 % (toy 87.4). How $n$ falls is chosen, not worked out. It is the same law as in section 76 and in the pictures. At $n=3$ the outer third of the far side is squeezed into the last seventh of the light, so its edge is the busiest part.
 
 ### How the three passages differ
 
@@ -79028,6 +83831,9 @@ closing, traveller holds 15 % open: 86 % still fit back through; first light 16 
 """Level 4 - A barrier you can see through: the light grows, and nothing passes at the sides.
 
 Status: [Proposed here] Ordinary optics (Snell's window) borrowed as a picture.
+
+The two sides grow alike by the law of toy 76.3, n = 1 + 11 (1 - share of the time)^2, which ends with them the same.
+That law is chosen and not worked out. Until version 1.16.0 this toy had another, which never quite ended.
 """
 import os
 import sys
@@ -79046,11 +83852,12 @@ def seen_at(outside, ratio):
 
 
 def main(quick=False):
-    t = np.linspace(0, 4, 50 if quick else 400)
-    ratio = 1 + (12 - 1) * np.exp(-t)                      # the two sides become alike
+    t = np.linspace(0, 100, 101 if quick else 401)
+    ratio = 1 + (12 - 1) * (1 - t / 100) ** 2              # the two sides become alike
     size = window(ratio)
-    for want in (0, 1, 2, 3, 4):
-        print(f"time {want}: light {np.interp(want, t, size):.0f} degrees in radius")
+    for want in (0, 25, 50, 75, 100):
+        print(f"after {want:3d} % of the time: light {np.interp(want, t, size):.0f} degrees in radius")
+    print(f"half its final size after {np.interp(45, size, t):.0f} % of the time")
     n = 3
     rim, inner = window(n), seen_at(60, n)
     share = (rim - inner) / rim
@@ -79074,9 +83881,9 @@ def main(quick=False):
     a.set_title("Evenly spread things beyond the window\ncrowd toward its rim")
     b.plot(t, size, color=ORANGE, lw=3)
     b.axhline(0, color=BLUE, lw=3)
-    b.text(2.2, size[-1] * .93, "size of the light", color=ORANGE, ha="right")
-    b.text(4, 2.2, "movement of things at the sides", color=BLUE, ha="right")
-    b.set_xlabel("time, as the two sides become alike")
+    b.text(88, 70, "size of the light", color=ORANGE, ha="right")
+    b.text(100, 2.2, "movement of things at the sides", color=BLUE, ha="right")
+    b.set_xlabel("share of the time until the two sides are alike (%)")
     b.set_ylabel("degrees")
     b.set_title("It grows while everything else stays still")
     faint_grid(b)
@@ -79090,18 +83897,19 @@ if __name__ == "__main__":
 Output of `python run_toys.py 87/04 -v`:
 
 ```text
-time 0: light 5 degrees in radius
-time 1: light 11 degrees in radius
-time 2: light 24 degrees in radius
-time 3: light 40 degrees in radius
-time 4: light 56 degrees in radius
+after   0 % of the time: light 5 degrees in radius
+after  25 % of the time: light 8 degrees in radius
+after  50 % of the time: light 15 degrees in radius
+after  75 % of the time: light 36 degrees in radius
+after 100 % of the time: light 90 degrees in radius
+half its final size after 81 % of the time
 with the sides 3 to 1, the window is 19.5 degrees; the outer third of the far side sits in its last 14 % (one part in 7)
 the first third of the far side fills 49 % of the radius
 ```
 
 ![A barrier you can see through: the light grows, and nothing passes at the sides](../figures/87_book_mark_and_passage/04_the_window.png)
 
-*Limits:* Ordinary optics borrowed as a picture. Nothing says that a barrier before the fundamental would bend light.
+*Limits:* Ordinary optics borrowed as a picture. How the two sides grow alike is a chosen law. Nothing says that a barrier before the fundamental would bend light.
 
 </details>
 
@@ -81938,6 +86746,861 @@ Rings and spokes: a test anyone can do on a screen, tried on made-up people firs
 *Limits:* The made-up people miss by 20 % at random. Real people may miss more, or lean one way.
 
 </details>
+
+## 97. The switch, tested on a thousand surgeries
+
+**Status: Proposed here, on an established record.** The recordings and their licence are
+**Established**. The measures, the marks and the verdicts are **Proposed here**. Every reading
+of the result as bearing on a fundamental consciousness is **Speculative**, and none is offered.
+
+### Plain summary
+
+[Recurring structure 1](#recurring-unexplained-structure) is the
+study's central testable claim: nearly every account it holds needs a threshold for
+consciousness, and the accounts disagree on what kind. A fold jumps, slows down as it is
+approached with an exponent near one half, and needs a different dose to come back. A continuous
+switch slides, slows with an exponent near one, and needs no different dose. The study's own test
+was written out in full: measure the autocorrelation time of cortical signals as a dose ramps
+down and then up in the same people, and read off the exponent and the width of the hysteresis.
+
+That test has now been run on the largest body of recordings that could be found for it: VitalDB,
+6,388 operations at one Korean hospital, freely licensed, each carrying a forehead
+electroencephalogram at 128 samples a second together with the drug the pump was giving. 1,460
+cases were read, 504 of them with a clean waking baseline. The marks were written down first (`data/section97_surgery/FIXED-RULES.md`, fingerprint fe0a8e6b199fd649), and the file is unchanged. Two faults in it were found afterwards and are recorded beside it rather than fixed in it (`data/section97_surgery/CORRECTIONS.md`): it named the wrong sign for one rival, and it read the share of patients against a half when a measure with nothing in it gives 52 %.
+
+**The answer is no on the slowing, and no verdict on the rest.** In the minute before
+consciousness goes, the autocorrelation time of the 1 to 45 Hz signal is 4 % longer than it is
+awake, where the mark was 20 %, and it reads higher in 57 % of patients where made-up recordings
+with nothing happening in them read higher in 52 %. The one test that did pass its mark, a peak
+in the measure near the crossing, turns out on the same data to be the slow waves of anaesthesia
+arriving, and it disappears when the slow waves are taken out. The different dose going in and
+coming out is large and nearly universal, 2.5 ug/mL of propofol in 96 % of patients, and it is
+also worthless as evidence: reading the dose 75 seconds earlier going in and 75 seconds later
+coming out takes the median to +0.03 ug/mL and the share above zero to 51 %, a coin toss. Patient by
+patient, 455 of the 600 are wiped out by a delay of under three minutes, at a median of 67 s. The monitor that marks the crossing is itself a trailing
+average of tens of seconds.
+
+The useful result is about the test rather than the brain. **On a resting signal the
+autocorrelation time is not a relaxation time, it is a disguised frequency.** Across 3,096
+windows it tracks the centre of the power with a rank correlation of -0.85, and it sits within a
+factor of two of a quarter of that frequency's period over a four-and-a-half-fold range. So the
+test as the study wrote it cannot separate a fold from a continuous switch while any anaesthetic
+is moving the spectrum, which is the whole of the interval it asks to be measured over. Toy 97.5
+puts a number on the damage: a measure that drifts threefold along the ramp for its own reasons,
+which is what the slow-wave power does, turns a fold's exponent of 0.50 into 1.30, the answer a
+continuous switch would give.
+
+### Core formula
+
+Near a threshold the relaxation time of a disturbance grows as a power of the distance from it:
+
+$$\tau(d) = \tau_0\left|1 - \frac{d}{d_c}\right|^{-z}$$
+
+with $d$ the dose, $d_c$ the threshold dose, $z = \tfrac12$ at a fold and $z = 1$ at a continuous
+(supercritical) onset, as the [synthesis](#recurring-unexplained-structure) derives for the study's own models. The
+hysteresis width is $H = d_c^{\text{down}} - d_c^{\text{up}}$, which a fold makes positive and a
+continuous switch makes zero.
+
+The measured quantity is the lag $\tau$ at which the autocorrelation of a 20 s window of the 1 to
+45 Hz signal first falls to $1/e$. For a signal made of one rhythm of frequency $f$ that lag is a
+quarter of a period, $\tau = 1/4f$, whatever the relaxation time is, which is the trap the
+measurement falls into.
+
+### What would have to be true
+
+- Consciousness has to go at a threshold in the dose, not over a broad range of it.
+- The dose the pump reports has to stand in for the quantity the brain's threshold is in.
+- The resting signal has to carry the relaxation time of the thing that is near threshold.
+- The moment consciousness goes has to be visible in something other than the signal being
+  measured, or the test reads its own output.
+
+### What stops it
+
+- **The measure follows the spectrum.** Rank correlation -0.85 with the centre of the power and
+  +0.94 with the share of power below 4 Hz (toy 97.2). Nothing that moves the spectrum can be
+  read for a relaxation time this way.
+- **Induction is a bolus, emergence is a cliff.** In 1,052 cases the median fall from a waking
+  index to an unconscious one takes 180 s; in 1,219 cases the median return takes 20 s. The study's test
+  asks for a ramp down and up; the recordings hold neither. By the rule fixed beforehand, the
+  exponent is **not estimable** here and none is reported.
+- **The two limbs are different drugs.** Propofol carries nearly every induction; a volatile
+  agent carries most of the maintenance and the emergence.
+- **The marker is made of the signal.** The bispectral index is computed from the same forehead
+  EEG, so it cannot serve as an independent mark of the crossing. Any test whose readout is also
+  an EEG measure is partly circular, and is recorded as such whatever it shows.
+
+### Evidence for
+
+- **Peer-reviewed.** **[E]** VitalDB holds 6,388 operations with time-synchronised waveform and
+  drug data, including a 128 Hz forehead EEG in 5,566 of them (Lee et al. 2022, full text read).
+  Its PhysioNet release carries a Creative Commons Attribution 4.0 licence; every file read here
+  was checked against the published SHA-256 list.
+- **Derived here.** **[P]** In 504 patients with a waking baseline, the autocorrelation time in
+  the minute before the crossing is a median 4 % above the waking value and higher in 57 % of
+  them. The mark fixed beforehand was 20 % and 60 % (toy 97.1).
+- **Derived here.** **[P]** Made-up recordings with no slowing in them read higher in 52 % of 200
+  runs, so 57 % is close to what nothing at all produces. The same method catches a genuine
+  threefold slowing in 100 % of runs, at +193 % (toy 97.4).
+- **Derived here.** **[P]** Aligned on the crossing, the measure is flat from 6 minutes before to
+  1 minute before, rises 4 % at the crossing, and then **falls** to 0.46 of its waking value as
+  anaesthesia deepens. A quantity that is supposed to diverge at a threshold instead halves past
+  it (toy 97.1).
+- **Derived here.** **[P]** Across 3,096 windows the measure tracks the centre of the power at
+  Spearman -0.85 and the share below 4 Hz at +0.94, and stays within a factor of 1.9 of a quarter
+  period while the time itself moves by a factor of 4.5 (toy 97.2).
+- **Derived here.** **[P]** In 600 patients the modelled propofol concentration at the crossing is
+  2.53 ug/mL higher going in than coming out, positive in 96 %. The dose moves 7.6 times faster
+  going in than coming out, so a reading delay takes it away: at 75 s the difference is +0.03 ug/mL
+  and positive in 51 %, a coin toss, and 455 of the 600 patients lose their own within three
+  minutes, at a median of 67 s (toy 97.3).
+- **Peer-reviewed.** **[E]** That hysteresis exists in humans is not new and its cause is
+  contested: a deliberate test of neural inertia under slow ramps found the asymmetry largely
+  accounted for by the lag between blood and brain (Kuizenga et al. 2018, abstract read). In mice
+  the asymmetry survives a correction for brain concentration (Friedman et al. 2010, full text
+  read), which is why [section 29](#29-altered-states-psychedelics-meditation-sleep-and-dreams) still carries it.
+- **Derived here.** **[P]** The miss is not a matter of too few people. [Section
+  65](#65-how-subtle-things-announce-themselves) missed the same sign in 12 people; this misses it in 504 (57 %,
+  +4 %), in the second forehead channel of 170 of them (61 %, +13 %), in the 264 patients given no
+  volatile agent at all (52 %, +1 %), and in the 90 patients whose induction took ten minutes or
+  more, where the measure in fact falls (41 %, -7 %). No subset reaches the mark of 60 % and +20 %.
+
+### Predictions and falsifiers
+
+- **[P]** **A slow ramp would show slowing.** On a dose ramped over 20 minutes or more, with the
+  moment of unconsciousness marked by something outside the EEG, the relaxation time of a
+  perturbation should rise by more than the 20 % mark. **Falsified** if it is flat there too.
+- **[P]** **The fall past the crossing is the spectrum.** The halving of the measure after the
+  crossing should vanish when the measure is taken from the response to a knock rather than from
+  the resting signal. **Falsified** if a perturbational relaxation time also halves under deeper
+  anaesthesia.
+- **[P]** **The hysteresis is a clock.** With the crossing marked by a behavioural response
+  instead of an index computed from the EEG, the dose difference between going in and coming out
+  should fall below 1 ug/mL. **Falsified** if it stays near 2.5 ug/mL with a behavioural marker
+  and a slow ramp on both limbs.
+
+### Constraint ledger
+
+| Keeps | Bends | Cost of the bend |
+|---|---|---|
+| F1 to F6 for the recordings, the rules and all five toys | none | the test is about the brain's own switching and carries nothing about a fundamental layer either way |
+
+### In light of the others
+
+**What only this section says.** The study's single most testable claim has now been put to the
+largest suitable public record, and the measure it named cannot carry it: on a resting signal an
+autocorrelation time follows the spectrum, so the exponent it returns is set by the anaesthetic's
+effect on the rhythms rather than by the kind of threshold.
+
+**What it shares.** [Section 65](#65-how-subtle-things-announce-themselves) missed the same sign in 12 people
+and named slow waves as the likeliest reason; this confirms that in 504 and gives the reason a
+number. [Section 5](#5-global-neuronal-workspace-gnw) and [section 29](#29-altered-states-psychedelics-meditation-sleep-and-dreams) hold the fold
+and the mouse asymmetry that recurring structure 1 rests on; neither is touched, because nothing
+here measures what they measure. [Section 2](#2-integrated-information-theory-iit) records that readings which make
+consciousness a change of phase meet this miss.
+
+**Where it conflicts.** With any reading of the anaesthesia literature that takes a measured
+hysteresis in the index-to-dose relation as evidence of a fold.
+
+### Toys
+
+| Level | File | What it shows |
+|---|---|---|
+| 1 | [`01_the_fixed_test.py`](../toys/97_the_switch_in_surgery/01_the_fixed_test.py) | does the brain slow down as it goes under, in 1,460 real surgeries? |
+| 2 | [`02_what_the_measure_tracks.py`](../toys/97_the_switch_in_surgery/02_what_the_measure_tracks.py) | is an autocorrelation time a relaxation time, or a disguised frequency? |
+| 3 | [`03_the_hysteresis_and_the_clock.py`](../toys/97_the_switch_in_surgery/03_the_hysteresis_and_the_clock.py) | is the different dose going in and coming out a fold, or a clock? |
+| 4 | [`04_can_it_see_a_real_slowing.py`](../toys/97_the_switch_in_surgery/04_can_it_see_a_real_slowing.py) | could this method have seen a slowing if one were there? |
+| 5 | [`05_what_it_would_take.py`](../toys/97_the_switch_in_surgery/05_what_it_would_take.py) | what recording would actually settle whether the switch is a fold? |
+
+<details>
+<summary><b>Level 1: <code>01_the_fixed_test.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 1 - does the brain slow down as it goes under, in 1,460 real surgeries?
+Status: [Proposed here] as a test of the study's recurring structure 1.
+
+The study's recurring structure 1 says the brain sits near one bifurcation and that the level
+of consciousness is its distance from it. Near the switch, fluctuations should take longer to
+die away. This runs that test on VitalDB, with the pass marks fixed before the sealed patients
+were touched (data/section97_surgery/FIXED-RULES.md): the autocorrelation time of the 1 to 45 Hz
+forehead signal in the minute before the BIS index crosses 60, against the same patient's awake
+level. Passing needs a rise in 60 % of patients and a median rise of 20 %, and both controls
+rising too.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+import _surgery as sg  # noqa: E402
+
+PASS_SHARE = 0.60
+PASS_RISE = 0.20
+CONTROL_SHARE = 0.55
+NEAR_SHARE = 0.50
+
+MEASURES = (("tau", "autocorrelation time, 1 to 45 Hz", "primary"),
+            ("tnd", "the same with 1 to 4 Hz taken out", "control A"),
+            ("res", "what an AR(2) fit leaves over", "control B"))
+
+
+def verdicts(cases):
+    """The share rising and the median change for the primary measure and both controls."""
+    out = {}
+    for key, _name, _role in MEASURES:
+        rows = sg.with_both(cases, key + "_awake", key + "_pre")
+        out[key] = sg.share_and_change(rows, key + "_awake", key + "_pre") + (len(rows),)
+    return out
+
+
+def main(quick=False):
+    cases = sg.table("surgery_cases")
+    aligned = sg.table("surgery_aligned")
+    got = verdicts(cases)
+    print(toy_title(__file__))
+    print(f"  patients with an awake baseline and a clean minute before the crossing: {got['tau'][2]}")
+    print("  TEST FIXED BEFOREHAND")
+    for key, name, role in MEASURES:
+        share, change, n = got[key]
+        print(f"    {name:34s} ({role:9s}) rises in {share * 100:3.0f} % of {n}, median change {change * 100:+5.0f} %")
+    primary = (got["tau"][0] >= PASS_SHARE) and (got["tau"][1] >= PASS_RISE)
+    controls = all(got[k][0] >= CONTROL_SHARE and got[k][1] > 0 for k in ("tnd", "res"))
+    print(f"    pass mark: primary in {PASS_SHARE * 100:.0f} % of patients and {PASS_RISE * 100:+.0f} %"
+          f"  ->  {'met' if primary else 'NOT met'}")
+    print(f"    both controls in {CONTROL_SHARE * 100:.0f} % and positive  ->  {'met' if controls else 'NOT met'}")
+    passed = primary and controls
+    print(f"    VERDICT: {'PASSED' if passed else 'MISSED'}")
+
+    near = sg.column(cases, "peak_near")
+    near = near[np.isfinite(near)]
+    near_nd = sg.column(cases, "peak_near_nd")
+    near_nd = near_nd[np.isfinite(near_nd)]
+    band = sg.column(cases, "frac_near")
+    band = band[np.isfinite(band)]
+    peak_passed = float(near.mean()) >= NEAR_SHARE
+    print("  SECOND TEST FIXED BEFOREHAND, the shape of a crossing")
+    print(f"    largest autocorrelation time within 120 s of the crossing in {near.mean() * 100:.0f} %"
+          f" of {len(near)} patients, against {np.median(band) * 100:.0f} % of the windows lying in that band")
+    print(f"    the same on the 4 to 45 Hz measure: {near_nd.mean() * 100:.0f} %")
+    print(f"    VERDICT: {'PASSED' if peak_passed else 'MISSED'} (pass mark {NEAR_SHARE * 100:.0f} %)")
+
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
+    for (prefix, name, colour) in (("tau", "autocorrelation time, 1 to 45 Hz", "#b71c1c"),
+                                   ("tnd", "the same with 1 to 4 Hz taken out", "#1565c0"),
+                                   ("del", "power in 1 to 4 Hz", "#2e7d32")):
+        med, lo, hi, n = sg.aligned_median(aligned, prefix)
+        ax.plot(sg.BIN_MID, med, color=colour, lw=2, marker="o", ms=4, label=name)
+        ax.fill_between(sg.BIN_MID, lo, hi, color=colour, alpha=0.12)
+        if prefix == "tau":
+            print(f"    patients per bin: {n.min()} to {n.max()}")
+            print("    median over patients, awake = 1, from 6 minutes before the crossing to 5 after:")
+            print("      " + "  ".join(f"{int(b):+4d} s {v:.2f}" for b, v in zip(sg.BIN_MID, med) if np.isfinite(v)))
+    ax.axvline(0, color="k", ls="--", lw=1)
+    ax.axhline(1, color="grey", lw=0.8)
+    ax.set_xlabel("seconds from the crossing")
+    ax.set_ylabel("median over patients, awake = 1")
+    ax.set_title("Flat before the switch, and a fall after it", fontsize=10)
+    ax.legend(fontsize=8, loc="lower left")
+    ax.grid(alpha=0.3)
+
+    width = 0.6
+    names = [name for _k, name, _r in MEASURES]
+    vals = [got[k][1] * 100 for k, _n, _r in MEASURES]
+    ax2.bar(np.arange(3), vals, width=width, color=["#b71c1c", "#1565c0", "#455a64"])
+    ax2.axhline(PASS_RISE * 100, color="#b71c1c", ls="--", lw=1, label="pass mark for the primary")
+    ax2.axhline(0, color="k", lw=0.8)
+    ax2.set_xticks(np.arange(3))
+    ax2.set_xticklabels(["1 to 45 Hz", "4 to 45 Hz", "AR(2) left over"], fontsize=9)
+    ax2.set_ylabel("median change from awake, %")
+    ax2.set_title("Only the measure that is not a slowing measure moves", fontsize=10)
+    ax2.legend(fontsize=8)
+    ax2.grid(axis="y", alpha=0.3)
+    savefig(fig, __file__)
+    return {"passed": passed, "peak_passed": peak_passed, "measures": got}
+
+
+if __name__ == "__main__":
+    result = main(quick=quick_flag())
+    print(f"  verdict: slowing {'PASSED' if result['passed'] else 'MISSED'}, "
+          f"peak near the crossing {'PASSED' if result['peak_passed'] else 'MISSED'} "
+          f"({result['measures']['tau'][2]} patients)")
+```
+
+Output of `python run_toys.py 97/01 -v`:
+
+```text
+Does the brain slow down as it goes under, in 1,460 real surgeries?
+  patients with an awake baseline and a clean minute before the crossing: 504
+  TEST FIXED BEFOREHAND
+    autocorrelation time, 1 to 45 Hz   (primary  ) rises in  57 % of 504, median change    +4 %
+    the same with 1 to 4 Hz taken out  (control A) rises in  60 % of 504, median change    +6 %
+    what an AR(2) fit leaves over      (control B) rises in  88 % of 504, median change   +68 %
+    pass mark: primary in 60 % of patients and +20 %  ->  NOT met
+    both controls in 55 % and positive  ->  met
+    VERDICT: MISSED
+  SECOND TEST FIXED BEFOREHAND, the shape of a crossing
+    largest autocorrelation time within 120 s of the crossing in 66 % of 1017 patients, against 28 % of the windows lying in that band
+    the same on the 4 to 45 Hz measure: 48 %
+    VERDICT: PASSED (pass mark 50 %)
+    patients per bin: 163 to 504
+    median over patients, awake = 1, from 6 minutes before the crossing to 5 after:
+      -330 s 0.99  -270 s 0.98  -210 s 0.99  -150 s 0.99   -90 s 0.99   -30 s 1.04   +30 s 1.03   +90 s 0.60  +150 s 0.57  +210 s 0.50  +270 s 0.48  +330 s 0.46
+```
+
+![does the brain slow down as it goes under, in 1,460 real surgeries?](../figures/97_the_switch_in_surgery/01_the_fixed_test.png)
+
+*Limits:* One forehead channel through a monitor's own filters, and the moment consciousness goes is taken from an index computed from that same signal, so the test is partly circular whatever it shows. The awake baseline is drawn from a longer stretch than the minute before the crossing, which biases the share rising upward by about two points (toy 97.4). Patients, not recordings, were split, but the 1,460 read are the earlier case numbers rather than a random draw.
+
+</details>
+
+<details>
+<summary><b>Level 2: <code>02_what_the_measure_tracks.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 2 - is an autocorrelation time a relaxation time, or a disguised frequency?
+Status: [Proposed here] from the recordings, as a limit on the study's own test.
+
+The study's test asks for "the autocorrelation time of cortical signals". On a signal that
+carries a rhythm, the lag at which the autocorrelation first falls to 1/e is set by the period
+of whatever rhythm holds the power, not by how fast a knock dies away. This checks that on
+3,096 single windows from the surgeries, by putting the measured time beside a quarter of the
+period of the centre of the power.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+import _surgery as sg  # noqa: E402
+
+QUINTILES = 5
+
+
+def spearman(x, y):
+    """Rank correlation, with no other library."""
+    rx = np.argsort(np.argsort(x)).astype(float)
+    ry = np.argsort(np.argsort(y)).astype(float)
+    return float(np.corrcoef(rx, ry)[0, 1])
+
+
+def by_frequency(centre, tau, parts=QUINTILES):
+    """Median measured time in each band of centre frequency, with the quarter period beside it."""
+    edges = np.quantile(centre, np.linspace(0, 1, parts + 1))
+    out = []
+    for i in range(parts):
+        sel = (centre >= edges[i]) & (centre <= edges[i + 1])
+        f0 = float(np.median(centre[sel]))
+        out.append((f0, float(np.median(tau[sel])), 250.0 / f0, int(sel.sum())))
+    return out
+
+
+def main(quick=False):
+    rows = sg.table("surgery_windows")
+    tau = sg.column(rows, "tau_ms")
+    centre = sg.column(rows, "centre_hz")
+    slow = sg.column(rows, "share_1_4")
+    alpha = sg.column(rows, "share_8_14")
+    keep = np.isfinite(tau) & np.isfinite(centre) & (tau > 0)
+    tau, centre, slow, alpha = tau[keep], centre[keep], slow[keep], alpha[keep]
+    print(toy_title(__file__))
+    print(f"  windows: {len(tau)}")
+    print(f"  measured time against the centre of the power:  Spearman {spearman(tau, centre):+.3f}")
+    print(f"  measured time against the share in 1 to 4 Hz:   Spearman {spearman(tau, slow):+.3f}")
+    print(f"  measured time against the share in 8 to 14 Hz:  Spearman {spearman(tau, alpha):+.3f}")
+    table = by_frequency(centre, tau, QUINTILES if not quick else 3)
+    print("  band of centre frequency, measured time, and a quarter of that period:")
+    ratios = []
+    for f0, med, quarter, n in table:
+        ratios.append(med / quarter)
+        print(f"    {f0:5.1f} Hz (n {n:5d}):  measured {med:6.1f} ms,  quarter period {quarter:6.1f} ms,"
+              f"  ratio {med / quarter:4.2f}")
+    span = max(r for r in ratios) / min(r for r in ratios)
+    print(f"  the measured time stays within a factor of {span:.2f} of the quarter period across the range,"
+          f" while the time itself changes by a factor of {table[0][1] / table[-1][1]:.1f}")
+
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
+    step = 1 if not quick else 3
+    ax.scatter(centre[::step], tau[::step], s=4, alpha=0.18, color="#90a4ae", label="one window")
+    ax.plot([t[0] for t in table], [t[1] for t in table], "o-", color="#b71c1c", lw=2, label="median in each band")
+    grid = np.linspace(max(2.5, centre.min()), min(14.0, centre.max()), 60)
+    ax.plot(grid, 250.0 / grid, ls="--", color="#455a64", lw=1.5, label="a quarter of that period")
+    ax.set_xlim(2.5, 14)
+    ax.set_ylim(0, 160)
+    ax.set_xlabel("centre of the 1 to 45 Hz power, Hz")
+    ax.set_ylabel("autocorrelation time, ms")
+    ax.set_title("The time is the period, not the relaxation", fontsize=10)
+    ax.legend(fontsize=8)
+    ax.grid(alpha=0.3)
+
+    ax2.scatter(slow[::step], tau[::step], s=4, alpha=0.18, color="#2e7d32")
+    ax2.set_xlabel("share of the power in 1 to 4 Hz")
+    ax2.set_ylabel("autocorrelation time, ms")
+    ax2.set_title(f"Slow waves alone move it (Spearman {spearman(tau, slow):+.2f})", fontsize=10)
+    ax2.grid(alpha=0.3)
+    savefig(fig, __file__)
+    return {"rho_centre": spearman(tau, centre), "table": table, "span": span}
+
+
+if __name__ == "__main__":
+    result = main(quick=quick_flag())
+    print(f"  verdict: the measure follows the spectrum (Spearman {result['rho_centre']:+.2f}),"
+          f" within a factor of {result['span']:.2f} of a quarter period over {len(result['table'])} bands")
+```
+
+Output of `python run_toys.py 97/02 -v`:
+
+```text
+Is an autocorrelation time a relaxation time, or a disguised frequency?
+  windows: 3096
+  measured time against the centre of the power:  Spearman -0.850
+  measured time against the share in 1 to 4 Hz:   Spearman +0.944
+  measured time against the share in 8 to 14 Hz:  Spearman -0.788
+  band of centre frequency, measured time, and a quarter of that period:
+      4.0 Hz (n   622):  measured   89.9 ms,  quarter period   62.1 ms,  ratio 1.45
+      5.6 Hz (n   621):  measured   70.2 ms,  quarter period   44.7 ms,  ratio 1.57
+      6.9 Hz (n   620):  measured   36.4 ms,  quarter period   36.5 ms,  ratio 1.00
+      8.2 Hz (n   619):  measured   25.7 ms,  quarter period   30.7 ms,  ratio 0.84
+     10.3 Hz (n   620):  measured   19.9 ms,  quarter period   24.2 ms,  ratio 0.82
+  the measured time stays within a factor of 1.91 of the quarter period across the range, while the time itself changes by a factor of 4.5
+```
+
+![is an autocorrelation time a relaxation time, or a disguised frequency?](../figures/97_the_switch_in_surgery/02_what_the_measure_tracks.png)
+
+*Limits:* The centre of the power is a five-band weighted mean, not a spectral peak, and the windows are a one-in-eight sample. A quarter period is the right comparison only for a single rhythm; a signal with two rhythms is not described by either number. It shows what the measure follows, not that no relaxation time exists in the signal.
+
+</details>
+
+<details>
+<summary><b>Level 3: <code>03_the_hysteresis_and_the_clock.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 3 - is the different dose going in and coming out a fold, or a clock?
+Status: [Proposed here] from the recordings.
+
+A fold predicts that recovery needs a different dose from loss. In 600 surgeries the modelled
+propofol concentration at the crossing is 2.5 ug/mL higher going in than coming out, in 96 % of
+patients. But the index that locates the crossing is a trailing average of the same EEG, and the
+dose moves seven times faster going in than coming out, so a fixed delay in reading it makes a
+one-sided difference out of nothing. This asks how large that delay would have to be.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+import _surgery as sg  # noqa: E402
+
+SHIFTS = (0, 15, 30, 45, 60, 75, 90, 120, 150, 180)
+
+
+def curve(rows, shifts=SHIFTS):
+    """Median hysteresis and the share of patients above zero, for each reading delay."""
+    out = []
+    for s in shifts:
+        h = sg.column(rows, f"H{s}")
+        h = h[np.isfinite(h)]
+        out.append((s, float(np.median(h)), float((h > 0).mean()), len(h)))
+    return out
+
+
+def main(quick=False):
+    rows = sg.table("surgery_hysteresis")
+    shifts = SHIFTS if not quick else (0, 30, 60, 90, 180)
+    got = curve(rows, shifts)
+    print(toy_title(__file__))
+    print(f"  patients with both crossings and a modelled dose: {got[0][3]}")
+    for s, med, share, n in got:
+        print(f"    dose read {s:3d} s earlier going down and later coming up:"
+              f"  hysteresis {med:+5.2f} ug/mL, above zero in {share * 100:3.0f} % of {n}")
+    zero = sg.column(rows, "shift_to_zero")
+    zero = zero[np.isfinite(zero)]
+    down = sg.column(rows, "rate_down")
+    up = sg.column(rows, "rate_up")
+    down, up = down[np.isfinite(down)], up[np.isfinite(up)]
+    print(f"  delay that wipes the hysteresis out: median {np.median(zero):.0f} s"
+          f" ({len(zero)} of {got[0][3]} patients; the rest need more than {max(shifts)} s)")
+    print(f"  the dose moves {np.median(down) * 60:+.2f} ug/mL a minute going down"
+          f" and {np.median(up) * 60:+.2f} coming up, a factor of {abs(np.median(down) / np.median(up)):.1f}")
+    print("  so the whole of it is within the reading delay of a monitor that averages over tens of seconds:"
+          " this test cannot tell a fold from a clock.")
+
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
+    ax.plot([g[0] for g in got], [g[1] for g in got], "o-", color="#6a1b9a", lw=2)
+    ax.axhline(0, color="k", lw=0.8)
+    ax.axvline(float(np.median(zero)), color="#b71c1c", ls=":", lw=1.5,
+               label=f"median delay that wipes it out, {np.median(zero):.0f} s")
+    ax.set_xlabel("seconds the dose is read earlier going down, later coming up")
+    ax.set_ylabel("hysteresis, ug/mL")
+    ax.set_title("A minute of clock is the whole effect", fontsize=10)
+    ax.legend(fontsize=8)
+    ax.grid(alpha=0.3)
+
+    ax2.hist(zero, bins=12, color="#6a1b9a", alpha=0.8)
+    ax2.set_xlabel("delay that wipes this patient's hysteresis out, s")
+    ax2.set_ylabel("patients")
+    ax2.set_title(f"Patient by patient (n {len(zero)})", fontsize=10)
+    ax2.grid(axis="y", alpha=0.3)
+    savefig(fig, __file__)
+    return {"curve": got, "median_zero": float(np.median(zero))}
+
+
+if __name__ == "__main__":
+    result = main(quick=quick_flag())
+    print(f"  verdict: hysteresis {result['curve'][0][1]:+.2f} ug/mL, gone at a reading delay of"
+          f" {result['median_zero']:.0f} s")
+```
+
+Output of `python run_toys.py 97/03 -v`:
+
+```text
+Is the different dose going in and coming out a fold, or a clock?
+  patients with both crossings and a modelled dose: 600
+    dose read   0 s earlier going down and later coming up:  hysteresis +2.53 ug/mL, above zero in  96 % of 600
+    dose read  15 s earlier going down and later coming up:  hysteresis +2.30 ug/mL, above zero in  95 % of 600
+    dose read  30 s earlier going down and later coming up:  hysteresis +2.03 ug/mL, above zero in  91 % of 600
+    dose read  45 s earlier going down and later coming up:  hysteresis +1.54 ug/mL, above zero in  80 % of 600
+    dose read  60 s earlier going down and later coming up:  hysteresis +0.83 ug/mL, above zero in  64 % of 600
+    dose read  75 s earlier going down and later coming up:  hysteresis +0.03 ug/mL, above zero in  51 % of 600
+    dose read  90 s earlier going down and later coming up:  hysteresis -0.79 ug/mL, above zero in  42 % of 600
+    dose read 120 s earlier going down and later coming up:  hysteresis -1.03 ug/mL, above zero in  31 % of 600
+    dose read 150 s earlier going down and later coming up:  hysteresis -1.09 ug/mL, above zero in  23 % of 600
+    dose read 180 s earlier going down and later coming up:  hysteresis -1.14 ug/mL, above zero in  20 % of 600
+  delay that wipes the hysteresis out: median 67 s (455 of 600 patients; the rest need more than 180 s)
+  the dose moves +0.37 ug/mL a minute going down and -0.05 coming up, a factor of 7.6
+  so the whole of it is within the reading delay of a monitor that averages over tens of seconds: this test cannot tell a fold from a clock.
+```
+
+![is the different dose going in and coming out a fold, or a clock?](../figures/97_the_switch_in_surgery/03_the_hysteresis_and_the_clock.png)
+
+*Limits:* The effect-site concentration is a model's output with the patient's own height, weight and age in it, not a measurement, and no brain concentration was measured. The reading delay that removes the hysteresis is inferred from the shape of the curve, not from the monitor's specification, which was not read. Propofol carries the descent and a volatile agent usually carries the ascent, so the two limbs are not the same drug in most patients.
+
+</details>
+
+<details>
+<summary><b>Level 4: <code>04_can_it_see_a_real_slowing.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 4 - could this method have seen a slowing if one were there?
+Status: [Proposed here], a check on the measure and not on the brain.
+
+A miss is worth nothing unless the method could have found the thing. Two checks, both on made-up
+series of the same length, window size and sampling rate as the recordings: one whose time
+constant really does rise threefold along the descent, and one that is flat throughout. The first
+has to be caught and the second has to be left alone. The flat ones also give the share of
+patients who "rise" when nothing rises, which is the null the fixed test should have been read
+against, and it is not a half.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
+
+FS = 128
+AWAKE_S = 130.0
+PRE_S = 60.0
+RUNS = 200
+MEASURED_SHARE = 0.565      # what the 504 real patients gave (toy 97.1)
+MEASURED_CHANGE = 0.04
+
+
+def series(generator, seconds, tau_start, tau_end=None):
+    """An AR(1) series at 128 Hz whose time constant runs from one value to another."""
+    n = int(seconds * FS)
+    taus = np.full(n, tau_start) if tau_end is None else np.linspace(tau_start, tau_end, n)
+    phi = np.exp(-1.0 / (taus * FS))
+    noise = generator.normal(size=n)
+    x = np.zeros(n)
+    for i in range(1, n):
+        x[i] = phi[i] * x[i - 1] + noise[i] * np.sqrt(1 - phi[i] ** 2)
+    return x * 20.0
+
+
+def tau_of(x, win=20.0, step=10.0, maxlag=128):
+    """Median over windows of the lag where the autocorrelation first falls to 1/e, in ms."""
+    w, s = int(win * FS), int(step * FS)
+    out = []
+    for i in range(0, len(x) - w + 1, s):
+        seg = x[i:i + w] - x[i:i + w].mean()
+        denom = (seg * seg).sum()
+        if denom <= 0:
+            continue
+        size = 1 << int(np.ceil(np.log2(2 * len(seg))))
+        spec = np.fft.rfft(seg, size)
+        ac = np.fft.irfft(spec * np.conj(spec), size)[:maxlag + 1] / denom
+        below = np.where(ac < np.exp(-1.0))[0]
+        if not len(below) or below[0] == 0:
+            continue
+        k = below[0]
+        a, b = ac[k - 1], ac[k]
+        out.append(1000.0 * (k - 1 + (a - np.exp(-1.0)) / max(a - b, 1e-12)) / FS)
+    return float(np.median(out)) if out else np.nan
+
+
+def run(runs, rising):
+    """Share of runs where the minute before 'the crossing' reads higher than the baseline."""
+    shares, changes = [], []
+    for i in range(runs):
+        generator = rng(9600 + i + (0 if rising else 5000))
+        awake = tau_of(series(generator, AWAKE_S, 0.020))
+        pre = tau_of(series(generator, PRE_S, 0.060 if rising else 0.020))
+        shares.append(pre > awake)
+        changes.append((pre - awake) / awake)
+    return float(np.mean(shares)), float(np.median(changes)), np.array(changes)
+
+
+def main(quick=False):
+    runs = RUNS if not quick else 30
+    print(toy_title(__file__))
+    up_share, up_change, up_all = run(runs, rising=True)
+    flat_share, flat_change, flat_all = run(runs, rising=False)
+    print(f"  {runs} runs each, 20 s windows, exactly the rules of the fixed test")
+    print(f"    a real threefold slowing (20 -> 60 ms):  reads higher in {up_share * 100:3.0f} % of runs,"
+          f" median change {up_change * 100:+5.0f} %")
+    print(f"    nothing slowing at all (20 ms throughout): reads higher in {flat_share * 100:3.0f} % of runs,"
+          f" median change {flat_change * 100:+5.0f} %")
+    caught = up_share > 0.9 and up_change > 0.3
+    quiet = abs(flat_change) < 0.05
+    print(f"    the method {'can' if caught else 'CANNOT'} see a real slowing, and"
+          f" {'leaves a flat series alone' if quiet else 'MOVES ON A FLAT SERIES'}")
+    print("  what that makes of the measured result")
+    print(f"    real patients: higher in {MEASURED_SHARE * 100:.0f} %, median change {MEASURED_CHANGE * 100:+.0f} %")
+    print(f"    no-slowing null from these runs: {flat_share * 100:.0f} %, so the share says"
+          f" {'something' if MEASURED_SHARE - flat_share > 0.1 else 'nothing much'};"
+          f" the size is {up_change / max(MEASURED_CHANGE, 1e-9):.0f} times smaller than a threefold slowing")
+    band = float(np.percentile(np.abs(flat_all), 95))
+    print(f"    one patient's reading wanders by {band * 100:.0f} % either way with nothing happening,"
+          f" which is why a patient count and not a single recording decides this")
+
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
+    ax.hist(flat_all * 100, bins=24, alpha=0.75, color="#455a64", label="nothing slowing")
+    ax.hist(up_all * 100, bins=24, alpha=0.75, color="#b71c1c", label="a real threefold slowing")
+    ax.axvline(MEASURED_CHANGE * 100, color="#1565c0", lw=2, label="what the patients gave")
+    ax.axvline(20, color="#b71c1c", ls="--", lw=1, label="pass mark")
+    ax.set_xlabel("change in the measure, %")
+    ax.set_ylabel("runs")
+    ax.set_title("The patients sit on top of the no-slowing runs", fontsize=10)
+    ax.legend(fontsize=8)
+    ax.grid(alpha=0.3)
+
+    generator = rng(4242)
+    for label, colour, end in (("flat, 20 ms", "#455a64", None), ("rising to 60 ms", "#b71c1c", 0.060)):
+        x = series(generator, 60.0, 0.020, end)
+        ax2.plot(np.arange(len(x)) / FS, x, color=colour, lw=0.5, alpha=0.8, label=label)
+    ax2.set_xlabel("seconds")
+    ax2.set_ylabel("made-up signal, uV")
+    ax2.set_title("What the two made-up series look like", fontsize=10)
+    ax2.legend(fontsize=8)
+    ax2.grid(alpha=0.3)
+    savefig(fig, __file__)
+    return {"caught": caught, "flat_share": flat_share, "rise_change": up_change}
+
+
+if __name__ == "__main__":
+    result = main(quick=quick_flag())
+    print(f"  verdict: a real slowing shows as {result['rise_change'] * 100:+.0f} %,"
+          f" and the no-slowing share is {result['flat_share'] * 100:.0f} %, not 50 %"
+          f" ({'method fit for the test' if result['caught'] else 'method not fit'})")
+```
+
+Output of `python run_toys.py 97/04 -v`:
+
+```text
+Could this method have seen a slowing if one were there?
+  200 runs each, 20 s windows, exactly the rules of the fixed test
+    a real threefold slowing (20 -> 60 ms):  reads higher in 100 % of runs, median change  +193 %
+    nothing slowing at all (20 ms throughout): reads higher in  52 % of runs, median change    +0 %
+    the method can see a real slowing, and leaves a flat series alone
+  what that makes of the measured result
+    real patients: higher in 56 %, median change +4 %
+    no-slowing null from these runs: 52 %, so the share says nothing much; the size is 48 times smaller than a threefold slowing
+    one patient's reading wanders by 10 % either way with nothing happening, which is why a patient count and not a single recording decides this
+```
+
+![could this method have seen a slowing if one were there?](../figures/97_the_switch_in_surgery/04_can_it_see_a_real_slowing.png)
+
+*Limits:* The made-up series are AR(1), the simplest thing that has a relaxation time and nothing else; a real EEG has rhythms, and the measure behaves differently on those (toy 97.2). The null share of 52 % is for the window counts of this test and no other.
+
+</details>
+
+<details>
+<summary><b>Level 5: <code>05_what_it_would_take.py</code></b> (code, output, figure)</summary>
+
+```python
+"""Level 5 - what recording would actually settle whether the switch is a fold?
+Status: [Proposed here], a design and not a result.
+
+The surgeries cannot answer the study's question: the dose goes in over about three minutes and
+comes out over about twenty seconds, so there is no slow ramp to fit an exponent to. This asks
+what would be enough. A fold makes the relaxation time grow as the distance from threshold to the
+power -1/2, a continuous switch as -1. With the scatter the real windows show, how long must the
+ramp be, and how many people, before those two can be told apart?
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
+
+WINDOW_S = 20.0
+NOISE = 0.10          # what one window's reading wanders by, from toy 97.4
+NEAREST = 0.02        # no window sits closer to threshold than this, in units of the threshold dose
+TRIALS = 300
+
+
+def one_ramp(generator, minutes, z, known_threshold, noise=NOISE, drift=0.0):
+    """Fit an exponent to one ramp. The dose climbs evenly in time, as a pump does, so the windows
+    crowd far from the threshold and thin out near it. With the threshold unknown it is fitted too,
+    which is the honest case: nothing in a recording marks the bifurcation's own dose."""
+    n = max(4, int(minutes * 60.0 / WINDOW_S))
+    dose = np.linspace(0.0, 1.0, n + 1)[1:]          # threshold dose is 1
+    dist = np.maximum(1.0 - dose, NEAREST)
+    tau = dist ** (-z) * np.exp(generator.normal(0.0, noise, n))
+    if drift:
+        tau = tau * np.exp(np.log(drift) * np.linspace(0.0, 1.0, n))
+    if known_threshold:
+        return -np.polyfit(np.log(dist), np.log(tau), 1)[0], n
+    best, best_cost = np.nan, np.inf
+    for guess in np.linspace(1.0, 1.6, 61):          # the threshold is somewhere past the last window
+        d = np.maximum(guess - dose, NEAREST / 2)
+        slope, intercept = np.polyfit(np.log(d), np.log(tau), 1)
+        cost = float(np.sum((np.log(tau) - (slope * np.log(d) + intercept)) ** 2))
+        if cost < best_cost:
+            best, best_cost = -slope, cost
+    return best, n
+
+
+def spread(minutes, z, trials, known_threshold=False, noise=NOISE, drift=0.0):
+    """Mean and scatter of the fitted exponent over many ramps."""
+    vals = [one_ramp(rng(9700 + i), minutes, z, known_threshold, noise, drift)[0] for i in range(trials)]
+    return float(np.mean(vals)), float(np.std(vals))
+
+
+def people_needed(sd_one, gap=0.5, sigmas=4.0):
+    """How many people to separate two exponents that differ by `gap`, at `sigmas` of confidence."""
+    return int(np.ceil((sigmas * sd_one / gap) ** 2))
+
+
+def main(quick=False):
+    trials = TRIALS if not quick else 60
+    print(toy_title(__file__))
+    print(f"  one window is {WINDOW_S:.0f} s and wanders by {NOISE * 100:.0f} %; the dose climbs evenly"
+          f" in time and no window sits closer than {NEAREST:.2f} of the way to threshold")
+    print("  with the threshold dose fitted as well, which is the honest case:")
+    print("  ramp length        fitted exponent for a fold (0.50)   for a continuous switch (1.00)")
+    rows = []
+    for minutes in (3, 5, 10, 20, 40):
+        m_fold, s_fold = spread(minutes, 0.5, trials)
+        m_cont, s_cont = spread(minutes, 1.0, trials)
+        need = people_needed(max(s_fold, s_cont))
+        n = max(4, int(minutes * 60.0 / WINDOW_S))
+        rows.append((minutes, n, m_fold, s_fold, m_cont, s_cont, need))
+        print(f"    {minutes:3d} min ({n:3d} windows)          {m_fold:.2f} +- {s_fold:.2f}"
+              f"                        {m_cont:.2f} +- {s_cont:.2f}")
+    best = rows[-1]
+    short = rows[0]
+    print(f"  scatter alone is not the obstacle: {best[0]} minutes gives +- {best[3]:.2f} and even"
+          f" {short[0]} minutes gives +- {short[3]:.2f}, so one person's ramp would separate 0.50 from 1.00"
+          f" if nothing else moved")
+    k_fold, k_sd = spread(20, 0.5, trials, known_threshold=True)
+    print(f"  if a separate mark told you the threshold dose exactly, a 20 minute ramp gives"
+          f" {k_fold:.2f} +- {k_sd:.2f} in one person, so scatter is not what stands in the way")
+    print("  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold")
+    for drift in (2.0, 3.0, 5.0):
+        d_fold, d_sd = spread(20, 0.5, trials, drift=drift)
+        d_cont, _ = spread(20, 1.0, trials, drift=drift)
+        print(f"    a measure that also rises {drift:.0f}-fold along the ramp for its own reasons:"
+              f" a fold reads {d_fold:.2f} +- {d_sd:.2f}, a continuous switch {d_cont:.2f}"
+              f"  ->  {'still separable' if abs(d_fold - d_cont) > 4 * d_sd else 'TOLD APART NO LONGER'}")
+    drifted, _ = spread(20, 0.5, trials, drift=3.0)
+    print(f"  the slow-wave power in these recordings rises about threefold over an induction, which on its own"
+          f" moves a fold's exponent from 0.50 to {drifted:.2f}: the measure has to be cleaned first")
+    print("  two things the ramp also has to have, which the surgeries do not:")
+    print("    a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)")
+    print("    a relaxation measured from a knock, not from the resting signal, since a resting"
+          " autocorrelation follows the spectrum (toy 97.2)")
+
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
+    dist = np.linspace(0.60, NEAREST, 120)
+    for z, colour, label in ((0.5, "#b71c1c", "a fold, exponent 0.50"), (1.0, "#1565c0", "continuous, exponent 1.00")):
+        ax.plot(dist, dist ** (-z), color=colour, lw=2, label=label)
+    ax.set_xlabel("distance from the threshold dose")
+    ax.set_ylabel("relaxation time, threshold value = 1")
+    ax.set_xscale("log")
+    ax.set_yscale("log")
+    ax.invert_xaxis()
+    ax.set_xticks([0.5, 0.2, 0.1, 0.05, 0.02])
+    ax.set_xticklabels(["0.5", "0.2", "0.1", "0.05", "0.02"])
+    ax.minorticks_off()
+    ax.set_title("What the two answers look like", fontsize=10)
+    ax.legend(fontsize=8)
+    ax.grid(alpha=0.3, which="both")
+
+    mins = [r[0] for r in rows]
+    ax2.errorbar(mins, [r[2] for r in rows], yerr=[r[3] for r in rows], fmt="o-", color="#b71c1c",
+                 capsize=3, label="fold")
+    ax2.errorbar(mins, [r[4] for r in rows], yerr=[r[5] for r in rows], fmt="o-", color="#1565c0",
+                 capsize=3, label="continuous")
+    ax2.axvspan(0, 3, color="#9e9e9e", alpha=0.25, label="what a surgery gives")
+    ax2.set_xlabel("length of the dose ramp, minutes")
+    ax2.set_ylabel("fitted exponent, one person")
+    ax2.set_title("Scatter is not what keeps them apart, at any length", fontsize=10)
+    ax2.legend(fontsize=8)
+    ax2.grid(alpha=0.3)
+    savefig(fig, __file__)
+    return {"rows": rows, "people_at_40_min": best[6]}
+
+
+if __name__ == "__main__":
+    result = main(quick=quick_flag())
+    print(f"  verdict: a 40 minute ramp in {result['people_at_40_min']} people separates a fold from a"
+          f" continuous switch; a 3 minute induction does not")
+```
+
+Output of `python run_toys.py 97/05 -v`:
+
+```text
+What recording would actually settle whether the switch is a fold?
+  one window is 20 s and wanders by 10 %; the dose climbs evenly in time and no window sits closer than 0.02 of the way to threshold
+  with the threshold dose fitted as well, which is the honest case:
+  ramp length        fitted exponent for a fold (0.50)   for a continuous switch (1.00)
+      3 min (  9 windows)          0.55 +- 0.08                        1.10 +- 0.08
+      5 min ( 15 windows)          0.56 +- 0.07                        1.12 +- 0.07
+     10 min ( 30 windows)          0.56 +- 0.05                        1.13 +- 0.05
+     20 min ( 60 windows)          0.54 +- 0.05                        1.07 +- 0.09
+     40 min (120 windows)          0.54 +- 0.04                        1.09 +- 0.04
+  scatter alone is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, so one person's ramp would separate 0.50 from 1.00 if nothing else moved
+  if a separate mark told you the threshold dose exactly, a 20 minute ramp gives 0.50 +- 0.01 in one person, so scatter is not what stands in the way
+  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold
+    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  still separable
+    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  still separable
+    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  TOLD APART NO LONGER
+  the slow-wave power in these recordings rises about threefold over an induction, which on its own moves a fold's exponent from 0.50 to 1.30: the measure has to be cleaned first
+  two things the ramp also has to have, which the surgeries do not:
+    a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)
+    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation follows the spectrum (toy 97.2)
+```
+
+![what recording would actually settle whether the switch is a fold?](../figures/97_the_switch_in_surgery/05_what_it_would_take.png)
+
+*Limits:* A design, not a measurement. The ramp is an exact power law with independent scatter on each window, which no brain will give; the drift term is a single smooth factor standing in for everything that moves with the drug. Nothing here says such an experiment is safe or has been approved.
+
+</details>
+
+
+### What would settle it
+
+One experiment, and the recordings say what it has to have. A dose ramped over 20 minutes or more
+and then ramped back, in the same people. The moment of unconsciousness marked by something
+outside the EEG, such as a hand squeeze to a recorded command, so that the readout is not the
+input. And a relaxation time measured from a knock, a brief stimulus, rather than from the
+resting signal, because a resting autocorrelation follows the spectrum. Scatter is not the
+obstacle: toy 97.5 shows a single such ramp would separate 0.50 from 1.00 if nothing else moved.
+The obstacle is everything else that moves.
 
 ## Part IV: Play
 
@@ -85258,7 +90921,7 @@ was ever likely to produce and is enough to justify it.
 share a citation, so that pass took the synthesis grid from 305 pairs to 307, and the number sharing
 a measurement rose from 59 to 64. The count that matters, pairs related in idea with nothing
 measurable in common, fell from 246 to 243. The sections added since, in versions 1.9.0 to
-1.15.0, have taken those three figures to 785, 158 and 627, which is still nearly four fifths. That is a small movement on a large number, and
+1.17.0, have taken those three figures to 827, 175 and 652, which is still nearly four fifths. That is a small movement on a large number, and
 saying so plainly is better than presenting five cross-links as though they had closed the gap.
 Working the rest down is the same labour repeated, and the method above is written out so that
 anyone can take the next pair.
@@ -85305,123 +90968,128 @@ anyone can take the next pair.
 
 ### Cross-reference matrix
 
-Each pair of sections is marked **+** where they share a mechanism or a claim, **×** where they directly conflict, **±** where they share one thing and conflict on another, and **·** where neither bears on the other. The grid shows the pattern; the list under it gives the one shared or conflicting idea behind every mark. Section 59, the author's view, links to the most others (44), followed by section 35, on where consciousness came from (38), IIT (2, 35), global workspace theory (5, 33), instant telepathy (22, 32) and consciousness-first theories (9, 30). Sections 5 and 2 carry the most conflicts (19 and 18, counting **×** and **±**), followed by section 59 (15), sections 9 and 22 (13 each), 8 (12) and 7 and 27 (11 each): ignition and integration are the claims the other views most often have to get past, and instant telepathy collides with every purely local account. Of the six theories added in sections 25 to 30, illusionism (27) has the most links (24) and the most conflicts (11), because it denies the datum several other views start from.
+Each pair of sections is marked **+** where they share a mechanism or a claim, **×** where they directly conflict, **±** where they share one thing and conflict on another, and **·** where neither bears on the other. The grid shows the pattern; the list under it gives the one shared or conflicting idea behind every mark. Section 59, the author's view, links to the most others (47), followed by section 35, on where consciousness came from (38), IIT (2, 35), global workspace theory (5, 33), instant telepathy (22, 32), and the near-death tunnel and consciousness-first theories (14 and 9, 31 each). Sections 5 and 2 carry the most conflicts (19 and 18, counting **×** and **±**), followed by section 59 (16), section 9 (14), sections 8 and 22 (13 each) and 7, 13 and 27 (11 each): ignition and integration are the claims the other views most often have to get past, and instant telepathy collides with every purely local account. Of the six theories added in sections 25 to 30, illusionism (27) has the most links (24) and the most conflicts (11), because it denies the datum several other views start from.
 
-| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| **1** Orch OR | ■ | + | ± | · | × | × | + | × | · | · | · | + | · | · | · | ± | · | · | · | × | × | + | · | + | · | · | · | · | · | · | ± | · | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · |
-| **2** IIT | + | ■ | + | ± | ± | ± | ± | + | + | + | · | · | · | · | + | ± | · | · | + | · | + | × | ± | ± | × | + | × | · | + | ± | + | · | · | + | + | · | · | · | · | · | · | · | · | · | ± | + | + | · | × | · | · | · | · | · | · | ± | ± | · | + | · | · | × | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | + | · | · | · | · | · | · | · |
-| **3** Observer QM | ± | + | ■ | · | · | · | + | ± | + | · | + | ± | ± | · | · | · | · | · | · | ± | ± | × | · | + | · | · | · | · | · | · | · | · | ± | + | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | ± | · | · | · | · | · | · | · | · |
-| **4** CEMI | · | ± | · | ■ | ± | · | · | · | · | · | · | · | × | + | + | · | · | · | · | + | · | ± | × | · | · | · | · | · | · | · | + | · | · | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **5** GNW | × | ± | · | ± | ■ | ± | + | · | · | ± | · | · | · | ± | ± | + | · | · | · | + | · | × | × | × | ± | ± | · | × | × | + | + | · | + | + | + | · | · | · | · | · | · | + | + | ± | · | · | ± | · | · | · | · | × | · | · | · | + | + | · | × | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · |
-| **6** FEP | × | ± | · | · | ± | ■ | · | + | ± | · | · | · | · | · | · | + | · | + | ± | + | · | × | · | × | + | · | + | + | ± | + | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · |
-| **7** Panpsychism | + | ± | + | · | + | · | ■ | ± | ± | · | + | · | · | · | · | · | · | · | ± | · | · | · | · | + | · | · | × | · | · | × | · | · | ± | ± | ± | · | + | · | · | · | · | · | · | + | · | + | + | · | + | · | · | + | × | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | + | · | · | · | · | · | · | · |
-| **8** Decoherence | × | + | ± | · | · | + | ± | ■ | · | × | · | ± | · | · | · | · | · | · | + | · | ± | × | · | × | · | · | · | · | · | · | ± | + | · | ± | + | + | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **9** Consciousness-first | · | + | + | · | · | ± | ± | · | ■ | + | + | · | + | · | + | + | · | + | ± | · | + | + | + | + | · | · | × | · | · | × | · | ± | ± | ± | ± | + | + | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | × | + | · | · | + | · | · | · | · | × | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · |
-| **10** Awareness | · | + | · | · | ± | · | · | × | + | ■ | · | · | · | · | + | + | · | · | · | + | · | · | · | + | ± | + | + | · | + | · | + | · | · | + | + | + | · | · | · | · | · | · | + | ± | + | · | · | · | · | · | · | · | · | + | + | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | + | + | · | · | · | · | · | · |
-| **11** Abandoned physics | · | · | + | · | · | · | + | · | + | · | ■ | · | + | + | · | · | · | + | · | × | · | + | + | + | · | · | · | · | · | · | · | + | · | + | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **12** Frontiers | + | · | ± | · | · | · | · | ± | · | · | · | ■ | + | ± | × | + | · | + | · | · | · | · | + | · | · | · | · | · | · | · | + | ± | + | + | + | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **13** Telepathy | · | · | ± | × | · | · | · | · | + | · | + | + | ■ | · | · | · | · | + | · | + | ± | + | · | + | · | · | · | · | · | · | × | ± | + | · | + | × | · | + | + | · | + | · | · | · | · | · | · | · | · | · | × | · | · | · | ± | · | + | · | ± | + | + | + | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · |
-| **14** NDE tunnel | · | · | · | + | ± | · | · | · | · | · | + | ± | · | ■ | ± | + | + | + | · | + | · | · | · | · | · | · | · | + | + | · | ± | · | · | · | · | · | · | · | + | + | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | + | + | + | · | + | + | · | · | · | · | · | × | × | · | · | · | · | · | · | + | · | · | · | · | + | ± | · | · | · |
-| **15** Tunnel framework | · | + | · | + | ± | · | · | · | + | + | · | × | · | ± | ■ | · | ± | · | · | + | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **16** Black hole | ± | ± | · | · | + | + | · | · | + | + | · | + | · | + | · | ■ | ± | + | + | · | + | + | + | + | · | · | · | + | · | · | · | + | + | · | + | · | · | · | · | + | · | · | · | · | + | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **17** Tunnel comparison | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | ± | ■ | + | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | ± | · | · | + | · | · | · | · | ± | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | + | · | · | + | · | · | · | · | · | + | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · |
-| **18** Located views | · | · | · | · | · | + | · | · | + | · | + | + | + | + | · | + | + | ■ | + | + | + | + | + | · | · | · | · | + | · | · | · | + | + | · | + | · | · | · | · | + | + | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | + | · | · | + | · | + | · | · | · | + | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **19** Biology and cosmos | · | + | · | · | · | ± | ± | + | ± | · | · | · | · | · | · | + | · | + | ■ | · | ± | · | + | · | · | + | · | · | · | · | + | · | ± | · | + | · | + | + | · | · | · | · | · | · | + | + | · | · | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **20** Psychology anomalies | × | · | ± | + | + | + | · | · | · | + | × | · | + | + | + | · | · | + | · | ■ | · | + | · | · | · | · | + | · | · | · | × | ± | + | + | + | + | · | + | + | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | × | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · |
-| **21** Many universes | × | + | ± | · | · | · | · | ± | + | · | · | · | ± | · | · | + | · | + | ± | · | ■ | ± | + | + | · | · | · | · | · | · | · | · | ± | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | × | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **22** Instant telepathy | + | × | × | ± | × | × | · | × | + | · | + | · | + | · | · | + | · | + | · | + | ± | ■ | × | + | · | · | · | · | · | · | · | ± | + | + | + | ± | · | + | + | · | ± | + | · | · | · | · | · | × | · | + | + | · | · | · | · | · | · | · | + | · | × | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · |
-| **23** Higher dimensions | · | ± | · | × | × | · | · | · | + | · | + | + | · | · | · | + | · | + | + | · | + | × | ■ | + | · | · | · | · | · | · | · | · | ± | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **24** Hidden properties | + | ± | + | · | × | × | + | × | + | + | + | · | + | · | · | + | · | · | · | · | + | + | + | ■ | · | · | × | · | · | · | · | · | + | + | + | · | + | · | · | · | + | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **25** Higher-order | · | × | · | · | ± | + | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | × | + | × | · | + | + | · | · | + | + | · | · | · | · | · | · | · | ± | · | × | · | · | · | · | · | · | · | · | ± | ± | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · |
-| **26** Recurrent processing | · | + | · | · | ± | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | × | ■ | × | × | · | ± | + | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · |
-| **27** Illusionism | · | × | · | · | · | + | × | · | × | + | · | · | · | · | · | · | · | · | · | + | · | · | · | × | + | × | ■ | × | · | + | · | · | · | + | + | + | × | + | × | · | · | · | + | · | · | · | · | · | · | · | × | × | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | × | · | · | · | · | · | · | · |
-| **28** Affect and body | · | · | · | · | × | + | · | · | · | · | · | · | · | + | · | + | + | + | · | · | · | · | · | · | × | × | × | ■ | · | ± | + | · | · | · | ± | · | · | · | · | · | · | · | · | × | · | × | + | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · |
-| **29** Altered states | · | + | · | · | × | ± | · | · | · | + | · | · | · | + | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | ■ | · | + | + | · | · | + | + | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | · | · |
-| **30** Animals and machines | · | ± | · | · | + | + | × | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | + | ± | · | ■ | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · |
-| **31** Measured correlations | ± | + | · | + | + | · | · | ± | · | + | · | + | × | ± | · | · | · | · | + | × | · | · | · | · | + | + | · | + | + | · | ■ | + | + | + | + | · | · | · | · | · | · | · | ± | ± | + | · | · | · | · | · | + | + | · | ± | × | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **32** Past and present | · | · | · | · | · | · | · | + | ± | · | + | ± | ± | · | · | + | · | + | · | ± | · | ± | · | · | · | · | · | · | + | · | + | ■ | + | + | + | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | ± | + | + | + | · | · | + | + | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · |
-| **33** Which universe | · | · | ± | · | + | · | ± | · | ± | · | · | + | + | · | · | + | · | + | ± | + | ± | + | ± | + | · | · | · | · | · | · | + | + | ■ | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · |
-| **34** Older ideas refined | ± | + | + | + | + | + | ± | ± | ± | + | + | + | · | · | · | · | · | · | · | + | · | + | · | + | + | + | + | · | · | + | + | + | + | ■ | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **35** Where it came from | + | + | ± | + | + | + | ± | + | ± | + | · | + | + | · | · | + | · | + | + | + | ± | + | · | + | + | + | + | ± | + | + | + | + | + | + | ■ | × | + | · | · | · | · | · | + | ± | · | · | · | · | · | + | · | · | · | · | + | · | · | ± | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **36** Subtle or sampled | · | · | · | · | · | · | · | + | + | + | · | · | × | · | · | · | · | · | · | + | + | ± | + | · | · | · | + | · | + | · | · | · | · | + | × | ■ | + | + | + | · | + | + | ± | × | · | · | · | · | + | ± | ± | · | · | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **37** Why fundamental | · | · | · | · | · | · | + | · | + | · | + | · | · | · | · | · | · | · | + | · | · | · | · | + | · | · | × | · | · | · | · | · | + | · | + | + | ■ | + | · | · | · | + | ± | · | · | · | · | + | · | + | + | + | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **38** Hauntings | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | · | + | · | · | · | · | + | · | · | · | · | · | · | · | · | + | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · |
-| **39** What they were told | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | + | · | + | · | · | · | · | × | · | · | · | · | · | · | + | · | + | · | · | ■ | × | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · |
-| **40** New tunnel models | · | · | · | · | · | · | · | · | · | · | + | · | · | + | ± | + | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | ■ | · | · | + | · | · | · | · | × | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · |
-| **41** More telepathy | · | · | · | · | · | · | · | × | · | · | · | + | + | · | · | · | · | + | · | · | · | ± | · | + | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | ■ | + | · | · | · | · | · | · | + | · | + | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **42** Flips of awareness | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | + | ■ | · | · | · | · | · | · | × | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **43** Meditators | · | · | · | · | + | · | · | · | · | + | · | · | · | + | · | · | + | · | · | · | · | · | · | · | ± | · | + | · | × | · | ± | · | · | · | + | ± | ± | · | + | + | · | · | ■ | + | · | · | · | · | · | + | + | · | · | · | + | · | + | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | + | + | · | · | + | · | · | · |
-| **44** Entry point | · | · | · | · | ± | · | + | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | ± | · | · | · | ± | × | · | · | · | · | · | · | + | ■ | + | · | · | · | × | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **45** People and stars | · | ± | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | + | · | · | · | · | · | × | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | + | + | + | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · |
-| **46** Ingredient or arrangement | · | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | · | · | · | + | · | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · |
-| **47** Black hole, answered | · | + | · | · | ± | · | + | · | · | · | · | · | · | · | × | + | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · |
-| **48** Black hole, disputed | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | ± | + | · | · | · | × | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | · | × | · | · | · | · | + | · | + | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **49** Mind and hole | · | × | · | · | · | · | + | · | ± | · | · | · | · | + | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | × | · | × | + | · | + | + | ■ | · | · | × | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | + | · | · | · |
-| **50** Backwards trace | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | + | ± | + | · | · | · | · | · | + | + | + | + | · | + | · | ■ | + | · | + | · | · | · | · | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | + | · | · | · |
-| **51** How subtle | · | · | · | ± | · | · | · | · | · | · | · | · | × | · | · | · | · | · | + | + | · | + | · | + | · | · | × | · | · | · | + | · | · | · | · | ± | + | · | · | · | + | + | + | + | · | · | · | · | · | + | ■ | + | · | · | · | · | + | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | + | · | · | + | + | + | · |
-| **52** Neither matter nor energy | · | · | · | · | × | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | + | · | + | · | · | × | · | + | ■ | + | · | · | · | ± | + | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · |
-| **53** Every kind of star | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | + | + | · | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **54** Pretend mind | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | + | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · |
-| **55** Trance | · | · | · | · | · | + | · | · | · | + | · | · | ± | · | · | · | · | + | · | · | · | · | · | · | ± | · | + | · | × | · | × | · | · | · | + | + | ± | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + | ■ | · | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · |
-| **56** Basic formulas | · | ± | + | · | + | + | + | ± | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · |
-| **57** New theories | · | ± | · | · | + | · | + | · | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | + | ± | · | + | · | + | ■ | + | + | · | · | · | · | + | × | · | · | · | · | · | · | · | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | · |
-| **58** Wilder theories | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | + | · | · | · | · | · | · | ± | · | · | · | · | · | · | + | · | · | · | + | · | · | + | + | · | + | · | + | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | + | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | ± |
-| **59** The author | · | + | · | · | × | × | · | · | + | + | + | · | ± | ± | · | · | + | · | · | × | × | + | · | · | · | · | · | · | · | · | + | · | + | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | + | + | ■ | · | + | · | + | ± | · | ± | × | + | ± | ± | + | + | + | + | + | + | · | + | · | · | + | · | + | + | + | ± | ± | + | ± | + | + | · |
-| **60** Remote viewing record | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **61** Sealed viewing | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | × | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · |
-| **62** Testing instant telepathy | · | × | · | · | × | · | · | · | + | · | · | · | + | · | · | + | · | + | · | + | · | + | · | + | · | + | · | · | · | · | · | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · |
-| **63** Same curve twice | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **64** Shapes that must exist | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | ± | · | · | · | + | ■ | + | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **65** Subtle signs | · | × | · | · | · | · | · | · | · | · | · | · | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | × | · | · | · | · | · | · | + | ■ | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · |
-| **66** Is there death | · | · | · | · | · | · | · | · | · | · | · | · | ± | + | · | + | + | + | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | + | · | · | · | · | · | · | · | + | · | · | · | + | + | · | · | · | · | · | · | + | · | · | · | ± | · | · | · | · | · | · | ■ | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | + | · | · | · |
-| **67** Our own test | · | · | · | · | · | · | · | · | × | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | + | · | ■ | + | + | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · |
-| **68** Witnesses | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | ± | · | · | · |
-| **69** Odd looks | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | + | + | ■ | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | + | · | · | · |
-| **70** A fundamental mind | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | · | · | · | · | · | · | · | + | · | · | ■ | + | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · |
-| **71** How big a part | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | · | · | · | · | + | ■ | + | + | · | · | + | · | · | · | · | · | · | · | + | + | + | · | · | · | · | · | · |
-| **72** Everything from it | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | + | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **73** Other universes | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **74** How stable | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | ± | + | + | · | · | · | · | · | · | · | + | · | · | · | · | + | · | ■ | · | · | · | + | · | · | · | · | · | · | · | + | + | · | · | · | · | · |
-| **75** Tunnels of links | · | · | · | · | · | · | · | · | · | · | · | · | · | × | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | ■ | + | · | · | · | + | · | · | · | · | · | · | + | + | · | · | · | · |
-| **76** Tunnels by change | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | ■ | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · |
-| **77** Coin and watcher | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · |
-| **78** Coin and consciousness | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | ■ | · | · | · | · | · | · | · | + | · | · | · | · | · | · |
-| **79** Play: time | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | ■ | + | · | + | · | · | · | · | · | · | · | · | · | · |
-| **80** Play: who am I | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · |
-| **81** Play: crowds | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | + | ■ | + | · | · | · | · | · | · | · | · | · | · |
-| **82** Play: worlds | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | ■ | · | · | · | · | · | · | · | · | · | · |
-| **83** Brain theories further | · | · | · | · | + | + | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | · | + | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | + | · | · | · | · | + | ± | + |
-| **84** What it is, further | + | ± | ± | · | · | + | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | ■ | + | · | · | · | · | + | ± | · |
-| **85** Many judges | + | + | · | · | + | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | × | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | ± | · | ± | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | ■ | + | · | · | · | · | · | · |
-| **86** Where it must choose | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | ± | · | · | · | · | · | + | · | + | + | · | · | + | · | · | + | · | · | · | + | · | · | · | · | · | · | + | ■ | + | · | + | + | + | · |
-| **87** Bolder versions | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | + | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | + | ■ | + | + | + | ± | · |
-| **88** Question sheet | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | ■ | + | + | · | · |
-| **89** Birthmarks | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | + | + | · | · | + | · | + | + | · | · | + | + | + | · | · | · | + | · | · | · | ± | · | · | · | · | · | · | + | + | ± | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | + | ■ | + | · | · |
-| **90** Which to bet on | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | + | + | + | + | ■ | + | ± |
-| **91** The bets, pushed | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | ± | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | ± | · | + | ± | · | · | + | ■ | ± |
-| **92** Colours, real eyes | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | ± | ± | ■ |
+| | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 32 | 33 | 34 | 35 | 36 | 37 | 38 | 39 | 40 | 41 | 42 | 43 | 44 | 45 | 46 | 47 | 48 | 49 | 50 | 51 | 52 | 53 | 54 | 55 | 56 | 57 | 58 | 59 | 60 | 61 | 62 | 63 | 64 | 65 | 66 | 67 | 68 | 69 | 70 | 71 | 72 | 73 | 74 | 75 | 76 | 77 | 78 | 79 | 80 | 81 | 82 | 83 | 84 | 85 | 86 | 87 | 88 | 89 | 90 | 91 | 92 | 93 | 94 | 95 | 96 | 97 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| **1** Orch OR | ■ | + | ± | · | × | × | + | × | · | · | · | + | · | · | · | ± | · | · | · | × | × | + | · | + | · | · | · | · | · | · | ± | · | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **2** IIT | + | ■ | + | ± | ± | ± | ± | + | + | + | · | · | · | · | + | ± | · | · | + | · | + | × | ± | ± | × | + | × | · | + | ± | + | · | · | + | + | · | · | · | · | · | · | · | · | · | ± | + | + | · | × | · | · | · | · | · | · | ± | ± | · | + | · | · | × | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | ± |
+| **3** Observer QM | ± | + | ■ | · | · | · | + | ± | + | · | + | ± | ± | · | · | · | · | · | · | ± | ± | × | · | + | · | · | · | · | · | · | · | · | ± | + | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **4** CEMI | · | ± | · | ■ | ± | · | · | · | · | · | · | · | × | + | + | · | · | · | · | + | · | ± | × | · | · | · | · | · | · | · | + | · | · | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **5** GNW | × | ± | · | ± | ■ | ± | + | · | · | ± | · | · | · | ± | ± | + | · | · | · | + | · | × | × | × | ± | ± | · | × | × | + | + | · | + | + | + | · | · | · | · | · | · | + | + | ± | · | · | ± | · | · | · | · | × | · | · | · | + | + | · | × | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | + |
+| **6** FEP | × | ± | · | · | ± | ■ | · | + | ± | · | · | · | · | · | · | + | · | + | ± | + | · | × | · | × | + | · | + | + | ± | + | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **7** Panpsychism | + | ± | + | · | + | · | ■ | ± | ± | · | + | · | · | · | · | · | · | · | ± | · | · | · | · | + | · | · | × | · | · | × | · | · | ± | ± | ± | · | + | · | · | · | · | · | · | + | · | + | + | · | + | · | · | + | × | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **8** Decoherence | × | + | ± | · | · | + | ± | ■ | · | × | · | ± | · | · | · | · | · | · | + | · | ± | × | · | × | · | · | · | · | · | · | ± | + | · | ± | + | + | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · |
+| **9** Consciousness-first | · | + | + | · | · | ± | ± | · | ■ | + | + | · | + | · | + | + | · | + | ± | · | + | + | + | + | · | · | × | · | · | × | · | ± | ± | ± | ± | + | + | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | × | + | · | · | + | · | · | · | · | × | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | × | · |
+| **10** Awareness | · | + | · | · | ± | · | · | × | + | ■ | · | · | · | · | + | + | · | · | · | + | · | · | · | + | ± | + | + | · | + | · | + | · | · | + | + | + | · | · | · | · | · | · | + | ± | + | · | · | · | · | · | · | · | · | + | + | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · |
+| **11** Abandoned physics | · | · | + | · | · | · | + | · | + | · | ■ | · | + | + | · | · | · | + | · | × | · | + | + | + | · | · | · | · | · | · | · | + | · | + | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **12** Frontiers | + | · | ± | · | · | · | · | ± | · | · | · | ■ | + | ± | × | + | · | + | · | · | · | · | + | · | · | · | · | · | · | · | + | ± | + | + | + | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · |
+| **13** Telepathy | · | · | ± | × | · | · | · | · | + | · | + | + | ■ | · | · | · | · | + | · | + | ± | + | · | + | · | · | · | · | · | · | × | ± | + | · | + | × | · | + | + | · | + | · | · | · | · | · | · | · | · | · | × | · | · | · | ± | · | + | · | ± | + | + | + | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · |
+| **14** NDE tunnel | · | · | · | + | ± | · | · | · | · | · | + | ± | · | ■ | ± | + | + | + | · | + | · | · | · | · | · | · | · | + | + | · | ± | · | · | · | · | · | · | · | + | + | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | + | + | + | · | + | + | · | · | · | · | · | × | × | · | · | · | · | · | · | + | · | · | · | · | + | ± | · | · | · | + | ± | + | + | · |
+| **15** Tunnel framework | · | + | · | + | ± | · | · | · | + | + | · | × | · | ± | ■ | · | ± | · | · | + | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · |
+| **16** Black hole | ± | ± | · | · | + | + | · | · | + | + | · | + | · | + | · | ■ | ± | + | + | · | + | + | + | + | · | · | · | + | · | · | · | + | + | · | + | · | · | · | · | + | · | · | · | · | + | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · |
+| **17** Tunnel comparison | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | ± | ■ | + | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | ± | · | · | + | · | · | · | · | ± | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | + | · | · | + | · | · | · | · | · | + | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · |
+| **18** Located views | · | · | · | · | · | + | · | · | + | · | + | + | + | + | · | + | + | ■ | + | + | + | + | + | · | · | · | · | + | · | · | · | + | + | · | + | · | · | · | · | + | + | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | + | · | · | + | · | + | · | · | · | + | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **19** Biology and cosmos | · | + | · | · | · | ± | ± | + | ± | · | · | · | · | · | · | + | · | + | ■ | · | ± | · | + | · | · | + | · | · | · | · | + | · | ± | · | + | · | + | + | · | · | · | · | · | · | + | + | · | · | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **20** Psychology anomalies | × | · | ± | + | + | + | · | · | · | + | × | · | + | + | + | · | · | + | · | ■ | · | + | · | · | · | · | + | · | · | · | × | ± | + | + | + | + | · | + | + | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | × | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **21** Many universes | × | + | ± | · | · | · | · | ± | + | · | · | · | ± | · | · | + | · | + | ± | · | ■ | ± | + | + | · | · | · | · | · | · | · | · | ± | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | × | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **22** Instant telepathy | + | × | × | ± | × | × | · | × | + | · | + | · | + | · | · | + | · | + | · | + | ± | ■ | × | + | · | · | · | · | · | · | · | ± | + | + | + | ± | · | + | + | · | ± | + | · | · | · | · | · | × | · | + | + | · | · | · | · | · | · | · | + | · | × | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · |
+| **23** Higher dimensions | · | ± | · | × | × | · | · | · | + | · | + | + | · | · | · | + | · | + | + | · | + | × | ■ | + | · | · | · | · | · | · | · | · | ± | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **24** Hidden properties | + | ± | + | · | × | × | + | × | + | + | + | · | + | · | · | + | · | · | · | · | + | + | + | ■ | · | · | × | · | · | · | · | · | + | + | + | · | + | · | · | · | + | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **25** Higher-order | · | × | · | · | ± | + | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | × | + | × | · | + | + | · | · | + | + | · | · | · | · | · | · | · | ± | · | × | · | · | · | · | · | · | · | · | ± | ± | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **26** Recurrent processing | · | + | · | · | ± | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | × | ■ | × | × | · | ± | + | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **27** Illusionism | · | × | · | · | · | + | × | · | × | + | · | · | · | · | · | · | · | · | · | + | · | · | · | × | + | × | ■ | × | · | + | · | · | · | + | + | + | × | + | × | · | · | · | + | · | · | · | · | · | · | · | × | × | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | × | · | · | · | · | · | · | · | · | · | · | · | · |
+| **28** Affect and body | · | · | · | · | × | + | · | · | · | · | · | · | · | + | · | + | + | + | · | · | · | · | · | · | × | × | × | ■ | · | ± | + | · | · | · | ± | · | · | · | · | · | · | · | · | × | · | × | + | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **29** Altered states | · | + | · | · | × | ± | · | · | · | + | · | · | · | + | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | ■ | · | + | + | · | · | + | + | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | · | · | ± |
+| **30** Animals and machines | · | ± | · | · | + | + | × | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | + | ± | · | ■ | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · |
+| **31** Measured correlations | ± | + | · | + | + | · | · | ± | · | + | · | + | × | ± | · | · | · | · | + | × | · | · | · | · | + | + | · | + | + | · | ■ | + | + | + | + | · | · | · | · | · | · | · | ± | ± | + | · | · | · | · | · | + | + | · | ± | × | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **32** Past and present | · | · | · | · | · | · | · | + | ± | · | + | ± | ± | · | · | + | · | + | · | ± | · | ± | · | · | · | · | · | · | + | · | + | ■ | + | + | + | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | ± | + | + | + | · | · | + | + | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · |
+| **33** Which universe | · | · | ± | · | + | · | ± | · | ± | · | · | + | + | · | · | + | · | + | ± | + | ± | + | ± | + | · | · | · | · | · | · | + | + | ■ | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · |
+| **34** Older ideas refined | ± | + | + | + | + | + | ± | ± | ± | + | + | + | · | · | · | · | · | · | · | + | · | + | · | + | + | + | + | · | · | + | + | + | + | ■ | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **35** Where it came from | + | + | ± | + | + | + | ± | + | ± | + | · | + | + | · | · | + | · | + | + | + | ± | + | · | + | + | + | + | ± | + | + | + | + | + | + | ■ | × | + | · | · | · | · | · | + | ± | · | · | · | · | · | + | · | · | · | · | + | · | · | ± | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **36** Subtle or sampled | · | · | · | · | · | · | · | + | + | + | · | · | × | · | · | · | · | · | · | + | + | ± | + | · | · | · | + | · | + | · | · | · | · | + | × | ■ | + | + | + | · | + | + | ± | × | · | · | · | · | + | ± | ± | · | · | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **37** Why fundamental | · | · | · | · | · | · | + | · | + | · | + | · | · | · | · | · | · | · | + | · | · | · | · | + | · | · | × | · | · | · | · | · | + | · | + | + | ■ | + | · | · | · | + | ± | · | · | · | · | + | · | + | + | + | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **38** Hauntings | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | · | + | · | · | · | · | + | · | · | · | · | · | · | · | · | + | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **39** What they were told | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | + | · | + | · | · | · | · | × | · | · | · | · | · | · | + | · | + | · | · | ■ | × | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · |
+| **40** New tunnel models | · | · | · | · | · | · | · | · | · | · | + | · | · | + | ± | + | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | ■ | · | · | + | · | · | · | · | × | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | ± | + | + | · | · |
+| **41** More telepathy | · | · | · | · | · | · | · | × | · | · | · | + | + | · | · | · | · | + | · | · | · | ± | · | + | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | ■ | + | · | · | · | · | · | · | + | · | + | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **42** Flips of awareness | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | + | ■ | · | · | · | · | · | · | × | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **43** Meditators | · | · | · | · | + | · | · | · | · | + | · | · | · | + | · | · | + | · | · | · | · | · | · | · | ± | · | + | · | × | · | ± | · | · | · | + | ± | ± | · | + | + | · | · | ■ | + | · | · | · | · | · | + | + | · | · | · | + | · | + | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | + | + | · | · | + | · | · | · | · | · | · | · | · |
+| **44** Entry point | · | · | · | · | ± | · | + | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | ± | · | · | · | ± | × | · | · | · | · | · | · | + | ■ | + | · | · | · | × | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **45** People and stars | · | ± | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | + | · | · | · | · | · | × | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | + | + | + | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | ± |
+| **46** Ingredient or arrangement | · | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | · | · | · | + | · | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · |
+| **47** Black hole, answered | · | + | · | · | ± | · | + | · | · | · | · | · | · | · | × | + | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · |
+| **48** Black hole, disputed | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | ± | + | · | · | · | × | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | · | × | · | · | · | · | + | · | + | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **49** Mind and hole | · | × | · | · | · | · | + | · | ± | · | · | · | · | + | · | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | × | · | × | + | · | + | + | ■ | · | · | × | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | + | · | · | · | · | · | · | · | · |
+| **50** Backwards trace | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | + | ± | + | · | · | · | · | · | + | + | + | + | · | + | · | ■ | + | · | + | · | · | · | · | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | + | · | · | · | · | + | · | · | · |
+| **51** How subtle | · | · | · | ± | · | · | · | · | · | · | · | · | × | · | · | · | · | · | + | + | · | + | · | + | · | · | × | · | · | · | + | · | · | · | · | ± | + | · | · | · | + | + | + | + | · | · | · | · | · | + | ■ | + | · | · | · | · | + | · | + | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | + | · | · | + | + | + | · | · | · | · | + | · |
+| **52** Neither matter nor energy | · | · | · | · | × | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | + | · | · | · | · | · | + | · | · | · | · | · | · | + | · | + | · | · | × | · | + | ■ | + | · | · | · | ± | + | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · |
+| **53** Every kind of star | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | + | + | · | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **54** Pretend mind | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | + | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **55** Trance | · | · | · | · | · | + | · | · | · | + | · | · | ± | · | · | · | · | + | · | · | · | · | · | · | ± | · | + | · | × | · | × | · | · | · | + | + | ± | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + | ■ | · | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · |
+| **56** Basic formulas | · | ± | + | · | + | + | + | ± | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **57** New theories | · | ± | · | · | + | · | + | · | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | + | ± | · | + | · | + | ■ | + | + | · | · | · | · | + | × | · | · | · | · | · | · | · | · | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | · | · | · | · | · | · |
+| **58** Wilder theories | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | + | · | · | · | · | · | · | ± | · | · | · | · | · | · | + | · | · | · | + | · | · | + | + | · | + | · | + | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | + | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | ± | · | · | · | · | · |
+| **59** The author | · | + | · | · | × | × | · | · | + | + | + | · | ± | ± | · | · | + | · | · | × | × | + | · | · | · | · | · | · | · | · | + | · | + | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | + | + | ■ | · | + | · | + | ± | · | ± | × | + | ± | ± | + | + | + | + | + | + | · | + | · | · | + | · | + | + | + | ± | ± | + | ± | + | + | · | · | ± | + | + | · |
+| **60** Remote viewing record | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · |
+| **61** Sealed viewing | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | × | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | + | · | · |
+| **62** Testing instant telepathy | · | × | · | · | × | · | · | · | + | · | · | · | + | · | · | + | · | + | · | + | · | + | · | + | · | + | · | · | · | · | · | + | + | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **63** Same curve twice | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **64** Shapes that must exist | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | · | ± | · | · | · | + | ■ | + | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · |
+| **65** Subtle signs | · | × | · | · | · | · | · | · | · | · | · | · | · | + | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | × | · | · | · | · | · | · | + | ■ | · | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + |
+| **66** Is there death | · | · | · | · | · | · | · | · | · | · | · | · | ± | + | · | + | + | + | · | · | · | · | · | · | · | · | · | + | · | · | · | + | · | · | + | · | · | · | · | · | · | · | + | · | · | · | + | + | · | · | · | · | · | · | + | · | · | · | ± | · | · | · | · | · | · | ■ | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | + | · | · | · | · | · | · | ± | · |
+| **67** Our own test | · | · | · | · | · | · | · | · | × | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | · | · | · | + | · | ■ | + | + | + | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · |
+| **68** Witnesses | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | ± | · | · | · | + | · | · | + | · |
+| **69** Odd looks | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | + | + | ■ | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | + | · | · | · | + | · | · | · | · |
+| **70** A fundamental mind | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | · | · | · | · | · | · | · | + | · | · | ■ | + | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · |
+| **71** How big a part | · | · | · | · | · | · | · | · | × | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | + | + | · | · | · | · | + | ■ | + | + | · | · | + | · | · | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · |
+| **72** Everything from it | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | + | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **73** Other universes | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **74** How stable | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | ± | + | + | · | · | · | · | · | · | · | + | · | · | · | · | + | · | ■ | · | · | · | + | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · |
+| **75** Tunnels of links | · | · | · | · | · | · | · | · | · | · | · | · | · | × | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | + | · | · | · | · | + | · | · | · | · | · | ■ | + | · | · | · | + | · | · | · | · | · | · | + | + | · | · | · | · | + | · | + | · | · |
+| **76** Tunnels by change | · | · | · | · | · | · | · | · | · | · | · | · | · | × | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | ■ | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | ± | · | · | · | · |
+| **77** Coin and watcher | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **78** Coin and consciousness | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | ■ | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · |
+| **79** Play: time | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | ■ | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **80** Play: who am I | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | · | · | · | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **81** Play: crowds | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **82** Play: worlds | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | ■ | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · |
+| **83** Brain theories further | · | · | · | · | + | + | · | · | · | · | · | · | · | + | · | · | · | · | · | + | · | · | · | · | + | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ | + | + | · | · | · | · | + | ± | + | · | · | · | · | · |
+| **84** What it is, further | + | ± | ± | · | · | + | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | ■ | + | · | · | · | · | + | ± | · | · | · | · | + | · |
+| **85** Many judges | + | + | · | · | + | + | + | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | × | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | ± | · | ± | + | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | + | + | ■ | + | · | · | · | · | · | · | · | · | · | · | · |
+| **86** Where it must choose | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | ± | · | · | · | · | · | + | · | + | + | · | · | + | · | · | + | · | · | · | + | · | · | · | · | · | · | + | ■ | + | · | + | + | + | · | · | · | · | · | · |
+| **87** Bolder versions | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | + | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | + | ■ | + | + | + | ± | · | · | · | · | · | · |
+| **88** Question sheet | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | + | + | · | · | · | · | · | + | + | · | · | · | · | · | · | · | · | · | · | + | ■ | + | + | · | · | + | · | · | · | · |
+| **89** Birthmarks | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | + | · | · | · | · | · | · | + | · | · | · | + | · | · | · | · | · | + | + | · | · | + | · | + | + | · | · | + | + | + | · | · | · | + | · | · | · | ± | · | · | · | · | · | · | + | + | ± | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | + | ■ | + | · | · | · | · | · | · | · |
+| **90** Which to bet on | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | + | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | · | + | + | + | + | ■ | + | ± | · | · | · | · | · |
+| **91** The bets, pushed | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | ± | + | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | ± | · | + | ± | · | · | + | ■ | ± | · | · | · | · | · |
+| **92** Colours, real eyes | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | ± | ± | ■ | · | · | · | · | · |
+| **93** Three more tunnels | · | · | · | · | · | · | · | · | · | · | · | · | · | + | + | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | + | + | · | · | · | · | · | + | ± | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | ■ | + | + | · | · |
+| **94** The quiet side | · | · | · | · | · | · | · | · | · | · | · | · | ± | ± | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | ± | ± | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ■ | ± | · | · |
+| **95** Both sides noisy | · | · | · | · | · | · | · | × | · | · | · | + | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | ± | ■ | · | · |
+| **96** Lives that leak | · | · | · | · | · | · | · | · | × | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | + | · | · | · | · | · | · | ± | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | ■ | · |
+| **97** The switch in surgery | · | ± | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ± | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | + | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | ■ |
 
 <details>
-<summary>The idea behind each mark (785 pairs: 581 shared, 79 in conflict, 125 both)</summary>
+<summary>The idea behind each mark (827 pairs: 609 shared, 81 in conflict, 137 both)</summary>
 
 - **1. Orch OR.** **1 and 2** + both deny that behaviour or computation fixes experience (non-computability; a feed-forward copy has no $\Phi$); **1 and 3** ± collapse is central to both, with the arrow reversed: in Orch OR collapse makes a moment of experience, in observer-based QM experience completes the collapse; **1 and 5** × 25 ms quantum moments against classical ignition at about 300 ms; **1 and 6** × Orch OR denies that experience is computation, which free-energy models take it to be; **1 and 7** + Hameroff's proto-conscious qualities are a panprotopsychism; **1 and 8** × Orch OR needs about 25 ms of coherence; Tegmark estimates $10^{-13}$ s or less; **1 and 12** + gravity-related collapse and quantum biology are the experiments that would decide it; **1 and 16** ± Penrose's information loss is the Orch OR side of the horizon question, against the unitary Page curve; **1 and 21** × a real collapse removes the Everett branches the multiverse reading needs; **1 and 24** + a property visible only in statistics (section 24, reading 3) would revive quantum views; **1 and 20** × quantum cognition's success shows that a quantum result need not mean quantum physics in the brain, which undercuts one argument for this view; **1 and 22** + both turn on whether gravity-linked collapse survives measurement, and both now rest on the same underground germanium bound, which closes the parameter-free version of it; **1 and 50** × the early universe matching the cell in one round number is all the trace offers this view, and one number is a coincidence until a second follows; **1 and 84** + the price on choosing is a new term for this theory's clock; **1 and 85** + its verdicts on twelve states, set beside the others.
-- **2. IIT.** **2 and 3** + the Chalmers-McQueen collapse rate $\gamma=\lambda\Delta\Phi^2$ is built from IIT's $\Phi$; **2 and 4** ± both equate unity of experience with physical integration; abstract causal structure against a real field; **2 and 5** ± both need recurrent integration; posterior and graded against prefrontal and all-or-none, and the 2025 adversarial test challenged them unequally, with $\mathrm{BF}_{01}>3$ at every one of 655 electrodes against GNW's offset ignition but only 1.15 to 4.9 against IIT's sustained synchrony; **2 and 6** ± both draw a subject's boundary: the minimum-information partition against the Markov blanket; **2 and 7** ± experience intrinsic and graded; IIT's exclusion limits subjects, panpsychism has no agreed limit; **2 and 8** + Tegmark's integration principle is IIT's; both are at home in a classical brain; **2 and 9** + exclusion is a decombination rule: it says where one subject ends; **2 and 10** + IIT is a theory of phenomenal level, not of access; **2 and 16** ± a scrambler outranks a brain on $\Phi$; IIT needs one fact about which substrate is conscious, while complementarity gives two descriptions; **2 and 19** + integration needs exchange, which is what the traffic count measures; **2 and 21** + exclusion decides when receivers in two universes are one subject (toy 21.2); **2 and 22** × a purely local account leaves no room for content arriving from outside the brain's causal network; **2 and 23** ± integration measured as network dimension (toy 23.5); IIT's complex is a local region, while holographic deep content is held by no small region; **2 and 24** ± experience intrinsic, as in Russellian monism, but measurable through structure; **2 and 25** × experience is posterior and intrinsic against a prefrontal higher-order representation; **2 and 26** + posterior location and feedback; recurrence is what gives nonzero $\Phi$; **2 and 27** × IIT's axioms start from experience as self-evident; illusionism denies the strong sense of experience; **2 and 29** + complexity measures such as PCI are cousins of $\Phi$; **2 and 30** ± IIT supplies the physical-recurrence indicator, and gives conventional digital hardware negligible $\Phi$ whatever indicators its software has; **2 and 15** + the tunnel framework's coupling plays the role of a $\Phi$-like quantity; **2 and 45** ± integration cannot call a struck black hole mindless, while the pulse index calls the same hole asleep; **2 and 46** + loops with news moving round them are the arrangement integration asks for, and a star's make-up gives no such loops; **2 and 47** + the measure of a whole is what section 47 cuts with a horizon, loop by loop; **2 and 49** × integration's exclusion rule forbids overlapping minds, and overlap is what limited reach gives for nothing; **2 and 56** ± the same measure of a whole, with the rule that only the largest counts replaced by a share for each; **2 and 57** ± one whole at a time against a count that depends on how long you look; **2 and 59** + the brain's echo to a pulse, built from integration, is the best example there of an exact science of the mind; **2 and 62** × content exists only once it is integrated, so an early message would carry nothing conscious; **2 and 65** × a switch between waking and sedation is what a phase-change reading needs, and slowing was missed; **2 and 84** ± a score with a memory and a need for real chance; the winner changes at nearly half of all steps; **2 and 85** + three rows where it parts from the workspace.
+- **2. IIT.** **2 and 3** + the Chalmers-McQueen collapse rate $\gamma=\lambda\Delta\Phi^2$ is built from IIT's $\Phi$; **2 and 4** ± both equate unity of experience with physical integration; abstract causal structure against a real field; **2 and 5** ± both need recurrent integration; posterior and graded against prefrontal and all-or-none, and the 2025 adversarial test challenged them unequally, with $\mathrm{BF}_{01}>3$ at every one of 655 electrodes against GNW's offset ignition but only 1.15 to 4.9 against IIT's sustained synchrony; **2 and 6** ± both draw a subject's boundary: the minimum-information partition against the Markov blanket; **2 and 7** ± experience intrinsic and graded; IIT's exclusion limits subjects, panpsychism has no agreed limit; **2 and 8** + Tegmark's integration principle is IIT's; both are at home in a classical brain; **2 and 9** + exclusion is a decombination rule: it says where one subject ends; **2 and 10** + IIT is a theory of phenomenal level, not of access; **2 and 16** ± a scrambler outranks a brain on $\Phi$; IIT needs one fact about which substrate is conscious, while complementarity gives two descriptions; **2 and 19** + integration needs exchange, which is what the traffic count measures; **2 and 21** + exclusion decides when receivers in two universes are one subject (toy 21.2); **2 and 22** × a purely local account leaves no room for content arriving from outside the brain's causal network; **2 and 23** ± integration measured as network dimension (toy 23.5); IIT's complex is a local region, while holographic deep content is held by no small region; **2 and 24** ± experience intrinsic, as in Russellian monism, but measurable through structure; **2 and 25** × experience is posterior and intrinsic against a prefrontal higher-order representation; **2 and 26** + posterior location and feedback; recurrence is what gives nonzero $\Phi$; **2 and 27** × IIT's axioms start from experience as self-evident; illusionism denies the strong sense of experience; **2 and 29** + complexity measures such as PCI are cousins of $\Phi$; **2 and 30** ± IIT supplies the physical-recurrence indicator, and gives conventional digital hardware negligible $\Phi$ whatever indicators its software has; **2 and 15** + the tunnel framework's coupling plays the role of a $\Phi$-like quantity; **2 and 45** ± integration cannot call a struck black hole mindless, while the pulse index calls the same hole asleep; **2 and 46** + loops with news moving round them are the arrangement integration asks for, and a star's make-up gives no such loops; **2 and 47** + the measure of a whole is what section 47 cuts with a horizon, loop by loop; **2 and 49** × integration's exclusion rule forbids overlapping minds, and overlap is what limited reach gives for nothing; **2 and 56** ± the same measure of a whole, with the rule that only the largest counts replaced by a share for each; **2 and 57** ± one whole at a time against a count that depends on how long you look; **2 and 59** + the brain's echo to a pulse, built from integration, is the best example there of an exact science of the mind; **2 and 62** × content exists only once it is integrated, so an early message would carry nothing conscious; **2 and 65** × a switch between waking and sedation is what a phase-change reading needs, and slowing was missed; **2 and 84** ± a score with a memory and a need for real chance; the winner changes at nearly half of all steps; **2 and 85** + three rows where it parts from the workspace; **2 and 97** ± both make consciousness a change of phase; the slowing that should come with one was looked for and missed.
 - **3. Observer QM.** **3 and 7** + Adlam's relational quantum mechanics meets its own combination problem; **3 and 8** ± the factorization problem is the observer split; decoherence explains the appearance of collapse with no mind involved; **3 and 9** + mind prior to, or co-equal with, physics; **3 and 11** + von Neumann-Wigner and Bohm are the historical sources; **3 and 12** ± Wigner's-friend tests: whether the observer must be conscious is still open; **3 and 13** ± mind acting on matter would ease telepathy, but no-signalling still holds; **3 and 20** ± the double-slit and random-generator studies are this view's experiments, and they do not replicate; **3 and 21** ± Everett-friendly readings are the setting of toys 21.3 and 21.4; a real collapse removes the branches; **3 and 22** × standard quantum mechanics forbids signalling; **3 and 24** + the hidden-variable debate, and Bell's theorem as its test; **3 and 56** + gravity's lifetime for a spread state, with being joined added as something that shortens it; **3 and 82** + a world made when you look, with seams where two lookers meet; **3 and 84** ± a lean toward noticed outcomes, and the telephone it brings with it.
 - **4. CEMI.** **4 and 5** ± both use brain-wide synchrony; a field against a network of neurons; **4 and 13** × a brain field falls off with distance and can be shielded; **4 and 14** + Kuramoto locking and stripe onset follow the same square-root law; **4 and 15** + the same square-root law as the throat; **4 and 22** ± the same measured threshold bears on both, a field acting inside one head and a field reaching another, and only the first comes near it; but a field is not instant and not distance-independent; **4 and 23** × electromagnetic fields stay on the brane; they cannot carry anything into a bulk; **4 and 20** + the readiness potential's accumulator is a threshold model like this one; **4 and 51** ± the brain's own field is a push that has to be recorded and taken away before any lean means something.
-- **5. GNW.** **5 and 6** ± GNW requires a threshold, FEP has none (recurring structure 1); **5 and 10** ± access is what GNW explains; overflow says experience is more; **5 and 14** ± both have a threshold: a fold with hysteresis against a continuous stripe onset (recurring structure 1); **5 and 15** ± both have a threshold: a fold against the throat's continuous opening; **5 and 16** + the last 0.3 s before the horizon uses GNW's access time; **5 and 20** + ignition and the readiness potential are both accumulators to a threshold; **5 and 22** × localised access leaves no room for content arriving from outside the brain; **5 and 23** × localised access against non-local holographic content; **5 and 24** × if function is everything, there are no further properties to find; **5 and 25** ± both place key machinery in prefrontal cortex and take report seriously; broadcast against higher-order representation as what makes a state conscious; **5 and 26** ± the same two stages, with experience placed at different ones (toy 26.4); **5 and 28** × cortical broadcast against brainstem feeling as where consciousness begins; **5 and 29** × signal diversity against a stable broadcast as the mark of consciousness; **5 and 30** + parallel modules, a limited workspace and broadcast are indicators; **5 and 7** + GNW is the only discontinuous threshold model in the study, and section 7's subject count jumps too, by its exclusion rule; **5 and 42** + ignition is the ordinary sudden switch a flip is compared with, along with the gap between going under and coming back; **5 and 43** + a reported gap in awareness has not been tested for the hysteresis ignition requires; **5 and 44** ± the measured gap between going under and coming back is what plain gathering fails to give; **5 and 47** ± a broadcast takes 0.3 s, so a fall can cut it; whether the stretching is felt separates it from the recurrent view; **5 and 52** × for a broadcast view the remainder of a loop would matter only once it is broadcast; **5 and 56** + ignition with an answer that takes time to come back; **5 and 57** + the exchange time and the delay of the bridge set the price of agreement; **5 and 59** × the brain makes awareness by broadcasting; the author has it already there; **5 and 62** × content becomes conscious at ignition, so an early message would carry nothing conscious; **5 and 83** + sparks that fail to catch add up; **5 and 85** + agrees with the free-energy account on all twelve states.
+- **5. GNW.** **5 and 6** ± GNW requires a threshold, FEP has none (recurring structure 1); **5 and 10** ± access is what GNW explains; overflow says experience is more; **5 and 14** ± both have a threshold: a fold with hysteresis against a continuous stripe onset (recurring structure 1); **5 and 15** ± both have a threshold: a fold against the throat's continuous opening; **5 and 16** + the last 0.3 s before the horizon uses GNW's access time; **5 and 20** + ignition and the readiness potential are both accumulators to a threshold; **5 and 22** × localised access leaves no room for content arriving from outside the brain; **5 and 23** × localised access against non-local holographic content; **5 and 24** × if function is everything, there are no further properties to find; **5 and 25** ± both place key machinery in prefrontal cortex and take report seriously; broadcast against higher-order representation as what makes a state conscious; **5 and 26** ± the same two stages, with experience placed at different ones (toy 26.4); **5 and 28** × cortical broadcast against brainstem feeling as where consciousness begins; **5 and 29** × signal diversity against a stable broadcast as the mark of consciousness; **5 and 30** + parallel modules, a limited workspace and broadcast are indicators; **5 and 7** + GNW is the only discontinuous threshold model in the study, and section 7's subject count jumps too, by its exclusion rule; **5 and 42** + ignition is the ordinary sudden switch a flip is compared with, along with the gap between going under and coming back; **5 and 43** + a reported gap in awareness has not been tested for the hysteresis ignition requires; **5 and 44** ± the measured gap between going under and coming back is what plain gathering fails to give; **5 and 47** ± a broadcast takes 0.3 s, so a fall can cut it; whether the stretching is felt separates it from the recurrent view; **5 and 52** × for a broadcast view the remainder of a loop would matter only once it is broadcast; **5 and 56** + ignition with an answer that takes time to come back; **5 and 57** + the exchange time and the delay of the bridge set the price of agreement; **5 and 59** × the brain makes awareness by broadcasting; the author has it already there; **5 and 62** × content becomes conscious at ignition, so an early message would carry nothing conscious; **5 and 83** + sparks that fail to catch add up; **5 and 85** + agrees with the free-energy account on all twelve states; **5 and 97** + the fold, its hysteresis and its slowing, put to 1,460 real inductions.
 - **6. FEP.** **6 and 8** + the factorization problem is where the Markov blanket is drawn; **6 and 9** ± interfaces tuned for fitness, not truth (Hoffman); FEP asks for accurate models; **6 and 16** + an infaller's blanket keeps its sensory states and loses its active ones; **6 and 18** + M6 rendering is predictive processing; **6 and 19** ± blankets at every scale, but the cosmic horizon lets nothing in, so it has no sensory states; **6 and 20** + expectation, a prior, is the ordinary explanation of presentiment; **6 and 22** × a local model of hidden causes leaves no room for content arriving from outside; **6 and 24** × if function is everything, there are no further properties to find; **6 and 25** + a reality tag is a precision estimate on a sensory signal; **6 and 27** + experience as the content of a self-model; **6 and 28** + the free-energy principle applied to the body's own variables; valence as $-dF/dt$; **6 and 29** ± the same precision mathematics; REBUS lets prediction error run high on purpose; **6 and 30** + predictive coding and goal-directed agency are indicators; **6 and 55** + the sense of acting as a guess about one's own causes, which trance turns down; **6 and 56** + free energy with a price on felt time; **6 and 59** × the brain's own model against something beneath it; **6 and 77** + surprise, in its smallest case; **6 and 83** + the surprise that can't be predicted away is the share of the world that defies you; **6 and 85** + the same twelve answers as the workspace; **6 and 84** + free energy and integrated information can't be one theory, as noisy rings show.
 - **7. Panpsychism.** **7 and 8** ± the combination problem and the factorization problem are one question from two ends; **7 and 9** ± experience basic in both; combination against decombination; **7 and 11** + Russell and Eddington are the sources of Russellian monism; **7 and 19** ± cosmopsychism needs a mind-cosmos link; cosmic unity fails the traffic count; **7 and 24** + Russellian monism is section 24's first reading; **7 and 27** × phenomenal consciousness as the one undeniable fact against an introspective illusion; **7 and 30** × experience in all matter makes the question one of combination, not indicators; **7 and 44** + the joining rule is the combination problem asked of a growing brain, with a date attached; **7 and 46** + "the parts or the whole" is the combination problem put to atoms, cells and stars; **7 and 52** + two groups are one when no single cut separates them, which answers one third of the combination problem exactly; **7 and 53** × if every speck already has experience, tests for a mind's parts measure the wrong thing; **7 and 56** + the combination problem counted by time; **7 and 57** + a flat pattern on joined parts is one pattern, which is an answer to how small minds add up; **7 and 84** ± joining gets a price, and the section needs the vast to come first; **7 and 47** + the split brain, now contested, on what one subject is; **7 and 49** + the same split-brain dispute, on joining and reach; **7 and 85** + the split-brain result weighed in the odds.
-- **8. Decoherence.** **8 and 12** ± the same coherence question; protected quantum effects in living tissue would be the exception Tegmark denies; **8 and 21** ± the same decoherence numbers that make the brain classical separate Everett branches within a moment; **8 and 22** × standard quantum statistics forbid signalling; **8 and 24** × decoherence makes Bell-type statistics in warm brains unlikely; **8 and 10** × strong emergence, one option section 10 considers, sits against this section's case that ordinary physics is enough; **8 and 19** + section 19's measured cost of a spike is what puts this section's signals ten orders above thermal noise rather than merely above it; **8 and 36** + the decoherence figures are what price the physical reading of section 36's sampling analogue, 10 to 19 orders between them and neural time; **8 and 41** × decoherence stands against every model there that has to store entanglement between two people; **8 and 56** ± Tegmark's estimate kept, and a protecting gap that would turn it round; **8 and 74** + one push loosens an even record a little, and many wash it out.
-- **9. Consciousness-first.** **9 and 11** + Russell and Eddington are the root of both: section 11 holds the historical statement, this section the living form; **9 and 13** + telepathy as re-association across dissociated alters; **9 and 15** + the coupling $\kappa$ as how strongly a brain localises a larger mind; **9 and 16** + a learning agent rebuilding the light cone from probe data reads as emergent spacetime in both, and cuts both ways in each; **9 and 18** + Hoffman's interface is M6 with a selection step; **9 and 19** ± idealism is one of the views that most need a mind-cosmos link; it cannot be the cosmic web's own integration, so a cosmic mind's unity has to come from the fundamental level idealism posits; **9 and 21** + one source with separate streams is idealism across universes; **9 and 22** + a shared mode is the option idealism supplies; **9 and 23** + decombination pictured as one higher object met by our space as separate slices; **9 and 24** + the self as one observable face of a larger mind; **9 and 27** × consciousness as fundamental against an introspective illusion; **9 and 30** × a consciousness-first view asks which dissociated minds there are, not which functions a system has; **9 and 10** + consciousness-first views take phenomenal consciousness as basic and access as a later brain-level achievement, which is Block's split; **9 and 36** + the reduced density matrix is the formal analogue a consciousness-first account has been short of: a complete whole whose part looks incomplete from inside; **9 and 49** ± one mind with many views in both; dissociation needs walls and limited reach needs none; **9 and 58** × many minds made by the expanding sky against many made by dissociation; **9 and 59** + one deeper reality, with the author leaving open whether it is aware; **9 and 62** + content before access is allowed, which a message ahead of the thought needs; **9 and 67** × bare awareness that is the same in everyone brought nothing the data favoured; **9 and 71** × all there is, against a small part; **9 and 84** + the corrected law for a mind within a mind.
+- **8. Decoherence.** **8 and 12** ± the same coherence question; protected quantum effects in living tissue would be the exception Tegmark denies; **8 and 21** ± the same decoherence numbers that make the brain classical separate Everett branches within a moment; **8 and 22** × standard quantum statistics forbid signalling; **8 and 24** × decoherence makes Bell-type statistics in warm brains unlikely; **8 and 10** × strong emergence, one option section 10 considers, sits against this section's case that ordinary physics is enough; **8 and 19** + section 19's measured cost of a spike is what puts this section's signals ten orders above thermal noise rather than merely above it; **8 and 36** + the decoherence figures are what price the physical reading of section 36's sampling analogue, 10 to 19 orders between them and neural time; **8 and 41** × decoherence stands against every model there that has to store entanglement between two people; **8 and 56** ± Tegmark's estimate kept, and a protecting gap that would turn it round; **8 and 74** + one push loosens an even record a little, and many wash it out; **8 and 95** × one half of a pure quantum state can't be a warm brain.
+- **9. Consciousness-first.** **9 and 11** + Russell and Eddington are the root of both: section 11 holds the historical statement, this section the living form; **9 and 13** + telepathy as re-association across dissociated alters; **9 and 15** + the coupling $\kappa$ as how strongly a brain localises a larger mind; **9 and 16** + a learning agent rebuilding the light cone from probe data reads as emergent spacetime in both, and cuts both ways in each; **9 and 18** + Hoffman's interface is M6 with a selection step; **9 and 19** ± idealism is one of the views that most need a mind-cosmos link; it cannot be the cosmic web's own integration, so a cosmic mind's unity has to come from the fundamental level idealism posits; **9 and 21** + one source with separate streams is idealism across universes; **9 and 22** + a shared mode is the option idealism supplies; **9 and 23** + decombination pictured as one higher object met by our space as separate slices; **9 and 24** + the self as one observable face of a larger mind; **9 and 27** × consciousness as fundamental against an introspective illusion; **9 and 30** × a consciousness-first view asks which dissociated minds there are, not which functions a system has; **9 and 10** + consciousness-first views take phenomenal consciousness as basic and access as a later brain-level achievement, which is Block's split; **9 and 36** + the reduced density matrix is the formal analogue a consciousness-first account has been short of: a complete whole whose part looks incomplete from inside; **9 and 49** ± one mind with many views in both; dissociation needs walls and limited reach needs none; **9 and 58** × many minds made by the expanding sky against many made by dissociation; **9 and 59** + one deeper reality, with the author leaving open whether it is aware; **9 and 62** + content before access is allowed, which a message ahead of the thought needs; **9 and 67** × bare awareness that is the same in everyone brought nothing the data favoured; **9 and 71** × all there is, against a small part; **9 and 84** + the corrected law for a mind within a mind; **9 and 96** × a chain of agents with no memory can't pass a life on.
 - **10. Awareness.** **10 and 15** + the tunnel framework is a model of awareness; **10 and 16** + an infalling mind is the ultimate no-report case; **10 and 20** + the readiness potential is a result about access timing; **10 and 24** + the self-model as the observable face; **10 and 25** ± blindsight and the access/phenomenal split are its data; overflow says experience needs no higher-order state; **10 and 26** + experience without access; **10 and 27** + the attention schema theory is shared; **10 and 29** + dreams, ketamine and minimal phenomenal experience separate level and content; **10 and 36** + the reported always-on knowing is section 10's to record and section 36's to price, because a quantity with no off state cancels in every difference; **10 and 43** + interviews minutes after the event support awareness without a self, which is section 10's split; **10 and 44** ± supplies the two components and the marker; an invariant component that includes dreamless sleep is what a joining date contradicts; **10 and 45** + awareness and self-awareness come apart in people, and nothing star-like offers either; **10 and 54** + awareness and self-awareness come apart, there in people and here in a model; **10 and 55** + the driver and the viewpoint can be lost separately; **10 and 59** + the author's split between consciousness and self-awareness; **10 and 67** + both forms tested rest on keeping awareness and consciousness apart; **10 and 74** + consciousness that can't be diminished is the still base; **10 and 78** + the two words the question about the coin turns on; **10 and 85** + read as theories of awareness only, most brain theories stop clashing with the author; **10 and 86** + the author's words about never not knowing, read as a floor under every state.
 - **11. Abandoned physics.** **11 and 13** + Pauli-Jung synchronicity is correlation without communication; **11 and 14** + Fechner's logarithm and the cortical log-polar map (recurring structure 2); **11 and 18** + Wheeler-Feynman and Cramer give M5; Bohm's implicate order gives M2; **11 and 22** + Bohmian mechanics supplies the hidden-frame option; **11 and 23** + Kaluza-Klein, carried forward to braneworlds; **11 and 24** + Bohm's hidden variables are the precedent for reading 3; **11 and 20** × Valentini's quantum non-equilibrium would allow signalling, which the no-signalling theorem these sections rely on forbids in standard quantum theory; **11 and 40** + a droplet that keeps its path in its own waves, and Fechner's logarithm, are the sources of two of the models; **11 and 52** + Lodge's life that steers at right angles to motion is the old form of the surviving steer; **11 and 59** + Bohm's deeper whole is the nearest neighbour of the author's view.
-- **12. Frontiers.** **12 and 14** ± ER=EPR is the closest relative of a tunnel in current theory, but it gives no crossable tunnel; **12 and 15** × ER=EPR gives no crossable tunnel without a classical channel; **12 and 16** + holographic codes and the Page curve; **12 and 18** + holographic codes are mechanism M3; **12 and 23** + the holographic code made concrete (toy 23.4); **12 and 13** + ER=EPR keeps no-signalling, so it belongs with the correlations that send no message; **12 and 41** + the measured bird compass is the best case for a quantum sense, and it carries no message between two animals; **12 and 48** + linked holes and the recovered record are the physics the meeting inside and the slow letter lean on.
-- **13. Telepathy.** **13 and 18** + remote viewing as located views; M4 turns viewing the past into telepathy; **13 and 20** + the ganzfeld data against documented biases; **13 and 21** ± contact between streams would be telepathy; the coherent reading forbids it; **13 and 22** + the data and the information measure behind the conditional analysis, and one fall-off result read twice, as a field in 13 and as a rate in 22; **13 and 24** + any cross-person property is tested by reading 3's Bell-type design; **13 and 36** × the sampling analogue cuts against this one: the same structure that makes a part look like a sample forbids reaching the whole through it; **13 and 41** + the same effect size and information measure, with the readings separated into arms; **13 and 51** × a push on matter or chance in general, as the wider claims need, would already have been seen; **13 and 55** ± a medium's sense of another mind at work can be made by suggestion; **13 and 57** + about ten bits a second is what the price of agreement tries to explain; **13 and 59** ± the record of psychic claims, which is where the author's view is weakest; **13 and 60** + the general case, with the programme's history and a raw record added; **13 and 61** + the claims it makes testable; **13 and 62** + the effect size, and the record these designs repair; **13 and 66** ± mediums as people picking something up; even a true hit wouldn't say from whom; **13 and 81** + a group can succeed together with nothing sent, so tests of groups need care.
-- **14. NDE tunnel.** **14 and 15** ± the same log map far from the centre; whether a throat exists; **14 and 16** + the same throat from the same two sources, and both rule out crossing it; **14 and 17** + the reported traits are scored against every structure; **14 and 18** + out-of-body reports and the AWARE hidden targets are located views; **14 and 28** + bodily state shapes experience in a failing, hypoxic brain; **14 and 29** + form constants seen through the log-polar map; **14 and 20** + the readiness potential's accumulator is a threshold model like the tunnel's; **14 and 40** + one spreading front on several logarithmic maps extends the cortical account to sound and life review; **14 and 43** + one of the meditators' nine lights is a tunnel, seen by a person who was not dying; **14 and 49** + people losing side vision see no black tunnel, so failing sight alone does not draw one; **14 and 59** ± near-death reports read as a barrier; the cortical map explains the tunnel without one; **14 and 64** + the last two points of a closing sense of direction, against a brain map; **14 and 65** + a border people report is the kind of sign that could be a switch; **14 and 66** + the near-death reports are weighed there with the rest; **14 and 68** + the tunnel is told by some and admitted by few more; **14 and 69** + the order of features, out and home; **14 and 75** × space that comes apart, against a map in the brain; **14 and 76** × opposite spacing of the rings on the wall; **14 and 83** + a surge after silence would feel realer than real; **14 and 88** + the brain's own picture, as one of four the sheet can name; **14 and 89** ± a tunnel the brain can draw proves no origin and rules none out.
-- **15. Tunnel framework.** **15 and 17** ± section 17 adds P8 and test T5; P6's redshift hill against the reported pull; **15 and 29** ± lab tunnels are tests T2 and T4; tunnels without loss of coupling count against the throat; **15 and 20** + the readiness potential's accumulator is a threshold model like the framework's; **15 and 40** ± keeps the surface, throat and coupling; a flow makes the viewpoint speed up where P4 has it constant; **15 and 47** × the throat needs 3.6 s to open where the last part of a fall leaves 0.29 s; **15 and 65** + the throat's opening is a sign of the same family; **15 and 75** + the throat, made of links.
-- **16. Black hole.** **16 and 17** ± the hovering view gives a dark field and a bright disc, but the disc shrinks, and holding a body where that view appears needs $3.3\times10^{11}\ M_\odot$; **16 and 18** + reading the past from thermal traces (M4) is the Hawking-radiation recovery problem; **16 and 19** + horizon entropy as the largest bound on information; **16 and 21** + inside a horizon only no-signal options survive, the one-source reading among them; **16 and 22** + the light-speed analysis of real-time contact is carried to the horizon; **16 and 23** + boundary encoding of what lies inside; **16 and 24** + a correlation-only link is the one contact consistent with no-cloning at a horizon; **16 and 28** + G-LOC: blood leaving the brain changes experience in a fixed order; **16 and 40** + the sky disc and the point of no return are borrowed for two of the models; **16 and 45** + the clocks, the area law and the ring-down fill the black hole's column; **16 and 47** + supplies the fall that section 47 cuts minds with; **16 and 48** + supplies the clocks and the returned record that the disputed answers rest on; **16 and 50** + what an outsider can be told about a hole is one of the records traced backwards; **16 and 62** + the light-speed question, taken to a horizon; **16 and 66** + what a hole does to a mind and what death does.
-- **17. Tunnel comparison.** **17 and 28** + G-LOC reproduces tunnel traits without threat to life; **17 and 29** + the form constants come from cortical pattern formation through the log-polar map in both; **17 and 18** + this section's best structures render a view from a point, which is section 18's located-view problem; **17 and 40** ± the same traits and scoring rule; the looming test rules out the inward direction and not the structure; **17 and 43** + a tunnel with lights in a person who was not dying is a case the comparison has to allow; **17 and 48** ± scores the inner horizon full marks for time; section 48 finds the whole future is seen for some aims only, and for days; **17 and 49** + the same result bears on reading tunnel vision as the tunnel people describe; **17 and 59** + a point of no return is what a boundary gives; **17 and 64** + another candidate for the scored list; **17 and 65** + a point of no return as a sign; **17 and 66** + the border, weighed as evidence; **17 and 69** + the traits, in the order they are told; **17 and 75** + the same traits and the same scoring rule; **17 and 76** + the same traits and the same scoring rule; **17 and 80** + a point of no return with no wall.
+- **12. Frontiers.** **12 and 14** ± ER=EPR is the closest relative of a tunnel in current theory, but it gives no crossable tunnel; **12 and 15** × ER=EPR gives no crossable tunnel without a classical channel; **12 and 16** + holographic codes and the Page curve; **12 and 18** + holographic codes are mechanism M3; **12 and 23** + the holographic code made concrete (toy 23.4); **12 and 13** + ER=EPR keeps no-signalling, so it belongs with the correlations that send no message; **12 and 41** + the measured bird compass is the best case for a quantum sense, and it carries no message between two animals; **12 and 48** + linked holes and the recovered record are the physics the meeting inside and the slow letter lean on; **12 and 95** + space held together by what its parts share, which is what joins the two noisy halves.
+- **13. Telepathy.** **13 and 18** + remote viewing as located views; M4 turns viewing the past into telepathy; **13 and 20** + the ganzfeld data against documented biases; **13 and 21** ± contact between streams would be telepathy; the coherent reading forbids it; **13 and 22** + the data and the information measure behind the conditional analysis, and one fall-off result read twice, as a field in 13 and as a rate in 22; **13 and 24** + any cross-person property is tested by reading 3's Bell-type design; **13 and 36** × the sampling analogue cuts against this one: the same structure that makes a part look like a sample forbids reaching the whole through it; **13 and 41** + the same effect size and information measure, with the readings separated into arms; **13 and 51** × a push on matter or chance in general, as the wider claims need, would already have been seen; **13 and 55** ± a medium's sense of another mind at work can be made by suggestion; **13 and 57** + about ten bits a second is what the price of agreement tries to explain; **13 and 59** ± the record of psychic claims, which is where the author's view is weakest; **13 and 60** + the general case, with the programme's history and a raw record added; **13 and 61** + the claims it makes testable; **13 and 62** + the effect size, and the record these designs repair; **13 and 66** ± mediums as people picking something up; even a true hit wouldn't say from whom; **13 and 81** + a group can succeed together with nothing sent, so tests of groups need care; **13 and 94** ± quiet ought to help, which the noise-reduction studies were built on; the later ones don't show it.
+- **14. NDE tunnel.** **14 and 15** ± the same log map far from the centre; whether a throat exists; **14 and 16** + the same throat from the same two sources, and both rule out crossing it; **14 and 17** + the reported traits are scored against every structure; **14 and 18** + out-of-body reports and the AWARE hidden targets are located views; **14 and 28** + bodily state shapes experience in a failing, hypoxic brain; **14 and 29** + form constants seen through the log-polar map; **14 and 20** + the readiness potential's accumulator is a threshold model like the tunnel's; **14 and 40** + one spreading front on several logarithmic maps extends the cortical account to sound and life review; **14 and 43** + one of the meditators' nine lights is a tunnel, seen by a person who was not dying; **14 and 49** + people losing side vision see no black tunnel, so failing sight alone does not draw one; **14 and 59** ± near-death reports read as a barrier; the cortical map explains the tunnel without one; **14 and 64** + the last two points of a closing sense of direction, against a brain map; **14 and 65** + a border people report is the kind of sign that could be a switch; **14 and 66** + the near-death reports are weighed there with the rest; **14 and 68** + the tunnel is told by some and admitted by few more; **14 and 69** + the order of features, out and home; **14 and 75** × space that comes apart, against a map in the brain; **14 and 76** × opposite spacing of the rings on the wall; **14 and 83** + a surge after silence would feel realer than real; **14 and 88** + the brain's own picture, as one of four the sheet can name; **14 and 89** ± a tunnel the brain can draw proves no origin and rules none out; **14 and 93** + the wave makes outward streaming, and the motion cells answer to it; **14 and 94** ± the same map of sight and a bright middle that grows; there the noise rises, here it falls; **14 and 95** + the same map of sight, under two noises; **14 and 96** + the same accounts of people near death: the tunnel there, other lives here.
+- **15. Tunnel framework.** **15 and 17** ± section 17 adds P8 and test T5; P6's redshift hill against the reported pull; **15 and 29** ± lab tunnels are tests T2 and T4; tunnels without loss of coupling count against the throat; **15 and 20** + the readiness potential's accumulator is a threshold model like the framework's; **15 and 40** ± keeps the surface, throat and coupling; a flow makes the viewpoint speed up where P4 has it constant; **15 and 47** × the throat needs 3.6 s to open where the last part of a fall leaves 0.29 s; **15 and 65** + the throat's opening is a sign of the same family; **15 and 75** + the throat, made of links; **15 and 93** + a pipe and a funnel read as shapes of experience.
+- **16. Black hole.** **16 and 17** ± the hovering view gives a dark field and a bright disc, but the disc shrinks, and holding a body where that view appears needs $3.3\times10^{11}\ M_\odot$; **16 and 18** + reading the past from thermal traces (M4) is the Hawking-radiation recovery problem; **16 and 19** + horizon entropy as the largest bound on information; **16 and 21** + inside a horizon only no-signal options survive, the one-source reading among them; **16 and 22** + the light-speed analysis of real-time contact is carried to the horizon; **16 and 23** + boundary encoding of what lies inside; **16 and 24** + a correlation-only link is the one contact consistent with no-cloning at a horizon; **16 and 28** + G-LOC: blood leaving the brain changes experience in a fixed order; **16 and 40** + the sky disc and the point of no return are borrowed for two of the models; **16 and 45** + the clocks, the area law and the ring-down fill the black hole's column; **16 and 47** + supplies the fall that section 47 cuts minds with; **16 and 48** + supplies the clocks and the returned record that the disputed answers rest on; **16 and 50** + what an outsider can be told about a hole is one of the records traced backwards; **16 and 62** + the light-speed question, taken to a horizon; **16 and 66** + what a hole does to a mind and what death does; **16 and 93** ± the same mathematics of a flow that outruns its waves; the hole is always dark ahead, and a slower whirlpool is lit; **16 and 95** + the heat beside an edge, met by whoever holds still and not by whoever falls.
+- **17. Tunnel comparison.** **17 and 28** + G-LOC reproduces tunnel traits without threat to life; **17 and 29** + the form constants come from cortical pattern formation through the log-polar map in both; **17 and 18** + this section's best structures render a view from a point, which is section 18's located-view problem; **17 and 40** ± the same traits and scoring rule; the looming test rules out the inward direction and not the structure; **17 and 43** + a tunnel with lights in a person who was not dying is a case the comparison has to allow; **17 and 48** ± scores the inner horizon full marks for time; section 48 finds the whole future is seen for some aims only, and for days; **17 and 49** + the same result bears on reading tunnel vision as the tunnel people describe; **17 and 59** + a point of no return is what a boundary gives; **17 and 64** + another candidate for the scored list; **17 and 65** + a point of no return as a sign; **17 and 66** + the border, weighed as evidence; **17 and 69** + the traits, in the order they are told; **17 and 75** + the same traits and the same scoring rule; **17 and 76** + the same traits and the same scoring rule; **17 and 80** + a point of no return with no wall; **17 and 93** + the same nine traits, and the same rule for scoring them; **17 and 94** + the same nine traits, and the same rule for scoring them.
 - **18. Located views.** **18 and 20** + M5 allows a match with the future and no usable signal; **18 and 21** + the reduction to a located view is needed once per universe; **18 and 22** + timeless-store options (M1, M2, M4) and retrocausality (M5); **18 and 23** + holographic encoding sharpens M2 and M3; **18 and 19** + horizons, holographic screens and post-selection appear in both, and the anthropic principle is the same logic as the post-selection warning here; **18 and 28** + both use the brain rhythms recorded during resuscitation (Parnia et al. 2023); **18 and 40** + reference frames decide which way the traveller seems to go; **18 and 41** + mechanism M3 becomes the two-key model, in which neither person holds the message; **18 and 48** + the fixed ending and the reading of records are the inside of a hole read as a located view; **18 and 55** + who is speaking through a medium is part of what a trance changes; **18 and 57** + here, now and me as settings that nothing holds; **18 and 60** + the government's remote viewing record, read there for located views and here for what happened; **18 and 62** + a session that matches its feedback, tested on the Sun; **18 and 66** + hidden pictures and sealed keys are both tests of a view from elsewhere; **18 and 70** + a still whole whose parts see time pass; **18 and 72** + a source outside time, and what comes out of it.
 - **19. Biology and cosmos.** **19 and 21** ± observer selection is the per-receiver reception rule; section 21 adds a receiver this section finds no trace of; **19 and 23** + network dimension from wiring (toy 23.5) next to scale-free brain dynamics; **19 and 26** + if feedback makes a state conscious, blocking it should move the avalanche statistics; **19 and 45** + the same question put to one star and to the whole cosmos, with a similar answer by counting traffic; **19 and 46** + the measured cost of a spike is what lets the difference between brain and star be timed; **19 and 50** + the traffic count and the exponents, corrected there for a flat disc; **19 and 51** + the shared wobble of many cells, which one reads for criticality and the other for room to hide a push; **19 and 53** + the likeness between the web of galaxies and brain tissue, which compares positions and not signals.
 - **20. Psychology anomalies.** **20 and 22** + the same question, whether a signal can come from later, which section 62's Protocol C puts to the test; **20 and 27** + illusionism's treatment of reports fits this section's psychology; **20 and 36** + the collective route out of no contrast is this section's protocol design, and its 1,198-trial meta-analysis is the yardstick toy 36.5 measures against; **20 and 42** + presentiment and the bilking test are what a warning has to get past; **20 and 51** + the random-machine studies and their replication set the bound on a push on chance; **20 and 59** × the registered record of seeing the future stands at chance; **20 and 60** + the same registered foretelling results; **20 and 61** + the same question with the target drawn by a public lottery; **20 and 62** + the bilking test, and the warning about the readiness ramp; **20 and 83** + near misses that add up are an ordinary rival for some hunches; **20 and 77** + small pushes on chance devices, and what a coin allows.
@@ -85442,20 +91110,20 @@ Each pair of sections is marked **+** where they share a mechanism or a claim, *
 - **37. Why fundamental at all.** **7 and 37** + both rest on physics describing relations and something having to carry the intrinsic nature, and both face the combination problem as the main cost; **9 and 37** + the decombination problem is this section's mirror of section 9's, and both lean on there being no accepted case of strong emergence; **19 and 37** + section 19's dissipation ladder is what answers the selectivity question here, so the two share a prediction and not only a measure: a coupling that tracks power density should show in a cell culture in proportion; **24 and 37** + both ask whether physics could be incomplete rather than wrong, and the coupling ladder here prices what that incompleteness would cost; **27 and 37** × illusionism explains the appearance of fundamentality whether or not anything is fundamental, the one argument against that no experiment settles, and section 37 states it as the strongest thing said against its own premise; **33 and 37** + section 33 catalogues model universes and this one asks what kind of thing the consciousness in them would be, so the five candidate forms fill a slot section 33 leaves open; **35 and 37** + the threshold-versus-ramp problem there is why "selected for by evolution" fails as an answer to the selectivity question here; **11 and 37** + the pilot wave is the closest precedent physics has for guidance without force, which is one of the five candidate forms here, and the catch travels with it: in standard Bohmian mechanics the guidance cannot be used to signal; **36 and 37** + the no-contrast result there and the energy result here are the same finding twice, that the usual grounds for dismissing the idea are the wrong measurement rather than a decisive one; **37 and 42** + a system 1 % from a critical point answers a small push with a large response in both; **37 and 43** ± a reported gap touches "always there" in the same way as in section 36; **37 and 48** + the one watt a bodily measurement hides is priced for a mind near a hole; **37 and 50** + the numbers that differed before the first light; **37 and 51** + left open what the right measurement would be, and this is the answer offered; **37 and 52** + left "a structure" standing as a kind of thing, and this gives it a rule that can fail; **37 and 55** ± an always-on awareness is allowed as a witness and not as a driver; **37 and 70** + why, and then what like; **37 and 71** + the five shapes, sized.
 - **38. Hauntings.** **4 and 38** + section 4's field measurements are what this section's screening arithmetic rests on, and both conclude that nothing in a room reaches the strengths a claim would need; **13 and 38** + the shielding question is the same question in both, and the interface table makes a result in one evidence about the other; **19 and 38** + the heavy-tailed version of build and release is a critical branching process, which is section 19's own model for neuronal avalanches, so the two share a mechanism and not merely a word; **20 and 38** + the ordinary accounts here, pareidolia, priming, memory conformity and selective reporting, are section 20's subject, and the blind protocols are the same protocols; **22 and 38** + if a conductor stops a haunting and not telepathy, the two are not on one channel, which is the cross-test both sections feed; **27 and 38** + every receiver-route result here is also an illusionism result, since an image that dies on a glance is a fact about perception either way; **36 and 38** + the receiver route is section 36's filter read backwards, and the two share the problem that timing cannot separate a loosened filter from sleep paralysis; **37 and 38** + section 37 prices what a coupling could be and this one prices what it would have to do in a room, so the thrown cup at 1.031 J is section 37's ladder asked for twenty orders of magnitude more than its top rung; **38 and 62** + one shielding question, and one doubtful magnetic record; **38 and 68** + hauntings, told by those who had them; **38 and 69** + a haunting diary read as earthquakes; **38 and 80** + the felt presence, made by a late touch; **38 and 81** + the spirit board.
 - **39. What they were told.** **13 and 39** + a 61-bit message is the first claim small enough to escape section 13's capacity arithmetic, which is a limit on that argument stated here; **14 and 39** ± section 14 explains the tunnel by a map in the visual cortex that everyone has, so it predicts tunnels everywhere, while the census finds none clearly present in eleven non-Western cultures and a newer Chinese online sample has 6 of 23; neither touches the encounter; **20 and 39** + the composite problem is section 20's pooling problem: a union over a large pool collects noise in proportion to its size, and the fix is a stated threshold; **22 and 39** + the cheapness cuts both ways, since a claim that costs almost nothing to transmit costs almost nothing to compose, so capacity discriminates not at all between the accounts; **27 and 39** × illusionism covers the likely outcome of the proposed protocol exactly, and this section says the likely outcome is the one illusionism predicts; **34 and 39** + the older accounts of what the dying are shown are the same reports this section asks for the words of, and the same provenance problem applies to both; **36 and 39** + reports of a fuller awareness are what section 36's sampling picture predicts, and the life-review question is the test that neither section can settle: a replay is the expensive version and a gist the cheap one; **39 and 40** × the tunnel is not clearly present in any of the census's non-Western cultures, which no model there explains, though a later Chinese sample does have it; **39 and 43** + the same trouble in separating what was experienced from what was taught; **39 and 55** + separating what was experienced from what was taught; **39 and 68** + how much a zero in the census can hide; **39 and 69** + what people were told on the way home; **39 and 88** + what people are told, heard before anything is asked; **39 and 89** + being sent back and words without speech can't be told either way.
-- **29. Altered states.** **29 and 43** × signal variety as a sign of richer experience; it rose as content fell in deep absorption; **29 and 55** × reports got longer while the variety of the signal fell; **29 and 84** + minds that condense come back all at once; **29 and 67** + the same sleep recordings, dream against blank; **29 and 89** + a drug as one more door to the same signs.
+- **29. Altered states.** **29 and 43** × signal variety as a sign of richer experience; it rose as content fell in deep absorption; **29 and 55** × reports got longer while the variety of the signal fell; **29 and 84** + minds that condense come back all at once; **29 and 67** + the same sleep recordings, dream against blank; **29 and 89** + a drug as one more door to the same signs; **29 and 97** ± the same asymmetry between going under and coming back, which survives in mice and not in these recordings.
 - **30. Animals and machines.** **30 and 85** + theories built into machines, and one mind given to every theory.
-- **40. New tunnel models.** **40 and 43** + a meditator's tunnel with lights is a tunnel without dying, which several models must allow; **40 and 48** × two of the models end beyond a horizon, from where nobody could report; **40 and 49** + people who lose their side vision see no black tunnel, so the dark is shown and is not an edge closing in; **40 and 64** + a tunnel with no travel; **40 and 76** ± what makes the light grow, and a wind that would put it behind; **40 and 68** + the published order and wording of features; **40 and 69** + the published order of features, set against a count of our own; **40 and 88** + how the light grows, as a question; **40 and 89** + the curve that would tell the light's origins apart.
+- **40. New tunnel models.** **40 and 43** + a meditator's tunnel with lights is a tunnel without dying, which several models must allow; **40 and 48** × two of the models end beyond a horizon, from where nobody could report; **40 and 49** + people who lose their side vision see no black tunnel, so the dark is shown and is not an edge closing in; **40 and 64** + a tunnel with no travel; **40 and 76** ± what makes the light grow, and a wind that would put it behind; **40 and 68** + the published order and wording of features; **40 and 69** + the published order of features, set against a count of our own; **40 and 88** + how the light grows, as a question; **40 and 89** + the curve that would tell the light's origins apart; **40 and 93** ± a flow that carries you; a light ahead and a line of no return can't both come from it if it carries the light; **40 and 94** + a brain that loses its senses, and what is heard when it does; **40 and 95** + something that carries you, as the wind in the throat does.
 - **41. More telepathy.** **41 and 42** + the crowd bound limits one reading of sudden warnings; **41 and 49** + overlapping patches give matches without messages; **41 and 51** + the same constant priced from the sender's side and from the push's side; **41 and 57** + how weak a field between two heads is; **41 and 61** + the lucky moment, which a public draw closes off.
 - **42. Flips of awareness.** **42 and 49** × a sudden flip needs a gap between going and coming back, and the horizon picture has none; **42 and 51** + a push that acts only in rare moments is found by marking the moments beforehand; **42 and 58** + sudden flips and slips by one whole turn; **42 and 78** + turning points a threshold would explain.
 - **43. Meditators.** **43 and 44** + a real gap in awareness would be a coming apart, the reverse of joining; **43 and 50** + a reported gap is not the known reference that an even thing needs; **43 and 51** + reported gaps are weighed there and are not a true zero; **43 and 55** + a reported gap and a locked blank, and a trance that keeps the viewpoint meditators can lose; **43 and 57** + reports of awareness with nothing in it, read as the flat pattern; **43 and 66** + awareness with no point of view, in the living; **43 and 67** + asking in the gap and not after it; **43 and 78** + blank states where two of the six answers disagree; **43 and 83** + lights that come in silence, and a bar that sinks; **43 and 84** + gaps noticed afterward, against gaps nobody could notice; **43 and 85** + the quiet, empty mind is the test that parts the theories best; **43 and 86** + a true gap would count against a form that is always felt; **43 and 89** + awareness with nothing in it, run back along four roads.
 - **44. Entry point.** **44 and 45** + pieces join into one viewpoint; a star joins without gaps and keeps little; **44 and 49** × joining has a threshold and reach has none; **44 and 50** + an even background is found by neither development nor the oldest light without a reference; **44 and 51** + the leftover test is the same in a newborn and in a deciding cell; **44 and 52** + the joining and the second way round start at one point, and the second comes later.
-- **45. People and stars.** **45 and 46** + the comparison one scores is the difference the other explains; **45 and 47** + the same measured limits on what real holes have shown; **45 and 48** + the ringing hole that passed both tests is the one the disputed answers have to respect; **45 and 49** + a hole nearly useless as a mind and useful as an edge; **45 and 50** + the measured merger that gives a hole its column is also the record that forgets least; **45 and 53** + one star widened to fifteen kinds; **45 and 89** + a sign that a person and a computer both show.
+- **45. People and stars.** **45 and 46** + the comparison one scores is the difference the other explains; **45 and 47** + the same measured limits on what real holes have shown; **45 and 48** + the ringing hole that passed both tests is the one the disputed answers have to respect; **45 and 49** + a hole nearly useless as a mind and useful as an edge; **45 and 50** + the measured merger that gives a hole its column is also the record that forgets least; **45 and 53** + one star widened to fifteen kinds; **45 and 89** + a sign that a person and a computer both show; **45 and 97** ± the same asymmetry between going under and waking: a trait there, and here a clock that the monitor reads late.
 - **46. Ingredient or arrangement.** **46 and 50** + a shape that is kept against a message that is rewritten; **46 and 52** + links that last with news moving through them, sharpened to net news going round; **46 and 53** + links that outlast the news, with the power through the record added; **46 and 58** + links that last longer than a crossing bound the size of a self; **46 and 71** + ingredient or arrangement, as thread or spots; **46 and 89** + links that outlast the news, found in any brain.
 - **47. Black hole, answered.** **47 and 48** + one fall, first on physics nobody disputes and then on physics that is disputed; **47 and 49** + the one-way mind supplies the loop rule, and answers fail before hearing does; **47 and 66** + how a body ends in a hole; **47 and 85** ± one subject or two, a contested result used by both.
 - **48. Black hole, disputed.** **48 and 49** + a hole's memory over one whole moment; **48 and 50** + what a merged hole still says of the two that made it bears on both; **48 and 66** + what a mind meets inside.
 - **49. Mind and hole.** **49 and 52** × overlapping patches with no walls against one viewpoint joined two ways, as answers to how many minds there are; **49 and 53** + eleven of fifteen kinds of star have an edge set by returning news; **49 and 58** + an edge where no answer returns, in the sky as round a hole; **49 and 85** ± overlapping views without walls, and a result now in dispute; **49 and 89** + a likeness to a horizon that any limited viewer has.
-- **50. Backwards trace.** **50 and 51** + a cold load of known size is the reference both ask for; **50 and 53** + a record lasts by how seldom it could have been wiped; **50 and 58** + how fast a record can be wiped: the count of wipings there and the speed limit on forgetting here; **50 and 59** + the same sky map, asked whether space left a mark; **50 and 62** + the daily swing in the oldest light is a hard test of timing in both; **50 and 79** + tracing back works if forgetting is slow; **50 and 85** + a true zero is what an always-on thing would be judged against; **50 and 89** + reading back to a start, and what processing does to a sign.
-- **51. How subtle.** **51 and 52** + two proposals there keep the books listed in section 51, and its lean test would catch a steer; **51 and 57** + an even thing can be found only against a known reference; **51 and 59** + the size of push that could still be hiding in a brain; **51 and 65** + the shared wobble the unit test needs; **51 and 74** + how much push could hide; **51 and 78** + the return path, priced; **51 and 86** + the smallest useful push, and what else it would push on; **51 and 89** + the unexplained wobble, still open as a sign; **51 and 90** + the lean in close calls, one of the hundred it ranks; **51 and 91** + the widest door still open is a close decision inside one brain.
+- **50. Backwards trace.** **50 and 51** + a cold load of known size is the reference both ask for; **50 and 53** + a record lasts by how seldom it could have been wiped; **50 and 58** + how fast a record can be wiped: the count of wipings there and the speed limit on forgetting here; **50 and 59** + the same sky map, asked whether space left a mark; **50 and 62** + the daily swing in the oldest light is a hard test of timing in both; **50 and 79** + tracing back works if forgetting is slow; **50 and 85** + a true zero is what an always-on thing would be judged against; **50 and 89** + reading back to a start, and what processing does to a sign; **50 and 94** + something too even to notice, which shows only against a comparison.
+- **51. How subtle.** **51 and 52** + two proposals there keep the books listed in section 51, and its lean test would catch a steer; **51 and 57** + an even thing can be found only against a known reference; **51 and 59** + the size of push that could still be hiding in a brain; **51 and 65** + the shared wobble the unit test needs; **51 and 74** + how much push could hide; **51 and 78** + the return path, priced; **51 and 86** + the smallest useful push, and what else it would push on; **51 and 89** + the unexplained wobble, still open as a sign; **51 and 90** + the lean in close calls, one of the hundred it ranks; **51 and 91** + the widest door still open is a close decision inside one brain; **51 and 96** + whatever leaks has to push a brain, and how hard it may push is known.
 - **52. Neither matter nor energy.** **52 and 53** + the Sun's field needs two trips to come home; **52 and 57** ± the leftover of a round trip; the mouse recordings went against it; **52 and 58** + a colour carried round a ring and a signal carried round a loop would both come home changed; **52 and 65** + the same sedation recordings, with the same caution; **52 and 64** + the same sedation recordings, asked about shaking; **52 and 86** + one way it might have shown itself, which missed.
 - **53. Every kind of star.** **53 and 54** + the three parts no star has been seen to have, built into a model.
 - **54. Pretend mind.** **54 and 55** + self tests and richness move apart in a model, as control and awareness do in people; **54 and 57** + presence against knowing that one is present; **54 and 58** + a picture of oneself is the first rung; **54 and 82** + a mind changed by a picture of itself.
@@ -85463,37 +91131,39 @@ Each pair of sections is marked **+** where they share a mechanism or a claim, *
 - **56. Basic formulas.** **56 and 57** + single terms that grew into theories; **56 and 58** + the ladder and the turning part of feeling; **56 and 63** + known formulas crossed for new terms; **56 and 83** + other new terms for the same theories; **56 and 84** + rules for which part wins.
 - **57. New theories.** **57 and 58** + one set of theories in two parts; **57 and 59** + a pattern that would be the same in everyone is what the author's view needs; **57 and 64** + the turning that goes round, and a wave that can't stop; **57 and 65** × ideas that need a phase change, against slowing that was missed; **57 and 74** ± edge-like ideas fit awareness and not a still base; **57 and 75** + distance built from links; **57 and 90** + two of its theories tie for the lead: soft minds and the price of agreement; **57 and 91** ± a soft link to a few survives and a link to everybody doesn't; the settling time at rest is five times shorter.
 - **58. Wilder theories.** **58 and 59** + something fundamental that shows itself in stages, as one picture among several; **58 and 70** + a mind that can't see its own floor; **58 and 72** + a ladder of levels; **58 and 74** + a self that is kept up from moment to moment; **58 and 90** + the walk round the colours ties for the lead; **58 and 91** + the walk, tried on one person's eyes; **58 and 92** ± the turn is there on strong colours, but its size and direction aren't the formula's.
-- **59. The author.** **59 and 61** + the level where place and time do not matter, made into a test that can fail; **59 and 63** + neither needs the other, and firsts say nothing against it; **59 and 64** ± an edge that emerges and receives nothing fits; a tunnel of pure geometry doesn't; **59 and 66** ± the evidence for survival is about persons, and the author's view isn't; **59 and 67** × the author's view, tested: 0 wins, 3 losses, 1 tie; **59 and 68** + the author's method, tried on 183 accounts; **59 and 69** ± a sudden return is odd for a passage used both ways or a sharp barrier; **59 and 70** ± consciousness as the fundamental, against part of it; **59 and 71** + the small sliver, sized; **59 and 72** + the author's two questions, everything or by degrees; **59 and 73** + other universes as other mixes of one source; **59 and 74** + stable, unstable or beyond both; **59 and 75** + an actual tunnel, one that closes; **59 and 76** + tunnel or barrier, each with a form; **59 and 78** + only awareness, or consciousness too; **59 and 81** + a level is something the level below can't do; **59 and 83** + all of it is about the part the author says varies; **59 and 84** + small and vast in one formula, though its vast thing is a mind; **59 and 85** + every theory set beside the author's nine points; **59 and 86** ± the author's statements, and the choice they leave open; **59 and 87** ± a tunnel walked both ways fails and one that closes doesn't; **59 and 88** + tunnel or barrier, put to people as plain questions; **59 and 89** ± the signs the author leans on: one of the laws passes, none of consciousness; **59 and 90** + the author's core idea is among the largest and, as worded, has no way to lose; **59 and 91** + both readings of the view, and how wide a door each leaves.
-- **60. Remote viewing record.** **60 and 61** + the failures of the old programme, each designed out.
-- **61. Sealed viewing.** **61 and 62** + two blind designs, one of which closes the leaks the other guards against; **61 and 87** + a target drawn later, extended to six kinds of coin.
+- **59. The author.** **59 and 61** + the level where place and time do not matter, made into a test that can fail; **59 and 63** + neither needs the other, and firsts say nothing against it; **59 and 64** ± an edge that emerges and receives nothing fits; a tunnel of pure geometry doesn't; **59 and 66** ± the evidence for survival is about persons, and the author's view isn't; **59 and 67** × the author's view, tested: 0 wins, 3 losses, 1 tie; **59 and 68** + the author's method, tried on 183 accounts; **59 and 69** ± a sudden return is odd for a passage used both ways or a sharp barrier; **59 and 70** ± consciousness as the fundamental, against part of it; **59 and 71** + the small sliver, sized; **59 and 72** + the author's two questions, everything or by degrees; **59 and 73** + other universes as other mixes of one source; **59 and 74** + stable, unstable or beyond both; **59 and 75** + an actual tunnel, one that closes; **59 and 76** + tunnel or barrier, each with a form; **59 and 78** + only awareness, or consciousness too; **59 and 81** + a level is something the level below can't do; **59 and 83** + all of it is about the part the author says varies; **59 and 84** + small and vast in one formula, though its vast thing is a mind; **59 and 85** + every theory set beside the author's nine points; **59 and 86** ± the author's statements, and the choice they leave open; **59 and 87** ± a tunnel walked both ways fails and one that closes doesn't; **59 and 88** + tunnel or barrier, put to people as plain questions; **59 and 89** ± the signs the author leans on: one of the laws passes, none of consciousness; **59 and 90** + the author's core idea is among the largest and, as worded, has no way to lose; **59 and 91** + both readings of the view, and how wide a door each leaves; **59 and 94** ± the author's thought of a quiet far side, built; its half about remote viewing needs a receiver, which the author doesn't hold; **59 and 95** + two things with one root that match without a message; **59 and 96** + the author's thought that lives may leak, built five ways.
+- **60. Remote viewing record.** **60 and 61** + the failures of the old programme, each designed out; **60 and 94** ± the same record of sessions, met with the size it should have.
+- **61. Sealed viewing.** **61 and 62** + two blind designs, one of which closes the leaks the other guards against; **61 and 87** + a target drawn later, extended to six kinds of coin; **61 and 94** + going quiet, as psychics describe it, put to a number; **61 and 95** + the sixteen even pictures, given to two sealed viewers.
 - **62. Testing instant telepathy.** **62 and 81** + scoring a group together, against one by one.
 - **63. Same curve twice.** **63 and 64** + borrowed curves and borrowed shapes.
-- **64. Shapes that must exist.** **64 and 65** + what an edge would look like in a recording; **64 and 71** + an edge that can't stand alone is a small part that needs the rest; **64 and 75** + a tunnel with no space, against one made of space.
-- **65. Subtle signs.** **65 and 67** + why the quiet form is so hard to catch; **65 and 71** + the missed slowing, used for a question of size; **65 and 86** + a thing that would announce itself, against one that can't.
-- **66. Is there death.** **66 and 68** + the accounts about dying; **66 and 80** + children who tell of another life, and a queue of souls; **66 and 82** + pictures that can be run backwards; **66 and 89** + clear moments and past lives, still open.
+- **64. Shapes that must exist.** **64 and 65** + what an edge would look like in a recording; **64 and 71** + an edge that can't stand alone is a small part that needs the rest; **64 and 75** + a tunnel with no space, against one made of space; **64 and 93** + everything streams from one spot, when a sense of direction goes quiet or when it gets loud.
+- **65. Subtle signs.** **65 and 67** + why the quiet form is so hard to catch; **65 and 71** + the missed slowing, used for a question of size; **65 and 86** + a thing that would announce itself, against one that can't; **65 and 97** + the same sign missed in 12 people and again in 504, with the slow waves behind it measured.
+- **66. Is there death.** **66 and 68** + the accounts about dying; **66 and 80** + children who tell of another life, and a queue of souls; **66 and 82** + pictures that can be run backwards; **66 and 89** + clear moments and past lives, still open; **66 and 96** ± the same children's cases; there a person goes on, here nobody has to.
 - **67. Our own test.** **67 and 68** + accounts find nothing that favours the author's view, as the tests did; **67 and 69** + the same 285 people, asked other questions; **67 and 70** + none of the tests reaches a portrait that says nothing a recording could show; **67 and 74** + a still base never felt is the form that can't lose; **67 and 86** + the quiet and the felt form, and the choice that parts them; **67 and 89** + the bare awareness of the uncounted lead.
-- **68. Witnesses.** **68 and 69** + two sets of accounts, two sets of rules; **68 and 86** + the light's rise with closeness, a lead and not a score; **68 and 88** + told and asked kept apart, with made-up items; **68 and 89** ± the light rises with danger in one count and not in the other.
-- **69. Odd looks.** **69 and 75** + hardly anyone passes the same place twice, as if the way had closed; **69 and 87** + the same 57 ways home, counted two ways; **69 and 88** + what is told only when asked; **69 and 89** + rare details are shared only by luck so far.
+- **68. Witnesses.** **68 and 69** + two sets of accounts, two sets of rules; **68 and 86** + the light's rise with closeness, a lead and not a score; **68 and 88** + told and asked kept apart, with made-up items; **68 and 89** ± the light rises with danger in one count and not in the other; **68 and 93** + of 58 accounts without a tunnel, 6 tell of being carried through the dark; **68 and 96** + people near death who come back with someone else's memories, which no table has counted.
+- **69. Odd looks.** **69 and 75** + hardly anyone passes the same place twice, as if the way had closed; **69 and 87** + the same 57 ways home, counted two ways; **69 and 88** + what is told only when asked; **69 and 89** + rare details are shared only by luck so far; **69 and 93** + 2 of 47 accounts likened to a vortex.
 - **70. A fundamental mind.** **70 and 71** + the whole, against a part of it; **70 and 72** + how a world comes out of an even source; **70 and 81** + laws as habits; **70 and 89** + constants, the one sign that passes.
 - **71. How big a part.** **71 and 72** + a small part, and what else came from the same source; **71 and 73** + slivers at other angles; **71 and 76** + from the sliver, the whole seen through a window; **71 and 84** + a small part may be the richer one; **71 and 85** + a place for the small sliver is what every theory lacks; **71 and 86** + thread or spots, with a price on each.
 - **72. Everything from it.** **72 and 73** + one source, many mixtures; **72 and 74** + exact laws and a base that never changes both need no features.
 - **74. How stable.** **74 and 78** + the calm mirror, reached from two ends; **74 and 86** + the still base and the rail, as versions of the theory; **74 and 87** + the finished book, given a test.
-- **75. Tunnels of links.** **75 and 76** + one test for a tunnel, eleven toys; **75 and 80** + a passage that closes, and a slope with no way back; **75 and 87** + a passage that closes; **75 and 88** + did the way shut behind you?
-- **76. Tunnels in a changed state.** **76 and 87** + a window, with two sides that grow alike; **76 and 88** + did anything pass at the sides?
+- **75. Tunnels of links.** **75 and 76** + one test for a tunnel, eleven toys; **75 and 80** + a passage that closes, and a slope with no way back; **75 and 87** + a passage that closes; **75 and 88** + did the way shut behind you? **75 and 93** + one test for a tunnel, three more toys; **75 and 95** + a way between two places that is only as wide as their link.
+- **76. Tunnels in a changed state.** **76 and 87** + a window, with two sides that grow alike; **76 and 88** + did anything pass at the sides? **76 and 93** ± the same rings in the same places, with a pull and without.
 - **77. Coin and watcher.** **77 and 78** + one flip, followed to the person and then further; **77 and 79** + a told fortune one bit long.
 - **78. Does the coin reach.** **78 and 86** + nothing can be told unless something comes back up.
 - **79. Play: time.** **79 and 80** + play with time and play with selves; **79 and 82** + undoing, by an end and by a meeting.
 - **80. Play: who am I.** **80 and 81** + play with one and play with many.
 - **81. Play: crowds.** **81 and 82** + crowds that do what no member does.
 - **83. Brain theories further.** **83 and 84** + what theories do and what they say it is; **83 and 85** + the terms, and then the verdicts; **83 and 90** + the size of the unsaid ties for the lead; **83 and 91** ± the unsaid gets a first look, and smell breaks the order; **83 and 92** + how far two qualities blur each other, beside how much of them goes unsaid.
-- **84. What it is, further.** **84 and 85** + a meaning for small, and the place nobody left for it; **84 and 90** + two of its terms tie for the lead: the price on choosing and the lean toward being noticed; **84 and 91** ± the lean gets a cheaper test; the price on choosing is broken by practice.
+- **84. What it is, further.** **84 and 85** + a meaning for small, and the place nobody left for it; **84 and 90** + two of its terms tie for the lead: the price on choosing and the lean toward being noticed; **84 and 91** ± the lean gets a cheaper test; the price on choosing is broken by practice; **84 and 96** + two slivers of one whole, and how little can pass between them.
 - **85. One mind, many judges.** **85 and 86** + no theory has a place for the sliver, and what it would have to say to get one.
 - **86. Where the theory must choose.** **86 and 87** + the choice, and five bold ways to make it; **86 and 89** + a felt form would show as a number above zero; **86 and 90** + what the author's view would have to say to become testable; **86 and 91** + one push on everybody, and a lottery crowd: two nulls about millions of people.
 - **87. Bolder versions.** **87 and 88** + three passages, and the questions that part them; **87 and 89** + the quick return, by a closing way or a sudden waking; **87 and 90** + the finished book ties for the lead; **87 and 91** ± the finished book keeps its reader switch and loses its crowd.
-- **88. A question sheet.** **88 and 89** + fresh accounts and pointless details for the sheet; **88 and 90** + one interview that puts six ideas at risk.
+- **88. A question sheet.** **88 and 89** + fresh accounts and pointless details for the sheet; **88 and 90** + one interview that puts six ideas at risk; **88 and 93** + three questions that would part them from their look-alikes.
 - **89. Birthmarks.** **89 and 90** + the four roads, joined to the ideas about a floor.
 - **90. Which to bet on.** **90 and 91** + the seven leaders, each pushed until it gives; **90 and 92** ± the bet, put to real eyes; its odds were marked too kindly.
 - **91. The bets, pushed.** **91 and 92** ± the best bet, lost on the ring chosen beforehand, with its claim about words left without support.
+- **93. Three more tunnels.** **93 and 94** + the same four marks, and three more tunnels; **93 and 95** + the same four marks, and three more tunnels.
+- **94. The quiet side.** **94 and 95** ± the author's two thoughts about noise: the light opens in the quiet there, and in the noise here.
 
 </details>
 
@@ -85506,16 +91176,16 @@ every section file, pulls out every surname-and-year citation, and compares the 
 
 | | pairs |
 |---|---|
-| marked as related in the matrix | 785 |
-| sharing at least one citation | 158 |
-| doing both | 158 |
-| related in idea, with no measurement in common | 627 |
+| marked as related in the matrix | 827 |
+| sharing at least one citation | 175 |
+| doing both | 175 |
+| related in idea, with no measurement in common | 652 |
 
 So nearly four fifths of the relationships this study asserts between its frameworks rest on no
 shared evidence at all. That is worth stating plainly, because it is the most likely reason
 the field does not converge: the theories are related by argument and almost never by a
 measurement that bears on both. A reader who wants to know which framework to believe will
-not find the answer by comparing them, because in 627 of 785 cases there is nothing in common
+not find the answer by comparing them, because in 652 of 827 cases there is nothing in common
 to compare.
 
 It ran the other way too, and that is where the matrix was wrong. Seven pairs shared a
@@ -85532,7 +91202,7 @@ complexity measure orders conscious states as a toy's ordering in one and a clin
 the other; and 29 and 32 over Siclari et al. 2017, where the dreaming result is evidence in
 both that posterior activity makes experience with no input.
 
-All seven are now marked. A later pass read every section's "In light of the others" paragraph against the matrix and found fourteen more pairs the prose asserts and the matrix left blank, each one judged and marked in turn. With those seven, the fourteen, and the conflict of sections 11 and 20 added after them, the matrix went to 268 pairs where it first held 246; section 36 then brought it to 280, later rounds to 307, and the thirteen sections added in version 1.9.0 to 429, and the nine added in version 1.10.0 to 520. A read of every page added one more, and splitting section 22 in two added 15, which made 536. The 23 sections added in version 1.12.0 brought it to 711, the four added in version 1.13.0 to 762, and the three added in version 1.15.0 to 785. The caution
+All seven are now marked. A later pass read every section's "In light of the others" paragraph against the matrix and found fourteen more pairs the prose asserts and the matrix left blank, each one judged and marked in turn. With those seven, the fourteen, and the conflict of sections 11 and 20 added after them, the matrix went to 268 pairs where it first held 246; section 36 then brought it to 280, later rounds to 307, and the thirteen sections added in version 1.9.0 to 429, and the nine added in version 1.10.0 to 520. A read of every page added one more, and splitting section 22 in two added 15, which made 536. The 23 sections added in version 1.12.0 brought it to 711, the four added in version 1.13.0 to 762, the three added in version 1.15.0 to 785, the one added in version 1.16.0 to 796, and the four added in version 1.17.0 to 827. The caution
 that opened this still stands, because a shared citation remains no guarantee: these were
 marked after reading what each pair does with its source, and the tool reports rather than
 fails for that reason. The 48 numbers the companion scan listed were the same kind of candidate. Read one by
@@ -85710,6 +91380,17 @@ And the three added in version 1.15.0:
 - **91. The bets, pushed:** lottery players as a crowd show no lean of 1 % a ball toward the draw to come, and a mind can be linked to a few others or to none that count.
 - **92. Colours, on real eyes:** the turn of a carried colour measures how far two qualities disturb each other, and it changes with what the eye is used to.
 
+And the one added in version 1.16.0:
+
+- **93. Three more tunnels:** what makes the pull may not be what makes the light, and a flow that carries its light can show you a light or have a line of no return, never both.
+
+And the three added in version 1.17.0:
+
+- **94. The quiet side:** an even glow hidden by the brain's own noise shows first in the middle of sight when the noise falls, so a round light can open with nothing round behind it.
+- **95. Both sides noisy:** two noisy halves can make one silent whole, and a difference between two noises can hold you, carry you out and bring you back.
+- **96. Lives that leak:** if lives can leak into one another, the living should leak first, so the question isn't how the dead get in but why the living don't.
+- **97. The switch in surgery:** the study's own central test, run on real inductions, missed, and the measure it asks for follows the brain's rhythms rather than its recovery.
+
 ### Recurring unexplained structure
 
 Several sections wrote down the same mathematics for different reasons, and none of them explains why. This part lists every recurrence found, with the exact form in each section, a verdict on whether it is a real shared structure or a coincidence, the simplest hypothesis that would explain it, what that hypothesis predicts, and a test. They are ranked from strongest to weakest.
@@ -85764,6 +91445,8 @@ that are accepted and then ignored (open check 33), and the unused one here was 
 **Verdict: partly shared, partly an artefact of modelling.** Five of the six models with an order parameter have $a\approx\tfrac12$, the onset of a continuous (supercritical) transition, and those with a measured slowing exponent have $z$ near 1 (1.00 for sections 4 and 26, where the relaxation is linear and exact, and 0.91 for sections 14 and 29, where it is 1 less the logarithmic correction just described), because each was written as the simplest equation near a symmetric threshold. That is a mathematical fact about such equations, not a finding about brains; the real 2-D Ising model of section 7 (toy 7.4) has $a=1/8$, not 1/2, so the mean-field row only stands in for it, and section 7's subject count jumps by its exclusion rule (toys 7.3 and 7.5), and the Kuramoto onset is only square-root close in (the slope is 0.35 between $\mu=0.08$ and 0.4). What is not a modelling choice is that consciousness, access, synchrony, hallucinated geometry and decisions all show a threshold at all, and that the models **disagree** on its kind: sections 4, 14, 15 and 29 have a continuous switch, and section 26's local loop slows with the same $z=1$ (its amplification grows as $1/\mu$, a diverging susceptibility rather than an order parameter); section 5's workspace has a fold, which jumps, slows with $z=\tfrac12$ and shows hysteresis (its fold points are at $\pm0.2249$, and a slow sweep finds $\pm0.2250$). Two of the new thresholds are not bifurcations at all. Section 25's criterion is a decision boundary like section 20's accumulator: it moves with instructions and payoffs, not with the brain's state, and in toy 25.3 it changes reported visibility with $d'$ and meta-d′ unchanged. The masking threshold of section 26 is where recurrent processing and the workspace disagree (toy 26.4: experienced from strength 0.205 for one, 0.300 for the other), so a fold or a continuous switch there is also what separates them.
 
 **Hypothesis.** The brain sits near one bifurcation, and the level of consciousness is set by its distance from it. **Prediction:** near loss and recovery of consciousness, slow fluctuations should grow (critical slowing down) and recovery should need a different dose from loss (hysteresis) if the switch is a fold, but not if it is continuous. **Data:** slow cortical dynamics sit near a critical point in waking and move away from it under anaesthesia and in seizures (Toker et al. 2022), and anaesthetic induction and emergence happen at different brain concentrations, "neural inertia" (Friedman et al. 2010), which supports a fold. **Test:** measure the autocorrelation time of cortical signals as a dose ramps down and then up, in the same subjects, with the hysteresis width and $z$ as the readouts: a fold predicts $z\approx\tfrac12$ and $H>0$, a continuous switch $z\approx1$ and $H=0$. A measured 0.9 counts as the continuous case, not against it, because an amplitude that starts anywhere short of the threshold carries that same logarithmic correction.
+
+**That test has now been run, and the measure it names will not carry it.** [section 97](#97-the-switch-tested-on-a-thousand-surgeries) put it to 1,460 public recordings of general anaesthesia (VitalDB). In 504 patients with a waking baseline the autocorrelation time in the minute before consciousness goes is a median 4 % above waking, where the mark fixed beforehand was 20 %, and it reads higher in 57 % of them against 52 % for made-up recordings with nothing happening in them. The hysteresis is large and worthless: 2.53 ug/mL of propofol in 96 % of 600 patients, and reading the dose 75 s earlier going in and later coming out takes it to zero. The exponent is not estimable from an induction, because the dose goes in over about three minutes and comes out over about twenty seconds. The reason the measure cannot carry it is itself measurable: on a resting signal the $1/e$ autocorrelation time follows the spectrum (Spearman $-0.85$ with the centre of the power), so a threefold drift in slow-wave power alone turns a fold's exponent of 0.50 into 1.30. What the test needs is a dose ramped over 20 minutes or more in both directions, the moment of unconsciousness marked outside the EEG, and a relaxation time measured from a knock rather than from the resting signal.
 
 **2. Logarithms from constant relative resolution.**
 
@@ -86050,7 +91733,7 @@ The pattern in all three is the same. The useful results were not new theories. 
 
 ### Bottom line
 
-The central testable result of this study is recurring structure 1: nearly every account needs a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch. A dose ramp down and up through loss and recovery of consciousness, measuring critical slowing and hysteresis in the same subjects, decides between them, and current anaesthesia data can begin to settle it. It is the natural core of a follow-up paper. The study now covers the main contemporary theories of consciousness, not only the physical ones, and the threshold result remains its central testable claim: sections 26 and 29 add two more onsets to it, and the masking threshold is where recurrent processing and the workspace part ways. Sections 40 to 89 add many ideas. Of those tried on recordings of people or animals by rules fixed beforehand, one has passed, that what the waking scalp shares with itself follows an edge, and blurring by the skull may be the reason (section 65). The view of the study's author was tried too, and won none of its tests (section 67). The nearest thing to a shared lead among them, that links have to last and news has to come back round them, has missed three tests in brain recordings (section 52).
+The central testable result of this study is recurring structure 1: nearly every account needs a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch. A dose ramp down and up through loss and recovery of consciousness, measuring critical slowing and hysteresis in the same subjects, decides between them. The first attempt on real recordings missed and said why ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)): surgical inductions are a bolus and not a ramp, and on a resting signal the measure the test names follows the rhythms rather than the recovery. It is the natural core of a follow-up paper, with the design that section named. The study now covers the main contemporary theories of consciousness, not only the physical ones, and the threshold result remains its central testable claim: sections 26 and 29 add two more onsets to it, and the masking threshold is where recurrent processing and the workspace part ways. Sections 40 to 89 add many ideas. Of those tried on recordings of people or animals by rules fixed beforehand, one has passed, that what the waking scalp shares with itself follows an edge, and blurring by the skull may be the reason (section 65). The view of the study's author was tried too, and won none of its tests (section 67). The nearest thing to a shared lead among them, that links have to last and news has to come back round them, has missed three tests in brain recordings (section 52).
 
 No current theory explains why physical processes are accompanied by experience. The strongest-supported claims are about awareness: when content is accessed, how it is integrated, and what geometry it takes. The physics-based theories make testable predictions about the substrate (quantum or classical, field or network), and several of those tests are now being run. Given one made-up mind, the brain theories agree more than they are said to, on 7 of 12 states, and a quiet, empty, awake mind is the best place to make them part (section 85). The anomalies examined here do not, on current evidence, require new physics. The most ambitious ideas (one consciousness for many universes, a mind in higher dimensions, properties beyond what persons show) are coherent only in forms that make no new prediction, and become testable exactly where they couple to something measurable; the tests that could change the picture are specified above, and the main constructs this study proposes are listed, with their falsifiers, in the [speculation ledger](#speculation-ledger).
 
@@ -86090,6 +91773,8 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 14 | A cortical front starting at 0.5 degrees reaches half its final radius at 84.0 % of the episode and a throat at 99.1 %, but a throat starting at 9.5 degrees gives 83.3 %, so the timing separates them only when the starting size is known | toy 14.2 | **[P]** | Derived here | The one test in section 14 that a report without a stopwatch could answer |
 | 14 | Its slowing exponent is 1 less a logarithmic correction, so the fitted 0.907 records the amplitude the integration starts from, $u_0=10^{-3}$, and not a property of the equation | `tools/recurring_structure.py` | **[E]** | Derived here | The synthesis's threshold comparison, and the reading that a measured $z$ near 0.9 is the continuous case |
 | 14 | Despite mean regional cerebral oxygenation of 43 per cent, normal delta, theta and alpha activity emerged as long as 35 to 60 minutes into resuscitation | Parnia et al. 2023 | **[E]** | Peer-reviewed | That the window in which a brain could support an experience during arrest is far wider than a few seconds, which cuts against the claim that the reports formed outside the brain |
+| 14 | At the one published stripe width of 2.4 to 3.2 mm the brain's map gives rings each 1.15 to 1.20 times the last, 23 to 31 of them from 0.5 to 90 degrees, or 34 to 45 rays | derived here, toy 14.1, from Bressloff et al. 2002 and Horton & Hoyt 1991 | **[C]** | Derived here | How a drawing of such a tunnel should look |
+| 14 | At the 5.6 cm a second measured for blobs that flicker makes on the map of sight, a front would take 1.3 s from 0.5 to 90 degrees | derived here, toy 14.2, from Pearson et al. 2016 | **[C]** | Derived here | How long the rush would last, if a wave runs outward as those blobs run round |
 | 24 | In the merging cluster 1E0657-558 the lensing mass peak is offset from the baryonic mass peak at $8\sigma$ | Clowe et al. 2006 | **[E]** | Peer-reviewed | The study's central example of a property found through a second channel. Section 24's whole analogy rests on it |
 | 24 | The first loophole-free Bell test measured $S=2.42\pm0.20$ against the local bound $S\le2$, in 245 trials on electron spins 1.3 km apart, with a null-hypothesis probability of at most 0.039 | Hensen et al. 2015 | **[E]** | Replicated | That some properties show only in the statistics across settings, which section 24 uses as its model for a hidden property, and F1 and F5 in the physics held fixed |
 | 24 | Of ten things already in physics that have been offered as what consciousness might be, four inherit a measured bound and so could be wrong, and six change no expectation at all | toy 24.5 | **[S]** | Derived here | That most versions of the already-in-physics proposal are idle rather than false, which is a different fault and needs a different answer |
@@ -86508,6 +92193,9 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 84 | The winning set changes at 47 % of steps in small networks | derived here, toy 84.3 | **[P]** | Derived here | Integrated information says who, but not for how long |
 | 84 | On a calm path through 120 places, four places far apart have 6.9 times the whole's news a moment, and four side by side 0.8 times | derived here, `tools/sliver_to_play_with.py` | **[P]** | Derived here | Where a sliver sits decides how rich it is |
 | 84 | One place alone has no news, however small its share | derived here, `tools/sliver_to_play_with.py` | **[E]** | Derived here | Small is not the same as bright |
+| 84 | On a calm path, four places far apart are there 3.3 % of the time and have 22.9 % of the whole's news, and four side by side 2.7 % | derived here, `tools/sliver_to_play_with.py` | **[P]** | Derived here | The rest is hidden in the gaps, to the last bit |
+| 84 | On a calm path someone with a map can guess how long a sliver was gone, 87 % right against 25 %, and at 30 leaps in 100 the map is worth nothing | derived here, `tools/sliver_to_play_with.py` | **[P]** | Derived here | Never felt is not the same as leaves no trace |
+| 84 | A sliver can't tell from its own moments that a second sliver, or anything else, is there | derived here, `tests/test_sliver_page.py` | **[E]** | Derived here | What a sliver lives through could be all there is |
 | 85 | The brain theories agree on 7 of 12 states of one made-up mind | derived here, toy 85.2 | **[P]** | Derived here | Where the theories part |
 | 85 | A quiet, empty mind parts the theories best, 0.53 bits | derived here, toy 85.3 | **[P]** | Derived here | The experiment to run first |
 | 85 | None of 11 theories has a place for consciousness as a small part of the ground | derived here, toy 85.4 | **[P]** | Derived here | The author's position is its own |
@@ -86554,7 +92242,35 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 92 | On ring 0.4 the eight people differ by more than their trials explain, a spread of 61 against 30 | Hong et al. 2026, worked out in toy 92.1 | **[P]** | Derived here | The shape of colour may be a fact about a person |
 | 92 | Two colour dials that don't disturb each other give no turn on any ring | derived here, toy 92.2 | **[E]** | Derived here | What the turn measures |
 | 92 | Free judges' two routes to a middle colour ended 6 times further apart than curved ground would put them | Ennis & Zaidi 2019, read off its figures in toy 92.4 | **[P]** | Derived here | The claim about words has no support left |
-| 90 | Of the 785 section pairs the synthesis grid marks as related, only 158 also share a citation, so 627 asserted relationships rest on no measurement in common | derived here, tools/check_evidence_overlap.py | **[E]** | Derived here | The likeliest reason the field does not converge, and a check on this study's own synthesis |
+| 93 | Of 57 motion cells 40 like outward streaming, so even firing adds up to half a full vote for going forward | derived here from counts in monkeys, toy 93.1 | **[P]** | Derived here | A pull that needs nothing to look at |
+| 93 | Specks carried by a feeling of going forward leave a bright middle that shrinks as the feeling grows | derived here, toy 93.1 | **[P]** | Derived here | Why the same thing can't make both the pull and a growing light |
+| 93 | The rings of a smooth pipe sit where those of the squeezed link do, and its glow opens as a square root | derived here, toy 93.2 | **[E]** | Derived here | That the squeezed link has a plain rival |
+| 93 | A flow slower than the light it carries shows its mouth lit, and a faster one shows it dark | derived here, toy 93.3 | **[E]** | Derived here | A light ahead or a line of no return, not both |
+| 93 | The whirlpool scores 14 of 18, level with the throat with a wind and the same in every trait | derived here, toy 93.5 | **[P]** | Derived here | Its place beside the 36, and no more than that |
+| 94 | An even glow hidden by the brain's own noise shows first in the middle of sight, and its radius goes as one over the noise | derived here, toy 94.2 | **[P]** | Derived here | A tunnel with a growing light and nothing round behind it |
+| 94 | Carried by noise, 96 % of grains end on the quiet side when this side is 25 times louder, and 50 % when it isn't | derived here, toy 94.1 | **[P]** | Derived here | Why this can't be the pull |
+| 94 | On published timings the light passes 5 degrees at 21 seconds and 40 degrees at 30 | derived here, toy 94.3, from Visser et al. 2001 | **[P]** | Derived here | When it should be seen |
+| 94 | Studies of 2009 to 2018 that quieted people lead ordinary ones by 0.019, with a range from -0.061 to 0.098 | Storm & Tressoldi 2020, worked out in toy 94.5 | **[C]** | Peer-reviewed | That the noise-reduction idea failed its preset mark |
+| 95 | A wheel between two noises turns out at 23 seconds and home from 97, for a heart stopped for 60 | derived here, toy 95.2, after a wheel of this kind built in 2018 | **[P]** | Derived here | A pull that spares the healthy and brings people back |
+| 95 | A silent whole has two halves that are equally noisy, and hottest at the cut | derived here, toy 95.4; measured by Kaufman et al. 2016 and Joshi et al. 2023 | **[E]** | Peer-reviewed | Both sides noisy and the whole quiet |
+| 95 | Neither of two linked sheets holds any part of the picture that both hold together | derived here, toy 95.5, after a known way to split a picture in two | **[E]** | Derived here | Matching with nothing received |
+| 95 | A link of 10 % between two viewers would show in 100 double sessions, pass at 13 matches | derived here, toy 95.5 | **[P]** | Derived here | The cheapest fair test here |
+| 96 | In one uneven sheet about 1 in 7 of the lives that leak at all leak strongly, and for 98 % of those one donor gives at least half | derived here, toy 96.1 | **[P]** | Derived here | That a leak can be rare, strong and about one person without being typed in |
+| 96 | What one life has of another is exactly what the other has of it | derived here, toy 96.1 | **[E]** | Derived here | The prediction that the remembered one remembers too |
+| 96 | A mark that fades in 10 years gives 1 % of its strong leaks from ended lives, and one that fades in 50 gives 26 % | derived here, toy 96.2 | **[P]** | Derived here | The argument that the living should leak first |
+| 96 | Of more than 2,000 children's cases on file, 37 are of someone who died after the child was born | Greyson 2021, worked out in toy 96.2 | **[C]** | Peer-reviewed | That a timeless leak missed its mark of 10 % |
+| 96 | Loosen a life's hold and bring it back at the right speed, and 86 % return a quarter or more someone else, against 17 % with no trip | derived here, toy 96.3 | **[P]** | Derived here | The model for past lives after a near-death experience |
+| 96 | A chain without memory passes at most 2 bits from one part of four states to another, and nothing about any earlier moment | derived here, toy 96.4 | **[E]** | Derived here | That a whole with no memory can't leak a life |
+| 96 | Worn paths keep how often and lose in what order | known mathematics (exchangeability), shown in toy 96.4 | **[E]** | Textbook | Habits could pass and stories couldn't |
+| 96 | With sealed words, private details, a search on other words and 20 look-alikes, a leak in 30 % of cases needs 111 cases, pass at 15 | derived here, toy 96.5 | **[P]** | Derived here | The fair test |
+| 96 | Of 60 students under hypnosis 17, 12 and 2 of 20 found a past life, by what they had been told | Baker 1982, worked out in toy 96.5 | **[E]** | Peer-reviewed | How far suggestion explains adults under hypnosis |
+| 97 | The study's own test of recurring structure 1 was run on 1,460 public surgical recordings, and the slowing was not found: 57 % of 504 patients, median +4 %, against marks of 60 % and +20 % | derived here, toy 97.1 | **[P]** | Derived here | Recurring structure 1, the study's central testable claim; the same miss in section 65 |
+| 97 | Made-up recordings with no slowing in them read higher in 52 % of runs, and the same method catches a real threefold slowing in 100 % of runs, at +193 % | derived here, toy 97.4 | **[P]** | Derived here | Whether the miss above is a miss or a blind method |
+| 97 | On a resting signal the 1/e autocorrelation time follows the spectrum: Spearman -0.85 with the centre of the power, +0.94 with the share below 4 Hz, and within a factor of 1.9 of a quarter period while the time itself moves by 4.5 | derived here, toy 97.2 | **[P]** | Derived here | Whether the measure recurring structure 1 names can carry its test at all |
+| 97 | Aligned on the crossing, the measure is flat beforehand and falls to 0.46 of its waking value afterwards | derived here, toy 97.1 | **[P]** | Derived here | The shape a threshold was supposed to give |
+| 97 | The dose at which consciousness goes is 2.53 ug/mL above the dose at which it returns, in 96 % of 600 patients, and reading it 75 s earlier going in and later coming out takes the median to +0.03 | derived here, toy 97.3 | **[P]** | Derived here | The hysteresis half of recurring structure 1; section 29's mouse asymmetry is untouched |
+| 97 | A measure that drifts threefold along a dose ramp for its own reasons turns a fold's exponent of 0.50 into 1.30 | derived here, toy 97.5 | **[P]** | Derived here | Why an exponent cannot be read off an uncleaned measure |
+| 90 | Of the 827 section pairs the synthesis grid marks as related, only 175 also share a citation, so 652 asserted relationships rest on no measurement in common | derived here, tools/check_evidence_overlap.py | **[E]** | Derived here | The likeliest reason the field does not converge, and a check on this study's own synthesis |
 | 90 | Human subjects detect a single photon at the cornea at $0.516\pm0.010$ over 2,420 post-selected trials ($P=0.0545$), rising to $0.60\pm0.03$ on 242 high-confidence trials ($P=0.0010$), with detection primed for seconds by an earlier photon and sensitivity set by gain modulation across about nine orders | Tinsley et al. 2016 | **[E]** | Peer-reviewed | That biology reaches the quantum limit by amplification with adjustable gain rather than by sitting on a knife edge, which is why the profile page's knife-edge trait does not survive |
 | 90 | A meta-analysis of 380 random-generator studies found a significant but very small overall effect whose study effect sizes were strongly and inversely related to sample size and extremely heterogeneous, a pattern a Monte Carlo simulation showed could result from publication bias | Bösch et al. 2006 | **[E]** | Peer-reviewed | That the profile page's own prediction, that a built threshold device should see this before a person does, has been tested at scale and the scaling runs the wrong way |
 | 90 | A reported genetic marker for psychic ability rests on one intronic variant found in 7 of 9 controls and no case, with no protein-coding difference and no statistical test reported | Wahbeh et al. (2021), PubMed record | **[S]** | Peer-reviewed | The first of three marker claims this study has found, and its authors' own reading is random sampling |
@@ -86569,7 +92285,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 90 | Six figures that more than one section states were absent from the shared registry, among them the 1,198 trials five sections quote and the 655 electrodes three do | derived here, tools/find_unregistered_figures.py | **[E]** | Derived here | The registry's blind spot, now closed for those six and reportable for the rest |
 | 90 | The study wrote thousands two ways, with a comma in some places and a space in others, including for one quantity in the claims table and in section 32 | derived here | **[E]** | Derived here | Thirty-five lines normalised to the comma, with a test holding the form |
 | 90 | All seven section pairs that shared a citation while the grid marked nothing turned out, on judging each mechanism, to be relationships the grid had missed | derived here, tools/check_evidence_overlap.py | **[E]** | Derived here | That pass took the grid to 253 pairs from 246, with every new mark explained in the list |
-| 90 | Fifteen pairs are asserted in a section's "In light of the others" paragraph while the grid marked nothing, and fourteen of them on judging each are relationships the grid had missed | derived here, the paragraphs against the matrix | **[E]** | Derived here | The grid marks 785 pairs, and the finding that most asserted relationships share no measurement holds at 627 of them |
+| 90 | Fifteen pairs are asserted in a section's "In light of the others" paragraph while the grid marked nothing, and fourteen of them on judging each are relationships the grid had missed | derived here, the paragraphs against the matrix | **[E]** | Derived here | The grid marks 827 pairs, and the finding that most asserted relationships share no measurement holds at 627 of them |
 | 90 | Of the study's 401 falsifiers, 18 would be settled by one clear instance, so a sample size is the wrong question for them, and 21 still give a direction with no magnitude | derived here, tools/check_falsifiers.py | **[E]** | Derived here | How far the study meets the standard it holds others to |
 | 90 | Of the 21 falsifiers that still give a direction with no magnitude, most are lesion, stimulation or no-report designs whose limiting quantity is how many patients with the right lesion exist, not statistical power | derived here, tools/check_falsifiers.py | **[E]** | Derived here | Why the remaining gap in the study's own falsifiers may not close |
 | 90 | Three pages stated a figure about the study itself that had drifted from the computed value, by three rounds in one case and by 88 pairs in another, because each gate was written for one page | derived here, tools/check_self_counts.py | **[E]** | Derived here | How far the study's own self-description can be trusted |
@@ -87304,11 +93020,11 @@ holds that one figure on all three pages, which is a patch and not a fix. Fixing
 letting the sections field name a page as well as a section, which changes the gate's
 contract, so it is written down here rather than done quietly.
 
-**Check 46.** **Twenty-one falsifiers still give a direction without a magnitude.**
-The 92 sections list 412 predictions and falsifiers. 356 state a number or a formula a
+**Check 46.** **Twenty-five falsifiers still give a direction without a magnitude.**
+The 97 sections list 433 predictions and falsifiers. 373 state a number or a formula a
 measurement could come out against, and 17 say outright that nothing is predicted,
 which is the honest answer where it is the answer. Another 18 would be settled by one
-clear instance, so a sample size is the wrong question for them. The other 21 say an effect should
+clear instance, so a sample size is the wrong question for them. The other 25 say an effect should
 appear, or a region should carry the content, without saying how large an effect or how
 many subjects, so a null result of any size reads as a failure to find rather than as a
 refutation. That is the same problem this study diagnoses in other people's nulls, where
@@ -87335,7 +93051,8 @@ duration bullet rests on a window the Cogitate paper itself writes as "for examp
 there is no criterion to size against. Section 19's shared-universality bullet compares
 exponents from neural recordings with exponents from survey data, and the section never
 states the survey ones or their errors, so the falsifier rests on data the study does
-not hold. Section 1's "or ruling out every version of it" cannot be sized either,
+not hold. The two added in version 1.17.0, in sections 94 and 96, wait for recordings and
+follow-ups that nobody has made. Section 1's "or ruling out every version of it" cannot be sized either,
 because the surviving collapse variants carry a free function rather than a free number.
 Section 19's dissipation-density bullet needs no sizing, because it records its own
 refutation by generalised seizures. What is left is mostly lesion, stimulation and no-report work in sections 4, 23, 25, 27 and
@@ -87461,6 +93178,10 @@ the test needs a rule, fixed beforehand, for which ones count.
 
 **Check 100.** **The outer turn needs new eyes (92).** The strongest number in section 92 was seen after the marked test failed. Eight new people measured on one grey would settle whether strong colours turn with the walk by 60 degrees or more. The screen test is built (`docs/rings-to-play-with.html`), has been checked only by a program, and no results from people are in.
 
+**Check 101.** **Section 96's published counts are mostly second-hand.** The gaps between lives and the share of solved cases come from the Psi Encyclopedia, Baker's percentages from a later paper and a reference page, Spanos's 35 of 110 from a summary page, and the Brazilian survey from a news report. Greyson (2021) and Gibbs (2025) were read through a page tool. Stevenson (1986), Cook et al. (1983), Baker (1982), Spanos et al. (1991) and Barker & Pasricha (1979) should be opened before any of them carries weight.
+
+**Check 102.** **Has anyone looked for a living match?** Section 96 found no report of a child's "past life" being searched for among living people. One careful search of the unsolved cases would tell.
+
 ### Settled, item by item
 
 **Check 1.** **Citations marked `*verify*`.** None remain. The study began its review rounds with 43 marks and now carries none: the gate `tools/check_verify.py --reconcile` reports zero and finds no mismatch between the text and Sources. Three details were cleared in the fourth review and each is recorded where it stands. The late-time luminosity of a collapsing body, formerly cited to Misner, Thorne & Wheeler (1973) without a section number, is now derived in the study from the instability of the circular photon orbit (section 16, toy 16.1), so it rests on no citation. The volume and pages of May et al. (1990) agree across two independent lists, one of them the first author's own organisation, though the journal's own record was not seen and the paper was not read (section 18). The Clinton–Gore percentages are confirmed from Wang and Busemeyer's own prose, with the yes-or-no-only recomputation from their Table 1; Moore's own table is still unread and one preprint's table disagrees with the three sources that agree (section 20). Anything reported from a source that could not be read is now said to be so in place of a mark.
@@ -87469,9 +93190,9 @@ the test needs a rule, fixed beforehand, for which ones count.
 
 **Check 5.** **Settled in 1.9.0: the Greyson scale items.** Read from the University of Virginia's description of the scale. It has no item for a tunnel, none for sounds beyond an unidentifiable voice, and nothing on a light changing size. Section 14's summary and section 17's last falsifier said otherwise and are corrected.
 
-**Check 12.** **Figures. Settled.** The figures under `figures/`, 534 of them and about 49 MB in all, stay in the repository, because the study's author asked for them so the pages have a visual side. Every one is shown inline on the page where its toy is discussed, with the toy's own title as its alt text rather than its filename, and the build regenerates them, so a figure cannot go stale against the number beside it. `tools/check_figures.py` fails if a page shows a figure that is not on disk, if a figure on disk is shown by no page, or if the total passes a 50 MB budget (45 MB until version 1.14.0).
+**Check 12.** **Figures. Settled.** The figures under `figures/`, 574 of them and about 55 MB in all, stay in the repository, because the study's author asked for them so the pages have a visual side. Every one is shown inline on the page where its toy is discussed, with the toy's own title as its alt text rather than its filename, and the build regenerates them, so a figure cannot go stale against the number beside it. `tools/check_figures.py` fails if a page shows a figure that is not on disk, if a figure on disk is shown by no page, or if the total passes a 50 MB budget (45 MB until version 1.14.0).
 
-**Check 20.** **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 509 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
+**Check 20.** **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 538 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
 
 **Check 23.** **What the three orders of magnitude are in (4). Settled in version 1.8.5, for cortex.**
 Faisal, Selen and Wolpert (2008) state that Johnson noise and shot noise are "three orders of
@@ -87680,7 +93401,7 @@ program or the lines of arithmetic that produced it, and no further.
 
 **The constructions in Part III are not findings and are not peer reviewed, and Part IV is play.** They are labelled **Proposed here** throughout. Their purpose is to make a vague idea precise enough to be wrong, and that is all a reader should take from them.
 
-**The synthesis grid is a judgement.** Its 785 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
+**The synthesis grid is a judgement.** Its 827 pairs are marked by hand, by this study, from the sections' own content. The script that checks it verifies that the grid is symmetric and agrees with the list beneath it; nothing checks that any individual mark is the right call. A reader who disagrees with a mark should read the pair's one-line reason in the list, which is there for exactly that.
 
 **Labels are this study's calls.** Nobody else has reviewed them. The label table under the abstract defines what each one claims, so a reader can disagree with a specific label rather than with the scheme.
 
@@ -87978,6 +93699,7 @@ python tools/sliver_to_play_with.py  # section 84's sliver and its whole, worked
 python tools/the_stone.py            # section 89's meteorite, refitted from its published table
 python tools/sorting_picture.py      # section 89's 23 signs, counted and drawn
 python tools/every_tunnel.py         # every tunnel of the front page, from inside and from the side (a minute or two)
+python tools/tunnel_sources.py       # makes the page and the table of where each tunnel comes from (a few seconds)
 python tools/tunnels_to_play_with.py  # makes docs/tunnels-to-play-with.html from the same programs (about a minute and a half)
 ```
 
@@ -88004,6 +93726,9 @@ toys/_people_stars.py     the model bodies and measures shared by section 45's t
 toys/_star_mind.py        the model star of section 54, and toys/_star_mind_tests.py its tests
 toys/_cross_tools.py      colours and small helpers shared by sections 56 to 58
 toys/_walk.py             the walk round the colours, shared by sections 91 and 92
+toys/_surgery.py          the four tables worked out once from the surgical recordings, for section 97
+toys/_sides.py            the eye that looks through its own noise, shared by sections 94 and 95; toys/_sides_scores.py prints their scores
+toys/_brain_map.py        the brain's map of sight and the width of its stripes, shared by sections 14, 17 and 40 and the tunnel pictures
 toys/NN_section/LL_*.py   five toys per section, level 01 (simplest) to 05
 figures/NN_section/*.png  figures written by the toys (committed; see below)
 tests/test_toys.py        smoke test of every toy plus analytic checks
@@ -88015,12 +93740,14 @@ docs/source/shared.tsv    quantities more than one section states, with the valu
 docs/VERSION              draft version stamped into the README
 docs/question-sheet.md    the whole sheet of section 88, with its consent page, care page and scoring rules. Not used with anyone
 docs/source/00_front_page.md  the front page. 00_about.md and 00_header.md make study/about.md
-docs/source/tunnels.tsv   the 36 tunnels, one to a line, with what is said of each
+docs/source/tunnels.tsv   the 42 tunnels, one to a line, with what is said of each
+docs/source/10_tunnel_sources.md  where each tunnel comes from, made by tools/tunnel_sources.py; tunnel_data_nearby.md is its last part
 docs/index.html           the first page of the play site; the *-to-play-with.html pages are what it opens
 docs/sliver-to-play-with.html  the sliver of section 84, to open in a browser
 docs/tunnels-to-play-with.html  every tunnel, to slide along
 docs/twelve-tunnels-to-play-with.html, docs/weird-toys-to-play-with.html, docs/coin-to-play-with.html
                           the moving toys of sections 75 to 82
+docs/noise-to-play-with.html  two sheets of dots, and a light behind static: sections 94 and 95
 docs/rings-to-play-with.html  section 92's test of your own colours
 papers/lottery/           a short paper on section 91's lottery test, with its programs and logs; they need files a reader downloads, so nothing here runs them
 docs/.nojekyll            tells GitHub Pages to serve docs/ as it is
@@ -88028,7 +93755,7 @@ docs/link-preview.png     the picture other sites show beside a link to the stud
 docs/history/             working notes from versions 1.4.4 to 1.6.3, kept for the record
 LICENSE                   MIT for the code, CC BY 4.0 for the writing and figures
 CITATION.cff              how to cite, in the format GitHub's cite button reads
-data/                     blank rescoring sheets for section 17, and the tables behind sections 42, 45, 50, 52 to 54, 57, 60, 63 to 69, 77, 85, 86 and 89 to 92; data/README.md says where each came from
+data/                     blank rescoring sheets for section 17, and the tables behind sections 42, 45, 50, 52 to 54, 57, 60, 63 to 69, 77, 85, 86, 89 to 94 and 96, and the chart of where each tunnel comes from; data/README.md says where each came from
 tools/build_readme.py     rebuilds README.md from docs/ and toys/
 tools/check_verify.py     publication gate: fails while verify marks remain
 tools/check_labels.py     fails if a claim in any section or a toy has no status label
@@ -88056,6 +93783,8 @@ tools/kappa.py            Cohen's kappa for the section 17 rescoring
 tools/sliver_to_play_with.py  the numbers behind section 84's sliver, which the page in docs/ must match
 tools/the_stone.py        the refit and picture of section 89's meteorite
 tools/sorting_picture.py  the counts and picture of section 89's sorting
+tools/tunnel_facts.py     what each tunnel rests on, where its light comes from, and what sets it apart
+tools/tunnel_sources.py   makes the page, the table and the picture of where each tunnel comes from
 tools/every_tunnel.py     draws figures/tunnels/, and prints how wide each light is along the way
 tools/tunnels_to_play_with.py  works every tunnel out at 25 places and fills in docs/source/tunnels_to_play_with.html, which holds the page's words and working parts
 tools/tunnel_views.py     what each tunnel looks like from inside, from its own toy or formula
@@ -88064,7 +93793,7 @@ tools/recurring_structure.py  threshold classes shared by sections 4, 5, 7, 14, 
 .github/workflows/ci.yml  tests, every toy, every gate, the rebuild check and the publication gate
 ```
 
-tools/check_figures.py holds the two halves of the figure contract: every image a page shows resolves to a file on disk, and every figure on disk is shown by some page, so a renamed toy leaves neither a broken image nor an orphan. It also fails if the figures pass a 50 MB budget (45 MB until version 1.14.0), since a repository people clone should not carry hundreds of megabytes of plots.
+tools/check_figures.py holds the two halves of the figure contract: every image a page shows resolves to a file on disk, and every figure on disk is shown by some page, so a renamed toy leaves neither a broken image nor an orphan. It also fails if the figures pass a 55 MB budget (45 MB until version 1.14.0, 50 MB until version 1.16.0), since a repository people clone should not carry hundreds of megabytes of plots.
 
 tools/evenness.py and tools/sampler_equations.py report rather than fail. The first
 measures every section on the same yardsticks so uneven breadth is visible, and the
@@ -88074,7 +93803,7 @@ The figures are committed, because the README shows them inline and a reader on 
 
 ### Version numbers
 
-Version 1.0.0 was the first version published here. Version 1.1.0 was built and never published, because a second round of the audit found eleven more faults in it; 1.2.0 is the first version that carries both rounds. The numbers before it, which ran as
+Version 1.0.0 was the first version published here. Version 1.1.0 was built and never published, because a second round of the audit found eleven more faults in it, and 1.14.0, 1.15.0 and 1.16.0 were built and went out inside the version after them; 1.2.0 is the first version that carries both rounds. The numbers before it, which ran as
 high as 0.9.37 in one copy and 0.43.0 in another, were internal working numbers from before
 anything was published, and they did not run in a single sequence, so they are not worth
 tracing. Treat 1.0.0 as the start of the record. From here each change raises the number in
@@ -88182,6 +93911,37 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.17.0 adds four sections, three tunnels, a page to play with and two statements by the author. Version 1.16.0 was never
+published by itself, so this is the first version to carry what the paragraphs under it describe.
+
+Sections 94 and 95 build the author's idea that this side of the tunnel is noisy, and the other side quiet or noisy too. A quiet far side still
+stands: when the brain's own noise falls, an even glow behind it shows in the middle of sight first. It makes 42 tunnels, of which 12 stand, 11
+have a catch and 19 have failed. The records of remote viewing from 2009 to 2018 don't show the gain that quiet should bring.
+
+Section 96 asks what would follow if lives could leak into one another. A leak can come out of one shared thing by itself, and then
+the living should leak first. Hardly any case on file is of someone who was alive. Five ways were tried: four have a catch and one failed.
+
+Section 97 is the study's own central test, run at last. Recurring structure 1 says the brain sits near one threshold, and the test written for it asks for the autocorrelation time of cortical signals through a dose ramp down and up. Put to 1,460 public recordings of anaesthesia, the slowing is not there (4 % where the mark was 20 %), the hysteresis is all reading delay, and the exponent cannot be fitted to an induction that takes three minutes. The measure itself turns out to follow the spectrum, so the test needs rewriting before it is run again.
+
+Section 59 gains two statements by the author, word for word as approved. The front page now calls this a playground for ideas.
+The short paper on lottery crowds is now also a preprint on rxiVerse, number [2612.0057](https://rxiverse.org/abs/2612.0057), not peer reviewed.
+
+Version 1.16.0 adds one section, a page and three tunnels, and gives the sliver game three new parts.
+
+Section 93 builds three more ways to make a tunnel, by marks written down before any program existed. A whirlpool still
+stands, a shiny pipe works with a catch, and the brain's own sense of going forward didn't hold up: it gives the pull, and its light
+shrinks. That makes 39, of which 11 stand, 9 have a catch and 19 have failed.
+
+The new page, [where each tunnel comes from](#where-each-tunnel-comes-from), lists the settings behind every one. Most were chosen by us, and
+in 12 of the 14 ways through we put the light there. The page of every tunnel and the play page now say so, and say for each what sets it
+apart from the tunnel it is most easily mixed up with.
+
+Making that list turned up mistakes. The brain's rings and rays had been drawn 6 to 7 times too wide, and four pictures, four toys and the
+raters' packet are redrawn at a published width. That width is one estimate. The other changes are in the table below. No verdict moved.
+
+The sliver of section 84 can now be played from inside, by guessing its gaps. A bar shows where the whole's news goes, and a second
+sliver can be put in the same whole.
+
 Version 1.15.2 changes no result, claim, toy or section. It repairs 342 formulas, out of about 4,000, that were right in
 the source and wrong on the page. They stood on 78 of the study's pages, and this time every published page was
 read back as GitHub had made it. The gate above had looked for only six of the characters that lose a backslash.
@@ -88207,7 +93967,8 @@ in 1,537 draws of the French lottery and 948 of EuroMillions, about 31 billion t
 a ball. The other leaders were tried on borrowed data and none won. Section 92 takes the best bet,
 the walk round the colours, to the measured eyes of eight people. On the ring chosen beforehand the turn is
 3 degrees, where the mark was 20. On stronger colours all eight turn the same way, which was seen afterwards and is a
-lead. The page `docs/rings-to-play-with.html` lets anyone try it.
+lead. The page `docs/noise-to-play-with.html  two sheets of dots, and a light behind static: sections 94 and 95
+docs/rings-to-play-with.html` lets anyone try it.
 
 The lottery test also stands as a short paper, in `papers/lottery/`. The lotteries' own tables are in neither
 place, because their sites forbid handing them on. The totals are, with a program for readers who download the
@@ -88740,7 +94501,7 @@ same: in 16 it is a thermal time, $\hbar/k_BT_H$, in seconds, and in 19 an inver
 $1/k_BT$, in J⁻¹. Section 19's now carries a subscript so the two do not collide in the
 combined document.
 
-Three smaller faults go with them. Section 96 said three sources could not be read and listed
+Three smaller faults go with them. The limitations page said three sources could not be read and listed
 four. Section 92 said anything reaching ordinary matter does so through one of its four channels,
 which the weak interaction contradicts; it reaches matter too, and the claim is now the one that
 holds, which is about range and cross-section rather than about the list being exhaustive.
@@ -88826,11 +94587,11 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 91, two claims rows | Section 1 needs 46 per group or 441; section 20's bilking arm takes 1,060 sessions | The sections had already been corrected and these rows had not followed them | Survives: the rows now say what their sections say |
 | 30, rounding | 2,591 an arm printed as 2,590, and three arms as 7,771 | A sample size rounds up, and every arm has to reach the minimum, so three arms is three times the rounded arm and not the rounded total | Survives: the figures move by one and two |
 | 4, the noise floor | The endogenous field sits at the noise floor of the neurons it acts on | It sits at the *thermal* floor. This page's own next bullet says the floor a neuron clears is higher, so the field is below the floor by about forty times on the kinder reading of the channel-noise figure | Does not survive as stated. This correction was itself wrong, and the first 1.8.5 row below replaces it |
-| 94, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
-| 95, open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
+| The frontier page, the xenon sizing | Size it for the worse reading, then six cells and roughly 120 animals | 1,110. 120 is six cells at 20 an arm, the better reading's number, written two sentences after calling 20 underpowered | Survives as an experiment, not as a costing: it is ten times the study the page described |
+| Open check 49 | No study has shielded the band that is actually open | One has, weakly: Deep Quest's two sessions, which the check's own next clause and section 92 both already said | Survives as an open check: nothing adequately powered has settled it |
 | 8, the Arrhenius conversion | Ea = 0.56, 0.66 and 1.16 eV, slopes 23.0, 25.3 and 45.9 | 0.54, 0.64 and 1.12 eV, slopes 22.2, 24.5 and 44.3. A Q10 measured over an interval fixes Ea from its endpoints; a forward 10 K step from the midpoint overstates it by 3.3 per cent | Survives, and barely moves: metabolism still answers to temperature 15 to 30 times more steeply than any decoherence channel |
 | 30, the chance agreement (1.5.0) | 16 indicators on a three-level scale, so chance agreement is one third | One third only where both teams mark the three levels evenly. Expected agreement is the two teams' marginals multiplied level by level and summed, so 60/25/15 takes 58 items for the same floor and 80/10/10 takes 132, against 38 for even marks (toy 30.1) | Survives on the condition it always rested on: the 38 is not withdrawn, and it is no longer stated as though the scale fixed it |
-| 96, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
+| Limitations, the unread sources (1.5.0) | Three sources could not be read | Four. The sentence listed Moore's table, two *Trends in Cognitive Sciences* letters and the 1990 remote-viewing paper, which is four | Survives: what each supplied, and what confirmed it, is unchanged |
 | 92, the four channels (1.5.0) | Anything that reaches ordinary matter does so through one of these | The weak interaction reaches ordinary matter as well. What holds is that its range is nuclear and its cross-sections minute, so it carries nothing across a synapse, let alone a room | Survives, and is narrower than stated: the four are exhaustive for the distances and energies these claims need, not in general |
 | Sources, Umbricht 2000 (1.6.2) | Mismatch negativity predicts psychotic experiences induced by NMDA receptor antagonist in healthy volunteers | Ketamine-induced deficits in auditory and visual context-dependent processing in healthy volunteers. The DOI, journal, volume and pages were right and the title belonged to a different Umbricht paper, the 2002 one in *Biological Psychiatry* | Survives: the figures the study quotes, 27 and 21 per cent in 20 volunteers, are the ketamine paper's, which is the one the DOI names |
 | 8, the exponent ratio | The exponents differ by a factor of 15 to 31 | 15 to 30 at the central $Q_{10}$ values, and 9 to 30 once the one published uncertainty is carried through. 31 was never reachable: the steepest of the three ratios is 29.6 | Survives as an order of magnitude or more in every interval, and stops being uniform |
@@ -88911,7 +94672,7 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 10, choosing people against training them (1.14.0) | The newest review shows that training doesn't help | It didn't test training. An older review did | The first half stands |
 | 9 and toy 9.3, truth against payoff (1.14.0) | Truth dies out in 26 generations | 27, and the set-up gives truth no chance from the start | As a worst case only |
 | 11 and toy 11.2, two laws of feeling (1.14.0) | The toy shows that Stevens' law fits better | It must, because its data were made that way. Stevens (1957) is the evidence | Survives |
-| 95 and 99, the mass of TON 618 (1.14.0) | No source names it, with a quotation that isn't in the abstract | Two papers do, at $6.6\times10^{10}$ and $4.1\times10^{10}$ suns | The check is closed |
+| Open checks and sources, the mass of TON 618 (1.14.0) | No source names it, with a quotation that isn't in the abstract | Two papers do, at $6.6\times10^{10}$ and $4.1\times10^{10}$ suns | The check is closed |
 | 34 and toy 34.5, how links learn (1.14.0) | Unlinked links fade to 0.084 | To about one half. The toy had given both cells the same random spikes | Survives |
 | 34, 91 and toy 34.4, trials for Eccles's idea (1.14.0) | 22,039 a block, and 1,367 for each age band | 44,373 and 2,591. The first set came from formulas for one sample and for a difference | Survives, at twice the price |
 | 37, 91 and toy 37.2, a brain against granite (1.14.0) | 13.2 powers of ten more power for its weight | 10.1. The figure for granite had no source and was a thousand times too low | Survives |
@@ -88932,8 +94693,8 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 89, how often a faint gives a light (1.14.0) | Nobody had counted | 2 of 22 volunteers, and none a border or the dead (Martial et al. 2024) | New. The ordinary route looks weaker for those three |
 | 92, what stops a hidden photon (1.14.0) | A metal box | It goes through metal, which is how laboratories look for it | Does not survive |
 | 38, 91 and 93, the cost of steering a brain (1.14.0) | 13.5 µW, on 100 billion neurons | 11.6 µW, on 86 billion | Survives |
-| 94, the xenon result in rats (1.14.0) | Nobody has followed it up | Two later studies in mice have, and they point different ways | Weaker |
-| 96, what failed a check (1.14.0) | Nothing borrowed from the literature | 22 of 125 statements in sections 40 to 61, and more since | Does not survive |
+| The frontier page, the xenon result in rats (1.14.0) | Nobody has followed it up | Two later studies in mice have, and they point different ways | Weaker |
+| Limitations, what failed a check (1.14.0) | Nothing borrowed from the literature | 22 of 125 statements in sections 40 to 61, and more since | Does not survive |
 | 81 and toy 81.1, the spirit board (1.14.0) | 61 % of messages by nobody with seven hands | 60 %. Exact ties between letters had been settled by a computer's last digit | Survives |
 | 50, 59 and 80, three toys of the same kind (1.14.0) | All 400 skies; 1.6 and 4.4 % of skies | 398 of 400; 1.8 and 4.1 %. The random skies had hung on the machine that drew them | Survives |
 | 23, whether a sleeping brain's network loses dimension (1.14.0) | The modelled fall was no bigger than its own noise, 0.55 to 0.98 of the spread, which counted against the route | The fall is 2.6 to 3.8 times its spread. Each network had been measured from one starting point only | Does not survive. It now counts for the route |
@@ -88961,6 +94722,13 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | 84, a price on every choice (1.15.0) | Practice very nearly sinks it | Practice breaks it. Choosing among 1,023 costs about 25 ms more than among 31, and the way out left open looks shut | Does not survive |
 | 57, soft links between minds (1.15.0) | A faint link could align anyone | Only a few. Links that add up to more than twice the wandering would lock everybody in step | Survives, for close pairs |
 | 58 and 90, the turn of a carried colour (1.15.0) | A turn of 76 to 80 degrees, against the walk, on a strong ring | That is the formula's. Eight measured people average 3 degrees on the ring chosen first, and turn the other way on a stronger one | The idea survives as a lead. The formula's size and direction don't |
+| 14, 17 and 40, the width of the brain's rings (1.16.0) | Each ring 2.85 times the last, about 4 in view, from a width of 18 mm set by hand and given as if it were the model's own | 1.15 to 1.20 times the last, two dozen or more, at a published 2.4 to 3.2 mm, which is one estimate | Survives. The light grows as it did, and no score changes |
+| 14, how long the rush lasts (1.16.0) | 780 to 160 ms, at speeds with no source, on a map that differed from the rest of the toy | 1.3 s at the one speed measured on that map, and 741 to 148 ms at the assumed ones | Survives, and is slower |
+| 76, the squeezed link's plain rival (1.16.0) | None | A shiny pipe with no pull has the same rings in the same places (section 93) | Survives, with its rings no longer a sign of it |
+| 87, how the window opens (1.16.0) | 5, 11, 24, 40 and 56 degrees at equal steps, by a law that section 76 and the pictures didn't use | 5, 8, 15, 36 and 90 degrees, by the one law used everywhere. It is chosen, not worked out | Survives |
+| The page of every tunnel, its lights (1.16.0) | Only brightness, depth rings and stars were chosen | Most starts, speeds and brightnesses were, and the light itself in 12 of 14 ways through | Softer |
+| The page of every tunnel, two lights that don't grow (1.16.0) | The light of the budding world hardly grows, and the one doorway's doesn't | Both jump about and then fill the view at the neck itself. Neither grows steadily, which is what the rule asks | Survives |
+| 13, whether quiet helps remote viewing (1.17.0) | The idea survives in its general form, since going quiet of any kind beats not doing so | In the studies of 2009 to 2018 all quieted kinds together lead by 0.019, and anything from -0.061 to 0.098 would fit | Softer |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -89027,7 +94795,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.15.2, built 2026-12-31. Not peer reviewed.
+Working draft v1.17.0, built 2026-12-31. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 
@@ -89294,6 +95062,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Schwartz, E. L. (1977). Spatial mapping in the primate sensory projection. *Biological Cybernetics* 25, 181–194.
 - Ermentrout, G. B. & Cowan, J. D. (1979). A mathematical theory of visual hallucination patterns. *Biological Cybernetics* 34, 137–150.
 - Bressloff, P. C., Cowan, J. D., Golubitsky, M., Thomas, P. J. & Wiener, M. C. (2001). Geometric visual hallucinations, Euclidean symmetry and the functional architecture of striate cortex. *Philosophical Transactions of the Royal Society B* 356, 299–330.
+- Pearson, J., Chiou, R., Rogers, S., Wicken, M., Heitmann, S. & Ermentrout, B. (2016). Sensory dynamics of visual hallucinations in the normal population. *eLife* 5, e17072. doi: [10.7554/eLife.17072](https://doi.org/10.7554/eLife.17072). Read in full. Grey blobs seen in flickering light, kept to a ring, move 5.6 cm a second on the map of sight at 6, 8 and 10 degrees out, in 6 people. The only measured speed in toy 14.2.
+- Grove, E. J., Hewitt, T., Seth, A. K., Macpherson, F., Crook, J. & Schwartzman, D. J. (2026). A large-scale computer-vision mapping of the geometric structures of stroboscopically-induced visual hallucinations. *PLOS ONE* 21(12), e0343853. doi: [10.1371/journal.pone.0343853](https://doi.org/10.1371/journal.pone.0343853). Read through a page-reading tool. The counts of 9,700 drawings by what they show.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2022). Reproducing sensory induced hallucinations via neural fields. arXiv:2207.03901 [preprint]. No journal version is listed on arXiv. The same results appear in published papers, and the sections cite that work: doi:10.1109/icip46576.2022.9898022.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2023). Cortical origins of MacKay-type visual illusions: a case for the non-linearity. *IFAC-PapersOnLine* 56(2), doi:10.1016/j.ifacol.2023.10.1613 (conference proceedings, so reviewed but lighter than a journal paper; abstract read, journal record from the arXiv listing for arXiv:2212.04827). This is the MacKay-effect paper, and its own finding is that the MacKay effect is essentially linear.
 - Tamekue, C., Prandi, D. & Chitour, Y. (2024). Reproducibility via neural fields of visual illusions induced by localized stimuli. *Discrete and Continuous Dynamical Systems - B*, doi:10.3934/dcdsb.2024135 (abstract read, journal record from the arXiv listing for arXiv:2401.09108). This is the Billock and Tsou paper, and its own finding is that the nonlinearity of the neural response is what matters for the funnel pattern.
@@ -89318,6 +95088,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Schira, M. M. et al. (2007). Two-dimensional mapping of the central and parafoveal visual field to human visual cortex. *Journal of Neurophysiology* 97(6), 4284. doi: [10.1152/jn.00972.2006](https://doi.org/10.1152/jn.00972.2006). A later fit of human cortical magnification, $19.2/(E+0.77)$, used in toy 14.2 only to show that the shape of the predicted expansion does not depend on which fit is taken. Read as its fitted constants reported elsewhere, not as a paper.
 - Martial, C. et al. (2017). Temporality of features in near-death experience narratives. *Frontiers in Human Neuroscience* 11, 311. doi: [10.3389/fnhum.2017.00311](https://doi.org/10.3389/fnhum.2017.00311). 154 near-death narratives coded for the order of their features, cited in section 14 and open check 53 for what has and has not been coded. Read as its record.
 - Whinnery, J. E. (1997). Psychophysiologic correlates of unconsciousness and near-death experiences. *Journal of Near-Death Studies* 15(4), 231–258.
+- Whinnery, T. & Forster, E. M. (2015). Neurologic state transitions in the eye and brain: kinetics of loss and recovery of vision and consciousness. *Visual Neuroscience* 32, E008. doi: [10.1017/S095252381500005X](https://doi.org/10.1017/S095252381500005X). Abstract read through PubMed. Side vision went after 5.04 s and all sight after 8.73 s in 104 people who pressed on an eye until its blood stopped, and sight was whole 2.74 s after release. Awareness after high g took 5.29 s.
 - Striem-Amit, E., Ovadia-Caro, S., Caramazza, A., Margulies, D. S., Villringer, A. & Amedi, A. (2015). Functional connectivity of visual cortex in the blind follows retinotopic organization principles. *Brain* 138, 1679–1695. doi: [10.1093/brain/awv083](https://doi.org/10.1093/brain/awv083). Abstract read through PubMed: 11 people blind from birth and 18 sighted.
 - Ring, K. & Cooper, S. (1997). Near-death and out-of-body experiences in the blind: a study of apparent eyeless vision. *Journal of Near-Death Studies* 16(2), 101–147.
 - Einstein, A. & Rosen, N. (1935). The particle problem in the general theory of relativity. *Physical Review* 48, 73.
@@ -89793,6 +95564,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Romani, G. L., Williamson, S. J. & Kaufman, L. (1982). Tonotopic organization of the human auditory cortex. *Science* 216, 1339-1340. doi: [10.1126/science.7079770](https://doi.org/10.1126/science.7079770). Abstract read through PubMed.
 - Salari, V. et al. (2025). Imaging ultraweak photon emission from living and dead mice and from plants under stress. *Journal of Physical Chemistry Letters* 16(17), 4354-4362. doi: [10.1021/acs.jpclett.4c03546](https://doi.org/10.1021/acs.jpclett.4c03546). Abstract read through PubMed.
 - Schaette, R. & Kempter, R. (2009). Predicting tinnitus pitch from patients' audiograms with a computational model for the development of neuronal hyperactivity. *Journal of Neurophysiology* 101(6), 3042-3052. doi: [10.1152/jn.91256.2008](https://doi.org/10.1152/jn.91256.2008). Abstract read through PubMed.
+- Shenyan, O., Lisi, M., Greenwood, J. A., Skipper, J. I. & Dekker, T. M. (2024). Visual hallucinations induced by Ganzflicker and Ganzfeld differ in frequency, complexity, and content. *Scientific Reports* 14, 2353. doi: [10.1038/s41598-024-52372-1](https://doi.org/10.1038/s41598-024-52372-1). Read in the parts that mention tunnels, and in abstract. Evidence against the lost station.
+- Deblais, A., Xie, K., Lewin-Jones, P., Aarts, D., Herrada, M. A., Eggers, J., Sprittles, J. E. & Bonn, D. (2024). Early stages of drop coalescence. arXiv:2402.00500 [preprint]. Read through a page-reading tool. It gathers measurements of the neck between two merging drops, which grows as the square root of time. The law was in toy 40.2 without a source until version 1.16.0.
 
 **41. More ways minds could match: sixteen readings, and the arms that separate them**
 - Abitbol, P. (2009). An experiment on intercultural tacit coordination: preliminary report. MPRA paper 23474. Read through a summary of the full text, so wording was not checked by eye. It is the source here for the 87 % who say heads.
@@ -90195,7 +95968,7 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 
 **64. Shapes that must exist**
 - Tozzi, A., Bormashenko, E. & Jausovec, N. (2021). Topology of EEG wave fronts. *Cognitive Neurodynamics* 15(5), 887. On the hairy ball theorem applied to EEG, cited in the text as hairy ball. doi:10.1007/s11571-021-09668-z. Abstract read.
-- Bressloff, P. C. et al. (2002). What geometric visual hallucinations tell us about the visual cortex. *Neural Computation* 14, 473. doi: [10.1162/089976602317250861](https://doi.org/10.1162/089976602317250861). Abstract read through PubMed.
+- Bressloff, P. C., Cowan, J. D., Golubitsky, M., Thomas, P. J. & Wiener, M. C. (2002). What geometric visual hallucinations tell us about the visual cortex. *Neural Computation* 14, 473. doi: [10.1162/089976602317250861](https://doi.org/10.1162/089976602317250861). Pages 476 and 486 read here, and the abstract through PubMed. Page 476 gives about 30 to 36 stripes across the view and 2.4 to 3.2 mm for each, and names no study for the count. Sections 14 and 17 use it for the width of the brain's rings.
 - Gosselin, F. & Schyns, P. G. (2003). Superstitious perceptions reveal properties of internal representations. *Psychological Science* 14, 505. doi: [10.1111/1467-9280.03452](https://doi.org/10.1111/1467-9280.03452). Abstract read through PubMed.
 - Hoel, E. (2021). The overfitted brain: dreams evolved to assist generalization. *Patterns* 2(5), 100244. doi: [10.1016/j.patter.2021.100244](https://doi.org/10.1016/j.patter.2021.100244). Abstract read through PubMed.
 - Toner, J. & Tu, Y. (1995). Long-range order in a two-dimensional dynamical XY model: how birds fly together. *Physical Review Letters* 75, 4326. doi: [10.1103/PhysRevLett.75.4326](https://doi.org/10.1103/PhysRevLett.75.4326). Record checked in PubMed; the paper was not opened.
@@ -90311,6 +96084,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Swingle, B. (2012). Constructing holographic spacetimes using entanglement renormalization. arXiv:1209.3304. Read through a summary of the full text, so wording was not checked by eye.
 - Carlip, S. (2009). Spontaneous dimensional reduction in short-distance quantum gravity? arXiv:0909.3329. Read through a summary of the full text, so wording was not checked by eye.
 - Schaeffer's way of gluing random surfaces and the expected number of doorways in a random order (arXiv:0809.2258) were read through a summary or taken from general knowledge.
+- Alon, N., Bollobás, B., Brightwell, G. & Janson, S. (1994). Linear extensions of a random partial order. *Annals of Applied Probability* 4, 108. Not opened. Toy 75.3 names it for how often a moment is linked to every other.
+- Tajik, M. et al. (2023). Experimental verification of the area law of mutual information in a quantum field simulator. *Nature Physics*. doi: [10.1038/s41567-023-02027-1](https://doi.org/10.1038/s41567-023-02027-1), arXiv:2206.10563. Abstract read. Named on the page of where each tunnel comes from.
 
 **76. Tunnels in a changed state**
 - Zurek, W. H. (1995). Cosmological experiments in superfluids and superconductors. arXiv:cond-mat/9502119. Read through a summary of the full text, so wording was not checked by eye.
@@ -90318,6 +96093,8 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Hatano, N. & Nelson, D. R. (1996). *Physical Review Letters* 77, 570. Not opened; the fact is textbook or well known.
 - Weidemann, S. et al. (2020). Topological funneling of light. *Science* 368, 311. Title, and the abstract of a related preprint, arXiv:2004.01990.
 - Snell's window is textbook optics, checked on an encyclopedia page.
+- Lee, K., Kim, S., Kim, T. & Shin, Y. (2023). Observation of universal Kibble-Zurek scaling in an atomic Fermi superfluid. arXiv:2310.05437 [preprint]. Read through a page-reading tool. The count of whirls follows a power of 0.68. Named on the page of where each tunnel comes from.
+- Baker, M., Cea, P., Chelnokov, V., Cosmai, L. & Papa, A. (2024). Unveiling the flux tube structure in full QCD. arXiv:2409.20168 [preprint]. Read through a page-reading tool. Named on the page of where each tunnel comes from.
 
 **77. One coin flip, followed all the way**
 - Bartoš, F. et al. (2023). Fair coins tend to land on the same side they started: evidence from 350,757 flips. *Journal of the American Statistical Association* (2025). doi:10.1080/01621459.2025.2516210. arXiv:2310.04153. Read through a reading tool.
@@ -90447,3 +96224,110 @@ Grouped by the section where each is first used. Earlier drafts marked an entry 
 - Toko, K., Chao, J. & Lenz, R. (2010). On curvature of color spaces and its implications. *CGIV 2010*. Summary only. It has no walk round a ring.
 - Judd and Farup, on the saddle, and United States patent 6,093,153 are listed under section 58.
 - Not read, and it bears straight on the eye's setting: Krauskopf & Gegenfurtner (1992), on telling colours apart when the eye is used to each in turn.
+
+**93. Three more tunnels**
+- Graziano, M. S. A., Andersen, R. A. & Snowden, R. J. (1994). Tuning of MST neurons to spiral motions. *Journal of Neuroscience* 14(1), 54-67. The counts of cells by favourite pattern: of 57 with a clear peak, 24 expansion, 16 expanding spirals, 9 rotation, 4 contracting spirals, 4 contraction. Read through a page-reading tool. Cited in section 93.
+- Britten, K. H. & van Wezel, R. J. A. (1998). Electrical microstimulation of cortical area MST biases heading perception in monkeys. *Nature Neuroscience* 1(1), 59-63. doi:[10.1038/259](https://doi.org/10.1038/259). Abstract read through PubMed. Cited in section 93.
+- Zhang, R., Kwon, O.-S. & Tadin, D. (2013). Illusory movement of stationary stimuli in the visual periphery: evidence for a strong centrifugal prior in motion processing. *Journal of Neuroscience* 33(10), 4415-4423. The outward lean, strongest near 8 degrees a second, for patterns 40 degrees out, in 5 and 4 people. Read through a page-reading tool; end page not checked. Cited in section 93.
+- Bubka, A., Bonato, F. & Palmisano, S. (2008). Expanding and contracting optic-flow patterns and vection. *Perception* 37(5), 704-711. Inward patterns gave faster and stronger vection. Abstract read. Cited in section 93, as evidence against its first model.
+- Dary, Z., Lenggenhager, B., Lagarde, S., Medina Villalon, S., Bartolomei, F. & Lopez, C. (2023). Neural bases of the bodily self as revealed by electrical brain stimulation: a systematic review. *Human Brain Mapping* 44(7), 2936-2959. doi:[10.1002/hbm.26253](https://doi.org/10.1002/hbm.26253). 43 patients with whole-body translation, 39 with falling, 31 with floating. Read through a page-reading tool, not to the end. Cited in section 93.
+- Marschall, L. A. & Marschall, E. B. (1983). Reflections in a polished tube. *The Physics Teacher* 21. Abstract read, volume and year from its record. Cited in section 93.
+- Pike, J. N. (1991). Singly reflected skew rays inside a hollow tube: an exact cardioid solution for incident rim rays. *Applied Optics* 30(22), 3246-3252. Abstract read. Cited in section 93.
+- Visser, M. (1998). Acoustic black holes: horizons, ergospheres and Hawking radiation. arXiv:gr-qc/9712010. Read through a page-reading tool in part; its credit to Unruh (1981) was read, its bathtub formulas were not reached. Cited in section 93.
+- Lemos, J. P. S. (2013). Rotating analogue black holes: quasinormal modes and tails, superresonance, and sonic bombs and plants in the draining bathtub acoustic hole. arXiv:1312.7176. The draining bathtub's flow and its two edges, read through a page-reading tool. Cited in section 93.
+- Torres, T., Patrick, S., Coutant, A., Richartz, M., Tedford, E. W. & Weinfurtner, S. (2017). Rotational superradiant scattering in a vortex flow. *Nature Physics* 13, 833-836. doi:10.1038/nphys4151, arXiv:1612.06180. The surface formula, the core sizes 1.34 and 1.39 cm and the turning rates 69.4 and 4.52 per second were read through a page-reading tool. Cited in section 93.
+- Already in the list, cited again in section 93: Blackmore & Troscianko (1989), Drab (1981), Lerner et al. (2026). Of the 2026 preprint only press coverage was reached this time, which has the comparison to passive vection.
+- Pam Reynolds's words about a tornado were read on near-death.com, a collection page, and not in the original book.
+
+**94. The quiet side**
+- Lançon, P., Batrouni, G., Lobry, L. & Ostrowsky, N. (2001). Drift without flux: Brownian walker with a space-dependent diffusion coefficient. *Europhysics Letters* 54. arXiv:cond-mat/0005004. Read through a page-reading tool. Cited in section 94.
+- Frangipane, G. et al. (2018). Dynamic density shaping of photokinetic E. coli. *eLife* 7, e36608. Read through a page-reading tool (PMC6092124). Density goes as one over speed on the fast side, and departs from it where cells are slow and crowded. Cited in section 94.
+- Zhou, Q., Sariola, V., Latifi, K. & Liimatainen, V. (2016). Controlling the motion of multiple objects on a Chladni plate. *Nature Communications* 7, 12764. Read through a page-reading tool (PMC5023966). It finds a steady drift to the still lines and calls them attractors, so real plates do more than the toy's random kicks. Cited in section 94.
+- Visser, G. H., Wieneke, G. H., Van Huffelen, A. C., De Vries, J. W. & Bakker, P. F. (2001). The development of spectral EEG changes during short periods of circulatory arrest. *Journal of Clinical Neurophysiology* 18(2), 169-177. doi:[10.1097/00004691-200103000-00009](https://doi.org/10.1097/00004691-200103000-00009). Abstract read through PubMed. Cited in section 94.
+- Xu, G. et al. (2023), listed under section 14. Read in full. Cited in section 94.
+- American Clinical Neurophysiology Society, Guideline 6: minimum technical standards for EEG recording in suspected cerebral death. Read through a page-reading tool, for the 2 microvolts. Cited in section 94.
+- Koch, R. H., Van Harlingen, D. J. & Clarke, J. (1982). Measurements of quantum noise in resistively shunted Josephson junctions. *Physical Review B* 26. Abstract read at osti.gov. Cited in section 94.
+- Jia, W. et al. (2024). Squeezing the quantum noise of a gravitational-wave detector below the standard quantum limit. *Science* 385. arXiv:2404.14569. Read through a page-reading tool. Cited in section 94.
+- Storm, L. & Tressoldi, P. (2020). Meta-analysis of free-response studies 2009-2018: assessing the noise-reduction model ten years on. *Journal of the Society for Psychical Research* 84(4), from page 193. Read through a page-reading tool. Cited in section 94.
+- Honorton, C. (1977). Psi and internal attention states. In *Handbook of Parapsychology*. Not opened, read through a later review. Cited in section 94 for who had the idea.
+- Parnia et al. (2014, 2023), listed under section 14. Here read only through the Psi Encyclopedia's article, for 28 interviews and no picture named. Cited in section 94.
+- Blackmore & Troscianko (1989), Drab (1981) and Kondziella et al. (2019), already in the list. Cited in section 94.
+
+**95. Both sides noisy**
+- Bang, J., Pan, R., Hoang, T. M., Ahn, J., Jarzynski, C., Quan, H. T. & Li, T. (2018). Experimental realization of Feynman's ratchet. *New Journal of Physics* 20. arXiv:1711.04968. Read through a page-reading tool. Cited in section 95.
+- Simonotto, E. et al. (1997). Visual perception of stochastic resonance. *Physical Review Letters* 78, 1186. Abstract read. Cited in section 95.
+- Potok, W. et al. (2023). Contrast detection is enhanced by deterministic, high-frequency transcranial alternating current stimulation. *Journal of Neurophysiology* 130(2), 458-473. doi:[10.1152/jn.00465.2022](https://doi.org/10.1152/jn.00465.2022). Abstract read through PubMed. Cited in section 95.
+- Stevens, P. (2005). The effect of weak magnetic fields on a random event generator. *European Journal of Parapsychology* 20. Not opened, read through the Psi Encyclopedia. He had stochastic resonance in this field first, for mind over matter. Cited in section 95.
+- Kaufman, A. M. et al. (2016). Quantum thermalization through entanglement in an isolated many-body system. *Science* 353. arXiv:1603.04409. Read through a page-reading tool. Cited in section 95.
+- Joshi, M. K. et al. (2023). Exploring large-scale entanglement in quantum simulation. *Nature* 624. arXiv:2306.00057. Read through a page-reading tool. Cited in section 95.
+- Van Raamsdonk, M. (2010), listed under section 12. It credits the two-sided black hole to Maldacena, whose paper (2001) wasn't opened. Cited in section 95.
+- Gao, P., Jafferis, D. L. & Wall, A. C. (2017), already in the list. Cited in section 95.
+- Naor, M. & Shamir, A. (1994). Visual cryptography. Told in Wikipedia, paper not opened. Cited in section 95.
+- arXiv:2205.06591, notes on the experimental observation of the Unruh effect. Read through a page-reading tool. It claims a measurement; others still propose one (arXiv:2607.17744, title only). Behind "beyond dispute" in section 95. Unruh (1976) and Bisognano & Wichmann were not opened.
+
+**96. Lives that leak**
+- Greyson, B. (2021). Near-death experiences and claims of past-life memories. *Journal of Near-Death Studies* 39(3), 212-226. doi:[10.17514/JNDS-2021-39-3-P212-226](https://doi.org/10.17514/JNDS-2021-39-3-P212-226). Author's copy, read through a page-reading tool. Cited in section 96.
+- Matlock, J. G. (2025). Past-life memories as after-effects of near-death experiences: a pilot study. *Journal of Near-Death Studies* 43(1), 31-61. doi:[10.17514/JNDS-2025-43-1-p31-61](https://doi.org/10.17514/JNDS-2025-43-1-p31-61). Abstract read through a page-reading tool. Cited in section 96.
+- Gibbs, J. C. (2025). "I was home:" near-death experiences and the reincarnation hypothesis. *Journal of Near-Death Studies* 43(1), 4-30. doi:[10.17514/JNDS-2025-43-1-p4-30](https://doi.org/10.17514/JNDS-2025-43-1-p4-30). Publisher's page, read through a page-reading tool. It gives the counts for Moody and for the NDERF site. That site was not opened. Cited in section 96.
+- Wells, A. D. (1993). Reincarnation beliefs among near-death experiencers. *Journal of Near-Death Studies* 12. Copy on near-death.com, read through a page-reading tool. Its group sizes don't quite add up. Cited in section 96.
+- Carvalho, S. M., Tucker, J. & Moreira-Almeida, A. (2025). Who does report past-life memories? *International Journal for the Psychology of Religion*. doi:[10.1080/10508619.2025.2521573](https://doi.org/10.1080/10508619.2025.2521573). Not opened, read through a PsyPost report. Cited in section 96.
+- Haraldsson, E. (2003). Children who speak of past-life experiences: is there a psychological explanation? *Psychology and Psychotherapy* 76, 55-67. doi:[10.1348/14760830260569256](https://doi.org/10.1348/14760830260569256). Abstract read through PubMed. Cited in section 96.
+- Haraldsson, E. (2011), surveys in Iceland and Virginia. Not opened, read through the Psi Encyclopedia. Cited in section 96.
+- Barker, D. R. & Pasricha, S. K. (1979), survey in northern India. Not opened, read through the Psi Encyclopedia. Cited in section 96.
+- Stevenson, I. (1986), and Cook, E. W. et al. (1983). Not opened. The gaps by people and the share of cases solved are told in the Psi Encyclopedia article on patterns in reincarnation cases. Cited in section 96.
+- Baker, R. A. (1982). The effect of suggestion on past-lives regression. *American Journal of Clinical Hypnosis* 25. doi:[10.1080/00029157.1982.10404067](https://doi.org/10.1080/00029157.1982.10404067). Abstract read (60 students, three groups of 20). The 85, 60 and 10 % are from a student paper at scholarworks.sfasu.edu and from skepdic.com, which agree. Cited in section 96.
+- Spanos, N. P., Menary, E., Gabora, N. J., DuBreuil, S. C. & Dewhirst, B. (1991). Secondary identity enactments during hypnotic past-life regression. *Journal of Personality and Social Psychology* 61, 308-320. Not opened, read through hypnosisandsuggestion.com and in the student paper above. Cited in section 96.
+- Pyun, Y. D. & Kim, Y. J. (2009). Experimental production of past-life memories in hypnosis. *International Journal of Clinical and Experimental Hypnosis* 57(3), 269-278. doi:[10.1080/00207140902881031](https://doi.org/10.1080/00207140902881031). Abstract read through PubMed. Cited in section 96.
+- Peters, M. J. V., Horselenberg, R., Jelicic, M. & Merckelbach, H. (2007). The false fame illusion in people with memories about a previous life. *Consciousness and Cognition* 16, 162-169. Abstract read at the university's page. Cited in section 96.
+- Meyersburg, C. A. et al. (2009). False memory propensity in people reporting recovered memories of past lives. *Journal of Abnormal Psychology*. Not opened, read through a later paper of the same group (dash.harvard.edu 8862147). Cited in section 96.
+- James, W. (1909). The confidences of a "psychical researcher". *American Magazine* 68, 589. Quoted from the Psi Encyclopedia article on James. Cited in section 96.
+- Sheldrake, R. Quest Magazine interview, sheldrake.org. Read through a page-reading tool. Cited in section 96.
+- Chari, Rhine, Rogo, Braude and Sudduth: named in the Psi Encyclopedia article on criticisms of reincarnation case studies. None opened for this. Cited in section 96.
+- Population Reference Bureau (2022). How many people have ever lived on Earth? 117 billion born and 8 billion alive. Read through a page-reading tool. Cited in section 96.
+- Billy, J. et al. (2008). *Nature* 453, 891, and Roati, G. et al. (2008). *Nature* 453, 895. Told in Sanchez-Palencia & Lewenstein's review, arXiv:0911.0629, read through a page-reading tool. Cited in section 96.
+- Shevchenko, S. N., Ashhab, S. & Nori, F. (2010). Landau-Zener-Stückelberg interferometry. *Physics Reports* 492, 1. arXiv:0911.1917. Read through a page-reading tool, for both formulas. Cited in section 96.
+
+**97. The switch in surgery**
+- Lee, H. C., Park, Y., Yoon, S. B., Yang, S. M., Park, D. & Jung, C. W. (2022). VitalDB, a
+  high-fidelity multi-parameter vital signs database in surgical patients. *Scientific Data*
+  9(1), 279. doi: [10.1038/s41597-022-01411-5](https://doi.org/10.1038/s41597-022-01411-5).
+  Full text read through PubMed Central (PMC9178032). Gives the 6,388 cases, the device table
+  (BIS Vista, two EEG waves at 128 Hz and six numeric tracks, in 5,566 of the cases), the
+  clinical table, the exclusion of 663 of 7,051 eligible cases, and the statement that the data
+  are deliberately left unfiltered, so that electrocautery and sensor noise are still in them.
+  Single hospital, single ethnicity, which the authors name as the dataset's own limit.
+- Lee, H. C. & Jung, C. W. (2022). VitalDB: a high-fidelity multi-parameter vital signs database
+  in surgical patients (version 1.0.0). *PhysioNet*. doi:
+  [10.13026/czw8-9p62](https://doi.org/10.13026/czw8-9p62). The copy actually read. Its page
+  states the licence (Creative Commons Attribution 4.0 International) and the open access policy,
+  and carries `SHA256SUMS.txt`, against which every file read here was checked. Page read, files
+  fetched from the project's own S3 bucket.
+- VitalDB dataset page, vitaldb.net/dataset. Read for the data use agreement and the track list.
+  It states the same CC BY 4.0 licence, requires that no attempt be made to re-identify anyone,
+  and passes the same licence to anyone who receives the data onward. It names the tracks used
+  here: `BIS/BIS`, `BIS/EEG1_WAV` and `EEG2_WAV` at 128 Hz, `BIS/SQI`, `BIS/SR`, `BIS/EMG`,
+  `Orchestra/PPF20_CE` and `PPF20_CP`, `Primus/EXP_SEVO` and `EXP_DES`, and the clinical fields
+  `anestart`, `aneend`, `opstart`, `opend`, `ane_type`. No account, signature or application is
+  needed for the PhysioNet copy.
+- Toker, D. et al. (2022). Consciousness is supported by near-critical slow cortical
+  electrodynamics. *PNAS* 119(7), e2024455119. doi:
+  [10.1073/pnas.2024455119](https://doi.org/10.1073/pnas.2024455119). Already in the study's
+  source list; not re-read here. It is the source of the study's claim that waking sits near a
+  critical point, which this section does not test and does not contradict: it measures a
+  different quantity.
+- Friedman, E. B. et al. (2010). A conserved behavioral state barrier impedes transitions between
+  anesthetic-induced unconsciousness and wakefulness. *PLoS One* 5(7), e11903. doi:
+  [10.1371/journal.pone.0011903](https://doi.org/10.1371/journal.pone.0011903). Already in the
+  study's source list, full text read there. The mouse asymmetry it reports survives a correction
+  for brain concentration; the human asymmetry measured here does not survive a correction for
+  when the clock is read, and the two are not the same claim.
+- Kuizenga, M. H. et al. (2018). Test of neural inertia in humans during general anaesthesia.
+  *British Journal of Anaesthesia* 120(3), 525-536. doi:
+  [10.1016/j.bja.2017.11.072](https://doi.org/10.1016/j.bja.2017.11.072). In the study's source
+  list, abstract read there, not re-opened here. It is the nearest published version of this
+  test, and it used deliberate slow ramps in both directions, which is exactly what the surgical
+  recordings lack.
+- Pullon, R. M. et al. (2022), cited in section 65 as the best
+  published support for slowing before an abrupt change under a slow propofol ramp. Not re-opened
+  here. If that result holds, the most likely reason this test missed is the one section 65
+  already gives: the recordings here step through the edge too fast to bracket it.

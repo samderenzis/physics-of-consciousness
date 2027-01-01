@@ -2,7 +2,7 @@
   "upload_type": "publication",
   "publication_type": "workingpaper",
   "title": "Physics and the origin of consciousness: a working study",
-  "version": "1.15.2",
+  "version": "1.17.0",
   "license": "cc-by-4.0",
   "access_right": "open",
   "creators": [
@@ -10,7 +10,7 @@
       "name": "DeRenzis, Sam"
     }
   ],
-  "description": "An exploratory study of what established physics can and cannot say about where consciousness comes from. Ninety-two sections, each isolating one idea, giving it its strongest version, working out what would have to be true for it to hold and what stands against it, with 460 runnable Python programs. Every claim carries a label saying whether it is established, contested, speculative, or proposed here, and figures are cited, computed by a program in the repository, or worked out in the text. Not peer reviewed. Written with AI assistance. Not reviewed by a human specialist. The prose, figures and generated pages are CC BY 4.0; the programs under toys/, tools/, tests/ and papers/ are MIT. See the LICENSE file for which applies where. Zenodo records carry a single licence, so the one named here is the one covering the bulk of the deposit.",
+  "description": "An exploratory study of what established physics can and cannot say about where consciousness comes from. Ninety-seven sections, each isolating one idea, giving it its strongest version, working out what would have to be true for it to hold and what stands against it, with 485 runnable Python programs. Every claim carries a label saying whether it is established, contested, speculative, or proposed here, and figures are cited, computed by a program in the repository, or worked out in the text. Not peer reviewed. Written with AI assistance. Not reviewed by a human specialist. The prose, figures and generated pages are CC BY 4.0; the programs under toys/, tools/, tests/ and papers/ are MIT. See the LICENSE file for which applies where. Zenodo records carry a single licence, so the one named here is the one covering the bulk of the deposit.",
   "keywords": [
     "consciousness",
     "physics",

@@ -16,6 +16,13 @@ toy prints when each threshold is crossed for three arrest scenarios. All
 time constants and thresholds are placeholders to be fitted to data such
 as AWARE II's EEG recordings (Parnia et al. 2023); the ordering, not the
 seconds, is the prediction.
+
+Measured times that sit nearby are printed beside them. When 104 healthy people
+pressed on an eye until its blood stopped, side vision went after 5.0 s and all
+sight after 8.7 s, and sight was whole again 2.7 s after the blood came back.
+After high g in a centrifuge, awareness took 5.3 s to come back (Whinnery &
+Forster 2015, abstract read). An eye without blood is not a stopped heart, so the
+stand-ins are left as they are.
 """
 import os
 import sys
@@ -24,6 +31,18 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, savefig, quick_flag  # noqa: E402
 
 TH_PERIPH, TH_DISINHIB, TH_LOC = 0.75, 0.6, 0.4    # fractions of normal oxygen
+EYE_SIDES, EYE_ALL, EYE_BACK = 5.04, 8.73, 2.74    # s, one eye with its blood stopped (Whinnery & Forster 2015)
+AWARE_BACK = 5.29                                  # s, awareness after high g, from the same paper
+
+
+def measured_beside(t):
+    """The measured times, and what fade time would give them with this toy's own first threshold."""
+    ours = crossing(t, oxygen(t), TH_PERIPH)
+    print(f"measured, one eye with its blood stopped: side vision gone at {EYE_SIDES:.1f} s, all sight at {EYE_ALL:.1f} s, "
+          f"sight whole again {EYE_BACK:.1f} s after the blood returns")
+    print(f"    the stand-in has side vision going at {ours:.1f} s; to go at {EYE_SIDES:.1f} s its fade time would have to be "
+          f"{-EYE_SIDES / np.log(TH_PERIPH):.0f} s and not 7")
+    print(f"    after high g awareness came back at {AWARE_BACK:.1f} s, {AWARE_BACK - EYE_BACK:.1f} s later than an eye's sight does")
 
 
 def oxygen(t, tau=7.0, cpr_at=None, cpr_level=0.55, tau_cpr=10.0):
@@ -69,6 +88,9 @@ def main(quick=False):
             print(f"    oxygen climbs back above the consciousness threshold at {back:.1f} s (awareness during CPR possible)")
         ax[0].plot(t, o, label=name)
         ax[1].plot(t, field_radius(o), label=name)
+    measured_beside(t)
+    ax[1].plot([EYE_SIDES, EYE_ALL], [90, 0], "k^", ms=7, label="measured in one eye:\nsides go, all goes")
+    ax[1].legend()
     for th in (TH_PERIPH, TH_DISINHIB, TH_LOC):
         ax[0].axhline(th, color="k", lw=0.5, ls=":")
     ax[0].set(xlabel="time after arrest (s)", ylabel="brain oxygen (fraction)", title="Oxygen and thresholds")

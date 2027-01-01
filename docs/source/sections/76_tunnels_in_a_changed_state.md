@@ -28,7 +28,7 @@ $$U(D)=c\ |D|\quad\text{if }|D|\le c,\qquad U(D)=\tfrac12D^2+\tfrac12c^2\quad\te
 | Toy | A tunnel? | Does the light grow? | The dull version | By dice | Passage or barrier |
 |---|---|---|---|---|---|
 | Cracks in the freeze | yes, for 4 of 40 people inside a crack | no | walls and points: 0 of 40 each | the 40 are the dice | passage |
-| The squeezed link | yes, 38 of 40 frames | yes, 4.7 to 43 degrees | none | 242 of 300, 188 grow | passage |
+| The squeezed link | yes, 38 of 40 frames | yes, 4.7 to 43 degrees | none; a shiny pipe looks the same, without the pull ([section 93](#93-three-more-tunnels)) | 242 of 300, 188 grow | passage |
 | The fish's window | yes, 32 of 40 frames | yes, 4.7 to 43 degrees, without moving | none | 296 of 400, 89 grow | a barrier you can see through |
 | The one-way world | not ahead; yes when walking back | yes, walking back | none | ahead 0 of 300, walking back 108 | barrier |
 | The thin slice | no: up to 197 windows at once | no | none | 0 of 30 | neither |
@@ -83,6 +83,8 @@ $$U(D)=c\ |D|\quad\text{if }|D|\le c,\qquad U(D)=\tfrac12D^2+\tfrac12c^2\quad\te
 **Where it conflicts.** With section 14, whose brain map gives the opposite spacing of rings.
 
 **Added in version 1.13.0.** The window becomes a version of the author's theory in [section 87](#87-bolder-versions-the-book-the-mark-and-the-passage), with the two sides growing alike. The question above is the third one on the sheet in [section 88](#88-a-question-sheet-for-the-way-there-and-back).
+
+**Added in version 1.16.0.** The rings are not the squeezed link's alone. In [section 93](#93-three-more-tunnels) a plain pipe with a smooth wall has them in exactly the same places. By the rule used here that isn't a failure, because the odd part of the link is its steady pull, and the pipe has none. But rings by themselves can no longer be taken as a sign of the link.
 
 ### Toys
 

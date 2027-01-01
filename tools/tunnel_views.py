@@ -6,8 +6,9 @@ of you, straight ahead in the middle and 90 degrees to the side at the rim. Ever
 far through the experience you are (0 to 1), and a window, and gives back how bright each direction is, from
 0 to 1. The formulas are those of the toys, and most of them are called from the toys themselves.
 
-What is chosen and not worked out: how bright a wall is drawn, the faint rings that mark equal steps of depth
-on it, and the pretend sky of stars that the bent-light views all share. No witness is being illustrated.
+Much is chosen and not worked out: most starts, speeds and brightnesses, the faint rings that mark equal steps of
+depth on a wall, the pretend sky of stars that the bent-light views all share, and the light at the far end of most
+ways through. tools/tunnel_facts.py lists each number and says which kind it is. No witness is being illustrated.
 """
 import functools
 import importlib.util
@@ -19,11 +20,12 @@ sys.path.insert(0, os.path.join(ROOT, "toys"))
 from scipy import ndimage  # noqa: E402
 from scipy.spatial import cKDTree  # noqa: E402
 
+import _brain_map as bm  # noqa: E402
 from _common import np, rng  # noqa: E402
 from _view import march, sky  # noqa: E402
 
 BC = 1.5 * np.sqrt(3)            # light that aims closer than this to a black hole is lost (units: its own radius)
-HH = 0.75                        # degrees, from Horton and Hoyt's map of sight on the brain
+HH = bm.E2                       # degrees, from Horton and Hoyt's map of sight on the brain
 
 
 @functools.lru_cache(None)
@@ -137,28 +139,29 @@ def light_through(length, radius, here):
 
 # --- 1. made in the head ---------------------------------------------------------------------------------
 def wave_edge(u):
-    """Toy 17.5: a front moving out over the brain's map at a steady speed."""
-    return 90 * np.exp(-3 + 3 * u)
+    """Toy 14.2: a front moving out over the brain's map at a steady speed, from where toy 17.5 starts it."""
+    return float((90 * np.exp(-3) + HH) * np.exp(-bm.along(90 * np.exp(-3)) * u) - HH)
 
 
 def brain_wave(u, W):
     """Toys 14.1 and 17.4: stripes on the map are rings to the eye, and the light grows with the front."""
-    w = np.log(np.maximum(W.e, 0.2) / 90)
-    stripes = 0.5 * (1 + np.cos(6 * w + 0.12 * on_the_map(W, soft_noise(90, 160, 21, 5))))
-    active = 1 / (1 + np.exp((w - np.log(wave_edge(u) / 90)) / 0.08))
+    stripes = 0.5 * (1 + bm.stripes(W.e, W.f, 180 / W.n, phase=-0.12 * on_the_map(W, soft_noise(90, 160, 21, 5))))
+    active = 1 / (1 + np.exp((bm.along(W.e) - bm.along(wave_edge(u))) / 0.08))
     speck = on_the_map(W, soft_noise(90, 160, 22, 0.7))
     return np.clip(active * (0.30 + 0.62 * stripes) * (1 + 0.10 * speck) + 0.10 * stripes, 0, 1)
 
 
 def funnel(u, W):
     """Toy 14.1: stripes that run the other way across the map are rays."""
-    return 0.08 + 0.62 * (0.5 + 0.5 * np.cos(8 * W.f - 2 * np.pi * u)) ** 1.5 * (1 - np.exp(-W.e / 4))
+    rays = 0.5 + 0.5 * bm.stripes(W.e, W.f, 180 / W.n, 0.0, bm.RAYS, 2 * np.pi * u)
+    return 0.08 + 0.62 * rays ** 1.5 * (1 - np.exp(-W.e / 4))
 
 
 def spiral(u, W):
-    """Toy 14.1: stripes that run slantwise are a spiral."""
-    w = np.log(np.maximum(W.e, 0.4) / 90)
-    return 0.06 + 0.72 * (0.5 + 0.5 * np.cos(6 * w + 4 * W.f - 4 * np.pi * u)) ** 1.6
+    """Toy 14.1: stripes that run slantwise are a spiral. The slant, 24 arms, is chosen; the width of the stripes isn't."""
+    arms = 24
+    turn = bm.stripes(W.e, W.f, 180 / W.n, np.sqrt(bm.K ** 2 - arms ** 2), arms, 4 * np.pi * u)
+    return 0.06 + 0.72 * (0.5 + 0.5 * turn) ** 1.6
 
 
 def noise_level(u):
@@ -195,7 +198,7 @@ def many_maps(u, W):
     """Toy 40.5's frame for N1: the same front, seen on the map of sight."""
     a = size40("N1", u)
     w = np.log((W.e + HH) / (a + HH))
-    rings = 0.55 + 0.45 * np.cos(6 * w + 0.10 * on_the_map(W, soft_noise(90, 160, 25, 4)))
+    rings = 0.55 + 0.45 * bm.stripes(W.e, W.f, 180 / W.n, phase=-0.10 * on_the_map(W, soft_noise(90, 160, 25, 4)))
     return np.clip(edge(W.e, a, 0.04 * a + 0.8) * rings * 0.95 + 0.07 * np.exp(-np.maximum(w, 0)), 0, 1)
 
 
@@ -709,3 +712,125 @@ def thin_slice(u, W):
     side = (4 / 3 * np.pi * 6.0 ** 3 / len(pts)) ** (1 / 3)
     S = sky(1.5)
     return 0.9 * spread(W, t.look_out(pts[off < thinness(u)], 0.3 * side, np.array([0, 1, t.GOLD]), S), S)
+
+
+# --- three more (section 93) -------------------------------------------------------------------------------
+@functools.lru_cache(None)
+def crowd(n=5200):
+    """Specks for toy 93.1: where each was born on the ball of directions, and its age in lives of a speck."""
+    g = rng(93)
+    return np.arccos(g.uniform(-1, 1, n)), g.uniform(-np.pi, np.pi, n), g.exponential(1.0, n), g.uniform(0.5, 1.0, n)
+
+
+def seeming_speed(u):
+    """How far you seem to go in one life of a speck, as the firing rises."""
+    t = toy(93, 1)
+    return t.FULL * t.votes(t.CELLS).real * t.LIFE * u
+
+
+def own_motion(u, W):
+    """Toy 93.1: specks that a false feeling of going forward carries outward. Nobody put a light in the middle."""
+    x, (e0, f, age, bright) = seeming_speed(u), crowd()
+    img = np.zeros((W.n, W.n))
+    for back in np.linspace(0, 0.09, 14):                      # each speck leaves a short streak where it has just been
+        old = np.maximum(age - back, 0)
+        e = np.degrees(np.arctan2(1.0, 1 / np.tan(e0) - x * old))
+        m = e < 90
+        i = ((e[m] / 90 * np.sin(f[m]) + 1) / 2 * (W.n - 1)).astype(int)
+        j = ((e[m] / 90 * np.cos(f[m]) + 1) / 2 * (W.n - 1)).astype(int)
+        np.add.at(img, (i, j), bright[m] * (1 - 5 * back))
+    img = ndimage.gaussian_filter(img, W.n / 300) * (W.n / 300) ** 2
+    even = toy(93, 1).specks(np.linspace(0.05, 90, 180), x)
+    return np.clip(0.30 * np.interp(W.e, np.linspace(0.05, 90, 180), even) + 0.42 * img, 0, 1)
+
+
+def pipe_left(u):
+    t = toy(93, 2)
+    return t.LONG + (t.NEAR - t.LONG) * u
+
+
+def shiny_pipe(u, W):
+    """Toy 93.2: one light, and the same light again after one bounce, two bounces, and so on."""
+    t = toy(93, 2)
+    img = t.pipe(pipe_left(u), t.GLASS, {"theta": W.e, "phi": W.f, "ok": W.ok})
+    return np.clip(ndimage.gaussian_filter(0.95 * img, W.n / 600), 0, 1)
+
+
+def shiny_edge(u):
+    t = toy(93, 2)
+    return max(t.glow_edge(pipe_left(u), t.GLASS), float(np.degrees(np.arctan(1 / pipe_left(u)))))
+
+
+def pool_depth(u):
+    return float(np.interp(u, np.linspace(0, 1, 40), toy(93, 3).ride()))
+
+
+def pool_edge(u):
+    return float(np.degrees(np.arctan(1 / (toy(93, 3).DEEP - pool_depth(u)))))
+
+
+def whirlpool(u, W):
+    """Toy 93.3: down the middle of the funnel. Two streams of water wind down the wall, and patches are carried along them.
+    How many streams are drawn, and how bright, is chosen. How they wind and how fast they go is worked out."""
+    t = toy(93, 3)
+    z0, a = pool_depth(u), pool_edge(u)
+    z = z0 + np.geomspace(1e-3, t.DEEP - z0, 900)
+    wide = t.funnel(z)
+    seen = np.degrees(np.arctan2(wide, z - z0))                # how far off the middle each piece of wall is, nearest first
+    r = np.interp(-W.e, -seen, wide)
+    down = np.interp(-W.e, -seen, z) - z0
+    clock = np.sqrt(2 * z0) - np.sqrt(2 * t.ride()[0])         # time since setting off, with g = 1 and the mouth's radius = 1
+    ratio, swirl = t.swirl_over_drain(), np.sqrt(2 * t.DEEP)
+    path = W.f + ratio * np.log(np.maximum(r, 1)) - swirl / t.WIDE ** 2 * clock     # the same all along one stream of water
+    beat = np.cos(2 * np.pi * (clock + ratio * np.maximum(r, 1) ** 2 / (2 * swirl)) / 1.2)   # patches carried down that stream
+    arms = 0.5 + 0.5 * np.cos(2 * path)
+    wall = (0.08 + 0.34 * np.exp(-down / 6)) * (0.35 + 0.95 * arms ** 2) * (1 + 0.28 * beat * (r < 3.5))
+    s = edge(W.e, a, 0.35)
+    return np.clip(s * disc(W, a) + (1 - s) * np.maximum(wall, disc(W, a)), 0, 1)
+
+
+# --- noise on one side, and on both (sections 94 and 95) ----------------------------------------------------
+def behind_the_static(W, quieter):
+    """What is seen of an even glow behind the brain's own noise (toys/_sides.py), with the grain that is left over drawn in."""
+    import _sides as s
+    w = s.seen(W.e, float(s.edge_of(quieter)))
+    grain = on_the_map(W, soft_noise(150, 240, 94, 0.55))
+    return np.clip(0.95 * w + 0.55 * np.sqrt(w * (1 - w)) * grain, 0, 1)
+
+
+def quiet_side(u, W):
+    """Toy 94.2: the body's noise falls 25 times, evenly on a log scale. The glow behind it never changes."""
+    import _sides as s
+    return behind_the_static(W, s.FALL ** u)
+
+
+def quiet_side_edge(u):
+    import _sides as s
+    return float(s.edge_of(s.FALL ** u))
+
+
+def quiet_between(u, W):
+    """Toy 95.1: the noise falls to half way and rises again, because the far side has a noise of its own."""
+    return behind_the_static(W, float(toy(95, 1).quieter(u)))
+
+
+def quiet_between_edge(u):
+    import _sides as s
+    return float(s.edge_of(float(toy(95, 1).quieter(u))))
+
+
+def linked_noise(u):
+    return 0.05 + 0.90 * u                                     # toy 95.4: from faint to nearly the most the place allows
+
+
+def two_halves_edge(u):
+    return float(np.degrees(np.arcsin(linked_noise(u))))
+
+
+def two_halves(u, W):
+    """Toy 95.4: a neck as wide as the linked noise is strong. The wall's shimmer is the noise of this half, and is chosen."""
+    a = two_halves_edge(u)
+    grain = on_the_map(W, soft_noise(120, 190, 95, 0.6))
+    near = np.exp(-np.maximum(W.e - a, 0) / (6 + 0.35 * a))      # hottest at the edge, as the toy finds
+    s = edge(W.e, a, 0.35)
+    return np.clip(s * disc(W, a) + (1 - s) * np.maximum((0.05 + 0.40 * near * linked_noise(u)) * (1 + 0.35 * grain), 0), 0, 1)

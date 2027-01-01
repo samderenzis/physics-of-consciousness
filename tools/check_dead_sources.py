@@ -26,6 +26,7 @@ def body_text():
         os.path.join(ROOT, 'docs', 'source', 'sections', '*.md'),
         os.path.join(ROOT, 'docs', 'source', 'parts', '*.md'),
         os.path.join(ROOT, 'docs', 'source', '0*.md'),
+        os.path.join(ROOT, 'docs', 'source', '10_*.md'),
         os.path.join(ROOT, 'docs', 'source', '9[0-8]_*.md'),
         os.path.join(ROOT, 'toys', '*', '*.py'),
         os.path.join(ROOT, 'tools', '*.py'),

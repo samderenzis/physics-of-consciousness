@@ -33,7 +33,7 @@ ALL = sorted(glob.glob(os.path.join(TOYS, "[0-9][0-9]_*", "[0-9][0-9]_*.py")))
 
 def test_five_toys_per_section():
     sections = sorted({os.path.basename(os.path.dirname(p)) for p in ALL})
-    assert len(sections) == 92
+    assert len(sections) == 97
     assert len(ALL) == 5 * len(sections)
 
 
@@ -628,9 +628,9 @@ def test_the_abstract_counts_what_the_study_holds():
         sys.path.pop(0)
     head = open(os.path.join(root, "docs", "source", "00_header.md")).read()
     words = {7: "seven", 8: "eight", 9: "nine", 12: "twelve", 14: "fourteen", 15: "fifteen", 17: "seventeen",
-             20: "twenty", 21: "twenty-one", 23: "twenty-three", 24: "twenty-four",
+             20: "twenty", 21: "twenty-one", 22: "twenty-two", 23: "twenty-three", 24: "twenty-four", 25: "twenty-five",
              27: "twenty-seven", 34: "thirty-four",
-             35: "thirty-five", 36: "thirty-six", 37: "thirty-seven", 40: "forty"}
+             35: "thirty-five", 36: "thirty-six", 37: "thirty-seven", 40: "forty", 41: "forty-one"}
 
     assert f"Part I holds {words[len(parts['I'])]} sections" in head
     assert f"Part II tests {words[len(parts['II'])]} anomalous claims" in head
@@ -1096,18 +1096,18 @@ def test_most_asserted_relationships_rest_on_no_shared_measurement():
     both = related & set(shared)
     unmarked = set(shared) - related
 
-    assert len(related) == 785, len(related)
-    assert len(shared) == 158, len(shared)
-    assert len(both) == 158, len(both)
-    assert len(related) - len(both) == 627
+    assert len(related) == 827, len(related)
+    assert len(shared) == 175, len(shared)
+    assert len(both) == 175, len(both)
+    assert len(related) - len(both) == 652
     # the seven that were unmarked when this was first written were judged and marked
     assert not unmarked, sorted(unmarked)
 
     prose = open(os.path.join(ROOT, "docs", "source", "90_synthesis.md")).read()
-    for s in ("| marked as related in the matrix | 785 |",
-              "| sharing at least one citation | 158 |",
-              "| doing both | 158 |",
-              "627 of 785"):
+    for s in ("| marked as related in the matrix | 827 |",
+              "| sharing at least one citation | 175 |",
+              "| doing both | 175 |",
+              "652 of 827"):
         assert s in prose, s
 
 
@@ -1569,7 +1569,7 @@ def test_the_related_pair_count_reads_the_same_on_every_page_that_states_it():
     only: a figure stated on the map, the synthesis or any other top-level page has no
     gate. This holds the three places that state it, and names the gap."""
     source = os.path.join(ROOT, "docs", "source")
-    live, retired = "785", "307"
+    live, retired = "827", "307"
 
     with open(os.path.join(source, "02_find_your_idea.md"), encoding="utf-8") as handle:
         row = [ln for ln in handle if "related pairs share no measurement" in ln]
@@ -1580,7 +1580,7 @@ def test_the_related_pair_count_reads_the_same_on_every_page_that_states_it():
     with open(os.path.join(source, "90_synthesis.md"), encoding="utf-8") as handle:
         synthesis = handle.read()
     assert f"({live} pairs:" in synthesis
-    assert "627 of 785" in synthesis
+    assert "652 of 827" in synthesis
 
     # the records of the change may name the old figure, and only those. The figure is
     # matched on word boundaries, because round 57 found "7,253 times the present age of
@@ -1883,7 +1883,7 @@ def test_the_one_shot_falsifiers_are_recorded_with_reasons():
     assert len(gate.ONE_SHOT) == 18
     sized, none, one_shot, bare = gate.sort_them()
     assert len(one_shot) == 18
-    assert len(sized) + len(none) + len(one_shot) + len(bare) == 412, (len(sized), len(none), len(one_shot), len(bare))
+    assert len(sized) + len(none) + len(one_shot) + len(bare) == 433, (len(sized), len(none), len(one_shot), len(bare))
     # Every listed bullet must still exist, and carry a reason.
     for section, line in one_shot:
         assert gate.one_shot_reason(section, line)
@@ -1942,7 +1942,7 @@ def test_the_study_states_its_own_figures_consistently():
     spec.loader.exec_module(gate)
 
     values = gate.computed()
-    assert values["sections"] == 92
+    assert values["sections"] == 97
     assert values["toys"] == 5 * values["sections"]
     # The graded-line count comes from the gate that owns the definition, not a
     # second pattern: four grades sit inside their bullet rather than opening it.
@@ -2470,19 +2470,19 @@ def test_the_seven_pairs_are_marked_and_the_grid_has_no_unmarked_shared_evidence
     related = mod.pairs_marked_related()
     shared = set(mod.pairs_sharing_evidence(mod.citations_by_section()))
 
-    assert len(related) == 785, len(related)
-    assert len(shared) == 158, len(shared)
+    assert len(related) == 827, len(related)
+    assert len(shared) == 175, len(shared)
     assert not (shared - related), sorted(shared - related)
-    assert len(related - shared) == 627
+    assert len(related - shared) == 652
 
     for pair in ((9, 11), (9, 16), (14, 16), (17, 29), (24, 34), (29, 31), (29, 32)):
         assert pair in related, pair
 
     prose = open(os.path.join(ROOT, "docs", "source", "90_synthesis.md")).read()
-    assert "| marked as related in the matrix | 785 |" in prose
-    assert "| doing both | 158 |" in prose
-    assert "in 627 of 785 cases" in prose
-    assert "785 pairs: 581 shared, 79 in conflict, 125 both" in prose
+    assert "| marked as related in the matrix | 827 |" in prose
+    assert "| doing both | 175 |" in prose
+    assert "in 652 of 827 cases" in prose
+    assert "827 pairs: 609 shared, 81 in conflict, 137 both" in prose
     # every new mark needs its own entry in the list of what the marks mean
     for entry in ("**9 and 11** +", "**9 and 16** +", "**14 and 16** +", "**17 and 29** +",
                   "**24 and 34** +", "**29 and 31** +", "**29 and 32** +"):
@@ -3005,12 +3005,12 @@ def test_section_58_a_change_of_colour_comes_home_turned():
 
 
 def test_section_59_the_authors_statements_are_word_for_word():
-    """The author approved these sixteen wordings. A changed word needs a new yes."""
+    """The author approved these eighteen wordings. A changed word needs a new yes."""
     import hashlib
     with open(os.path.join(ROOT, "docs", "source", "sections", "59_speculation_from_the_author.md"), encoding="utf-8") as h:
         said = [ln[2:].strip() for ln in h if ln.startswith("> ")]
-    assert len(said) == 16
-    assert hashlib.sha256("\n".join(said).encode("utf-8")).hexdigest() == "fbe949eac538d600c5af1f9ae60903f65f317ab9d6d7f17296b307c39a6e251d"
+    assert len(said) == 18
+    assert hashlib.sha256("\n".join(said).encode("utf-8")).hexdigest() == "ff6536e2294e1e255ab551e2766df675ee592ef4dfd7995a861587ab6d1a2ade"
 
 
 def test_section_60_the_record_and_its_two_halves():
@@ -3383,3 +3383,41 @@ def test_section_92_two_dials_that_keep_apart_give_no_turn():
     m = _load_toy("92_walk_on_real_eyes", "02_two_dials.py")
     for r, want in ((1, 180), (2, 288)):                                               # the closed form in the text
         assert abs(m.turn(m.eye(0), m.ring(r, 90))) < 1e-6 and abs(m.turn(m.eye(1), m.ring(r, 360)) - want) < 0.05
+
+
+# ---- sections 94 to 96, added in version 1.17.0 ------------------------------------------
+
+def test_section_94_half_the_noise_is_twice_the_light():
+    sys.path.insert(0, TOYS)
+    import _sides as s
+    assert abs((s.edge_of(2) + s.HH) / (s.edge_of(1) + s.HH) - 2) < 1e-12 and abs(s.edge_of(s.FALL) - 43.0) < 0.05
+    assert abs(s.seen(np.array([20.0]), 20.0)[0] - 0.5) < 1e-12
+    m = _load_toy("94_the_quiet_side", "05_hearing_something_faint.py")
+    d = m.stands_out(1188 / 3885)
+    assert abs(m.right(0.0) - 0.25) < 1e-6 and abs(m.right(3 * d) - 0.430) < 0.001 and abs(m.right(10 * d) - 0.835) < 0.001
+
+
+def test_section_95_a_silent_whole_has_two_noisy_halves():
+    from scipy.stats import binom
+    wheel = _load_toy("95_both_sides_noisy", "02_a_wheel_that_noise_turns.py")
+    assert abs(wheel.drive(wheel.FAR)) < 1e-12 and wheel.drive(1.0) < 0 < wheel.drive(0.04)      # home when loud, out when quiet
+    half = _load_toy("95_both_sides_noisy", "04_two_halves_of_one_silence.py")
+    whole = half.ground(40)
+    assert half.disorder(whole) < 1e-6 and abs(half.disorder(whole[:20, :20]) - half.disorder(whole[20:, 20:])) < 1e-9
+    assert abs(half.disorder(whole[:20, :20]) - 1.28) < 0.01
+    two = _load_toy("95_both_sides_noisy", "05_two_sheets_of_dots.py")
+    n, mark = two.sessions(1 / 16, 1 / 16 + 0.1 * 15 / 16)
+    assert (n, mark) == (100, 13) and binom.sf(12, 100, 1 / 16) < 0.01
+
+
+def test_section_96_what_two_lives_can_share():
+    # two held waves, tones d apart and touching with strength J: the closed form in the text, against the waves themselves
+    for d, J in ((1.0, 1.0), (2.0, 1.0), (14.0, 1.0)):
+        v = np.linalg.eigh(np.array([[d / 2, J], [J, -d / 2]]))[1]
+        assert abs(2 * v[0, 0] ** 2 * v[1, 0] ** 2 - 2 * J * J / (d * d + 4 * J * J)) < 1e-12
+    door = _load_toy("96_lives_that_leak", "04_through_the_door.py")
+    p = np.random.default_rng(96).dirichlet(np.full(12, 0.3), size=12)
+    last, earlier = door.door(p, [0, 1, 2, 3], [6, 7, 8, 9])
+    assert 0 < last <= 2 and abs(earlier) < 1e-9                                       # nothing about any moment but the last
+    fair = _load_toy("96_lives_that_leak", "05_leak_or_something_ordinary.py")
+    assert fair.wanted(0.3 * 0.475 + 0.7 / fair.ALIKE) == (111, 15)

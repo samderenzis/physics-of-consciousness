@@ -19,7 +19,7 @@ It takes the main ideas about where consciousness comes from, and the strange ex
 bring to that question, and asks the same things of each. What would physics have to be like for
 this to be true? What speaks for it and against it? What result would sink it?
 
-There are 92 sections in four Parts: theories of consciousness, anomalous claims tested against
+There are 97 sections in four Parts: theories of consciousness, anomalous claims tested against
 physics, the study's own constructions, and a short Part that is only play. Each section has five
 small programs that work out its numbers and draw its pictures. The author's own view
 is kept apart, in [Speculation from the author](59-speculation-from-the-author.md#59-speculation-from-the-author).
@@ -54,7 +54,7 @@ status and the falsifiers are reproduced beside each concept for exactly that re
 
 ### How to read a section
 
-Each of the 92 sections has much the same shape, and you can enter at whichever part suits you.
+Each of the 97 sections has much the same shape, and you can enter at whichever part suits you.
 
 - **Plain summary**: the idea in ordinary language, no mathematics.
 - **Core formula**: the mathematics, with every symbol defined.

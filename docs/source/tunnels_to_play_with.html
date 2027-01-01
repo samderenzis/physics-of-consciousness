@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <title>Slide down a tunnel</title>
 <meta property="og:title" content="Slide down a tunnel">
-<meta property="og:description" content="There are 36 ways to make a tunnel with a light in it. Go in, and see each one from inside and from its side.">
+<meta property="og:description" content="There are 42 ways to make a tunnel with a light in it. Go in, and see each one from inside and from its side.">
 <meta property="og:image" content="https://samderenzis.github.io/physics-of-consciousness/link-preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="claude:search" content="An interactive page with 36 ways to make a tunnel with a light in it, from a study of consciousness. Pick one and move a slider to go in: a round view shows what you would see, and a second picture shows it from the side, or the brain's map of sight where there is no side. A curve shows whether the light grows. Deep plum ground, glowing orange and violet pictures.">
+<meta name="claude:search" content="An interactive page with 42 ways to make a tunnel with a light in it, from a study of consciousness. Pick one and move a slider to go in: a round view shows what you would see, and a second picture shows it from the side, or the brain's map of sight where there is no side. A curve shows whether the light grows. Deep plum ground, glowing orange and violet pictures.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 :root{--ground:#38104a;--deep:#0d0a17;--line:#6d3f80;--ink:#fbf3ff;--soft:#d9c2e4;--light:#ffb648;--go:#58d68d;--half:#ffcf5c;--no:#ff8a7c}
@@ -52,7 +52,7 @@ footer{background:#260a34;padding:22px 0 36px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header><div class="in"><h1>Slide down a tunnel</h1>
-<p class="soft">Some people who come close to death tell of a tunnel with a light. Here are 36 ways to make one. Move the slider and go in.</p></div></header>
+<p class="soft">Some people who come close to death tell of a tunnel with a light. Here are 42 ways to make one. Move the slider and go in.</p></div></header>
 <section id="stage" aria-label="The tunnel"><div class="in">
 <div class="name"><button class="turn" id="back" aria-label="The one before">‹</button><div><h2 id="title" aria-live="polite">&nbsp;</h2><p id="mark"></p></div><button class="turn" id="next" aria-label="The next one">›</button></div>
 <div class="views">
@@ -62,14 +62,14 @@ footer{background:#260a34;padding:22px 0 36px}
 <canvas id="graph" role="img" aria-label="How wide the light is, from the start to the end"></canvas>
 <p id="say" class="soft"></p>
 </div></section>
-<div class="in words"><div><h3>What you see</h3><p id="seen"></p></div><div><h3>The other picture</h3><p id="beside"></p></div><div><h3>What became of it</h3><p id="fate"></p><p id="where"></p></div></div>
+<div class="in words"><div><h3>What you see</h3><p id="seen"></p></div><div><h3>The other picture</h3><p id="beside"></p></div><div><h3>What sets it apart</h3><p id="apart"></p></div><div><h3>Where its light comes from</h3><p id="glow"></p></div><div><h3>What became of it</h3><p id="fate"></p><p id="where"></p></div></div>
 <section id="all" class="in"><h2>All of them</h2>
 <p class="soft"><span class="open">✓</span> still standing. <span class="partly">◐</span> works, with a catch. <span class="no">✕</span> didn't hold up. Still standing doesn't mean likely. The brain's wave has by far the most support.</p>
 <p class="soft">In the one collection of accounts that looked, 22 of 30 people said that the light grew. That counts against every tunnel here whose light shrinks.</p>
 <div id="list"></div></section>
 <footer><div class="in"><h2>What these pictures are</h2>
 <p>Each one is worked out from its own formula by the study's programs, at 25 places along the way, and the page fades between them. The round view shows everything in front of you: the middle is straight ahead, and the rim is 90 degrees to your side.</p>
-<p>How bright a wall looks, the faint rings that mark depth, and the made-up stars were chosen. They are pictures of ideas, not of what any witness saw.</p>
+<p>The law behind each one is worked out. Where it starts, how fast it goes and how bright it looks were mostly chosen by us, and so were the faint rings that mark depth and the made-up stars. In 14 of the 16 ways through, we also put the light at the far end. <a href="https://github.com/samderenzis/physics-of-consciousness/blob/main/study/tunnel-sources.md">Every number, and where it comes from</a>. They are pictures of ideas, not of what any witness saw.</p>
 <p>If you have been in such a place yourself, it's better to write down what you remember before you look around here.</p>
 <p>This page keeps nothing and sends nothing. It's part of <a href="https://github.com/samderenzis/physics-of-consciousness">Physics and the origin of consciousness</a>, a working draft written with AI assistance and not peer reviewed. <span id="home" hidden><a href="index.html">More to play with</a></span></p></div></footer>
 <script id="data" type="application/json">/*DATA*/</script>
@@ -145,7 +145,8 @@ function play() { if (going) return stop(); if (u > .985) to(0); $("play").textC
 async function show(i, keep) {
   stop(); const mine = ++asked, t = T[now = (i + T.length) % T.length], st = STATE[t.state];
   $("title").textContent = t.name; $("mark").textContent = `${st[0]} ${st[1]}: ${t.note}`; $("mark").className = t.state; $("other").textContent = t.title;
-  $("seen").textContent = t.inside; $("beside").textContent = t.side; $("fate").textContent = t.verdict;
+  $("seen").textContent = t.inside; $("beside").textContent = t.side; $("fate").textContent = t.verdict; $("glow").textContent = t.glow;
+  { const a = document.createElement("a"), [key, name, words, same] = t.apart; a.href = "#" + key; a.textContent = name; $("apart").replaceChildren("Beside ", a, ": " + words + (same ? " " + same : "")); }
   $("where").replaceChildren("Read more in ", ...t.sections.flatMap((n, k) => { const a = document.createElement("a"); a.href = D.pages[n]; a.textContent = "section " + n; return k ? [" and ", a] : [a]; }), ".");
   $("eye").setAttribute("aria-label", t.inside); $("side").setAttribute("aria-label", t.side);
   document.querySelectorAll(".pick button").forEach(b => b.setAttribute("aria-pressed", b.dataset.k === t.key));

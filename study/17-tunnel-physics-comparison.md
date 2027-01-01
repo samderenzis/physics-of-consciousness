@@ -52,7 +52,7 @@ Sources for the cells: S2, S3 and S5 from section 16 and Hamilton & Polhemus (20
 - **[P]** **Best pair:** the cortical map plus the inner horizon covers 15 of 18 points; the cortical map plus a throat (the combination section 15 already uses) covers 12, missing the point of no return.
 - **[E]** **What the newest coding adds, and what it does not.** Lerner and colleagues have coded 108 visual spaces from 47 people, 28 of them tunnels (2026, doi:10.64898/2026.11.26.769601 [preprint]). Felt self-motion appears in all but one tunnel and is almost always passive, being carried or pulled rather than swimming forward. A companion paper ties a space's shape to its remembered colour (*Frontiers in Psychology* 2026). Of 28 cone-shaped spaces, its nearest thing to a tunnel, 22 were without colour, against 4 of 31 wide arches. That contrast held in every test they ran; the contrasts with the other shapes did not. The counts match the preprint's, so the two papers probably rest on one set of reports. Neither trait is scored in the matrix above, and both would separate structures that the present traits do not. The *Frontiers* paper codes shape, extent and colour and asked about speed; as far as its text could be searched, it does not code change in the light's size, which is the trait this section's test turns on, and neither does the group's 2025 preprint. The full text of the November 2026 preprint was not reached. A count of the published descriptions themselves found one light that grew among 31, with 29 saying nothing about size (section 14), so the newest and best-coded corpus does not replace Drab's 1981 figures.
 - **[E]** **What is not in this comparison, and why.** The leading neuroscientific accounts of near-death experience make no claim about the geometry of the tunnel. REM-sleep intrusion, temporal-lobe and limbic activation, and NMDA or ketamine models all bear on who has these experiences and on their content, not on whether a bright region grows or shrinks as the experiencer moves toward it (Martial et al. 2025 for the current synthesis). They are absent from the table because the table scores one thing they do not address, not because they have been weighed and found wanting.
-- **[P]** **Ring spacing distinguishes them.** Spacetime structures stack thin rings at an edge, each 0.043 times the last (photon sphere or throat), so only one or two would ever be visible. The cortical map gives rings evenly spaced in $\ln r$ across the whole field (ratio 2.85 for toy 17.4's wavenumber). Reports of several evenly spaced rings favour the cortex.
+- **[P]** **Ring spacing distinguishes them.** Spacetime structures stack thin rings at an edge, each 0.043 times the last (photon sphere or throat), so only one or two would ever be visible. The cortical map gives rings evenly spaced in $\ln r$ across the whole field (each about 1.15 to 1.20 times the last at the one published stripe width of 2.4 to 3.2 mm, so two dozen or more of them; toy 17.4). Reports of several evenly spaced rings favour the cortex.
 
 ### Implications for the tunnel framework (section 15)
 
@@ -106,6 +106,8 @@ Against the [physics held fixed](about.md#physics-held-fixed):
 **Where it conflicts.** Section 15: P6 is a redshift hill that pushes outward, while reports describe a pull (R4). Section 16: the hovering view scores highest overall but its disc shrinks on descent, the wrong way for R3. Section 14: the wormhole, called there the closest known object, scores 8 against 10 for hovering above a horizon, though it is one of only two of the nine that loom correctly.
 
 **Added in version 1.12.0.** Three questions are worth adding for witnesses: was anything behind you ([section 64](64-shapes-that-must-exist.md#64-shapes-that-must-exist)), did you pass the same place on the way back ([section 75](75-tunnels-made-of-links.md#75-tunnels-made-of-links)), and did things pass by at the sides while the light grew ([section 76](76-tunnels-in-a-changed-state.md#76-tunnels-in-a-changed-state))?
+
+**Added in version 1.16.0.** The brain's rings in toy 17.4 and in the raters' packet were 6 to 7 times too wide, because their width had been set by hand. They now follow a published estimate. No score changes. The light grows as it did, and the rings are still rings. [Section 93](93-three-more-tunnels.md#93-three-more-tunnels) scores three more tunnels on this sheet: a whirlpool has 14, a shiny pipe 8 and moving by itself 4.
 
 ### Toys
 
@@ -486,7 +488,9 @@ Three more candidates, rendered so they can be set beside toys 02 and 03.
   * Cortical tunnel (CONTESTED MODEL, Ermentrout & Cowan 1979; Bressloff et
     al. 2001; Blackmore & Troscianko 1989): stripes of activity across V1,
     constant along the angle axis, map through w = ln z to rings evenly
-    spaced in ln r; noise that is uniform on the cortex is magnified near
+    spaced in ln r. The stripes are 2.67 mm wide on the measured map, the middle
+    of one published estimate (toys/_brain_map.py); until version 1.16.0 they
+    were 18 mm, set by hand. Noise that is uniform on the cortex is magnified near
     the fovea, so the centre is brightest; a front of excitation moving out
     across the cortex at constant speed makes the light grow exponentially.
   * Tunnel vision (ESTABLISHED physiology, e.g. G-induced loss of
@@ -498,6 +502,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from _common import np, plt, rng, savefig  # noqa: E402
+import _brain_map as bm  # noqa: E402
 import importlib.util  # noqa: E402
 
 _spec = importlib.util.spec_from_file_location(
@@ -539,14 +544,17 @@ def photon_ring_image(n):
     return np.interp(bb, grid, prof), grid, prof
 
 
-def cortical_frame(n, front, k=6.0, seed=0):
+def cortical_frame(n, front, seed=0):
     x, y = np.meshgrid(np.linspace(-1, 1, n), np.linspace(-1, 1, n))
     r = np.hypot(x, y) + 1e-6
     w = np.log(r / 1.0)                       # cortical distance from the edge of the field
-    stripes = 0.5 * (1 + np.cos(k * w))
+    stripes = 0.5 * (1 + bm.stripes(90 * r, 0.0, 180 / n))
     active = 1 / (1 + np.exp((w - front) / 0.08))
     g = rng(seed)
-    noise = g.random((n, n)) < 0.002 / r**2   # uniform cortical noise, magnified near the fovea
+    wide = max(1, n // 320)                   # how many dots a speck is across, so that it still shows in a fine picture
+    few = -(-n // wide)
+    grain = np.kron(g.random((few, few)), np.ones((wide, wide)))[:n, :n]
+    noise = grain < 0.002 / r**2              # uniform cortical noise, magnified near the fovea
     img = active * (0.4 + 0.6 * stripes) + 0.15 * stripes + noise
     return np.where(r <= 1, img, np.nan)
 
@@ -558,7 +566,7 @@ def tunnel_vision_frame(n, visible_deg):
 
 
 def main(quick=False):
-    n = 161 if quick else 321
+    n, fine = (161, 321) if quick else (321, 963)           # the brain's rings are finer than the rest
     img, grid, prof = photon_ring_image(n)
     peak_b = grid[np.argmax(prof)]
     print(f"photon ring: brightest at b = {peak_b:.4f} (b_c = {BC:.4f}); centre {prof[0]:.2f} vs ring {prof.max():.2f}")
@@ -573,7 +581,9 @@ def main(quick=False):
     print("cortical tunnel: front at w = " + ", ".join(f"{f}" for f in fronts)
           + " gives a bright centre of radius " + ", ".join(f"{np.exp(f):.2f}" for f in fronts)
           + " of the field: equal cortical steps, exponentially growing light")
-    print(f"cortical rings are evenly spaced in ln r with ratio e^(2pi/k) = {np.exp(2 * np.pi / 6):.2f} between rings")
+    print("cortical rings are evenly spaced on the map, each "
+          f"{bm.ring_ratio():.2f} times the last at the stripe width used ({bm.ring_ratio(bm.STRIPE_LEAST):.2f} to "
+          f"{bm.ring_ratio(bm.STRIPE_MOST):.2f} over the published range)")
     print("tunnel vision: the visible island shrinks (60, 30, 10 deg) as blood flow falls: light SHRINKS")
 
     fig, ax = plt.subplots(3, 3, figsize=(10, 10))
@@ -583,7 +593,7 @@ def main(quick=False):
     ax[0, 1].set(xlabel="b - b_c (outside)", title="brightness piles up at b_c")
     ax[0, 2].axis("off")
     for j, f in enumerate(fronts):
-        ax[1, j].imshow(cortical_frame(n, f), cmap="inferno")
+        ax[1, j].imshow(cortical_frame(fine, f), cmap="inferno")
         ax[1, j].set_title(f"cortical tunnel, front {f}")
     for j, v in enumerate((60, 30, 10)):
         ax[2, j].imshow(tunnel_vision_frame(n, v), cmap="inferno")
@@ -604,13 +614,13 @@ Output of `python run_toys.py 17/04 -v`:
 photon ring: brightest at b = 2.5981 (b_c = 2.5981); centre 1.00 vs ring 9.22
 sub-ring offsets b - b_c at swept angle 2pi, 3pi, 4pi: 8.22e-02, 3.31e-03, 1.40e-04; ratios 0.040, 0.042 (theory e^-pi = 0.043)
 cortical tunnel: front at w = -2.0, -1.0, -0.3 gives a bright centre of radius 0.14, 0.37, 0.74 of the field: equal cortical steps, exponentially growing light
-cortical rings are evenly spaced in ln r with ratio e^(2pi/k) = 2.85 between rings
+cortical rings are evenly spaced on the map, each 1.17 times the last at the stripe width used (1.15 to 1.20 over the published range)
 tunnel vision: the visible island shrinks (60, 30, 10 deg) as blood flow falls: light SHRINKS
 ```
 
 ![render photon rings, the cortical tunnel and tunnel vision](../figures/17_tunnel_physics_comparison/04_render_rings_cortex_glock.png)
 
-*Limits:* Photon ring from a thin model gas; cortical and tunnel-vision images are models of percepts, not recordings.
+*Limits:* Photon ring from a thin model gas; cortical and tunnel-vision images are models of percepts, not recordings. The width of the brain's rings is one published estimate.
 
 </details>
 

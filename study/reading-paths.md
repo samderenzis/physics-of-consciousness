@@ -1,6 +1,6 @@
 ## Reading paths
 
-Three routes through the same 92 sections, by background rather than by topic. Nothing here is
+Three routes through the same 97 sections, by background rather than by topic. Nothing here is
 new material: each entry links to a section that already exists, and every claim keeps the
 label it carries there. If you would rather enter by subject, [Find your idea](find-your-idea.md#find-your-idea)
 maps ordinary ways of putting an idea to the section that deals with it.

@@ -1,0 +1,19 @@
+What recording would actually settle whether the switch is a fold?
+  one window is 20 s and wanders by 10 %; the dose climbs evenly in time and no window sits closer than 0.02 of the way to threshold
+  with the threshold dose fitted as well, which is the honest case:
+  ramp length        fitted exponent for a fold (0.50)   for a continuous switch (1.00)
+      3 min (  9 windows)          0.55 +- 0.08                        1.10 +- 0.08
+      5 min ( 15 windows)          0.56 +- 0.07                        1.12 +- 0.07
+     10 min ( 30 windows)          0.56 +- 0.05                        1.13 +- 0.05
+     20 min ( 60 windows)          0.54 +- 0.05                        1.07 +- 0.09
+     40 min (120 windows)          0.54 +- 0.04                        1.09 +- 0.04
+  scatter alone is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, so one person's ramp would separate 0.50 from 1.00 if nothing else moved
+  if a separate mark told you the threshold dose exactly, a 20 minute ramp gives 0.50 +- 0.01 in one person, so scatter is not what stands in the way
+  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold
+    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  still separable
+    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  still separable
+    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  TOLD APART NO LONGER
+  the slow-wave power in these recordings rises about threefold over an induction, which on its own moves a fold's exponent from 0.50 to 1.30: the measure has to be cleaned first
+  two things the ramp also has to have, which the surgeries do not:
+    a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)
+    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation follows the spectrum (toy 97.2)

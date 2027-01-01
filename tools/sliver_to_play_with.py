@@ -4,7 +4,9 @@ Status: [Proposed here].
 The companion to toy 84.5, "the sliver and the whole". It is a tool because a section holds five toys.
 The whole is a light that moves between 120 places. The sliver is a few of those places and has a moment
 only when the light lands there. This changes the sliver's size, how its places are arranged, and how the
-whole moves, and measures the news in one moment of each. The page docs/sliver-to-play-with.html makes the
+whole moves, and measures the news in one moment of each. It also asks how well anyone could guess how long
+the sliver was gone, how the whole's news splits between the sliver's moments and its gaps, and whether a
+second sliver in the same whole could be noticed. The page docs/sliver-to-play-with.html makes the
 same sums in its own code, and tests/test_sliver_page.py holds the two together.
 """
 import math
@@ -12,7 +14,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "toys"))
-from _common import np, plt, quick_flag, rng, toy_title  # noqa: E402
+from _common import left_over, np, plt, quick_flag, rng, toy_title  # noqa: E402
 from _weird import AQUA, BLUE, ORANGE, PINK, SOFT, VIOLET, faint_grid, finish  # noqa: E402
 
 N = 120
@@ -95,6 +97,79 @@ def gaps(p, keep, steps, r):
     return np.array(rows)
 
 
+# --- guess the gap ----------------------------------------------------------------------------------------
+GAP = [1, 11, 31, 66]                            # the four places of the game: 10, 20, 35 and 55 steps apart on the path
+
+
+def waits(p, keep):
+    """waits[g - 1, x, y]: chance that the sliver's next moment is y and comes g steps of the whole after x."""
+    out = [i for i in range(len(p)) if i not in keep]
+    v, rows = p[np.ix_(keep, out)], [p[np.ix_(keep, keep)]]
+    on, back = p[np.ix_(out, out)], p[np.ix_(out, keep)]
+    while v.sum() > 1e-10 and len(rows) < 6000:
+        rows.append(v @ back)
+        v = v @ on
+    return np.array(rows)
+
+
+def guessing(p, keep):
+    """Guess how long the sliver was gone, in four ranges of about a quarter each. Returns the last step of the
+    first three ranges, how often the best single guess is right, and how often the best guess for each move is."""
+    pi = settled(p)[keep]
+    w = waits(p, keep) * (pi / pi.sum())[None, :, None]
+    total = w.sum((1, 2)).cumsum()
+    cuts = [int(np.argmax(total >= q - 1e-9)) + 1 for q in (0.25, 0.5, 0.75)]
+    which = np.searchsorted(cuts, np.arange(1, len(w) + 1))
+    box = np.array([w[which == b].sum(0) for b in range(4)])
+    return cuts, float(box.sum((1, 2)).max()), float(box.max(0).sum())
+
+
+def luck(n, right, chance):
+    """Chance of this many right or more in n rounds, by luck alone."""
+    return sum(math.comb(n, j) * chance ** j * (1 - chance) ** (n - j) for j in range(right, n + 1))
+
+
+# --- a second sliver in the same whole -------------------------------------------------------------------
+def second(kind, keep, where):
+    """As many places as the first sliver has, where there is room: the nearest free ones, or the farthest."""
+    lo = 1 if kind == "home" else 0
+    size = N - lo
+    mine = [j for j in keep if j >= lo]
+
+    def order(i):
+        ahead, behind = min([size] + [(i - j) % size for j in mine]), min([size] + [(j - i) % size for j in mine])
+        return (min(ahead, behind), ahead > behind, i) if where == "close" else (-min(ahead, behind), False, i)
+    return sorted((i for i in range(lo, N) if i not in keep), key=order)[:len(keep)]
+
+
+def stirred(p, its):
+    """The second sliver acts: from its places the light leaps anywhere."""
+    q = p.copy()
+    q[its] = 1 / N
+    return q
+
+
+def clue(p, keep, its):
+    """Someone outside sees one move of the first sliver. Did the second have a moment in between? Returns how
+    often it did, how often the likelier answer is right every time, and how often the best answer with a map is."""
+    pi, k = settled(p)[keep], len(keep)
+    seen, straight = part(p, keep), part(p, keep + its)[:k, :k]     # straight: with no visit to the second
+    w = (pi / pi.sum())[:, None]
+    no, any_ = w * np.minimum(straight, seen), w * seen
+    yes = float((any_ - no).sum())
+    return yes, max(yes, 1 - yes), float(np.maximum(no, any_ - no).sum())
+
+
+def notice(before, after, share):
+    """The first sliver's habits change. Returns the evidence a moment in bits, the chance a moment of a move that
+    never happened before, and how many moments a perfect diary needs before the odds are 100 to 1, on average."""
+    w = (share / share.sum())[:, None] * after
+    new = (before < 1e-12) & (after > 1e-12)
+    old = (before >= 1e-12) & (after > 1e-12)
+    d, odd = float((w[old] * np.log2(after[old] / before[old])).sum()), float(w[new].sum())
+    return d, odd, min(1 / odd if odd > 1e-9 else math.inf, math.log2(100) / d if d > 1e-9 else math.inf)
+
+
 def main(quick=False):
     print(toy_title(__file__))
     calm = world("path", 0.01)
@@ -133,8 +208,32 @@ def main(quick=False):
     on = np.isin(rows[:, 0], [n * 4 + (n + 1) % 4 for n in range(4)])
     print(f"  gaps: {rows[:, 1].mean():.1f} steps on average, longest {rows[:, 1].max()}, never felt")
     print(f"  but the moves hold a clue for anyone with a map: after a move to its next place the gap was exactly 30 steps {100 * (rows[on, 1] == 30).mean():.0f} % of the time, after any other move {100 * (rows[~on, 1] == 30).mean():.0f} %")
+    print(f"  guess the gap, places {GAP}, four ranges of about a quarter each. Right out of 100: the same guess every time, the best with a map")
+    games, home = {}, world("home", 0)
+    for w in (0.01, 0.05, 0.1, 0.3, 1):
+        games[w] = guessing(world("path", w), GAP)
+        print(f"    path, {100 * w:3.0f} % leaps: {100 * games[w][1]:.0f} and {100 * games[w][2]:.0f}")
+    print("    always home:     {1:.0f} and {2:.0f}".format(0, *(100 * v for v in guessing(home, GAP)[1:])))
+    split = {}
+    print("  where the whole's news goes: share of the time, share of the news in the sliver's moments (the rest is in its gaps)")
+    for name, p, k in (("4 far apart", calm, places("path", "spread", 4)), ("4 side by side", calm, places("path", "side", 4)),
+                       ("1 place", calm, [0]), ("4, all surprise", world("path", 1), places("path", "spread", 4)),
+                       ("all 119 outer places,\nalways home", home, places("home", "side", N - 1))):
+        time = settled(p)[k].sum()
+        split[name] = time, abs(time * news(part(p, k)) / news(p))
+        print("    {}: {:.1f} % and {:.1f} %".format(name.replace("\n", " "), *(100 * v for v in split[name])))
+    print("  a second sliver, 4 places each. Seen from outside, did it have a moment in between? Right out of 100: without the move, with it")
+    for name, p, arr, kind in (("calm path, side by side", calm, "side", "path"), ("calm path, far apart", calm, "spread", "path"), ("always home", home, "spread", "home")):
+        k = places(kind, arr, 4)
+        its = second(kind, k, "far")
+        q = stirred(p, its)
+        _, odd, n = notice(part(p, k), part(q, k), settled(q)[k])
+        note = "never" if math.isinf(n) else f"after about {n:,.0f} moments" + (" (a move that was impossible)" if odd else "")
+        same = np.abs(part(part(p, k + its), list(range(4))) - part(p, k)).max()
+        print("    {}: {:.0f} and {:.0f}. ".format(name, *(100 * v for v in clue(p, k, its)[1:]))
+              + f"Change in the first's own moves: {left_over(same)}. If the second stirs the light, the first could notice {note}")
 
-    fig, (a, b) = plt.subplots(1, 2, figsize=(13, 5.8), gridspec_kw={"width_ratios": [1.15, 1]})
+    fig, ((a, b), (c, d)) = plt.subplots(2, 2, figsize=(13, 11), gridspec_kw={"width_ratios": [1.15, 1]})
     x = np.arange(len(sizes))
     a.plot(x, [N / k for k in sizes], ":", color=PINK)
     a.text(6.2, 23, "the limit", color=PINK)
@@ -165,6 +264,21 @@ def main(quick=False):
     b.set_xticks(x[::3], [sizes[i] for i in x[::3]])
     b.set(xlabel="places in the sliver, far apart", title="The wilder the whole, the harder to beat")
     faint_grid(b)
+    y = np.arange(len(split))[::-1]
+    inside = np.array([100 * v[1] for v in split.values()])
+    c.barh(y, inside, color=ORANGE, height=0.6)
+    c.barh(y, 100 - inside, left=inside, color="white", edgecolor=SOFT, hatch="///", lw=0, height=0.6)
+    c.plot([100 * v[0] for v in split.values()], y + 0.4, "v", color=VIOLET, clip_on=False)
+    c.set_yticks(y, list(split))
+    c.set(xlim=(0, 100), xlabel="share of the whole's news, %  (triangle: the sliver's share of the time)", title="In its moments (orange), hidden in its gaps (striped)")
+    x = np.arange(len(games))
+    d.plot(x, [100 * g[2] for g in games.values()], "o-", color=ORANGE)
+    d.plot(x, [100 * g[1] for g in games.values()], "o-", color=BLUE)
+    d.text(0.35, 80, "someone outside with a map", color=ORANGE)
+    d.text(0, 17, "the same guess every time", color=BLUE)
+    d.set_xticks(x, [f"{100 * w:.0f} %" for w in games])
+    d.set(ylim=(0, 100), xlabel="how often the whole leaps", ylabel="right, out of 100", title="How long was the sliver gone?")
+    faint_grid(d)
     finish(fig, __file__, "Being small is not enough: where the sliver sits and how calm the whole is decide who has the richer moments", 80)
 
 

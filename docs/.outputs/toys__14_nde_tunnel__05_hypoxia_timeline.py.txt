@@ -2,3 +2,6 @@ no CPR: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6
 CPR at 5 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6 s; loss of consciousness: never
 CPR at 12 s: peripheral loss at 2.0 s; disinhibition (tunnel imagery possible) at 3.6 s; loss of consciousness at 6.4 s
     oxygen climbs back above the consciousness threshold at 21.0 s (awareness during CPR possible)
+measured, one eye with its blood stopped: side vision gone at 5.0 s, all sight at 8.7 s, sight whole again 2.7 s after the blood returns
+    the stand-in has side vision going at 2.0 s; to go at 5.0 s its fade time would have to be 18 s and not 7
+    after high g awareness came back at 5.3 s, 2.5 s later than an eye's sight does

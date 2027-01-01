@@ -1,0 +1,14 @@
+Scores and verdicts: the three new tunnels on the sheets the others were scored on
+model | tunnel | grows | dull version does both | contradicts a witness count | verdict
+  Moving by itself   False False False none | didn't hold up
+  A shiny pipe       True  True  True  none | works, with a catch
+  A whirlpool        True  True  False none | still standing
+section 17's nine traits, out of 18, 30 older ones and the three
+  Moving by itself    4, scored harshly  4: 25 older ones above it, 3 level with it
+  A shiny pipe        8, scored harshly  6: 13 older ones above it, 4 level with it
+  A whirlpool        14, scored harshly  9: 0 older ones above it, 1 level with it
+  the best: N3 throat with a wind 14, A whirlpool 14, N1 one front, many maps 13, N4 climb out of a well 13, N2 lost station 11, N7 merging drops 11
+section 76's twelve traits, out of 24: A whirlpool 16, The fish's window 14, Coming apart 12, The one doorway 11, The squeezed link 11, A shiny pipe 11, The budding world 10, Through the levels 9
+  and Moving by itself 7, A shiny pipe 11, A whirlpool 16
+place among all if every score may slip a point (middle nine tenths): Moving by itself 18 to 32, A shiny pipe 6 to 24, A whirlpool 1 to 5
+does the feeling of moving add anything to a tunnel made in the head? S8 cortical map 9 becomes 9, N1 one front, many maps 13 becomes 13, N2 lost station 11 becomes 12, N10 lost reference 8 becomes 8 (best 13)

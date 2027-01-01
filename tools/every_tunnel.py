@@ -11,7 +11,7 @@ for the front page and a pair of pictures for the page study/every-tunnel.md. It
 picture, and two that move: going_in.gif for the front page and moving_in.gif for the page of every tunnel.
 
 To add a tunnel: a line in tunnels.tsv, a function of the same name in tunnel_views.py and in tunnel_sides.py,
-and its moment in MOMENT below.
+its facts in tunnel_facts.py, and its moment in MOMENT below.
 """
 import csv
 import io
@@ -32,7 +32,9 @@ GROUND, INK, SOFT = sides.GROUND, sides.INK, sides.SOFT
 STATE = {"open": ("#58d68d", "still standing"), "partly": ("#ffcf5c", "works, with a catch"), "no": ("#ff7a6b", "didn't hold up")}
 SIDE_TITLE = {"head": "no outside: what the brain does", "way": "from the side", "light": "the path of the light", "edge": "from the side"}
 OWN_TITLE = {"two_points": "your sense of direction", "shrinking_sight": "the eye, from the side", "sight_returning": "the eye, from the side",
-             "own_wake": "the model, from above", "thin_slice": "a flat version, from above"}
+             "own_wake": "the model, from above", "thin_slice": "a flat version, from above",
+             "quiet_side": "the noise, and what it hides",
+             "own_motion": "the brain's motion cells"}
 
 # The moment each still picture shows: how far through the experience, 0 to 1.
 MOMENT = {
@@ -41,7 +43,9 @@ MOMENT = {
     "wormhole": 0.84, "throat": 0.72, "pinched_bridge": 0.55, "wind": 0.93, "drops": 0.02, "coming_apart": 0.57,
     "budding": 0.55, "doorway": 0.30, "last_road": 0.35, "crack": 0.55, "squeezed_link": 0.80, "open_both_ways": 0.86,
     "hovering": 0.88, "free_fall": 0.22, "inner_horizon": 0.45, "high_speed": 0.80, "photon_ring": 0.72, "climbing_out": 0.32,
-    "through_levels": 0.66, "stretching_room": 0.15, "fish_window": 0.74, "fog": 0.93, "bubble": 0.5, "one_way": 0.5, "thin_slice": 0.42}
+    "through_levels": 0.66, "stretching_room": 0.15, "fish_window": 0.74, "fog": 0.93, "bubble": 0.5, "one_way": 0.5, "thin_slice": 0.42,
+    "quiet_side": 0.6, "quiet_between": 0.36, "two_halves": 0.45,
+    "own_motion": 0.9, "shiny_pipe": 0.30, "whirlpool": 0.50}
 
 # How wide the light is, in degrees from its middle to its rim, for the tunnels that have one round light.
 WIDTH = {
@@ -57,7 +61,7 @@ WIDTH = {
     "squeezed_link": views.squeezed_edge, "open_both_ways": lambda u: np.degrees(np.arctan(1 / (14 * (1 - u) + 0.35))),
     "hovering": views.hover_edge, "high_speed": views.speed_edge, "climbing_out": lambda u: views.size40("N4", u),
     "through_levels": views.levels_edge, "fish_window": views.window_edge, "fog": lambda u: views.size40("N6", u),
-    "bubble": views.bubble_edge}
+    "bubble": views.bubble_edge, "quiet_side": views.quiet_side_edge, "quiet_between": views.quiet_between_edge, "two_halves": views.two_halves_edge, "shiny_pipe": views.shiny_edge, "whirlpool": views.pool_edge}
 
 
 def tunnels():
@@ -263,7 +267,7 @@ def save_film(film, times, name, colours):
 
 
 def all_at_once(rows, n=150):
-    """Every tunnel in one picture, sorted by what became of it: nine across, two rows that hold and the rest that failed."""
+    """Every tunnel in one picture, sorted by what became of it: nine across, the ones that hold side by side and the ones that failed below."""
     gap, head, across = 12, 70, 9
     w = across * (n + gap) + gap
     groups = [("open", 0, 0, 5), ("partly", 0, 5, 4), ("no", 1, 0, 9)]
@@ -299,7 +303,7 @@ def link_preview():
     ax.add_patch(FancyBboxPatch((0, 0), w, h, boxstyle="square,pad=0", fc=GROUND, ec=GROUND))
     for k, line in enumerate(("Why would anyone", "see a tunnel", "with a light?")):
         ax.text(64, 92 + 80 * k, line, color=INK, fontsize=43, ha="left", va="center", weight="bold")
-    ax.text(64, 392, "36 ways to make one.\n18 have failed so far.", color=sides.LIGHT, fontsize=29, ha="left", va="center", linespacing=1.3)
+    ax.text(64, 392, f"{len(tunnels())} ways to make one.\n{sum(r['state'] == 'no' for r in tunnels())} have failed so far.", color=sides.LIGHT, fontsize=29, ha="left", va="center", linespacing=1.3)
     ax.text(64, 556, "Physics and the origin of consciousness\nA working draft, AI-assisted, not peer reviewed", color=SOFT, fontsize=16.5, ha="left", va="center", linespacing=1.45)
     f = drawn(fig, 100)
     for key, x, y, n in (("wormhole", 706, 60, 330), ("brain_wave", 1010, 330, 236), ("squeezed_link", 1062, 74, 176), ("fish_window", 772, 418, 176)):

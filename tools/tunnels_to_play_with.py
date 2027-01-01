@@ -22,6 +22,8 @@ import sys
 from concurrent.futures import ProcessPoolExecutor
 
 import every_tunnel as et
+from build_readme import tunnel_apart
+from tunnel_facts import F
 import tunnel_sides as sides
 import tunnel_views as views
 from tunnel_views import ROOT, np
@@ -136,7 +138,7 @@ def shapes(key, u):
             else:
                 z = np.clip(np.asarray(art.norm(z), float), 0, 1)
                 z = z[::-1] if art.origin == "lower" else z
-                small = Image.fromarray((z * 255).astype(np.uint8)).resize((min(z.shape[1], 220), max(1, min(z.shape[0], 120))), Image.Resampling.BILINEAR)
+                small = Image.fromarray((z * 255).astype(np.uint8)).resize((min(z.shape[1], 440), max(1, min(z.shape[0], 400))), Image.Resampling.BILINEAR)
                 out.append(["i", a, c, b, d, webp(np.asarray(small), 60)])
         else:
             raise TypeError(f"{key}: no way to keep a {type(art).__name__}")
@@ -174,6 +176,7 @@ def pack(row):
     light = [round(min(float(et.WIDTH[key](u)), 180.0), 1) for u in places()] if key in et.WIDTH else None
     return {"key": key, "kind": row["kind"], "name": row["name"], "state": row["state"], "note": plain(row["note"]), "inside": plain(row["inside"]),
             "side": plain(row["side"]), "verdict": plain(row["verdict"]), "sections": row["sections"].split(), "from": et.MOMENT[key],
+            "apart": [F[key]["alike"], *tunnel_apart(key)[:3]], "glow": tunnel_apart(key)[3],
             "title": et.OWN_TITLE.get(key, et.SIDE_TITLE[row["kind"]]), "light": light, "kept": kept, "frames": frames, "view": webp(grid, 55)}
 
 
