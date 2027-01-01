@@ -1,7 +1,7 @@
 # Corrections to the fixed rules, written after the sealed set was read
 
 FIXED-RULES.md is left exactly as it was written, because a pre-registration that is edited
-afterwards is worth nothing. Two things in it were wrong or incomplete, and both are recorded
+afterwards is worth nothing. Two things in it were wrong or incomplete (the second turned out not to be, see there), and both are recorded
 here instead.
 
 ## 1. Test 3 names the wrong sign for the drug-lag rival
@@ -34,6 +34,24 @@ recordings with nothing happening in them read higher in **52 %** of runs (200 r
 The measured 57 % is therefore about five points above a no-effect null and not seven above a
 half, which changes nothing about the verdict (the size, +4 % against a mark of +20 %, is what
 fails the test) but would have changed a reading that leaned on the share alone.
+
+**This correction was itself wrong, and version 1.17.1 takes it back.** The 52 % was the luck of 200 runs, which
+can't tell 52 from 50. In 40,000 runs 50.1 % read higher, give or take 0.25, with the filter of the fixed rules and without it, and toy 97.4
+now uses 4,000. The longer waking stretch doesn't bias the share. So the implied null of a half was right, the measured 57 % (95 % range 52 to 61) is a
+real excess, and a small one. The verdict doesn't change: the mark was 60 % and +20 %, and the size is +4 % (1 to 6).
+
+## 2a. Four more, found in version 1.17.1
+
+- **Rival 6 was checked with the wrong signal.** The rules ask for a made-up series whose time constant rises along the descent. Toy 97.4 compared a steady
+  20 ms with a steady 60 ms and left out the 1 to 45 Hz filter. It gave +193 %. Done as the rules say, a climb from 20 to 60 ms in the last minute reads
+  +78 % and passes the 20 % mark in every run, so the method does see a real slowing of that size. It passes a climb to 30 ms in 69 % of runs and a climb to
+  24 ms in 13 %, and it reads +3 % when a 10 Hz rhythm comes to last three times longer.
+- **The quarter period was wrong.** One steady rhythm of frequency f crosses 1/e at 0.190 / f, not 0.250 / f. The measured times did not change.
+  `code/estimator.py` is left as it was run, and still prints the quarter period.
+- **Following the spectrum proves no rhythm.** Signals with a recovery time and no rhythm follow it at Spearman -1.00. The measure can't tell the two apart,
+  which is why it can't carry the test. That it *is* a frequency was never shown.
+- **The dose was moved the wrong way on the way up.** A late monitor is late both times, so the dose should be read earlier on both limbs, and `code/lag.py` reads
+  it later coming up. Read earlier both times, the hysteresis at 75 s is -0.08 ug/mL and not +0.03, and the median delay that removes it 66 s and not 67.
 
 ## 3. What was not pre-registered at all
 

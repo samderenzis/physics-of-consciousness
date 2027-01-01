@@ -49,11 +49,11 @@ What the agreement is worth is this. Two people reached the same description fro
 
 The hypothesis has two halves, instant and at any distance, and they do different work. The instant half is what creates the causal loop, and a preferred frame buys it off. The second half, no fall-off with separation, turns out to be the stronger constraint, and it rules things out without any appeal to shielding, to noise or to the strength of the coupling.
 
-- **[E]** **No local field in 3+1 dimensions can do it, for any mass and any coupling.** A local quadratic Lagrangian gives a static potential that is the Green's function of $(\nabla^2-m^2)$, so $V(r)\propto e^{-mr}/r$, and the massless limit is the most slowly falling case there is. Across the Earth's diameter against a one-metre baseline the potential ratio is at best $7.8\times10^{-8}$, which is exactly $1/r$, and the intensity ratio $6.2\times10^{-15}$ (toy 22.3, **Derived here**). A coupling constant multiplies both ends of a ratio and cannot change it, and a mass only makes the fall-off faster, so there is no field to be found by looking harder. This is stronger than the fall-off row above, which rules out ordinary fields: it rules out all of them.
-- **[E]** **Energy conservation closes the same door independently.** Holding the received intensity fixed from one metre out to the Earth's diameter needs the emitted power to rise by $1.6\times10^{14}$, which from a 20 W brain is $3.3\times10^{15}$ W (toy 22.3, **Derived here**). F3 therefore excludes a carrier at terrestrial range before the signal-to-noise argument in toy 22.3 is reached, and excludes it by fourteen orders of magnitude rather than marginally.
+- **[E]** **No ordinary field can do it, for any mass and any coupling.** Ordinary means four things: local, free (quadratic in the field, with two derivatives), still, and spreading through open space in 3+1 dimensions from a source of finite size. A Lagrangian like that gives a static potential that is the Green's function of $(\nabla^2-m^2)$, so $V(r)\propto e^{-mr}/r$, and the massless limit is the most slowly falling case there is. Across the Earth's diameter against a one-metre baseline the potential ratio is at best $7.8\times10^{-8}$, which is exactly $1/r$, and the intensity ratio $6.2\times10^{-15}$ (toy 22.3, **Derived here**). A coupling constant multiplies both ends of a ratio and cannot change it, and a mass only makes the fall-off faster, so there is no field of this kind to be found by looking harder. **What it doesn't cover.** A field that is held in a tube or along a wire keeps its force at any distance, and so does one that acts on itself, as the strong force does between quarks, or one ruled by four derivatives (toy 22.3). Nothing of the sort has been found between two heads, and a guide could be looked for and cut. That is missing evidence and not a proof.
+- **[E]** **Energy conservation closes the same door for anything that spreads.** It rests on the same open space, so it isn't a second proof. Holding the received intensity fixed from one metre out to the Earth's diameter needs the emitted power to rise by $1.6\times10^{14}$, which from a 20 W brain is $3.3\times10^{15}$ W (toy 22.3, **Derived here**). F3 therefore excludes a carrier that spreads evenly at terrestrial range before the signal-to-noise argument in toy 22.3 is reached, and excludes it by fourteen orders of magnitude rather than marginally.
 - **[E]** **A new infinite-range force coupling to matter is already bounded.** Any such force would in general couple differently to different materials and show up as a violation of the equivalence principle. MICROSCOPE's final result bounds the Eötvös parameter for titanium against platinum to $[-1.5\pm2.3\ (\text{stat})\pm1.5\ (\text{syst})]\times10^{-15}$ (Touboul et al. 2022). That does not exclude a force coupling to something other than mass or composition, but it does mean a new long-range coupling to ordinary matter is not waiting to be noticed.
-- **[P]** **So separation is the sharpest handle an experiment has.** Every field reading predicts about $10^{14}$ times less signal power across the Earth than across a room, and every shared-mode reading predicts exactly none. No other feature of the hypothesis separates its candidate mechanisms by fourteen orders of magnitude. An experiment that runs the same protocol at one metre, at a few kilometres and at a few thousand kilometres, with the same pairs, decides between the two families whatever the hit rate turns out to be, and does so even if the effect is as small as section 13's 0.0178 bits per trial.
-- **[S]** **What is left is a mechanism in which nothing travels.** Every candidate that survives the first two points is one where distance is not a parameter of the mechanism at all: a shared mode, a preferred-frame link, a correlation, or a spacetime in which separation is not fundamental. Those are the readings the rest of this section works through, and they are speculative in every case.
+- **[P]** **So separation is the sharpest handle an experiment has.** Every reading in which a field spreads predicts about $10^{14}$ times less signal power across the Earth than across a room, and every shared-mode reading predicts exactly none. No other feature of the hypothesis separates its candidate mechanisms by fourteen orders of magnitude. An experiment that runs the same protocol at one metre, at a few kilometres and at a few thousand kilometres, with the same pairs, decides between the two families whatever the hit rate turns out to be, and does so even if the effect is as small as section 13's 0.0178 bits per trial.
+- **[S]** **What is left is a mechanism in which nothing travels.** Guided and self-pulling fields aside, every candidate that survives the first two points is one where distance is not a parameter of the mechanism at all: a shared mode, a preferred-frame link, a correlation, or a spacetime in which separation is not fundamental. Those are the readings the rest of this section works through, and they are speculative in every case.
 
 **A correlation stronger than quantum is not free either.** The fifth option below, correlation without signalling, is often described as consistent with all physics. That is true only if the correlation is exactly as strong as quantum mechanics allows, in which case it carries no usable message and is not telepathy. If it is stronger, two published results bite. Van Dam (2013) showed that maximally strong non-signalling correlations make every distributed computation solvable with one bit of communication, which is a free lunch nobody expects to find. Pawłowski et al. (2009) proposed information causality, that $m$ transmitted bits may yield at most $m$ bits of gain, and showed that it is respected by classical and quantum physics and violated by stronger-than-quantum correlations, and that it picks out the quantum bound. So the correlation-only reading faces a dilemma: at quantum strength it cannot carry the effect, and beyond quantum strength it carries consequences in computer science that have nothing to do with minds.
 
@@ -245,7 +245,7 @@ The comparison above maps each framework to a measurement. Several of those meas
 | Large extra dimensions (leakage) | a force leaking into a bulk | the same paper | nothing: a leaking force would also fall faster, not slower |
 | Signalling quantum mechanics | a non-linear term in the evolution | any non-linear contribution to the ⁹Be⁺ nuclear spin energy below $2.4\times10^{-20}$ eV, which is 5.8 µHz (Bollinger et al. 1991) | a term too small to carry a message, plus Abrams and Lloyd's computational absurdity |
 | A preferred frame | superluminal influence with a finite speed | above $10^4\ c$ from Salart et al. (2008), above $1.38\times10^4\ c$ from Yin et al. (2013) | seen from a frame moving at the Earth's $369.82$ km/s, any influence faster than $811\ c$ arrives before it left (toy 22.1) |
-| The mind as a field | a field that does not fall off and is not shielded | the study's own fall-off result, 1/r at best for every mass and coupling (toy 22.3) | nothing, independent of any experiment |
+| The mind as a field | a field that does not fall off and is not shielded | the study's own fall-off result, 1/r at best for every mass and coupling of a free field in open space (toy 22.3) | nothing for a free field, whatever an experiment says; a guided one, or one that acts on itself, would have to be found first |
 | Nonlocal hidden variables | departure from quantum equilibrium | no direct laboratory bound found; by a simple estimate the departure dies away in about one crossing time, and up to some hundreds of times slower in simulations with few energy states (Towler, Russell & Valentini 2012), a picosecond or so for atoms at body heat | open, at a price: the departure would have to be renewed some $5\times10^{14}$ times in one session (section 41). Protocol A of section 62 still tests it |
 | Retrocausality with a consistency rule | a loop that closes | no direct laboratory bound found | open, and the cheapest thing to test, at 20 trials (toy 62.1) |
 | Holographic or emergent spacetime | distance not fundamental | no laboratory bound at this scale | open and, as far as the study can see, untestable here |
@@ -297,7 +297,7 @@ This section and the next one on the subject, [section 62](62-testing-instant-te
 | Rank | The objection | Its number | What would overturn it |
 | --- | --- | --- | --- |
 | 1 | Causal order: an instant link closes a loop | no quantity at all, it is a contradiction; the loop closes anywhere on Earth for every lead in the Libet and Soon record (toy 62.2) | a preferred frame, which must then exceed $811\ c$ and leaves a sidereal timing signature (toy 22.1) |
-| 2 | Fall-off: no local field is distance independent | $1/r$ at best for every mass and coupling, which is $6.2\times10^{-15}$ in intensity from a metre to the antipodes (toy 22.3) | nothing travelling at all, which means abandoning the carrier reading rather than weakening it |
+| 2 | Fall-off: no free field in open space is distance independent | $1/r$ at best for every mass and coupling, which is $6.2\times10^{-15}$ in intensity from a metre to the antipodes (toy 22.3) | nothing travelling at all, which means abandoning the carrier reading rather than weakening it, or a field that is guided or acts on itself |
 | 3 | No-signalling: entanglement cannot carry a message | exact in quantum theory; a non-linear term is bounded below $2.4\times10^{-20}$ eV in ⁹Be⁺ (Bollinger et al. 1991) | a signalling extension, which also solves NP-complete problems in polynomial time (Abrams & Lloyd 1998) |
 | 4 | Range: no known force reaches | the weak force reaches $2.5\times10^{-18}$ m, and any gravitational-strength Yukawa under 38.6 µm (Lee et al. 2020) | a new force weaker than gravitational strength, which then cannot carry the signal either |
 | 5 | Shielding: a screened room makes no difference | 0.2 dB off a 10 Hz field through 0.5 mm of copper (toy 62.3), so most published nulls tested radio | a shield with a published spectrum covering 10 and 40 Hz, which nobody has reported |
@@ -845,16 +845,20 @@ and a thin copper cage does not block 10 Hz magnetic fields, so "shielding
 stops it" is not a test of a literal brain-rhythm carrier either.
 
 A second block takes the distance-independence assumption on its own and
-asks whether any field at all could satisfy it. In 3+1 dimensions a local
-quadratic field has the Yukawa Green's function, so a static source gives
+asks whether a field of the ordinary kind could satisfy it. Ordinary means
+four things: local, free (quadratic in the field, with two derivatives), still,
+and spreading through open space in 3+1 dimensions. Such a field
+has the Yukawa Green's function, so a static source of finite size gives
 V(r) = (g^2/4 pi) exp(-m r) / r for mass m, and the massless limit is the
 most slowly falling case there is. The toy shows that the ratio between
 1 m and 10,000 km is at best 1e-7 in potential and 1e-14 in intensity, for
 every mass and every coupling, and that holding the received intensity
 fixed across that range would need 1e14 times the emitted power, which for
 a 20 W brain is 2e15 W. Distance independence therefore rules out every
-local field mediator outright, not merely the electromagnetic one, and it
+mediator of that kind, not merely the electromagnetic one, and it
 does so without any appeal to shielding or to the strength of the coupling.
+It doesn't rule out a field that breaks one of the four conditions, and a third
+block shows what that does. Until version 1.17.1 this page said "every local field".
 
 The other carriers and the receiving end are in toy 22.4, what the published bounds
 leave is in toy 22.5, and what a shield removes is in toy 62.3.
@@ -884,7 +888,7 @@ def yukawa(r, m_inv):
 
     m_inv is the field's Compton wavelength 1/m in metres; None means massless.
     This is the Green's function of (nabla^2 - m^2), so it is what any local
-    quadratic Lagrangian gives, whatever the coupling strength.
+    quadratic Lagrangian with two derivatives gives, whatever the coupling strength.
     """
     return np.exp(0.0 if m_inv is None else -r / m_inv) / r
 
@@ -903,7 +907,7 @@ def falloff_block():
         "the massless case must be the slowest fall-off available"
     assert abs(best - R_NEAR / R_FAR) < 1e-12, "the massless case is exactly 1/r"
     print(f"The best any mass can do is {best:.3e}, which is 1/r. No coupling strength changes a "
-          f"ratio, so no local field in 3+1 dimensions is distance independent.")
+          f"ratio, so no free, still field that spreads through open space is distance independent.")
     need = (R_FAR / R_NEAR) ** 2
     print(f"To hold the received intensity fixed from {R_NEAR:.0f} m out to {R_FAR / 1e3:.0f} km, the "
           f"emitted power has to rise by {need:.2e}. From a {P_BRAIN:.0f} W brain that is "
@@ -914,6 +918,20 @@ def falloff_block():
           f"{need:.0e} times less signal power across the Earth than across a room, and a shared mode "
           "predicts exactly none.")
     return best, need
+
+
+def exceptions_block():
+    """Local fields that break one condition, and how their force changes from 1 m to the far side of the Earth."""
+    ratio = R_FAR / R_NEAR
+    print("\nwhat the argument needs: the same span, for local fields that break one of its conditions")
+    for name, force in (("free, in open space (the case above)", ratio ** -2.0),
+                        ("held in a sheet, two dimensions", ratio ** -1.0),
+                        ("held in a tube or along a wire", ratio ** 0.0),
+                        ("acts on itself, as the strong force does between quarks", ratio ** 0.0),
+                        ("ruled by four derivatives and not two", ratio ** 0.0)):
+        print(f"  {name:56s} force falls to {force:.1e} of itself")
+    print("so a field needn't fade if something guides it or if it pulls on itself. Nobody has found either")
+    print("between two heads, and a guide could be cut. That is a gap in evidence and not a theorem")
 
 
 def force_block():
@@ -965,6 +983,7 @@ def main(quick=False):
         delays = " ".join(f"{L / C:20.3g}" for L in DIST.values())
         print(f"{name:16s} {lam:11.3g} {ratio:12.2e} {d:14.3g} {f:10.3g} {delays}")
     falloff_block()
+    exceptions_block()
     force_block()
     landauer_block()
     print("Same dipole at 40 Hz radiates", f"{radiated_power(40):.2e} W; thermal noise in 40 Hz is {KB * T_BODY * 40:.2e} W")
@@ -998,9 +1017,18 @@ Can any local field be distance independent? Ratio of the static potential at 12
   Compton wavelength 1e9 m       7.749e-08   (intensity ratio 6.004e-15)
   Compton wavelength 1e7 m       2.195e-08   (intensity ratio 4.817e-16)
   Compton wavelength 1e3 m       0.000e+00   (intensity ratio 0.000e+00)
-The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no local field in 3+1 dimensions is distance independent.
+The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no free, still field that spreads through open space is distance independent.
 To hold the received intensity fixed from 1 m out to 12742 km, the emitted power has to rise by 1.62e+14. From a 20 W brain that is 3.25e+15 W, so energy conservation alone (F3) excludes a carrier at that range before shielding or noise is considered.
 Only a mechanism in which nothing propagates through space is left, which is what makes separation the sharpest experimental handle on the hypothesis: a field mediator predicts 2e+14 times less signal power across the Earth than across a room, and a shared mode predicts exactly none.
+
+what the argument needs: the same span, for local fields that break one of its conditions
+  free, in open space (the case above)                     force falls to 6.2e-15 of itself
+  held in a sheet, two dimensions                          force falls to 7.8e-08 of itself
+  held in a tube or along a wire                           force falls to 1.0e+00 of itself
+  acts on itself, as the strong force does between quarks  force falls to 1.0e+00 of itself
+  ruled by four derivatives and not two                    force falls to 1.0e+00 of itself
+so a field needn't fade if something guides it or if it pulls on itself. Nobody has found either
+between two heads, and a guide could be cut. That is a gap in evidence and not a theorem
 
 what the known forces could reach, from their carriers' masses alone
 carrier                           rest energy          range
@@ -1033,7 +1061,7 @@ Same dipole at 40 Hz radiates 7.02e-28 W; thermal noise in 40 Hz is 1.71e-19 W
 
 ![one candidate, an ordinary carrier at some frequency: what it would imply](../figures/22_instant_telepathy_physics/03_carrier_candidates.png)
 
-*Limits:* Dipole radiation formula used formally at all frequencies; a brain does not radiate at radio, microwave or optical frequencies this way. The fall-off block compares a Yukawa potential at two radii, so it rules out a static local field in three space dimensions and says nothing about a mechanism in which nothing propagates; the power figure scales the whole 20 W brain budget and so is an upper bound on what a carrier could cost, not an estimate of one. The force ranges follow from the carriers' rest energies alone and ignore the couplings, so they bound the reach and not the strength; the gravity figure takes a 1 g redistribution inside a head, which is generous, and compares the acceleration with the receiver's own weight rather than with any instrument; the extra-dimension exponents are the short-range form, below the compactification scale.
+*Limits:* Dipole radiation formula used formally at all frequencies; a brain does not radiate at radio, microwave or optical frequencies this way. The fall-off block compares a Yukawa potential at two radii, so it rules out a still, free field spreading through open space from a source of finite size, and not one that is guided or that acts on itself, and it says nothing about a mechanism in which nothing propagates; the power figure scales the whole 20 W brain budget and so is an upper bound on what a carrier could cost, not an estimate of one. The force ranges follow from the carriers' rest energies alone and ignore the couplings, so they bound the reach and not the strength; the gravity figure takes a 1 g redistribution inside a head, which is generous, and compares the acceleration with the receiver's own weight rather than with any instrument; the extra-dimension exponents are the short-range form, below the compactification scale.
 
 </details>
 

@@ -82,7 +82,7 @@ $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the p
 
 **The idea.** When two things pull on each other they settle and stop. When one chases while the other flees they never settle: they go round. In physics the switch between the two is sudden **[E]** (Fruchart et al. 2021). The theory says awareness begins at that switch, when steering beats pulling.
 
-**Formula.** For two linked rhythms with pull $q$ and one-way steer $a$ (both per second), the rate of turning is
+**Formula.** For two linked parts that each fade by themselves, with pull $q$ and one-way steer $a$ (both per second, the linear pair of toy 57.3 and not two rhythms linked by sines), the rate of turning is
 
 $$\Omega=\sqrt{a^2-q^2}\ \ (a>q),\qquad \Omega=0\ \ (a\le q)$$
 

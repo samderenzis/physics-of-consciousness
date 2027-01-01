@@ -13,3 +13,9 @@ Twelve known formulas, each with one new term
   combination                     82            82 same   after 0.3 s, 82 regions count as 3.1
   feeling                          0             0 same   with a turning term of 0.5 a day leaves +0.57
   scale of cause                   1             1 same   with a fixed cost of 100 cells the best unit has 37 cells
+
+  the best unit follows the price chosen for it, and is no forecast about brains:
+    7 cells at 10, 15 cells at 30, 37 cells at 100, 85 cells at 300, 225 cells at 1,000
+    at 100, if the cost grows as the 0.8th power of the size it is 93, and as the 1.2th, 20
+  two agents that never meet, a 30 % share from a common source, agree (50 % is luck):
+    own draws 50%, same draw, own moments 55%, same moment 70%

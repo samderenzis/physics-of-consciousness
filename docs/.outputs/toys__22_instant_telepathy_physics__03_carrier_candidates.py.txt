@@ -9,9 +9,18 @@ Can any local field be distance independent? Ratio of the static potential at 12
   Compton wavelength 1e9 m       7.749e-08   (intensity ratio 6.004e-15)
   Compton wavelength 1e7 m       2.195e-08   (intensity ratio 4.817e-16)
   Compton wavelength 1e3 m       0.000e+00   (intensity ratio 0.000e+00)
-The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no local field in 3+1 dimensions is distance independent.
+The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no free, still field that spreads through open space is distance independent.
 To hold the received intensity fixed from 1 m out to 12742 km, the emitted power has to rise by 1.62e+14. From a 20 W brain that is 3.25e+15 W, so energy conservation alone (F3) excludes a carrier at that range before shielding or noise is considered.
 Only a mechanism in which nothing propagates through space is left, which is what makes separation the sharpest experimental handle on the hypothesis: a field mediator predicts 2e+14 times less signal power across the Earth than across a room, and a shared mode predicts exactly none.
+
+what the argument needs: the same span, for local fields that break one of its conditions
+  free, in open space (the case above)                     force falls to 6.2e-15 of itself
+  held in a sheet, two dimensions                          force falls to 7.8e-08 of itself
+  held in a tube or along a wire                           force falls to 1.0e+00 of itself
+  acts on itself, as the strong force does between quarks  force falls to 1.0e+00 of itself
+  ruled by four derivatives and not two                    force falls to 1.0e+00 of itself
+so a field needn't fade if something guides it or if it pulls on itself. Nobody has found either
+between two heads, and a guide could be cut. That is a gap in evidence and not a theorem
 
 what the known forces could reach, from their carriers' masses alone
 carrier                           rest energy          range

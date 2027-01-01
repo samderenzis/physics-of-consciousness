@@ -102,6 +102,8 @@ def main(quick=False):
     far = 6.0
     mism = H0 + (1 - H0) * np.mean([0.5 * g * g / (g * g + (far + sd_matched * z) ** 2)
                                     for z in np.linspace(-3, 3, 601)] * 1)
+    print(f"  even a perfect match can't pass {hit_rate(1.0, 1e-4):.1%}, because the pattern swings back and forth"
+          " and on average half of it is at the other end")
     print(f"  pairs chosen 6 Hz apart should drop to {mism:.1%}")
     print(f"  trials an arm: matched against random pairs {n:.0f}; matched against mismatched {n_per_arm(matched, mism):.0f}")
     print(f"  if instead rhythm does not matter, all three arms stay at {H1:.0%}")

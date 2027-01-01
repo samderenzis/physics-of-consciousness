@@ -5,6 +5,7 @@ A. matched rhythm
   two strangers' rhythms differ by 4.16 Hz (SD), a matched pair's by 1.27 Hz
   the published 32% fixes the link at 0.71 Hz
   so the model must give matched pairs 42.6%, which is 0.106 bits a trial against 0.0178
+  even a perfect match can't pass 62.5%, because the pattern swings back and forth and on average half of it is at the other end
   pairs chosen 6 Hz apart should drop to 25.8%
   trials an arm: matched against random pairs 552; matched against mismatched 212
   if instead rhythm does not matter, all three arms stay at 32%

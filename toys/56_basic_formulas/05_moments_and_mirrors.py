@@ -5,6 +5,10 @@ Two more added terms, each with a number. If a moment costs something for every 
 held open, there is a best length: tau * ln(F0 / (price * tau)). And if each level of
 thinking about thinking keeps only a share M of what the level below knew, the ladder has
 a last rung: ln(d0 / d_min) / ln(1 / M).
+
+Both have edges. If the price is so high that price * tau reaches F0, settling never pays and the best moment
+is nought. The ladder has a last rung only for M between 0 and 1: at 1 it never ends, and above 1, which
+a ratio is free to reach, the formula says nothing.
 """
 import os
 import sys
@@ -16,28 +20,31 @@ from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
 def best_moment(price, tau=0.1, start=10.0):
     """Length of moment that costs least, seconds."""
-    return tau * np.log(start / (price * tau))
+    return tau * np.log(max(start / (price * tau), 1.0))
 
 
 def rungs(keep, d0=2.0, floor=0.5):
     """Levels of self-knowledge before it falls below what can be told from guessing."""
-    return np.log(d0 / floor) / np.log(1 / keep)
+    if keep <= 0 or d0 <= floor:
+        return 0.0
+    return np.log(d0 / floor) / np.log(1 / keep) if keep < 1 else np.inf
 
 
 def main(quick=False):
     print(toy_title(__file__), "\n")
     print("  price of felt time   best moment      price of felt time in slower tissue (tau 0.2 s)")
-    for p in (0.5, 1, 5, 20):
+    for p in (0.5, 1, 5, 20, 100):
         print(f"  {p:10.1f} nats/s {best_moment(p):12.2f} s {best_moment(p, tau=0.2):25.2f} s")
     print("\n  share kept per level   levels before guessing")
     for m in (0.5, 0.7, 0.8, 0.9):
         print(f"  {m:20.0%} {rungs(m):24.1f}")
+    print(f"  {1:20.0%} {'no last rung':>24s}" if np.isinf(rungs(1.0)) else "  wrong")
     print()
     if quick:
         return
     fig, ax = plt.subplots(1, 2, figsize=(11.5, 4.5))
     p = np.logspace(-0.5, 1.7, 100)
-    ax[0].semilogx(p, best_moment(p), color=BLUE, lw=2.4)
+    ax[0].semilogx(p, [best_moment(v) for v in p], color=BLUE, lw=2.4)
     ax[0].axhspan(0.2, 0.5, color=MUTED, alpha=0.12, lw=0)
     ax[0].text(0.36, 0.215, "0.2 to 0.5 s, the usual estimates", fontsize=9.5, color=MUTED)
     ax[0].set_xticks([0.5, 1, 5, 20])

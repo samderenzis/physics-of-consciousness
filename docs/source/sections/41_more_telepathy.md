@@ -44,6 +44,7 @@ $$\bar T=\frac{1}{2}\ \frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\ \bar 
 
 **Rare openings.** A fraction $f$ of trials fully open and marked as such carries $f\log_2k$ bits a trial.
 
+- $\bar T$ is an average over time. The pattern swings back and forth between the two, so a perfect match ($\delta=0$) gives $\bar T=\tfrac12$ and $h$ can't pass 62.5 % (toy 41.4). A link that went one way only would have no such ceiling, and is another model.
 - $B$: bandwidth, 100 Hz as in toy 13.2; $C$: rate in bits a second; $h$: four-choice hit rate; $k$: number of choices, or of partners in the bond.
 
 ### The sixteen models

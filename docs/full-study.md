@@ -1,6 +1,6 @@
 # Physics and the origin of consciousness: a working study
 
-**Working draft v1.17.0, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
+**Working draft v1.17.1, built 2027-01-01.** Not peer reviewed; see [How to cite this working draft](#how-to-cite-this-working-draft).
 
 [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 
@@ -2083,9 +2083,9 @@ If an idea of yours is not here, the nearest section is usually the one sharing 
 | adults remember past lives too | [96. Lives that leak](#96-lives-that-leak) | **Contested:** 2 to 10 % say so in surveys. Under hypnosis, most of it is what people were told to find |
 | people come back from near death remembering a past life | [96. Lives that leak](#96-lives-that-leak) | **Contested:** it is told, perhaps by 1 in 70. Nobody has counted it against people who came as close without an experience |
 | all my lives are happening at once | [96. Lives that leak](#96-lives-that-leak) | **Speculative:** then half of what leaks in should come from lives that haven't begun |
-| the mind switches off at a tipping point, the way water freezes | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries), and [5. Global neuronal workspace](#5-global-neuronal-workspace-gnw) | **Contested.** The study's own test of this was run on 1,460 surgeries and the slowing it predicts was not found: 4 % where 20 % was the mark |
+| the mind switches off at a tipping point, the way water freezes | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries), and [5. Global neuronal workspace](#5-global-neuronal-workspace-gnw) | **Contested.** The study's own test of this was run on 1,460 surgeries and the slowing it predicts missed its mark: 4 % where 20 % was the mark |
 | it takes more anaesthetic to go under than to wake up, so the brain resists changing state | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries), and [29. Altered states](#29-altered-states-psychedelics-meditation-sleep-and-dreams) | **Contested.** It does, by 2.5 ug/mL in 96 % of 600 patients, but reading the dose 75 s later wipes it out. In mice, corrected for brain concentration, it survives |
-| how fast the brain recovers from a knock can be read off a recording of it sitting still | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries) | **Established** that it cannot: on a resting signal the measure follows the rhythms, not the recovery (Spearman -0.85 with the centre of the power) |
+| how fast the brain recovers from a knock can be read off a recording of it sitting still | [97. The switch, tested on a thousand surgeries](#97-the-switch-tested-on-a-thousand-surgeries) | **Established** that one number can't do it: the usual measure is the spectrum in another form, so a slower recovery and a slower rhythm look the same |
 | the rushing sound and the life review are part of the same thing as the light | [40. New models for where the tunnel comes from](#40-new-models-for-where-the-tunnel-comes-from) | **Proposed here:** one wave crossing several maps in the brain would give all three |
 | the dark of the tunnel is just your sight closing in | [49. What a mind and a black hole could share](#49-what-a-mind-and-a-black-hole-could-share) | Mostly not: of 50 people losing side vision, none chose a picture with a black tunnel |
 | meditation can switch off the self and leave awareness | [43. What meditators perceive, and what it says about consciousness](#43-what-meditators-perceive-and-what-it-says-about-consciousness) | Contested, with interviews and a brain signal behind it |
@@ -2194,7 +2194,7 @@ If an idea of yours is not here, the nearest section is usually the one sharing 
 | thought is a measurable energy, force or radiation of its own | [11. Abandoned physics](#11-abandoned-and-fringe-physics-that-touched-on-mind) | Historical: looked for and not found |
 | the soul has a weight that can be measured | [11. Abandoned physics](#11-abandoned-and-fringe-physics-that-touched-on-mind) | Historical |
 | quantum entanglement lets minds signal each other | [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) | Ruled out by no-signalling, held fixed as F1 |
-| minds could be connected no matter how far apart they are | [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) | No local field can do it, for any mass or coupling; only a mechanism in which nothing travels is left, and that one carries no usable bits |
+| minds could be connected no matter how far apart they are | [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) | No ordinary field can do it, for any mass or coupling, if it spreads through open space. What is left is a mechanism in which nothing travels, which carries no usable bits, or a field that is guided or acts on itself, which nobody has found between heads |
 | a wormhole or extra dimension could be the shortcut between two minds | [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) | Speculative, and not actually distance independent: a shortcut has its own length, so it predicts a fixed latency that timing could find |
 | distance is not really fundamental, so being far apart need not matter | [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) | Speculative; the one worked example reproduces ordinary locality, and nothing in it singles out brains |
 | quantum mechanics might be slightly wrong in a way that allows signals | [22. Instant telepathy: what physics would need](#22-if-telepathy-worked-instantly-at-any-distance-what-physics-would-need) | Speculative; the same change would make hard computing problems easy, and atomic physics already bounds it at 5.8 µHz |
@@ -2687,7 +2687,7 @@ The **evidence grade** says what kind of record stands behind it, and it is the 
 | **Expert statement** | A signed declaration or consensus statement by named researchers, not a measurement. |
 | **First-person report** | Something a person reports having noticed, their own or another's. It can establish that an experience was had and what it was like, and it is often the first notice anyone takes of a thing worth measuring. It cannot by itself choose between explanations of that experience, because memory reorganises around what happened next and near misses go unrecorded. A report made before the outcome was known, dated, with its confidence and its misses, carries more than one made after. |
 
-Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 538 graded lines, 351 of them in the evidence lists, and 26 lines reporting an absence, with 112 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
+Every piece of evidence listed under a section's own heading carries its grade, so the kind of record behind it can be read off without opening the sources. There the grade opens the line, ahead of the status label, so a reader can run an eye down the column. Elsewhere in a section a graded line closes with its grade instead, because those lines open with a point of their own and the grade applies to the working inside them. A line that reports an absence of evidence carries no grade, because there is no record to grade. The gate `tools/check_grades.py` reads a grade in either place, so none escapes the cross-check against the claims table: 539 graded lines, 352 of them in the evidence lists, and 26 lines reporting an absence, with 112 sources graded in both places. A test holds those four numbers to the gate's own tally, so the sentence cannot drift.
 
 The two come apart, and the gaps are the interesting part. A claim can be Established as physics and rest on a single peer-reviewed measurement in biology. The xenon-isotope result in section 31 is the sharpest case: a peer-reviewed measurement, never repeated, load-bearing for sections 1 and 12, and labelled Contested because the paper does not say whether its ± are deviations or standard errors, and on the second reading the comparison it actually measured falls short of significance.
 
@@ -23893,7 +23893,7 @@ The common thread is that the frameworks that stay consistent with relativity al
 ### Extrapolated properties: implications if it were true
 
 - **[P]** Physics would need a new interaction outside the Standard Model, or a preferred frame, or a revision of quantum mechanics' statistical structure.
-- **[P]** Information theory sets a scale: at 0.0178 bits per trial, a one-byte message would take about 450 trials, so even a real effect would be a weak channel unless the hit rate rose sharply with tuning. Section 41 (idea 6) puts a number on that: if random pairs score 32 % because some of their alpha rhythms happen to match, matched pairs must reach 42.6 % and pairs 6 Hz apart fall to 25.8 %, which 212 sessions an arm would show (toy 41.4).
+- **[P]** Information theory sets a scale: at 0.0178 bits per trial, a one-byte message would take about 450 trials, so even a real effect would be a weak channel unless the hit rate rose sharply with tuning. Section 41 (idea 6) puts a number on that: if random pairs score 32 % because some of their alpha rhythms happen to match, matched pairs must reach 42.6 % and pairs 6 Hz apart fall to 25.8 %, which 212 sessions an arm would show (toy 41.4). In that version even a perfect match can't pass 62.5 %, because it averages over time an exchange that swings back and forth, so on average half of the pattern is at the other end.
 - **[P]** Consciousness-first and panpsychist views (sections 7 and 9) would gain a strong argument; purely local brain theories (sections 4, 5 and 6) would need extension.
 - **[P]** Privacy and security would be affected if a receiver could act without a sender's cooperation.
 
@@ -28406,11 +28406,11 @@ What the agreement is worth is this. Two people reached the same description fro
 
 The hypothesis has two halves, instant and at any distance, and they do different work. The instant half is what creates the causal loop, and a preferred frame buys it off. The second half, no fall-off with separation, turns out to be the stronger constraint, and it rules things out without any appeal to shielding, to noise or to the strength of the coupling.
 
-- **[E]** **No local field in 3+1 dimensions can do it, for any mass and any coupling.** A local quadratic Lagrangian gives a static potential that is the Green's function of $(\nabla^2-m^2)$, so $V(r)\propto e^{-mr}/r$, and the massless limit is the most slowly falling case there is. Across the Earth's diameter against a one-metre baseline the potential ratio is at best $7.8\times10^{-8}$, which is exactly $1/r$, and the intensity ratio $6.2\times10^{-15}$ (toy 22.3, **Derived here**). A coupling constant multiplies both ends of a ratio and cannot change it, and a mass only makes the fall-off faster, so there is no field to be found by looking harder. This is stronger than the fall-off row above, which rules out ordinary fields: it rules out all of them.
-- **[E]** **Energy conservation closes the same door independently.** Holding the received intensity fixed from one metre out to the Earth's diameter needs the emitted power to rise by $1.6\times10^{14}$, which from a 20 W brain is $3.3\times10^{15}$ W (toy 22.3, **Derived here**). F3 therefore excludes a carrier at terrestrial range before the signal-to-noise argument in toy 22.3 is reached, and excludes it by fourteen orders of magnitude rather than marginally.
+- **[E]** **No ordinary field can do it, for any mass and any coupling.** Ordinary means four things: local, free (quadratic in the field, with two derivatives), still, and spreading through open space in 3+1 dimensions from a source of finite size. A Lagrangian like that gives a static potential that is the Green's function of $(\nabla^2-m^2)$, so $V(r)\propto e^{-mr}/r$, and the massless limit is the most slowly falling case there is. Across the Earth's diameter against a one-metre baseline the potential ratio is at best $7.8\times10^{-8}$, which is exactly $1/r$, and the intensity ratio $6.2\times10^{-15}$ (toy 22.3, **Derived here**). A coupling constant multiplies both ends of a ratio and cannot change it, and a mass only makes the fall-off faster, so there is no field of this kind to be found by looking harder. **What it doesn't cover.** A field that is held in a tube or along a wire keeps its force at any distance, and so does one that acts on itself, as the strong force does between quarks, or one ruled by four derivatives (toy 22.3). Nothing of the sort has been found between two heads, and a guide could be looked for and cut. That is missing evidence and not a proof.
+- **[E]** **Energy conservation closes the same door for anything that spreads.** It rests on the same open space, so it isn't a second proof. Holding the received intensity fixed from one metre out to the Earth's diameter needs the emitted power to rise by $1.6\times10^{14}$, which from a 20 W brain is $3.3\times10^{15}$ W (toy 22.3, **Derived here**). F3 therefore excludes a carrier that spreads evenly at terrestrial range before the signal-to-noise argument in toy 22.3 is reached, and excludes it by fourteen orders of magnitude rather than marginally.
 - **[E]** **A new infinite-range force coupling to matter is already bounded.** Any such force would in general couple differently to different materials and show up as a violation of the equivalence principle. MICROSCOPE's final result bounds the Eötvös parameter for titanium against platinum to $[-1.5\pm2.3\ (\text{stat})\pm1.5\ (\text{syst})]\times10^{-15}$ (Touboul et al. 2022). That does not exclude a force coupling to something other than mass or composition, but it does mean a new long-range coupling to ordinary matter is not waiting to be noticed.
-- **[P]** **So separation is the sharpest handle an experiment has.** Every field reading predicts about $10^{14}$ times less signal power across the Earth than across a room, and every shared-mode reading predicts exactly none. No other feature of the hypothesis separates its candidate mechanisms by fourteen orders of magnitude. An experiment that runs the same protocol at one metre, at a few kilometres and at a few thousand kilometres, with the same pairs, decides between the two families whatever the hit rate turns out to be, and does so even if the effect is as small as section 13's 0.0178 bits per trial.
-- **[S]** **What is left is a mechanism in which nothing travels.** Every candidate that survives the first two points is one where distance is not a parameter of the mechanism at all: a shared mode, a preferred-frame link, a correlation, or a spacetime in which separation is not fundamental. Those are the readings the rest of this section works through, and they are speculative in every case.
+- **[P]** **So separation is the sharpest handle an experiment has.** Every reading in which a field spreads predicts about $10^{14}$ times less signal power across the Earth than across a room, and every shared-mode reading predicts exactly none. No other feature of the hypothesis separates its candidate mechanisms by fourteen orders of magnitude. An experiment that runs the same protocol at one metre, at a few kilometres and at a few thousand kilometres, with the same pairs, decides between the two families whatever the hit rate turns out to be, and does so even if the effect is as small as section 13's 0.0178 bits per trial.
+- **[S]** **What is left is a mechanism in which nothing travels.** Guided and self-pulling fields aside, every candidate that survives the first two points is one where distance is not a parameter of the mechanism at all: a shared mode, a preferred-frame link, a correlation, or a spacetime in which separation is not fundamental. Those are the readings the rest of this section works through, and they are speculative in every case.
 
 **A correlation stronger than quantum is not free either.** The fifth option below, correlation without signalling, is often described as consistent with all physics. That is true only if the correlation is exactly as strong as quantum mechanics allows, in which case it carries no usable message and is not telepathy. If it is stronger, two published results bite. Van Dam (2013) showed that maximally strong non-signalling correlations make every distributed computation solvable with one bit of communication, which is a free lunch nobody expects to find. Pawłowski et al. (2009) proposed information causality, that $m$ transmitted bits may yield at most $m$ bits of gain, and showed that it is respected by classical and quantum physics and violated by stronger-than-quantum correlations, and that it picks out the quantum bound. So the correlation-only reading faces a dilemma: at quantum strength it cannot carry the effect, and beyond quantum strength it carries consequences in computer science that have nothing to do with minds.
 
@@ -28602,7 +28602,7 @@ The comparison above maps each framework to a measurement. Several of those meas
 | Large extra dimensions (leakage) | a force leaking into a bulk | the same paper | nothing: a leaking force would also fall faster, not slower |
 | Signalling quantum mechanics | a non-linear term in the evolution | any non-linear contribution to the ⁹Be⁺ nuclear spin energy below $2.4\times10^{-20}$ eV, which is 5.8 µHz (Bollinger et al. 1991) | a term too small to carry a message, plus Abrams and Lloyd's computational absurdity |
 | A preferred frame | superluminal influence with a finite speed | above $10^4\ c$ from Salart et al. (2008), above $1.38\times10^4\ c$ from Yin et al. (2013) | seen from a frame moving at the Earth's $369.82$ km/s, any influence faster than $811\ c$ arrives before it left (toy 22.1) |
-| The mind as a field | a field that does not fall off and is not shielded | the study's own fall-off result, 1/r at best for every mass and coupling (toy 22.3) | nothing, independent of any experiment |
+| The mind as a field | a field that does not fall off and is not shielded | the study's own fall-off result, 1/r at best for every mass and coupling of a free field in open space (toy 22.3) | nothing for a free field, whatever an experiment says; a guided one, or one that acts on itself, would have to be found first |
 | Nonlocal hidden variables | departure from quantum equilibrium | no direct laboratory bound found; by a simple estimate the departure dies away in about one crossing time, and up to some hundreds of times slower in simulations with few energy states (Towler, Russell & Valentini 2012), a picosecond or so for atoms at body heat | open, at a price: the departure would have to be renewed some $5\times10^{14}$ times in one session (section 41). Protocol A of section 62 still tests it |
 | Retrocausality with a consistency rule | a loop that closes | no direct laboratory bound found | open, and the cheapest thing to test, at 20 trials (toy 62.1) |
 | Holographic or emergent spacetime | distance not fundamental | no laboratory bound at this scale | open and, as far as the study can see, untestable here |
@@ -28654,7 +28654,7 @@ This section and the next one on the subject, [section 62](#62-testing-instant-t
 | Rank | The objection | Its number | What would overturn it |
 | --- | --- | --- | --- |
 | 1 | Causal order: an instant link closes a loop | no quantity at all, it is a contradiction; the loop closes anywhere on Earth for every lead in the Libet and Soon record (toy 62.2) | a preferred frame, which must then exceed $811\ c$ and leaves a sidereal timing signature (toy 22.1) |
-| 2 | Fall-off: no local field is distance independent | $1/r$ at best for every mass and coupling, which is $6.2\times10^{-15}$ in intensity from a metre to the antipodes (toy 22.3) | nothing travelling at all, which means abandoning the carrier reading rather than weakening it |
+| 2 | Fall-off: no free field in open space is distance independent | $1/r$ at best for every mass and coupling, which is $6.2\times10^{-15}$ in intensity from a metre to the antipodes (toy 22.3) | nothing travelling at all, which means abandoning the carrier reading rather than weakening it, or a field that is guided or acts on itself |
 | 3 | No-signalling: entanglement cannot carry a message | exact in quantum theory; a non-linear term is bounded below $2.4\times10^{-20}$ eV in ⁹Be⁺ (Bollinger et al. 1991) | a signalling extension, which also solves NP-complete problems in polynomial time (Abrams & Lloyd 1998) |
 | 4 | Range: no known force reaches | the weak force reaches $2.5\times10^{-18}$ m, and any gravitational-strength Yukawa under 38.6 µm (Lee et al. 2020) | a new force weaker than gravitational strength, which then cannot carry the signal either |
 | 5 | Shielding: a screened room makes no difference | 0.2 dB off a 10 Hz field through 0.5 mm of copper (toy 62.3), so most published nulls tested radio | a shield with a published spectrum covering 10 and 40 Hz, which nobody has reported |
@@ -29202,16 +29202,20 @@ and a thin copper cage does not block 10 Hz magnetic fields, so "shielding
 stops it" is not a test of a literal brain-rhythm carrier either.
 
 A second block takes the distance-independence assumption on its own and
-asks whether any field at all could satisfy it. In 3+1 dimensions a local
-quadratic field has the Yukawa Green's function, so a static source gives
+asks whether a field of the ordinary kind could satisfy it. Ordinary means
+four things: local, free (quadratic in the field, with two derivatives), still,
+and spreading through open space in 3+1 dimensions. Such a field
+has the Yukawa Green's function, so a static source of finite size gives
 V(r) = (g^2/4 pi) exp(-m r) / r for mass m, and the massless limit is the
 most slowly falling case there is. The toy shows that the ratio between
 1 m and 10,000 km is at best 1e-7 in potential and 1e-14 in intensity, for
 every mass and every coupling, and that holding the received intensity
 fixed across that range would need 1e14 times the emitted power, which for
 a 20 W brain is 2e15 W. Distance independence therefore rules out every
-local field mediator outright, not merely the electromagnetic one, and it
+mediator of that kind, not merely the electromagnetic one, and it
 does so without any appeal to shielding or to the strength of the coupling.
+It doesn't rule out a field that breaks one of the four conditions, and a third
+block shows what that does. Until version 1.17.1 this page said "every local field".
 
 The other carriers and the receiving end are in toy 22.4, what the published bounds
 leave is in toy 22.5, and what a shield removes is in toy 62.3.
@@ -29241,7 +29245,7 @@ def yukawa(r, m_inv):
 
     m_inv is the field's Compton wavelength 1/m in metres; None means massless.
     This is the Green's function of (nabla^2 - m^2), so it is what any local
-    quadratic Lagrangian gives, whatever the coupling strength.
+    quadratic Lagrangian with two derivatives gives, whatever the coupling strength.
     """
     return np.exp(0.0 if m_inv is None else -r / m_inv) / r
 
@@ -29260,7 +29264,7 @@ def falloff_block():
         "the massless case must be the slowest fall-off available"
     assert abs(best - R_NEAR / R_FAR) < 1e-12, "the massless case is exactly 1/r"
     print(f"The best any mass can do is {best:.3e}, which is 1/r. No coupling strength changes a "
-          f"ratio, so no local field in 3+1 dimensions is distance independent.")
+          f"ratio, so no free, still field that spreads through open space is distance independent.")
     need = (R_FAR / R_NEAR) ** 2
     print(f"To hold the received intensity fixed from {R_NEAR:.0f} m out to {R_FAR / 1e3:.0f} km, the "
           f"emitted power has to rise by {need:.2e}. From a {P_BRAIN:.0f} W brain that is "
@@ -29271,6 +29275,20 @@ def falloff_block():
           f"{need:.0e} times less signal power across the Earth than across a room, and a shared mode "
           "predicts exactly none.")
     return best, need
+
+
+def exceptions_block():
+    """Local fields that break one condition, and how their force changes from 1 m to the far side of the Earth."""
+    ratio = R_FAR / R_NEAR
+    print("\nwhat the argument needs: the same span, for local fields that break one of its conditions")
+    for name, force in (("free, in open space (the case above)", ratio ** -2.0),
+                        ("held in a sheet, two dimensions", ratio ** -1.0),
+                        ("held in a tube or along a wire", ratio ** 0.0),
+                        ("acts on itself, as the strong force does between quarks", ratio ** 0.0),
+                        ("ruled by four derivatives and not two", ratio ** 0.0)):
+        print(f"  {name:56s} force falls to {force:.1e} of itself")
+    print("so a field needn't fade if something guides it or if it pulls on itself. Nobody has found either")
+    print("between two heads, and a guide could be cut. That is a gap in evidence and not a theorem")
 
 
 def force_block():
@@ -29322,6 +29340,7 @@ def main(quick=False):
         delays = " ".join(f"{L / C:20.3g}" for L in DIST.values())
         print(f"{name:16s} {lam:11.3g} {ratio:12.2e} {d:14.3g} {f:10.3g} {delays}")
     falloff_block()
+    exceptions_block()
     force_block()
     landauer_block()
     print("Same dipole at 40 Hz radiates", f"{radiated_power(40):.2e} W; thermal noise in 40 Hz is {KB * T_BODY * 40:.2e} W")
@@ -29355,9 +29374,18 @@ Can any local field be distance independent? Ratio of the static potential at 12
   Compton wavelength 1e9 m       7.749e-08   (intensity ratio 6.004e-15)
   Compton wavelength 1e7 m       2.195e-08   (intensity ratio 4.817e-16)
   Compton wavelength 1e3 m       0.000e+00   (intensity ratio 0.000e+00)
-The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no local field in 3+1 dimensions is distance independent.
+The best any mass can do is 7.848e-08, which is 1/r. No coupling strength changes a ratio, so no free, still field that spreads through open space is distance independent.
 To hold the received intensity fixed from 1 m out to 12742 km, the emitted power has to rise by 1.62e+14. From a 20 W brain that is 3.25e+15 W, so energy conservation alone (F3) excludes a carrier at that range before shielding or noise is considered.
 Only a mechanism in which nothing propagates through space is left, which is what makes separation the sharpest experimental handle on the hypothesis: a field mediator predicts 2e+14 times less signal power across the Earth than across a room, and a shared mode predicts exactly none.
+
+what the argument needs: the same span, for local fields that break one of its conditions
+  free, in open space (the case above)                     force falls to 6.2e-15 of itself
+  held in a sheet, two dimensions                          force falls to 7.8e-08 of itself
+  held in a tube or along a wire                           force falls to 1.0e+00 of itself
+  acts on itself, as the strong force does between quarks  force falls to 1.0e+00 of itself
+  ruled by four derivatives and not two                    force falls to 1.0e+00 of itself
+so a field needn't fade if something guides it or if it pulls on itself. Nobody has found either
+between two heads, and a guide could be cut. That is a gap in evidence and not a theorem
 
 what the known forces could reach, from their carriers' masses alone
 carrier                           rest energy          range
@@ -29390,7 +29418,7 @@ Same dipole at 40 Hz radiates 7.02e-28 W; thermal noise in 40 Hz is 1.71e-19 W
 
 ![one candidate, an ordinary carrier at some frequency: what it would imply](../figures/22_instant_telepathy_physics/03_carrier_candidates.png)
 
-*Limits:* Dipole radiation formula used formally at all frequencies; a brain does not radiate at radio, microwave or optical frequencies this way. The fall-off block compares a Yukawa potential at two radii, so it rules out a static local field in three space dimensions and says nothing about a mechanism in which nothing propagates; the power figure scales the whole 20 W brain budget and so is an upper bound on what a carrier could cost, not an estimate of one. The force ranges follow from the carriers' rest energies alone and ignore the couplings, so they bound the reach and not the strength; the gravity figure takes a 1 g redistribution inside a head, which is generous, and compares the acceleration with the receiver's own weight rather than with any instrument; the extra-dimension exponents are the short-range form, below the compactification scale.
+*Limits:* Dipole radiation formula used formally at all frequencies; a brain does not radiate at radio, microwave or optical frequencies this way. The fall-off block compares a Yukawa potential at two radii, so it rules out a still, free field spreading through open space from a source of finite size, and not one that is guided or that acts on itself, and it says nothing about a mechanism in which nothing propagates; the power figure scales the whole 20 W brain budget and so is an upper bound on what a carrier could cost, not an estimate of one. The force ranges follow from the carriers' rest energies alone and ignore the couplings, so they bound the reach and not the strength; the gravity figure takes a 1 g redistribution inside a head, which is generous, and compares the acceleration with the receiver's own weight rather than with any instrument; the extra-dimension exponents are the short-range form, below the compactification scale.
 
 </details>
 
@@ -38741,6 +38769,7 @@ $$\bar T=\frac{1}{2}\ \frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\ \bar 
 
 **Rare openings.** A fraction $f$ of trials fully open and marked as such carries $f\log_2k$ bits a trial.
 
+- $\bar T$ is an average over time. The pattern swings back and forth between the two, so a perfect match ($\delta=0$) gives $\bar T=\tfrac12$ and $h$ can't pass 62.5 % (toy 41.4). A link that went one way only would have no such ceiling, and is another model.
 - $B$: bandwidth, 100 Hz as in toy 13.2; $C$: rate in bits a second; $h$: four-choice hit rate; $k$: number of choices, or of partners in the bond.
 
 ### The sixteen models
@@ -39592,6 +39621,8 @@ def main(quick=False):
     far = 6.0
     mism = H0 + (1 - H0) * np.mean([0.5 * g * g / (g * g + (far + sd_matched * z) ** 2)
                                     for z in np.linspace(-3, 3, 601)] * 1)
+    print(f"  even a perfect match can't pass {hit_rate(1.0, 1e-4):.1%}, because the pattern swings back and forth"
+          " and on average half of it is at the other end")
     print(f"  pairs chosen 6 Hz apart should drop to {mism:.1%}")
     print(f"  trials an arm: matched against random pairs {n:.0f}; matched against mismatched {n_per_arm(matched, mism):.0f}")
     print(f"  if instead rhythm does not matter, all three arms stay at {H1:.0%}")
@@ -39654,6 +39685,7 @@ A. matched rhythm
   two strangers' rhythms differ by 4.16 Hz (SD), a matched pair's by 1.27 Hz
   the published 32% fixes the link at 0.71 Hz
   so the model must give matched pairs 42.6%, which is 0.106 bits a trial against 0.0178
+  even a perfect match can't pass 62.5%, because the pattern swings back and forth and on average half of it is at the other end
   pairs chosen 6 Hz apart should drop to 25.8%
   trials an arm: matched against random pairs 552; matched against mismatched 212
   if instead rhythm does not matter, all three arms stay at 32%
@@ -69747,9 +69779,9 @@ $$\tau\frac{dx}{dt}=-x+S(wx+I-\theta)$$
 
 $$\tau\dot x=-x+S\big(w(1-b)\ x(t)+w\ b\ x(t-\Delta)+I-\theta\big)$$
 
-**Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). Any flash too short to meet its own echo dies: with six tenths travelling and answers 100 ms late, a flash must last 224 ms (toy 56.2).
+**Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). With six tenths travelling and answers 100 ms late, a flash must last 224 ms, so one that is over before its own echo comes back dies. That holds only while three tenths or more of the feedback travels. At two tenths the quick part holds the light by itself, and a flash of 75 ms lasts (toy 56.2).
 
-**If it is true.** Awareness is a thing meeting its own answer. The size of a brain sets the length of its *now*, bigger heads live in longer moments, and an unconscious flash is one that was gone before its answer came home. Shorten the wires and more of the world gets in.
+**If it is true,** and if most of the feedback does travel, awareness is a thing meeting its own answer. The size of a brain sets the length of its *now*, bigger heads live in longer moments, and an unconscious flash is one that was gone before its answer came home. Shorten the wires and more of the world gets in.
 
 **What is known.** Workspace models with delays between areas exist. Making the delay the thing that decides what is seen was not found in small searches.
 
@@ -69765,9 +69797,10 @@ $$\text{subject}=\arg\max_S\Phi(S)$$
 
 $$p(S)=\frac{\Phi(S)^\beta}{\sum_{S'}\Phi(S')^\beta},\qquad n_\text{subjects}=e^{-\sum p\ln p}$$
 
-- $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule.
+- $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule, except that wholes that tie for largest share equally.
+- *Limits.* No value may be below zero, which the integration measures of section 2 respect and some others don't. If every $\Phi$ is zero the formula is $0/0$ and says nothing; here that is read as no subject at all.
 
-**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally (toy 56.3).
+**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally. Crowds are its weak point. Let 100 lesser wholes, each a third as integrated, overlap the largest: it keeps 88 % at $\beta=6$ and 8 % at $\beta=2$. With 10,000 of them it keeps 7 % even at $\beta=6$ (toy 56.3). A brain holds far more overlapping sets than that, so a main you needs a $\beta$ that grows with the crowd, or a rule for which sets to count.
 
 **If it is true.** You share your head. There is a main you and fainter ones beside it, all the time, and $\beta$ says how faint. Hypnosis, multiple personalities, the feeling of arguing with yourself and the second voice in a split brain become changes in one number. It would also let one mind sit partly inside another.
 
@@ -69792,7 +69825,7 @@ $$\Gamma=\frac{E_G}{\hbar}\ (1+\kappa\ \Phi)$$
 
 **If it is true.** Mind would act on matter in the only place quantum theory leaves open, the moment of outcome. An integrated system would make the world definite faster than a pile of the same mass. That could be weighed: two equal quantum devices, one richly wired and one not, losing their quantum state at different speeds. It would be the first new law of physics with mind in it.
 
-**What it breaks.** Nothing until measured, but quantum devices of growing size show no such speeding, and their wiring is known. Others have tied collapse to integrated information (section 3). What is added here is the plain sum with gravity.
+**What it breaks.** That depends on what $\Phi$ is read from. If it belongs to the wiring and stays put, nothing until measured, though quantum devices of growing size show no such speeding, and their wiring is known. If it is worked out from the quantum state itself, the rate depends on the state, the rule is no longer linear, and rules like that in general let messages outrun light (section 22). The number also takes $E_G$ to grow in step with the count of tubulins. Others have tied collapse to integrated information (section 3). What is added here is the plain sum with gravity.
 
 ### 4. Linked rhythms
 
@@ -69803,7 +69836,7 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 - $\theta_i$: where rhythm $i$ is in its cycle. $\omega_i$: its own pace. $K$: strength of the links.
 - *Sharper:* step begins suddenly, at $K_c=2/(\pi g(0))$, where $g(0)$ is how crowded the paces are around their middle.
 
-**New [P]: links that answer back the other way.** Let the pull be $q$ and a one-way part be $a$, so that one chases as the other flees. The pair then turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$.
+**New [P]: links that answer back the other way.** Take two linked parts that each fade by themselves. Let the pull between them be $q$ and a one-way part be $a$, so that one chases as the other flees: $\dot x=-px+(q+a)y$ and $\dot y=(q-a)x-py$. The pair turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$. This is a linear pair and not the sine formula above. Put the same $a$ into two rhythms linked by sines and it drops out of the gap between them, so nothing starts at $a=q$.
 
 **Number.** Nothing at $a=q$, and $1.73\ q$ at twice.
 
@@ -69816,15 +69849,15 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 $$F=\underbrace{D_{KL}[q\ \Vert\ p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
 
 - In nats. Lowering $F$ by settling: $F(t)=F_0e^{-t/\tau}$.
-- *Sharper:* changing a belief costs at least $kT$ per nat, $4.3\times10^{-21}$ J at body heat.
+- *Sharper:* **erasing** a nat of record costs at least $kT$, $4.3\times10^{-21}$ J at body heat (Landauer). A change of belief that throws nothing away has no such floor. $F$ here counts nats of misfit and isn't energy, so a price in joules needs that extra step.
 
 **New [P]: felt time has a price.** Each second of experience costs $c$ nats, so a moment should last only as long as it pays:
 
 $$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac{F_0}{c\ \tau}$$
 
-**Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price.
+**Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price. The formula needs $F_0>c\ \tau$. At 100 nats a second here the price eats the whole gain, and the best moment is zero.
 
-**If it is true.** The length of *now* is a bargain, struck by every creature for itself. Surprise lengthens it, since there is more to settle, which is what people report of shocks. Boredom is the brain refusing to pay. A mind given free energy without limit would live in one endless moment.
+**If it is true.** The length of *now* is a bargain, struck by every creature for itself. Surprise lengthens it, since there is more to settle, which is what people report of shocks. Boredom is the brain refusing to pay. A mind for which time cost nothing would live in one endless moment.
 
 ### 6. Knowing that you know
 
@@ -69836,15 +69869,15 @@ $$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac
 
 $$d'_k=d'\ M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
 
-**Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9.
+**Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9. The ladder needs $0\lt M\lt 1$. At $M=0$ there is no first rung, at $M=1$ there is no last one, and above 1, which a ratio is free to reach, each look would sharpen the one before and the formula means nothing.
 
-**If it is true.** Self-awareness has a height, it can be measured, and it can be trained. Consciousness is the ground the ladder stands on and does not need it. No one, however wise, can climb to the end.
+**If it is true.** Self-awareness has a height, it can be measured, and it can be trained. Consciousness is the ground the ladder stands on and does not need it. Anyone who loses a little at each look runs out of rungs.
 
 **Close to it.** Tasks asking for confidence in one's confidence exist, and one paper on it could not be opened, so how new the formula is stays open.
 
 ### 7. The loop, and what comes back
 
-**Known [E].** A signal of strength 1 that is fed back with strength $w$ builds up to
+**Known [E].** A signal of strength 1 that is fed back with strength $w$, below 1, builds up to
 
 $$G=\frac1{1-w}$$
 
@@ -69874,7 +69907,7 @@ $$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 **If it is true.** The strongest argument against quantum minds would turn into a search with a number on it: find something in cells with a gap of one electronvolt. And it makes a prediction with the sign reversed: cooling would **lengthen** quantum life and not shorten it. Cold water, deep hibernation and cooled patients would hold their quantum states better. Living things would have found a room-temperature quantum computer three billion years before we looked for one.
 
-**What stands against it.** The exponential is standard for protected matter. No tissue is known to have such a gap.
+**What stands against it.** The exponential is standard for errors that have to *pay* the gap, by lifting the state over it with heat. It does nothing against the commoner way to lose a quantum state, where the surroundings learn which state it is and no energy changes hands. Passing ions do just that here. So a gap helps only if the two states also look the same from nearby, which is what the matter used for quantum computers is built for, and it has to be built. The time in front of the exponential is a guess too. No tissue is known to have either.
 
 ### 9. Conscious agents
 
@@ -69886,9 +69919,11 @@ $$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 $$E'=(1-\varepsilon)E+\varepsilon\ \mathbf 1\pi^{\mathsf T}$$
 
-**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$.
+- $\mathbf 1\pi^{\mathsf T}$ is a table whose rows are all the same odds $\pi$. Each row of $E$ adds to 1, and the chain has one settled state, so $\lambda_2$ is below 1.
 
-**If it is true.** Agents that never meet would still agree a little, since they drink from the same place. The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
+**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$, whatever $\pi$ is.
+
+**If it is true.** Agents that never meet share their habits, and that is all the formula gives. Two of them agree no more than luck if each draws for itself. To agree they need one thing more, that the well hands both **the same draw**. With that added, two two-way agents agree 55 % of the time if they draw at moments of their own, and 70 % if at the same moment, where luck is 50 % (toy 56.1). The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
 
 ### 10. Adding up small minds
 
@@ -69928,9 +69963,9 @@ $$V\ dt=-dF+\tfrac r2\ (v_1\ dv_2-v_2\ dv_1)$$
 
 $$\text{bits per cell}=\frac{\log_2(1+k)}{k+c}$$
 
-**Number.** With $c=100$ cells the best unit has 37.
+**Number.** With $c=100$ cells the best unit has 37. That is what the chosen price gives and no forecast about brains: 7 cells at $c=10$, 15 at 30, 85 at 300 and 225 at 1,000. If upkeep also grows as $k^{0.8}$ or $k^{1.2}$ it is 93 or 20 (toy 56.1). What does not depend on the price is that there is one best size.
 
-**If it is true.** There is a natural size for a thing that does things, set by the price of being one. Below it, parts are too dear; above it, too clumsy. Cortex's small columns, committees, companies and perhaps selves would share one formula. And it would end an old argument: causes do not live at the bottom or at the top but at the size that pays.
+**If it is true.** There is a natural size for a thing that does things, set by the price of being one. Below it, parts are too dear; above it, too clumsy. Cortex's small columns, committees, companies and perhaps selves would share one formula, each with its own price. And it would end an old argument: causes do not live at the bottom or at the top but at the size that pays.
 
 ### The twelve together
 
@@ -69966,7 +70001,7 @@ Read down the right-hand column and three themes repeat: **time** (1, 5, 7, 10),
 
 ### Criticism
 
-- **[P]** Any formula can take one more term. A term that brings the old answer back at zero has passed a low bar and no more.
+- **[P]** Any formula can take one more term. Seven of the twelve (1, 2, 5, 6, 8, 9 and 12) hold only inside the limits written beside them. A term that brings the old answer back at zero has passed a low bar and no more.
 - **[P]** Nine of the twelve numbers (1, 2, 4, 5, 6, 7, 9, 11 and 12) use strengths chosen here. They show size and direction and are not predictions.
 - **[P]** "Not found elsewhere" rests on small searches, a few for each term.
 
@@ -70004,6 +70039,8 @@ Status: [Proposed here].
 Every panel starts from a formula that is already in use and adds one term. The toy checks
 that each new version returns the known answer when its term is switched off, works out one
 number, and draws both. The known curves are established. The added terms are speculation.
+At the end it shows what two of the numbers rest on: the best size of a unit follows the price chosen for it,
+and strangers who share a source agree only if it hands them the same draw.
 """
 import os
 import sys
@@ -70081,6 +70118,23 @@ def grain(cells, overhead=0.0):
     return np.log2(1 + cells) / (cells + overhead)
 
 
+def strangers(eps, lam=0.6, draw="same moment"):
+    """How often two two-way agents that never meet agree, if each takes a share eps of its steps from a source.
+
+    The link c between them obeys c = taken + (1 - eps)^2 lam^2 c with moments of their own, and
+    c = eps + (1 - eps) lam^2 c when the source reaches both at once. With draws of their own it is nought.
+    """
+    c = {"own draws": 0.0, "same draw, own moments": eps ** 2 / (1 - (1 - eps) ** 2 * lam ** 2),
+         "same moment": eps / (1 - (1 - eps) * lam ** 2)}[draw]
+    return (1 + c) / 2
+
+
+def best_size(price, growth=1.0):
+    """Cells in the best unit, when a unit costs k^growth cells and a fixed price."""
+    k = np.arange(1, 20000)
+    return int(k[np.argmax(np.log2(1 + k) / (k ** growth + price))])
+
+
 def main(quick=False):
     print(toy_title(__file__), "\n")
     w, _ = wiring()
@@ -70108,6 +70162,11 @@ def main(quick=False):
     for name, a, b, text in rows:
         ok = abs(a - b) <= 1e-6 * abs(a) if a else abs(b) < 1e-6      # relative, so tiny numbers are really compared
         print(f"  {name:24s} {a:9.3g} {b:13.3g} {'same' if ok else 'DIFFERS'}   {text}")
+    print("\n  the best unit follows the price chosen for it, and is no forecast about brains:")
+    print("    " + ", ".join(f"{best_size(c)} cells at {c:,}" for c in (10, 30, 100, 300, 1000)))
+    print(f"    at 100, if the cost grows as the 0.8th power of the size it is {best_size(100, 0.8)}, and as the 1.2th, {best_size(100, 1.2)}")
+    print("  two agents that never meet, a 30 % share from a common source, agree (50 % is luck):")
+    print("    " + ", ".join(f"{d} {strangers(0.3, draw=d):.0%}" for d in ("own draws", "same draw, own moments", "same moment")))
     print()
     if quick:
         return
@@ -70194,11 +70253,17 @@ Twelve known formulas, each with one new term
   feeling                          0             0 same   with a turning term of 0.5 a day leaves +0.57
   scale of cause                   1             1 same   with a fixed cost of 100 cells the best unit has 37 cells
 
+  the best unit follows the price chosen for it, and is no forecast about brains:
+    7 cells at 10, 15 cells at 30, 37 cells at 100, 85 cells at 300, 225 cells at 1,000
+    at 100, if the cost grows as the 0.8th power of the size it is 93, and as the 1.2th, 20
+  two agents that never meet, a 30 % share from a common source, agree (50 % is luck):
+    own draws 50%, same draw, own moments 55%, same moment 70%
+
 ```
 
 ![twelve known formulas, each with one new term](../figures/56_basic_formulas/01_twelve_formulas.png)
 
-*Limits:* The known formulas are textbook; each new term is one choice among many, with a strength picked here. Returning the old answer at zero is a low bar.
+*Limits:* The known formulas are textbook; each new term is one choice among many, with a strength picked here. Returning the old answer at zero is a low bar. The best size of a unit follows the price chosen for it, and the two strangers are two-way chains with the same source.
 
 </details>
 
@@ -70211,7 +70276,8 @@ Status: [Proposed here].
 
 The usual workspace feeds itself at once. Here part of the feedback has to travel round the
 brain first, so it arrives late. The known model comes back when that part is zero. The toy
-prints how much later awareness then comes, and how short a flash can still light it up.
+prints how much later awareness then comes, and how short a flash can still light it up. It then
+lowers the share that travels: once most of the feedback comes at once, a flash needs no answer.
 """
 import os
 import sys
@@ -70251,7 +70317,11 @@ def main(quick=False):
     for d in lates:
         got.append((light_up(0.3, d, 0.6), shortest(0.3, d, 0.6)))
         print(f"  {1000*d:17.0f} ms {1000*got[-1][0]:10.0f} ms {1000*got[-1][1]:19.0f} ms")
-    print("\n  Six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.\n")
+    print("\n  with answers 100 ms late, by the share of the feedback that travels:")
+    for share in ((0.1, 0.6) if quick else (0.1, 0.2, 0.25, 0.3, 0.4, 0.6)):
+        need = shortest(0.3, 0.1, share)
+        print(f"    {share:4.0%}: shortest flash {1000*need:4.0f} ms, {'over before' if need < 0.1 else 'still on when'} the first answer comes")
+    print("\n  In the table six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.\n")
     if quick:
         return
     fig, ax = plt.subplots(figsize=(8.5, 4.6))
@@ -70286,7 +70356,15 @@ A workspace that has to wait for its answers
                 100 ms        173 ms                 224 ms
                 150 ms        222 ms                 320 ms
 
-  Six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.
+  with answers 100 ms late, by the share of the feedback that travels:
+     10%: shortest flash   58 ms, over before the first answer comes
+     20%: shortest flash   75 ms, over before the first answer comes
+     25%: shortest flash   89 ms, over before the first answer comes
+     30%: shortest flash  105 ms, still on when the first answer comes
+     40%: shortest flash  146 ms, still on when the first answer comes
+     60%: shortest flash  224 ms, still on when the first answer comes
+
+  In the table six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.
 
 ```
 
@@ -70307,6 +70385,9 @@ Integrated information theory lets only the largest whole count, so a mind flips
 two at a sharp point. The new term lets wholes share, with weight phi ** beta. The known
 rule returns as beta grows without limit. The values for the two halves come from section 2's
 toy measure (0.46 bits each, 1.38 together); the bridge between them is then weakened.
+
+The rule needs values that are not below zero, and at least one above it: with all of them at zero it
+says nothing (0 / 0), and here that means no subject. The last lines show what a crowd of lesser wholes does to it.
 """
 import os
 import sys
@@ -70320,7 +70401,16 @@ HALF, WHOLE = 0.46, 1.38
 
 def weights(bridge, beta):
     """Share of 'being the subject' held by the whole and by each half, for a bridge of strength 0 to 1."""
-    phi = np.array([WHOLE * bridge, HALF, HALF])
+    return shares(np.array([WHOLE * bridge, HALF, HALF]), beta)
+
+
+def shares(phi, beta):
+    """The soft rule for any list of wholes. Nothing integrated means no subject, so every share is zero."""
+    phi = np.asarray(phi, float)
+    if (phi < 0).any():
+        raise ValueError("the soft rule is not defined for a whole that integrates less than nothing")
+    if phi.max() == 0:
+        return np.zeros(len(phi))
     p = (phi / phi.max()) ** beta
     return p / p.sum()
 
@@ -70336,6 +70426,10 @@ def main(quick=False):
     print("  bridge left   strict rule   beta 6   beta 2   share held by the whole at beta 2")
     for b in (1.0, 0.6, 0.4, 0.3333, 0.2, 0.0):
         print(f"  {b:11.0%} {count(weights(b, 2000)):13.2f} {count(weights(b, 6)):8.2f} {count(weights(b, 2)):8.2f} {weights(b, 2)[0]:20.0%}")
+    print("\n  share left to the largest whole when others, each a third as integrated, overlap it")
+    for others in (2, 100, 10000):
+        phi = np.r_[1.0, np.full(others, 1 / 3)]
+        print(f"  {others:10,} others: beta 6 {shares(phi, 6)[0]:5.0%}, beta 2 {shares(phi, 2)[0]:6.2%}")
     print(f"\n  The strict rule flips at {HALF/WHOLE:.0%} of the bridge. The soft one has a middle ground of shared minds.\n")
     if quick:
         return
@@ -70368,6 +70462,11 @@ One mind or two, when the largest need not win outright
           33%          2.99     3.00     3.00                  33%
           20%          2.00     2.19     2.76                  15%
            0%          2.00     2.00     2.00                   0%
+
+  share left to the largest whole when others, each a third as integrated, overlap it
+           2 others: beta 6  100%, beta 2 81.82%
+         100 others: beta 6   88%, beta 2  8.26%
+      10,000 others: beta 6    7%, beta 2  0.09%
 
   The strict rule flips at 33% of the bridge. The soft one has a middle ground of shared minds.
 
@@ -70479,6 +70578,10 @@ Two more added terms, each with a number. If a moment costs something for every 
 held open, there is a best length: tau * ln(F0 / (price * tau)). And if each level of
 thinking about thinking keeps only a share M of what the level below knew, the ladder has
 a last rung: ln(d0 / d_min) / ln(1 / M).
+
+Both have edges. If the price is so high that price * tau reaches F0, settling never pays and the best moment
+is nought. The ladder has a last rung only for M between 0 and 1: at 1 it never ends, and above 1, which
+a ratio is free to reach, the formula says nothing.
 """
 import os
 import sys
@@ -70490,28 +70593,31 @@ from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
 def best_moment(price, tau=0.1, start=10.0):
     """Length of moment that costs least, seconds."""
-    return tau * np.log(start / (price * tau))
+    return tau * np.log(max(start / (price * tau), 1.0))
 
 
 def rungs(keep, d0=2.0, floor=0.5):
     """Levels of self-knowledge before it falls below what can be told from guessing."""
-    return np.log(d0 / floor) / np.log(1 / keep)
+    if keep <= 0 or d0 <= floor:
+        return 0.0
+    return np.log(d0 / floor) / np.log(1 / keep) if keep < 1 else np.inf
 
 
 def main(quick=False):
     print(toy_title(__file__), "\n")
     print("  price of felt time   best moment      price of felt time in slower tissue (tau 0.2 s)")
-    for p in (0.5, 1, 5, 20):
+    for p in (0.5, 1, 5, 20, 100):
         print(f"  {p:10.1f} nats/s {best_moment(p):12.2f} s {best_moment(p, tau=0.2):25.2f} s")
     print("\n  share kept per level   levels before guessing")
     for m in (0.5, 0.7, 0.8, 0.9):
         print(f"  {m:20.0%} {rungs(m):24.1f}")
+    print(f"  {1:20.0%} {'no last rung':>24s}" if np.isinf(rungs(1.0)) else "  wrong")
     print()
     if quick:
         return
     fig, ax = plt.subplots(1, 2, figsize=(11.5, 4.5))
     p = np.logspace(-0.5, 1.7, 100)
-    ax[0].semilogx(p, best_moment(p), color=BLUE, lw=2.4)
+    ax[0].semilogx(p, [best_moment(v) for v in p], color=BLUE, lw=2.4)
     ax[0].axhspan(0.2, 0.5, color=MUTED, alpha=0.12, lw=0)
     ax[0].text(0.36, 0.215, "0.2 to 0.5 s, the usual estimates", fontsize=9.5, color=MUTED)
     ax[0].set_xticks([0.5, 1, 5, 20])
@@ -70543,12 +70649,14 @@ How long a moment should last, and how deep self-knowledge can go
          1.0 nats/s         0.46 s                      0.78 s
          5.0 nats/s         0.30 s                      0.46 s
         20.0 nats/s         0.16 s                      0.18 s
+       100.0 nats/s         0.00 s                      0.00 s
 
   share kept per level   levels before guessing
                    50%                      2.0
                    70%                      3.9
                    80%                      6.2
                    90%                     13.2
+                  100%             no last rung
 
 ```
 
@@ -70642,7 +70750,7 @@ $\mathbf 1$ is the flat pattern, $\lambda_k$ are the settling rates of all the p
 
 **The idea.** When two things pull on each other they settle and stop. When one chases while the other flees they never settle: they go round. In physics the switch between the two is sudden **[E]** (Fruchart et al. 2021). The theory says awareness begins at that switch, when steering beats pulling.
 
-**Formula.** For two linked rhythms with pull $q$ and one-way steer $a$ (both per second), the rate of turning is
+**Formula.** For two linked parts that each fade by themselves, with pull $q$ and one-way steer $a$ (both per second, the linear pair of toy 57.3 and not two rhythms linked by sines), the rate of turning is
 
 $$\Omega=\sqrt{a^2-q^2}\ \ (a>q),\qquad \Omega=0\ \ (a\le q)$$
 
@@ -71672,7 +71780,7 @@ $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mat
 
 **The idea.** Knowing that you know loses a little each time. Self-awareness is a ladder where each rung is a picture of the one below, and the picture fades.
 
-**Formula.** $d'_k=d'\ M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward and $k$ the rung.
+**Formula.** $d'_k=d'\ M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward, between 0 and 1, and $k$ the rung.
 
 **A number.** Toy 56.5: keeping 80 % a rung, a clear perception reaches guessing in 6.2 rungs. At 50 % it is 2 rungs and at 90 % 13.
 
@@ -71680,7 +71788,7 @@ $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mat
 
 - Consciousness (rung 0) needs no ladder. Self-awareness is how many rungs you can climb. The two come apart cleanly, and a creature could have a vivid rung 0 and no rung 1.
 - Training the inward look changes $M$, and small gains go a long way: from 80 to 90 % doubles the height.
-- There is a floor no one can see from inside. Asking "what is the awareness that is aware of this?" must run out after a few steps, in every mind, which may be why the hard problem feels hard.
+- There is a floor no one can see from inside. Asking "what is the awareness that is aware of this?" must run out after a few steps, in every mind that loses something at each look, which may be why the hard problem feels hard.
 
 **What stands against it.** Nobody has measured three rungs well. Section 25 already holds the first two.
 
@@ -75775,7 +75883,7 @@ $$\mathrm{AC}_1\approx e^{-\lambda\Delta t},\qquad \mathrm{Var}=\frac{\sigma^2}{
 
 All tests used OpenNeuro ds005620: awake with eyes closed and two depths of propofol, 62 scalp channels, 30 seconds each. The marks are in `data/section65_measures/fixed-before-data.md`.
 
-**Slowing down: missed (toy 65.2).** The memory from one moment to the next had to rise in at least 9 of 12 people, by at least 0.05. It rose in 4, and the middle change was -0.003. One measure chosen after the miss did rise in 10 of 12, so it is a lead and not a result. **Missed again, in 504 people.** [section 97](#97-the-switch-tested-on-a-thousand-surgeries) repeats this test on 1,460 surgical recordings, through the loss of consciousness itself rather than at fixed depths, and misses it by the same margin: the measure rises in 57 % of patients against a mark of 60 %, and by 4 % against 20 %. The guess made here, that slow waves were doing the work, now has a number: the measure tracks the share of power below 4 Hz at Spearman +0.94. **[E]** Published work points the same way: under propofol and xenon the brain moved away from the critical point and not towards an edge (Maschke et al. 2024).
+**Slowing down: missed (toy 65.2).** The memory from one moment to the next had to rise in at least 9 of 12 people, by at least 0.05. It rose in 4, and the middle change was -0.003. One measure chosen after the miss did rise in 10 of 12, so it is a lead and not a result. **Missed again, in 504 people.** [section 97](#97-the-switch-tested-on-a-thousand-surgeries) repeats this test on 1,460 surgical recordings, through the loss of consciousness itself rather than at fixed depths, and misses it again: the measure rises in 57 % of patients against a mark of 60 %, and by 4 % against 20 %. The guess made here, that slow waves were doing the work, now has a number: the measure tracks the share of power below 4 Hz at Spearman +0.94. A real slowing would tie the two together as well, so the number fits the guess and doesn't prove it. **[E]** Published work points the same way: under propofol and xenon the brain moved away from the critical point and not towards an edge (Maschke et al. 2024).
 
 **Needing the whole: undecided (toy 65.3).** The gap between awake and sedated in a complexity index was still growing at 62 channels, which is what the mark asked for. But toy 65.5 shows that this sign fires on 92 % of systems whose parts aren't linked at all. The solid part is the control: with the links between channels destroyed, only 4 % of the gap was left, so the gap is about links and not about rhythms. The sedated side also scores *higher*, which the steady rhythm of closed eyes explains by itself.
 
@@ -86766,29 +86874,35 @@ down and then up in the same people, and read off the exponent and the width of 
 That test has now been run on the largest body of recordings that could be found for it: VitalDB,
 6,388 operations at one Korean hospital, freely licensed, each carrying a forehead
 electroencephalogram at 128 samples a second together with the drug the pump was giving. 1,460
-cases were read, 504 of them with a clean waking baseline. The marks were written down first (`data/section97_surgery/FIXED-RULES.md`, fingerprint fe0a8e6b199fd649), and the file is unchanged. Two faults in it were found afterwards and are recorded beside it rather than fixed in it (`data/section97_surgery/CORRECTIONS.md`): it named the wrong sign for one rival, and it read the share of patients against a half when a measure with nothing in it gives 52 %.
+cases were read, 504 of them with a clean waking baseline. The marks were written down first (`data/section97_surgery/FIXED-RULES.md`, fingerprint fe0a8e6b199fd649), and the file is unchanged. One fault in it was found afterwards and is recorded beside it rather than fixed in it (`data/section97_surgery/CORRECTIONS.md`): it named the wrong sign for one rival. A second fault was claimed there and has been taken back, and a later check of the sums is recorded there too.
 
-**The answer is no on the slowing, and no verdict on the rest.** In the minute before
+**The slowing missed its mark, and there is no verdict on the rest.** In the minute before
 consciousness goes, the autocorrelation time of the 1 to 45 Hz signal is 4 % longer than it is
-awake, where the mark was 20 %, and it reads higher in 57 % of patients where made-up recordings
-with nothing happening in them read higher in 52 %. The one test that did pass its mark, a peak
+awake (95 % range 1 to 6), where the mark was 20 %. It reads higher in 57 % of patients (52 to 61),
+where 60 % was the mark and nothing at all would give 50 %. So there is a small rise, and it is no sign of a
+threshold: in a signal with no rhythm, the study's own law for a fold over a three-minute induction would have shown as +105 % in the same test, and a rhythm that drifts a
+little gives a rise with no slowing. **What the miss rules out is narrow.** It rules out
+a climb by a half or more in a signal with no rhythm. It can't rule out a rhythm that takes longer to
+die away, because the measure hardly sees one: a 10 Hz rhythm that lasts three times longer moves it by 3 % (toy 97.4). The one test that did pass its mark, a peak
 in the measure near the crossing, turns out on the same data to be the slow waves of anaesthesia
 arriving, and it disappears when the slow waves are taken out. The different dose going in and
 coming out is large and nearly universal, 2.5 ug/mL of propofol in 96 % of patients, and it is
 also worthless as evidence: reading the dose 75 seconds earlier going in and 75 seconds later
 coming out takes the median to +0.03 ug/mL and the share above zero to 51 %, a coin toss. Patient by
 patient, 455 of the 600 are wiped out by a delay of under three minutes, at a median of 67 s. The monitor that marks the crossing is itself a trailing
-average of tens of seconds.
+average of tens of seconds. A late monitor is late both times, so the dose should be read earlier coming out too, and not later. Done that way
+the difference goes a little sooner, to -0.08 ug/mL at 75 seconds.
 
 The useful result is about the test rather than the brain. **On a resting signal the
-autocorrelation time is not a relaxation time, it is a disguised frequency.** Across 3,096
-windows it tracks the centre of the power with a rank correlation of -0.85, and it sits within a
-factor of two of a quarter of that frequency's period over a four-and-a-half-fold range. So the
+autocorrelation time can't tell a slower recovery from a slower rhythm.** An autocorrelation is the
+spectrum written another way (the Wiener-Khinchin theorem), so anything read from it moves with the spectrum. Across 3,096
+windows it tracks the centre of the power with a rank correlation of -0.85. Made-up signals with a recovery time and
+no rhythm at all track it at -1.00 (toy 97.2). So the
 test as the study wrote it cannot separate a fold from a continuous switch while any anaesthetic
 is moving the spectrum, which is the whole of the interval it asks to be measured over. Toy 97.5
-puts a number on the damage: a measure that drifts threefold along the ramp for its own reasons,
-which is what the slow-wave power does, turns a fold's exponent of 0.50 into 1.30, the answer a
-continuous switch would give.
+puts a number on the damage: a measure that drifts threefold along the ramp for its own reasons
+turns a fold's exponent of 0.50 into 1.30, past the 1.00 of a continuous switch. The threefold is how much the
+slow-wave power rises. The measure itself moved far less before the crossing, so that is a what-if and not a finding.
 
 ### Core formula
 
@@ -86798,13 +86912,18 @@ $$\tau(d) = \tau_0\left|1 - \frac{d}{d_c}\right|^{-z}$$
 
 with $d$ the dose, $d_c$ the threshold dose, $z = \tfrac12$ at a fold and $z = 1$ at a continuous
 (supercritical) onset, as the [synthesis](#recurring-unexplained-structure) derives for the study's own models. The
-hysteresis width is $H = d_c^{\text{down}} - d_c^{\text{up}}$, which a fold makes positive and a
-continuous switch makes zero.
+hysteresis width is $H = d_c^{\text{under}} - d_c^{\text{awake}}$, the dose at which consciousness goes less the dose at
+which it comes back. A fold makes it positive, and a continuous switch makes it zero if the dose moves slowly enough. Two other readings
+are possible, a jump that slows with $z=1$ on the way in and a continuous switch swept too fast, and the synthesis sets them out.
 
 The measured quantity is the lag $\tau$ at which the autocorrelation of a 20 s window of the 1 to
-45 Hz signal first falls to $1/e$. For a signal made of one rhythm of frequency $f$ that lag is a
-quarter of a period, $\tau = 1/4f$, whatever the relaxation time is, which is the trap the
-measurement falls into.
+45 Hz signal first falls to $1/e$. For a signal made of one steady rhythm of frequency $f$ the autocorrelation is $\cos(2\pi ft)$, so that lag is
+
+$$\tau=\frac{\arccos(1/e)}{2\pi f}=\frac{0.190}{f}$$
+
+which says nothing about a relaxation time. For a signal with a relaxation time and no rhythm the lag *is* the relaxation time, as far as the
+filter allows. A real signal is between the two, and the lag alone doesn't say where. That is the trap the
+measurement falls into. Real windows read 1.08 to 2.06 times the one-rhythm value, and signals with no rhythm 1.03 to 1.71 times (toy 97.2).
 
 ### What would have to be true
 
@@ -86816,9 +86935,9 @@ measurement falls into.
 
 ### What stops it
 
-- **The measure follows the spectrum.** Rank correlation -0.85 with the centre of the power and
-  +0.94 with the share of power below 4 Hz (toy 97.2). Nothing that moves the spectrum can be
-  read for a relaxation time this way.
+- **The measure follows the spectrum, as it must.** Rank correlation -0.85 with the centre of the power and
+  +0.94 with the share of power below 4 Hz (toy 97.2). A slower recovery would do the same, so while the
+  spectrum moves the two can't be told apart this way.
 - **Induction is a bolus, emergence is a cliff.** In 1,052 cases the median fall from a waking
   index to an unconscious one takes 180 s; in 1,219 cases the median return takes 20 s. The study's test
   asks for a ramp down and up; the recordings hold neither. By the rule fixed beforehand, the
@@ -86838,21 +86957,22 @@ measurement falls into.
 - **Derived here.** **[P]** In 504 patients with a waking baseline, the autocorrelation time in
   the minute before the crossing is a median 4 % above the waking value and higher in 57 % of
   them. The mark fixed beforehand was 20 % and 60 % (toy 97.1).
-- **Derived here.** **[P]** Made-up recordings with no slowing in them read higher in 52 % of 200
-  runs, so 57 % is close to what nothing at all produces. The same method catches a genuine
-  threefold slowing in 100 % of runs, at +193 % (toy 97.4).
+- **Derived here.** **[P]** Made-up recordings with no slowing in them read higher in 50 % of 4,000 runs, so 57 % of 504 patients is a
+  real excess, and a small one. A slowing that climbs bit by bit to three times its start reads +78 % and passes the 20 % mark in every run. One that climbs by a half
+  reads +24 % and passes in 69 % of runs, and one that climbs by a fifth reads +11 % and passes in 13 % (toy 97.4).
+- **Derived here.** **[P]** The same test gives a false alarm, +23 %, when a rhythm drifts from 10 to 6 Hz with no slowing, and reads +3 % when a 10 Hz rhythm comes to last three times longer, which is a slowing it ought to see (toy 97.4).
 - **Derived here.** **[P]** Aligned on the crossing, the measure is flat from 6 minutes before to
   1 minute before, rises 4 % at the crossing, and then **falls** to 0.46 of its waking value as
   anaesthesia deepens. A quantity that is supposed to diverge at a threshold instead halves past
   it (toy 97.1).
 - **Derived here.** **[P]** Across 3,096 windows the measure tracks the centre of the power at
-  Spearman -0.85 and the share below 4 Hz at +0.94, and stays within a factor of 1.9 of a quarter
-  period while the time itself moves by a factor of 4.5 (toy 97.2).
+  Spearman -0.85 and the share below 4 Hz at +0.94, and reads 1.08 to 2.06 times what one rhythm there would give, while the time itself
+  moves by a factor of 4.5 (toy 97.2). Signals with a recovery time and no rhythm do the same, so this shows what the measure can't tell apart and not which of the two was there.
 - **Derived here.** **[P]** In 600 patients the modelled propofol concentration at the crossing is
   2.53 ug/mL higher going in than coming out, positive in 96 %. The dose moves 7.6 times faster
   going in than coming out, so a reading delay takes it away: at 75 s the difference is +0.03 ug/mL
   and positive in 51 %, a coin toss, and 455 of the 600 patients lose their own within three
-  minutes, at a median of 67 s (toy 97.3).
+  minutes, at a median of 67 s. Read earlier on both limbs, as a late monitor calls for, it is -0.08 and 48 %, and 463 lose theirs, at a median of 66 s (toy 97.3).
 - **Peer-reviewed.** **[E]** That hysteresis exists in humans is not new and its cause is
   contested: a deliberate test of neural inertia under slow ramps found the asymmetry largely
   accounted for by the lag between blood and brain (Kuizenga et al. 2018, abstract read). In mice
@@ -86888,12 +87008,12 @@ measurement falls into.
 
 **What only this section says.** The study's single most testable claim has now been put to the
 largest suitable public record, and the measure it named cannot carry it: on a resting signal an
-autocorrelation time follows the spectrum, so the exponent it returns is set by the anaesthetic's
-effect on the rhythms rather than by the kind of threshold.
+autocorrelation time is the spectrum in another form, so an exponent read from it mixes the anaesthetic's
+effect on the rhythms with whatever the threshold does.
 
 **What it shares.** [Section 65](#65-how-subtle-things-announce-themselves) missed the same sign in 12 people
-and named slow waves as the likeliest reason; this confirms that in 504 and gives the reason a
-number. [Section 5](#5-global-neuronal-workspace-gnw) and [section 29](#29-altered-states-psychedelics-meditation-sleep-and-dreams) hold the fold
+and named slow waves as the likeliest reason; this misses it again in 504, and finds the measure tied to slow waves
+as closely as it would be to a real slowing. [Section 5](#5-global-neuronal-workspace-gnw) and [section 29](#29-altered-states-psychedelics-meditation-sleep-and-dreams) hold the fold
 and the mouse asymmetry that recurring structure 1 rests on; neither is touched, because nothing
 here measures what they measure. [Section 2](#2-integrated-information-theory-iit) records that readings which make
 consciousness a change of phase meet this miss.
@@ -86906,7 +87026,7 @@ hysteresis in the index-to-dose relation as evidence of a fold.
 | Level | File | What it shows |
 |---|---|---|
 | 1 | [`01_the_fixed_test.py`](../toys/97_the_switch_in_surgery/01_the_fixed_test.py) | does the brain slow down as it goes under, in 1,460 real surgeries? |
-| 2 | [`02_what_the_measure_tracks.py`](../toys/97_the_switch_in_surgery/02_what_the_measure_tracks.py) | is an autocorrelation time a relaxation time, or a disguised frequency? |
+| 2 | [`02_what_the_measure_tracks.py`](../toys/97_the_switch_in_surgery/02_what_the_measure_tracks.py) | can an autocorrelation time tell a slow recovery from a slow rhythm? |
 | 3 | [`03_the_hysteresis_and_the_clock.py`](../toys/97_the_switch_in_surgery/03_the_hysteresis_and_the_clock.py) | is the different dose going in and coming out a fold, or a clock? |
 | 4 | [`04_can_it_see_a_real_slowing.py`](../toys/97_the_switch_in_surgery/04_can_it_see_a_real_slowing.py) | could this method have seen a slowing if one were there? |
 | 5 | [`05_what_it_would_take.py`](../toys/97_the_switch_in_surgery/05_what_it_would_take.py) | what recording would actually settle whether the switch is a fold? |
@@ -86931,7 +87051,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 import _surgery as sg  # noqa: E402
 
 PASS_SHARE = 0.60
@@ -86953,6 +87073,14 @@ def verdicts(cases):
     return out
 
 
+def give_or_take(rows, before, after, draws):
+    """The 95 % range of the share rising and of the median change, by drawing patients again."""
+    a, b = sg.column(rows, before), sg.column(rows, after)
+    d = (b - a) / np.abs(a)
+    again = d[rng(9710).integers(0, len(d), (draws, len(d)))]
+    return np.percentile((again > 0).mean(1), [2.5, 97.5]), np.percentile(np.median(again, 1), [2.5, 97.5])
+
+
 def main(quick=False):
     cases = sg.table("surgery_cases")
     aligned = sg.table("surgery_aligned")
@@ -86970,6 +87098,10 @@ def main(quick=False):
     print(f"    both controls in {CONTROL_SHARE * 100:.0f} % and positive  ->  {'met' if controls else 'NOT met'}")
     passed = primary and controls
     print(f"    VERDICT: {'PASSED' if passed else 'MISSED'}")
+    share, size = give_or_take(sg.with_both(cases, "tau_awake", "tau_pre"), "tau_awake", "tau_pre", 400 if quick else 4000)
+    print(f"    how sure (95 %): rises in {share[0] * 100:.0f} to {share[1] * 100:.0f} %, change {size[0] * 100:+.0f} to {size[1] * 100:+.0f} %;"
+          " with nothing slowing it would be 50 % and 0 (toy 97.4)")
+    print("    so there is a rise, too small to pass. A rhythm that drifts a little gives one too (toy 97.4)")
 
     near = sg.column(cases, "peak_near")
     near = near[np.isfinite(near)]
@@ -87038,6 +87170,8 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
     pass mark: primary in 60 % of patients and +20 %  ->  NOT met
     both controls in 55 % and positive  ->  met
     VERDICT: MISSED
+    how sure (95 %): rises in 52 to 61 %, change +1 to +6 %; with nothing slowing it would be 50 % and 0 (toy 97.4)
+    so there is a rise, too small to pass. A rhythm that drifts a little gives one too (toy 97.4)
   SECOND TEST FIXED BEFOREHAND, the shape of a crossing
     largest autocorrelation time within 120 s of the crossing in 66 % of 1017 patients, against 28 % of the windows lying in that band
     the same on the 4 to 45 Hz measure: 48 %
@@ -87049,7 +87183,7 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
 
 ![does the brain slow down as it goes under, in 1,460 real surgeries?](../figures/97_the_switch_in_surgery/01_the_fixed_test.png)
 
-*Limits:* One forehead channel through a monitor's own filters, and the moment consciousness goes is taken from an index computed from that same signal, so the test is partly circular whatever it shows. The awake baseline is drawn from a longer stretch than the minute before the crossing, which biases the share rising upward by about two points (toy 97.4). Patients, not recordings, were split, but the 1,460 read are the earlier case numbers rather than a random draw.
+*Limits:* One forehead channel through a monitor's own filters, and the moment consciousness goes is taken from an index computed from that same signal, so the test is partly circular whatever it shows. The awake baseline is drawn from a longer stretch than the minute before the crossing, which does not bias the share that rises (toy 97.4). Patients, not recordings, were split, but the 1,460 read are the earlier case numbers rather than a random draw.
 
 </details>
 
@@ -87057,24 +87191,35 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
 <summary><b>Level 2: <code>02_what_the_measure_tracks.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - is an autocorrelation time a relaxation time, or a disguised frequency?
+"""Level 2 - can an autocorrelation time tell a slow recovery from a slow rhythm?
 Status: [Proposed here] from the recordings, as a limit on the study's own test.
 
-The study's test asks for "the autocorrelation time of cortical signals". On a signal that
-carries a rhythm, the lag at which the autocorrelation first falls to 1/e is set by the period
-of whatever rhythm holds the power, not by how fast a knock dies away. This checks that on
-3,096 single windows from the surgeries, by putting the measured time beside a quarter of the
-period of the centre of the power.
+The study's test asks for "the autocorrelation time of cortical signals". For a pure rhythm of
+frequency f the autocorrelation is cos(2 pi f t), which first falls to 1/e at
+
+    arccos(1/e) / (2 pi f) = 0.190 / f ,
+
+whatever the recovery time is. This puts the measured time of 3,096 single windows from the surgeries
+beside that number. Then it does the same with made-up signals that have a recovery time and no rhythm
+at all. They follow the spectrum just as closely, and they have to: an autocorrelation is the spectrum
+written another way (the Wiener-Khinchin theorem). So the time can't say which of the two has changed.
+
+Until version 1.17.1 this toy used a quarter of a period, 0.25 / f, and read the match as proof of a
+rhythm. The number was wrong and the match proves nothing either way. The measured data are unchanged.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+from scipy.signal import lfilter  # noqa: E402
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 import _surgery as sg  # noqa: E402
 
 QUINTILES = 5
+FS, WINDOW_S = 128, 20
+BANDS = ((1, 4, 2.5), (4, 8, 6.0), (8, 14, 11.0), (14, 30, 22.0), (30, 45, 37.5))    # Hz, and each band's middle
+ONE_RHYTHM = 1000 * np.arccos(np.exp(-1)) / (2 * np.pi)      # ms times Hz, 190.0
 
 
 def spearman(x, y):
@@ -87085,14 +87230,30 @@ def spearman(x, y):
 
 
 def by_frequency(centre, tau, parts=QUINTILES):
-    """Median measured time in each band of centre frequency, with the quarter period beside it."""
+    """Median measured time in each band of centre frequency, with what one rhythm there would give."""
     edges = np.quantile(centre, np.linspace(0, 1, parts + 1))
     out = []
     for i in range(parts):
         sel = (centre >= edges[i]) & (centre <= edges[i + 1])
         f0 = float(np.median(centre[sel]))
-        out.append((f0, float(np.median(tau[sel])), 250.0 / f0, int(sel.sum())))
+        out.append((f0, float(np.median(tau[sel])), ONE_RHYTHM / f0, int(sel.sum())))
     return out
+
+
+def no_rhythm(count):
+    """Signals with a recovery time and nothing else, measured as the recordings were: time in ms and centre in Hz."""
+    g, n = rng(9720), FS * WINDOW_S
+    true = np.exp(g.uniform(np.log(0.008), np.log(0.120), count))
+    x = np.array([lfilter([1.0], [1.0, -np.exp(-1 / (t * FS))], g.normal(size=n + 2 * FS))[2 * FS:] for t in true])
+    hz, spec = np.fft.rfftfreq(n, 1 / FS), np.fft.rfft(x)
+    spec[:, (hz < 1) | (hz > 45)] = 0
+    power = np.array([(np.abs(spec[:, (hz >= lo) & (hz <= hi)]) ** 2).sum(1) for lo, hi, _ in BANDS])
+    centre = (power * np.array([mid for *_, mid in BANDS])[:, None]).sum(0) / power.sum(0)
+    ac = np.fft.irfft(np.abs(np.fft.rfft(np.fft.irfft(spec, n), 2 * n)) ** 2, 2 * n)[:, :FS + 1]
+    ac = ac / ac[:, :1]
+    k, row = np.argmax(ac < np.exp(-1), axis=1), np.arange(count)
+    read = (k - 1 + (ac[row, k - 1] - np.exp(-1)) / (ac[row, k - 1] - ac[row, k])) / FS
+    return 1000 * true, 1000 * read, centre
 
 
 def main(quick=False):
@@ -87108,66 +87269,81 @@ def main(quick=False):
     print(f"  measured time against the centre of the power:  Spearman {spearman(tau, centre):+.3f}")
     print(f"  measured time against the share in 1 to 4 Hz:   Spearman {spearman(tau, slow):+.3f}")
     print(f"  measured time against the share in 8 to 14 Hz:  Spearman {spearman(tau, alpha):+.3f}")
+    print(f"  one rhythm of frequency f crosses 1/e at arccos(1/e) / (2 pi f) = {ONE_RHYTHM / 1000:.3f} / f, not 0.250 / f")
     table = by_frequency(centre, tau, QUINTILES if not quick else 3)
-    print("  band of centre frequency, measured time, and a quarter of that period:")
+    print("  band of centre frequency, measured time, and what one rhythm there would give:")
     ratios = []
-    for f0, med, quarter, n in table:
-        ratios.append(med / quarter)
-        print(f"    {f0:5.1f} Hz (n {n:5d}):  measured {med:6.1f} ms,  quarter period {quarter:6.1f} ms,"
-              f"  ratio {med / quarter:4.2f}")
-    span = max(r for r in ratios) / min(r for r in ratios)
-    print(f"  the measured time stays within a factor of {span:.2f} of the quarter period across the range,"
+    for f0, med, ideal, n in table:
+        ratios.append(med / ideal)
+        print(f"    {f0:5.1f} Hz (n {n:5d}):  measured {med:6.1f} ms,  one rhythm {ideal:6.1f} ms,  ratio {med / ideal:4.2f}")
+    print(f"  the measured time is {min(ratios):.2f} to {max(ratios):.2f} times that, a spread of {max(ratios) / min(ratios):.2f},"
           f" while the time itself changes by a factor of {table[0][1] / table[-1][1]:.1f}")
+    true, read, where = no_rhythm(600 if not quick else 120)
+    plain = by_frequency(where, read, QUINTILES if not quick else 3)
+    close = [med / ideal for _f, med, ideal, _n in plain]
+    print(f"  made-up signals with a recovery time and NO rhythm ({len(true)}, 8 to 120 ms):")
+    print(f"    read time against the centre of the power:    Spearman {spearman(read, where):+.3f}")
+    print(f"    read time against the true recovery time:     Spearman {spearman(read, true):+.3f}")
+    print(f"    read time is {min(close):.2f} to {max(close):.2f} times what one rhythm at their centre would give")
+    print("  so following the spectrum is no sign of a rhythm. The measure can't tell a slower recovery from a slower rhythm")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
     step = 1 if not quick else 3
-    ax.scatter(centre[::step], tau[::step], s=4, alpha=0.18, color="#90a4ae", label="one window")
+    ax.scatter(centre[::step], tau[::step], s=4, alpha=0.18, color="#90a4ae", label="one window of a surgery")
     ax.plot([t[0] for t in table], [t[1] for t in table], "o-", color="#b71c1c", lw=2, label="median in each band")
     grid = np.linspace(max(2.5, centre.min()), min(14.0, centre.max()), 60)
-    ax.plot(grid, 250.0 / grid, ls="--", color="#455a64", lw=1.5, label="a quarter of that period")
+    ax.plot(grid, ONE_RHYTHM / grid, ls="--", color="#455a64", lw=1.5, label="one rhythm and no recovery time, 0.190 / f")
+    ax.plot([t[0] for t in plain], [t[1] for t in plain], "s-", color="#1565c0", lw=1.5, ms=5,
+            label="made up: a recovery time and no rhythm")
     ax.set_xlim(2.5, 14)
     ax.set_ylim(0, 160)
     ax.set_xlabel("centre of the 1 to 45 Hz power, Hz")
     ax.set_ylabel("autocorrelation time, ms")
-    ax.set_title("The time is the period, not the relaxation", fontsize=10)
+    ax.set_title("A slow rhythm and a slow recovery look alike", fontsize=10)
     ax.legend(fontsize=8)
     ax.grid(alpha=0.3)
 
     ax2.scatter(slow[::step], tau[::step], s=4, alpha=0.18, color="#2e7d32")
     ax2.set_xlabel("share of the power in 1 to 4 Hz")
     ax2.set_ylabel("autocorrelation time, ms")
-    ax2.set_title(f"Slow waves alone move it (Spearman {spearman(tau, slow):+.2f})", fontsize=10)
+    ax2.set_title(f"It moves with the share of slow waves (Spearman {spearman(tau, slow):+.2f})", fontsize=10)
     ax2.grid(alpha=0.3)
     savefig(fig, __file__)
-    return {"rho_centre": spearman(tau, centre), "table": table, "span": span}
+    return {"rho_centre": spearman(tau, centre), "table": table, "ratios": ratios, "plain": spearman(read, where)}
 
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: the measure follows the spectrum (Spearman {result['rho_centre']:+.2f}),"
-          f" within a factor of {result['span']:.2f} of a quarter period over {len(result['table'])} bands")
+    print(f"  verdict: the measure follows the spectrum (Spearman {result['rho_centre']:+.2f}), and so does a signal with no"
+          f" rhythm in it ({result['plain']:+.2f}), so it can't say which of the two it has measured")
 ```
 
 Output of `python run_toys.py 97/02 -v`:
 
 ```text
-Is an autocorrelation time a relaxation time, or a disguised frequency?
+Can an autocorrelation time tell a slow recovery from a slow rhythm?
   windows: 3096
   measured time against the centre of the power:  Spearman -0.850
   measured time against the share in 1 to 4 Hz:   Spearman +0.944
   measured time against the share in 8 to 14 Hz:  Spearman -0.788
-  band of centre frequency, measured time, and a quarter of that period:
-      4.0 Hz (n   622):  measured   89.9 ms,  quarter period   62.1 ms,  ratio 1.45
-      5.6 Hz (n   621):  measured   70.2 ms,  quarter period   44.7 ms,  ratio 1.57
-      6.9 Hz (n   620):  measured   36.4 ms,  quarter period   36.5 ms,  ratio 1.00
-      8.2 Hz (n   619):  measured   25.7 ms,  quarter period   30.7 ms,  ratio 0.84
-     10.3 Hz (n   620):  measured   19.9 ms,  quarter period   24.2 ms,  ratio 0.82
-  the measured time stays within a factor of 1.91 of the quarter period across the range, while the time itself changes by a factor of 4.5
+  one rhythm of frequency f crosses 1/e at arccos(1/e) / (2 pi f) = 0.190 / f, not 0.250 / f
+  band of centre frequency, measured time, and what one rhythm there would give:
+      4.0 Hz (n   622):  measured   89.9 ms,  one rhythm   47.2 ms,  ratio 1.90
+      5.6 Hz (n   621):  measured   70.2 ms,  one rhythm   34.0 ms,  ratio 2.06
+      6.9 Hz (n   620):  measured   36.4 ms,  one rhythm   27.7 ms,  ratio 1.31
+      8.2 Hz (n   619):  measured   25.7 ms,  one rhythm   23.3 ms,  ratio 1.10
+     10.3 Hz (n   620):  measured   19.9 ms,  one rhythm   18.4 ms,  ratio 1.08
+  the measured time is 1.08 to 2.06 times that, a spread of 1.91, while the time itself changes by a factor of 4.5
+  made-up signals with a recovery time and NO rhythm (600, 8 to 120 ms):
+    read time against the centre of the power:    Spearman -0.998
+    read time against the true recovery time:     Spearman +0.988
+    read time is 1.03 to 1.71 times what one rhythm at their centre would give
+  so following the spectrum is no sign of a rhythm. The measure can't tell a slower recovery from a slower rhythm
 ```
 
-![is an autocorrelation time a relaxation time, or a disguised frequency?](../figures/97_the_switch_in_surgery/02_what_the_measure_tracks.png)
+![can an autocorrelation time tell a slow recovery from a slow rhythm?](../figures/97_the_switch_in_surgery/02_what_the_measure_tracks.png)
 
-*Limits:* The centre of the power is a five-band weighted mean, not a spectral peak, and the windows are a one-in-eight sample. A quarter period is the right comparison only for a single rhythm; a signal with two rhythms is not described by either number. It shows what the measure follows, not that no relaxation time exists in the signal.
+*Limits:* The centre of the power is a five-band weighted mean, not a spectral peak, and the windows are a one-in-eight sample. The value 0.190 / f holds only for a single steady rhythm; a signal with two rhythms, or one that dies away, crosses elsewhere. The made-up signals have one recovery time each. It shows what the measure can't tell apart, not which of the two a brain had.
 
 </details>
 
@@ -87183,6 +87359,10 @@ propofol concentration at the crossing is 2.5 ug/mL higher going in than coming 
 patients. But the index that locates the crossing is a trailing average of the same EEG, and the
 dose moves seven times faster going in than coming out, so a fixed delay in reading it makes a
 one-sided difference out of nothing. This asks how large that delay would have to be.
+
+The stored table moves the reading earlier going in and later coming out. A monitor that is late is
+late both times, so the dose should be read earlier both times. The second column does that, with
+the speed of the dose at each patient's own crossing. Version 1.17.1 added it; it changes little.
 """
 import os
 import sys
@@ -87205,15 +87385,32 @@ def curve(rows, shifts=SHIFTS):
     return out
 
 
+def both_earlier(rows, shifts=SHIFTS):
+    """The same with the dose read earlier on both limbs, as a late monitor calls for. The dose on the way
+    up is close to a straight line over these delays, so its speed there gives the reading."""
+    up = sg.column(rows, "rate_up")
+    h = np.array([sg.column(rows, f"H{s}") + 2 * up * s for s in shifts])
+    gone = np.full(h.shape[1], np.nan)
+    for j in range(h.shape[1]):
+        for i in range(1, len(shifts)):
+            if h[i - 1, j] > 0 >= h[i, j]:
+                gone[j] = shifts[i - 1] + (shifts[i] - shifts[i - 1]) * h[i - 1, j] / (h[i - 1, j] - h[i, j])
+                break
+    return np.median(h, axis=1), (h > 0).mean(axis=1), gone
+
+
 def main(quick=False):
     rows = sg.table("surgery_hysteresis")
     shifts = SHIFTS if not quick else (0, 30, 60, 90, 180)
     got = curve(rows, shifts)
+    late, late_share, gone = both_earlier(rows, shifts)
     print(toy_title(__file__))
     print(f"  patients with both crossings and a modelled dose: {got[0][3]}")
-    for s, med, share, n in got:
+    print("    going down means going under, coming up means waking")
+    for (s, med, share, n), m2, s2 in zip(got, late, late_share):
         print(f"    dose read {s:3d} s earlier going down and later coming up:"
-              f"  hysteresis {med:+5.2f} ug/mL, above zero in {share * 100:3.0f} % of {n}")
+              f"  hysteresis {med:+5.2f} ug/mL, above zero in {share * 100:3.0f} % of {n};"
+              f"  earlier both times {m2:+5.2f}, {s2 * 100:3.0f} %")
     zero = sg.column(rows, "shift_to_zero")
     zero = zero[np.isfinite(zero)]
     down = sg.column(rows, "rate_down")
@@ -87221,17 +87418,20 @@ def main(quick=False):
     down, up = down[np.isfinite(down)], up[np.isfinite(up)]
     print(f"  delay that wipes the hysteresis out: median {np.median(zero):.0f} s"
           f" ({len(zero)} of {got[0][3]} patients; the rest need more than {max(shifts)} s)")
+    print(f"  read earlier both times, as a late monitor calls for: median {np.nanmedian(gone):.0f} s"
+          f" ({np.isfinite(gone).sum()} of {got[0][3]} patients)")
     print(f"  the dose moves {np.median(down) * 60:+.2f} ug/mL a minute going down"
           f" and {np.median(up) * 60:+.2f} coming up, a factor of {abs(np.median(down) / np.median(up)):.1f}")
     print("  so the whole of it is within the reading delay of a monitor that averages over tens of seconds:"
           " this test cannot tell a fold from a clock.")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
-    ax.plot([g[0] for g in got], [g[1] for g in got], "o-", color="#6a1b9a", lw=2)
+    ax.plot([g[0] for g in got], [g[1] for g in got], "o-", color="#6a1b9a", lw=2, label="earlier going down, later coming up")
+    ax.plot([g[0] for g in got], late, "s--", color="#ef6c00", lw=1.5, ms=4, label="earlier both times, as a late monitor needs")
     ax.axhline(0, color="k", lw=0.8)
     ax.axvline(float(np.median(zero)), color="#b71c1c", ls=":", lw=1.5,
                label=f"median delay that wipes it out, {np.median(zero):.0f} s")
-    ax.set_xlabel("seconds the dose is read earlier going down, later coming up")
+    ax.set_xlabel("seconds the reading of the dose is moved")
     ax.set_ylabel("hysteresis, ug/mL")
     ax.set_title("A minute of clock is the whole effect", fontsize=10)
     ax.legend(fontsize=8)
@@ -87257,24 +87457,26 @@ Output of `python run_toys.py 97/03 -v`:
 ```text
 Is the different dose going in and coming out a fold, or a clock?
   patients with both crossings and a modelled dose: 600
-    dose read   0 s earlier going down and later coming up:  hysteresis +2.53 ug/mL, above zero in  96 % of 600
-    dose read  15 s earlier going down and later coming up:  hysteresis +2.30 ug/mL, above zero in  95 % of 600
-    dose read  30 s earlier going down and later coming up:  hysteresis +2.03 ug/mL, above zero in  91 % of 600
-    dose read  45 s earlier going down and later coming up:  hysteresis +1.54 ug/mL, above zero in  80 % of 600
-    dose read  60 s earlier going down and later coming up:  hysteresis +0.83 ug/mL, above zero in  64 % of 600
-    dose read  75 s earlier going down and later coming up:  hysteresis +0.03 ug/mL, above zero in  51 % of 600
-    dose read  90 s earlier going down and later coming up:  hysteresis -0.79 ug/mL, above zero in  42 % of 600
-    dose read 120 s earlier going down and later coming up:  hysteresis -1.03 ug/mL, above zero in  31 % of 600
-    dose read 150 s earlier going down and later coming up:  hysteresis -1.09 ug/mL, above zero in  23 % of 600
-    dose read 180 s earlier going down and later coming up:  hysteresis -1.14 ug/mL, above zero in  20 % of 600
+    going down means going under, coming up means waking
+    dose read   0 s earlier going down and later coming up:  hysteresis +2.53 ug/mL, above zero in  96 % of 600;  earlier both times +2.53,  96 %
+    dose read  15 s earlier going down and later coming up:  hysteresis +2.30 ug/mL, above zero in  95 % of 600;  earlier both times +2.27,  95 %
+    dose read  30 s earlier going down and later coming up:  hysteresis +2.03 ug/mL, above zero in  91 % of 600;  earlier both times +1.97,  90 %
+    dose read  45 s earlier going down and later coming up:  hysteresis +1.54 ug/mL, above zero in  80 % of 600;  earlier both times +1.43,  78 %
+    dose read  60 s earlier going down and later coming up:  hysteresis +0.83 ug/mL, above zero in  64 % of 600;  earlier both times +0.68,  62 %
+    dose read  75 s earlier going down and later coming up:  hysteresis +0.03 ug/mL, above zero in  51 % of 600;  earlier both times -0.08,  48 %
+    dose read  90 s earlier going down and later coming up:  hysteresis -0.79 ug/mL, above zero in  42 % of 600;  earlier both times -0.88,  40 %
+    dose read 120 s earlier going down and later coming up:  hysteresis -1.03 ug/mL, above zero in  31 % of 600;  earlier both times -1.21,  30 %
+    dose read 150 s earlier going down and later coming up:  hysteresis -1.09 ug/mL, above zero in  23 % of 600;  earlier both times -1.33,  22 %
+    dose read 180 s earlier going down and later coming up:  hysteresis -1.14 ug/mL, above zero in  20 % of 600;  earlier both times -1.43,  19 %
   delay that wipes the hysteresis out: median 67 s (455 of 600 patients; the rest need more than 180 s)
+  read earlier both times, as a late monitor calls for: median 66 s (463 of 600 patients)
   the dose moves +0.37 ug/mL a minute going down and -0.05 coming up, a factor of 7.6
   so the whole of it is within the reading delay of a monitor that averages over tens of seconds: this test cannot tell a fold from a clock.
 ```
 
 ![is the different dose going in and coming out a fold, or a clock?](../figures/97_the_switch_in_surgery/03_the_hysteresis_and_the_clock.png)
 
-*Limits:* The effect-site concentration is a model's output with the patient's own height, weight and age in it, not a measurement, and no brain concentration was measured. The reading delay that removes the hysteresis is inferred from the shape of the curve, not from the monitor's specification, which was not read. Propofol carries the descent and a volatile agent usually carries the ascent, so the two limbs are not the same drug in most patients.
+*Limits:* The effect-site concentration is a model's output with the patient's own height, weight and age in it, not a measurement, and no brain concentration was measured. The reading delay that removes the hysteresis is inferred from the shape of the curve, not from the monitor's specification, which was not read. The column read earlier both times takes the dose on the way up as a straight line at each patient's own speed. Propofol carries the descent and a volatile agent usually carries the ascent, so the two limbs are not the same drug in most patients.
 
 </details>
 
@@ -87285,144 +87487,235 @@ Is the different dose going in and coming out a fold, or a clock?
 """Level 4 - could this method have seen a slowing if one were there?
 Status: [Proposed here], a check on the measure and not on the brain.
 
-A miss is worth nothing unless the method could have found the thing. Two checks, both on made-up
-series of the same length, window size and sampling rate as the recordings: one whose time
-constant really does rise threefold along the descent, and one that is flat throughout. The first
-has to be caught and the second has to be left alone. The flat ones also give the share of
-patients who "rise" when nothing rises, which is the null the fixed test should have been read
-against, and it is not a half.
+A miss is worth nothing unless the method could have found the thing. This puts made-up signals
+through the rules of the fixed test, filter included: an awake stretch of 130 s, then the minute
+before the crossing. In some of them the recovery really slows, a little at a time, as it would on
+the way to a threshold. In others it slows at once, or not at all, or something else moves that
+only looks like slowing. Each kind is run 200 times, and the kind where nothing happens 4,000 times,
+because a share near a half needs that many to be known to a point.
+
+Until version 1.17.1 this toy compared a steady 20 ms with a steady 60 ms, left the 1 to 45 Hz
+filter out, and called that a slowing along the descent. The steady pair is kept as the second row. It
+also gave 52 % as the share that reads higher when nothing slows. That was the luck of 200 runs: it is 50 %.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from scipy.signal import lfilter  # noqa: E402
 from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 
 FS = 128
-AWAKE_S = 130.0
-PRE_S = 60.0
+AWAKE_S, PRE_S = 130, 60
 RUNS = 200
-MEASURED_SHARE = 0.565      # what the 504 real patients gave (toy 97.1)
+BATCHES = 20              # of 200 runs each, for the kind where nothing happens
+SLOW, MARK = 0.020, 0.20    # seconds, and the pass mark fixed beforehand
+MEASURED_SHARE = 285 / 504      # what the 504 real patients gave (toy 97.1)
 MEASURED_CHANGE = 0.04
 
 
-def series(generator, seconds, tau_start, tau_end=None):
-    """An AR(1) series at 128 Hz whose time constant runs from one value to another."""
-    n = int(seconds * FS)
-    taus = np.full(n, tau_start) if tau_end is None else np.linspace(tau_start, tau_end, n)
-    phi = np.exp(-1.0 / (taus * FS))
-    noise = generator.normal(size=n)
-    x = np.zeros(n)
-    for i in range(1, n):
-        x[i] = phi[i] * x[i - 1] + noise[i] * np.sqrt(1 - phi[i] ** 2)
-    return x * 20.0
+def fading(generator, runs, tau, fs=FS):
+    """Signals with a recovery time and no rhythm (AR(1)), one row a run. tau is the time at every sample."""
+    phi = np.exp(-1.0 / (tau * fs))
+    if np.ptp(tau) == 0:                        # a steady time: the same rule, run by a compiled filter
+        kick = generator.normal(size=(runs, len(tau))) * np.sqrt(1 - phi[0] ** 2)
+        kick[:, 0] /= np.sqrt(1 - phi[0] ** 2)
+        return lfilter([1.0], [1.0, -phi[0]], kick)
+    kick = generator.normal(size=(len(tau), runs)) * np.sqrt(1 - phi ** 2)[:, None]
+    x = np.zeros((len(tau), runs))
+    x[0] = generator.normal(size=runs)
+    for i in range(1, len(tau)):
+        x[i] = phi[i] * x[i - 1] + kick[i]
+    return x.T
 
 
-def tau_of(x, win=20.0, step=10.0, maxlag=128):
-    """Median over windows of the lag where the autocorrelation first falls to 1/e, in ms."""
-    w, s = int(win * FS), int(step * FS)
+def rhythm(generator, runs, hz, fade, fs=FS):
+    """A rhythm kept going by chance kicks. hz is its pace and fade how long one beat of it lasts, at every sample."""
+    step = np.exp(-1.0 / (fade * fs) + 2j * np.pi * hz / fs)
+    size = np.sqrt((1 - np.abs(step) ** 2) / 2)[:, None]
+    kick = (generator.normal(size=(len(hz), runs)) + 1j * generator.normal(size=(len(hz), runs))) * size
+    z = np.zeros((len(hz), runs), complex)
+    z[0] = (generator.normal(size=runs) + 1j * generator.normal(size=runs)) / np.sqrt(2)
+    for i in range(1, len(hz)):
+        z[i] = step[i] * z[i - 1] + kick[i]
+    return z.real.T
+
+
+def window_times(x, win=20.0, step=10.0, fs=FS, band=(1.0, 45.0)):
+    """In each window, the lag in ms where the autocorrelation first falls to 1/e. One row a run."""
+    w, s = int(win * fs), int(step * fs)
     out = []
-    for i in range(0, len(x) - w + 1, s):
-        seg = x[i:i + w] - x[i:i + w].mean()
-        denom = (seg * seg).sum()
-        if denom <= 0:
-            continue
-        size = 1 << int(np.ceil(np.log2(2 * len(seg))))
-        spec = np.fft.rfft(seg, size)
-        ac = np.fft.irfft(spec * np.conj(spec), size)[:maxlag + 1] / denom
-        below = np.where(ac < np.exp(-1.0))[0]
-        if not len(below) or below[0] == 0:
-            continue
-        k = below[0]
-        a, b = ac[k - 1], ac[k]
-        out.append(1000.0 * (k - 1 + (a - np.exp(-1.0)) / max(a - b, 1e-12)) / FS)
-    return float(np.median(out)) if out else np.nan
+    for i in range(0, x.shape[1] - w + 1, s):
+        seg = x[:, i:i + w] - x[:, i:i + w].mean(axis=1, keepdims=True)
+        if band:
+            hz = np.fft.rfftfreq(w, 1 / fs)
+            spec = np.fft.rfft(seg)
+            spec[:, (hz < band[0]) | (hz > band[1])] = 0
+            seg = np.fft.irfft(spec, w)
+        ac = np.fft.irfft(np.abs(np.fft.rfft(seg, 2 * w)) ** 2, 2 * w)[:, :fs + 1]
+        ac = ac / ac[:, :1]
+        k = np.argmax(ac < np.exp(-1.0), axis=1)
+        row = np.arange(len(ac))
+        a, b = ac[row, k - 1], ac[row, k]
+        out.append(np.where(k > 0, 1000.0 * (k - 1 + (a - np.exp(-1.0)) / np.maximum(a - b, 1e-12)) / fs, np.nan))
+    return np.array(out).T
 
 
-def run(runs, rising):
-    """Share of runs where the minute before 'the crossing' reads higher than the baseline."""
-    shares, changes = [], []
-    for i in range(runs):
-        generator = rng(9600 + i + (0 if rising else 5000))
-        awake = tau_of(series(generator, AWAKE_S, 0.020))
-        pre = tau_of(series(generator, PRE_S, 0.060 if rising else 0.020))
-        shares.append(pre > awake)
-        changes.append((pre - awake) / awake)
-    return float(np.mean(shares)), float(np.median(changes)), np.array(changes)
+def ramp(first, last, fs=FS, seconds=PRE_S):
+    return np.linspace(first, last, int(seconds * fs))
+
+
+def even(value, seconds, fs=FS):
+    return np.full(int(seconds * fs), float(value))
+
+
+def own_law(fs=FS):
+    """The study's own formula for a fold, over the last minute of a three-minute induction."""
+    return SLOW * np.maximum(1 - ramp(2 / 3, 1, fs), 0.02) ** -0.5
+
+
+def cases():
+    """Name, the minute before the crossing, and the awake stretch, each as a maker of signals."""
+    flat = lambda g, r: fading(g, r, even(SLOW, AWAKE_S))                                    # noqa: E731
+    beat = lambda g, r: rhythm(g, r, even(10, AWAKE_S), even(0.1, AWAKE_S))                  # noqa: E731
+    half = np.r_[even(SLOW, PRE_S / 2), even(0.060, PRE_S / 2)]
+    noisy = lambda x, g: x + 0.5 * g.normal(size=x.shape)                                    # noqa: E731
+    return [
+        ("nothing slows, 20 ms throughout", lambda g, r: fading(g, r, even(SLOW, PRE_S)), flat),
+        ("a steady 60 ms against a steady 20", lambda g, r: fading(g, r, even(0.060, PRE_S)), flat),
+        ("slows bit by bit, 20 to 60 ms", lambda g, r: fading(g, r, ramp(SLOW, 0.060)), flat),
+        ("slows bit by bit, 20 to 30 ms", lambda g, r: fading(g, r, ramp(SLOW, 0.030)), flat),
+        ("slows bit by bit, 20 to 24 ms", lambda g, r: fading(g, r, ramp(SLOW, 0.024)), flat),
+        ("jumps from 20 to 60 ms half way", lambda g, r: fading(g, r, half), flat),
+        ("the study's own law for a fold", lambda g, r: fading(g, r, own_law()), flat),
+        ("20 to 60 ms under added noise", lambda g, r: noisy(fading(g, r, ramp(SLOW, 0.060)), g),
+         lambda g, r: noisy(flat(g, r), g)),
+        ("FALSE ALARM: a rhythm drifts, 10 to 6 Hz", lambda g, r: rhythm(g, r, ramp(10, 6), even(0.1, PRE_S)), beat),
+        ("BLIND: a 10 Hz rhythm lasts 3 times longer", lambda g, r: rhythm(g, r, even(10, PRE_S), ramp(0.1, 0.3)), beat),
+    ]
+
+
+def change(before, awake):
+    """Each run's change from its awake median to its median in the minute before the crossing."""
+    a, b = np.nanmedian(window_times(awake), axis=1), np.nanmedian(window_times(before), axis=1)
+    return (b - a) / a
 
 
 def main(quick=False):
     runs = RUNS if not quick else 30
     print(toy_title(__file__))
-    up_share, up_change, up_all = run(runs, rising=True)
-    flat_share, flat_change, flat_all = run(runs, rising=False)
-    print(f"  {runs} runs each, 20 s windows, exactly the rules of the fixed test")
-    print(f"    a real threefold slowing (20 -> 60 ms):  reads higher in {up_share * 100:3.0f} % of runs,"
-          f" median change {up_change * 100:+5.0f} %")
-    print(f"    nothing slowing at all (20 ms throughout): reads higher in {flat_share * 100:3.0f} % of runs,"
-          f" median change {flat_change * 100:+5.0f} %")
-    caught = up_share > 0.9 and up_change > 0.3
-    quiet = abs(flat_change) < 0.05
-    print(f"    the method {'can' if caught else 'CANNOT'} see a real slowing, and"
-          f" {'leaves a flat series alone' if quiet else 'MOVES ON A FLAT SERIES'}")
-    print("  what that makes of the measured result")
-    print(f"    real patients: higher in {MEASURED_SHARE * 100:.0f} %, median change {MEASURED_CHANGE * 100:+.0f} %")
-    print(f"    no-slowing null from these runs: {flat_share * 100:.0f} %, so the share says"
-          f" {'something' if MEASURED_SHARE - flat_share > 0.1 else 'nothing much'};"
-          f" the size is {up_change / max(MEASURED_CHANGE, 1e-9):.0f} times smaller than a threefold slowing")
-    band = float(np.percentile(np.abs(flat_all), 95))
-    print(f"    one patient's reading wanders by {band * 100:.0f} % either way with nothing happening,"
-          f" which is why a patient count and not a single recording decides this")
+    print(f"  {runs} runs each ({runs * (1 if quick else BATCHES):,} of the first), 20 s windows, the 1 to 45 Hz filter and the medians of the fixed test")
+    print("  the minute before the crossing                change   95 % of runs     reads higher   over the 20 % mark")
+    got = {}
+    for k, (name, before, awake) in enumerate(cases()):
+        g = rng(9600 + k)
+        d = np.concatenate([change(before(g, runs), awake(g, runs)) for _ in range(BATCHES if k == 0 and not quick else 1)])
+        got[name] = d
+        lo, hi = np.percentile(d, [2.5, 97.5])
+        print(f"    {name:43s} {np.median(d) * 100:+5.0f} %  {lo * 100:+5.0f} to {hi * 100:+4.0f} %"
+              f"      {np.mean(d > 0) * 100:3.0f} %            {np.mean(d > MARK) * 100:3.0f} %")
+    names = list(got)
+    flat, gradual = got[names[0]], got[names[2]]
+    print(f"  real patients (toy 97.1): {MEASURED_CHANGE * 100:+.0f} %, reading higher in {MEASURED_SHARE * 100:.0f} %."
+          f" With nothing slowing {np.mean(flat > 0) * 100:.0f} % read higher, give or take {50 / np.sqrt(len(flat)):.1f}")
+    print("  so the miss rules out a steady climb by a half or more, in a signal with no rhythm. It doesn't rule out a smaller")
+    print("  one, or one in how long a rhythm lasts, and a rhythm that drifts would have passed for slowing")
+    print("  what the measure makes of a true time, steady for 20 s windows (ms):")
+    for k, true in enumerate((0.010, 0.020, 0.040, 0.060, 0.100)):
+        x = fading(rng(9640 + k), runs, even(true, 60))
+        print(f"    true {true * 1000:3.0f}   read {np.nanmean(window_times(x, band=None)):5.1f} without the filter,"
+              f" {np.nanmean(window_times(x)):5.1f} with it")
+    print("  does the choice of window matter? 20 to 60 ms bit by bit, the same runs cut in other ways:")
+    g = rng(9650)
+    b, a = fading(g, runs, ramp(SLOW, 0.060)), fading(g, runs, even(SLOW, AWAKE_S))
+    for win, step, word in ((10, 5, "10 s, half overlapping"), (20, 10, "20 s, half overlapping"), (20, 20, "20 s, no overlap"),
+                            (30, 15, "30 s, half overlapping")):
+        q = np.nanmedian(window_times(b, win, step), axis=1) / np.nanmedian(window_times(a, win, step), axis=1) - 1
+        print(f"    {word:24s} {np.median(q) * 100:+4.0f} %, runs scatter by {np.std(q) * 100:.0f} points")
+    fast = 512
+    g = rng(9651)
+    q = (np.nanmedian(window_times(fading(g, runs // 2, ramp(SLOW, 0.060, fast), fast), fs=fast), axis=1)
+         / np.nanmedian(window_times(fading(g, runs // 2, even(SLOW, AWAKE_S, fast), fast), fs=fast), axis=1) - 1)
+    print(f"    {'20 s at 512 samples a s':24s} {np.median(q) * 100:+4.0f} %, runs scatter by {np.std(q) * 100:.0f} points")
 
-    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
-    ax.hist(flat_all * 100, bins=24, alpha=0.75, color="#455a64", label="nothing slowing")
-    ax.hist(up_all * 100, bins=24, alpha=0.75, color="#b71c1c", label="a real threefold slowing")
-    ax.axvline(MEASURED_CHANGE * 100, color="#1565c0", lw=2, label="what the patients gave")
-    ax.axvline(20, color="#b71c1c", ls="--", lw=1, label="pass mark")
-    ax.set_xlabel("change in the measure, %")
-    ax.set_ylabel("runs")
-    ax.set_title("The patients sit on top of the no-slowing runs", fontsize=10)
-    ax.legend(fontsize=8)
-    ax.grid(alpha=0.3)
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(12.5, 5.2), gridspec_kw={"width_ratios": (1.25, 1)})
+    for y, name in enumerate(names):
+        lo, mid, hi = np.percentile(got[name] * 100, [2.5, 50, 97.5])
+        colour = "#455a64" if y == 0 else "#ef6c00" if y >= len(names) - 2 else "#b71c1c"
+        ax.plot([lo, hi], [-y, -y], color=colour, lw=3, alpha=0.55)
+        ax.plot(mid, -y, "o", color=colour, ms=7)
+    ax.axvline(MEASURED_CHANGE * 100, color="#1565c0", lw=2, label="what the patients gave, +4 %")
+    ax.axvline(MARK * 100, color="k", ls="--", lw=1, label="pass mark, +20 %")
+    ax.set_yticks([-y for y in range(len(names))])
+    ax.set_yticklabels(names, fontsize=8)
+    ax.set_xlabel("change in the measure, % (dot: middle run; bar: 95 % of runs)")
+    ax.set_title("What the fixed test makes of ten made-up brains", fontsize=10)
+    ax.legend(fontsize=8, loc="lower right")
+    ax.grid(axis="x", alpha=0.3)
 
-    generator = rng(4242)
-    for label, colour, end in (("flat, 20 ms", "#455a64", None), ("rising to 60 ms", "#b71c1c", 0.060)):
-        x = series(generator, 60.0, 0.020, end)
-        ax2.plot(np.arange(len(x)) / FS, x, color=colour, lw=0.5, alpha=0.8, label=label)
+    length = 180
+    true = np.r_[even(SLOW, 60), ramp(SLOW, 0.060, seconds=length - 60)]
+    when = np.arange(len(true)) / FS
+    read = window_times(fading(rng(9660), runs, true))
+    mid_s = 10 + 10 * np.arange(read.shape[1])
+    lo, mid, hi = np.nanpercentile(read, [2.5, 50, 97.5], axis=0)
+    ax2.plot(when, 1000 * true, color="k", lw=1.5, ls="--", label="true recovery time")
+    ax2.fill_between(mid_s, lo, hi, color="#b71c1c", alpha=0.2, lw=0)
+    ax2.plot(mid_s, mid, "o-", color="#b71c1c", ms=4, label="what the measure reads (95 % of runs)")
     ax2.set_xlabel("seconds")
-    ax2.set_ylabel("made-up signal, uV")
-    ax2.set_title("What the two made-up series look like", fontsize=10)
-    ax2.legend(fontsize=8)
+    ax2.set_ylabel("ms")
+    ax2.set_ylim(0, None)
+    ax2.set_title("It follows a gradual slowing, and reads it low", fontsize=10)
+    ax2.legend(fontsize=8, loc="upper left")
     ax2.grid(alpha=0.3)
     savefig(fig, __file__)
-    return {"caught": caught, "flat_share": flat_share, "rise_change": up_change}
+    return {"flat_share": float(np.mean(flat > 0)), "gradual": float(np.median(gradual)),
+            "caught": float(np.mean(gradual > MARK)), "all": {n: float(np.median(v)) for n, v in got.items()}}
 
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: a real slowing shows as {result['rise_change'] * 100:+.0f} %,"
-          f" and the no-slowing share is {result['flat_share'] * 100:.0f} %, not 50 %"
-          f" ({'method fit for the test' if result['caught'] else 'method not fit'})")
+    print(f"  verdict: a gradual threefold slowing shows as {result['gradual'] * 100:+.0f} % and is caught in"
+          f" {result['caught'] * 100:.0f} % of runs; with nothing slowing {result['flat_share'] * 100:.0f} % read higher")
 ```
 
 Output of `python run_toys.py 97/04 -v`:
 
 ```text
 Could this method have seen a slowing if one were there?
-  200 runs each, 20 s windows, exactly the rules of the fixed test
-    a real threefold slowing (20 -> 60 ms):  reads higher in 100 % of runs, median change  +193 %
-    nothing slowing at all (20 ms throughout): reads higher in  52 % of runs, median change    +0 %
-    the method can see a real slowing, and leaves a flat series alone
-  what that makes of the measured result
-    real patients: higher in 56 %, median change +4 %
-    no-slowing null from these runs: 52 %, so the share says nothing much; the size is 48 times smaller than a threefold slowing
-    one patient's reading wanders by 10 % either way with nothing happening, which is why a patient count and not a single recording decides this
+  200 runs each (4,000 of the first), 20 s windows, the 1 to 45 Hz filter and the medians of the fixed test
+  the minute before the crossing                change   95 % of runs     reads higher   over the 20 % mark
+    nothing slows, 20 ms throughout                +0 %    -13 to  +14 %       50 %              0 %
+    a steady 60 ms against a steady 20           +133 %   +104 to +161 %      100 %            100 %
+    slows bit by bit, 20 to 60 ms                 +78 %    +53 to +107 %      100 %            100 %
+    slows bit by bit, 20 to 30 ms                 +24 %    +10 to  +42 %      100 %             69 %
+    slows bit by bit, 20 to 24 ms                 +11 %     -1 to  +28 %       97 %             13 %
+    jumps from 20 to 60 ms half way               +56 %    +26 to  +93 %      100 %            100 %
+    the study's own law for a fold               +105 %    +78 to +147 %      100 %            100 %
+    20 to 60 ms under added noise                 +91 %    +54 to +124 %      100 %            100 %
+    FALSE ALARM: a rhythm drifts, 10 to 6 Hz      +23 %    +18 to  +26 %      100 %             88 %
+    BLIND: a 10 Hz rhythm lasts 3 times longer     +3 %     +2 to   +5 %      100 %              0 %
+  real patients (toy 97.1): +4 %, reading higher in 57 %. With nothing slowing 50 % read higher, give or take 0.8
+  so the miss rules out a steady climb by a half or more, in a signal with no rhythm. It doesn't rule out a smaller
+  one, or one in how long a rhythm lasts, and a rhythm that drifts would have passed for slowing
+  what the measure makes of a true time, steady for 20 s windows (ms):
+    true  10   read  10.6 without the filter,  11.8 with it
+    true  20   read  20.3 without the filter,  17.9 with it
+    true  40   read  40.0 without the filter,  32.2 with it
+    true  60   read  59.8 without the filter,  41.6 with it
+    true 100   read  99.7 without the filter,  54.7 with it
+  does the choice of window matter? 20 to 60 ms bit by bit, the same runs cut in other ways:
+    10 s, half overlapping    +77 %, runs scatter by 14 points
+    20 s, half overlapping    +77 %, runs scatter by 14 points
+    20 s, no overlap          +77 %, runs scatter by 15 points
+    30 s, half overlapping    +76 %, runs scatter by 13 points
+    20 s at 512 samples a s   +76 %, runs scatter by 12 points
 ```
 
 ![could this method have seen a slowing if one were there?](../figures/97_the_switch_in_surgery/04_can_it_see_a_real_slowing.png)
 
-*Limits:* The made-up series are AR(1), the simplest thing that has a relaxation time and nothing else; a real EEG has rhythms, and the measure behaves differently on those (toy 97.2). The null share of 52 % is for the window counts of this test and no other.
+*Limits:* The made-up signals hold one recovery time or one rhythm each, and a real EEG holds many of both at once. The sizes of the slowing, the drift and the added noise are chosen here. Real patients scatter far more than these runs, so the share of runs over the mark is not a share of patients.
 
 </details>
 
@@ -87438,18 +87731,27 @@ comes out over about twenty seconds, so there is no slow ramp to fit an exponent
 what would be enough. A fold makes the relaxation time grow as the distance from threshold to the
 power -1/2, a continuous switch as -1. With the scatter the real windows show, how long must the
 ramp be, and how many people, before those two can be told apart?
+
+The test that is priced: each person gives one fitted exponent, and a two-sided one-sample t-test asks
+whether the group's mean differs from what the rival would give, at p below 0.025 (half of 0.05, since the
+width of the hysteresis is tested beside it) with a 90 % chance of success. People differ, by an amount
+nobody has measured, so the answer is a table and not a number. Until version 1.17.1 this toy gave one
+number, (4 sd / gap) squared, which left out how people differ and named no test.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from scipy.stats import chi2, norm, t as student  # noqa: E402
 from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 
 WINDOW_S = 20.0
 NOISE = 0.10          # what one window's reading wanders by, from toy 97.4
 NEAREST = 0.02        # no window sits closer to threshold than this, in units of the threshold dose
 TRIALS = 300
+ALPHA, POWER = 0.025, 0.90
+DROP_OUT = 0.20       # share of people whose recording can't be used, chosen here
 
 
 def one_ramp(generator, minutes, z, known_threshold, noise=NOISE, drift=0.0):
@@ -87480,9 +87782,30 @@ def spread(minutes, z, trials, known_threshold=False, noise=NOISE, drift=0.0):
     return float(np.mean(vals)), float(np.std(vals))
 
 
-def people_needed(sd_one, gap=0.5, sigmas=4.0):
-    """How many people to separate two exponents that differ by `gap`, at `sigmas` of confidence."""
-    return int(np.ceil((sigmas * sd_one / gap) ** 2))
+def power_of(n, sd, gap, two_groups=False):
+    """Chance that a two-sided t-test finds a gap between means, with n people (in each group, if there are two)."""
+    df = 2 * n - 2 if two_groups else n - 1
+    shift = gap / sd * np.sqrt(n / 2 if two_groups else n)
+    edge = student.ppf(1 - ALPHA / 2, df)
+    spread = np.sqrt(chi2.ppf((np.arange(4000) + 0.5) / 4000, df) / df)      # how far the group's own scatter can be off
+    return float(np.mean(norm.cdf(shift - edge * spread) + norm.cdf(-shift - edge * spread)))
+
+
+def people_needed(sd_fit, sd_people, gap, two_groups=False):
+    """Fewest people for that chance to reach POWER, when one person's fit scatters by sd_fit and people differ by sd_people."""
+    sd = np.hypot(sd_fit, sd_people)
+    n = 2
+    while power_of(n, sd, gap, two_groups) < POWER:
+        n += 1
+    return n
+
+
+def drawn_power(n, sd_fit, sd_people, gap, trials):
+    """The same chance by drawing made-up groups, as a check on the formula."""
+    g = rng(9790)
+    x = gap + g.normal(0, sd_people, (trials, n)) + g.normal(0, sd_fit, (trials, n))
+    score = x.mean(1) / (x.std(1, ddof=1) / np.sqrt(n))
+    return float(np.mean(np.abs(score) > student.ppf(1 - ALPHA / 2, n - 1)))
 
 
 def main(quick=False):
@@ -87496,33 +87819,46 @@ def main(quick=False):
     for minutes in (3, 5, 10, 20, 40):
         m_fold, s_fold = spread(minutes, 0.5, trials)
         m_cont, s_cont = spread(minutes, 1.0, trials)
-        need = people_needed(max(s_fold, s_cont))
         n = max(4, int(minutes * 60.0 / WINDOW_S))
-        rows.append((minutes, n, m_fold, s_fold, m_cont, s_cont, need))
+        rows.append((minutes, n, m_fold, s_fold, m_cont, s_cont))
         print(f"    {minutes:3d} min ({n:3d} windows)          {m_fold:.2f} +- {s_fold:.2f}"
               f"                        {m_cont:.2f} +- {s_cont:.2f}")
     best = rows[-1]
     short = rows[0]
-    print(f"  scatter alone is not the obstacle: {best[0]} minutes gives +- {best[3]:.2f} and even"
-          f" {short[0]} minutes gives +- {short[3]:.2f}, so one person's ramp would separate 0.50 from 1.00"
-          f" if nothing else moved")
+    print(f"  scatter within one ramp is not the obstacle: {best[0]} minutes gives +- {best[3]:.2f} and even"
+          f" {short[0]} minutes gives +- {short[3]:.2f}, against a gap of {best[4] - best[2]:.2f}, if nothing else moved")
+    twenty = rows[3]
+    gap, fit = twenty[4] - twenty[2], max(twenty[3], twenty[5])
+    print(f"  how many people, for a {twenty[0]} minute ramp: t-test at p < {ALPHA}, {POWER:.0%} chance, gap {gap:.2f},"
+          f" a fifth of the recordings lost")
+    print("    people differ by   one group against the rival's value   two groups, each   formula and drawn chance")
+    people = {}
+    for differ in (0.0, 0.1, 0.2, 0.3, 0.5):
+        one, two = people_needed(fit, differ, gap), people_needed(fit, differ, gap, two_groups=True)
+        people[differ] = int(np.ceil(one / (1 - DROP_OUT)))
+        print(f"    +- {differ:.1f}             {people[differ]:3d} ({one} usable)                       "
+              f"{int(np.ceil(two / (1 - DROP_OUT))):3d} ({two} usable)        "
+              f"{power_of(one, np.hypot(fit, differ), gap):.2f} and {drawn_power(one, fit, differ, gap, 20000 if not quick else 2000):.2f}")
+    print("    nobody has measured how much people differ here, so no single number is right. Nor do more people")
+    print("    help against a measure that drifts: every one of them would be wrong the same way")
     k_fold, k_sd = spread(20, 0.5, trials, known_threshold=True)
     print(f"  if a separate mark told you the threshold dose exactly, a 20 minute ramp gives"
           f" {k_fold:.2f} +- {k_sd:.2f} in one person, so scatter is not what stands in the way")
-    print("  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold")
+    print("  what does stand in the way, one person at a time: a measure that drifts with the spectrum rather than with the threshold")
     for drift in (2.0, 3.0, 5.0):
         d_fold, d_sd = spread(20, 0.5, trials, drift=drift)
         d_cont, _ = spread(20, 1.0, trials, drift=drift)
         print(f"    a measure that also rises {drift:.0f}-fold along the ramp for its own reasons:"
               f" a fold reads {d_fold:.2f} +- {d_sd:.2f}, a continuous switch {d_cont:.2f}"
-              f"  ->  {'still separable' if abs(d_fold - d_cont) > 4 * d_sd else 'TOLD APART NO LONGER'}")
+              f"  ->  {'apart from each other, but both off' if abs(d_fold - d_cont) > 4 * d_sd else 'no longer told apart'}")
     drifted, _ = spread(20, 0.5, trials, drift=3.0)
-    print(f"  the slow-wave power in these recordings rises about threefold over an induction, which on its own"
-          f" moves a fold's exponent from 0.50 to {drifted:.2f}: the measure has to be cleaned first")
+    print(f"  so a threefold drift moves a fold's exponent from 0.50 to {drifted:.2f}, past the 1.00 of a continuous switch."
+          f" The threefold is the rise in slow-wave power over")
+    print("  an induction; the autocorrelation time itself moved far less before the crossing (toy 97.1), so this is a what-if")
     print("  two things the ramp also has to have, which the surgeries do not:")
     print("    a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)")
     print("    a relaxation measured from a knock, not from the resting signal, since a resting"
-          " autocorrelation follows the spectrum (toy 97.2)")
+          " autocorrelation can't tell a slow recovery from a slow rhythm (toy 97.2)")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
     dist = np.linspace(0.60, NEAREST, 120)
@@ -87552,13 +87888,13 @@ def main(quick=False):
     ax2.legend(fontsize=8)
     ax2.grid(alpha=0.3)
     savefig(fig, __file__)
-    return {"rows": rows, "people_at_40_min": best[6]}
+    return {"rows": rows, "people": people}
 
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: a 40 minute ramp in {result['people_at_40_min']} people separates a fold from a"
-          f" continuous switch; a 3 minute induction does not")
+    print(f"  verdict: if nothing drifts, a 20 minute ramp needs {result['people'][0.1]} people if they differ by 0.1 and"
+          f" {result['people'][0.5]} if they differ by 0.5; if the measure drifts, no number of people is enough")
 ```
 
 Output of `python run_toys.py 97/05 -v`:
@@ -87573,21 +87909,31 @@ What recording would actually settle whether the switch is a fold?
      10 min ( 30 windows)          0.56 +- 0.05                        1.13 +- 0.05
      20 min ( 60 windows)          0.54 +- 0.05                        1.07 +- 0.09
      40 min (120 windows)          0.54 +- 0.04                        1.09 +- 0.04
-  scatter alone is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, so one person's ramp would separate 0.50 from 1.00 if nothing else moved
+  scatter within one ramp is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, against a gap of 0.55, if nothing else moved
+  how many people, for a 20 minute ramp: t-test at p < 0.025, 90% chance, gap 0.54, a fifth of the recordings lost
+    people differ by   one group against the rival's value   two groups, each   formula and drawn chance
+    +- 0.0               4 (3 usable)                         4 (3 usable)        0.94 and 0.94
+    +- 0.1               5 (4 usable)                         5 (4 usable)        0.98 and 0.98
+    +- 0.2               7 (5 usable)                         8 (6 usable)        0.92 and 0.92
+    +- 0.3               9 (7 usable)                        13 (10 usable)        0.90 and 0.90
+    +- 0.5              18 (14 usable)                        30 (24 usable)        0.91 and 0.91
+    nobody has measured how much people differ here, so no single number is right. Nor do more people
+    help against a measure that drifts: every one of them would be wrong the same way
   if a separate mark told you the threshold dose exactly, a 20 minute ramp gives 0.50 +- 0.01 in one person, so scatter is not what stands in the way
-  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold
-    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  still separable
-    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  still separable
-    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  TOLD APART NO LONGER
-  the slow-wave power in these recordings rises about threefold over an induction, which on its own moves a fold's exponent from 0.50 to 1.30: the measure has to be cleaned first
+  what does stand in the way, one person at a time: a measure that drifts with the spectrum rather than with the threshold
+    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  apart from each other, but both off
+    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  apart from each other, but both off
+    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  no longer told apart
+  so a threefold drift moves a fold's exponent from 0.50 to 1.30, past the 1.00 of a continuous switch. The threefold is the rise in slow-wave power over
+  an induction; the autocorrelation time itself moved far less before the crossing (toy 97.1), so this is a what-if
   two things the ramp also has to have, which the surgeries do not:
     a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)
-    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation follows the spectrum (toy 97.2)
+    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation can't tell a slow recovery from a slow rhythm (toy 97.2)
 ```
 
 ![what recording would actually settle whether the switch is a fold?](../figures/97_the_switch_in_surgery/05_what_it_would_take.png)
 
-*Limits:* A design, not a measurement. The ramp is an exact power law with independent scatter on each window, which no brain will give; the drift term is a single smooth factor standing in for everything that moves with the drug. Nothing here says such an experiment is safe or has been approved.
+*Limits:* A design, not a measurement. How much people differ, and the fifth of recordings lost, are chosen and not measured, and the count of people assumes that nothing drifts. The ramp is an exact power law with independent scatter on each window, which no brain will give; the drift term is a single smooth factor standing in for everything that moves with the drug. Nothing here says such an experiment is safe or has been approved.
 
 </details>
 
@@ -87598,9 +87944,13 @@ One experiment, and the recordings say what it has to have. A dose ramped over 2
 and then ramped back, in the same people. The moment of unconsciousness marked by something
 outside the EEG, such as a hand squeeze to a recorded command, so that the readout is not the
 input. And a relaxation time measured from a knock, a brief stimulus, rather than from the
-resting signal, because a resting autocorrelation follows the spectrum. Scatter is not the
-obstacle: toy 97.5 shows a single such ramp would separate 0.50 from 1.00 if nothing else moved.
-The obstacle is everything else that moves.
+resting signal, because a resting autocorrelation can't tell a slower recovery from a slower rhythm. Two speeds of ramp would show whether a width
+shrinks when the dose moves slower, as a continuous switch's would.
+
+**How many people.** It depends on how much people differ, and nobody has measured that. Take a 20 minute ramp, one fitted
+exponent a person, and a t-test of the group's mean against the rival's value at $p<0.025$, with a 90 % chance of success and a fifth of the
+recordings lost. Then 5 people are enough if they differ by 0.1 in the exponent, 9 if by 0.3 and 18 if by 0.5 (toy 97.5). More people
+don't help against a measure that drifts, since every one of them would be wrong the same way. That is the obstacle, and not scatter.
 
 ## Part IV: Play
 
@@ -91389,7 +91739,7 @@ And the three added in version 1.17.0:
 - **94. The quiet side:** an even glow hidden by the brain's own noise shows first in the middle of sight when the noise falls, so a round light can open with nothing round behind it.
 - **95. Both sides noisy:** two noisy halves can make one silent whole, and a difference between two noises can hold you, carry you out and bring you back.
 - **96. Lives that leak:** if lives can leak into one another, the living should leak first, so the question isn't how the dead get in but why the living don't.
-- **97. The switch in surgery:** the study's own central test, run on real inductions, missed, and the measure it asks for follows the brain's rhythms rather than its recovery.
+- **97. The switch in surgery:** the study's own central test, run on real inductions, missed, and the measure it asks for can't tell a slower recovery from a slower rhythm.
 
 ### Recurring unexplained structure
 
@@ -91400,11 +91750,11 @@ Several sections wrote down the same mathematics for different reasons, and none
 | Section | Exact form | Quantity at the threshold |
 |---|---|---|
 | 4 | Kuramoto: $r\propto\sqrt{(K-K_c)/K_c}$, $K_c=2\sigma\sqrt{2\pi}/\pi$ | synchrony |
-| 5 | ignition: two stable states between the fold points where $x(1-x)=T/w$; percolation at a critical threshold on the connectome | access |
+| 5 | ignition: two stable states between the fold points where $x(1-x)=T/w$; percolation at a critical threshold on the connectome (its own onset, $a=1$ in a random graph) | access |
 | 7 | 2-D Ising: order appears at a critical coupling (susceptibility peak) | physical order |
 | 14 | Swift-Hohenberg: $\partial_tu=ru-(q_0^2+\nabla^2)^2u-u^3$, stripe amplitude $\propto\sqrt r$ | hallucinated pattern |
 | 15 | throat: $b(\kappa)=b_0\sqrt{\max(0,1-\kappa/\kappa_c)}$ | tunnel |
-| 19 | avalanches with $\tau=3/2$, $\alpha=2$, the critical branching values | brain dynamics |
+| 19 | avalanches with $\tau=3/2$, $\alpha=2$, the critical branching values ($a=1$ too) | brain dynamics |
 | 20 | accumulator: act when $x\ge\theta$ | decision |
 | 25 | report "seen" when evidence passes a criterion $c$; reality monitoring tags a signal "real" when $f>c$ | visibility, reality |
 | 26 | local loop of gain $w_\ell$: amplification $1/(1-w_\ell)$, settling time $\tau/(1-w_\ell)$ | experience (recurrent processing) |
@@ -91442,11 +91792,17 @@ separates the two kinds of threshold; it was found by auditing the study's own c
 that are accepted and then ignored (open check 33), and the unused one here was that start.
 
 
-**Verdict: partly shared, partly an artefact of modelling.** Five of the six models with an order parameter have $a\approx\tfrac12$, the onset of a continuous (supercritical) transition, and those with a measured slowing exponent have $z$ near 1 (1.00 for sections 4 and 26, where the relaxation is linear and exact, and 0.91 for sections 14 and 29, where it is 1 less the logarithmic correction just described), because each was written as the simplest equation near a symmetric threshold. That is a mathematical fact about such equations, not a finding about brains; the real 2-D Ising model of section 7 (toy 7.4) has $a=1/8$, not 1/2, so the mean-field row only stands in for it, and section 7's subject count jumps by its exclusion rule (toys 7.3 and 7.5), and the Kuramoto onset is only square-root close in (the slope is 0.35 between $\mu=0.08$ and 0.4). What is not a modelling choice is that consciousness, access, synchrony, hallucinated geometry and decisions all show a threshold at all, and that the models **disagree** on its kind: sections 4, 14, 15 and 29 have a continuous switch, and section 26's local loop slows with the same $z=1$ (its amplification grows as $1/\mu$, a diverging susceptibility rather than an order parameter); section 5's workspace has a fold, which jumps, slows with $z=\tfrac12$ and shows hysteresis (its fold points are at $\pm0.2249$, and a slow sweep finds $\pm0.2250$). Two of the new thresholds are not bifurcations at all. Section 25's criterion is a decision boundary like section 20's accumulator: it moves with instructions and payoffs, not with the brain's state, and in toy 25.3 it changes reported visibility with $d'$ and meta-d′ unchanged. The masking threshold of section 26 is where recurrent processing and the workspace disagree (toy 26.4: experienced from strength 0.205 for one, 0.300 for the other), so a fold or a continuous switch there is also what separates them.
+**Verdict: partly shared, partly an artefact of modelling.** Five of the six models with an order parameter have $a\approx\tfrac12$, the onset of a continuous (supercritical) transition, and those with a measured slowing exponent have $z$ near 1 (1.00 for sections 4 and 26, where the relaxation is linear and exact, and 0.91 for sections 14 and 29, where it is 1 less the logarithmic correction just described), because each was written as the simplest equation near a symmetric threshold. That is a mathematical fact about such equations, not a finding about brains; the real 2-D Ising model of section 7 (toy 7.4) has $a=1/8$, not 1/2, so the mean-field row only stands in for it, and section 7's subject count jumps by its exclusion rule (toys 7.3 and 7.5), and the Kuramoto onset is only square-root close in (the slope is 0.35 between $\mu=0.08$ and 0.4). What is not a modelling choice is that consciousness, access, synchrony, hallucinated geometry and decisions all show a threshold at all, and that the models **disagree** on its kind: sections 4, 14, 15 and 29 have a continuous switch, and section 26's local loop slows with the same $z=1$ (its amplification grows as $1/\mu$, a diverging susceptibility rather than an order parameter); section 5's workspace has a fold, which jumps, slows with $z=\tfrac12$ and shows hysteresis (its fold points are at $\pm0.2249$, and a slow sweep finds $\pm0.2250$). Two of the new thresholds are not bifurcations at all. Section 25's criterion is a decision boundary like section 20's accumulator: it moves with instructions and payoffs, not with the brain's state, and in toy 25.3 it changes reported visibility with $d'$ and meta-d′ unchanged. The masking threshold of section 26 is where recurrent processing and the workspace disagree (toy 26.4: experienced from strength 0.205 for one, 0.300 for the other), so a fold or a continuous switch there is also what separates them. Nor do all continuous thresholds start as a square root. Percolation in a random graph and a branching process, which sections 5 and 19 bring in, grow in proportion to the distance ($a=1$, `tools/recurring_structure.py`). So this row of the study holds several kinds of threshold side by side, and not one mechanism.
 
-**Hypothesis.** The brain sits near one bifurcation, and the level of consciousness is set by its distance from it. **Prediction:** near loss and recovery of consciousness, slow fluctuations should grow (critical slowing down) and recovery should need a different dose from loss (hysteresis) if the switch is a fold, but not if it is continuous. **Data:** slow cortical dynamics sit near a critical point in waking and move away from it under anaesthesia and in seizures (Toker et al. 2022), and anaesthetic induction and emergence happen at different brain concentrations, "neural inertia" (Friedman et al. 2010), which supports a fold. **Test:** measure the autocorrelation time of cortical signals as a dose ramps down and then up, in the same subjects, with the hysteresis width and $z$ as the readouts: a fold predicts $z\approx\tfrac12$ and $H>0$, a continuous switch $z\approx1$ and $H=0$. A measured 0.9 counts as the continuous case, not against it, because an amplitude that starts anywhere short of the threshold carries that same logarithmic correction.
+**Hypothesis.** The brain sits near one bifurcation, and the level of consciousness is set by its distance from it. **Prediction:** near loss and recovery of consciousness, slow fluctuations should grow (critical slowing down) and recovery should need a different dose from loss (hysteresis) if the switch is a fold, but not if it is continuous. **Data:** slow cortical dynamics sit near a critical point in waking and move away from it under anaesthesia and in seizures (Toker et al. 2022), and anaesthetic induction and emergence happen at different brain concentrations, "neural inertia" (Friedman et al. 2010), which supports a jump, a fold being one kind. **Test:** measure the autocorrelation time of cortical signals as a dose ramps down and then up, in the same subjects, with the hysteresis width and $z$ as the readouts: a fold predicts $z\approx\tfrac12$ and $H>0$, a continuous switch $z\approx1$ and $H=0$. A measured 0.9 counts as the continuous case, not against it, because an amplitude that starts anywhere short of the threshold carries that same logarithmic correction.
 
-**That test has now been run, and the measure it names will not carry it.** [section 97](#97-the-switch-tested-on-a-thousand-surgeries) put it to 1,460 public recordings of general anaesthesia (VitalDB). In 504 patients with a waking baseline the autocorrelation time in the minute before consciousness goes is a median 4 % above waking, where the mark fixed beforehand was 20 %, and it reads higher in 57 % of them against 52 % for made-up recordings with nothing happening in them. The hysteresis is large and worthless: 2.53 ug/mL of propofol in 96 % of 600 patients, and reading the dose 75 s earlier going in and later coming out takes it to zero. The exponent is not estimable from an induction, because the dose goes in over about three minutes and comes out over about twenty seconds. The reason the measure cannot carry it is itself measurable: on a resting signal the $1/e$ autocorrelation time follows the spectrum (Spearman $-0.85$ with the centre of the power), so a threefold drift in slow-wave power alone turns a fold's exponent of 0.50 into 1.30. What the test needs is a dose ramped over 20 minutes or more in both directions, the moment of unconsciousness marked outside the EEG, and a relaxation time measured from a knock rather than from the resting signal.
+**The test can give other answers than those two** (`tools/recurring_structure.py`).
+
+- **A jump that slows like a continuous switch.** At a subcritical onset, $\dot x=\mu x+x^3-x^5$, the off state loses its hold at $\mu=0$ and $x$ leaps to 1, yet the slowing on the way in has $z=1$. Coming back it ends in a fold at $\mu=-\tfrac14$, with $z$ near $\tfrac12$ (0.52 measured) and $H=0.25$. So $z\approx1$ going in with $H>0$ is this, and the two limbs have to be fitted apart.
+- **A continuous switch swept too fast.** It lags behind the dose, and that looks like hysteresis. With a true width of 0, a sweep lasting 100 settling times shows 0.43, one of 500 shows 0.13 and one of 2,000 shows 0.02. A real width stays when the sweep slows and this one shrinks, so the test needs two speeds.
+- **Where the slowing hides.** At the onset of a rhythm (a Hopf bifurcation) what slows is how long the rhythm takes to die away, and its pace hardly changes. The $1/e$ lag of a resting signal follows the pace, so it would miss that slowing ([toy 97.4](#97-the-switch-tested-on-a-thousand-surgeries)). Noise also sets a fold off early, before the slowing has run its course.
+
+**That test has now been run, and the measure it names will not carry it.** [section 97](#97-the-switch-tested-on-a-thousand-surgeries) put it to 1,460 public recordings of general anaesthesia (VitalDB). In 504 patients with a waking baseline the autocorrelation time in the minute before consciousness goes is a median 4 % above waking, where the mark fixed beforehand was 20 %, and it reads higher in 57 % of them against 50 % for made-up recordings with nothing happening in them. That is a small rise, and it rules out a climb by a half or more in a signal with no rhythm, but not a slowing in how long a rhythm lasts. The hysteresis is large and worthless: 2.53 ug/mL of propofol in 96 % of 600 patients, and reading the dose 75 s earlier going in and later coming out takes it to zero. The exponent is not estimable from an induction, because the dose goes in over about three minutes and comes out over about twenty seconds. The reason the measure cannot carry it is itself measurable: on a resting signal the $1/e$ autocorrelation time is the spectrum in another form (Spearman $-0.85$ with the centre of the power, and $-1.00$ in made-up signals with no rhythm), so it can't tell a slower recovery from a slower rhythm, and a measure that drifts threefold would turn a fold's exponent of 0.50 into 1.30. What the test needs is a dose ramped over 20 minutes or more in both directions, the moment of unconsciousness marked outside the EEG, and a relaxation time measured from a knock rather than from the resting signal.
 
 **2. Logarithms from constant relative resolution.**
 
@@ -91535,7 +91891,7 @@ A theory of consciousness that names a physical quantity inherits that quantity'
 
 | Quantity | Against | Behaviour claimed | Where | Label | What it settles |
 |---|---|---|---|---|---|
-| Any static local field | distance | $\ge1/r$ for every mass and coupling, the massless Yukawa limit being exactly $1/r$ | toy 22.3 | Derived here | Section 22: no field reading of telepathy can be distance independent, so the no-go is arithmetic rather than a judgement |
+| Any still, free field spreading through open space | distance | falls at least as fast as $1/r$ for every mass and coupling, the massless Yukawa limit being exactly $1/r$ | toy 22.3 | Derived here | Section 22: no ordinary field can make telepathy distance independent. A field that is guided, or that acts on itself, is outside this sum |
 | Order reversal | link speed and frame speed | reverses above $c/V$, so 811 $c$ in the microwave-background frame and 9993 $c$ in the Earth's orbital frame | toy 22.1 | Derived here | Section 22: the published speed bounds already sit past the reversal, so the surviving speeds are backwards in time |
 | Force range | carrier mass | $\hbar/mc$: 2.5e-18 m for the weak force, 1.4e-15 m for the residual strong force | toy 22.3 | Derived here | Section 22: neither force leaves a nucleus, which removes two of the four candidates before strength is even considered |
 | Trials to resolve a timing offset | the chain's jitter | $((z+z_\beta)\sigma/A)^2$: 4.83e+06 for a 30 ms press, 1 for a nanosecond detector | toy 62.4 | Derived here | Section 62: the timing arm belongs in quantum optics, not in a behavioural protocol |
@@ -91733,7 +92089,7 @@ The pattern in all three is the same. The useful results were not new theories. 
 
 ### Bottom line
 
-The central testable result of this study is recurring structure 1: nearly every account needs a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch. A dose ramp down and up through loss and recovery of consciousness, measuring critical slowing and hysteresis in the same subjects, decides between them. The first attempt on real recordings missed and said why ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)): surgical inductions are a bolus and not a ramp, and on a resting signal the measure the test names follows the rhythms rather than the recovery. It is the natural core of a follow-up paper, with the design that section named. The study now covers the main contemporary theories of consciousness, not only the physical ones, and the threshold result remains its central testable claim: sections 26 and 29 add two more onsets to it, and the masking threshold is where recurrent processing and the workspace part ways. Sections 40 to 89 add many ideas. Of those tried on recordings of people or animals by rules fixed beforehand, one has passed, that what the waking scalp shares with itself follows an edge, and blurring by the skull may be the reason (section 65). The view of the study's author was tried too, and won none of its tests (section 67). The nearest thing to a shared lead among them, that links have to last and news has to come back round them, has missed three tests in brain recordings (section 52).
+The central testable result of this study is recurring structure 1: nearly every account needs a threshold for consciousness, and they disagree on whether it is a fold with hysteresis or a continuous switch. A dose ramp down and up through loss and recovery of consciousness, measuring critical slowing and hysteresis in the same subjects, decides between them. The first attempt on real recordings missed and said why ([section 97](#97-the-switch-tested-on-a-thousand-surgeries)): surgical inductions are a bolus and not a ramp, and on a resting signal the measure the test names can't tell a slower recovery from a slower rhythm. It is the natural core of a follow-up paper, with the design that section named. The study now covers the main contemporary theories of consciousness, not only the physical ones, and the threshold result remains its central testable claim: sections 26 and 29 add two more onsets to it, and the masking threshold is where recurrent processing and the workspace part ways. Sections 40 to 89 add many ideas. Of those tried on recordings of people or animals by rules fixed beforehand, one has passed, that what the waking scalp shares with itself follows an edge, and blurring by the skull may be the reason (section 65). The view of the study's author was tried too, and won none of its tests (section 67). The nearest thing to a shared lead among them, that links have to last and news has to come back round them, has missed three tests in brain recordings (section 52).
 
 No current theory explains why physical processes are accompanied by experience. The strongest-supported claims are about awareness: when content is accessed, how it is integrated, and what geometry it takes. The physics-based theories make testable predictions about the substrate (quantum or classical, field or network), and several of those tests are now being run. Given one made-up mind, the brain theories agree more than they are said to, on 7 of 12 states, and a quiet, empty, awake mind is the best place to make them part (section 85). The anomalies examined here do not, on current evidence, require new physics. The most ambitious ideas (one consciousness for many universes, a mind in higher dimensions, properties beyond what persons show) are coherent only in forms that make no new prediction, and become testable exactly where they couple to something measurable; the tests that could change the picture are specified above, and the main constructs this study proposes are listed, with their falsifiers, in the [speculation ledger](#speculation-ledger).
 
@@ -91853,7 +92209,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 5 | With tau = 20 ms, igniting in 100, 300 and 500 ms needs the drive 13.7 %, 2.7 % and 1.1 % above the fold, so the whole reported range of access latencies sits under 14 % of threshold | toy 5.1 | **[E]** | Derived here | Section 5's finding that a workspace producing the textbook 300 ms must be tuned close to its own threshold, which GNW does not explain. Every latency in milliseconds scales with the chosen tau; the percentages do not |
 | 5 | Across the 100 to 500 ms window the fitted exponent is -0.634, and a threshold mis-set by 1 % moves it anywhere from -0.82 to -0.33 | toy 5.1 | **[E]** | Derived here | The precision requirement in section 5's falsifier, and its warning that an exponent fitted against raw intensity is biased |
 | 5 | In 4445 intracranial sites the 300 ms fronto-parietal response appeared only for events linked to an overt motor response, while a faster, poorly selective global spread reached those sites at about 200 ms | Noy et al. (2015) | **[C]** | Peer-reviewed | Nothing in this study depends on it; it is recorded because it bears against section 5's own 300 ms ignition claim. Abstract-only read |
-| 22 | A static local field in three space dimensions cannot be distance independent for any mass or coupling: the massless Yukawa limit is exactly $1/r$, giving a potential ratio of 7.848e-08 and an intensity ratio of 6.159e-15 between the Earth's diameter and a metre | toy 22.3 | **[E]** | Derived here | The field readings in the candidate table, and the conclusion that only a mechanism in which nothing travels fits the hypothesis |
+| 22 | A still, free field (local, quadratic, two derivatives) from a source of finite size, spreading through open space in three dimensions, cannot be distance independent for any mass or coupling: the massless Yukawa limit is exactly $1/r$, giving a potential ratio of 7.848e-08 and an intensity ratio of 6.159e-15 between the Earth's diameter and a metre | toy 22.3 | **[E]** | Derived here | The field readings in the candidate table, and the conclusion that only a mechanism in which nothing travels fits the hypothesis |
 | 22 | Reading a carrier at the antipodes as well as at a metre costs 1.62e+14 times the power, which from a 20 W brain is 3.25e+15 W | toy 22.3 | **[E]** | Derived here | The energy argument against every carrier reading; it is an upper bound on the cost, since it scales the whole brain budget |
 | 22 | A 1 ns coincidence window on an 18 km baseline bounds a frame-dependent influence above 984 $c$ with the frame's velocity along the baseline at $\beta=10^{-3}$, and above 60,000 $c$ at the two moments a day the projection vanishes | toy 22.2 | **[E]** | Derived here | It brackets the published bounds of $>10^4\ c$ and $1.38\times10^4\ c$, which is the check on the derivation |
 | 22 | A non-linear term in the ⁹Be⁺ nuclear Hamiltonian is bounded at $\lvert c\rvert < 2.4\times10^{-20}$ eV, or 5.8 µHz | Bollinger et al. (1991) | **[E]** | Peer-reviewed | The cost of the signalling-extension framework in section 22; the two figures agree on recomputation |
@@ -92117,7 +92473,7 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 55 | Trance reports ran to 0.79 of each person's longest against 0.27 at rest, while the variety of the signal fell | Vanhaudenhuyse et al. 2024; Abdelhedi et al. 2025 | **[C]** | Peer-reviewed | That variety cannot simply gauge richness, sections 29 and 31 |
 | 55 | Suggestion alone can produce the feeling that another agent moves the body | Walsh et al. 2017; Deeley et al. 2014 | **[E]** | Peer-reviewed | Why the feeling is not evidence of another mind |
 | 55 | 35 pairs of words, with 23 or more right, tell a locked blank from an empty one in one person | derived here, toy 55.2 | **[P]** | Derived here | The price of the test nobody has run |
-| 56 | Each of twelve new terms gives its known formula back exactly when switched off | derived here, toy 56.1 | **[E]** | Derived here | That the new terms are the smallest change, and nothing more |
+| 56 | Each of twelve new terms gives its known formula back when switched off, or at a limit, and four of them only inside limits the section now states | derived here, toy 56.1 | **[E]** | Derived here | That the new terms are the smallest change, and nothing more |
 | 57 | Neither pull nor steer can move a network's average, checked on 82 regions, to rounding | derived here, toy 57.2 | **[E]** | Derived here | The still note, theory 1 |
 | 57 | News going round was higher awake than under isoflurane in 1 of 17 mice, against a bar of 13 fixed beforehand | derived here, toy 57.3, from DANDI archive 000458 | **[P]** | Derived here | The failure of theory 2, and the third miss for section 52's lead |
 | 57 | Taking settling time as the length of one judgement gives 3 to 19 bits a second, against about 10 measured | derived here, toy 57.5; Zheng & Meister 2025 | **[P]** | Derived here | The price of agreement, theory 6 |
@@ -92264,11 +92620,11 @@ The two scales are explained in [How this study was put together](#how-this-stud
 | 96 | Worn paths keep how often and lose in what order | known mathematics (exchangeability), shown in toy 96.4 | **[E]** | Textbook | Habits could pass and stories couldn't |
 | 96 | With sealed words, private details, a search on other words and 20 look-alikes, a leak in 30 % of cases needs 111 cases, pass at 15 | derived here, toy 96.5 | **[P]** | Derived here | The fair test |
 | 96 | Of 60 students under hypnosis 17, 12 and 2 of 20 found a past life, by what they had been told | Baker 1982, worked out in toy 96.5 | **[E]** | Peer-reviewed | How far suggestion explains adults under hypnosis |
-| 97 | The study's own test of recurring structure 1 was run on 1,460 public surgical recordings, and the slowing was not found: 57 % of 504 patients, median +4 %, against marks of 60 % and +20 % | derived here, toy 97.1 | **[P]** | Derived here | Recurring structure 1, the study's central testable claim; the same miss in section 65 |
-| 97 | Made-up recordings with no slowing in them read higher in 52 % of runs, and the same method catches a real threefold slowing in 100 % of runs, at +193 % | derived here, toy 97.4 | **[P]** | Derived here | Whether the miss above is a miss or a blind method |
-| 97 | On a resting signal the 1/e autocorrelation time follows the spectrum: Spearman -0.85 with the centre of the power, +0.94 with the share below 4 Hz, and within a factor of 1.9 of a quarter period while the time itself moves by 4.5 | derived here, toy 97.2 | **[P]** | Derived here | Whether the measure recurring structure 1 names can carry its test at all |
+| 97 | The study's own test of recurring structure 1 was run on 1,460 public surgical recordings, and the slowing missed its marks: 57 % of 504 patients (95 % range 52 to 61) and a median of +4 % (1 to 6), against marks of 60 % and +20 % | derived here, toy 97.1 | **[P]** | Derived here | Recurring structure 1, the study's central testable claim; the same miss in section 65 |
+| 97 | Made-up recordings with no slowing in them read higher in 50 % of 4,000 runs. The same method reads a threefold slowing that climbs bit by bit as +78 %, and passes it in 100 % of runs, but reads +3 % when a 10 Hz rhythm comes to last three times longer | derived here, toy 97.4 | **[P]** | Derived here | What the miss above rules out: a climb by a half or more in a signal with no rhythm, and not a slowing in a rhythm |
+| 97 | On a resting signal the 1/e autocorrelation time follows the spectrum: Spearman -0.85 with the centre of the power, +0.94 with the share below 4 Hz, and 1.08 to 2.06 times the 0.190 / f of one rhythm while the time itself moves by 4.5. Signals with a recovery time and no rhythm follow it too, so it can't tell the two apart | derived here, toy 97.2 | **[P]** | Derived here | Whether the measure recurring structure 1 names can carry its test at all |
 | 97 | Aligned on the crossing, the measure is flat beforehand and falls to 0.46 of its waking value afterwards | derived here, toy 97.1 | **[P]** | Derived here | The shape a threshold was supposed to give |
-| 97 | The dose at which consciousness goes is 2.53 ug/mL above the dose at which it returns, in 96 % of 600 patients, and reading it 75 s earlier going in and later coming out takes the median to +0.03 | derived here, toy 97.3 | **[P]** | Derived here | The hysteresis half of recurring structure 1; section 29's mouse asymmetry is untouched |
+| 97 | The dose at which consciousness goes is 2.53 ug/mL above the dose at which it returns, in 96 % of 600 patients, and reading it 75 s earlier going in and later coming out takes the median to +0.03, or to -0.08 if it is read earlier both times, as a late monitor calls for | derived here, toy 97.3 | **[P]** | Derived here | The hysteresis half of recurring structure 1; section 29's mouse asymmetry is untouched |
 | 97 | A measure that drifts threefold along a dose ramp for its own reasons turns a fold's exponent of 0.50 into 1.30 | derived here, toy 97.5 | **[P]** | Derived here | Why an exponent cannot be read off an uncleaned measure |
 | 90 | Of the 827 section pairs the synthesis grid marks as related, only 175 also share a citation, so 652 asserted relationships rest on no measurement in common | derived here, tools/check_evidence_overlap.py | **[E]** | Derived here | The likeliest reason the field does not converge, and a check on this study's own synthesis |
 | 90 | Human subjects detect a single photon at the cornea at $0.516\pm0.010$ over 2,420 post-selected trials ($P=0.0545$), rising to $0.60\pm0.03$ on 242 high-confidence trials ($P=0.0010$), with detection primed for seconds by an earlier photon and sensitivity set by gain modulation across about nine orders | Tinsley et al. 2016 | **[E]** | Peer-reviewed | That biology reaches the quantum limit by amplification with adjustable gain rather than by sitting on a knife edge, which is why the profile page's knife-edge trait does not survive |
@@ -93192,7 +93548,7 @@ the test needs a rule, fixed beforehand, for which ones count.
 
 **Check 12.** **Figures. Settled.** The figures under `figures/`, 574 of them and about 55 MB in all, stay in the repository, because the study's author asked for them so the pages have a visual side. Every one is shown inline on the page where its toy is discussed, with the toy's own title as its alt text rather than its filename, and the build regenerates them, so a figure cannot go stale against the number beside it. `tools/check_figures.py` fails if a page shows a figure that is not on disk, if a figure on disk is shown by no page, or if the total passes a 50 MB budget (45 MB until version 1.14.0).
 
-**Check 20.** **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 538 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
+**Check 20.** **The evidence-grade pass (all sections).** Every piece of evidence in every section now carries its evidence grade, checked by `tools/check_grades.py`, which also fails if a grade disagrees with the claims table. Three grades were added to the methods table to do it honestly: Textbook, Argument and Expert statement, because a standard physics result, a published philosophical argument and a signed declaration are none of them peer-reviewed measurements. Both of the things this pass left to settle are now settled. The tryptophan superradiance result is published: Babcock et al. (2024) is *Journal of Physical Chemistry B* 128(17), 4035-4046, doi:10.1021/acs.jpcb.3c07936, read in full through PubMed Central (PMC11075083), so it is graded Peer-reviewed in the section and in the claims table. Its wording was tightened at the same time: the fluorescence quantum yield is what was measured, and superradiance is the reading the authors give it, which is how a later review of the same work describes it too. The New York Declaration was graded Peer-reviewed in the claims table and is now graded Expert statement, which is what it is. Five lines carry no grade because each reports an absence of evidence. The gate was then widened twice. It first read only the lines in a section's evidence list, which left 12 graded lines elsewhere unchecked, among them four that close with their grade rather than open with it; it now reads a grade in either place, so every graded line is held against the claims table, 112 of them when the gate was widened and 539 as the study now stands. It then gained a fourth check, that a line graded Peer-reviewed or Replicated names at least one source the sources list gives a journal or a DOI for. That found one real fault: the neural-field result in sections 14, 15 and 17 was cited to arXiv:2207.03901, which has no journal version. The same results are published in two papers, now cited in its place: the MacKay effect in *IFAC-PapersOnLine* (2023) and the Billock and Tsou funnel in *Discrete and Continuous Dynamical Systems - B* (2024). Reading them turned up a distinction the study had missed, and the sections now carry it: one model reproduces both illusions, but not by one mechanism, because the MacKay effect comes out of the linear part and the funnel out of the nonlinearity. Only the abstracts and the arXiv journal records were read, not the two papers in full.
 
 **Check 23.** **What the three orders of magnitude are in (4). Settled in version 1.8.5, for cortex.**
 Faisal, Selen and Wolpert (2008) state that Johnson noise and shot noise are "three orders of
@@ -93911,6 +94267,14 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.17.1 puts sums right and adds no section. Two outside audit plans named suspected faults in version 1.17.0. Each was worked out again with
+new programs before anything was touched. Most held, a few didn't, and the checking found more of its own. All are in [Corrections](#corrections), marked 1.17.1.
+
+One conclusion gets narrower. Section 97 had said that the autocorrelation time is a disguised frequency and no recovery time. Made-up signals with no rhythm
+at all follow the spectrum just as closely, so the measure can't tell the two apart. It still can't carry the study's central test. And the miss in 504 patients rules out less than
+it seemed to: a climb by a half or more in a signal with no rhythm, and not a slowing in how long a rhythm lasts. The claim about fields in section 22 now names the kind of field it covers.
+The synthesis names two answers its test can give besides the two it had, and seven formulas in section 56 carry their limits. No evidence grade changes, and no measured number does.
+
 Version 1.17.0 adds four sections, three tunnels, a page to play with and two statements by the author. Version 1.16.0 was never
 published by itself, so this is the first version to carry what the paragraphs under it describe.
 
@@ -93921,7 +94285,7 @@ have a catch and 19 have failed. The records of remote viewing from 2009 to 2018
 Section 96 asks what would follow if lives could leak into one another. A leak can come out of one shared thing by itself, and then
 the living should leak first. Hardly any case on file is of someone who was alive. Five ways were tried: four have a catch and one failed.
 
-Section 97 is the study's own central test, run at last. Recurring structure 1 says the brain sits near one threshold, and the test written for it asks for the autocorrelation time of cortical signals through a dose ramp down and up. Put to 1,460 public recordings of anaesthesia, the slowing is not there (4 % where the mark was 20 %), the hysteresis is all reading delay, and the exponent cannot be fitted to an induction that takes three minutes. The measure itself turns out to follow the spectrum, so the test needs rewriting before it is run again.
+Section 97 is the study's own central test, run at last. Recurring structure 1 says the brain sits near one threshold, and the test written for it asks for the autocorrelation time of cortical signals through a dose ramp down and up. Put to 1,460 public recordings of anaesthesia, the slowing is not there (4 % where the mark was 20 %), the hysteresis is all reading delay, and the exponent cannot be fitted to an induction that takes three minutes. The measure itself turns out to follow the spectrum, so the test needs rewriting before it is run again. (Version 1.17.1 narrows what the miss rules out.)
 
 Section 59 gains two statements by the author, word for word as approved. The front page now calls this a playground for ideas.
 The short paper on lottery crowds is now also a preprint on rxiVerse, number [2612.0057](https://rxiverse.org/abs/2612.0057), not peer reviewed.
@@ -94729,6 +95093,19 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | The page of every tunnel, its lights (1.16.0) | Only brightness, depth rings and stars were chosen | Most starts, speeds and brightnesses were, and the light itself in 12 of 14 ways through | Softer |
 | The page of every tunnel, two lights that don't grow (1.16.0) | The light of the budding world hardly grows, and the one doorway's doesn't | Both jump about and then fill the view at the neck itself. Neither grows steadily, which is what the rule asks | Survives |
 | 13, whether quiet helps remote viewing (1.17.0) | The idea survives in its general form, since going quiet of any kind beats not doing so | In the studies of 2009 to 2018 all quieted kinds together lead by 0.019, and anything from -0.061 to 0.098 would fit | Softer |
+| 97, where one rhythm's autocorrelation first falls to 1/e (1.17.1) | A quarter of a period, 0.250 / f, and the measured times within a factor of 1.9 of it | arccos(1/e) / 2πf, which is 0.190 / f. The measured times are 1.08 to 2.06 times that. They have not changed, and nor has the spread of 1.91 or the rank correlation of -0.85 | Survives |
+| 97, what it means that the measure follows the spectrum (1.17.1) | It is a disguised frequency and not a relaxation time | It can't tell the two apart. Signals with a relaxation time and no rhythm follow the spectrum at -1.00. An autocorrelation is the spectrum in another form, so it has to | That the measure is a frequency does not survive. That it can't carry the test does |
+| 97, whether the method could see a real slowing, toy 97.4 (1.17.1) | A steady 60 ms against a steady 20 ms, called a slowing along the descent, with the filter left out: +193 %, caught in every run | A climb from 20 to 60 ms, with the filter: +78 %, caught in every run. A climb to 30 ms is caught in 69 % of runs and to 24 ms in 13 %. A 10 Hz rhythm that lasts three times longer reads +3 %, and one that drifts to 6 Hz +23 % | Narrower. The miss rules out a climb by a half or more in a signal with no rhythm |
+| 97, how often the measure reads higher when nothing slows (1.17.1) | 52 %, given as a bias of the method, so that 57 % was close to nothing | 50 %. The 52 was the luck of 200 runs. So 57 % (52 to 61) is a small real rise | Survives. The marks were 60 % and +20 %, and the rise is 4 % |
+| 97, reading the dose for a late monitor (1.17.1) | Earlier going in and later coming out: +0.03 ug/mL at 75 s, gone at a median of 67 s | Earlier both times, since a late monitor is late both times: -0.08, and 66 s. Both are shown | Survives, a little more strongly |
+| 97, how many people a real test needs, toy 97.5 (1.17.1) | (4 sd / gap) squared, one person for a 40 minute ramp, and a last line saying a 3 minute one can't do it when its own table says it can | 5 to 18 for a 20 minute ramp, by how much people differ, for a named t-test at 90 % power with a fifth lost. No number is enough if the measure drifts | Survives. It was a rough scale and not a sample size |
+| 22, which fields can't reach any distance (1.17.1) | No local field in 3+1 dimensions, for any mass and coupling | No still, free field spreading through open space. One that is guided, acts on itself or has four derivatives needn't fade. None is known between heads | Survives for ordinary fields, and is no longer a proof about all |
+| Synthesis, recurring structure 1, what the test can show (1.17.1) | A fold or a continuous switch | Also a jump that slows with z = 1 going in, and a continuous switch swept so fast that it shows a false width. Percolation and branching start in proportion and not as a square root | Survives. The test needs two speeds of ramp and a fit for each limb |
+| 56, strangers who share a well (1.17.1) | Agents that never meet would still agree a little | Only if the well hands both the same draw, which the formula doesn't say. With draws of their own they agree no more than luck | Does not survive as it stood |
+| 56, flashes that end before their echo (1.17.1) | Any such flash dies | Only while three tenths or more of the feedback travels | Survives for the case worked out |
+| 56 and 57, the turning pair (1.17.1) | Given as a term added to rhythms linked by sines | It belongs to a linear pair. Between rhythms linked by sines the one-way part drops out of the gap | Survives for the linear pair. The test in mice did not use the formula |
+| 56, limits left unsaid (1.17.1) | Changing a belief costs at least kT a nat; a ladder for any M; a soft rule for any values; a gap that holds off all loss; 37 cells as the best unit | Erasing does. The ladder needs M between 0 and 1, the price of time needs a start above c times tau, the soft rule needs a value above zero and weakens in a crowd, a gap stops only errors that must pay it, and 37 follows from the price of 100 that was chosen | Survives, inside those limits |
+| 41 and 13, the ceiling on matched rhythms (1.17.1) | Not said | A perfect match can't pass 62.5 %, because the model averages an exchange that swings back and forth | Survives |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from
@@ -94795,7 +95172,7 @@ This is an unreviewed working draft and will change. If you cite it, give the ve
 
 ```text
 DeRenzis, S. Physics and the origin of consciousness: a working study.
-Working draft v1.17.0, built 2026-12-31. Not peer reviewed.
+Working draft v1.17.1, built 2027-01-01. Not peer reviewed.
 https://doi.org/10.5281/zenodo.25642965
 ```
 

@@ -17,29 +17,35 @@ down and then up in the same people, and read off the exponent and the width of 
 That test has now been run on the largest body of recordings that could be found for it: VitalDB,
 6,388 operations at one Korean hospital, freely licensed, each carrying a forehead
 electroencephalogram at 128 samples a second together with the drug the pump was giving. 1,460
-cases were read, 504 of them with a clean waking baseline. The marks were written down first (`data/section97_surgery/FIXED-RULES.md`, fingerprint fe0a8e6b199fd649), and the file is unchanged. Two faults in it were found afterwards and are recorded beside it rather than fixed in it (`data/section97_surgery/CORRECTIONS.md`): it named the wrong sign for one rival, and it read the share of patients against a half when a measure with nothing in it gives 52 %.
+cases were read, 504 of them with a clean waking baseline. The marks were written down first (`data/section97_surgery/FIXED-RULES.md`, fingerprint fe0a8e6b199fd649), and the file is unchanged. One fault in it was found afterwards and is recorded beside it rather than fixed in it (`data/section97_surgery/CORRECTIONS.md`): it named the wrong sign for one rival. A second fault was claimed there and has been taken back, and a later check of the sums is recorded there too.
 
-**The answer is no on the slowing, and no verdict on the rest.** In the minute before
+**The slowing missed its mark, and there is no verdict on the rest.** In the minute before
 consciousness goes, the autocorrelation time of the 1 to 45 Hz signal is 4 % longer than it is
-awake, where the mark was 20 %, and it reads higher in 57 % of patients where made-up recordings
-with nothing happening in them read higher in 52 %. The one test that did pass its mark, a peak
+awake (95 % range 1 to 6), where the mark was 20 %. It reads higher in 57 % of patients (52 to 61),
+where 60 % was the mark and nothing at all would give 50 %. So there is a small rise, and it is no sign of a
+threshold: in a signal with no rhythm, the study's own law for a fold over a three-minute induction would have shown as +105 % in the same test, and a rhythm that drifts a
+little gives a rise with no slowing. **What the miss rules out is narrow.** It rules out
+a climb by a half or more in a signal with no rhythm. It can't rule out a rhythm that takes longer to
+die away, because the measure hardly sees one: a 10 Hz rhythm that lasts three times longer moves it by 3 % (toy 97.4). The one test that did pass its mark, a peak
 in the measure near the crossing, turns out on the same data to be the slow waves of anaesthesia
 arriving, and it disappears when the slow waves are taken out. The different dose going in and
 coming out is large and nearly universal, 2.5 ug/mL of propofol in 96 % of patients, and it is
 also worthless as evidence: reading the dose 75 seconds earlier going in and 75 seconds later
 coming out takes the median to +0.03 ug/mL and the share above zero to 51 %, a coin toss. Patient by
 patient, 455 of the 600 are wiped out by a delay of under three minutes, at a median of 67 s. The monitor that marks the crossing is itself a trailing
-average of tens of seconds.
+average of tens of seconds. A late monitor is late both times, so the dose should be read earlier coming out too, and not later. Done that way
+the difference goes a little sooner, to -0.08 ug/mL at 75 seconds.
 
 The useful result is about the test rather than the brain. **On a resting signal the
-autocorrelation time is not a relaxation time, it is a disguised frequency.** Across 3,096
-windows it tracks the centre of the power with a rank correlation of -0.85, and it sits within a
-factor of two of a quarter of that frequency's period over a four-and-a-half-fold range. So the
+autocorrelation time can't tell a slower recovery from a slower rhythm.** An autocorrelation is the
+spectrum written another way (the Wiener-Khinchin theorem), so anything read from it moves with the spectrum. Across 3,096
+windows it tracks the centre of the power with a rank correlation of -0.85. Made-up signals with a recovery time and
+no rhythm at all track it at -1.00 (toy 97.2). So the
 test as the study wrote it cannot separate a fold from a continuous switch while any anaesthetic
 is moving the spectrum, which is the whole of the interval it asks to be measured over. Toy 97.5
-puts a number on the damage: a measure that drifts threefold along the ramp for its own reasons,
-which is what the slow-wave power does, turns a fold's exponent of 0.50 into 1.30, the answer a
-continuous switch would give.
+puts a number on the damage: a measure that drifts threefold along the ramp for its own reasons
+turns a fold's exponent of 0.50 into 1.30, past the 1.00 of a continuous switch. The threefold is how much the
+slow-wave power rises. The measure itself moved far less before the crossing, so that is a what-if and not a finding.
 
 ### Core formula
 
@@ -49,13 +55,18 @@ $$\tau(d) = \tau_0\left|1 - \frac{d}{d_c}\right|^{-z}$$
 
 with $d$ the dose, $d_c$ the threshold dose, $z = \tfrac12$ at a fold and $z = 1$ at a continuous
 (supercritical) onset, as the [synthesis](synthesis.md#recurring-unexplained-structure) derives for the study's own models. The
-hysteresis width is $H = d_c^{\text{down}} - d_c^{\text{up}}$, which a fold makes positive and a
-continuous switch makes zero.
+hysteresis width is $H = d_c^{\text{under}} - d_c^{\text{awake}}$, the dose at which consciousness goes less the dose at
+which it comes back. A fold makes it positive, and a continuous switch makes it zero if the dose moves slowly enough. Two other readings
+are possible, a jump that slows with $z=1$ on the way in and a continuous switch swept too fast, and the synthesis sets them out.
 
 The measured quantity is the lag $\tau$ at which the autocorrelation of a 20 s window of the 1 to
-45 Hz signal first falls to $1/e$. For a signal made of one rhythm of frequency $f$ that lag is a
-quarter of a period, $\tau = 1/4f$, whatever the relaxation time is, which is the trap the
-measurement falls into.
+45 Hz signal first falls to $1/e$. For a signal made of one steady rhythm of frequency $f$ the autocorrelation is $\cos(2\pi ft)$, so that lag is
+
+$$\tau=\frac{\arccos(1/e)}{2\pi f}=\frac{0.190}{f}$$
+
+which says nothing about a relaxation time. For a signal with a relaxation time and no rhythm the lag *is* the relaxation time, as far as the
+filter allows. A real signal is between the two, and the lag alone doesn't say where. That is the trap the
+measurement falls into. Real windows read 1.08 to 2.06 times the one-rhythm value, and signals with no rhythm 1.03 to 1.71 times (toy 97.2).
 
 ### What would have to be true
 
@@ -67,9 +78,9 @@ measurement falls into.
 
 ### What stops it
 
-- **The measure follows the spectrum.** Rank correlation -0.85 with the centre of the power and
-  +0.94 with the share of power below 4 Hz (toy 97.2). Nothing that moves the spectrum can be
-  read for a relaxation time this way.
+- **The measure follows the spectrum, as it must.** Rank correlation -0.85 with the centre of the power and
+  +0.94 with the share of power below 4 Hz (toy 97.2). A slower recovery would do the same, so while the
+  spectrum moves the two can't be told apart this way.
 - **Induction is a bolus, emergence is a cliff.** In 1,052 cases the median fall from a waking
   index to an unconscious one takes 180 s; in 1,219 cases the median return takes 20 s. The study's test
   asks for a ramp down and up; the recordings hold neither. By the rule fixed beforehand, the
@@ -89,21 +100,22 @@ measurement falls into.
 - **Derived here.** **[P]** In 504 patients with a waking baseline, the autocorrelation time in
   the minute before the crossing is a median 4 % above the waking value and higher in 57 % of
   them. The mark fixed beforehand was 20 % and 60 % (toy 97.1).
-- **Derived here.** **[P]** Made-up recordings with no slowing in them read higher in 52 % of 200
-  runs, so 57 % is close to what nothing at all produces. The same method catches a genuine
-  threefold slowing in 100 % of runs, at +193 % (toy 97.4).
+- **Derived here.** **[P]** Made-up recordings with no slowing in them read higher in 50 % of 4,000 runs, so 57 % of 504 patients is a
+  real excess, and a small one. A slowing that climbs bit by bit to three times its start reads +78 % and passes the 20 % mark in every run. One that climbs by a half
+  reads +24 % and passes in 69 % of runs, and one that climbs by a fifth reads +11 % and passes in 13 % (toy 97.4).
+- **Derived here.** **[P]** The same test gives a false alarm, +23 %, when a rhythm drifts from 10 to 6 Hz with no slowing, and reads +3 % when a 10 Hz rhythm comes to last three times longer, which is a slowing it ought to see (toy 97.4).
 - **Derived here.** **[P]** Aligned on the crossing, the measure is flat from 6 minutes before to
   1 minute before, rises 4 % at the crossing, and then **falls** to 0.46 of its waking value as
   anaesthesia deepens. A quantity that is supposed to diverge at a threshold instead halves past
   it (toy 97.1).
 - **Derived here.** **[P]** Across 3,096 windows the measure tracks the centre of the power at
-  Spearman -0.85 and the share below 4 Hz at +0.94, and stays within a factor of 1.9 of a quarter
-  period while the time itself moves by a factor of 4.5 (toy 97.2).
+  Spearman -0.85 and the share below 4 Hz at +0.94, and reads 1.08 to 2.06 times what one rhythm there would give, while the time itself
+  moves by a factor of 4.5 (toy 97.2). Signals with a recovery time and no rhythm do the same, so this shows what the measure can't tell apart and not which of the two was there.
 - **Derived here.** **[P]** In 600 patients the modelled propofol concentration at the crossing is
   2.53 ug/mL higher going in than coming out, positive in 96 %. The dose moves 7.6 times faster
   going in than coming out, so a reading delay takes it away: at 75 s the difference is +0.03 ug/mL
   and positive in 51 %, a coin toss, and 455 of the 600 patients lose their own within three
-  minutes, at a median of 67 s (toy 97.3).
+  minutes, at a median of 67 s. Read earlier on both limbs, as a late monitor calls for, it is -0.08 and 48 %, and 463 lose theirs, at a median of 66 s (toy 97.3).
 - **Peer-reviewed.** **[E]** That hysteresis exists in humans is not new and its cause is
   contested: a deliberate test of neural inertia under slow ramps found the asymmetry largely
   accounted for by the lag between blood and brain (Kuizenga et al. 2018, abstract read). In mice
@@ -139,12 +151,12 @@ measurement falls into.
 
 **What only this section says.** The study's single most testable claim has now been put to the
 largest suitable public record, and the measure it named cannot carry it: on a resting signal an
-autocorrelation time follows the spectrum, so the exponent it returns is set by the anaesthetic's
-effect on the rhythms rather than by the kind of threshold.
+autocorrelation time is the spectrum in another form, so an exponent read from it mixes the anaesthetic's
+effect on the rhythms with whatever the threshold does.
 
 **What it shares.** [Section 65](65-how-subtle-things-show.md#65-how-subtle-things-announce-themselves) missed the same sign in 12 people
-and named slow waves as the likeliest reason; this confirms that in 504 and gives the reason a
-number. [Section 5](05-global-workspace.md#5-global-neuronal-workspace-gnw) and [section 29](29-altered-states.md#29-altered-states-psychedelics-meditation-sleep-and-dreams) hold the fold
+and named slow waves as the likeliest reason; this misses it again in 504, and finds the measure tied to slow waves
+as closely as it would be to a real slowing. [Section 5](05-global-workspace.md#5-global-neuronal-workspace-gnw) and [section 29](29-altered-states.md#29-altered-states-psychedelics-meditation-sleep-and-dreams) hold the fold
 and the mouse asymmetry that recurring structure 1 rests on; neither is touched, because nothing
 here measures what they measure. [Section 2](02-iit.md#2-integrated-information-theory-iit) records that readings which make
 consciousness a change of phase meet this miss.
@@ -157,7 +169,7 @@ hysteresis in the index-to-dose relation as evidence of a fold.
 | Level | File | What it shows |
 |---|---|---|
 | 1 | [`01_the_fixed_test.py`](../toys/97_the_switch_in_surgery/01_the_fixed_test.py) | does the brain slow down as it goes under, in 1,460 real surgeries? |
-| 2 | [`02_what_the_measure_tracks.py`](../toys/97_the_switch_in_surgery/02_what_the_measure_tracks.py) | is an autocorrelation time a relaxation time, or a disguised frequency? |
+| 2 | [`02_what_the_measure_tracks.py`](../toys/97_the_switch_in_surgery/02_what_the_measure_tracks.py) | can an autocorrelation time tell a slow recovery from a slow rhythm? |
 | 3 | [`03_the_hysteresis_and_the_clock.py`](../toys/97_the_switch_in_surgery/03_the_hysteresis_and_the_clock.py) | is the different dose going in and coming out a fold, or a clock? |
 | 4 | [`04_can_it_see_a_real_slowing.py`](../toys/97_the_switch_in_surgery/04_can_it_see_a_real_slowing.py) | could this method have seen a slowing if one were there? |
 | 5 | [`05_what_it_would_take.py`](../toys/97_the_switch_in_surgery/05_what_it_would_take.py) | what recording would actually settle whether the switch is a fold? |
@@ -182,7 +194,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 import _surgery as sg  # noqa: E402
 
 PASS_SHARE = 0.60
@@ -204,6 +216,14 @@ def verdicts(cases):
     return out
 
 
+def give_or_take(rows, before, after, draws):
+    """The 95 % range of the share rising and of the median change, by drawing patients again."""
+    a, b = sg.column(rows, before), sg.column(rows, after)
+    d = (b - a) / np.abs(a)
+    again = d[rng(9710).integers(0, len(d), (draws, len(d)))]
+    return np.percentile((again > 0).mean(1), [2.5, 97.5]), np.percentile(np.median(again, 1), [2.5, 97.5])
+
+
 def main(quick=False):
     cases = sg.table("surgery_cases")
     aligned = sg.table("surgery_aligned")
@@ -221,6 +241,10 @@ def main(quick=False):
     print(f"    both controls in {CONTROL_SHARE * 100:.0f} % and positive  ->  {'met' if controls else 'NOT met'}")
     passed = primary and controls
     print(f"    VERDICT: {'PASSED' if passed else 'MISSED'}")
+    share, size = give_or_take(sg.with_both(cases, "tau_awake", "tau_pre"), "tau_awake", "tau_pre", 400 if quick else 4000)
+    print(f"    how sure (95 %): rises in {share[0] * 100:.0f} to {share[1] * 100:.0f} %, change {size[0] * 100:+.0f} to {size[1] * 100:+.0f} %;"
+          " with nothing slowing it would be 50 % and 0 (toy 97.4)")
+    print("    so there is a rise, too small to pass. A rhythm that drifts a little gives one too (toy 97.4)")
 
     near = sg.column(cases, "peak_near")
     near = near[np.isfinite(near)]
@@ -289,6 +313,8 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
     pass mark: primary in 60 % of patients and +20 %  ->  NOT met
     both controls in 55 % and positive  ->  met
     VERDICT: MISSED
+    how sure (95 %): rises in 52 to 61 %, change +1 to +6 %; with nothing slowing it would be 50 % and 0 (toy 97.4)
+    so there is a rise, too small to pass. A rhythm that drifts a little gives one too (toy 97.4)
   SECOND TEST FIXED BEFOREHAND, the shape of a crossing
     largest autocorrelation time within 120 s of the crossing in 66 % of 1017 patients, against 28 % of the windows lying in that band
     the same on the 4 to 45 Hz measure: 48 %
@@ -300,7 +326,7 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
 
 ![does the brain slow down as it goes under, in 1,460 real surgeries?](../figures/97_the_switch_in_surgery/01_the_fixed_test.png)
 
-*Limits:* One forehead channel through a monitor's own filters, and the moment consciousness goes is taken from an index computed from that same signal, so the test is partly circular whatever it shows. The awake baseline is drawn from a longer stretch than the minute before the crossing, which biases the share rising upward by about two points (toy 97.4). Patients, not recordings, were split, but the 1,460 read are the earlier case numbers rather than a random draw.
+*Limits:* One forehead channel through a monitor's own filters, and the moment consciousness goes is taken from an index computed from that same signal, so the test is partly circular whatever it shows. The awake baseline is drawn from a longer stretch than the minute before the crossing, which does not bias the share that rises (toy 97.4). Patients, not recordings, were split, but the 1,460 read are the earlier case numbers rather than a random draw.
 
 </details>
 
@@ -308,24 +334,35 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
 <summary><b>Level 2: <code>02_what_the_measure_tracks.py</code></b> (code, output, figure)</summary>
 
 ```python
-"""Level 2 - is an autocorrelation time a relaxation time, or a disguised frequency?
+"""Level 2 - can an autocorrelation time tell a slow recovery from a slow rhythm?
 Status: [Proposed here] from the recordings, as a limit on the study's own test.
 
-The study's test asks for "the autocorrelation time of cortical signals". On a signal that
-carries a rhythm, the lag at which the autocorrelation first falls to 1/e is set by the period
-of whatever rhythm holds the power, not by how fast a knock dies away. This checks that on
-3,096 single windows from the surgeries, by putting the measured time beside a quarter of the
-period of the centre of the power.
+The study's test asks for "the autocorrelation time of cortical signals". For a pure rhythm of
+frequency f the autocorrelation is cos(2 pi f t), which first falls to 1/e at
+
+    arccos(1/e) / (2 pi f) = 0.190 / f ,
+
+whatever the recovery time is. This puts the measured time of 3,096 single windows from the surgeries
+beside that number. Then it does the same with made-up signals that have a recovery time and no rhythm
+at all. They follow the spectrum just as closely, and they have to: an autocorrelation is the spectrum
+written another way (the Wiener-Khinchin theorem). So the time can't say which of the two has changed.
+
+Until version 1.17.1 this toy used a quarter of a period, 0.25 / f, and read the match as proof of a
+rhythm. The number was wrong and the match proves nothing either way. The measured data are unchanged.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+from scipy.signal import lfilter  # noqa: E402
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 import _surgery as sg  # noqa: E402
 
 QUINTILES = 5
+FS, WINDOW_S = 128, 20
+BANDS = ((1, 4, 2.5), (4, 8, 6.0), (8, 14, 11.0), (14, 30, 22.0), (30, 45, 37.5))    # Hz, and each band's middle
+ONE_RHYTHM = 1000 * np.arccos(np.exp(-1)) / (2 * np.pi)      # ms times Hz, 190.0
 
 
 def spearman(x, y):
@@ -336,14 +373,30 @@ def spearman(x, y):
 
 
 def by_frequency(centre, tau, parts=QUINTILES):
-    """Median measured time in each band of centre frequency, with the quarter period beside it."""
+    """Median measured time in each band of centre frequency, with what one rhythm there would give."""
     edges = np.quantile(centre, np.linspace(0, 1, parts + 1))
     out = []
     for i in range(parts):
         sel = (centre >= edges[i]) & (centre <= edges[i + 1])
         f0 = float(np.median(centre[sel]))
-        out.append((f0, float(np.median(tau[sel])), 250.0 / f0, int(sel.sum())))
+        out.append((f0, float(np.median(tau[sel])), ONE_RHYTHM / f0, int(sel.sum())))
     return out
+
+
+def no_rhythm(count):
+    """Signals with a recovery time and nothing else, measured as the recordings were: time in ms and centre in Hz."""
+    g, n = rng(9720), FS * WINDOW_S
+    true = np.exp(g.uniform(np.log(0.008), np.log(0.120), count))
+    x = np.array([lfilter([1.0], [1.0, -np.exp(-1 / (t * FS))], g.normal(size=n + 2 * FS))[2 * FS:] for t in true])
+    hz, spec = np.fft.rfftfreq(n, 1 / FS), np.fft.rfft(x)
+    spec[:, (hz < 1) | (hz > 45)] = 0
+    power = np.array([(np.abs(spec[:, (hz >= lo) & (hz <= hi)]) ** 2).sum(1) for lo, hi, _ in BANDS])
+    centre = (power * np.array([mid for *_, mid in BANDS])[:, None]).sum(0) / power.sum(0)
+    ac = np.fft.irfft(np.abs(np.fft.rfft(np.fft.irfft(spec, n), 2 * n)) ** 2, 2 * n)[:, :FS + 1]
+    ac = ac / ac[:, :1]
+    k, row = np.argmax(ac < np.exp(-1), axis=1), np.arange(count)
+    read = (k - 1 + (ac[row, k - 1] - np.exp(-1)) / (ac[row, k - 1] - ac[row, k])) / FS
+    return 1000 * true, 1000 * read, centre
 
 
 def main(quick=False):
@@ -359,66 +412,81 @@ def main(quick=False):
     print(f"  measured time against the centre of the power:  Spearman {spearman(tau, centre):+.3f}")
     print(f"  measured time against the share in 1 to 4 Hz:   Spearman {spearman(tau, slow):+.3f}")
     print(f"  measured time against the share in 8 to 14 Hz:  Spearman {spearman(tau, alpha):+.3f}")
+    print(f"  one rhythm of frequency f crosses 1/e at arccos(1/e) / (2 pi f) = {ONE_RHYTHM / 1000:.3f} / f, not 0.250 / f")
     table = by_frequency(centre, tau, QUINTILES if not quick else 3)
-    print("  band of centre frequency, measured time, and a quarter of that period:")
+    print("  band of centre frequency, measured time, and what one rhythm there would give:")
     ratios = []
-    for f0, med, quarter, n in table:
-        ratios.append(med / quarter)
-        print(f"    {f0:5.1f} Hz (n {n:5d}):  measured {med:6.1f} ms,  quarter period {quarter:6.1f} ms,"
-              f"  ratio {med / quarter:4.2f}")
-    span = max(r for r in ratios) / min(r for r in ratios)
-    print(f"  the measured time stays within a factor of {span:.2f} of the quarter period across the range,"
+    for f0, med, ideal, n in table:
+        ratios.append(med / ideal)
+        print(f"    {f0:5.1f} Hz (n {n:5d}):  measured {med:6.1f} ms,  one rhythm {ideal:6.1f} ms,  ratio {med / ideal:4.2f}")
+    print(f"  the measured time is {min(ratios):.2f} to {max(ratios):.2f} times that, a spread of {max(ratios) / min(ratios):.2f},"
           f" while the time itself changes by a factor of {table[0][1] / table[-1][1]:.1f}")
+    true, read, where = no_rhythm(600 if not quick else 120)
+    plain = by_frequency(where, read, QUINTILES if not quick else 3)
+    close = [med / ideal for _f, med, ideal, _n in plain]
+    print(f"  made-up signals with a recovery time and NO rhythm ({len(true)}, 8 to 120 ms):")
+    print(f"    read time against the centre of the power:    Spearman {spearman(read, where):+.3f}")
+    print(f"    read time against the true recovery time:     Spearman {spearman(read, true):+.3f}")
+    print(f"    read time is {min(close):.2f} to {max(close):.2f} times what one rhythm at their centre would give")
+    print("  so following the spectrum is no sign of a rhythm. The measure can't tell a slower recovery from a slower rhythm")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
     step = 1 if not quick else 3
-    ax.scatter(centre[::step], tau[::step], s=4, alpha=0.18, color="#90a4ae", label="one window")
+    ax.scatter(centre[::step], tau[::step], s=4, alpha=0.18, color="#90a4ae", label="one window of a surgery")
     ax.plot([t[0] for t in table], [t[1] for t in table], "o-", color="#b71c1c", lw=2, label="median in each band")
     grid = np.linspace(max(2.5, centre.min()), min(14.0, centre.max()), 60)
-    ax.plot(grid, 250.0 / grid, ls="--", color="#455a64", lw=1.5, label="a quarter of that period")
+    ax.plot(grid, ONE_RHYTHM / grid, ls="--", color="#455a64", lw=1.5, label="one rhythm and no recovery time, 0.190 / f")
+    ax.plot([t[0] for t in plain], [t[1] for t in plain], "s-", color="#1565c0", lw=1.5, ms=5,
+            label="made up: a recovery time and no rhythm")
     ax.set_xlim(2.5, 14)
     ax.set_ylim(0, 160)
     ax.set_xlabel("centre of the 1 to 45 Hz power, Hz")
     ax.set_ylabel("autocorrelation time, ms")
-    ax.set_title("The time is the period, not the relaxation", fontsize=10)
+    ax.set_title("A slow rhythm and a slow recovery look alike", fontsize=10)
     ax.legend(fontsize=8)
     ax.grid(alpha=0.3)
 
     ax2.scatter(slow[::step], tau[::step], s=4, alpha=0.18, color="#2e7d32")
     ax2.set_xlabel("share of the power in 1 to 4 Hz")
     ax2.set_ylabel("autocorrelation time, ms")
-    ax2.set_title(f"Slow waves alone move it (Spearman {spearman(tau, slow):+.2f})", fontsize=10)
+    ax2.set_title(f"It moves with the share of slow waves (Spearman {spearman(tau, slow):+.2f})", fontsize=10)
     ax2.grid(alpha=0.3)
     savefig(fig, __file__)
-    return {"rho_centre": spearman(tau, centre), "table": table, "span": span}
+    return {"rho_centre": spearman(tau, centre), "table": table, "ratios": ratios, "plain": spearman(read, where)}
 
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: the measure follows the spectrum (Spearman {result['rho_centre']:+.2f}),"
-          f" within a factor of {result['span']:.2f} of a quarter period over {len(result['table'])} bands")
+    print(f"  verdict: the measure follows the spectrum (Spearman {result['rho_centre']:+.2f}), and so does a signal with no"
+          f" rhythm in it ({result['plain']:+.2f}), so it can't say which of the two it has measured")
 ```
 
 Output of `python run_toys.py 97/02 -v`:
 
 ```text
-Is an autocorrelation time a relaxation time, or a disguised frequency?
+Can an autocorrelation time tell a slow recovery from a slow rhythm?
   windows: 3096
   measured time against the centre of the power:  Spearman -0.850
   measured time against the share in 1 to 4 Hz:   Spearman +0.944
   measured time against the share in 8 to 14 Hz:  Spearman -0.788
-  band of centre frequency, measured time, and a quarter of that period:
-      4.0 Hz (n   622):  measured   89.9 ms,  quarter period   62.1 ms,  ratio 1.45
-      5.6 Hz (n   621):  measured   70.2 ms,  quarter period   44.7 ms,  ratio 1.57
-      6.9 Hz (n   620):  measured   36.4 ms,  quarter period   36.5 ms,  ratio 1.00
-      8.2 Hz (n   619):  measured   25.7 ms,  quarter period   30.7 ms,  ratio 0.84
-     10.3 Hz (n   620):  measured   19.9 ms,  quarter period   24.2 ms,  ratio 0.82
-  the measured time stays within a factor of 1.91 of the quarter period across the range, while the time itself changes by a factor of 4.5
+  one rhythm of frequency f crosses 1/e at arccos(1/e) / (2 pi f) = 0.190 / f, not 0.250 / f
+  band of centre frequency, measured time, and what one rhythm there would give:
+      4.0 Hz (n   622):  measured   89.9 ms,  one rhythm   47.2 ms,  ratio 1.90
+      5.6 Hz (n   621):  measured   70.2 ms,  one rhythm   34.0 ms,  ratio 2.06
+      6.9 Hz (n   620):  measured   36.4 ms,  one rhythm   27.7 ms,  ratio 1.31
+      8.2 Hz (n   619):  measured   25.7 ms,  one rhythm   23.3 ms,  ratio 1.10
+     10.3 Hz (n   620):  measured   19.9 ms,  one rhythm   18.4 ms,  ratio 1.08
+  the measured time is 1.08 to 2.06 times that, a spread of 1.91, while the time itself changes by a factor of 4.5
+  made-up signals with a recovery time and NO rhythm (600, 8 to 120 ms):
+    read time against the centre of the power:    Spearman -0.998
+    read time against the true recovery time:     Spearman +0.988
+    read time is 1.03 to 1.71 times what one rhythm at their centre would give
+  so following the spectrum is no sign of a rhythm. The measure can't tell a slower recovery from a slower rhythm
 ```
 
-![is an autocorrelation time a relaxation time, or a disguised frequency?](../figures/97_the_switch_in_surgery/02_what_the_measure_tracks.png)
+![can an autocorrelation time tell a slow recovery from a slow rhythm?](../figures/97_the_switch_in_surgery/02_what_the_measure_tracks.png)
 
-*Limits:* The centre of the power is a five-band weighted mean, not a spectral peak, and the windows are a one-in-eight sample. A quarter period is the right comparison only for a single rhythm; a signal with two rhythms is not described by either number. It shows what the measure follows, not that no relaxation time exists in the signal.
+*Limits:* The centre of the power is a five-band weighted mean, not a spectral peak, and the windows are a one-in-eight sample. The value 0.190 / f holds only for a single steady rhythm; a signal with two rhythms, or one that dies away, crosses elsewhere. The made-up signals have one recovery time each. It shows what the measure can't tell apart, not which of the two a brain had.
 
 </details>
 
@@ -434,6 +502,10 @@ propofol concentration at the crossing is 2.5 ug/mL higher going in than coming 
 patients. But the index that locates the crossing is a trailing average of the same EEG, and the
 dose moves seven times faster going in than coming out, so a fixed delay in reading it makes a
 one-sided difference out of nothing. This asks how large that delay would have to be.
+
+The stored table moves the reading earlier going in and later coming out. A monitor that is late is
+late both times, so the dose should be read earlier both times. The second column does that, with
+the speed of the dose at each patient's own crossing. Version 1.17.1 added it; it changes little.
 """
 import os
 import sys
@@ -456,15 +528,32 @@ def curve(rows, shifts=SHIFTS):
     return out
 
 
+def both_earlier(rows, shifts=SHIFTS):
+    """The same with the dose read earlier on both limbs, as a late monitor calls for. The dose on the way
+    up is close to a straight line over these delays, so its speed there gives the reading."""
+    up = sg.column(rows, "rate_up")
+    h = np.array([sg.column(rows, f"H{s}") + 2 * up * s for s in shifts])
+    gone = np.full(h.shape[1], np.nan)
+    for j in range(h.shape[1]):
+        for i in range(1, len(shifts)):
+            if h[i - 1, j] > 0 >= h[i, j]:
+                gone[j] = shifts[i - 1] + (shifts[i] - shifts[i - 1]) * h[i - 1, j] / (h[i - 1, j] - h[i, j])
+                break
+    return np.median(h, axis=1), (h > 0).mean(axis=1), gone
+
+
 def main(quick=False):
     rows = sg.table("surgery_hysteresis")
     shifts = SHIFTS if not quick else (0, 30, 60, 90, 180)
     got = curve(rows, shifts)
+    late, late_share, gone = both_earlier(rows, shifts)
     print(toy_title(__file__))
     print(f"  patients with both crossings and a modelled dose: {got[0][3]}")
-    for s, med, share, n in got:
+    print("    going down means going under, coming up means waking")
+    for (s, med, share, n), m2, s2 in zip(got, late, late_share):
         print(f"    dose read {s:3d} s earlier going down and later coming up:"
-              f"  hysteresis {med:+5.2f} ug/mL, above zero in {share * 100:3.0f} % of {n}")
+              f"  hysteresis {med:+5.2f} ug/mL, above zero in {share * 100:3.0f} % of {n};"
+              f"  earlier both times {m2:+5.2f}, {s2 * 100:3.0f} %")
     zero = sg.column(rows, "shift_to_zero")
     zero = zero[np.isfinite(zero)]
     down = sg.column(rows, "rate_down")
@@ -472,17 +561,20 @@ def main(quick=False):
     down, up = down[np.isfinite(down)], up[np.isfinite(up)]
     print(f"  delay that wipes the hysteresis out: median {np.median(zero):.0f} s"
           f" ({len(zero)} of {got[0][3]} patients; the rest need more than {max(shifts)} s)")
+    print(f"  read earlier both times, as a late monitor calls for: median {np.nanmedian(gone):.0f} s"
+          f" ({np.isfinite(gone).sum()} of {got[0][3]} patients)")
     print(f"  the dose moves {np.median(down) * 60:+.2f} ug/mL a minute going down"
           f" and {np.median(up) * 60:+.2f} coming up, a factor of {abs(np.median(down) / np.median(up)):.1f}")
     print("  so the whole of it is within the reading delay of a monitor that averages over tens of seconds:"
           " this test cannot tell a fold from a clock.")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
-    ax.plot([g[0] for g in got], [g[1] for g in got], "o-", color="#6a1b9a", lw=2)
+    ax.plot([g[0] for g in got], [g[1] for g in got], "o-", color="#6a1b9a", lw=2, label="earlier going down, later coming up")
+    ax.plot([g[0] for g in got], late, "s--", color="#ef6c00", lw=1.5, ms=4, label="earlier both times, as a late monitor needs")
     ax.axhline(0, color="k", lw=0.8)
     ax.axvline(float(np.median(zero)), color="#b71c1c", ls=":", lw=1.5,
                label=f"median delay that wipes it out, {np.median(zero):.0f} s")
-    ax.set_xlabel("seconds the dose is read earlier going down, later coming up")
+    ax.set_xlabel("seconds the reading of the dose is moved")
     ax.set_ylabel("hysteresis, ug/mL")
     ax.set_title("A minute of clock is the whole effect", fontsize=10)
     ax.legend(fontsize=8)
@@ -508,24 +600,26 @@ Output of `python run_toys.py 97/03 -v`:
 ```text
 Is the different dose going in and coming out a fold, or a clock?
   patients with both crossings and a modelled dose: 600
-    dose read   0 s earlier going down and later coming up:  hysteresis +2.53 ug/mL, above zero in  96 % of 600
-    dose read  15 s earlier going down and later coming up:  hysteresis +2.30 ug/mL, above zero in  95 % of 600
-    dose read  30 s earlier going down and later coming up:  hysteresis +2.03 ug/mL, above zero in  91 % of 600
-    dose read  45 s earlier going down and later coming up:  hysteresis +1.54 ug/mL, above zero in  80 % of 600
-    dose read  60 s earlier going down and later coming up:  hysteresis +0.83 ug/mL, above zero in  64 % of 600
-    dose read  75 s earlier going down and later coming up:  hysteresis +0.03 ug/mL, above zero in  51 % of 600
-    dose read  90 s earlier going down and later coming up:  hysteresis -0.79 ug/mL, above zero in  42 % of 600
-    dose read 120 s earlier going down and later coming up:  hysteresis -1.03 ug/mL, above zero in  31 % of 600
-    dose read 150 s earlier going down and later coming up:  hysteresis -1.09 ug/mL, above zero in  23 % of 600
-    dose read 180 s earlier going down and later coming up:  hysteresis -1.14 ug/mL, above zero in  20 % of 600
+    going down means going under, coming up means waking
+    dose read   0 s earlier going down and later coming up:  hysteresis +2.53 ug/mL, above zero in  96 % of 600;  earlier both times +2.53,  96 %
+    dose read  15 s earlier going down and later coming up:  hysteresis +2.30 ug/mL, above zero in  95 % of 600;  earlier both times +2.27,  95 %
+    dose read  30 s earlier going down and later coming up:  hysteresis +2.03 ug/mL, above zero in  91 % of 600;  earlier both times +1.97,  90 %
+    dose read  45 s earlier going down and later coming up:  hysteresis +1.54 ug/mL, above zero in  80 % of 600;  earlier both times +1.43,  78 %
+    dose read  60 s earlier going down and later coming up:  hysteresis +0.83 ug/mL, above zero in  64 % of 600;  earlier both times +0.68,  62 %
+    dose read  75 s earlier going down and later coming up:  hysteresis +0.03 ug/mL, above zero in  51 % of 600;  earlier both times -0.08,  48 %
+    dose read  90 s earlier going down and later coming up:  hysteresis -0.79 ug/mL, above zero in  42 % of 600;  earlier both times -0.88,  40 %
+    dose read 120 s earlier going down and later coming up:  hysteresis -1.03 ug/mL, above zero in  31 % of 600;  earlier both times -1.21,  30 %
+    dose read 150 s earlier going down and later coming up:  hysteresis -1.09 ug/mL, above zero in  23 % of 600;  earlier both times -1.33,  22 %
+    dose read 180 s earlier going down and later coming up:  hysteresis -1.14 ug/mL, above zero in  20 % of 600;  earlier both times -1.43,  19 %
   delay that wipes the hysteresis out: median 67 s (455 of 600 patients; the rest need more than 180 s)
+  read earlier both times, as a late monitor calls for: median 66 s (463 of 600 patients)
   the dose moves +0.37 ug/mL a minute going down and -0.05 coming up, a factor of 7.6
   so the whole of it is within the reading delay of a monitor that averages over tens of seconds: this test cannot tell a fold from a clock.
 ```
 
 ![is the different dose going in and coming out a fold, or a clock?](../figures/97_the_switch_in_surgery/03_the_hysteresis_and_the_clock.png)
 
-*Limits:* The effect-site concentration is a model's output with the patient's own height, weight and age in it, not a measurement, and no brain concentration was measured. The reading delay that removes the hysteresis is inferred from the shape of the curve, not from the monitor's specification, which was not read. Propofol carries the descent and a volatile agent usually carries the ascent, so the two limbs are not the same drug in most patients.
+*Limits:* The effect-site concentration is a model's output with the patient's own height, weight and age in it, not a measurement, and no brain concentration was measured. The reading delay that removes the hysteresis is inferred from the shape of the curve, not from the monitor's specification, which was not read. The column read earlier both times takes the dose on the way up as a straight line at each patient's own speed. Propofol carries the descent and a volatile agent usually carries the ascent, so the two limbs are not the same drug in most patients.
 
 </details>
 
@@ -536,144 +630,235 @@ Is the different dose going in and coming out a fold, or a clock?
 """Level 4 - could this method have seen a slowing if one were there?
 Status: [Proposed here], a check on the measure and not on the brain.
 
-A miss is worth nothing unless the method could have found the thing. Two checks, both on made-up
-series of the same length, window size and sampling rate as the recordings: one whose time
-constant really does rise threefold along the descent, and one that is flat throughout. The first
-has to be caught and the second has to be left alone. The flat ones also give the share of
-patients who "rise" when nothing rises, which is the null the fixed test should have been read
-against, and it is not a half.
+A miss is worth nothing unless the method could have found the thing. This puts made-up signals
+through the rules of the fixed test, filter included: an awake stretch of 130 s, then the minute
+before the crossing. In some of them the recovery really slows, a little at a time, as it would on
+the way to a threshold. In others it slows at once, or not at all, or something else moves that
+only looks like slowing. Each kind is run 200 times, and the kind where nothing happens 4,000 times,
+because a share near a half needs that many to be known to a point.
+
+Until version 1.17.1 this toy compared a steady 20 ms with a steady 60 ms, left the 1 to 45 Hz
+filter out, and called that a slowing along the descent. The steady pair is kept as the second row. It
+also gave 52 % as the share that reads higher when nothing slows. That was the luck of 200 runs: it is 50 %.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from scipy.signal import lfilter  # noqa: E402
 from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 
 FS = 128
-AWAKE_S = 130.0
-PRE_S = 60.0
+AWAKE_S, PRE_S = 130, 60
 RUNS = 200
-MEASURED_SHARE = 0.565      # what the 504 real patients gave (toy 97.1)
+BATCHES = 20              # of 200 runs each, for the kind where nothing happens
+SLOW, MARK = 0.020, 0.20    # seconds, and the pass mark fixed beforehand
+MEASURED_SHARE = 285 / 504      # what the 504 real patients gave (toy 97.1)
 MEASURED_CHANGE = 0.04
 
 
-def series(generator, seconds, tau_start, tau_end=None):
-    """An AR(1) series at 128 Hz whose time constant runs from one value to another."""
-    n = int(seconds * FS)
-    taus = np.full(n, tau_start) if tau_end is None else np.linspace(tau_start, tau_end, n)
-    phi = np.exp(-1.0 / (taus * FS))
-    noise = generator.normal(size=n)
-    x = np.zeros(n)
-    for i in range(1, n):
-        x[i] = phi[i] * x[i - 1] + noise[i] * np.sqrt(1 - phi[i] ** 2)
-    return x * 20.0
+def fading(generator, runs, tau, fs=FS):
+    """Signals with a recovery time and no rhythm (AR(1)), one row a run. tau is the time at every sample."""
+    phi = np.exp(-1.0 / (tau * fs))
+    if np.ptp(tau) == 0:                        # a steady time: the same rule, run by a compiled filter
+        kick = generator.normal(size=(runs, len(tau))) * np.sqrt(1 - phi[0] ** 2)
+        kick[:, 0] /= np.sqrt(1 - phi[0] ** 2)
+        return lfilter([1.0], [1.0, -phi[0]], kick)
+    kick = generator.normal(size=(len(tau), runs)) * np.sqrt(1 - phi ** 2)[:, None]
+    x = np.zeros((len(tau), runs))
+    x[0] = generator.normal(size=runs)
+    for i in range(1, len(tau)):
+        x[i] = phi[i] * x[i - 1] + kick[i]
+    return x.T
 
 
-def tau_of(x, win=20.0, step=10.0, maxlag=128):
-    """Median over windows of the lag where the autocorrelation first falls to 1/e, in ms."""
-    w, s = int(win * FS), int(step * FS)
+def rhythm(generator, runs, hz, fade, fs=FS):
+    """A rhythm kept going by chance kicks. hz is its pace and fade how long one beat of it lasts, at every sample."""
+    step = np.exp(-1.0 / (fade * fs) + 2j * np.pi * hz / fs)
+    size = np.sqrt((1 - np.abs(step) ** 2) / 2)[:, None]
+    kick = (generator.normal(size=(len(hz), runs)) + 1j * generator.normal(size=(len(hz), runs))) * size
+    z = np.zeros((len(hz), runs), complex)
+    z[0] = (generator.normal(size=runs) + 1j * generator.normal(size=runs)) / np.sqrt(2)
+    for i in range(1, len(hz)):
+        z[i] = step[i] * z[i - 1] + kick[i]
+    return z.real.T
+
+
+def window_times(x, win=20.0, step=10.0, fs=FS, band=(1.0, 45.0)):
+    """In each window, the lag in ms where the autocorrelation first falls to 1/e. One row a run."""
+    w, s = int(win * fs), int(step * fs)
     out = []
-    for i in range(0, len(x) - w + 1, s):
-        seg = x[i:i + w] - x[i:i + w].mean()
-        denom = (seg * seg).sum()
-        if denom <= 0:
-            continue
-        size = 1 << int(np.ceil(np.log2(2 * len(seg))))
-        spec = np.fft.rfft(seg, size)
-        ac = np.fft.irfft(spec * np.conj(spec), size)[:maxlag + 1] / denom
-        below = np.where(ac < np.exp(-1.0))[0]
-        if not len(below) or below[0] == 0:
-            continue
-        k = below[0]
-        a, b = ac[k - 1], ac[k]
-        out.append(1000.0 * (k - 1 + (a - np.exp(-1.0)) / max(a - b, 1e-12)) / FS)
-    return float(np.median(out)) if out else np.nan
+    for i in range(0, x.shape[1] - w + 1, s):
+        seg = x[:, i:i + w] - x[:, i:i + w].mean(axis=1, keepdims=True)
+        if band:
+            hz = np.fft.rfftfreq(w, 1 / fs)
+            spec = np.fft.rfft(seg)
+            spec[:, (hz < band[0]) | (hz > band[1])] = 0
+            seg = np.fft.irfft(spec, w)
+        ac = np.fft.irfft(np.abs(np.fft.rfft(seg, 2 * w)) ** 2, 2 * w)[:, :fs + 1]
+        ac = ac / ac[:, :1]
+        k = np.argmax(ac < np.exp(-1.0), axis=1)
+        row = np.arange(len(ac))
+        a, b = ac[row, k - 1], ac[row, k]
+        out.append(np.where(k > 0, 1000.0 * (k - 1 + (a - np.exp(-1.0)) / np.maximum(a - b, 1e-12)) / fs, np.nan))
+    return np.array(out).T
 
 
-def run(runs, rising):
-    """Share of runs where the minute before 'the crossing' reads higher than the baseline."""
-    shares, changes = [], []
-    for i in range(runs):
-        generator = rng(9600 + i + (0 if rising else 5000))
-        awake = tau_of(series(generator, AWAKE_S, 0.020))
-        pre = tau_of(series(generator, PRE_S, 0.060 if rising else 0.020))
-        shares.append(pre > awake)
-        changes.append((pre - awake) / awake)
-    return float(np.mean(shares)), float(np.median(changes)), np.array(changes)
+def ramp(first, last, fs=FS, seconds=PRE_S):
+    return np.linspace(first, last, int(seconds * fs))
+
+
+def even(value, seconds, fs=FS):
+    return np.full(int(seconds * fs), float(value))
+
+
+def own_law(fs=FS):
+    """The study's own formula for a fold, over the last minute of a three-minute induction."""
+    return SLOW * np.maximum(1 - ramp(2 / 3, 1, fs), 0.02) ** -0.5
+
+
+def cases():
+    """Name, the minute before the crossing, and the awake stretch, each as a maker of signals."""
+    flat = lambda g, r: fading(g, r, even(SLOW, AWAKE_S))                                    # noqa: E731
+    beat = lambda g, r: rhythm(g, r, even(10, AWAKE_S), even(0.1, AWAKE_S))                  # noqa: E731
+    half = np.r_[even(SLOW, PRE_S / 2), even(0.060, PRE_S / 2)]
+    noisy = lambda x, g: x + 0.5 * g.normal(size=x.shape)                                    # noqa: E731
+    return [
+        ("nothing slows, 20 ms throughout", lambda g, r: fading(g, r, even(SLOW, PRE_S)), flat),
+        ("a steady 60 ms against a steady 20", lambda g, r: fading(g, r, even(0.060, PRE_S)), flat),
+        ("slows bit by bit, 20 to 60 ms", lambda g, r: fading(g, r, ramp(SLOW, 0.060)), flat),
+        ("slows bit by bit, 20 to 30 ms", lambda g, r: fading(g, r, ramp(SLOW, 0.030)), flat),
+        ("slows bit by bit, 20 to 24 ms", lambda g, r: fading(g, r, ramp(SLOW, 0.024)), flat),
+        ("jumps from 20 to 60 ms half way", lambda g, r: fading(g, r, half), flat),
+        ("the study's own law for a fold", lambda g, r: fading(g, r, own_law()), flat),
+        ("20 to 60 ms under added noise", lambda g, r: noisy(fading(g, r, ramp(SLOW, 0.060)), g),
+         lambda g, r: noisy(flat(g, r), g)),
+        ("FALSE ALARM: a rhythm drifts, 10 to 6 Hz", lambda g, r: rhythm(g, r, ramp(10, 6), even(0.1, PRE_S)), beat),
+        ("BLIND: a 10 Hz rhythm lasts 3 times longer", lambda g, r: rhythm(g, r, even(10, PRE_S), ramp(0.1, 0.3)), beat),
+    ]
+
+
+def change(before, awake):
+    """Each run's change from its awake median to its median in the minute before the crossing."""
+    a, b = np.nanmedian(window_times(awake), axis=1), np.nanmedian(window_times(before), axis=1)
+    return (b - a) / a
 
 
 def main(quick=False):
     runs = RUNS if not quick else 30
     print(toy_title(__file__))
-    up_share, up_change, up_all = run(runs, rising=True)
-    flat_share, flat_change, flat_all = run(runs, rising=False)
-    print(f"  {runs} runs each, 20 s windows, exactly the rules of the fixed test")
-    print(f"    a real threefold slowing (20 -> 60 ms):  reads higher in {up_share * 100:3.0f} % of runs,"
-          f" median change {up_change * 100:+5.0f} %")
-    print(f"    nothing slowing at all (20 ms throughout): reads higher in {flat_share * 100:3.0f} % of runs,"
-          f" median change {flat_change * 100:+5.0f} %")
-    caught = up_share > 0.9 and up_change > 0.3
-    quiet = abs(flat_change) < 0.05
-    print(f"    the method {'can' if caught else 'CANNOT'} see a real slowing, and"
-          f" {'leaves a flat series alone' if quiet else 'MOVES ON A FLAT SERIES'}")
-    print("  what that makes of the measured result")
-    print(f"    real patients: higher in {MEASURED_SHARE * 100:.0f} %, median change {MEASURED_CHANGE * 100:+.0f} %")
-    print(f"    no-slowing null from these runs: {flat_share * 100:.0f} %, so the share says"
-          f" {'something' if MEASURED_SHARE - flat_share > 0.1 else 'nothing much'};"
-          f" the size is {up_change / max(MEASURED_CHANGE, 1e-9):.0f} times smaller than a threefold slowing")
-    band = float(np.percentile(np.abs(flat_all), 95))
-    print(f"    one patient's reading wanders by {band * 100:.0f} % either way with nothing happening,"
-          f" which is why a patient count and not a single recording decides this")
+    print(f"  {runs} runs each ({runs * (1 if quick else BATCHES):,} of the first), 20 s windows, the 1 to 45 Hz filter and the medians of the fixed test")
+    print("  the minute before the crossing                change   95 % of runs     reads higher   over the 20 % mark")
+    got = {}
+    for k, (name, before, awake) in enumerate(cases()):
+        g = rng(9600 + k)
+        d = np.concatenate([change(before(g, runs), awake(g, runs)) for _ in range(BATCHES if k == 0 and not quick else 1)])
+        got[name] = d
+        lo, hi = np.percentile(d, [2.5, 97.5])
+        print(f"    {name:43s} {np.median(d) * 100:+5.0f} %  {lo * 100:+5.0f} to {hi * 100:+4.0f} %"
+              f"      {np.mean(d > 0) * 100:3.0f} %            {np.mean(d > MARK) * 100:3.0f} %")
+    names = list(got)
+    flat, gradual = got[names[0]], got[names[2]]
+    print(f"  real patients (toy 97.1): {MEASURED_CHANGE * 100:+.0f} %, reading higher in {MEASURED_SHARE * 100:.0f} %."
+          f" With nothing slowing {np.mean(flat > 0) * 100:.0f} % read higher, give or take {50 / np.sqrt(len(flat)):.1f}")
+    print("  so the miss rules out a steady climb by a half or more, in a signal with no rhythm. It doesn't rule out a smaller")
+    print("  one, or one in how long a rhythm lasts, and a rhythm that drifts would have passed for slowing")
+    print("  what the measure makes of a true time, steady for 20 s windows (ms):")
+    for k, true in enumerate((0.010, 0.020, 0.040, 0.060, 0.100)):
+        x = fading(rng(9640 + k), runs, even(true, 60))
+        print(f"    true {true * 1000:3.0f}   read {np.nanmean(window_times(x, band=None)):5.1f} without the filter,"
+              f" {np.nanmean(window_times(x)):5.1f} with it")
+    print("  does the choice of window matter? 20 to 60 ms bit by bit, the same runs cut in other ways:")
+    g = rng(9650)
+    b, a = fading(g, runs, ramp(SLOW, 0.060)), fading(g, runs, even(SLOW, AWAKE_S))
+    for win, step, word in ((10, 5, "10 s, half overlapping"), (20, 10, "20 s, half overlapping"), (20, 20, "20 s, no overlap"),
+                            (30, 15, "30 s, half overlapping")):
+        q = np.nanmedian(window_times(b, win, step), axis=1) / np.nanmedian(window_times(a, win, step), axis=1) - 1
+        print(f"    {word:24s} {np.median(q) * 100:+4.0f} %, runs scatter by {np.std(q) * 100:.0f} points")
+    fast = 512
+    g = rng(9651)
+    q = (np.nanmedian(window_times(fading(g, runs // 2, ramp(SLOW, 0.060, fast), fast), fs=fast), axis=1)
+         / np.nanmedian(window_times(fading(g, runs // 2, even(SLOW, AWAKE_S, fast), fast), fs=fast), axis=1) - 1)
+    print(f"    {'20 s at 512 samples a s':24s} {np.median(q) * 100:+4.0f} %, runs scatter by {np.std(q) * 100:.0f} points")
 
-    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
-    ax.hist(flat_all * 100, bins=24, alpha=0.75, color="#455a64", label="nothing slowing")
-    ax.hist(up_all * 100, bins=24, alpha=0.75, color="#b71c1c", label="a real threefold slowing")
-    ax.axvline(MEASURED_CHANGE * 100, color="#1565c0", lw=2, label="what the patients gave")
-    ax.axvline(20, color="#b71c1c", ls="--", lw=1, label="pass mark")
-    ax.set_xlabel("change in the measure, %")
-    ax.set_ylabel("runs")
-    ax.set_title("The patients sit on top of the no-slowing runs", fontsize=10)
-    ax.legend(fontsize=8)
-    ax.grid(alpha=0.3)
+    fig, (ax, ax2) = plt.subplots(1, 2, figsize=(12.5, 5.2), gridspec_kw={"width_ratios": (1.25, 1)})
+    for y, name in enumerate(names):
+        lo, mid, hi = np.percentile(got[name] * 100, [2.5, 50, 97.5])
+        colour = "#455a64" if y == 0 else "#ef6c00" if y >= len(names) - 2 else "#b71c1c"
+        ax.plot([lo, hi], [-y, -y], color=colour, lw=3, alpha=0.55)
+        ax.plot(mid, -y, "o", color=colour, ms=7)
+    ax.axvline(MEASURED_CHANGE * 100, color="#1565c0", lw=2, label="what the patients gave, +4 %")
+    ax.axvline(MARK * 100, color="k", ls="--", lw=1, label="pass mark, +20 %")
+    ax.set_yticks([-y for y in range(len(names))])
+    ax.set_yticklabels(names, fontsize=8)
+    ax.set_xlabel("change in the measure, % (dot: middle run; bar: 95 % of runs)")
+    ax.set_title("What the fixed test makes of ten made-up brains", fontsize=10)
+    ax.legend(fontsize=8, loc="lower right")
+    ax.grid(axis="x", alpha=0.3)
 
-    generator = rng(4242)
-    for label, colour, end in (("flat, 20 ms", "#455a64", None), ("rising to 60 ms", "#b71c1c", 0.060)):
-        x = series(generator, 60.0, 0.020, end)
-        ax2.plot(np.arange(len(x)) / FS, x, color=colour, lw=0.5, alpha=0.8, label=label)
+    length = 180
+    true = np.r_[even(SLOW, 60), ramp(SLOW, 0.060, seconds=length - 60)]
+    when = np.arange(len(true)) / FS
+    read = window_times(fading(rng(9660), runs, true))
+    mid_s = 10 + 10 * np.arange(read.shape[1])
+    lo, mid, hi = np.nanpercentile(read, [2.5, 50, 97.5], axis=0)
+    ax2.plot(when, 1000 * true, color="k", lw=1.5, ls="--", label="true recovery time")
+    ax2.fill_between(mid_s, lo, hi, color="#b71c1c", alpha=0.2, lw=0)
+    ax2.plot(mid_s, mid, "o-", color="#b71c1c", ms=4, label="what the measure reads (95 % of runs)")
     ax2.set_xlabel("seconds")
-    ax2.set_ylabel("made-up signal, uV")
-    ax2.set_title("What the two made-up series look like", fontsize=10)
-    ax2.legend(fontsize=8)
+    ax2.set_ylabel("ms")
+    ax2.set_ylim(0, None)
+    ax2.set_title("It follows a gradual slowing, and reads it low", fontsize=10)
+    ax2.legend(fontsize=8, loc="upper left")
     ax2.grid(alpha=0.3)
     savefig(fig, __file__)
-    return {"caught": caught, "flat_share": flat_share, "rise_change": up_change}
+    return {"flat_share": float(np.mean(flat > 0)), "gradual": float(np.median(gradual)),
+            "caught": float(np.mean(gradual > MARK)), "all": {n: float(np.median(v)) for n, v in got.items()}}
 
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: a real slowing shows as {result['rise_change'] * 100:+.0f} %,"
-          f" and the no-slowing share is {result['flat_share'] * 100:.0f} %, not 50 %"
-          f" ({'method fit for the test' if result['caught'] else 'method not fit'})")
+    print(f"  verdict: a gradual threefold slowing shows as {result['gradual'] * 100:+.0f} % and is caught in"
+          f" {result['caught'] * 100:.0f} % of runs; with nothing slowing {result['flat_share'] * 100:.0f} % read higher")
 ```
 
 Output of `python run_toys.py 97/04 -v`:
 
 ```text
 Could this method have seen a slowing if one were there?
-  200 runs each, 20 s windows, exactly the rules of the fixed test
-    a real threefold slowing (20 -> 60 ms):  reads higher in 100 % of runs, median change  +193 %
-    nothing slowing at all (20 ms throughout): reads higher in  52 % of runs, median change    +0 %
-    the method can see a real slowing, and leaves a flat series alone
-  what that makes of the measured result
-    real patients: higher in 56 %, median change +4 %
-    no-slowing null from these runs: 52 %, so the share says nothing much; the size is 48 times smaller than a threefold slowing
-    one patient's reading wanders by 10 % either way with nothing happening, which is why a patient count and not a single recording decides this
+  200 runs each (4,000 of the first), 20 s windows, the 1 to 45 Hz filter and the medians of the fixed test
+  the minute before the crossing                change   95 % of runs     reads higher   over the 20 % mark
+    nothing slows, 20 ms throughout                +0 %    -13 to  +14 %       50 %              0 %
+    a steady 60 ms against a steady 20           +133 %   +104 to +161 %      100 %            100 %
+    slows bit by bit, 20 to 60 ms                 +78 %    +53 to +107 %      100 %            100 %
+    slows bit by bit, 20 to 30 ms                 +24 %    +10 to  +42 %      100 %             69 %
+    slows bit by bit, 20 to 24 ms                 +11 %     -1 to  +28 %       97 %             13 %
+    jumps from 20 to 60 ms half way               +56 %    +26 to  +93 %      100 %            100 %
+    the study's own law for a fold               +105 %    +78 to +147 %      100 %            100 %
+    20 to 60 ms under added noise                 +91 %    +54 to +124 %      100 %            100 %
+    FALSE ALARM: a rhythm drifts, 10 to 6 Hz      +23 %    +18 to  +26 %      100 %             88 %
+    BLIND: a 10 Hz rhythm lasts 3 times longer     +3 %     +2 to   +5 %      100 %              0 %
+  real patients (toy 97.1): +4 %, reading higher in 57 %. With nothing slowing 50 % read higher, give or take 0.8
+  so the miss rules out a steady climb by a half or more, in a signal with no rhythm. It doesn't rule out a smaller
+  one, or one in how long a rhythm lasts, and a rhythm that drifts would have passed for slowing
+  what the measure makes of a true time, steady for 20 s windows (ms):
+    true  10   read  10.6 without the filter,  11.8 with it
+    true  20   read  20.3 without the filter,  17.9 with it
+    true  40   read  40.0 without the filter,  32.2 with it
+    true  60   read  59.8 without the filter,  41.6 with it
+    true 100   read  99.7 without the filter,  54.7 with it
+  does the choice of window matter? 20 to 60 ms bit by bit, the same runs cut in other ways:
+    10 s, half overlapping    +77 %, runs scatter by 14 points
+    20 s, half overlapping    +77 %, runs scatter by 14 points
+    20 s, no overlap          +77 %, runs scatter by 15 points
+    30 s, half overlapping    +76 %, runs scatter by 13 points
+    20 s at 512 samples a s   +76 %, runs scatter by 12 points
 ```
 
 ![could this method have seen a slowing if one were there?](../figures/97_the_switch_in_surgery/04_can_it_see_a_real_slowing.png)
 
-*Limits:* The made-up series are AR(1), the simplest thing that has a relaxation time and nothing else; a real EEG has rhythms, and the measure behaves differently on those (toy 97.2). The null share of 52 % is for the window counts of this test and no other.
+*Limits:* The made-up signals hold one recovery time or one rhythm each, and a real EEG holds many of both at once. The sizes of the slowing, the drift and the added noise are chosen here. Real patients scatter far more than these runs, so the share of runs over the mark is not a share of patients.
 
 </details>
 
@@ -689,18 +874,27 @@ comes out over about twenty seconds, so there is no slow ramp to fit an exponent
 what would be enough. A fold makes the relaxation time grow as the distance from threshold to the
 power -1/2, a continuous switch as -1. With the scatter the real windows show, how long must the
 ramp be, and how many people, before those two can be told apart?
+
+The test that is priced: each person gives one fitted exponent, and a two-sided one-sample t-test asks
+whether the group's mean differs from what the rival would give, at p below 0.025 (half of 0.05, since the
+width of the hysteresis is tested beside it) with a 90 % chance of success. People differ, by an amount
+nobody has measured, so the answer is a table and not a number. Until version 1.17.1 this toy gave one
+number, (4 sd / gap) squared, which left out how people differ and named no test.
 """
 import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
+from scipy.stats import chi2, norm, t as student  # noqa: E402
 from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 
 WINDOW_S = 20.0
 NOISE = 0.10          # what one window's reading wanders by, from toy 97.4
 NEAREST = 0.02        # no window sits closer to threshold than this, in units of the threshold dose
 TRIALS = 300
+ALPHA, POWER = 0.025, 0.90
+DROP_OUT = 0.20       # share of people whose recording can't be used, chosen here
 
 
 def one_ramp(generator, minutes, z, known_threshold, noise=NOISE, drift=0.0):
@@ -731,9 +925,30 @@ def spread(minutes, z, trials, known_threshold=False, noise=NOISE, drift=0.0):
     return float(np.mean(vals)), float(np.std(vals))
 
 
-def people_needed(sd_one, gap=0.5, sigmas=4.0):
-    """How many people to separate two exponents that differ by `gap`, at `sigmas` of confidence."""
-    return int(np.ceil((sigmas * sd_one / gap) ** 2))
+def power_of(n, sd, gap, two_groups=False):
+    """Chance that a two-sided t-test finds a gap between means, with n people (in each group, if there are two)."""
+    df = 2 * n - 2 if two_groups else n - 1
+    shift = gap / sd * np.sqrt(n / 2 if two_groups else n)
+    edge = student.ppf(1 - ALPHA / 2, df)
+    spread = np.sqrt(chi2.ppf((np.arange(4000) + 0.5) / 4000, df) / df)      # how far the group's own scatter can be off
+    return float(np.mean(norm.cdf(shift - edge * spread) + norm.cdf(-shift - edge * spread)))
+
+
+def people_needed(sd_fit, sd_people, gap, two_groups=False):
+    """Fewest people for that chance to reach POWER, when one person's fit scatters by sd_fit and people differ by sd_people."""
+    sd = np.hypot(sd_fit, sd_people)
+    n = 2
+    while power_of(n, sd, gap, two_groups) < POWER:
+        n += 1
+    return n
+
+
+def drawn_power(n, sd_fit, sd_people, gap, trials):
+    """The same chance by drawing made-up groups, as a check on the formula."""
+    g = rng(9790)
+    x = gap + g.normal(0, sd_people, (trials, n)) + g.normal(0, sd_fit, (trials, n))
+    score = x.mean(1) / (x.std(1, ddof=1) / np.sqrt(n))
+    return float(np.mean(np.abs(score) > student.ppf(1 - ALPHA / 2, n - 1)))
 
 
 def main(quick=False):
@@ -747,33 +962,46 @@ def main(quick=False):
     for minutes in (3, 5, 10, 20, 40):
         m_fold, s_fold = spread(minutes, 0.5, trials)
         m_cont, s_cont = spread(minutes, 1.0, trials)
-        need = people_needed(max(s_fold, s_cont))
         n = max(4, int(minutes * 60.0 / WINDOW_S))
-        rows.append((minutes, n, m_fold, s_fold, m_cont, s_cont, need))
+        rows.append((minutes, n, m_fold, s_fold, m_cont, s_cont))
         print(f"    {minutes:3d} min ({n:3d} windows)          {m_fold:.2f} +- {s_fold:.2f}"
               f"                        {m_cont:.2f} +- {s_cont:.2f}")
     best = rows[-1]
     short = rows[0]
-    print(f"  scatter alone is not the obstacle: {best[0]} minutes gives +- {best[3]:.2f} and even"
-          f" {short[0]} minutes gives +- {short[3]:.2f}, so one person's ramp would separate 0.50 from 1.00"
-          f" if nothing else moved")
+    print(f"  scatter within one ramp is not the obstacle: {best[0]} minutes gives +- {best[3]:.2f} and even"
+          f" {short[0]} minutes gives +- {short[3]:.2f}, against a gap of {best[4] - best[2]:.2f}, if nothing else moved")
+    twenty = rows[3]
+    gap, fit = twenty[4] - twenty[2], max(twenty[3], twenty[5])
+    print(f"  how many people, for a {twenty[0]} minute ramp: t-test at p < {ALPHA}, {POWER:.0%} chance, gap {gap:.2f},"
+          f" a fifth of the recordings lost")
+    print("    people differ by   one group against the rival's value   two groups, each   formula and drawn chance")
+    people = {}
+    for differ in (0.0, 0.1, 0.2, 0.3, 0.5):
+        one, two = people_needed(fit, differ, gap), people_needed(fit, differ, gap, two_groups=True)
+        people[differ] = int(np.ceil(one / (1 - DROP_OUT)))
+        print(f"    +- {differ:.1f}             {people[differ]:3d} ({one} usable)                       "
+              f"{int(np.ceil(two / (1 - DROP_OUT))):3d} ({two} usable)        "
+              f"{power_of(one, np.hypot(fit, differ), gap):.2f} and {drawn_power(one, fit, differ, gap, 20000 if not quick else 2000):.2f}")
+    print("    nobody has measured how much people differ here, so no single number is right. Nor do more people")
+    print("    help against a measure that drifts: every one of them would be wrong the same way")
     k_fold, k_sd = spread(20, 0.5, trials, known_threshold=True)
     print(f"  if a separate mark told you the threshold dose exactly, a 20 minute ramp gives"
           f" {k_fold:.2f} +- {k_sd:.2f} in one person, so scatter is not what stands in the way")
-    print("  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold")
+    print("  what does stand in the way, one person at a time: a measure that drifts with the spectrum rather than with the threshold")
     for drift in (2.0, 3.0, 5.0):
         d_fold, d_sd = spread(20, 0.5, trials, drift=drift)
         d_cont, _ = spread(20, 1.0, trials, drift=drift)
         print(f"    a measure that also rises {drift:.0f}-fold along the ramp for its own reasons:"
               f" a fold reads {d_fold:.2f} +- {d_sd:.2f}, a continuous switch {d_cont:.2f}"
-              f"  ->  {'still separable' if abs(d_fold - d_cont) > 4 * d_sd else 'TOLD APART NO LONGER'}")
+              f"  ->  {'apart from each other, but both off' if abs(d_fold - d_cont) > 4 * d_sd else 'no longer told apart'}")
     drifted, _ = spread(20, 0.5, trials, drift=3.0)
-    print(f"  the slow-wave power in these recordings rises about threefold over an induction, which on its own"
-          f" moves a fold's exponent from 0.50 to {drifted:.2f}: the measure has to be cleaned first")
+    print(f"  so a threefold drift moves a fold's exponent from 0.50 to {drifted:.2f}, past the 1.00 of a continuous switch."
+          f" The threefold is the rise in slow-wave power over")
+    print("  an induction; the autocorrelation time itself moved far less before the crossing (toy 97.1), so this is a what-if")
     print("  two things the ramp also has to have, which the surgeries do not:")
     print("    a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)")
     print("    a relaxation measured from a knock, not from the resting signal, since a resting"
-          " autocorrelation follows the spectrum (toy 97.2)")
+          " autocorrelation can't tell a slow recovery from a slow rhythm (toy 97.2)")
 
     fig, (ax, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.8))
     dist = np.linspace(0.60, NEAREST, 120)
@@ -803,13 +1031,13 @@ def main(quick=False):
     ax2.legend(fontsize=8)
     ax2.grid(alpha=0.3)
     savefig(fig, __file__)
-    return {"rows": rows, "people_at_40_min": best[6]}
+    return {"rows": rows, "people": people}
 
 
 if __name__ == "__main__":
     result = main(quick=quick_flag())
-    print(f"  verdict: a 40 minute ramp in {result['people_at_40_min']} people separates a fold from a"
-          f" continuous switch; a 3 minute induction does not")
+    print(f"  verdict: if nothing drifts, a 20 minute ramp needs {result['people'][0.1]} people if they differ by 0.1 and"
+          f" {result['people'][0.5]} if they differ by 0.5; if the measure drifts, no number of people is enough")
 ```
 
 Output of `python run_toys.py 97/05 -v`:
@@ -824,21 +1052,31 @@ What recording would actually settle whether the switch is a fold?
      10 min ( 30 windows)          0.56 +- 0.05                        1.13 +- 0.05
      20 min ( 60 windows)          0.54 +- 0.05                        1.07 +- 0.09
      40 min (120 windows)          0.54 +- 0.04                        1.09 +- 0.04
-  scatter alone is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, so one person's ramp would separate 0.50 from 1.00 if nothing else moved
+  scatter within one ramp is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, against a gap of 0.55, if nothing else moved
+  how many people, for a 20 minute ramp: t-test at p < 0.025, 90% chance, gap 0.54, a fifth of the recordings lost
+    people differ by   one group against the rival's value   two groups, each   formula and drawn chance
+    +- 0.0               4 (3 usable)                         4 (3 usable)        0.94 and 0.94
+    +- 0.1               5 (4 usable)                         5 (4 usable)        0.98 and 0.98
+    +- 0.2               7 (5 usable)                         8 (6 usable)        0.92 and 0.92
+    +- 0.3               9 (7 usable)                        13 (10 usable)        0.90 and 0.90
+    +- 0.5              18 (14 usable)                        30 (24 usable)        0.91 and 0.91
+    nobody has measured how much people differ here, so no single number is right. Nor do more people
+    help against a measure that drifts: every one of them would be wrong the same way
   if a separate mark told you the threshold dose exactly, a 20 minute ramp gives 0.50 +- 0.01 in one person, so scatter is not what stands in the way
-  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold
-    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  still separable
-    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  still separable
-    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  TOLD APART NO LONGER
-  the slow-wave power in these recordings rises about threefold over an induction, which on its own moves a fold's exponent from 0.50 to 1.30: the measure has to be cleaned first
+  what does stand in the way, one person at a time: a measure that drifts with the spectrum rather than with the threshold
+    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  apart from each other, but both off
+    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  apart from each other, but both off
+    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  no longer told apart
+  so a threefold drift moves a fold's exponent from 0.50 to 1.30, past the 1.00 of a continuous switch. The threefold is the rise in slow-wave power over
+  an induction; the autocorrelation time itself moved far less before the crossing (toy 97.1), so this is a what-if
   two things the ramp also has to have, which the surgeries do not:
     a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)
-    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation follows the spectrum (toy 97.2)
+    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation can't tell a slow recovery from a slow rhythm (toy 97.2)
 ```
 
 ![what recording would actually settle whether the switch is a fold?](../figures/97_the_switch_in_surgery/05_what_it_would_take.png)
 
-*Limits:* A design, not a measurement. The ramp is an exact power law with independent scatter on each window, which no brain will give; the drift term is a single smooth factor standing in for everything that moves with the drug. Nothing here says such an experiment is safe or has been approved.
+*Limits:* A design, not a measurement. How much people differ, and the fifth of recordings lost, are chosen and not measured, and the count of people assumes that nothing drifts. The ramp is an exact power law with independent scatter on each window, which no brain will give; the drift term is a single smooth factor standing in for everything that moves with the drug. Nothing here says such an experiment is safe or has been approved.
 
 </details>
 
@@ -849,6 +1087,10 @@ One experiment, and the recordings say what it has to have. A dose ramped over 2
 and then ramped back, in the same people. The moment of unconsciousness marked by something
 outside the EEG, such as a hand squeeze to a recorded command, so that the readout is not the
 input. And a relaxation time measured from a knock, a brief stimulus, rather than from the
-resting signal, because a resting autocorrelation follows the spectrum. Scatter is not the
-obstacle: toy 97.5 shows a single such ramp would separate 0.50 from 1.00 if nothing else moved.
-The obstacle is everything else that moves.
+resting signal, because a resting autocorrelation can't tell a slower recovery from a slower rhythm. Two speeds of ramp would show whether a width
+shrinks when the dose moves slower, as a continuous switch's would.
+
+**How many people.** It depends on how much people differ, and nobody has measured that. Take a 20 minute ramp, one fitted
+exponent a person, and a t-test of the group's mean against the rival's value at $p<0.025$, with a 90 % chance of success and a fifth of the
+recordings lost. Then 5 people are enough if they differ by 0.1 in the exponent, 9 if by 0.3 and 18 if by 0.5 (toy 97.5). More people
+don't help against a measure that drifts, since every one of them would be wrong the same way. That is the obstacle, and not scatter.

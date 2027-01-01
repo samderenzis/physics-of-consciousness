@@ -1,9 +1,28 @@
 Could this method have seen a slowing if one were there?
-  200 runs each, 20 s windows, exactly the rules of the fixed test
-    a real threefold slowing (20 -> 60 ms):  reads higher in 100 % of runs, median change  +193 %
-    nothing slowing at all (20 ms throughout): reads higher in  52 % of runs, median change    +0 %
-    the method can see a real slowing, and leaves a flat series alone
-  what that makes of the measured result
-    real patients: higher in 56 %, median change +4 %
-    no-slowing null from these runs: 52 %, so the share says nothing much; the size is 48 times smaller than a threefold slowing
-    one patient's reading wanders by 10 % either way with nothing happening, which is why a patient count and not a single recording decides this
+  200 runs each (4,000 of the first), 20 s windows, the 1 to 45 Hz filter and the medians of the fixed test
+  the minute before the crossing                change   95 % of runs     reads higher   over the 20 % mark
+    nothing slows, 20 ms throughout                +0 %    -13 to  +14 %       50 %              0 %
+    a steady 60 ms against a steady 20           +133 %   +104 to +161 %      100 %            100 %
+    slows bit by bit, 20 to 60 ms                 +78 %    +53 to +107 %      100 %            100 %
+    slows bit by bit, 20 to 30 ms                 +24 %    +10 to  +42 %      100 %             69 %
+    slows bit by bit, 20 to 24 ms                 +11 %     -1 to  +28 %       97 %             13 %
+    jumps from 20 to 60 ms half way               +56 %    +26 to  +93 %      100 %            100 %
+    the study's own law for a fold               +105 %    +78 to +147 %      100 %            100 %
+    20 to 60 ms under added noise                 +91 %    +54 to +124 %      100 %            100 %
+    FALSE ALARM: a rhythm drifts, 10 to 6 Hz      +23 %    +18 to  +26 %      100 %             88 %
+    BLIND: a 10 Hz rhythm lasts 3 times longer     +3 %     +2 to   +5 %      100 %              0 %
+  real patients (toy 97.1): +4 %, reading higher in 57 %. With nothing slowing 50 % read higher, give or take 0.8
+  so the miss rules out a steady climb by a half or more, in a signal with no rhythm. It doesn't rule out a smaller
+  one, or one in how long a rhythm lasts, and a rhythm that drifts would have passed for slowing
+  what the measure makes of a true time, steady for 20 s windows (ms):
+    true  10   read  10.6 without the filter,  11.8 with it
+    true  20   read  20.3 without the filter,  17.9 with it
+    true  40   read  40.0 without the filter,  32.2 with it
+    true  60   read  59.8 without the filter,  41.6 with it
+    true 100   read  99.7 without the filter,  54.7 with it
+  does the choice of window matter? 20 to 60 ms bit by bit, the same runs cut in other ways:
+    10 s, half overlapping    +77 %, runs scatter by 14 points
+    20 s, half overlapping    +77 %, runs scatter by 14 points
+    20 s, no overlap          +77 %, runs scatter by 15 points
+    30 s, half overlapping    +76 %, runs scatter by 13 points
+    20 s at 512 samples a s   +76 %, runs scatter by 12 points

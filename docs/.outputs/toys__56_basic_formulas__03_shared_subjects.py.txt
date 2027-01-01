@@ -8,4 +8,9 @@ One mind or two, when the largest need not win outright
           20%          2.00     2.19     2.76                  15%
            0%          2.00     2.00     2.00                   0%
 
+  share left to the largest whole when others, each a third as integrated, overlap it
+           2 others: beta 6  100%, beta 2 81.82%
+         100 others: beta 6   88%, beta 2  8.26%
+      10,000 others: beta 6    7%, beta 2  0.09%
+
   The strict rule flips at 33% of the bridge. The soft one has a middle ground of shared minds.

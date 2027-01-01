@@ -3421,3 +3421,87 @@ def test_section_96_what_two_lives_can_share():
     assert 0 < last <= 2 and abs(earlier) < 1e-9                                       # nothing about any moment but the last
     fair = _load_toy("96_lives_that_leak", "05_leak_or_something_ordinary.py")
     assert fair.wanted(0.3 * 0.475 + 0.7 / fair.ALIKE) == (111, 15)
+
+
+# ---- sums put right in version 1.17.1, each against a separate way of working it out --------
+
+def test_section_97_one_rhythm_crosses_at_0_190_of_a_period():
+    from scipy.optimize import brentq
+    m = _load_toy("97_the_switch_in_surgery", "02_what_the_measure_tracks.py")
+    root = brentq(lambda t: math.cos(2 * math.pi * 10 * t) - math.exp(-1), 0, 0.025)
+    assert abs(1000 * root * 10 - m.ONE_RHYTHM) < 1e-6 and abs(m.ONE_RHYTHM - 190.04) < 0.01
+    true, read, centre = m.no_rhythm(150)
+    assert m.spearman(read, centre) < -0.98 and m.spearman(read, true) > 0.95      # no rhythm, and it follows the spectrum
+
+
+def test_section_97_the_slowing_climbs_and_the_measure_has_blind_spots():
+    m = _load_toy("97_the_switch_in_surgery", "04_can_it_see_a_real_slowing.py")
+    got = {}
+    for k, (name, before, awake) in enumerate(m.cases()):
+        g = np.random.default_rng(k)
+        got[name] = float(np.median(m.change(before(g, 40), awake(g, 40))))
+    pick = lambda word: next(v for n, v in got.items() if word in n)                   # noqa: E731
+    assert pick("20 to 24") < pick("20 to 30") < pick("slows bit by bit, 20 to 60") < pick("steady 60")
+    assert abs(pick("nothing slows")) < 0.06 and pick("lasts 3 times longer") < 0.08 and pick("drifts") > 0.15
+    climb = m.ramp(0.020, 0.060)
+    assert climb[0] == 0.020 and climb[-1] == 0.060 and np.all(np.diff(climb) > 0)     # it really is gradual
+    # a pure fading signal is read right when the filter is left out: the textbook answer is the recovery time itself
+    assert abs(np.nanmean(m.window_times(m.fading(np.random.default_rng(1), 60, m.even(0.040, 60)), band=None)) - 40) < 2
+
+
+def test_section_97_people_needed_against_the_noncentral_t():
+    from scipy.stats import nct, t as student
+    m = _load_toy("97_the_switch_in_surgery", "05_what_it_would_take.py")
+    for n, sd, gap in ((7, 0.31, 0.54), (14, 0.51, 0.54), (24, 0.51, 0.3)):
+        edge, shift = student.ppf(1 - m.ALPHA / 2, n - 1), gap / sd * n ** 0.5
+        assert abs(m.power_of(n, sd, gap) - (nct.sf(edge, n - 1, shift) + nct.cdf(-edge, n - 1, shift))) < 0.001
+    need = m.people_needed(0.09, 0.3, 0.54)
+    assert m.power_of(need, np.hypot(0.09, 0.3), 0.54) >= m.POWER > m.power_of(need - 1, np.hypot(0.09, 0.3), 0.54)
+    assert m.people_needed(0.09, 0.3, 0.54, two_groups=True) > need
+
+
+def test_section_56_the_limits_written_beside_the_formulas():
+    one = _load_toy("56_basic_formulas", "01_twelve_formulas.py")
+    assert [one.best_size(c) for c in (10, 30, 100, 300, 1000)] == [7, 15, 37, 85, 225]
+    g = np.random.default_rng(56)                                                      # two agents, drawn and not worked out
+    for draw in ("own draws", "same draw, own moments", "same moment"):
+        x, y, seen = np.zeros(400, int), np.ones(400, int), []
+        for i in range(1500):
+            at_x = g.random(400) < 0.3
+            at_y = at_x if draw == "same moment" else g.random(400) < 0.3
+            cup = g.integers(0, 2, 400)
+            other = g.integers(0, 2, 400) if draw == "own draws" else cup
+            x = np.where(at_x, cup, np.where(g.random(400) < 0.2, 1 - x, x))           # second eigenvalue 1 - 2 x 0.2
+            y = np.where(at_y, other, np.where(g.random(400) < 0.2, 1 - y, y))
+            if i > 30:
+                seen.append(np.mean(x == y))
+        assert abs(np.mean(seen) - one.strangers(0.3, draw=draw)) < 0.005, draw
+    late = _load_toy("56_basic_formulas", "02_late_answers.py")
+    assert late.shortest(0.3, 0.1, 0.2) < 0.1 < late.shortest(0.3, 0.1, 0.3)           # no echo needed when little travels
+    soft = _load_toy("56_basic_formulas", "03_shared_subjects.py")
+    assert soft.shares([0, 0, 0], 2).sum() == 0 and abs(soft.shares([1, 1], 2000)[0] - 0.5) < 1e-12
+    with pytest.raises(ValueError):
+        soft.shares([1, -0.1], 2)
+    edge = _load_toy("56_basic_formulas", "05_moments_and_mirrors.py")
+    assert edge.rungs(1.0) == np.inf and edge.rungs(1.2) == np.inf and edge.rungs(0.0) == 0
+    assert edge.best_moment(200) == 0 and abs(edge.best_moment(5) - 0.1 * math.log(20)) < 1e-12
+    # the turning belongs to the linear pair: between rhythms linked by sines the one-way part drops out of the gap
+    for a in (0.5, 3.0):
+        gap, dt = 1.0, 0.01
+        for _ in range(3000):
+            gap += dt * (-(1 + a) * math.sin(gap) - (1 - a) * math.sin(gap))
+        assert abs(gap) < 1e-6
+
+
+def test_synthesis_other_ways_to_switch():
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import recurring_structure as r
+    z_in, z_back, jump, width = r.subcritical()
+    assert abs(z_in - 1) < 1e-9 and abs(z_back - 0.5) < 0.03 and (jump, width) == (1.0, 0.25)
+    assert r.swept_width(100) > 2 * r.swept_width(500) > 0.1                           # a false width shrinks as the sweep slows
+    assert abs(r.branching_onset() - 1) < 0.01
+
+
+def test_section_41_a_perfect_match_stops_at_half():
+    m = _load_toy("41_more_telepathy", "04_tuning_and_the_exclusive_bond.py")
+    assert abs(m.hit_rate(1.0, 1e-4) - 0.625) < 1e-4 and abs(m.check_transfer(1.0, 0.0) - 0.5) < 0.01

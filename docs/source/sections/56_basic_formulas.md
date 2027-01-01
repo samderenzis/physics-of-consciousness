@@ -28,9 +28,9 @@ $$\tau\frac{dx}{dt}=-x+S(wx+I-\theta)$$
 
 $$\tau\dot x=-x+S\big(w(1-b)\ x(t)+w\ b\ x(t-\Delta)+I-\theta\big)$$
 
-**Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). Any flash too short to meet its own echo dies: with six tenths travelling and answers 100 ms late, a flash must last 224 ms (toy 56.2).
+**Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). With six tenths travelling and answers 100 ms late, a flash must last 224 ms, so one that is over before its own echo comes back dies. That holds only while three tenths or more of the feedback travels. At two tenths the quick part holds the light by itself, and a flash of 75 ms lasts (toy 56.2).
 
-**If it is true.** Awareness is a thing meeting its own answer. The size of a brain sets the length of its *now*, bigger heads live in longer moments, and an unconscious flash is one that was gone before its answer came home. Shorten the wires and more of the world gets in.
+**If it is true,** and if most of the feedback does travel, awareness is a thing meeting its own answer. The size of a brain sets the length of its *now*, bigger heads live in longer moments, and an unconscious flash is one that was gone before its answer came home. Shorten the wires and more of the world gets in.
 
 **What is known.** Workspace models with delays between areas exist. Making the delay the thing that decides what is seen was not found in small searches.
 
@@ -46,9 +46,10 @@ $$\text{subject}=\arg\max_S\Phi(S)$$
 
 $$p(S)=\frac{\Phi(S)^\beta}{\sum_{S'}\Phi(S')^\beta},\qquad n_\text{subjects}=e^{-\sum p\ln p}$$
 
-- $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule.
+- $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule, except that wholes that tie for largest share equally.
+- *Limits.* No value may be below zero, which the integration measures of section 2 respect and some others don't. If every $\Phi$ is zero the formula is $0/0$ and says nothing; here that is read as no subject at all.
 
-**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally (toy 56.3).
+**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally. Crowds are its weak point. Let 100 lesser wholes, each a third as integrated, overlap the largest: it keeps 88 % at $\beta=6$ and 8 % at $\beta=2$. With 10,000 of them it keeps 7 % even at $\beta=6$ (toy 56.3). A brain holds far more overlapping sets than that, so a main you needs a $\beta$ that grows with the crowd, or a rule for which sets to count.
 
 **If it is true.** You share your head. There is a main you and fainter ones beside it, all the time, and $\beta$ says how faint. Hypnosis, multiple personalities, the feeling of arguing with yourself and the second voice in a split brain become changes in one number. It would also let one mind sit partly inside another.
 
@@ -73,7 +74,7 @@ $$\Gamma=\frac{E_G}{\hbar}\ (1+\kappa\ \Phi)$$
 
 **If it is true.** Mind would act on matter in the only place quantum theory leaves open, the moment of outcome. An integrated system would make the world definite faster than a pile of the same mass. That could be weighed: two equal quantum devices, one richly wired and one not, losing their quantum state at different speeds. It would be the first new law of physics with mind in it.
 
-**What it breaks.** Nothing until measured, but quantum devices of growing size show no such speeding, and their wiring is known. Others have tied collapse to integrated information (section 3). What is added here is the plain sum with gravity.
+**What it breaks.** That depends on what $\Phi$ is read from. If it belongs to the wiring and stays put, nothing until measured, though quantum devices of growing size show no such speeding, and their wiring is known. If it is worked out from the quantum state itself, the rate depends on the state, the rule is no longer linear, and rules like that in general let messages outrun light (section 22). The number also takes $E_G$ to grow in step with the count of tubulins. Others have tied collapse to integrated information (section 3). What is added here is the plain sum with gravity.
 
 ### 4. Linked rhythms
 
@@ -84,7 +85,7 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 - $\theta_i$: where rhythm $i$ is in its cycle. $\omega_i$: its own pace. $K$: strength of the links.
 - *Sharper:* step begins suddenly, at $K_c=2/(\pi g(0))$, where $g(0)$ is how crowded the paces are around their middle.
 
-**New [P]: links that answer back the other way.** Let the pull be $q$ and a one-way part be $a$, so that one chases as the other flees. The pair then turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$.
+**New [P]: links that answer back the other way.** Take two linked parts that each fade by themselves. Let the pull between them be $q$ and a one-way part be $a$, so that one chases as the other flees: $\dot x=-px+(q+a)y$ and $\dot y=(q-a)x-py$. The pair turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$. This is a linear pair and not the sine formula above. Put the same $a$ into two rhythms linked by sines and it drops out of the gap between them, so nothing starts at $a=q$.
 
 **Number.** Nothing at $a=q$, and $1.73\ q$ at twice.
 
@@ -97,15 +98,15 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 $$F=\underbrace{D_{KL}[q\ \Vert\ p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
 
 - In nats. Lowering $F$ by settling: $F(t)=F_0e^{-t/\tau}$.
-- *Sharper:* changing a belief costs at least $kT$ per nat, $4.3\times10^{-21}$ J at body heat.
+- *Sharper:* **erasing** a nat of record costs at least $kT$, $4.3\times10^{-21}$ J at body heat (Landauer). A change of belief that throws nothing away has no such floor. $F$ here counts nats of misfit and isn't energy, so a price in joules needs that extra step.
 
 **New [P]: felt time has a price.** Each second of experience costs $c$ nats, so a moment should last only as long as it pays:
 
 $$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac{F_0}{c\ \tau}$$
 
-**Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price.
+**Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price. The formula needs $F_0>c\ \tau$. At 100 nats a second here the price eats the whole gain, and the best moment is zero.
 
-**If it is true.** The length of *now* is a bargain, struck by every creature for itself. Surprise lengthens it, since there is more to settle, which is what people report of shocks. Boredom is the brain refusing to pay. A mind given free energy without limit would live in one endless moment.
+**If it is true.** The length of *now* is a bargain, struck by every creature for itself. Surprise lengthens it, since there is more to settle, which is what people report of shocks. Boredom is the brain refusing to pay. A mind for which time cost nothing would live in one endless moment.
 
 ### 6. Knowing that you know
 
@@ -117,15 +118,15 @@ $$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac
 
 $$d'_k=d'\ M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
 
-**Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9.
+**Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9. The ladder needs $0\lt M\lt 1$. At $M=0$ there is no first rung, at $M=1$ there is no last one, and above 1, which a ratio is free to reach, each look would sharpen the one before and the formula means nothing.
 
-**If it is true.** Self-awareness has a height, it can be measured, and it can be trained. Consciousness is the ground the ladder stands on and does not need it. No one, however wise, can climb to the end.
+**If it is true.** Self-awareness has a height, it can be measured, and it can be trained. Consciousness is the ground the ladder stands on and does not need it. Anyone who loses a little at each look runs out of rungs.
 
 **Close to it.** Tasks asking for confidence in one's confidence exist, and one paper on it could not be opened, so how new the formula is stays open.
 
 ### 7. The loop, and what comes back
 
-**Known [E].** A signal of strength 1 that is fed back with strength $w$ builds up to
+**Known [E].** A signal of strength 1 that is fed back with strength $w$, below 1, builds up to
 
 $$G=\frac1{1-w}$$
 
@@ -155,7 +156,7 @@ $$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 **If it is true.** The strongest argument against quantum minds would turn into a search with a number on it: find something in cells with a gap of one electronvolt. And it makes a prediction with the sign reversed: cooling would **lengthen** quantum life and not shorten it. Cold water, deep hibernation and cooled patients would hold their quantum states better. Living things would have found a room-temperature quantum computer three billion years before we looked for one.
 
-**What stands against it.** The exponential is standard for protected matter. No tissue is known to have such a gap.
+**What stands against it.** The exponential is standard for errors that have to *pay* the gap, by lifting the state over it with heat. It does nothing against the commoner way to lose a quantum state, where the surroundings learn which state it is and no energy changes hands. Passing ions do just that here. So a gap helps only if the two states also look the same from nearby, which is what the matter used for quantum computers is built for, and it has to be built. The time in front of the exponential is a guess too. No tissue is known to have either.
 
 ### 9. Conscious agents
 
@@ -167,9 +168,11 @@ $$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 $$E'=(1-\varepsilon)E+\varepsilon\ \mathbf 1\pi^{\mathsf T}$$
 
-**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$.
+- $\mathbf 1\pi^{\mathsf T}$ is a table whose rows are all the same odds $\pi$. Each row of $E$ adds to 1, and the chain has one settled state, so $\lambda_2$ is below 1.
 
-**If it is true.** Agents that never meet would still agree a little, since they drink from the same place. The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
+**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$, whatever $\pi$ is.
+
+**If it is true.** Agents that never meet share their habits, and that is all the formula gives. Two of them agree no more than luck if each draws for itself. To agree they need one thing more, that the well hands both **the same draw**. With that added, two two-way agents agree 55 % of the time if they draw at moments of their own, and 70 % if at the same moment, where luck is 50 % (toy 56.1). The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
 
 ### 10. Adding up small minds
 
@@ -209,9 +212,9 @@ $$V\ dt=-dF+\tfrac r2\ (v_1\ dv_2-v_2\ dv_1)$$
 
 $$\text{bits per cell}=\frac{\log_2(1+k)}{k+c}$$
 
-**Number.** With $c=100$ cells the best unit has 37.
+**Number.** With $c=100$ cells the best unit has 37. That is what the chosen price gives and no forecast about brains: 7 cells at $c=10$, 15 at 30, 85 at 300 and 225 at 1,000. If upkeep also grows as $k^{0.8}$ or $k^{1.2}$ it is 93 or 20 (toy 56.1). What does not depend on the price is that there is one best size.
 
-**If it is true.** There is a natural size for a thing that does things, set by the price of being one. Below it, parts are too dear; above it, too clumsy. Cortex's small columns, committees, companies and perhaps selves would share one formula. And it would end an old argument: causes do not live at the bottom or at the top but at the size that pays.
+**If it is true.** There is a natural size for a thing that does things, set by the price of being one. Below it, parts are too dear; above it, too clumsy. Cortex's small columns, committees, companies and perhaps selves would share one formula, each with its own price. And it would end an old argument: causes do not live at the bottom or at the top but at the size that pays.
 
 ### The twelve together
 
@@ -247,7 +250,7 @@ Read down the right-hand column and three themes repeat: **time** (1, 5, 7, 10),
 
 ### Criticism
 
-- **[P]** Any formula can take one more term. A term that brings the old answer back at zero has passed a low bar and no more.
+- **[P]** Any formula can take one more term. Seven of the twelve (1, 2, 5, 6, 8, 9 and 12) hold only inside the limits written beside them. A term that brings the old answer back at zero has passed a low bar and no more.
 - **[P]** Nine of the twelve numbers (1, 2, 4, 5, 6, 7, 9, 11 and 12) use strengths chosen here. They show size and direction and are not predictions.
 - **[P]** "Not found elsewhere" rests on small searches, a few for each term.
 

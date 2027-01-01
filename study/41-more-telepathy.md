@@ -44,6 +44,7 @@ $$\bar T=\frac{1}{2}\ \frac{g^2}{g^2+\delta^2},\qquad h=\tfrac14+\tfrac34\ \bar 
 
 **Rare openings.** A fraction $f$ of trials fully open and marked as such carries $f\log_2k$ bits a trial.
 
+- $\bar T$ is an average over time. The pattern swings back and forth between the two, so a perfect match ($\delta=0$) gives $\bar T=\tfrac12$ and $h$ can't pass 62.5 % (toy 41.4). A link that went one way only would have no such ceiling, and is another model.
 - $B$: bandwidth, 100 Hz as in toy 13.2; $C$: rate in bits a second; $h$: four-choice hit rate; $k$: number of choices, or of partners in the bond.
 
 ### The sixteen models
@@ -895,6 +896,8 @@ def main(quick=False):
     far = 6.0
     mism = H0 + (1 - H0) * np.mean([0.5 * g * g / (g * g + (far + sd_matched * z) ** 2)
                                     for z in np.linspace(-3, 3, 601)] * 1)
+    print(f"  even a perfect match can't pass {hit_rate(1.0, 1e-4):.1%}, because the pattern swings back and forth"
+          " and on average half of it is at the other end")
     print(f"  pairs chosen 6 Hz apart should drop to {mism:.1%}")
     print(f"  trials an arm: matched against random pairs {n:.0f}; matched against mismatched {n_per_arm(matched, mism):.0f}")
     print(f"  if instead rhythm does not matter, all three arms stay at {H1:.0%}")
@@ -957,6 +960,7 @@ A. matched rhythm
   two strangers' rhythms differ by 4.16 Hz (SD), a matched pair's by 1.27 Hz
   the published 32% fixes the link at 0.71 Hz
   so the model must give matched pairs 42.6%, which is 0.106 bits a trial against 0.0178
+  even a perfect match can't pass 62.5%, because the pattern swings back and forth and on average half of it is at the other end
   pairs chosen 6 Hz apart should drop to 25.8%
   trials an arm: matched against random pairs 552; matched against mismatched 212
   if instead rhythm does not matter, all three arms stay at 32%

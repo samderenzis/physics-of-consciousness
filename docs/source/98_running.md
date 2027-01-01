@@ -255,6 +255,14 @@ The pattern across these last three faults is one pattern. A check that reads th
 see what a reader sees, and the three things this study could not check were the three that
 broke: what a second machine computes, what an archive accepts, and what a browser draws.
 
+Version 1.17.1 puts sums right and adds no section. Two outside audit plans named suspected faults in version 1.17.0. Each was worked out again with
+new programs before anything was touched. Most held, a few didn't, and the checking found more of its own. All are in [Corrections](#corrections), marked 1.17.1.
+
+One conclusion gets narrower. Section 97 had said that the autocorrelation time is a disguised frequency and no recovery time. Made-up signals with no rhythm
+at all follow the spectrum just as closely, so the measure can't tell the two apart. It still can't carry the study's central test. And the miss in 504 patients rules out less than
+it seemed to: a climb by a half or more in a signal with no rhythm, and not a slowing in how long a rhythm lasts. The claim about fields in section 22 now names the kind of field it covers.
+The synthesis names two answers its test can give besides the two it had, and seven formulas in section 56 carry their limits. No evidence grade changes, and no measured number does.
+
 Version 1.17.0 adds four sections, three tunnels, a page to play with and two statements by the author. Version 1.16.0 was never
 published by itself, so this is the first version to carry what the paragraphs under it describe.
 
@@ -265,7 +273,7 @@ have a catch and 19 have failed. The records of remote viewing from 2009 to 2018
 Section 96 asks what would follow if lives could leak into one another. A leak can come out of one shared thing by itself, and then
 the living should leak first. Hardly any case on file is of someone who was alive. Five ways were tried: four have a catch and one failed.
 
-Section 97 is the study's own central test, run at last. Recurring structure 1 says the brain sits near one threshold, and the test written for it asks for the autocorrelation time of cortical signals through a dose ramp down and up. Put to 1,460 public recordings of anaesthesia, the slowing is not there (4 % where the mark was 20 %), the hysteresis is all reading delay, and the exponent cannot be fitted to an induction that takes three minutes. The measure itself turns out to follow the spectrum, so the test needs rewriting before it is run again.
+Section 97 is the study's own central test, run at last. Recurring structure 1 says the brain sits near one threshold, and the test written for it asks for the autocorrelation time of cortical signals through a dose ramp down and up. Put to 1,460 public recordings of anaesthesia, the slowing is not there (4 % where the mark was 20 %), the hysteresis is all reading delay, and the exponent cannot be fitted to an induction that takes three minutes. The measure itself turns out to follow the spectrum, so the test needs rewriting before it is run again. (Version 1.17.1 narrows what the miss rules out.)
 
 Section 59 gains two statements by the author, word for word as approved. The front page now calls this a playground for ideas.
 The short paper on lottery crowds is now also a preprint on rxiVerse, number [2612.0057](https://rxiverse.org/abs/2612.0057), not peer reviewed.
@@ -1073,6 +1081,19 @@ The third and fourth rounds, corrected in version 1.3.0, are the sixteen rows en
 | The page of every tunnel, its lights (1.16.0) | Only brightness, depth rings and stars were chosen | Most starts, speeds and brightnesses were, and the light itself in 12 of 14 ways through | Softer |
 | The page of every tunnel, two lights that don't grow (1.16.0) | The light of the budding world hardly grows, and the one doorway's doesn't | Both jump about and then fill the view at the neck itself. Neither grows steadily, which is what the rule asks | Survives |
 | 13, whether quiet helps remote viewing (1.17.0) | The idea survives in its general form, since going quiet of any kind beats not doing so | In the studies of 2009 to 2018 all quieted kinds together lead by 0.019, and anything from -0.061 to 0.098 would fit | Softer |
+| 97, where one rhythm's autocorrelation first falls to 1/e (1.17.1) | A quarter of a period, 0.250 / f, and the measured times within a factor of 1.9 of it | arccos(1/e) / 2πf, which is 0.190 / f. The measured times are 1.08 to 2.06 times that. They have not changed, and nor has the spread of 1.91 or the rank correlation of -0.85 | Survives |
+| 97, what it means that the measure follows the spectrum (1.17.1) | It is a disguised frequency and not a relaxation time | It can't tell the two apart. Signals with a relaxation time and no rhythm follow the spectrum at -1.00. An autocorrelation is the spectrum in another form, so it has to | That the measure is a frequency does not survive. That it can't carry the test does |
+| 97, whether the method could see a real slowing, toy 97.4 (1.17.1) | A steady 60 ms against a steady 20 ms, called a slowing along the descent, with the filter left out: +193 %, caught in every run | A climb from 20 to 60 ms, with the filter: +78 %, caught in every run. A climb to 30 ms is caught in 69 % of runs and to 24 ms in 13 %. A 10 Hz rhythm that lasts three times longer reads +3 %, and one that drifts to 6 Hz +23 % | Narrower. The miss rules out a climb by a half or more in a signal with no rhythm |
+| 97, how often the measure reads higher when nothing slows (1.17.1) | 52 %, given as a bias of the method, so that 57 % was close to nothing | 50 %. The 52 was the luck of 200 runs. So 57 % (52 to 61) is a small real rise | Survives. The marks were 60 % and +20 %, and the rise is 4 % |
+| 97, reading the dose for a late monitor (1.17.1) | Earlier going in and later coming out: +0.03 ug/mL at 75 s, gone at a median of 67 s | Earlier both times, since a late monitor is late both times: -0.08, and 66 s. Both are shown | Survives, a little more strongly |
+| 97, how many people a real test needs, toy 97.5 (1.17.1) | (4 sd / gap) squared, one person for a 40 minute ramp, and a last line saying a 3 minute one can't do it when its own table says it can | 5 to 18 for a 20 minute ramp, by how much people differ, for a named t-test at 90 % power with a fifth lost. No number is enough if the measure drifts | Survives. It was a rough scale and not a sample size |
+| 22, which fields can't reach any distance (1.17.1) | No local field in 3+1 dimensions, for any mass and coupling | No still, free field spreading through open space. One that is guided, acts on itself or has four derivatives needn't fade. None is known between heads | Survives for ordinary fields, and is no longer a proof about all |
+| Synthesis, recurring structure 1, what the test can show (1.17.1) | A fold or a continuous switch | Also a jump that slows with z = 1 going in, and a continuous switch swept so fast that it shows a false width. Percolation and branching start in proportion and not as a square root | Survives. The test needs two speeds of ramp and a fit for each limb |
+| 56, strangers who share a well (1.17.1) | Agents that never meet would still agree a little | Only if the well hands both the same draw, which the formula doesn't say. With draws of their own they agree no more than luck | Does not survive as it stood |
+| 56, flashes that end before their echo (1.17.1) | Any such flash dies | Only while three tenths or more of the feedback travels | Survives for the case worked out |
+| 56 and 57, the turning pair (1.17.1) | Given as a term added to rhythms linked by sines | It belongs to a linear pair. Between rhythms linked by sines the one-way part drops out of the gap | Survives for the linear pair. The test in mice did not use the formula |
+| 56, limits left unsaid (1.17.1) | Changing a belief costs at least kT a nat; a ladder for any M; a soft rule for any values; a gap that holds off all loss; 37 cells as the best unit | Erasing does. The ladder needs M between 0 and 1, the price of time needs a start above c times tau, the soft rule needs a value above zero and weakens in a crowd, a gap stops only errors that must pay it, and 37 follows from the price of 100 that was chosen | Survives, inside those limits |
+| 41 and 13, the ceiling on matched rhythms (1.17.1) | Not said | A perfect match can't pass 62.5 %, because the model averages an exchange that swings back and forth | Survives |
 
 **The build could not reproduce itself, and that is the most consequential thing in this list.**
 The last step of continuous integration rebuilds every page and fails if the result differs from

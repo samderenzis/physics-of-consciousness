@@ -95,7 +95,7 @@ enough to have seen that 11 %, the step fails ([section 4](study/04-cemi-field.m
 
 ### What it has got wrong
 
-The record holds 179 corrections so far. Each is listed with what it said, what it says
+The record holds 192 corrections so far. Each is listed with what it said, what it says
 now, and whether the conclusion it was supporting survived, so a reader who quoted an
 earlier version can find out. Three of them:
 
@@ -119,9 +119,9 @@ machinery is there to make the work checkable, not to make it true.
 |---|---|
 | 97 sections, one idea each | each with status, core formula, predictions and falsifiers, evidence, criticism |
 | 485 runnable programs | every chart is drawn by one of them, and most of the calculated numbers are printed by one |
-| 2,748 labelled claims | Established, Contested, Speculative, or Proposed here |
+| 2,749 labelled claims | Established, Contested, Speculative, or Proposed here |
 | 27 automated checks | run on every push, with a rebuild that fails if a built page differs by more than its date and a computer's rounding |
-| 179 published corrections | with the figure each one replaced |
+| 192 published corrections | with the figure each one replaced |
 
 None of that establishes that anything here is correct. It establishes that the figures
 the checks can reach match the programs, that the pages match their sources, and that the record of what

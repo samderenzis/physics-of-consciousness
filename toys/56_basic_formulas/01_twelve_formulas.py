@@ -4,6 +4,8 @@ Status: [Proposed here].
 Every panel starts from a formula that is already in use and adds one term. The toy checks
 that each new version returns the known answer when its term is switched off, works out one
 number, and draws both. The known curves are established. The added terms are speculation.
+At the end it shows what two of the numbers rest on: the best size of a unit follows the price chosen for it,
+and strangers who share a source agree only if it hands them the same draw.
 """
 import os
 import sys
@@ -81,6 +83,23 @@ def grain(cells, overhead=0.0):
     return np.log2(1 + cells) / (cells + overhead)
 
 
+def strangers(eps, lam=0.6, draw="same moment"):
+    """How often two two-way agents that never meet agree, if each takes a share eps of its steps from a source.
+
+    The link c between them obeys c = taken + (1 - eps)^2 lam^2 c with moments of their own, and
+    c = eps + (1 - eps) lam^2 c when the source reaches both at once. With draws of their own it is nought.
+    """
+    c = {"own draws": 0.0, "same draw, own moments": eps ** 2 / (1 - (1 - eps) ** 2 * lam ** 2),
+         "same moment": eps / (1 - (1 - eps) * lam ** 2)}[draw]
+    return (1 + c) / 2
+
+
+def best_size(price, growth=1.0):
+    """Cells in the best unit, when a unit costs k^growth cells and a fixed price."""
+    k = np.arange(1, 20000)
+    return int(k[np.argmax(np.log2(1 + k) / (k ** growth + price))])
+
+
 def main(quick=False):
     print(toy_title(__file__), "\n")
     w, _ = wiring()
@@ -108,6 +127,11 @@ def main(quick=False):
     for name, a, b, text in rows:
         ok = abs(a - b) <= 1e-6 * abs(a) if a else abs(b) < 1e-6      # relative, so tiny numbers are really compared
         print(f"  {name:24s} {a:9.3g} {b:13.3g} {'same' if ok else 'DIFFERS'}   {text}")
+    print("\n  the best unit follows the price chosen for it, and is no forecast about brains:")
+    print("    " + ", ".join(f"{best_size(c)} cells at {c:,}" for c in (10, 30, 100, 300, 1000)))
+    print(f"    at 100, if the cost grows as the 0.8th power of the size it is {best_size(100, 0.8)}, and as the 1.2th, {best_size(100, 1.2)}")
+    print("  two agents that never meet, a 30 % share from a common source, agree (50 % is luck):")
+    print("    " + ", ".join(f"{d} {strangers(0.3, draw=d):.0%}" for d in ("own draws", "same draw, own moments", "same moment")))
     print()
     if quick:
         return

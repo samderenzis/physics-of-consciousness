@@ -19,16 +19,20 @@ and a thin copper cage does not block 10 Hz magnetic fields, so "shielding
 stops it" is not a test of a literal brain-rhythm carrier either.
 
 A second block takes the distance-independence assumption on its own and
-asks whether any field at all could satisfy it. In 3+1 dimensions a local
-quadratic field has the Yukawa Green's function, so a static source gives
+asks whether a field of the ordinary kind could satisfy it. Ordinary means
+four things: local, free (quadratic in the field, with two derivatives), still,
+and spreading through open space in 3+1 dimensions. Such a field
+has the Yukawa Green's function, so a static source of finite size gives
 V(r) = (g^2/4 pi) exp(-m r) / r for mass m, and the massless limit is the
 most slowly falling case there is. The toy shows that the ratio between
 1 m and 10,000 km is at best 1e-7 in potential and 1e-14 in intensity, for
 every mass and every coupling, and that holding the received intensity
 fixed across that range would need 1e14 times the emitted power, which for
 a 20 W brain is 2e15 W. Distance independence therefore rules out every
-local field mediator outright, not merely the electromagnetic one, and it
+mediator of that kind, not merely the electromagnetic one, and it
 does so without any appeal to shielding or to the strength of the coupling.
+It doesn't rule out a field that breaks one of the four conditions, and a third
+block shows what that does. Until version 1.17.1 this page said "every local field".
 
 The other carriers and the receiving end are in toy 22.4, what the published bounds
 leave is in toy 22.5, and what a shield removes is in toy 62.3.
@@ -58,7 +62,7 @@ def yukawa(r, m_inv):
 
     m_inv is the field's Compton wavelength 1/m in metres; None means massless.
     This is the Green's function of (nabla^2 - m^2), so it is what any local
-    quadratic Lagrangian gives, whatever the coupling strength.
+    quadratic Lagrangian with two derivatives gives, whatever the coupling strength.
     """
     return np.exp(0.0 if m_inv is None else -r / m_inv) / r
 
@@ -77,7 +81,7 @@ def falloff_block():
         "the massless case must be the slowest fall-off available"
     assert abs(best - R_NEAR / R_FAR) < 1e-12, "the massless case is exactly 1/r"
     print(f"The best any mass can do is {best:.3e}, which is 1/r. No coupling strength changes a "
-          f"ratio, so no local field in 3+1 dimensions is distance independent.")
+          f"ratio, so no free, still field that spreads through open space is distance independent.")
     need = (R_FAR / R_NEAR) ** 2
     print(f"To hold the received intensity fixed from {R_NEAR:.0f} m out to {R_FAR / 1e3:.0f} km, the "
           f"emitted power has to rise by {need:.2e}. From a {P_BRAIN:.0f} W brain that is "
@@ -88,6 +92,20 @@ def falloff_block():
           f"{need:.0e} times less signal power across the Earth than across a room, and a shared mode "
           "predicts exactly none.")
     return best, need
+
+
+def exceptions_block():
+    """Local fields that break one condition, and how their force changes from 1 m to the far side of the Earth."""
+    ratio = R_FAR / R_NEAR
+    print("\nwhat the argument needs: the same span, for local fields that break one of its conditions")
+    for name, force in (("free, in open space (the case above)", ratio ** -2.0),
+                        ("held in a sheet, two dimensions", ratio ** -1.0),
+                        ("held in a tube or along a wire", ratio ** 0.0),
+                        ("acts on itself, as the strong force does between quarks", ratio ** 0.0),
+                        ("ruled by four derivatives and not two", ratio ** 0.0)):
+        print(f"  {name:56s} force falls to {force:.1e} of itself")
+    print("so a field needn't fade if something guides it or if it pulls on itself. Nobody has found either")
+    print("between two heads, and a guide could be cut. That is a gap in evidence and not a theorem")
 
 
 def force_block():
@@ -139,6 +157,7 @@ def main(quick=False):
         delays = " ".join(f"{L / C:20.3g}" for L in DIST.values())
         print(f"{name:16s} {lam:11.3g} {ratio:12.2e} {d:14.3g} {f:10.3g} {delays}")
     falloff_block()
+    exceptions_block()
     force_block()
     landauer_block()
     print("Same dipole at 40 Hz radiates", f"{radiated_power(40):.2e} W; thermal noise in 40 Hz is {KB * T_BODY * 40:.2e} W")

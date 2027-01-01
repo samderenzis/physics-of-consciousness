@@ -20,6 +20,10 @@ classify a threshold:
 
 A continuous (supercritical) transition gives a = 1/2, z = 1, H = 0.
 A discontinuous (saddle-node) transition gives a jump, z = 1/2 and H > 0.
+Two more readings are possible, and `other_readings` works them out. A
+subcritical onset jumps and has H > 0 like a fold, but slows with z = 1 on the
+way in and z = 1/2 on the way back. And a continuous switch that is swept at a
+finite speed shows a width too, which shrinks as the sweep slows.
 The result shows six sections sharing the first class and the workspace
 in the second, which is the disagreement the synthesis page turns into a
 test under "Recurring unexplained structure". H is measured for section 5 only;
@@ -191,6 +195,56 @@ def local_loop(w, tau=0.02, dt=1e-4):
     return r_inf, t
 
 
+def subcritical():
+    """dx/dt = mu x + x^3 - x^5: off loses its hold at mu = 0, on lasts down to mu = -1/4.
+
+    Returns z going in, z coming back, the jump and the width, from the rates at the still points.
+    """
+    d = np.array([1e-4, 2e-4, 4e-4, 8e-4])
+    going_in = 1 / d                                    # at x = 0 the rate is mu itself
+    mu = -0.25 + d
+    x2 = (1 + np.sqrt(1 + 4 * mu)) / 2                  # the lit state, x squared
+    coming_back = -1 / (mu + 3 * x2 - 5 * x2**2)
+    return -fit_exponent(d, going_in), -fit_exponent(d, coming_back), 1.0, 0.25
+
+
+def swept_width(span, runs=40, dt=0.05, noise=1e-3, mark=0.3):
+    """Apparent hysteresis of a continuous switch, dx/dt = mu x - x^3, when mu goes from -1 to 1 and back
+    in `span` settling times each way. The true width is nought."""
+    gen = np.random.default_rng(3)
+    at = []
+    for way in (1, -1):
+        mu = np.linspace(-1, 1, int(span / dt))[::way]
+        x = np.full(runs, 1e-3 if way > 0 else 1.0)
+        hit = np.full(runs, np.nan)
+        for m in mu:
+            x = x + dt * (m * x - x**3) + noise * np.sqrt(dt) * gen.normal(size=runs)
+            new = np.isnan(hit) & ((np.abs(x) > mark) if way > 0 else (np.abs(x) < mark))
+            hit[new] = m
+        at.append(np.nanmedian(hit))
+    return float(at[0] - at[1])
+
+
+def branching_onset():
+    """Onset exponent of a branching process, and of the giant piece of a random graph: both solve
+    s = 1 - exp(-(1 + mu) s), with s the chance of never dying out, or the share in the giant piece."""
+    mu = np.array([0.001, 0.002, 0.004, 0.008])
+    return fit_exponent(mu, [_bisect(lambda s, m=m: s - 1 + np.exp(-(1 + m) * s), 1e-6, 1.0) for m in mu])
+
+
+def other_readings(quick=False):
+    """What a fold and a continuous switch can be mistaken for."""
+    z_in, z_back, jump, width = subcritical()
+    spans = (100, 500) if quick else (100, 500, 2000)
+    swept = {s: swept_width(s) for s in spans}
+    out = ["Two readings besides the fold and the continuous switch:",
+           f"  a subcritical onset: jump {jump:.0f}, width {width:.2f}, z {z_in:.2f} going in and {z_back:.2f} coming back",
+           "  a continuous switch swept in both directions, true width 0: "
+           + ", ".join(f"{w:.2f} when a sweep lasts {s:,} settling times" for s, w in swept.items()),
+           f"Percolation in a random graph and a branching process start as mu^{branching_onset():.2f}, not as a square root"]
+    return "\n".join(out)
+
+
 def run(quick=False):
     res = {}
     # Kuramoto: time scale is the e-folding time 1/lambda of the growing synchrony
@@ -270,6 +324,7 @@ def main():
         print(f"{name:24s} {b:>6s} {z:>6s} {r['H']:11.3f}")
     print("Continuous class: a 0.50, z 1, no hysteresis. Saddle-node: jump, z 0.50, hysteresis > 0.")
     print(start_amplitude_note(quick))
+    print(other_readings(quick))
     print(f"Section 26 local loop: amplification grows as mu^-{res['26 local loop']['gain']:.2f} "
           "(a diverging susceptibility, not an order parameter)")
     k, g5 = res["4 Kuramoto"], res["5 workspace"]

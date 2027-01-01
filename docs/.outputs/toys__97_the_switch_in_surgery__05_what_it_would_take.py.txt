@@ -7,13 +7,23 @@ What recording would actually settle whether the switch is a fold?
      10 min ( 30 windows)          0.56 +- 0.05                        1.13 +- 0.05
      20 min ( 60 windows)          0.54 +- 0.05                        1.07 +- 0.09
      40 min (120 windows)          0.54 +- 0.04                        1.09 +- 0.04
-  scatter alone is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, so one person's ramp would separate 0.50 from 1.00 if nothing else moved
+  scatter within one ramp is not the obstacle: 40 minutes gives +- 0.04 and even 3 minutes gives +- 0.08, against a gap of 0.55, if nothing else moved
+  how many people, for a 20 minute ramp: t-test at p < 0.025, 90% chance, gap 0.54, a fifth of the recordings lost
+    people differ by   one group against the rival's value   two groups, each   formula and drawn chance
+    +- 0.0               4 (3 usable)                         4 (3 usable)        0.94 and 0.94
+    +- 0.1               5 (4 usable)                         5 (4 usable)        0.98 and 0.98
+    +- 0.2               7 (5 usable)                         8 (6 usable)        0.92 and 0.92
+    +- 0.3               9 (7 usable)                        13 (10 usable)        0.90 and 0.90
+    +- 0.5              18 (14 usable)                        30 (24 usable)        0.91 and 0.91
+    nobody has measured how much people differ here, so no single number is right. Nor do more people
+    help against a measure that drifts: every one of them would be wrong the same way
   if a separate mark told you the threshold dose exactly, a 20 minute ramp gives 0.50 +- 0.01 in one person, so scatter is not what stands in the way
-  what does stand in the way: a measure that drifts with the spectrum rather than with the threshold
-    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  still separable
-    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  still separable
-    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  TOLD APART NO LONGER
-  the slow-wave power in these recordings rises about threefold over an induction, which on its own moves a fold's exponent from 0.50 to 1.30: the measure has to be cleaned first
+  what does stand in the way, one person at a time: a measure that drifts with the spectrum rather than with the threshold
+    a measure that also rises 2-fold along the ramp for its own reasons: a fold reads 0.97 +- 0.06, a continuous switch 1.48  ->  apart from each other, but both off
+    a measure that also rises 3-fold along the ramp for its own reasons: a fold reads 1.30 +- 0.08, a continuous switch 1.73  ->  apart from each other, but both off
+    a measure that also rises 5-fold along the ramp for its own reasons: a fold reads 1.83 +- 0.13, a continuous switch 2.10  ->  no longer told apart
+  so a threefold drift moves a fold's exponent from 0.50 to 1.30, past the 1.00 of a continuous switch. The threefold is the rise in slow-wave power over
+  an induction; the autocorrelation time itself moved far less before the crossing (toy 97.1), so this is a what-if
   two things the ramp also has to have, which the surgeries do not:
     a mark of consciousness that is not read off the same EEG (a squeeze of the hand to a command)
-    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation follows the spectrum (toy 97.2)
+    a relaxation measured from a knock, not from the resting signal, since a resting autocorrelation can't tell a slow recovery from a slow rhythm (toy 97.2)

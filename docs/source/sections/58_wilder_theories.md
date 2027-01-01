@@ -204,7 +204,7 @@ $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mat
 
 **The idea.** Knowing that you know loses a little each time. Self-awareness is a ladder where each rung is a picture of the one below, and the picture fades.
 
-**Formula.** $d'_k=d'\ M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward and $k$ the rung.
+**Formula.** $d'_k=d'\ M^k$, where $d'$ is how well something is perceived, $M$ the share that survives each look inward, between 0 and 1, and $k$ the rung.
 
 **A number.** Toy 56.5: keeping 80 % a rung, a clear perception reaches guessing in 6.2 rungs. At 50 % it is 2 rungs and at 90 % 13.
 
@@ -212,7 +212,7 @@ $F$ is unmet need, $\mathbf v$ the two needs, scaled to have no units, and $\mat
 
 - Consciousness (rung 0) needs no ladder. Self-awareness is how many rungs you can climb. The two come apart cleanly, and a creature could have a vivid rung 0 and no rung 1.
 - Training the inward look changes $M$, and small gains go a long way: from 80 to 90 % doubles the height.
-- There is a floor no one can see from inside. Asking "what is the awareness that is aware of this?" must run out after a few steps, in every mind, which may be why the hard problem feels hard.
+- There is a floor no one can see from inside. Asking "what is the awareness that is aware of this?" must run out after a few steps, in every mind that loses something at each look, which may be why the hard problem feels hard.
 
 **What stands against it.** Nobody has measured three rungs well. Section 25 already holds the first two.
 

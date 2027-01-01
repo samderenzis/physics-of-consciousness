@@ -131,7 +131,7 @@ Most of the numbers behind them were chosen by us, and in 14 of the 16 ways thro
 
 ## How far to trust it
 
-The record holds 179 corrections so far. Each one says what the study claimed, what it says now, and whether the
+The record holds 192 corrections so far. Each one says what the study claimed, what it says now, and whether the
 conclusion survived. [Read them all](study/running.md#corrections), or see [how the study checks itself](study/about.md).
 
 What the author thinks is kept apart, in [section 59](study/59-speculation-from-the-author.md), in statements that the

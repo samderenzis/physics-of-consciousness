@@ -5,9 +5,11 @@ How long a moment should last, and how deep self-knowledge can go
          1.0 nats/s         0.46 s                      0.78 s
          5.0 nats/s         0.30 s                      0.46 s
         20.0 nats/s         0.16 s                      0.18 s
+       100.0 nats/s         0.00 s                      0.00 s
 
   share kept per level   levels before guessing
                    50%                      2.0
                    70%                      3.9
                    80%                      6.2
                    90%                     13.2
+                  100%             no last rung

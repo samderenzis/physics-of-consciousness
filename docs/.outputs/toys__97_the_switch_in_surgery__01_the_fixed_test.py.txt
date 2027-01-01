@@ -7,6 +7,8 @@ Does the brain slow down as it goes under, in 1,460 real surgeries?
     pass mark: primary in 60 % of patients and +20 %  ->  NOT met
     both controls in 55 % and positive  ->  met
     VERDICT: MISSED
+    how sure (95 %): rises in 52 to 61 %, change +1 to +6 %; with nothing slowing it would be 50 % and 0 (toy 97.4)
+    so there is a rise, too small to pass. A rhythm that drifts a little gives one too (toy 97.4)
   SECOND TEST FIXED BEFOREHAND, the shape of a crossing
     largest autocorrelation time within 120 s of the crossing in 66 % of 1017 patients, against 28 % of the windows lying in that band
     the same on the 4 to 45 Hz measure: 48 %

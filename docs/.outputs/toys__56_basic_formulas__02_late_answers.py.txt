@@ -7,4 +7,12 @@ A workspace that has to wait for its answers
                 100 ms        173 ms                 224 ms
                 150 ms        222 ms                 320 ms
 
-  Six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.
+  with answers 100 ms late, by the share of the feedback that travels:
+     10%: shortest flash   58 ms, over before the first answer comes
+     20%: shortest flash   75 ms, over before the first answer comes
+     25%: shortest flash   89 ms, over before the first answer comes
+     30%: shortest flash  105 ms, still on when the first answer comes
+     40%: shortest flash  146 ms, still on when the first answer comes
+     60%: shortest flash  224 ms, still on when the first answer comes
+
+  In the table six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.

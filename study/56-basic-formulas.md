@@ -28,9 +28,9 @@ $$\tau\frac{dx}{dt}=-x+S(wx+I-\theta)$$
 
 $$\tau\dot x=-x+S\big(w(1-b)\ x(t)+w\ b\ x(t-\Delta)+I-\theta\big)$$
 
-**Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). Any flash too short to meet its own echo dies: with six tenths travelling and answers 100 ms late, a flash must last 224 ms (toy 56.2).
+**Number.** With half the feedback 50 ms late, catching takes 106 ms and not 48 (toy 56.1). With six tenths travelling and answers 100 ms late, a flash must last 224 ms, so one that is over before its own echo comes back dies. That holds only while three tenths or more of the feedback travels. At two tenths the quick part holds the light by itself, and a flash of 75 ms lasts (toy 56.2).
 
-**If it is true.** Awareness is a thing meeting its own answer. The size of a brain sets the length of its *now*, bigger heads live in longer moments, and an unconscious flash is one that was gone before its answer came home. Shorten the wires and more of the world gets in.
+**If it is true,** and if most of the feedback does travel, awareness is a thing meeting its own answer. The size of a brain sets the length of its *now*, bigger heads live in longer moments, and an unconscious flash is one that was gone before its answer came home. Shorten the wires and more of the world gets in.
 
 **What is known.** Workspace models with delays between areas exist. Making the delay the thing that decides what is seen was not found in small searches.
 
@@ -46,9 +46,10 @@ $$\text{subject}=\arg\max_S\Phi(S)$$
 
 $$p(S)=\frac{\Phi(S)^\beta}{\sum_{S'}\Phi(S')^\beta},\qquad n_\text{subjects}=e^{-\sum p\ln p}$$
 
-- $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule.
+- $\beta$ says how strictly the largest wins. $\beta\to\infty$ is the known rule, except that wholes that tie for largest share equally.
+- *Limits.* No value may be below zero, which the integration measures of section 2 respect and some others don't. If every $\Phi$ is zero the formula is $0/0$ and says nothing; here that is read as no subject at all.
 
-**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally (toy 56.3).
+**Number.** An intact pair of halves holds 1.00 subjects under the strict rule, 1.02 at $\beta=6$ and 1.82 at $\beta=2$. Cutting the bridge flips the strict rule at one third of its strength. The soft one changes smoothly, and passes three on the way, when the whole and the two halves count equally. Crowds are its weak point. Let 100 lesser wholes, each a third as integrated, overlap the largest: it keeps 88 % at $\beta=6$ and 8 % at $\beta=2$. With 10,000 of them it keeps 7 % even at $\beta=6$ (toy 56.3). A brain holds far more overlapping sets than that, so a main you needs a $\beta$ that grows with the crowd, or a rule for which sets to count.
 
 **If it is true.** You share your head. There is a main you and fainter ones beside it, all the time, and $\beta$ says how faint. Hypnosis, multiple personalities, the feeling of arguing with yourself and the second voice in a split brain become changes in one number. It would also let one mind sit partly inside another.
 
@@ -73,7 +74,7 @@ $$\Gamma=\frac{E_G}{\hbar}\ (1+\kappa\ \Phi)$$
 
 **If it is true.** Mind would act on matter in the only place quantum theory leaves open, the moment of outcome. An integrated system would make the world definite faster than a pile of the same mass. That could be weighed: two equal quantum devices, one richly wired and one not, losing their quantum state at different speeds. It would be the first new law of physics with mind in it.
 
-**What it breaks.** Nothing until measured, but quantum devices of growing size show no such speeding, and their wiring is known. Others have tied collapse to integrated information (section 3). What is added here is the plain sum with gravity.
+**What it breaks.** That depends on what $\Phi$ is read from. If it belongs to the wiring and stays put, nothing until measured, though quantum devices of growing size show no such speeding, and their wiring is known. If it is worked out from the quantum state itself, the rate depends on the state, the rule is no longer linear, and rules like that in general let messages outrun light (section 22). The number also takes $E_G$ to grow in step with the count of tubulins. Others have tied collapse to integrated information (section 3). What is added here is the plain sum with gravity.
 
 ### 4. Linked rhythms
 
@@ -84,7 +85,7 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 - $\theta_i$: where rhythm $i$ is in its cycle. $\omega_i$: its own pace. $K$: strength of the links.
 - *Sharper:* step begins suddenly, at $K_c=2/(\pi g(0))$, where $g(0)$ is how crowded the paces are around their middle.
 
-**New [P]: links that answer back the other way.** Let the pull be $q$ and a one-way part be $a$, so that one chases as the other flees. The pair then turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$.
+**New [P]: links that answer back the other way.** Take two linked parts that each fade by themselves. Let the pull between them be $q$ and a one-way part be $a$, so that one chases as the other flees: $\dot x=-px+(q+a)y$ and $\dot y=(q-a)x-py$. The pair turns at $\Omega=\sqrt{a^2-q^2}$ once $a>q$. This is a linear pair and not the sine formula above. Put the same $a$ into two rhythms linked by sines and it drops out of the gap between them, so nothing starts at $a=q$.
 
 **Number.** Nothing at $a=q$, and $1.73\ q$ at twice.
 
@@ -97,15 +98,15 @@ $$\dot\theta_i=\omega_i+\frac KN\sum_j\sin(\theta_j-\theta_i)$$
 $$F=\underbrace{D_{KL}[q\ \Vert\ p]}_{\text{how far the guess moved}}-\underbrace{\langle\ln p(\text{senses}\mid\text{guess})\rangle}_{\text{how well it fits}}$$
 
 - In nats. Lowering $F$ by settling: $F(t)=F_0e^{-t/\tau}$.
-- *Sharper:* changing a belief costs at least $kT$ per nat, $4.3\times10^{-21}$ J at body heat.
+- *Sharper:* **erasing** a nat of record costs at least $kT$, $4.3\times10^{-21}$ J at body heat (Landauer). A change of belief that throws nothing away has no such floor. $F$ here counts nats of misfit and isn't energy, so a price in joules needs that extra step.
 
 **New [P]: felt time has a price.** Each second of experience costs $c$ nats, so a moment should last only as long as it pays:
 
 $$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac{F_0}{c\ \tau}$$
 
-**Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price.
+**Number.** With $\tau=0.1$ s, $F_0=10$ nats and $c=5$ nats a second, the best moment is 0.30 s (toy 56.5). Cheaper time gives longer moments, 0.53 s at a tenth of the price. The formula needs $F_0>c\ \tau$. At 100 nats a second here the price eats the whole gain, and the best moment is zero.
 
-**If it is true.** The length of *now* is a bargain, struck by every creature for itself. Surprise lengthens it, since there is more to settle, which is what people report of shocks. Boredom is the brain refusing to pay. A mind given free energy without limit would live in one endless moment.
+**If it is true.** The length of *now* is a bargain, struck by every creature for itself. Surprise lengthens it, since there is more to settle, which is what people report of shocks. Boredom is the brain refusing to pay. A mind for which time cost nothing would live in one endless moment.
 
 ### 6. Knowing that you know
 
@@ -117,15 +118,15 @@ $$F_\text{total}(t)=F_0e^{-t/\tau}+c\ t\quad\Rightarrow\quad T^\ast=\tau\ln\frac
 
 $$d'_k=d'\ M^k,\qquad k_\text{max}=\frac{\ln(d'/d'_\text{min})}{\ln(1/M)}$$
 
-**Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9.
+**Number.** From a clear view ($d'=2$) down to near guessing (0.5) there are 6.2 rungs at $M=0.8$, and 13.2 at 0.9. The ladder needs $0\lt M\lt 1$. At $M=0$ there is no first rung, at $M=1$ there is no last one, and above 1, which a ratio is free to reach, each look would sharpen the one before and the formula means nothing.
 
-**If it is true.** Self-awareness has a height, it can be measured, and it can be trained. Consciousness is the ground the ladder stands on and does not need it. No one, however wise, can climb to the end.
+**If it is true.** Self-awareness has a height, it can be measured, and it can be trained. Consciousness is the ground the ladder stands on and does not need it. Anyone who loses a little at each look runs out of rungs.
 
 **Close to it.** Tasks asking for confidence in one's confidence exist, and one paper on it could not be opened, so how new the formula is stays open.
 
 ### 7. The loop, and what comes back
 
-**Known [E].** A signal of strength 1 that is fed back with strength $w$ builds up to
+**Known [E].** A signal of strength 1 that is fed back with strength $w$, below 1, builds up to
 
 $$G=\frac1{1-w}$$
 
@@ -155,7 +156,7 @@ $$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 **If it is true.** The strongest argument against quantum minds would turn into a search with a number on it: find something in cells with a gap of one electronvolt. And it makes a prediction with the sign reversed: cooling would **lengthen** quantum life and not shorten it. Cold water, deep hibernation and cooled patients would hold their quantum states better. Living things would have found a room-temperature quantum computer three billion years before we looked for one.
 
-**What stands against it.** The exponential is standard for protected matter. No tissue is known to have such a gap.
+**What stands against it.** The exponential is standard for errors that have to *pay* the gap, by lifting the state over it with heat. It does nothing against the commoner way to lose a quantum state, where the surroundings learn which state it is and no energy changes hands. Passing ions do just that here. So a gap helps only if the two states also look the same from nearby, which is what the matter used for quantum computers is built for, and it has to be built. The time in front of the exponential is a guess too. No tissue is known to have either.
 
 ### 9. Conscious agents
 
@@ -167,9 +168,11 @@ $$\tau=\tau_\text{dec}\ e^{\Delta/kT}$$
 
 $$E'=(1-\varepsilon)E+\varepsilon\ \mathbf 1\pi^{\mathsf T}$$
 
-**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$.
+- $\mathbf 1\pi^{\mathsf T}$ is a table whose rows are all the same odds $\pi$. Each row of $E$ adds to 1, and the chain has one settled state, so $\lambda_2$ is below 1.
 
-**If it is true.** Agents that never meet would still agree a little, since they drink from the same place. The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
+**Number.** With $\lambda_2=0.6$ and $\varepsilon=0.3$, memory falls from 2.0 laps to 1.2, because the well shrinks $\lambda_2$ to $(1-\varepsilon)\lambda_2$, whatever $\pi$ is.
+
+**If it is true.** Agents that never meet share their habits, and that is all the formula gives. Two of them agree no more than luck if each draws for itself. To agree they need one thing more, that the well hands both **the same draw**. With that added, two two-way agents agree 55 % of the time if they draw at moments of their own, and 70 % if at the same moment, where luck is 50 % (toy 56.1). The price is forgetting: the nearer the source, the less of one's own past one keeps. That matches the reports: loss of self and sense of a shared mind arrive together. It would also make the shared mind testable, as agreement between strangers that rises as their own memory falls.
 
 ### 10. Adding up small minds
 
@@ -209,9 +212,9 @@ $$V\ dt=-dF+\tfrac r2\ (v_1\ dv_2-v_2\ dv_1)$$
 
 $$\text{bits per cell}=\frac{\log_2(1+k)}{k+c}$$
 
-**Number.** With $c=100$ cells the best unit has 37.
+**Number.** With $c=100$ cells the best unit has 37. That is what the chosen price gives and no forecast about brains: 7 cells at $c=10$, 15 at 30, 85 at 300 and 225 at 1,000. If upkeep also grows as $k^{0.8}$ or $k^{1.2}$ it is 93 or 20 (toy 56.1). What does not depend on the price is that there is one best size.
 
-**If it is true.** There is a natural size for a thing that does things, set by the price of being one. Below it, parts are too dear; above it, too clumsy. Cortex's small columns, committees, companies and perhaps selves would share one formula. And it would end an old argument: causes do not live at the bottom or at the top but at the size that pays.
+**If it is true.** There is a natural size for a thing that does things, set by the price of being one. Below it, parts are too dear; above it, too clumsy. Cortex's small columns, committees, companies and perhaps selves would share one formula, each with its own price. And it would end an old argument: causes do not live at the bottom or at the top but at the size that pays.
 
 ### The twelve together
 
@@ -247,7 +250,7 @@ Read down the right-hand column and three themes repeat: **time** (1, 5, 7, 10),
 
 ### Criticism
 
-- **[P]** Any formula can take one more term. A term that brings the old answer back at zero has passed a low bar and no more.
+- **[P]** Any formula can take one more term. Seven of the twelve (1, 2, 5, 6, 8, 9 and 12) hold only inside the limits written beside them. A term that brings the old answer back at zero has passed a low bar and no more.
 - **[P]** Nine of the twelve numbers (1, 2, 4, 5, 6, 7, 9, 11 and 12) use strengths chosen here. They show size and direction and are not predictions.
 - **[P]** "Not found elsewhere" rests on small searches, a few for each term.
 
@@ -285,6 +288,8 @@ Status: [Proposed here].
 Every panel starts from a formula that is already in use and adds one term. The toy checks
 that each new version returns the known answer when its term is switched off, works out one
 number, and draws both. The known curves are established. The added terms are speculation.
+At the end it shows what two of the numbers rest on: the best size of a unit follows the price chosen for it,
+and strangers who share a source agree only if it hands them the same draw.
 """
 import os
 import sys
@@ -362,6 +367,23 @@ def grain(cells, overhead=0.0):
     return np.log2(1 + cells) / (cells + overhead)
 
 
+def strangers(eps, lam=0.6, draw="same moment"):
+    """How often two two-way agents that never meet agree, if each takes a share eps of its steps from a source.
+
+    The link c between them obeys c = taken + (1 - eps)^2 lam^2 c with moments of their own, and
+    c = eps + (1 - eps) lam^2 c when the source reaches both at once. With draws of their own it is nought.
+    """
+    c = {"own draws": 0.0, "same draw, own moments": eps ** 2 / (1 - (1 - eps) ** 2 * lam ** 2),
+         "same moment": eps / (1 - (1 - eps) * lam ** 2)}[draw]
+    return (1 + c) / 2
+
+
+def best_size(price, growth=1.0):
+    """Cells in the best unit, when a unit costs k^growth cells and a fixed price."""
+    k = np.arange(1, 20000)
+    return int(k[np.argmax(np.log2(1 + k) / (k ** growth + price))])
+
+
 def main(quick=False):
     print(toy_title(__file__), "\n")
     w, _ = wiring()
@@ -389,6 +411,11 @@ def main(quick=False):
     for name, a, b, text in rows:
         ok = abs(a - b) <= 1e-6 * abs(a) if a else abs(b) < 1e-6      # relative, so tiny numbers are really compared
         print(f"  {name:24s} {a:9.3g} {b:13.3g} {'same' if ok else 'DIFFERS'}   {text}")
+    print("\n  the best unit follows the price chosen for it, and is no forecast about brains:")
+    print("    " + ", ".join(f"{best_size(c)} cells at {c:,}" for c in (10, 30, 100, 300, 1000)))
+    print(f"    at 100, if the cost grows as the 0.8th power of the size it is {best_size(100, 0.8)}, and as the 1.2th, {best_size(100, 1.2)}")
+    print("  two agents that never meet, a 30 % share from a common source, agree (50 % is luck):")
+    print("    " + ", ".join(f"{d} {strangers(0.3, draw=d):.0%}" for d in ("own draws", "same draw, own moments", "same moment")))
     print()
     if quick:
         return
@@ -475,11 +502,17 @@ Twelve known formulas, each with one new term
   feeling                          0             0 same   with a turning term of 0.5 a day leaves +0.57
   scale of cause                   1             1 same   with a fixed cost of 100 cells the best unit has 37 cells
 
+  the best unit follows the price chosen for it, and is no forecast about brains:
+    7 cells at 10, 15 cells at 30, 37 cells at 100, 85 cells at 300, 225 cells at 1,000
+    at 100, if the cost grows as the 0.8th power of the size it is 93, and as the 1.2th, 20
+  two agents that never meet, a 30 % share from a common source, agree (50 % is luck):
+    own draws 50%, same draw, own moments 55%, same moment 70%
+
 ```
 
 ![twelve known formulas, each with one new term](../figures/56_basic_formulas/01_twelve_formulas.png)
 
-*Limits:* The known formulas are textbook; each new term is one choice among many, with a strength picked here. Returning the old answer at zero is a low bar.
+*Limits:* The known formulas are textbook; each new term is one choice among many, with a strength picked here. Returning the old answer at zero is a low bar. The best size of a unit follows the price chosen for it, and the two strangers are two-way chains with the same source.
 
 </details>
 
@@ -492,7 +525,8 @@ Status: [Proposed here].
 
 The usual workspace feeds itself at once. Here part of the feedback has to travel round the
 brain first, so it arrives late. The known model comes back when that part is zero. The toy
-prints how much later awareness then comes, and how short a flash can still light it up.
+prints how much later awareness then comes, and how short a flash can still light it up. It then
+lowers the share that travels: once most of the feedback comes at once, a flash needs no answer.
 """
 import os
 import sys
@@ -532,7 +566,11 @@ def main(quick=False):
     for d in lates:
         got.append((light_up(0.3, d, 0.6), shortest(0.3, d, 0.6)))
         print(f"  {1000*d:17.0f} ms {1000*got[-1][0]:10.0f} ms {1000*got[-1][1]:19.0f} ms")
-    print("\n  Six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.\n")
+    print("\n  with answers 100 ms late, by the share of the feedback that travels:")
+    for share in ((0.1, 0.6) if quick else (0.1, 0.2, 0.25, 0.3, 0.4, 0.6)):
+        need = shortest(0.3, 0.1, share)
+        print(f"    {share:4.0%}: shortest flash {1000*need:4.0f} ms, {'over before' if need < 0.1 else 'still on when'} the first answer comes")
+    print("\n  In the table six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.\n")
     if quick:
         return
     fig, ax = plt.subplots(figsize=(8.5, 4.6))
@@ -567,7 +605,15 @@ A workspace that has to wait for its answers
                 100 ms        173 ms                 224 ms
                 150 ms        222 ms                 320 ms
 
-  Six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.
+  with answers 100 ms late, by the share of the feedback that travels:
+     10%: shortest flash   58 ms, over before the first answer comes
+     20%: shortest flash   75 ms, over before the first answer comes
+     25%: shortest flash   89 ms, over before the first answer comes
+     30%: shortest flash  105 ms, still on when the first answer comes
+     40%: shortest flash  146 ms, still on when the first answer comes
+     60%: shortest flash  224 ms, still on when the first answer comes
+
+  In the table six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.
 
 ```
 
@@ -588,6 +634,9 @@ Integrated information theory lets only the largest whole count, so a mind flips
 two at a sharp point. The new term lets wholes share, with weight phi ** beta. The known
 rule returns as beta grows without limit. The values for the two halves come from section 2's
 toy measure (0.46 bits each, 1.38 together); the bridge between them is then weakened.
+
+The rule needs values that are not below zero, and at least one above it: with all of them at zero it
+says nothing (0 / 0), and here that means no subject. The last lines show what a crowd of lesser wholes does to it.
 """
 import os
 import sys
@@ -601,7 +650,16 @@ HALF, WHOLE = 0.46, 1.38
 
 def weights(bridge, beta):
     """Share of 'being the subject' held by the whole and by each half, for a bridge of strength 0 to 1."""
-    phi = np.array([WHOLE * bridge, HALF, HALF])
+    return shares(np.array([WHOLE * bridge, HALF, HALF]), beta)
+
+
+def shares(phi, beta):
+    """The soft rule for any list of wholes. Nothing integrated means no subject, so every share is zero."""
+    phi = np.asarray(phi, float)
+    if (phi < 0).any():
+        raise ValueError("the soft rule is not defined for a whole that integrates less than nothing")
+    if phi.max() == 0:
+        return np.zeros(len(phi))
     p = (phi / phi.max()) ** beta
     return p / p.sum()
 
@@ -617,6 +675,10 @@ def main(quick=False):
     print("  bridge left   strict rule   beta 6   beta 2   share held by the whole at beta 2")
     for b in (1.0, 0.6, 0.4, 0.3333, 0.2, 0.0):
         print(f"  {b:11.0%} {count(weights(b, 2000)):13.2f} {count(weights(b, 6)):8.2f} {count(weights(b, 2)):8.2f} {weights(b, 2)[0]:20.0%}")
+    print("\n  share left to the largest whole when others, each a third as integrated, overlap it")
+    for others in (2, 100, 10000):
+        phi = np.r_[1.0, np.full(others, 1 / 3)]
+        print(f"  {others:10,} others: beta 6 {shares(phi, 6)[0]:5.0%}, beta 2 {shares(phi, 2)[0]:6.2%}")
     print(f"\n  The strict rule flips at {HALF/WHOLE:.0%} of the bridge. The soft one has a middle ground of shared minds.\n")
     if quick:
         return
@@ -649,6 +711,11 @@ One mind or two, when the largest need not win outright
           33%          2.99     3.00     3.00                  33%
           20%          2.00     2.19     2.76                  15%
            0%          2.00     2.00     2.00                   0%
+
+  share left to the largest whole when others, each a third as integrated, overlap it
+           2 others: beta 6  100%, beta 2 81.82%
+         100 others: beta 6   88%, beta 2  8.26%
+      10,000 others: beta 6    7%, beta 2  0.09%
 
   The strict rule flips at 33% of the bridge. The soft one has a middle ground of shared minds.
 
@@ -760,6 +827,10 @@ Two more added terms, each with a number. If a moment costs something for every 
 held open, there is a best length: tau * ln(F0 / (price * tau)). And if each level of
 thinking about thinking keeps only a share M of what the level below knew, the ladder has
 a last rung: ln(d0 / d_min) / ln(1 / M).
+
+Both have edges. If the price is so high that price * tau reaches F0, settling never pays and the best moment
+is nought. The ladder has a last rung only for M between 0 and 1: at 1 it never ends, and above 1, which
+a ratio is free to reach, the formula says nothing.
 """
 import os
 import sys
@@ -771,28 +842,31 @@ from _cross_tools import BLUE, INK, MUTED, ORANGE, clean  # noqa: E402
 
 def best_moment(price, tau=0.1, start=10.0):
     """Length of moment that costs least, seconds."""
-    return tau * np.log(start / (price * tau))
+    return tau * np.log(max(start / (price * tau), 1.0))
 
 
 def rungs(keep, d0=2.0, floor=0.5):
     """Levels of self-knowledge before it falls below what can be told from guessing."""
-    return np.log(d0 / floor) / np.log(1 / keep)
+    if keep <= 0 or d0 <= floor:
+        return 0.0
+    return np.log(d0 / floor) / np.log(1 / keep) if keep < 1 else np.inf
 
 
 def main(quick=False):
     print(toy_title(__file__), "\n")
     print("  price of felt time   best moment      price of felt time in slower tissue (tau 0.2 s)")
-    for p in (0.5, 1, 5, 20):
+    for p in (0.5, 1, 5, 20, 100):
         print(f"  {p:10.1f} nats/s {best_moment(p):12.2f} s {best_moment(p, tau=0.2):25.2f} s")
     print("\n  share kept per level   levels before guessing")
     for m in (0.5, 0.7, 0.8, 0.9):
         print(f"  {m:20.0%} {rungs(m):24.1f}")
+    print(f"  {1:20.0%} {'no last rung':>24s}" if np.isinf(rungs(1.0)) else "  wrong")
     print()
     if quick:
         return
     fig, ax = plt.subplots(1, 2, figsize=(11.5, 4.5))
     p = np.logspace(-0.5, 1.7, 100)
-    ax[0].semilogx(p, best_moment(p), color=BLUE, lw=2.4)
+    ax[0].semilogx(p, [best_moment(v) for v in p], color=BLUE, lw=2.4)
     ax[0].axhspan(0.2, 0.5, color=MUTED, alpha=0.12, lw=0)
     ax[0].text(0.36, 0.215, "0.2 to 0.5 s, the usual estimates", fontsize=9.5, color=MUTED)
     ax[0].set_xticks([0.5, 1, 5, 20])
@@ -824,12 +898,14 @@ How long a moment should last, and how deep self-knowledge can go
          1.0 nats/s         0.46 s                      0.78 s
          5.0 nats/s         0.30 s                      0.46 s
         20.0 nats/s         0.16 s                      0.18 s
+       100.0 nats/s         0.00 s                      0.00 s
 
   share kept per level   levels before guessing
                    50%                      2.0
                    70%                      3.9
                    80%                      6.2
                    90%                     13.2
+                  100%             no last rung
 
 ```
 

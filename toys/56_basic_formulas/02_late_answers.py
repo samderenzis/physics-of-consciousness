@@ -3,7 +3,8 @@ Status: [Proposed here].
 
 The usual workspace feeds itself at once. Here part of the feedback has to travel round the
 brain first, so it arrives late. The known model comes back when that part is zero. The toy
-prints how much later awareness then comes, and how short a flash can still light it up.
+prints how much later awareness then comes, and how short a flash can still light it up. It then
+lowers the share that travels: once most of the feedback comes at once, a flash needs no answer.
 """
 import os
 import sys
@@ -43,7 +44,11 @@ def main(quick=False):
     for d in lates:
         got.append((light_up(0.3, d, 0.6), shortest(0.3, d, 0.6)))
         print(f"  {1000*d:17.0f} ms {1000*got[-1][0]:10.0f} ms {1000*got[-1][1]:19.0f} ms")
-    print("\n  Six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.\n")
+    print("\n  with answers 100 ms late, by the share of the feedback that travels:")
+    for share in ((0.1, 0.6) if quick else (0.1, 0.2, 0.25, 0.3, 0.4, 0.6)):
+        need = shortest(0.3, 0.1, share)
+        print(f"    {share:4.0%}: shortest flash {1000*need:4.0f} ms, {'over before' if need < 0.1 else 'still on when'} the first answer comes")
+    print("\n  In the table six tenths of the feedback travels; the input is 0.3. With no travel the known model returns.\n")
     if quick:
         return
     fig, ax = plt.subplots(figsize=(8.5, 4.6))

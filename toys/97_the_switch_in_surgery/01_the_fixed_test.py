@@ -14,7 +14,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from _common import quick_flag, np, plt, savefig, toy_title  # noqa: E402
+from _common import quick_flag, np, plt, savefig, toy_title, rng  # noqa: E402
 import _surgery as sg  # noqa: E402
 
 PASS_SHARE = 0.60
@@ -36,6 +36,14 @@ def verdicts(cases):
     return out
 
 
+def give_or_take(rows, before, after, draws):
+    """The 95 % range of the share rising and of the median change, by drawing patients again."""
+    a, b = sg.column(rows, before), sg.column(rows, after)
+    d = (b - a) / np.abs(a)
+    again = d[rng(9710).integers(0, len(d), (draws, len(d)))]
+    return np.percentile((again > 0).mean(1), [2.5, 97.5]), np.percentile(np.median(again, 1), [2.5, 97.5])
+
+
 def main(quick=False):
     cases = sg.table("surgery_cases")
     aligned = sg.table("surgery_aligned")
@@ -53,6 +61,10 @@ def main(quick=False):
     print(f"    both controls in {CONTROL_SHARE * 100:.0f} % and positive  ->  {'met' if controls else 'NOT met'}")
     passed = primary and controls
     print(f"    VERDICT: {'PASSED' if passed else 'MISSED'}")
+    share, size = give_or_take(sg.with_both(cases, "tau_awake", "tau_pre"), "tau_awake", "tau_pre", 400 if quick else 4000)
+    print(f"    how sure (95 %): rises in {share[0] * 100:.0f} to {share[1] * 100:.0f} %, change {size[0] * 100:+.0f} to {size[1] * 100:+.0f} %;"
+          " with nothing slowing it would be 50 % and 0 (toy 97.4)")
+    print("    so there is a rise, too small to pass. A rhythm that drifts a little gives one too (toy 97.4)")
 
     near = sg.column(cases, "peak_near")
     near = near[np.isfinite(near)]

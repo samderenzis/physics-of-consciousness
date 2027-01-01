@@ -53,7 +53,7 @@ The common thread is that the frameworks that stay consistent with relativity al
 ### Extrapolated properties: implications if it were true
 
 - **[P]** Physics would need a new interaction outside the Standard Model, or a preferred frame, or a revision of quantum mechanics' statistical structure.
-- **[P]** Information theory sets a scale: at 0.0178 bits per trial, a one-byte message would take about 450 trials, so even a real effect would be a weak channel unless the hit rate rose sharply with tuning. Section 41 (idea 6) puts a number on that: if random pairs score 32 % because some of their alpha rhythms happen to match, matched pairs must reach 42.6 % and pairs 6 Hz apart fall to 25.8 %, which 212 sessions an arm would show (toy 41.4).
+- **[P]** Information theory sets a scale: at 0.0178 bits per trial, a one-byte message would take about 450 trials, so even a real effect would be a weak channel unless the hit rate rose sharply with tuning. Section 41 (idea 6) puts a number on that: if random pairs score 32 % because some of their alpha rhythms happen to match, matched pairs must reach 42.6 % and pairs 6 Hz apart fall to 25.8 %, which 212 sessions an arm would show (toy 41.4). In that version even a perfect match can't pass 62.5 %, because it averages over time an exchange that swings back and forth, so on average half of the pattern is at the other end.
 - **[P]** Consciousness-first and panpsychist views (sections 7 and 9) would gain a strong argument; purely local brain theories (sections 4, 5 and 6) would need extension.
 - **[P]** Privacy and security would be affected if a receiver could act without a sender's cooperation.
 

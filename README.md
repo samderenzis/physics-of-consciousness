@@ -24,7 +24,7 @@ with](https://samderenzis.github.io/physics-of-consciousness/) too.
 *The black hole failed mainly because its light shrinks as you go in. In the one collection of accounts known to have
 counted this, 22 of 30 people said that the light grew.*
 
-**Working draft v1.17.0, built 2026-12-31.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft). [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
+**Working draft v1.17.1, built 2027-01-01.** Not peer reviewed; see [How to cite this working draft](study/running.md#how-to-cite-this-working-draft). [![DOI](https://zenodo.org/badge/github/1509565270.svg)](https://doi.org/10.5281/zenodo.25642965)
 No human specialist has checked it. Every claim says how well it is supported.
 
 ## What turned up
@@ -187,7 +187,7 @@ Most of the numbers behind them were chosen by us, and in 14 of the 16 ways thro
 
 ## How far to trust it
 
-The record holds 179 corrections so far. Each one says what the study claimed, what it says now, and whether the
+The record holds 192 corrections so far. Each one says what the study claimed, what it says now, and whether the
 conclusion survived. [Read them all](study/running.md#corrections), or see [how the study checks itself](study/about.md).
 
 What the author thinks is kept apart, in [section 59](study/59-speculation-from-the-author.md), in statements that the

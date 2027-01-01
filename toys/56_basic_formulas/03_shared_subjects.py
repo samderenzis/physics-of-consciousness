@@ -5,6 +5,9 @@ Integrated information theory lets only the largest whole count, so a mind flips
 two at a sharp point. The new term lets wholes share, with weight phi ** beta. The known
 rule returns as beta grows without limit. The values for the two halves come from section 2's
 toy measure (0.46 bits each, 1.38 together); the bridge between them is then weakened.
+
+The rule needs values that are not below zero, and at least one above it: with all of them at zero it
+says nothing (0 / 0), and here that means no subject. The last lines show what a crowd of lesser wholes does to it.
 """
 import os
 import sys
@@ -18,7 +21,16 @@ HALF, WHOLE = 0.46, 1.38
 
 def weights(bridge, beta):
     """Share of 'being the subject' held by the whole and by each half, for a bridge of strength 0 to 1."""
-    phi = np.array([WHOLE * bridge, HALF, HALF])
+    return shares(np.array([WHOLE * bridge, HALF, HALF]), beta)
+
+
+def shares(phi, beta):
+    """The soft rule for any list of wholes. Nothing integrated means no subject, so every share is zero."""
+    phi = np.asarray(phi, float)
+    if (phi < 0).any():
+        raise ValueError("the soft rule is not defined for a whole that integrates less than nothing")
+    if phi.max() == 0:
+        return np.zeros(len(phi))
     p = (phi / phi.max()) ** beta
     return p / p.sum()
 
@@ -34,6 +46,10 @@ def main(quick=False):
     print("  bridge left   strict rule   beta 6   beta 2   share held by the whole at beta 2")
     for b in (1.0, 0.6, 0.4, 0.3333, 0.2, 0.0):
         print(f"  {b:11.0%} {count(weights(b, 2000)):13.2f} {count(weights(b, 6)):8.2f} {count(weights(b, 2)):8.2f} {weights(b, 2)[0]:20.0%}")
+    print("\n  share left to the largest whole when others, each a third as integrated, overlap it")
+    for others in (2, 100, 10000):
+        phi = np.r_[1.0, np.full(others, 1 / 3)]
+        print(f"  {others:10,} others: beta 6 {shares(phi, 6)[0]:5.0%}, beta 2 {shares(phi, 2)[0]:6.2%}")
     print(f"\n  The strict rule flips at {HALF/WHOLE:.0%} of the bridge. The soft one has a middle ground of shared minds.\n")
     if quick:
         return
